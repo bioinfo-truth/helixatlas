@@ -10,3 +10,8 @@ data/ncbi/
 
 # Repeated sensitivity-run artifacts; top-level summaries remain tracked
 results/*/
+
+# Resumable v3 checkpoints; completed machine-readable results are tracked.
+results/*.partial.json
+results/kmer_sphere_v3_quick.png
+results/kmer_sphere_v3_heldout.png

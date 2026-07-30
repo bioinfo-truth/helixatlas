@@ -35,6 +35,8 @@ uv run python linkage_diffusion_validation.py --outdir results
 uv run python unitig_bubble_validation.py
 uv run python summarize_unitig_bubble.py
 uv run python kmer_sphere_test.py
+uv run python kmer_sphere_v3_validation.py
+uv run python summarize_kmer_sphere_v3.py
 ```
 
 Run these commands from the repository root.
@@ -76,6 +78,12 @@ Outputs:
 - `results/kmer_sphere_quick_test.json`
 - `results/kmer_sphere_quick_test.png`
 - `results/kmer_sphere_resources.json`
+- `results/kmer_sphere_v3_panel.json`
+- `results/kmer_sphere_v3_quick.json`
+- `results/kmer_sphere_v3_heldout.json`
+- `results/kmer_sphere_v3_summary.json`
+- `results/kmer_sphere_v3_summary.png`
+- `results/kmer_sphere_v3_summary.pdf`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -89,6 +97,8 @@ The local unitig/bubble v2 validation is summarized in
 [`docs/unitig-bubble-v2-findings.md`](docs/unitig-bubble-v2-findings.md).
 The fixed-state k-mer sphere quick test is summarized in
 [`docs/kmer-sphere-quick-test-findings.md`](docs/kmer-sphere-quick-test-findings.md).
+The no-coordinate whole-genome k-mer sphere v3 validation is summarized in
+[`docs/kmer-sphere-v3-findings.md`](docs/kmer-sphere-v3-findings.md).
 
 This remains a mechanism research project, not a validated strain caller.
 Flow–Band v1 produced highly specific local branch calls on held-out genomic
@@ -98,4 +108,11 @@ Linkage-aware diffusion improved difficult-condition detection from 1/6 to
 continuity gates. Unitig–Bubble v2 then passed all nine frozen local-branch
 criteria and advanced to the full stress matrix. Its result applies to reads
 already isolated into homologous 2 kb loci; whole-genome candidate-locus
-discovery remains the next unresolved stage.
+discovery remained the next unresolved stage. K-mer sphere v3 then showed
+that external-minimizer and independently trained global-unitig frontends can
+recover those local branches from complete ungrouped libraries, but the
+frozen caller produced 26--61 false bubbles per callable megabase in
+single-strain controls and failed all high-error stress sample calls.
+Accordingly, the frozen gate rejected panel expansion. The next unresolved
+stage is global branch identifiability and repeat/copy-number suppression,
+not merely projecting sparse reads into a denser space.
