@@ -1,0 +1,87 @@
+{
+  "timestamp": "2026-07-30T18:18:35.465094",
+  "os": {
+    "system": "Darwin",
+    "release": "25.5.0",
+    "version": "Darwin Kernel Version 25.5.0: Mon Apr 27 20:38:00 PDT 2026; root:xnu-12377.121.6~2/RELEASE_ARM64_T8103",
+    "machine": "arm64",
+    "python_version": "3.13.13"
+  },
+  "cpu": {
+    "physical_cores": 8,
+    "logical_cores": 8,
+    "max_frequency_mhz": 3204,
+    "architecture": "arm64",
+    "processor": "arm",
+    "current_frequency_mhz": 3204
+  },
+  "memory": {
+    "total_gb": 16.0,
+    "available_gb": 4.76,
+    "used_gb": 6.37,
+    "percent_used": 70.2,
+    "swap_total_gb": 4.0,
+    "swap_available_gb": 0.78
+  },
+  "disk": {
+    "path": "/Users/fmtagent/workspace/drwho1985/bioinfo-truth/helixatlas",
+    "total_gb": 228.27,
+    "available_gb": 96.87,
+    "used_gb": 93.89,
+    "percent_used": 49.2
+  },
+  "gpu": {
+    "nvidia_gpus": [],
+    "amd_gpus": [],
+    "apple_silicon": {
+      "name": "Apple M1",
+      "type": "Apple Silicon",
+      "backend": "Metal",
+      "unified_memory": true,
+      "chipset": "Apple M1",
+      "gpu_cores": "8"
+    },
+    "total_gpus": 1,
+    "available_backends": [
+      "Metal"
+    ]
+  },
+  "recommendations": {
+    "parallel_processing": {
+      "strategy": "high_parallelism",
+      "suggested_workers": 6,
+      "libraries": [
+        "joblib",
+        "multiprocessing",
+        "dask"
+      ]
+    },
+    "memory_strategy": {
+      "strategy": "moderate_memory",
+      "libraries": [
+        "dask",
+        "zarr"
+      ],
+      "note": "Consider chunking for datasets > 2GB"
+    },
+    "gpu_acceleration": {
+      "available": true,
+      "backends": [
+        "Metal"
+      ],
+      "suggested_libraries": [
+        "pytorch-mps",
+        "tensorflow-metal",
+        "jax-metal"
+      ]
+    },
+    "large_data_handling": {
+      "strategy": "moderate_disk",
+      "libraries": [
+        "zarr",
+        "h5py",
+        "parquet"
+      ]
+    }
+  }
+}

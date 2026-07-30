@@ -22,13 +22,21 @@ plot coloring. They are not inputs to the embedding.
 ## Run
 
 ```bash
-cd prototype
 uv sync
 uv run python -m unittest
 uv run python pilot.py
 uv run python sensitivity.py
 uv run python compare_vectorizers.py
+scripts/download_whole_genome_panel.sh
+uv run python whole_genome_benchmark.py
+uv run python flow_band_validation.py
+uv run python summarize_flow_band.py
+uv run python linkage_diffusion_validation.py --outdir results
+uv run python unitig_bubble_validation.py
+uv run python summarize_unitig_bubble.py
 ```
+
+Run these commands from the repository root.
 
 Inputs:
 
@@ -48,10 +56,40 @@ Outputs:
 - `results/summary.json`
 - `results/sensitivity.json`
 - `results/vectorizer_comparison.json`
+- `results/whole_genome_benchmark.json`
+- `results/whole_genome_metrics.png`
+- `results/whole_genome_umap.png`
+- `results/flow_band_validation.json`
+- `results/flow_band_statistics.json`
+- `results/flow_band_metrics.png`
+- `results/flow_band_conditions.png`
+- `results/flow_band_example.png`
+- `results/linkage_diffusion_validation.json`
+- `results/linkage_diffusion_metrics.png`
+- `results/linkage_diffusion_resources.json`
+- `results/unitig_bubble_v2_validation.json`
+- `results/unitig_bubble_v2_metrics.png`
+- `results/unitig_bubble_v2_matrix_summary.json`
+- `results/unitig_bubble_v2_matrix.png`
+- `results/unitig_bubble_v2_resources.json`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
+The natural-isolate whole-genome results are summarized in
+[`docs/whole-genome-findings.md`](docs/whole-genome-findings.md).
+The local density/bandwidth/flow validation is summarized in
+[`docs/flow-band-findings.md`](docs/flow-band-findings.md).
+The linkage-aware diffusion validation is summarized in
+[`docs/linkage-diffusion-findings.md`](docs/linkage-diffusion-findings.md).
+The local unitig/bubble v2 validation is summarized in
+[`docs/unitig-bubble-v2-findings.md`](docs/unitig-bubble-v2-findings.md).
 
-This is a mechanism pilot, not a strain caller. A positive result only shows
-that a deliberately strong variant tract survives direct read embedding and
-produces measurable local branch separation.
+This remains a mechanism research project, not a validated strain caller.
+Flow–Band v1 produced highly specific local branch calls on held-out genomic
+windows but failed its pre-registered sensitivity and flow-error criteria.
+Linkage-aware diffusion improved difficult-condition detection from 1/6 to
+4/6 libraries while preserving specificity, but failed its frozen recall and
+continuity gates. Unitig–Bubble v2 then passed all nine frozen local-branch
+criteria and advanced to the full stress matrix. Its result applies to reads
+already isolated into homologous 2 kb loci; whole-genome candidate-locus
+discovery remains the next unresolved stage.
