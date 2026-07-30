@@ -49,6 +49,9 @@ Outputs:
 - `results/sensitivity.json`
 - `results/vectorizer_comparison.json`
 
+The quantitative conclusions from the pilot are summarized in
+[`docs/pilot-findings.md`](docs/pilot-findings.md).
+
 This is a mechanism pilot, not a strain caller. A positive result only shows
 that a deliberately strong variant tract survives direct read embedding and
 produces measurable local branch separation.
