@@ -1,0 +1,151 @@
+{
+  "experiment": {
+    "reference_accession": "GCF_025151535.1",
+    "reference_record": "NZ_CP102288.1",
+    "genome_length_bp": 3325514,
+    "region_start_bp": 1000000,
+    "region_length_bp": 12000,
+    "variant_interval_local_bp": [
+      5500,
+      6500
+    ],
+    "variant_rate": 0.05,
+    "n_engineered_snvs": 50,
+    "engineered_snv_positions_local": [
+      5504,
+      5508,
+      5520,
+      5529,
+      5553,
+      5620,
+      5623,
+      5630,
+      5652,
+      5655,
+      5685,
+      5702,
+      5718,
+      5721,
+      5778,
+      5803,
+      5810,
+      5837,
+      5879,
+      5903,
+      5917,
+      5929,
+      5930,
+      5953,
+      5962,
+      5966,
+      5982,
+      6031,
+      6035,
+      6041,
+      6055,
+      6060,
+      6071,
+      6088,
+      6146,
+      6228,
+      6235,
+      6238,
+      6257,
+      6258,
+      6263,
+      6339,
+      6341,
+      6353,
+      6392,
+      6393,
+      6415,
+      6424,
+      6463,
+      6489
+    ],
+    "read_length_bp": 150,
+    "fragment_mean_bp": 350,
+    "fragment_sd_bp": 30,
+    "coverage": 100.0,
+    "strain_B_fraction": 0.5,
+    "substitution_error_rate": 0.0,
+    "n_mixed_reads": 8000,
+    "kmer": 15,
+    "sketch_dimension": 8192,
+    "projection_dimension": 128,
+    "seed": 20260729
+  },
+  "embedding_note": "Genome coordinates and labels were used only for evaluation and plot coloring, not for CountSketch, random projection, or UMAP.",
+  "probe_diagnostics": {
+    "probe_step_bp": 5,
+    "n_probe_reads": 4742,
+    "cross_strain_distance_shared": {
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 5.960464477539063e-08
+    },
+    "cross_strain_distance_variant_overlap": {
+      "q25": 0.36688995361328125,
+      "median": 0.4890374541282654,
+      "q75": 0.5693316459655762
+    },
+    "cross_strain_distance_branch_core": {
+      "q25": 0.4218175411224365,
+      "median": 0.5110977292060852,
+      "q75": 0.6059150993824005
+    },
+    "within_strain_adjacent_probe_distance": {
+      "q25": 0.03623199462890625,
+      "median": 0.03676474094390869,
+      "q75": 0.03731334209442139
+    },
+    "branch_to_local_shift_distance_ratio": 13.901844976573013,
+    "knn_same_strain_fraction_shared": 0.5,
+    "knn_same_strain_fraction_branch_core": 0.9988304093567252,
+    "knn_median_coordinate_span_bp": 7.5,
+    "knn_q90_coordinate_span_bp": 7.5
+  },
+  "random_read_diagnostics": {
+    "n_shared_reads": 7206,
+    "n_branch_core_reads": 544,
+    "knn_same_strain_fraction_shared": 0.5192756036636136,
+    "knn_same_strain_fraction_branch_core": 0.9998161764705882,
+    "random_mixture_expected_same_strain_fraction": 0.5,
+    "normalized_branch_separation": 0.9996323529411764,
+    "knn_median_coordinate_span_bp": 4.0,
+    "knn_q90_coordinate_span_bp": 7.0
+  },
+  "flow_diagnostics": {
+    "parent_interval": [
+      4450,
+      5250
+    ],
+    "branch_interval": [
+      5600,
+      6400
+    ],
+    "parent_flow_reads_per_bp": 0.6925,
+    "branch_A_flow_reads_per_bp": 0.33875,
+    "branch_B_flow_reads_per_bp": 0.34125,
+    "branch_sum_flow_reads_per_bp": 0.6799999999999999,
+    "relative_flow_conservation_error": 0.018050541516245584,
+    "expected_strain_B_fraction": 0.5,
+    "estimated_strain_B_fraction": 0.5018382352941176,
+    "absolute_abundance_error": 0.0018382352941176405
+  },
+  "paired_end_diagnostic": {
+    "n_pairs": 4000,
+    "mate_cosine_distance": {
+      "q25": 0.9406540393829346,
+      "median": 1.0051733255386353,
+      "q75": 1.065436065196991
+    }
+  },
+  "timing_seconds": {
+    "probe_sketch_and_projection": 0.43248037493322045,
+    "mixed_read_sketch_and_projection": 0.7146925830747932,
+    "probe_umap": 8.740599832963198,
+    "random_mix_umap": 6.891223292099312,
+    "total": 17.909831917029805
+  }
+}

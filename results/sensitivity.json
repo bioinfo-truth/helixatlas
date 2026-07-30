@@ -1,0 +1,225 @@
+{
+  "design": {
+    "snv_counts": [
+      0,
+      1,
+      2,
+      5,
+      10,
+      20,
+      50
+    ],
+    "read_length_bp": 150,
+    "probe_step_bp": 5,
+    "variant_tract_bp": [
+      5500,
+      6500
+    ],
+    "kmer": 15,
+    "sketch_dimension": 8192,
+    "projection_dimension": 128,
+    "seed": 20260729
+  },
+  "results": [
+    {
+      "n_snvs": 0,
+      "positions": [],
+      "n_affected_probe_starts": 0,
+      "affected_cross_distance": {
+        "q25": NaN,
+        "median": NaN,
+        "q75": NaN
+      },
+      "median_within_strain_step_distance": 0.03676474094390869,
+      "branch_to_local_shift_ratio": 0.0,
+      "knn_same_strain_fraction_affected": NaN,
+      "knn_same_strain_fraction_shared": 0.5,
+      "max_cross_distance_shared": 1.7881393432617188e-07
+    },
+    {
+      "n_snvs": 1,
+      "positions": [
+        6000
+      ],
+      "n_affected_probe_starts": 30,
+      "affected_cross_distance": {
+        "q25": 0.1102941632270813,
+        "median": 0.1102941632270813,
+        "q75": 0.11194026470184326
+      },
+      "median_within_strain_step_distance": 0.03676474094390869,
+      "branch_to_local_shift_ratio": 2.9999983787552083,
+      "knn_same_strain_fraction_affected": 0.7616666666666668,
+      "knn_same_strain_fraction_shared": 0.5,
+      "max_cross_distance_shared": 1.7881393432617188e-07
+    },
+    {
+      "n_snvs": 2,
+      "positions": [
+        6000,
+        6066
+      ],
+      "n_affected_probe_starts": 43,
+      "affected_cross_distance": {
+        "q25": 0.10946506261825562,
+        "median": 0.11538457870483398,
+        "q75": 0.21850305795669556
+      },
+      "median_within_strain_step_distance": 0.03676474094390869,
+      "branch_to_local_shift_ratio": 3.138457547705128,
+      "knn_same_strain_fraction_affected": 0.7883720930232556,
+      "knn_same_strain_fraction_shared": 0.5,
+      "max_cross_distance_shared": 1.7881393432617188e-07
+    },
+    {
+      "n_snvs": 5,
+      "positions": [
+        5577,
+        5674,
+        6000,
+        6032,
+        6066
+      ],
+      "n_affected_probe_starts": 92,
+      "affected_cross_distance": {
+        "q25": 0.10789042711257935,
+        "median": 0.1102941632270813,
+        "q75": 0.22220081090927124
+      },
+      "median_within_strain_step_distance": 0.03676474094390869,
+      "branch_to_local_shift_ratio": 2.9999983787552083,
+      "knn_same_strain_fraction_affected": 0.845108695652174,
+      "knn_same_strain_fraction_shared": 0.5,
+      "max_cross_distance_shared": 1.7881393432617188e-07
+    },
+    {
+      "n_snvs": 10,
+      "positions": [
+        5577,
+        5674,
+        5956,
+        6000,
+        6032,
+        6040,
+        6066,
+        6238,
+        6420,
+        6450
+      ],
+      "n_affected_probe_starts": 167,
+      "affected_cross_distance": {
+        "q25": 0.1082930862903595,
+        "median": 0.11108666658401489,
+        "q75": 0.21397170424461365
+      },
+      "median_within_strain_step_distance": 0.03676474094390869,
+      "branch_to_local_shift_ratio": 3.021554449506331,
+      "knn_same_strain_fraction_affected": 0.7925149700598803,
+      "knn_same_strain_fraction_shared": 0.5,
+      "max_cross_distance_shared": 1.7881393432617188e-07
+    },
+    {
+      "n_snvs": 20,
+      "positions": [
+        5520,
+        5577,
+        5674,
+        5743,
+        5760,
+        5937,
+        5948,
+        5956,
+        6000,
+        6032,
+        6040,
+        6066,
+        6104,
+        6109,
+        6172,
+        6238,
+        6420,
+        6450,
+        6467,
+        6483
+      ],
+      "n_affected_probe_starts": 210,
+      "affected_cross_distance": {
+        "q25": 0.1426001936197281,
+        "median": 0.22379422187805176,
+        "q75": 0.35553789138793945
+      },
+      "median_within_strain_step_distance": 0.03676474094390869,
+      "branch_to_local_shift_ratio": 6.087197029879541,
+      "knn_same_strain_fraction_affected": 0.8850000000000001,
+      "knn_same_strain_fraction_shared": 0.5,
+      "max_cross_distance_shared": 1.7881393432617188e-07
+    },
+    {
+      "n_snvs": 50,
+      "positions": [
+        5520,
+        5530,
+        5577,
+        5580,
+        5581,
+        5595,
+        5597,
+        5654,
+        5667,
+        5674,
+        5743,
+        5750,
+        5760,
+        5782,
+        5795,
+        5849,
+        5867,
+        5871,
+        5908,
+        5937,
+        5948,
+        5956,
+        5959,
+        5987,
+        5993,
+        6000,
+        6025,
+        6031,
+        6032,
+        6040,
+        6049,
+        6064,
+        6066,
+        6104,
+        6106,
+        6109,
+        6172,
+        6181,
+        6238,
+        6240,
+        6292,
+        6298,
+        6318,
+        6371,
+        6417,
+        6420,
+        6450,
+        6467,
+        6472,
+        6483
+      ],
+      "n_affected_probe_starts": 222,
+      "affected_cross_distance": {
+        "q25": 0.3695652484893799,
+        "median": 0.4485294222831726,
+        "q75": 0.5480769723653793
+      },
+      "median_within_strain_step_distance": 0.03676474094390869,
+      "branch_to_local_shift_ratio": 12.199988651286457,
+      "knn_same_strain_fraction_affected": 0.979954954954955,
+      "knn_same_strain_fraction_shared": 0.5,
+      "max_cross_distance_shared": 1.7881393432617188e-07
+    }
+  ],
+  "elapsed_seconds": 3.7160446249181405
+}

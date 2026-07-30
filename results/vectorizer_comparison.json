@@ -1,0 +1,530 @@
+{
+  "design": {
+    "reference": "GCF_025151535.1",
+    "read_length_bp": 150,
+    "probe_step_bp": 5,
+    "sketch_dimension": 8192,
+    "projection_dimension": 128,
+    "sequencing_substitution_error_rate": 0.002,
+    "scenario_snvs": {
+      "single_snv": 1,
+      "sparse_10": 10,
+      "strong_50": 50
+    },
+    "note": "Coordinates and strain labels are evaluation-only. All vectorizers use one read at a time and no reference."
+  },
+  "vectorizers": {
+    "single_k15": {
+      "channels": [
+        {
+          "kind": "kmer",
+          "kmer": 15,
+          "lag": 0,
+          "dimension": 8192,
+          "weight": 1.0
+        }
+      ],
+      "reverse_complement_cosine_error": 0.0,
+      "probe": {
+        "single_snv": {
+          "n_affected_probe_starts": 30,
+          "within_strain_step_distance": {
+            "q25": 0.03623199462890625,
+            "median": 0.03676474094390869,
+            "q75": 0.03731334209442139
+          },
+          "cross_strain_affected_distance": {
+            "q25": 0.1102941632270813,
+            "median": 0.1102941632270813,
+            "q75": 0.11194026470184326
+          },
+          "branch_to_local_shift_ratio": 2.9999983787552083,
+          "knn_same_strain_fraction_affected": 0.7016666666666668,
+          "knn_same_strain_fraction_shared": 0.5,
+          "max_cross_distance_shared": 1.7881393432617188e-07
+        },
+        "sparse_10": {
+          "n_affected_probe_starts": 175,
+          "within_strain_step_distance": {
+            "q25": 0.03623199462890625,
+            "median": 0.03676474094390869,
+            "q75": 0.03731334209442139
+          },
+          "cross_strain_affected_distance": {
+            "q25": 0.10714298486709595,
+            "median": 0.14925366640090942,
+            "q75": 0.22058826684951782
+          },
+          "branch_to_local_shift_ratio": 4.059695854477067,
+          "knn_same_strain_fraction_affected": 0.79,
+          "knn_same_strain_fraction_shared": 0.5,
+          "max_cross_distance_shared": 1.7881393432617188e-07
+        },
+        "strong_50": {
+          "n_affected_probe_starts": 227,
+          "within_strain_step_distance": {
+            "q25": 0.03623199462890625,
+            "median": 0.03676474094390869,
+            "q75": 0.03731334209442139
+          },
+          "cross_strain_affected_distance": {
+            "q25": 0.3740844130516052,
+            "median": 0.4890374541282654,
+            "q75": 0.5693316459655762
+          },
+          "branch_to_local_shift_ratio": 13.301806066698012,
+          "knn_same_strain_fraction_affected": 0.9821585903083699,
+          "knn_same_strain_fraction_shared": 0.5,
+          "max_cross_distance_shared": 1.7881393432617188e-07
+        }
+      },
+      "random_mix_with_error": {
+        "sparse_10": {
+          "n_reads": 8000,
+          "n_affected_reads": 535,
+          "knn_same_strain_fraction_affected": 0.871214953271028,
+          "knn_same_strain_fraction_shared": 0.5047689216342933,
+          "random_mixture_baseline": 0.5,
+          "normalized_branch_separation": 0.7424299065420561
+        },
+        "strong_50": {
+          "n_reads": 8000,
+          "n_affected_reads": 761,
+          "knn_same_strain_fraction_affected": 0.9880420499342971,
+          "knn_same_strain_fraction_shared": 0.5082884376295068,
+          "random_mixture_baseline": 0.5,
+          "normalized_branch_separation": 0.9760840998685942
+        }
+      },
+      "error_perturbation": {
+        "error_rate": 0.002,
+        "fraction_reads_with_error": 0.26739772247996624,
+        "all_read_error_distance": {
+          "q25": 0.0,
+          "median": 0.0,
+          "q75": 0.03030306100845337
+        },
+        "changed_read_error_distance": {
+          "q25": 0.10789038240909576,
+          "median": 0.1102941632270813,
+          "q75": 0.11194026470184326
+        },
+        "mean_changed_read_error_distance": 0.11344798654317856
+      },
+      "remote_collision": {
+        "n_reads": 4632,
+        "median_neighbor_coordinate_span_bp": 30.0,
+        "q90_neighbor_coordinate_span_bp": 50.0,
+        "remote_collision_fraction_over_1kb": 0.000690846286701209,
+        "remote_collision_fraction_over_10kb": 0.0006476683937823834
+      },
+      "timing": {
+        "probe_vectorization_seconds": 0.428220208035782,
+        "probe_reads_per_second": 11073.741759528919,
+        "average_nonzero_features_per_probe_read": 134.78215942640236,
+        "sparse_bytes_per_probe_read": 1082.2581189371574,
+        "remote_vectorization_seconds": 0.4255288749700412,
+        "remote_reads_per_second": 10885.277762469374,
+        "total_vectorizer_benchmark_seconds": 14.319675625069067
+      }
+    },
+    "k15_plus_order16_lite": {
+      "channels": [
+        {
+          "kind": "kmer",
+          "kmer": 15,
+          "lag": 0,
+          "dimension": 6144,
+          "weight": 0.8944271909999159
+        },
+        {
+          "kind": "pair",
+          "kmer": 15,
+          "lag": 16,
+          "dimension": 2048,
+          "weight": 0.4472135954999579
+        }
+      ],
+      "reverse_complement_cosine_error": 0.0,
+      "probe": {
+        "single_snv": {
+          "n_affected_probe_starts": 30,
+          "within_strain_step_distance": {
+            "q25": 0.03729212284088135,
+            "median": 0.03766965866088867,
+            "q75": 0.0380324125289917
+          },
+          "cross_strain_affected_distance": {
+            "q25": 0.12131460011005402,
+            "median": 0.1393182873725891,
+            "q75": 0.1400480717420578
+          },
+          "branch_to_local_shift_ratio": 3.6984218154660184,
+          "knn_same_strain_fraction_affected": 0.7600000000000001,
+          "knn_same_strain_fraction_shared": 0.5,
+          "max_cross_distance_shared": 2.384185791015625e-07
+        },
+        "sparse_10": {
+          "n_affected_probe_starts": 175,
+          "within_strain_step_distance": {
+            "q25": 0.0373002290725708,
+            "median": 0.037673115730285645,
+            "q75": 0.0380324125289917
+          },
+          "cross_strain_affected_distance": {
+            "q25": 0.13336420059204102,
+            "median": 0.17018938064575195,
+            "q75": 0.27456915378570557
+          },
+          "branch_to_local_shift_ratio": 4.517528676528755,
+          "knn_same_strain_fraction_affected": 0.8622857142857142,
+          "knn_same_strain_fraction_shared": 0.5,
+          "max_cross_distance_shared": 2.384185791015625e-07
+        },
+        "strong_50": {
+          "n_affected_probe_starts": 227,
+          "within_strain_step_distance": {
+            "q25": 0.03729701042175293,
+            "median": 0.03766965866088867,
+            "q75": 0.0380324125289917
+          },
+          "cross_strain_affected_distance": {
+            "q25": 0.41507455706596375,
+            "median": 0.5318752527236938,
+            "q75": 0.6201157867908478
+          },
+          "branch_to_local_shift_ratio": 14.119460372916112,
+          "knn_same_strain_fraction_affected": 0.9790748898678414,
+          "knn_same_strain_fraction_shared": 0.5,
+          "max_cross_distance_shared": 2.384185791015625e-07
+        }
+      },
+      "random_mix_with_error": {
+        "sparse_10": {
+          "n_reads": 8000,
+          "n_affected_reads": 535,
+          "knn_same_strain_fraction_affected": 0.9099065420560748,
+          "knn_same_strain_fraction_shared": 0.5048091091761553,
+          "random_mixture_baseline": 0.5,
+          "normalized_branch_separation": 0.8198130841121496
+        },
+        "strong_50": {
+          "n_reads": 8000,
+          "n_affected_reads": 761,
+          "knn_same_strain_fraction_affected": 0.9860709592641262,
+          "knn_same_strain_fraction_shared": 0.5087028595109822,
+          "random_mixture_baseline": 0.5,
+          "normalized_branch_separation": 0.9721419185282525
+        }
+      },
+      "error_perturbation": {
+        "error_rate": 0.002,
+        "fraction_reads_with_error": 0.26739772247996624,
+        "all_read_error_distance": {
+          "q25": -1.1920928955078125e-07,
+          "median": 0.0,
+          "q75": 0.031029611825942993
+        },
+        "changed_read_error_distance": {
+          "q25": 0.11993008852005005,
+          "median": 0.13679814338684082,
+          "q75": 0.13993728160858154
+        },
+        "mean_changed_read_error_distance": 0.1354752480983734
+      },
+      "remote_collision": {
+        "n_reads": 4632,
+        "median_neighbor_coordinate_span_bp": 30.0,
+        "q90_neighbor_coordinate_span_bp": 50.0,
+        "remote_collision_fraction_over_1kb": 0.0011226252158894647,
+        "remote_collision_fraction_over_10kb": 0.0011226252158894647
+      },
+      "timing": {
+        "probe_vectorization_seconds": 0.9027932080207393,
+        "probe_reads_per_second": 5252.587146059993,
+        "average_nonzero_features_per_probe_read": 251.08540700126528,
+        "sparse_bytes_per_probe_read": 2012.6840995360608,
+        "remote_vectorization_seconds": 0.9211320410249755,
+        "remote_reads_per_second": 5028.5950262307815,
+        "total_vectorizer_benchmark_seconds": 13.187897250056267
+      }
+    },
+    "multi_k11_15_21": {
+      "channels": [
+        {
+          "kind": "kmer",
+          "kmer": 11,
+          "lag": 0,
+          "dimension": 2730,
+          "weight": 0.5773502691896257
+        },
+        {
+          "kind": "kmer",
+          "kmer": 15,
+          "lag": 0,
+          "dimension": 2731,
+          "weight": 0.5773502691896257
+        },
+        {
+          "kind": "kmer",
+          "kmer": 21,
+          "lag": 0,
+          "dimension": 2731,
+          "weight": 0.5773502691896257
+        }
+      ],
+      "reverse_complement_cosine_error": 0.0,
+      "probe": {
+        "single_snv": {
+          "n_affected_probe_starts": 30,
+          "within_strain_step_distance": {
+            "q25": 0.03641176223754883,
+            "median": 0.03683537244796753,
+            "q75": 0.03728705644607544
+          },
+          "cross_strain_affected_distance": {
+            "q25": 0.11122381687164307,
+            "median": 0.11380195617675781,
+            "q75": 0.11475938558578491
+          },
+          "branch_to_local_shift_ratio": 3.089474833938786,
+          "knn_same_strain_fraction_affected": 0.6983333333333334,
+          "knn_same_strain_fraction_shared": 0.5,
+          "max_cross_distance_shared": 2.980232238769531e-07
+        },
+        "sparse_10": {
+          "n_affected_probe_starts": 175,
+          "within_strain_step_distance": {
+            "q25": 0.03641229867935181,
+            "median": 0.036840200424194336,
+            "q75": 0.037288278341293335
+          },
+          "cross_strain_affected_distance": {
+            "q25": 0.11589521169662476,
+            "median": 0.15070384740829468,
+            "q75": 0.23185360431671143
+          },
+          "branch_to_local_shift_ratio": 4.09074450391214,
+          "knn_same_strain_fraction_affected": 0.8397142857142856,
+          "knn_same_strain_fraction_shared": 0.5,
+          "max_cross_distance_shared": 2.980232238769531e-07
+        },
+        "strong_50": {
+          "n_affected_probe_starts": 227,
+          "within_strain_step_distance": {
+            "q25": 0.03640902042388916,
+            "median": 0.03683248162269592,
+            "q75": 0.03727318346500397
+          },
+          "cross_strain_affected_distance": {
+            "q25": 0.3829321563243866,
+            "median": 0.49730682373046875,
+            "q75": 0.5757669806480408
+          },
+          "branch_to_local_shift_ratio": 13.501854934043642,
+          "knn_same_strain_fraction_affected": 0.9770925110132159,
+          "knn_same_strain_fraction_shared": 0.5,
+          "max_cross_distance_shared": 2.980232238769531e-07
+        }
+      },
+      "random_mix_with_error": {
+        "sparse_10": {
+          "n_reads": 8000,
+          "n_affected_reads": 535,
+          "knn_same_strain_fraction_affected": 0.9033644859813085,
+          "knn_same_strain_fraction_shared": 0.5056128600133958,
+          "random_mixture_baseline": 0.5,
+          "normalized_branch_separation": 0.806728971962617
+        },
+        "strong_50": {
+          "n_reads": 8000,
+          "n_affected_reads": 761,
+          "knn_same_strain_fraction_affected": 0.988173455978975,
+          "knn_same_strain_fraction_shared": 0.5086199751346872,
+          "random_mixture_baseline": 0.5,
+          "normalized_branch_separation": 0.97634691195795
+        }
+      },
+      "error_perturbation": {
+        "error_rate": 0.002,
+        "fraction_reads_with_error": 0.26739772247996624,
+        "all_read_error_distance": {
+          "q25": 0.0,
+          "median": 5.960464477539063e-08,
+          "q75": 0.030297130346298218
+        },
+        "changed_read_error_distance": {
+          "q25": 0.11063048243522644,
+          "median": 0.11597126722335815,
+          "q75": 0.11864042282104492
+        },
+        "mean_changed_read_error_distance": 0.11793003231287003
+      },
+      "remote_collision": {
+        "n_reads": 4632,
+        "median_neighbor_coordinate_span_bp": 30.0,
+        "q90_neighbor_coordinate_span_bp": 50.0,
+        "remote_collision_fraction_over_1kb": 0.0009715025906735751,
+        "remote_collision_fraction_over_10kb": 0.0009499136442141623
+      },
+      "timing": {
+        "probe_vectorization_seconds": 1.3127156660193577,
+        "probe_reads_per_second": 3612.358809108684,
+        "average_nonzero_features_per_probe_read": 395.99177562210036,
+        "sparse_bytes_per_probe_read": 3171.9350485027417,
+        "remote_vectorization_seconds": 1.2877770831109956,
+        "remote_reads_per_second": 3596.8958143051227,
+        "total_vectorizer_benchmark_seconds": 16.580517666996457
+      }
+    },
+    "multi_k_plus_order": {
+      "channels": [
+        {
+          "kind": "kmer",
+          "kmer": 11,
+          "lag": 0,
+          "dimension": 1365,
+          "weight": 0.408248290463863
+        },
+        {
+          "kind": "kmer",
+          "kmer": 15,
+          "lag": 0,
+          "dimension": 1365,
+          "weight": 0.408248290463863
+        },
+        {
+          "kind": "kmer",
+          "kmer": 21,
+          "lag": 0,
+          "dimension": 1366,
+          "weight": 0.408248290463863
+        },
+        {
+          "kind": "pair",
+          "kmer": 15,
+          "lag": 4,
+          "dimension": 1365,
+          "weight": 0.408248290463863
+        },
+        {
+          "kind": "pair",
+          "kmer": 15,
+          "lag": 16,
+          "dimension": 1365,
+          "weight": 0.408248290463863
+        },
+        {
+          "kind": "pair",
+          "kmer": 15,
+          "lag": 64,
+          "dimension": 1366,
+          "weight": 0.408248290463863
+        }
+      ],
+      "reverse_complement_cosine_error": 0.0,
+      "probe": {
+        "single_snv": {
+          "n_affected_probe_starts": 30,
+          "within_strain_step_distance": {
+            "q25": 0.042726337909698486,
+            "median": 0.04332590103149414,
+            "q75": 0.04389476776123047
+          },
+          "cross_strain_affected_distance": {
+            "q25": 0.14578422904014587,
+            "median": 0.15835285186767578,
+            "q75": 0.15962213277816772
+          },
+          "branch_to_local_shift_ratio": 3.6549234545074345,
+          "knn_same_strain_fraction_affected": 0.7533333333333334,
+          "knn_same_strain_fraction_shared": 0.5,
+          "max_cross_distance_shared": 1.7881393432617188e-07
+        },
+        "sparse_10": {
+          "n_affected_probe_starts": 175,
+          "within_strain_step_distance": {
+            "q25": 0.04272150993347168,
+            "median": 0.04332172870635986,
+            "q75": 0.043893963098526
+          },
+          "cross_strain_affected_distance": {
+            "q25": 0.15426212549209595,
+            "median": 0.19697880744934082,
+            "q75": 0.3177246153354645
+          },
+          "branch_to_local_shift_ratio": 4.546882438244513,
+          "knn_same_strain_fraction_affected": 0.8577142857142857,
+          "knn_same_strain_fraction_shared": 0.5,
+          "max_cross_distance_shared": 1.7881393432617188e-07
+        },
+        "strong_50": {
+          "n_affected_probe_starts": 227,
+          "within_strain_step_distance": {
+            "q25": 0.04272794723510742,
+            "median": 0.04332411289215088,
+            "q75": 0.04388171434402466
+          },
+          "cross_strain_affected_distance": {
+            "q25": 0.47279542684555054,
+            "median": 0.5931507349014282,
+            "q75": 0.6853411197662354
+          },
+          "branch_to_local_shift_ratio": 13.69100704676842,
+          "knn_same_strain_fraction_affected": 0.9825991189427313,
+          "knn_same_strain_fraction_shared": 0.5,
+          "max_cross_distance_shared": 1.7881393432617188e-07
+        }
+      },
+      "random_mix_with_error": {
+        "sparse_10": {
+          "n_reads": 8000,
+          "n_affected_reads": 535,
+          "knn_same_strain_fraction_affected": 0.9119626168224299,
+          "knn_same_strain_fraction_shared": 0.5047019423978566,
+          "random_mixture_baseline": 0.5,
+          "normalized_branch_separation": 0.8239252336448597
+        },
+        "strong_50": {
+          "n_reads": 8000,
+          "n_affected_reads": 761,
+          "knn_same_strain_fraction_affected": 0.9886990801576874,
+          "knn_same_strain_fraction_shared": 0.507832573559884,
+          "random_mixture_baseline": 0.5,
+          "normalized_branch_separation": 0.9773981603153747
+        }
+      },
+      "error_perturbation": {
+        "error_rate": 0.002,
+        "fraction_reads_with_error": 0.26739772247996624,
+        "all_read_error_distance": {
+          "q25": 0.0,
+          "median": 0.0,
+          "q75": 0.03523606061935425
+        },
+        "changed_read_error_distance": {
+          "q25": 0.14221028983592987,
+          "median": 0.15752044320106506,
+          "q75": 0.1635677069425583
+        },
+        "mean_changed_read_error_distance": 0.1577507108449936
+      },
+      "remote_collision": {
+        "n_reads": 4632,
+        "median_neighbor_coordinate_span_bp": 30.0,
+        "q90_neighbor_coordinate_span_bp": 50.0,
+        "remote_collision_fraction_over_1kb": 0.002461139896373057,
+        "remote_collision_fraction_over_10kb": 0.00233160621761658
+      },
+      "timing": {
+        "probe_vectorization_seconds": 2.5967098340624943,
+        "probe_reads_per_second": 1826.1570614461946,
+        "average_nonzero_features_per_probe_read": 696.5936313791649,
+        "sparse_bytes_per_probe_read": 5576.749894559258,
+        "remote_vectorization_seconds": 2.6017942499602214,
+        "remote_reads_per_second": 1780.309876567226,
+        "total_vectorizer_benchmark_seconds": 27.562259583035484
+      }
+    }
+  }
+}

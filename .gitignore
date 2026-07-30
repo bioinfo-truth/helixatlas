@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Generated reads and synthetic haplotypes
+data/**/segatella_mix_R*.fastq.gz
+data/**/segatella_synthetic_haplotypes.fasta
+
+# Repeated sensitivity-run artifacts; top-level summaries remain tracked
+results/*/
