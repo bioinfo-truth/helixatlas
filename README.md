@@ -34,6 +34,7 @@ uv run python summarize_flow_band.py
 uv run python linkage_diffusion_validation.py --outdir results
 uv run python unitig_bubble_validation.py
 uv run python summarize_unitig_bubble.py
+uv run python kmer_sphere_test.py
 ```
 
 Run these commands from the repository root.
@@ -72,6 +73,9 @@ Outputs:
 - `results/unitig_bubble_v2_matrix_summary.json`
 - `results/unitig_bubble_v2_matrix.png`
 - `results/unitig_bubble_v2_resources.json`
+- `results/kmer_sphere_quick_test.json`
+- `results/kmer_sphere_quick_test.png`
+- `results/kmer_sphere_resources.json`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -83,6 +87,8 @@ The linkage-aware diffusion validation is summarized in
 [`docs/linkage-diffusion-findings.md`](docs/linkage-diffusion-findings.md).
 The local unitig/bubble v2 validation is summarized in
 [`docs/unitig-bubble-v2-findings.md`](docs/unitig-bubble-v2-findings.md).
+The fixed-state k-mer sphere quick test is summarized in
+[`docs/kmer-sphere-quick-test-findings.md`](docs/kmer-sphere-quick-test-findings.md).
 
 This remains a mechanism research project, not a validated strain caller.
 Flow–Band v1 produced highly specific local branch calls on held-out genomic
