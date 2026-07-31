@@ -37,6 +37,11 @@ uv run python summarize_unitig_bubble.py
 uv run python kmer_sphere_test.py
 uv run python kmer_sphere_v3_validation.py
 uv run python summarize_kmer_sphere_v3.py
+uv run python kmer_sphere_v4_validation.py --panel-only
+uv run python kmer_sphere_v4_validation.py --development-only
+uv run python kmer_sphere_v4_validation.py
+uv run python kmer_sphere_v4_paralog_diagnostic.py
+uv run python summarize_kmer_sphere_v4.py
 ```
 
 Run these commands from the repository root.
@@ -84,6 +89,17 @@ Outputs:
 - `results/kmer_sphere_v3_summary.json`
 - `results/kmer_sphere_v3_summary.png`
 - `results/kmer_sphere_v3_summary.pdf`
+- `results/kmer_sphere_v4_panel.json`
+- `results/kmer_sphere_v4_development.json`
+- `results/kmer_sphere_v4_development_candidates.json.gz`
+- `results/kmer_sphere_v4_selection.json`
+- `results/kmer_sphere_v4_heldout.json`
+- `results/kmer_sphere_v4_heldout_candidates.json.gz`
+- `results/kmer_sphere_v4_paralog_diagnostic.json`
+- `results/kmer_sphere_v4_paralog_diagnostic_candidates.json.gz`
+- `results/kmer_sphere_v4_summary.json`
+- `results/kmer_sphere_v4_summary.png`
+- `results/kmer_sphere_v4_summary.pdf`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -99,6 +115,12 @@ The fixed-state k-mer sphere quick test is summarized in
 [`docs/kmer-sphere-quick-test-findings.md`](docs/kmer-sphere-quick-test-findings.md).
 The no-coordinate whole-genome k-mer sphere v3 validation is summarized in
 [`docs/kmer-sphere-v3-findings.md`](docs/kmer-sphere-v3-findings.md).
+The frozen global branch-identifiability v4 design is specified in
+[`docs/kmer-sphere-v4-preregistration.md`](docs/kmer-sphere-v4-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v4-findings.md`](docs/kmer-sphere-v4-findings.md).
+The mechanism-driven next experiment is drafted in
+[`docs/kmer-sphere-v5-experiment-draft.md`](docs/kmer-sphere-v5-experiment-draft.md).
 
 This remains a mechanism research project, not a validated strain caller.
 Flow–Band v1 produced highly specific local branch calls on held-out genomic
@@ -115,4 +137,12 @@ frozen caller produced 26--61 false bubbles per callable megabase in
 single-strain controls and failed all high-error stress sample calls.
 Accordingly, the frozen gate rejected panel expansion. The next unresolved
 stage is global branch identifiability and repeat/copy-number suppression,
-not merely projecting sparse reads into a denser space.
+not merely projecting sparse reads into a denser space. K-mer sphere v4
+tested copy compatibility, two-flank fragment linkage, error consistency,
+and cross-locus co-abundance in a full factorial. Its selected `F` module
+retained 59/60 and 58/60 standard-positive truth branches, but called every
+standard and stress single-strain library positive. More aggressive filters
+reduced false branches only by discarding too many true branches, so v4 also
+rejected panel expansion. The next test targets multi-site fragment phasing,
+path-level copy localization, explicit error likelihood, and local
+branch-density conservation.

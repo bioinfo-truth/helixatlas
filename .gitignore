@@ -15,3 +15,9 @@ results/*/
 results/*.partial.json
 results/kmer_sphere_v3_quick.png
 results/kmer_sphere_v3_heldout.png
+
+# Rebuildable v4 smoke-test and marker-index artifacts.
+results/kmer_sphere_v4_quick.json
+results/kmer_sphere_v4_quick_candidates.json.gz
+results/kmer_sphere_v4_external_markers.npz
+results/kmer_sphere_v4_training_markers_*.npz
