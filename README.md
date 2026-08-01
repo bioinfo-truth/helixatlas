@@ -48,6 +48,9 @@ uv run python kmer_sphere_v5_validation.py
 uv run python summarize_kmer_sphere_v5.py
 scripts/download_v6_identity_panel.sh
 uv run python kmer_sphere_v6_identity_audit.py
+uv run python kmer_sphere_v6b_identity_scope.py --prepare-panel
+scripts/download_v6b_identity_panel.sh
+uv run python kmer_sphere_v6b_identity_scope.py
 ```
 
 Run these commands from the repository root.
@@ -119,6 +122,11 @@ Outputs:
 - `results/kmer_sphere_v6_identity_anchor_tables.json.gz`
 - `results/kmer_sphere_v6_identity_anchor_tree.nwk`
 - `results/kmer_sphere_v6_identity_anchor_summary.png`
+- `results/kmer_sphere_v6b_identity_scope_panel.json`
+- `results/kmer_sphere_v6b_identity_scope_sequence_manifest.json`
+- `results/kmer_sphere_v6b_identity_scope_audit.json`
+- `results/kmer_sphere_v6b_identity_scope_tables.json.gz`
+- `results/kmer_sphere_v6b_identity_scope_summary.png`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -146,6 +154,10 @@ The frozen v6 identity-anchor feasibility design is specified in
 [`docs/kmer-sphere-v6-identity-anchor-preregistration.md`](docs/kmer-sphere-v6-identity-anchor-preregistration.md).
 Its completed findings are summarized in
 [`docs/kmer-sphere-v6-identity-anchor-findings.md`](docs/kmer-sphere-v6-identity-anchor-findings.md).
+The frozen v6b nearest-neighbor identity-scope design is specified in
+[`docs/kmer-sphere-v6b-identity-scope-preregistration.md`](docs/kmer-sphere-v6b-identity-scope-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v6b-identity-scope-findings.md`](docs/kmer-sphere-v6b-identity-scope-findings.md).
 
 This remains a mechanism research project, not a validated strain caller.
 Flow–Band v1 produced highly specific local branch calls on held-out genomic
@@ -189,3 +201,14 @@ redundancy rule. The guide tree also showed that HDE04 and HDE06 are not each
 other's nearest strains. Caller implementation is therefore deferred until a
 new audit tests the actual HDE04--Ncuspy 516 and HDE06--1A8_2 terminal edges or
 selects the coarser identifiable clade.
+
+V6b then opened five previously uninspected catalog-delta assemblies and 157
+fragmented assemblies as presence-only invalidators. All four terminal genomes
+still retained 48--95 independent exact anchors, but only 28.4--43.5% of the
+reference-selected anchors survived the expanded panel. Neither the terminal
+nor two-member pair-clade scope passed for HDE06--1A8_2 or HDE04--Ncuspy 516.
+Sketch diagnostics showed why: Y7XP is closer to HDE06 than 1A8_2 under the v6
+distance, and MGYG-HGUT-03697 is closer to HDE04 than Ncuspy 516. The old
+100-contig eligibility threshold had truncated neighbor discovery. Read-caller
+development remains deferred until a larger, assembly-quality-aware
+neighborhood edge is frozen and audited.

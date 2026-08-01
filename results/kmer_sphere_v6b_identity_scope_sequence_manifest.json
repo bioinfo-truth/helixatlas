@@ -1,0 +1,2437 @@
+{
+  "assemblies": [
+    {
+      "accession": "GCF_003437315.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_003437315.1/GCF_003437315.1_genomic.fna.gz",
+      "fasta_sha256": "9e3dc013a8f3ee4740d782d6502c7f30e9dd6fda8943d5c305799f4ed7f90c30",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.889892578125,
+        "GCF_019249805.2": 0.89501953125,
+        "GCF_051861805.1": 0.90283203125,
+        "GCF_054890165.1": 0.89501953125
+      },
+      "observed_contigs": 100,
+      "observed_genome_bp": 3693570,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "913a39602a29ec2bbe5c3e23914f25c021cbd9fa2f9207080b054e3b1c7a4ea9"
+    },
+    {
+      "accession": "GCF_003438885.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_003438885.1/GCF_003438885.1_genomic.fna.gz",
+      "fasta_sha256": "359bbac1bbf1e260816880ada315e117e22c66b018e9db8d000674e051633c02",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.898193359375,
+        "GCF_019249805.2": 0.897705078125,
+        "GCF_051861805.1": 0.90283203125,
+        "GCF_054890165.1": 0.89599609375
+      },
+      "observed_contigs": 116,
+      "observed_genome_bp": 3612475,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "8277d8692d49e164af3995c3a2ffa2c29470a1e24de6bb4c011f0d0095ca212f"
+    },
+    {
+      "accession": "GCF_003439165.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_003439165.1/GCF_003439165.1_genomic.fna.gz",
+      "fasta_sha256": "7fc39d7d3222dee6b8b5f26587044eab5e7da0920942f78774d6a03d1673438a",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.893310546875,
+        "GCF_019249805.2": 0.90234375,
+        "GCF_051861805.1": 0.910400390625,
+        "GCF_054890165.1": 0.9091796875
+      },
+      "observed_contigs": 295,
+      "observed_genome_bp": 3903977,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "54bec724b3644a0e1260c744ddef79c38604a95ce7ff2de5f9db26dc3b7d5992"
+    },
+    {
+      "accession": "GCF_003457655.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_003457655.1/GCF_003457655.1_genomic.fna.gz",
+      "fasta_sha256": "bd79becbadad78994982b99699ce13b2fbe4e700d169225a140554de12e3e740",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.898681640625,
+        "GCF_019249805.2": 0.897216796875,
+        "GCF_051861805.1": 0.902099609375,
+        "GCF_054890165.1": 0.88671875
+      },
+      "observed_contigs": 122,
+      "observed_genome_bp": 3693028,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "07f61135cf8385d4c003d4df3134f4c9166b62ebb6041530b4d8ddc72a9054f6"
+    },
+    {
+      "accession": "GCF_003459205.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_003459205.1/GCF_003459205.1_genomic.fna.gz",
+      "fasta_sha256": "4ae5ea1cafde8ad335fc982070cb30f6165139bb71f45ad2d195517412fe949d",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.892822265625,
+        "GCF_019249805.2": 0.902099609375,
+        "GCF_051861805.1": 0.90869140625,
+        "GCF_054890165.1": 0.907470703125
+      },
+      "observed_contigs": 150,
+      "observed_genome_bp": 3868997,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "de6fbed62a6c0ccc399e0681e95d8f4b6ac7751006039f7def5666891425258f"
+    },
+    {
+      "accession": "GCF_003459305.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_003459305.1/GCF_003459305.1_genomic.fna.gz",
+      "fasta_sha256": "bd7743bba3c9c9f45ac0b7c9378bb84520f60b41b01f675ad7220083fe646538",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.876708984375,
+        "GCF_019249805.2": 0.889892578125,
+        "GCF_051861805.1": 0.90380859375,
+        "GCF_054890165.1": 0.9072265625
+      },
+      "observed_contigs": 139,
+      "observed_genome_bp": 3809181,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "26fee2b60ebd0b583e46162bc1d129660bc9d8c47563df7350c5f16fdba4dc03"
+    },
+    {
+      "accession": "GCF_003463005.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_003463005.1/GCF_003463005.1_genomic.fna.gz",
+      "fasta_sha256": "a11dc607b7ca1da8f3251a3a123bf4f34e2834b57a7241cca23ff209fd0b525a",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.8779296875,
+        "GCF_019249805.2": 0.892822265625,
+        "GCF_051861805.1": 0.90234375,
+        "GCF_054890165.1": 0.906494140625
+      },
+      "observed_contigs": 331,
+      "observed_genome_bp": 4082402,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "551a033c2c16b04d4c800dcab5f854fae6c48b31a47830b228f953493b766fb0"
+    },
+    {
+      "accession": "GCF_003464975.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_003464975.1/GCF_003464975.1_genomic.fna.gz",
+      "fasta_sha256": "9f4ecc22343a33699dbad2b8f2648faf6cb18f769b44cd43cfa13a31e9bd799e",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.895263671875,
+        "GCF_019249805.2": 0.892822265625,
+        "GCF_051861805.1": 0.90869140625,
+        "GCF_054890165.1": 0.8984375
+      },
+      "observed_contigs": 120,
+      "observed_genome_bp": 3912809,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "f51adaea26d6b495e72638faab36031acf0a2acf4d6d9b2813347dfd4287d502"
+    },
+    {
+      "accession": "GCF_003465215.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_003465215.1/GCF_003465215.1_genomic.fna.gz",
+      "fasta_sha256": "a9d00a40027efd7843f98c3d6ac28d94107cc6768b3ccb3dc4d41107a5e606b9",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.885498046875,
+        "GCF_019249805.2": 0.904541015625,
+        "GCF_051861805.1": 0.90087890625,
+        "GCF_054890165.1": 0.901611328125
+      },
+      "observed_contigs": 144,
+      "observed_genome_bp": 3784859,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "752a68a51c6752a20eed65ec97d587a393130562313ecaf31faa1855e706d39b"
+    },
+    {
+      "accession": "GCF_003465445.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_003465445.1/GCF_003465445.1_genomic.fna.gz",
+      "fasta_sha256": "6228d11f0d9d15e749e22be694f730f6ef61b983affa421064f68838327b28e8",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.883056640625,
+        "GCF_019249805.2": 0.89794921875,
+        "GCF_051861805.1": 0.91015625,
+        "GCF_054890165.1": 0.90087890625
+      },
+      "observed_contigs": 125,
+      "observed_genome_bp": 3836054,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "1c713561f137dc0fa87b1704e02062a4d8eae10e02de2ee8271669a254c71589"
+    },
+    {
+      "accession": "GCF_003465495.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_003465495.1/GCF_003465495.1_genomic.fna.gz",
+      "fasta_sha256": "cfce8ec948a4b7ba6a3bb9742669632ac6cc0618df444e1b4634c62490e668ff",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.881103515625,
+        "GCF_019249805.2": 0.896728515625,
+        "GCF_051861805.1": 0.8935546875,
+        "GCF_054890165.1": 0.901611328125
+      },
+      "observed_contigs": 146,
+      "observed_genome_bp": 3692512,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "6c542254f47e68560760f1bc63650bae9ec0c2e6b8c2f503bc90cb84ce2aacc1"
+    },
+    {
+      "accession": "GCF_003467935.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_003467935.1/GCF_003467935.1_genomic.fna.gz",
+      "fasta_sha256": "f344441f69cbb2c43a37846fa95ac2211b65cbf5c148ae7f0d114e98db373369",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.873779296875,
+        "GCF_019249805.2": 0.8828125,
+        "GCF_051861805.1": 0.909912109375,
+        "GCF_054890165.1": 0.904052734375
+      },
+      "observed_contigs": 132,
+      "observed_genome_bp": 3986027,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "83fee4695c3118ab1e029a90ac6ecc4ce4401161800c62e148f627d847c79165"
+    },
+    {
+      "accession": "GCF_003471065.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_003471065.1/GCF_003471065.1_genomic.fna.gz",
+      "fasta_sha256": "e9a1413c313f649993d409607782cf89028f55f90288ec92ed6761fa9e9cc7e9",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.901611328125,
+        "GCF_019249805.2": 0.90576171875,
+        "GCF_051861805.1": 0.908203125,
+        "GCF_054890165.1": 0.90380859375
+      },
+      "observed_contigs": 182,
+      "observed_genome_bp": 3814772,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "a0da90da340b6235cb2c1dd35133e9610d7139a06e1fe22d3f60e53d9a3ecfe1"
+    },
+    {
+      "accession": "GCF_003471085.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_003471085.1/GCF_003471085.1_genomic.fna.gz",
+      "fasta_sha256": "4fed35910a76edf54bcf8893d8bb3e992045114ea898fd708f0d2a75e357174f",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.90234375,
+        "GCF_019249805.2": 0.90673828125,
+        "GCF_051861805.1": 0.907958984375,
+        "GCF_054890165.1": 0.903564453125
+      },
+      "observed_contigs": 197,
+      "observed_genome_bp": 3733692,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "e4ee24afcfa089002d158ed87582386dc0522fd4faab44b50136e26237f82711"
+    },
+    {
+      "accession": "GCF_003471195.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_003471195.1/GCF_003471195.1_genomic.fna.gz",
+      "fasta_sha256": "fe50c34ab7546d7c6e18459f08e61385def2278bb7664a2ff5c13e68773dc78f",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.9013671875,
+        "GCF_019249805.2": 0.905517578125,
+        "GCF_051861805.1": 0.907958984375,
+        "GCF_054890165.1": 0.903076171875
+      },
+      "observed_contigs": 185,
+      "observed_genome_bp": 3756228,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "e71481d49f3debb7c4d5b7650bb6002186b349b50dc13dc3dc92edc21fd7d233"
+    },
+    {
+      "accession": "GCF_003471795.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_003471795.1/GCF_003471795.1_genomic.fna.gz",
+      "fasta_sha256": "1ec76d9786b63bf810c96fab2199c9b30137473d5ea1e2f5469e5bfc2818dba8",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.888671875,
+        "GCF_019249805.2": 0.89111328125,
+        "GCF_051861805.1": 0.898193359375,
+        "GCF_054890165.1": 0.900146484375
+      },
+      "observed_contigs": 150,
+      "observed_genome_bp": 3862109,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "5e8ff1e6f687c824ab04bf7b086006747f4d4101ad7d7406297767b2036cbbb3"
+    },
+    {
+      "accession": "GCF_003472885.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_003472885.1/GCF_003472885.1_genomic.fna.gz",
+      "fasta_sha256": "7c1c331cb665de018a81866cde148f4604412a69f8ac430594a2b80e1d9bed53",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.892578125,
+        "GCF_019249805.2": 0.900390625,
+        "GCF_051861805.1": 0.904541015625,
+        "GCF_054890165.1": 0.899658203125
+      },
+      "observed_contigs": 212,
+      "observed_genome_bp": 3762359,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "ac947a48836404f4e27302a755d88a3e72c9989e933ccac1a22049c6bd7463f2"
+    },
+    {
+      "accession": "GCF_003473935.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_003473935.1/GCF_003473935.1_genomic.fna.gz",
+      "fasta_sha256": "6eda3d19059600b7e393728256e3c2e1840dd5a8e27b1c288467f12513f24d8c",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.9130859375,
+        "GCF_019249805.2": 0.912841796875,
+        "GCF_051861805.1": 0.9072265625,
+        "GCF_054890165.1": 0.90283203125
+      },
+      "observed_contigs": 209,
+      "observed_genome_bp": 3445994,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "b75019f366e2a970aa377a747ded5c17bb7aa8c3b8507580f3818d01e8166b0f"
+    },
+    {
+      "accession": "GCF_003474655.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_003474655.1/GCF_003474655.1_genomic.fna.gz",
+      "fasta_sha256": "9b20f8a0a099e000f873b52707ca74235d6fedb80eb99a834a1562220e5ef54d",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.907958984375,
+        "GCF_019249805.2": 0.907470703125,
+        "GCF_051861805.1": 0.9013671875,
+        "GCF_054890165.1": 0.88720703125
+      },
+      "observed_contigs": 114,
+      "observed_genome_bp": 3686043,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "a44c1f46e316600dbac111d5e3c2755e51683bd6f775177b1fc6e3ae20a6ad6b"
+    },
+    {
+      "accession": "GCF_009493895.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009493895.1/GCF_009493895.1_genomic.fna.gz",
+      "fasta_sha256": "5a75fafc6a22985c70d1dfc063b077f69566c1bfa3c3a80965e11689a801813e",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.85302734375,
+        "GCF_019249805.2": 0.574462890625,
+        "GCF_051861805.1": 0.86376953125,
+        "GCF_054890165.1": 0.5595703125
+      },
+      "observed_contigs": 415,
+      "observed_genome_bp": 3911964,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "ae20de84fbb56c486e6b55032279797fbb775e9618f565230250a0b9b103f7bb"
+    },
+    {
+      "accession": "GCF_009493905.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009493905.1/GCF_009493905.1_genomic.fna.gz",
+      "fasta_sha256": "3a1ad3ff93a427ac828075688e74fc9ea2541e5c6d7d934fda16bc3d6702192a",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.903564453125,
+        "GCF_019249805.2": 0.912353515625,
+        "GCF_051861805.1": 0.909912109375,
+        "GCF_054890165.1": 0.905029296875
+      },
+      "observed_contigs": 119,
+      "observed_genome_bp": 3617728,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "9646adcad73555311695d731b53b2ba6b7fe6161ea2c884ca482f177a76f23c7"
+    },
+    {
+      "accession": "GCF_009493935.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009493935.1/GCF_009493935.1_genomic.fna.gz",
+      "fasta_sha256": "e93b7782668074a6f19fa501dd040d42a6e921c2264a048f76a41d168cb902b8",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.894287109375,
+        "GCF_019249805.2": 0.902587890625,
+        "GCF_051861805.1": 0.900390625,
+        "GCF_054890165.1": 0.901611328125
+      },
+      "observed_contigs": 122,
+      "observed_genome_bp": 3808732,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "078d6218f52419ba5d7b97ba47149f4d05d069240140bb883f19908b50e6f9e8"
+    },
+    {
+      "accession": "GCF_009493945.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009493945.1/GCF_009493945.1_genomic.fna.gz",
+      "fasta_sha256": "69ad71daf486acc30f78311fb01b50ff7b1e4d5f010003d5298a766b6b27511d",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.904541015625,
+        "GCF_019249805.2": 0.913330078125,
+        "GCF_051861805.1": 0.909912109375,
+        "GCF_054890165.1": 0.905029296875
+      },
+      "observed_contigs": 123,
+      "observed_genome_bp": 3531927,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "f548e94a259c27b0b8186afe6fb5709f2162d0bf0a8a7f41ed6900f45fd84d5e"
+    },
+    {
+      "accession": "GCF_009493955.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009493955.1/GCF_009493955.1_genomic.fna.gz",
+      "fasta_sha256": "97b12ec7a71eeb0ec285837817761608272f7bed2dfd2c75cd0bf8f222e5ddd2",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.904541015625,
+        "GCF_019249805.2": 0.913330078125,
+        "GCF_051861805.1": 0.909912109375,
+        "GCF_054890165.1": 0.9052734375
+      },
+      "observed_contigs": 110,
+      "observed_genome_bp": 3567813,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "89a1d6ab21d7bd42ccccf2e32af3d9678d375b094bd73426c9b5f982ead34c80"
+    },
+    {
+      "accession": "GCF_009493995.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009493995.1/GCF_009493995.1_genomic.fna.gz",
+      "fasta_sha256": "4bcfcb069bc3d5cf0ebd039a79296c61ec9a6c6ff15bb8f490e752613d13e148",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89794921875,
+        "GCF_019249805.2": 0.906005859375,
+        "GCF_051861805.1": 0.9072265625,
+        "GCF_054890165.1": 0.89990234375
+      },
+      "observed_contigs": 180,
+      "observed_genome_bp": 3947750,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "588b5c2dfd4c57280311dede8b8115256b3b564071ddf00e92c2f5f88f87ea8d"
+    },
+    {
+      "accession": "GCF_009494015.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494015.1/GCF_009494015.1_genomic.fna.gz",
+      "fasta_sha256": "3e0f83b3c61cd783bed4dd68f435d18388a4b575e6babfb2c4c0cf546e27499d",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.8984375,
+        "GCF_019249805.2": 0.905517578125,
+        "GCF_051861805.1": 0.9072265625,
+        "GCF_054890165.1": 0.899658203125
+      },
+      "observed_contigs": 125,
+      "observed_genome_bp": 3961825,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "9e64db256a82d4b5a1f076bd885ab3b2f84e967cb93e74f249b93c88a5c50a97"
+    },
+    {
+      "accession": "GCF_009494045.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494045.1/GCF_009494045.1_genomic.fna.gz",
+      "fasta_sha256": "9a0259489e0567728a91e32141dee441629f1520772e76be5ca0ed597c9dab79",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89453125,
+        "GCF_019249805.2": 0.904052734375,
+        "GCF_051861805.1": 0.897216796875,
+        "GCF_054890165.1": 0.90087890625
+      },
+      "observed_contigs": 151,
+      "observed_genome_bp": 3732972,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "8ae1a90051713f6a8ebd21558566d33f1cea74cdbe00c02cfc38ce4e1e84575c"
+    },
+    {
+      "accession": "GCF_009494055.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494055.1/GCF_009494055.1_genomic.fna.gz",
+      "fasta_sha256": "740136b15573c29258e0358d52ba61fa6ae4e1346b1fcc96b3f4c7b714e1a9bc",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.894287109375,
+        "GCF_019249805.2": 0.903076171875,
+        "GCF_051861805.1": 0.900634765625,
+        "GCF_054890165.1": 0.90185546875
+      },
+      "observed_contigs": 174,
+      "observed_genome_bp": 3808587,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "b537865b732fa753200cfd6ac371fb3cf5cdd1c00855fab144c41970628aaf86"
+    },
+    {
+      "accession": "GCF_009494135.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494135.1/GCF_009494135.1_genomic.fna.gz",
+      "fasta_sha256": "66375323bf5f3b4e434c3e98833a9fe82c3caf2871f5f799e15f022c97401c4f",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.906982421875,
+        "GCF_019249805.2": 0.912841796875,
+        "GCF_051861805.1": 0.902587890625,
+        "GCF_054890165.1": 0.90185546875
+      },
+      "observed_contigs": 419,
+      "observed_genome_bp": 3429348,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "becb4fd63fc1389a019db305564429590095c5b842751489210158d70c4e1e2a"
+    },
+    {
+      "accession": "GCF_009494175.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494175.1/GCF_009494175.1_genomic.fna.gz",
+      "fasta_sha256": "a5e8ac6f455f58f642f36d5e10e7f903c12cb24974d1f799927847009852bbab",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.899169921875,
+        "GCF_019249805.2": 0.90771484375,
+        "GCF_051861805.1": 0.90625,
+        "GCF_054890165.1": 0.904052734375
+      },
+      "observed_contigs": 132,
+      "observed_genome_bp": 3653099,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "fd2eb4a36414dc6f9e785d1108d7339fd124fd850acb1f1293eb8836036f9651"
+    },
+    {
+      "accession": "GCF_009494195.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494195.1/GCF_009494195.1_genomic.fna.gz",
+      "fasta_sha256": "ba0fa26e6ed61e5c2cf79131e16c647c90214fb9776a2a67c51b946602394cff",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.898193359375,
+        "GCF_019249805.2": 0.91064453125,
+        "GCF_051861805.1": 0.903564453125,
+        "GCF_054890165.1": 0.904052734375
+      },
+      "observed_contigs": 118,
+      "observed_genome_bp": 3685135,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "760df92c2ada29fe2ef7d3b5089edf07674907039b368d36f68bb320e23a34c6"
+    },
+    {
+      "accession": "GCF_009494275.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494275.1/GCF_009494275.1_genomic.fna.gz",
+      "fasta_sha256": "e94214e232789e3e8680e9fb41f7096c850aa19912841eff50253584711886a5",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.899169921875,
+        "GCF_019249805.2": 0.908447265625,
+        "GCF_051861805.1": 0.902099609375,
+        "GCF_054890165.1": 0.9052734375
+      },
+      "observed_contigs": 105,
+      "observed_genome_bp": 3698267,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "6c2dec5da1041df7caeef53583472aa166e5ca194f54431dac27cdb1209e5eb9"
+    },
+    {
+      "accession": "GCF_009494285.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494285.1/GCF_009494285.1_genomic.fna.gz",
+      "fasta_sha256": "eb61fe3897bb3cd8bf555f4a0bb071d3181e587861e45a94caab308f69ab37a4",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.899658203125,
+        "GCF_019249805.2": 0.907470703125,
+        "GCF_051861805.1": 0.901123046875,
+        "GCF_054890165.1": 0.90234375
+      },
+      "observed_contigs": 116,
+      "observed_genome_bp": 3726649,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "ce16ea8a6b2efb8de0338e06cefbd1b342360d40197ba5924a36c2b30f8ee613"
+    },
+    {
+      "accession": "GCF_009494305.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494305.1/GCF_009494305.1_genomic.fna.gz",
+      "fasta_sha256": "2addf0fe6bf6fc1cbb54c955d44b925e1288bf37d566966e65354b214aa9c86a",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.904541015625,
+        "GCF_019249805.2": 0.910400390625,
+        "GCF_051861805.1": 0.9013671875,
+        "GCF_054890165.1": 0.900146484375
+      },
+      "observed_contigs": 116,
+      "observed_genome_bp": 3493032,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "86ae56bf7648c77c70db78c0f330161008955504c0d10ce63975cf102fd6c176"
+    },
+    {
+      "accession": "GCF_009494345.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494345.1/GCF_009494345.1_genomic.fna.gz",
+      "fasta_sha256": "d088b477d38a75fbc7598bb3a0ed79a1f70beb5aaa3ec1ff5ee0f03cd038dbf1",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89306640625,
+        "GCF_019249805.2": 0.89892578125,
+        "GCF_051861805.1": 0.900634765625,
+        "GCF_054890165.1": 0.903076171875
+      },
+      "observed_contigs": 134,
+      "observed_genome_bp": 3784389,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "3a0028338a6bb505fad17ae23db68475e73974e4a61314cffb4e65aa17394600"
+    },
+    {
+      "accession": "GCF_009494365.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494365.1/GCF_009494365.1_genomic.fna.gz",
+      "fasta_sha256": "feaeb43d259ba9ef747c9fb809df46820515684fe0a45d3ce0d0804885f67bfd",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.893310546875,
+        "GCF_019249805.2": 0.900390625,
+        "GCF_051861805.1": 0.89306640625,
+        "GCF_054890165.1": 0.900634765625
+      },
+      "observed_contigs": 111,
+      "observed_genome_bp": 3819285,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "3defaeedcbf09e24584795abddc0c97837c139dce1b3879878626b3d6e0d4824"
+    },
+    {
+      "accession": "GCF_009494375.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494375.1/GCF_009494375.1_genomic.fna.gz",
+      "fasta_sha256": "87df71febdbd20118850d521e445cc033e5fb1373b300da6adccf2507d66d509",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.851318359375,
+        "GCF_019249805.2": 0.561767578125,
+        "GCF_051861805.1": 0.8701171875,
+        "GCF_054890165.1": 0.552734375
+      },
+      "observed_contigs": 170,
+      "observed_genome_bp": 3908415,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "07de10baf301f67d3f25b39e554a088bda29c6d661d972aff5a3c09739389935"
+    },
+    {
+      "accession": "GCF_009494395.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494395.1/GCF_009494395.1_genomic.fna.gz",
+      "fasta_sha256": "2eb359d41c72f039c874d143d44bd540966b5c9addb23bd88c9750b13e435867",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.87109375,
+        "GCF_019249805.2": 0.855712890625,
+        "GCF_051861805.1": 0.88037109375,
+        "GCF_054890165.1": 0.864501953125
+      },
+      "observed_contigs": 112,
+      "observed_genome_bp": 3930347,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "2bb778a9f8bb6b07a503462a6eccee38d0839eed42ec69664340aaa6f7b80e67"
+    },
+    {
+      "accession": "GCF_009494445.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494445.1/GCF_009494445.1_genomic.fna.gz",
+      "fasta_sha256": "51a8fa66bea6f5bacb272127056fe2e05577fd76663b25e5e176226288dabc30",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.90185546875,
+        "GCF_019249805.2": 0.912109375,
+        "GCF_051861805.1": 0.905029296875,
+        "GCF_054890165.1": 0.906494140625
+      },
+      "observed_contigs": 131,
+      "observed_genome_bp": 3642032,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "4fde7099671b08f44d4336fb3acf0adee67eeab537d8c18446887ec0c13eeeee"
+    },
+    {
+      "accession": "GCF_009494455.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494455.1/GCF_009494455.1_genomic.fna.gz",
+      "fasta_sha256": "d5465f3587dcd2e1d76e3a4dff9e9ce5b67f2f5d2e6859c417a7b6a5cd3fd383",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89697265625,
+        "GCF_019249805.2": 0.9013671875,
+        "GCF_051861805.1": 0.90380859375,
+        "GCF_054890165.1": 0.905517578125
+      },
+      "observed_contigs": 183,
+      "observed_genome_bp": 3770953,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "89cb7cfdd417077aeecb8a4a246a41e4221246f5113942eb2329b2aea0e7973c"
+    },
+    {
+      "accession": "GCF_009494475.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494475.1/GCF_009494475.1_genomic.fna.gz",
+      "fasta_sha256": "1c0e2d0ed122af57c708c97b2a17b1fc090cc6eea50d0cf9dd818ca825080ef6",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.905517578125,
+        "GCF_019249805.2": 0.911376953125,
+        "GCF_051861805.1": 0.90234375,
+        "GCF_054890165.1": 0.901123046875
+      },
+      "observed_contigs": 103,
+      "observed_genome_bp": 3455642,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "29f987f4fe00e52a9dffa60815b2814f91299fd3b95dfb57fcc32e820906594d"
+    },
+    {
+      "accession": "GCF_009494485.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494485.1/GCF_009494485.1_genomic.fna.gz",
+      "fasta_sha256": "ab23a40f96ab64e23f6093fd181a08b63b35db93f1e6828f9e6cfdc16668a44d",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89208984375,
+        "GCF_019249805.2": 0.898681640625,
+        "GCF_051861805.1": 0.89892578125,
+        "GCF_054890165.1": 0.901611328125
+      },
+      "observed_contigs": 139,
+      "observed_genome_bp": 3700791,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "06709d6ecff3b84684fabc3a525226b674f0d4e183d53e598ccfae91f6c8103d"
+    },
+    {
+      "accession": "GCF_009494535.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494535.1/GCF_009494535.1_genomic.fna.gz",
+      "fasta_sha256": "e046cc438efaf24530f653f3089dd9266e6a68247708f97088a3789680fbf6c3",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.90380859375,
+        "GCF_019249805.2": 0.909912109375,
+        "GCF_051861805.1": 0.9033203125,
+        "GCF_054890165.1": 0.900634765625
+      },
+      "observed_contigs": 109,
+      "observed_genome_bp": 3469584,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "b692b46b02666635ec8ad62e5fe7f556ca26b9260230cd303b863183e7ca71ba"
+    },
+    {
+      "accession": "GCF_009494565.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494565.1/GCF_009494565.1_genomic.fna.gz",
+      "fasta_sha256": "4d422699d49c5a84520dd3b53d8128c08828f30e62ef0edd86ff8c582365d42b",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.899658203125,
+        "GCF_019249805.2": 0.908935546875,
+        "GCF_051861805.1": 0.90234375,
+        "GCF_054890165.1": 0.90625
+      },
+      "observed_contigs": 107,
+      "observed_genome_bp": 3686258,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "9d0c02d753f6c7dfe30e2e3a63f995edf2ee61fc3c268a3f8dc78133bd343fb6"
+    },
+    {
+      "accession": "GCF_009494595.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494595.1/GCF_009494595.1_genomic.fna.gz",
+      "fasta_sha256": "452b1e428037fbd17bb898dcce95df2b8f1f168c71b919aa7ecd3712c0f30bac",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.882080078125,
+        "GCF_019249805.2": 0.89208984375,
+        "GCF_051861805.1": 0.911376953125,
+        "GCF_054890165.1": 0.90625
+      },
+      "observed_contigs": 166,
+      "observed_genome_bp": 4070409,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "e91937d8b3fdd37fd15ba11db681917ee5194b5bd1087dcbf66290759f8cffbd"
+    },
+    {
+      "accession": "GCF_009494635.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494635.1/GCF_009494635.1_genomic.fna.gz",
+      "fasta_sha256": "78cc85794212572304be0841d5a2d0ee2c0580cd6076613d0d6bd22eac7c42b8",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.90576171875,
+        "GCF_019249805.2": 0.912109375,
+        "GCF_051861805.1": 0.902587890625,
+        "GCF_054890165.1": 0.9013671875
+      },
+      "observed_contigs": 101,
+      "observed_genome_bp": 3456768,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "6a6361ffa74a66e2b06e276a5f07b5b072449225f5cccb31a7c1747b4c3ae2d0"
+    },
+    {
+      "accession": "GCF_009494655.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494655.1/GCF_009494655.1_genomic.fna.gz",
+      "fasta_sha256": "1b3662cee6e4d40f39db119048c5eb24fc1f4ecd038b3f5af9049c5bd0d5d0f2",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.84033203125,
+        "GCF_019249805.2": 0.54931640625,
+        "GCF_051861805.1": 0.869140625,
+        "GCF_054890165.1": 0.551025390625
+      },
+      "observed_contigs": 214,
+      "observed_genome_bp": 3983032,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "fca333bda45637c529cc31d01a83ed8d81dfccf2b602cfaf481a8edd40696e4f"
+    },
+    {
+      "accession": "GCF_009494675.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494675.1/GCF_009494675.1_genomic.fna.gz",
+      "fasta_sha256": "972e644417b31dee34b1dde8e2c4e8e5cb82f88d84552e66566185bf7123c5a4",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.899169921875,
+        "GCF_019249805.2": 0.908447265625,
+        "GCF_051861805.1": 0.902099609375,
+        "GCF_054890165.1": 0.9052734375
+      },
+      "observed_contigs": 110,
+      "observed_genome_bp": 3687970,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "5baed14d892e2bda7e82442c8bcc8b0228cff77ed601ea6bb2fb37124b101002"
+    },
+    {
+      "accession": "GCF_009494715.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494715.1/GCF_009494715.1_genomic.fna.gz",
+      "fasta_sha256": "7a4d56691e2d5674fa071472e3840a4c2c7f9f46e9e33846b67b2c822d43bd08",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.899658203125,
+        "GCF_019249805.2": 0.908935546875,
+        "GCF_051861805.1": 0.902587890625,
+        "GCF_054890165.1": 0.90576171875
+      },
+      "observed_contigs": 108,
+      "observed_genome_bp": 3694876,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "de7c9ea2b64f38ea1456d5dd810dd7cfba1c78498d6469d9800b1e5e15ab72f1"
+    },
+    {
+      "accession": "GCF_009494735.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494735.1/GCF_009494735.1_genomic.fna.gz",
+      "fasta_sha256": "d8badd3d3e2f7b9c8a34cfb21d2da6502899355fbe131e92d29b3807d470970c",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.899169921875,
+        "GCF_019249805.2": 0.902587890625,
+        "GCF_051861805.1": 0.90234375,
+        "GCF_054890165.1": 0.90185546875
+      },
+      "observed_contigs": 103,
+      "observed_genome_bp": 3819758,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "35c041ce05daa9abd91d48e2cfae5bb55cf40803e13ca7c6cf496d5516652bae"
+    },
+    {
+      "accession": "GCF_009494745.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494745.1/GCF_009494745.1_genomic.fna.gz",
+      "fasta_sha256": "20ee988550426d59bb99a37d5b15ceb171c039882f042736fa83319e436046f0",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.90576171875,
+        "GCF_019249805.2": 0.911376953125,
+        "GCF_051861805.1": 0.901611328125,
+        "GCF_054890165.1": 0.90087890625
+      },
+      "observed_contigs": 118,
+      "observed_genome_bp": 3494064,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "471607fc1b85f626b30f8917a32e6c5a151597b6150d04d6534c203c11cb72d7"
+    },
+    {
+      "accession": "GCF_009494765.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494765.1/GCF_009494765.1_genomic.fna.gz",
+      "fasta_sha256": "ba9d324c9ddda0704ef67d757b0b306525b546ef56b94bd403fde1b98dc6df64",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.894287109375,
+        "GCF_019249805.2": 0.903564453125,
+        "GCF_051861805.1": 0.89990234375,
+        "GCF_054890165.1": 0.902587890625
+      },
+      "observed_contigs": 123,
+      "observed_genome_bp": 3802998,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "0c37211e6c0c01b97b2a5b7773fc1c59946783891572ebf496f8c4a812f0e0e9"
+    },
+    {
+      "accession": "GCF_009494795.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494795.1/GCF_009494795.1_genomic.fna.gz",
+      "fasta_sha256": "56f4be601281d40f11d0aa3332d36c1600b8f16bbde9b5ae8ca69d631fa89700",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89990234375,
+        "GCF_019249805.2": 0.908203125,
+        "GCF_051861805.1": 0.90234375,
+        "GCF_054890165.1": 0.905517578125
+      },
+      "observed_contigs": 123,
+      "observed_genome_bp": 3689500,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "f878d11b063b2d818f24cf08a76b29b3900e725e8788790f5dee873c71fa8305"
+    },
+    {
+      "accession": "GCF_009494805.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494805.1/GCF_009494805.1_genomic.fna.gz",
+      "fasta_sha256": "273d015a195f06333324a658617f132ef821fb4d1d85e4ae5b75a0e8dcb1d9ea",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.900146484375,
+        "GCF_019249805.2": 0.90771484375,
+        "GCF_051861805.1": 0.9013671875,
+        "GCF_054890165.1": 0.90283203125
+      },
+      "observed_contigs": 121,
+      "observed_genome_bp": 3700955,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "7f633b9b12be7b7108d2ed5ee6e3ebd11076b33bdbaf4250a6eded673a072a5d"
+    },
+    {
+      "accession": "GCF_009494885.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494885.1/GCF_009494885.1_genomic.fna.gz",
+      "fasta_sha256": "ad0e0192ed9b71a204074eafc3e4479c2efae51c0ef2ebeef1160790b238f8fb",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.9072265625,
+        "GCF_019249805.2": 0.9130859375,
+        "GCF_051861805.1": 0.90185546875,
+        "GCF_054890165.1": 0.902587890625
+      },
+      "observed_contigs": 120,
+      "observed_genome_bp": 3468850,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "fe17a391efaf91fc93c499d577de809e8467eb990f59bcf063b41a410cf8661b"
+    },
+    {
+      "accession": "GCF_009494935.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494935.1/GCF_009494935.1_genomic.fna.gz",
+      "fasta_sha256": "76040a1630c75b97c7fa63459344fcedafb6fda127461560cf839f1dd5b23acd",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.905029296875,
+        "GCF_019249805.2": 0.9111328125,
+        "GCF_051861805.1": 0.901611328125,
+        "GCF_054890165.1": 0.90087890625
+      },
+      "observed_contigs": 115,
+      "observed_genome_bp": 3492430,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "1e32f28d172c89c99e89fe4c65c225e189819632a2cba97de7aa2d1f582326cb"
+    },
+    {
+      "accession": "GCF_009494985.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009494985.1/GCF_009494985.1_genomic.fna.gz",
+      "fasta_sha256": "e0735206266908f048b5ec46480c4e9edfba344e52e8f51249115669ef50490a",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.900146484375,
+        "GCF_019249805.2": 0.909423828125,
+        "GCF_051861805.1": 0.900146484375,
+        "GCF_054890165.1": 0.90380859375
+      },
+      "observed_contigs": 102,
+      "observed_genome_bp": 3388030,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "af161d2b856bc18a8349526ff2b4b9088205c18f5df5e5619fa0d08aaf360693"
+    },
+    {
+      "accession": "GCF_009495035.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009495035.1/GCF_009495035.1_genomic.fna.gz",
+      "fasta_sha256": "1dd4fdc08f8971df6806a40ac3ff69bf4d83fcb69665f67cb8b55ce1ed982171",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.90380859375,
+        "GCF_019249805.2": 0.912353515625,
+        "GCF_051861805.1": 0.909912109375,
+        "GCF_054890165.1": 0.905029296875
+      },
+      "observed_contigs": 118,
+      "observed_genome_bp": 3533049,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "22c7a75b586df0c7e5fca4980e62f3e649deb822c65c8ee9429c1c46a331b9e7"
+    },
+    {
+      "accession": "GCF_009495055.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009495055.1/GCF_009495055.1_genomic.fna.gz",
+      "fasta_sha256": "6c6491a168e385e918c83cf96d3a3dd993b02963424992b011d463c1b2cb429f",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.903076171875,
+        "GCF_019249805.2": 0.912353515625,
+        "GCF_051861805.1": 0.909912109375,
+        "GCF_054890165.1": 0.905029296875
+      },
+      "observed_contigs": 129,
+      "observed_genome_bp": 3583197,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "690d0f62651fee945c0dc67b3b95722b756c59662e29a6d345b06a054a49e249"
+    },
+    {
+      "accession": "GCF_009495075.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009495075.1/GCF_009495075.1_genomic.fna.gz",
+      "fasta_sha256": "fbd790a3012dcbd5d689aa3e0a5360c0d2404abe2718e83ebcabefb5ebdac207",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.880859375,
+        "GCF_019249805.2": 0.892333984375,
+        "GCF_051861805.1": 0.915771484375,
+        "GCF_054890165.1": 0.908935546875
+      },
+      "observed_contigs": 209,
+      "observed_genome_bp": 4256317,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "9686f0b18a4984fb5e274ada0febd95189e0b6d25a364cd84e6888b84ae79302"
+    },
+    {
+      "accession": "GCF_009495085.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009495085.1/GCF_009495085.1_genomic.fna.gz",
+      "fasta_sha256": "25e75f51a4a97441ae6fd98d03690e9c67ef1904c90dd9d43fb002f02dea5751",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89990234375,
+        "GCF_019249805.2": 0.908935546875,
+        "GCF_051861805.1": 0.90234375,
+        "GCF_054890165.1": 0.906005859375
+      },
+      "observed_contigs": 119,
+      "observed_genome_bp": 3685130,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "877549048ec123552907e6bfd3a024d17449f72d017e92fcff42228596e080c8"
+    },
+    {
+      "accession": "GCF_009495095.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009495095.1/GCF_009495095.1_genomic.fna.gz",
+      "fasta_sha256": "fc74f59d3bb2cfa53409a383f7f6b693207e4ecd1f67dddaca9a6f62429bdd73",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.900146484375,
+        "GCF_019249805.2": 0.90869140625,
+        "GCF_051861805.1": 0.900146484375,
+        "GCF_054890165.1": 0.904052734375
+      },
+      "observed_contigs": 107,
+      "observed_genome_bp": 3391949,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "b79d280199c328273332b6c8d3c1834013359b739b025c1356c084cd9e546685"
+    },
+    {
+      "accession": "GCF_009495135.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009495135.1/GCF_009495135.1_genomic.fna.gz",
+      "fasta_sha256": "e04e539681a041b080106661c694498e4aa4a28d8371e875761297bd16eea10c",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.90576171875,
+        "GCF_019249805.2": 0.911865234375,
+        "GCF_051861805.1": 0.90234375,
+        "GCF_054890165.1": 0.901123046875
+      },
+      "observed_contigs": 113,
+      "observed_genome_bp": 3470587,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "cc5987ade5b18dd330798bb341d70f9dc26c03786bc90f33c47fd31ee42e0a73"
+    },
+    {
+      "accession": "GCF_009495155.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009495155.1/GCF_009495155.1_genomic.fna.gz",
+      "fasta_sha256": "60fff1ef6c8e73a2ab30b9f969bdf296f36f93cfc9cbfa11abb83799bf8b5d54",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.895263671875,
+        "GCF_019249805.2": 0.8955078125,
+        "GCF_051861805.1": 0.89990234375,
+        "GCF_054890165.1": 0.889404296875
+      },
+      "observed_contigs": 199,
+      "observed_genome_bp": 3759906,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "44a61153cf404a04c4a841a3c9c48d445a71397f69401d82b38faff241ed03fa"
+    },
+    {
+      "accession": "GCF_009495205.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009495205.1/GCF_009495205.1_genomic.fna.gz",
+      "fasta_sha256": "9a5944ca745c4300b3fc0eccc5a6df95e1b3e1843990ca36e9c54dfeab171edf",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.899169921875,
+        "GCF_019249805.2": 0.908935546875,
+        "GCF_051861805.1": 0.90283203125,
+        "GCF_054890165.1": 0.905517578125
+      },
+      "observed_contigs": 236,
+      "observed_genome_bp": 3670249,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "960ade9f51633be26a210ffe5f3c88f6ded32c5e3b382d97e4b148ae360656fe"
+    },
+    {
+      "accession": "GCF_009495235.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009495235.1/GCF_009495235.1_genomic.fna.gz",
+      "fasta_sha256": "79359c787454c21de5662c6614862e8d04f31a43ad4babe03d774a26889c1ebf",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.900634765625,
+        "GCF_019249805.2": 0.909423828125,
+        "GCF_051861805.1": 0.900146484375,
+        "GCF_054890165.1": 0.904296875
+      },
+      "observed_contigs": 126,
+      "observed_genome_bp": 3386754,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "864f52e274d73ddead3c3e8117a8c7fb17ba2a1d1fcd97be17fd5b6a5c8dca6b"
+    },
+    {
+      "accession": "GCF_009495265.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009495265.1/GCF_009495265.1_genomic.fna.gz",
+      "fasta_sha256": "2b5bc2b070ac68330990f7049efee1cf18c749373dea1f53850dfe75148caa58",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.9052734375,
+        "GCF_019249805.2": 0.911865234375,
+        "GCF_051861805.1": 0.903076171875,
+        "GCF_054890165.1": 0.90087890625
+      },
+      "observed_contigs": 121,
+      "observed_genome_bp": 3475907,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "7ba34e4bab7ab34b14d109ff46b905f95e3be63f7381d57e6473a0f69aa6e8aa"
+    },
+    {
+      "accession": "GCF_009495335.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009495335.1/GCF_009495335.1_genomic.fna.gz",
+      "fasta_sha256": "697155c7d2420931e2b7b3fdce71bf98e2eaba0070bfe0a29efe2a6a8f90abe4",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.851318359375,
+        "GCF_019249805.2": 0.5625,
+        "GCF_051861805.1": 0.870849609375,
+        "GCF_054890165.1": 0.552490234375
+      },
+      "observed_contigs": 167,
+      "observed_genome_bp": 3905699,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "24fea09fa871abafe4590400700a81ca4901a7202537e02a5c43686720c51ab3"
+    },
+    {
+      "accession": "GCF_009495405.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_009495405.1/GCF_009495405.1_genomic.fna.gz",
+      "fasta_sha256": "d455850de36be8477cac2dd871791a4f52e94992135f7976a1aba1aa3b903a8d",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.9140625,
+        "GCF_019249805.2": 0.916748046875,
+        "GCF_051861805.1": 0.91064453125,
+        "GCF_054890165.1": 0.90869140625
+      },
+      "observed_contigs": 129,
+      "observed_genome_bp": 3383878,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "8073b88ece332ac6c945cf7ca39dc0c4cbaedac003808d1dcb65bc684a7b5d32"
+    },
+    {
+      "accession": "GCF_016803185.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_016803185.1/GCF_016803185.1_genomic.fna.gz",
+      "fasta_sha256": "03edb3d0bde3cc63f72339107e04906a4da6b980e004a33729271f1cce69cdbf",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.559814453125,
+        "GCF_019249805.2": 0.86865234375,
+        "GCF_051861805.1": 0.51025390625,
+        "GCF_054890165.1": 0.86865234375
+      },
+      "observed_contigs": 155,
+      "observed_genome_bp": 4127533,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "e9caf37d82d4ee127cf7b82dd0c67c82106ce5b9b6b4b53c7f68e1b7307fe703"
+    },
+    {
+      "accession": "GCF_016803255.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_016803255.1/GCF_016803255.1_genomic.fna.gz",
+      "fasta_sha256": "c5180ce578743fc696a4d0fe1c09fbafadbdf80fe9b53a59eaa9772457404751",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.51171875,
+        "GCF_019249805.2": 0.857177734375,
+        "GCF_051861805.1": 0.483154296875,
+        "GCF_054890165.1": 0.862548828125
+      },
+      "observed_contigs": 181,
+      "observed_genome_bp": 4122125,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "6f912db0e903a1971e0c98498d73abec8040897f875200691f1c9faeb7ef8816"
+    },
+    {
+      "accession": "GCF_016803265.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_016803265.1/GCF_016803265.1_genomic.fna.gz",
+      "fasta_sha256": "52684af4e7dcc577dc858567584de1065f185fc6fc046e985c10ffa4ea14ef35",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.895263671875,
+        "GCF_019249805.2": 0.8935546875,
+        "GCF_051861805.1": 0.903076171875,
+        "GCF_054890165.1": 0.89501953125
+      },
+      "observed_contigs": 113,
+      "observed_genome_bp": 3786780,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "26e4afc27a7da33167143bdc89ae517ebd59ab3b39f1916cb5ea63dc0076315f"
+    },
+    {
+      "accession": "GCF_016803295.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_016803295.1/GCF_016803295.1_genomic.fna.gz",
+      "fasta_sha256": "5cfe4160ff6b68fb7f6af912c0ae3bdea245f9d1c799e6c3006bdb0a51367965",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.90234375,
+        "GCF_019249805.2": 0.900390625,
+        "GCF_051861805.1": 0.902587890625,
+        "GCF_054890165.1": 0.902587890625
+      },
+      "observed_contigs": 115,
+      "observed_genome_bp": 3736055,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "ddde29e0a8590c3d89f094929fd767882279c561437c9cdc429978f204ed6e83"
+    },
+    {
+      "accession": "GCF_018784085.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_018784085.1/GCF_018784085.1_genomic.fna.gz",
+      "fasta_sha256": "4ca08ac6efadb33b1af66db110f572cb2ce0687163da133bd5442ca14bd3c658",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.90234375,
+        "GCF_019249805.2": 0.915771484375,
+        "GCF_051861805.1": 0.902587890625,
+        "GCF_054890165.1": 0.901611328125
+      },
+      "observed_contigs": 162,
+      "observed_genome_bp": 3488528,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "e87e4fc1c2634a03665fa9d766bac598a5a2853d3f11acf3c41feca5668328ae"
+    },
+    {
+      "accession": "GCF_019052335.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019052335.1/GCF_019052335.1_genomic.fna.gz",
+      "fasta_sha256": "f419f6557b7e5f7e5e569c052d50ed512ab97d4c91d2aac7d11453651ecc0f73",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.892578125,
+        "GCF_019249805.2": 0.89404296875,
+        "GCF_051861805.1": 0.89697265625,
+        "GCF_054890165.1": 0.891357421875
+      },
+      "observed_contigs": 227,
+      "observed_genome_bp": 3880120,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "8faa1dbb03860c69440e292cd93176ac65cfa0f780505b3a60fafa3a264b075d"
+    },
+    {
+      "accession": "GCF_019052415.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019052415.1/GCF_019052415.1_genomic.fna.gz",
+      "fasta_sha256": "4de2787d6164131cd4fd01819bfd3678e24f6ad41633b73fc5d22bacddc23134",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.9013671875,
+        "GCF_019249805.2": 0.908935546875,
+        "GCF_051861805.1": 0.903076171875,
+        "GCF_054890165.1": 0.893310546875
+      },
+      "observed_contigs": 178,
+      "observed_genome_bp": 3762693,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "a2a487841ea3532a92cde5843321624ceae955e51670fcef308551ab23767ddd"
+    },
+    {
+      "accession": "GCF_019127135.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019127135.1/GCF_019127135.1_genomic.fna.gz",
+      "fasta_sha256": "5c18faca4a571e523f8f246962b83bda69a4c0ad33d318cfe69fe9b9f80e9f5b",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.892578125,
+        "GCF_019249805.2": 0.892333984375,
+        "GCF_051861805.1": 0.8974609375,
+        "GCF_054890165.1": 0.890625
+      },
+      "observed_contigs": 221,
+      "observed_genome_bp": 3884802,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "165f0d363effb19e867fcad57960553cdfc1f8335472940ab521a28e97d99978"
+    },
+    {
+      "accession": "GCF_019127275.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019127275.1/GCF_019127275.1_genomic.fna.gz",
+      "fasta_sha256": "2d9d0fa9b054432cb5aece2d87dfe4bf481cde759621dd9a74fb646ab70feea2",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.8974609375,
+        "GCF_019249805.2": 0.902099609375,
+        "GCF_051861805.1": 0.905517578125,
+        "GCF_054890165.1": 0.8984375
+      },
+      "observed_contigs": 251,
+      "observed_genome_bp": 4096475,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "ad8bdd76b77fda3737e512067c9af25a67a0863b1dd18b4da81c5830d582096a"
+    },
+    {
+      "accession": "GCF_019127285.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019127285.1/GCF_019127285.1_genomic.fna.gz",
+      "fasta_sha256": "a7c8f1bdf53224eba359e14d1449bbbda2606d7f5421ae12b58bcc72fd3be43a",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.901611328125,
+        "GCF_019249805.2": 0.9091796875,
+        "GCF_051861805.1": 0.903076171875,
+        "GCF_054890165.1": 0.8935546875
+      },
+      "observed_contigs": 193,
+      "observed_genome_bp": 3757268,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "2306567a40ceff4710c5bbef00986063850a8b4f3a36baebfdced9da98c7004b"
+    },
+    {
+      "accession": "GCF_019127335.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019127335.1/GCF_019127335.1_genomic.fna.gz",
+      "fasta_sha256": "2bad3ec03b94e1ee4c6b1e842fe5ce608504f3196ca01e6f871655753ea0b10a",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.896240234375,
+        "GCF_019249805.2": 0.90087890625,
+        "GCF_051861805.1": 0.906005859375,
+        "GCF_054890165.1": 0.899169921875
+      },
+      "observed_contigs": 242,
+      "observed_genome_bp": 4115854,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "cda37f59e239f7337a01f818f836731b9c13abd4be8d4c17790a8a25045a6650"
+    },
+    {
+      "accession": "GCF_019127365.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019127365.1/GCF_019127365.1_genomic.fna.gz",
+      "fasta_sha256": "8c02bbdac3467ef91aaaa4bad9fea5bdb2f84f4f7256d57b7ef0a99879a033de",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.86767578125,
+        "GCF_019249805.2": 0.8583984375,
+        "GCF_051861805.1": 0.89697265625,
+        "GCF_054890165.1": 0.860595703125
+      },
+      "observed_contigs": 260,
+      "observed_genome_bp": 4058048,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "fe06eacdc5ac2329f7e52f70ebbcabd8736b2e1b37adbb7bdcec5d19c4bc237b"
+    },
+    {
+      "accession": "GCF_019127395.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019127395.1/GCF_019127395.1_genomic.fna.gz",
+      "fasta_sha256": "b5dfac646ee03dca96b63e7b6b2b13aa0f9363dd783936eea19285d865546e5e",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.896240234375,
+        "GCF_019249805.2": 0.90087890625,
+        "GCF_051861805.1": 0.906005859375,
+        "GCF_054890165.1": 0.899169921875
+      },
+      "observed_contigs": 238,
+      "observed_genome_bp": 4115179,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "d03e603503da0506c0578079c7990d7f38512e101131311c43fb60148450b729"
+    },
+    {
+      "accession": "GCF_019127415.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019127415.1/GCF_019127415.1_genomic.fna.gz",
+      "fasta_sha256": "a005a14448573d6a73bcbc01f4c8d6b09b1ff246c961547f76cb5f912277031b",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.90185546875,
+        "GCF_019249805.2": 0.908935546875,
+        "GCF_051861805.1": 0.90283203125,
+        "GCF_054890165.1": 0.89306640625
+      },
+      "observed_contigs": 188,
+      "observed_genome_bp": 3772541,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "dc60d71e34ae41af7935577cc38f53ccdfe2f115625a31f6f415b19e96efa37a"
+    },
+    {
+      "accession": "GCF_019127435.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019127435.1/GCF_019127435.1_genomic.fna.gz",
+      "fasta_sha256": "8ad6c91d55d3c8d270b08076e88a7af2543c85d4f8600a2cc823688018b054dc",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.90185546875,
+        "GCF_019249805.2": 0.908935546875,
+        "GCF_051861805.1": 0.9033203125,
+        "GCF_054890165.1": 0.8935546875
+      },
+      "observed_contigs": 200,
+      "observed_genome_bp": 3756948,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "1ba1a11a07fc6d1cb72719a094ed63a31aeaf3d376eeb8b981f35125dab08ac6"
+    },
+    {
+      "accession": "GCF_019127455.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019127455.1/GCF_019127455.1_genomic.fna.gz",
+      "fasta_sha256": "70dae22a9db769ca104caf7799d37788e7a9466f4173ff6448f1d3d4649fd18b",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.88037109375,
+        "GCF_019249805.2": 0.893798828125,
+        "GCF_051861805.1": 0.8955078125,
+        "GCF_054890165.1": 0.89111328125
+      },
+      "observed_contigs": 174,
+      "observed_genome_bp": 3806865,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "af212f7f40ee510f5dd029d1cc306a75a86c9991978b089248a694459a343b10"
+    },
+    {
+      "accession": "GCF_019127475.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019127475.1/GCF_019127475.1_genomic.fna.gz",
+      "fasta_sha256": "9e6b8fbfb4a6fd794147386f06a0ef6368bfc83dccb07adb51e7a352bd9b6a5d",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.9013671875,
+        "GCF_019249805.2": 0.908935546875,
+        "GCF_051861805.1": 0.9033203125,
+        "GCF_054890165.1": 0.893310546875
+      },
+      "observed_contigs": 190,
+      "observed_genome_bp": 3759077,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "966fc2ad537d43a15b5cfd6db234e2a21e6b1c3cbe988e31e2200b9d2a63514a"
+    },
+    {
+      "accession": "GCF_019127485.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019127485.1/GCF_019127485.1_genomic.fna.gz",
+      "fasta_sha256": "57c6edc3aeb4d5e5f9f33f302535e84955695950df88bb8ce1a2cc374681ddc6",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.964599609375,
+        "GCF_019249805.2": 0.959228515625,
+        "GCF_051861805.1": 0.966796875,
+        "GCF_054890165.1": 0.960205078125
+      },
+      "observed_contigs": 265,
+      "observed_genome_bp": 3501268,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "3a8a762464a5dee102e5cbfbc5a2b881f8aba813128a7746d25f64cd262cc735"
+    },
+    {
+      "accession": "GCF_019127545.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019127545.1/GCF_019127545.1_genomic.fna.gz",
+      "fasta_sha256": "e2017ab3e7d2a6a9b07895097ed7389af28cade54fbac22390607fe92da9f1d7",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.901611328125,
+        "GCF_019249805.2": 0.908935546875,
+        "GCF_051861805.1": 0.903076171875,
+        "GCF_054890165.1": 0.8935546875
+      },
+      "observed_contigs": 199,
+      "observed_genome_bp": 3753472,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "db73b9aa9207bd1401dbff3db351e749289547032260e681f58d2a87b2f7bb8a"
+    },
+    {
+      "accession": "GCF_019127575.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019127575.1/GCF_019127575.1_genomic.fna.gz",
+      "fasta_sha256": "aa626d097fcf639977af246d81ccd74f1255c0004e3db9d1a8d86fe438d8e365",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.57763671875,
+        "GCF_019249805.2": 0.87255859375,
+        "GCF_051861805.1": 0.543212890625,
+        "GCF_054890165.1": 0.870849609375
+      },
+      "observed_contigs": 389,
+      "observed_genome_bp": 4205061,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "0e1689c1554adf36546f4646f90846b4e4da9c64909fe0b112cfdf12d23028a0"
+    },
+    {
+      "accession": "GCF_019127615.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019127615.1/GCF_019127615.1_genomic.fna.gz",
+      "fasta_sha256": "233abe10b92f77f6fd733f4318b3aa7b382aef0ddcdb0422b7a26ca09e4e656d",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.900634765625,
+        "GCF_019249805.2": 0.909423828125,
+        "GCF_051861805.1": 0.9013671875,
+        "GCF_054890165.1": 0.892333984375
+      },
+      "observed_contigs": 188,
+      "observed_genome_bp": 3704198,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "3a8c192256261cf261ca8c92bd280ddd6b47fe15ae8f601ecd70d0fc7fe3ba19"
+    },
+    {
+      "accession": "GCF_019127725.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019127725.1/GCF_019127725.1_genomic.fna.gz",
+      "fasta_sha256": "c5918b5d1d0a733872653d60196e99babd3982b2aa55264b88cc4242c9fcd513",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.902099609375,
+        "GCF_019249805.2": 0.90966796875,
+        "GCF_051861805.1": 0.9033203125,
+        "GCF_054890165.1": 0.893798828125
+      },
+      "observed_contigs": 193,
+      "observed_genome_bp": 3756461,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "04a2687e33b1624efbdcde8bf2bf779d6da4e1b17a22bb61e5782d487a7d7f79"
+    },
+    {
+      "accession": "GCF_019131775.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019131775.1/GCF_019131775.1_genomic.fna.gz",
+      "fasta_sha256": "69ec7e9d5e6cfa766e04710d3aea8a181e93c112a0e6591377a3334259f5b1d9",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.899658203125,
+        "GCF_019249805.2": 0.91064453125,
+        "GCF_051861805.1": 0.904296875,
+        "GCF_054890165.1": 0.900634765625
+      },
+      "observed_contigs": 131,
+      "observed_genome_bp": 3581005,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "1c7614a30fbc4bb9ac18836a3c748512f836f9c96c8deff31fa58a02e7b60277"
+    },
+    {
+      "accession": "GCF_019249635.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019249635.1/GCF_019249635.1_genomic.fna.gz",
+      "fasta_sha256": "91a602dce71bcc8899f5f67853ea53ab3641f0d604c43790908d5ce0a9268473",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.912109375,
+        "GCF_019249805.2": 0.9091796875,
+        "GCF_051861805.1": 0.90966796875,
+        "GCF_054890165.1": 0.90576171875
+      },
+      "observed_contigs": 101,
+      "observed_genome_bp": 3548547,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "e8c9c9ea7adfa56c40b34cc345c7f500d7777fe03aacd8e91f8f8a9f148d2ecd"
+    },
+    {
+      "accession": "GCF_019249715.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019249715.1/GCF_019249715.1_genomic.fna.gz",
+      "fasta_sha256": "7e42d857f8118fd054e21c3f919b89812429f32714ca79962ddef043de9d4382",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.90625,
+        "GCF_019249805.2": 0.90771484375,
+        "GCF_051861805.1": 0.906005859375,
+        "GCF_054890165.1": 0.900146484375
+      },
+      "observed_contigs": 112,
+      "observed_genome_bp": 3479729,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "bb33c375099bc173dd76da63db764903497844c47074de11590d15d2a43c762d"
+    },
+    {
+      "accession": "GCF_019249865.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019249865.1/GCF_019249865.1_genomic.fna.gz",
+      "fasta_sha256": "edb72107c637e9ce33347addf18bb43e26e101b95b7e11a02e763ae13f509177",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.8994140625,
+        "GCF_019249805.2": 0.895751953125,
+        "GCF_051861805.1": 0.904052734375,
+        "GCF_054890165.1": 0.8984375
+      },
+      "observed_contigs": 109,
+      "observed_genome_bp": 3721555,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "17aa797b4a770661d4358ad730e1a2050e6573da8e65a6732e63d6a1663ee72a"
+    },
+    {
+      "accession": "GCF_021347525.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_021347525.1/GCF_021347525.1_genomic.fna.gz",
+      "fasta_sha256": "84f0b4d7463922f37f3e0047ca59117b61c003e7485b1c161669c4eb9c3127f9",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.8623046875,
+        "GCF_019249805.2": 0.573974609375,
+        "GCF_051861805.1": 0.870361328125,
+        "GCF_054890165.1": 0.52880859375
+      },
+      "observed_contigs": 286,
+      "observed_genome_bp": 3741922,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "90dceaa8bbeacce7954c65f0f78ad6ac66ad19738fc69c39efaf4d77ac1de8fc"
+    },
+    {
+      "accession": "GCF_021347545.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_021347545.1/GCF_021347545.1_genomic.fna.gz",
+      "fasta_sha256": "2d5224a6e33c95bcf399a548fe020c6ba034714019a8e0fdbac383b533df7689",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.887939453125,
+        "GCF_019249805.2": 0.8896484375,
+        "GCF_051861805.1": 0.89990234375,
+        "GCF_054890165.1": 0.90478515625
+      },
+      "observed_contigs": 288,
+      "observed_genome_bp": 4039596,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "246085ed2a19ef10fd104d56fdf3c8dac9568382fc59df70de9a5814a609f859"
+    },
+    {
+      "accession": "GCF_021531415.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_021531415.1/GCF_021531415.1_genomic.fna.gz",
+      "fasta_sha256": "bf60af63767bf31ce1372a89ebb762185d8613ed1fcc83fb531f44a417f122fd",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.912109375,
+        "GCF_019249805.2": 0.919677734375,
+        "GCF_051861805.1": 0.906982421875,
+        "GCF_054890165.1": 0.90576171875
+      },
+      "observed_contigs": 170,
+      "observed_genome_bp": 3367825,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "a990215cac6771ec3a36105a0cd4dd4cb63c2d0c84729a9b76c936daff3bf28d"
+    },
+    {
+      "accession": "GCF_024329915.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_024329915.1/GCF_024329915.1_genomic.fna.gz",
+      "fasta_sha256": "a03f8088290ce6949da6ffdbcae7d96fb2f4eb73ae4bc63864525c679accb001",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89306640625,
+        "GCF_019249805.2": 0.8974609375,
+        "GCF_051861805.1": 0.9052734375,
+        "GCF_054890165.1": 0.8984375
+      },
+      "observed_contigs": 109,
+      "observed_genome_bp": 3680704,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "e89ac1061a9da13bf3c34a02c30c127609b3a8a87458139d64b453116e0f1713"
+    },
+    {
+      "accession": "GCF_024330385.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_024330385.1/GCF_024330385.1_genomic.fna.gz",
+      "fasta_sha256": "9564e997439a79678a9bcebb91efa8cd8352830c79079c7b3db79dafeac3149a",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89111328125,
+        "GCF_019249805.2": 0.89697265625,
+        "GCF_051861805.1": 0.906494140625,
+        "GCF_054890165.1": 0.890869140625
+      },
+      "observed_contigs": 110,
+      "observed_genome_bp": 3752012,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "7666dd9cbe2f0f258a4b38abf2877836ae5d57a63d29a26042455ae975b1bfcd"
+    },
+    {
+      "accession": "GCF_024330405.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_024330405.1/GCF_024330405.1_genomic.fna.gz",
+      "fasta_sha256": "db4e9d5e9eb6b2d52d0b20fe24d38b09136e8277d3c5ee00bfd96669388bc095",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.890869140625,
+        "GCF_019249805.2": 0.900146484375,
+        "GCF_051861805.1": 0.90185546875,
+        "GCF_054890165.1": 0.896484375
+      },
+      "observed_contigs": 157,
+      "observed_genome_bp": 3854762,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "e76b7cc34414668bed73d2cb30cacd07f3aed06a2975f24a01329c1f70eccf40"
+    },
+    {
+      "accession": "GCF_024330415.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_024330415.1/GCF_024330415.1_genomic.fna.gz",
+      "fasta_sha256": "9fee12a8ead3ba327e137861914039f19f76eb8d8ba6acfb91e4b75df202c534",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.892822265625,
+        "GCF_019249805.2": 0.89794921875,
+        "GCF_051861805.1": 0.9052734375,
+        "GCF_054890165.1": 0.898681640625
+      },
+      "observed_contigs": 145,
+      "observed_genome_bp": 3658968,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "0c363f5d93d1258994829ff7bda3dfac97f256b175c85d71e97a381e81ff867c"
+    },
+    {
+      "accession": "GCF_024330465.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_024330465.1/GCF_024330465.1_genomic.fna.gz",
+      "fasta_sha256": "4ce4791aca2b83871c8191f5c76a3c2840400344417215f6e7c9386ed4a1432e",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89599609375,
+        "GCF_019249805.2": 0.900146484375,
+        "GCF_051861805.1": 0.90869140625,
+        "GCF_054890165.1": 0.9013671875
+      },
+      "observed_contigs": 103,
+      "observed_genome_bp": 3575457,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "54b2594b9545643cf7c936ad4c626ca056ffd81c026483ce92b26befd46fa9fd"
+    },
+    {
+      "accession": "GCF_024330485.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_024330485.1/GCF_024330485.1_genomic.fna.gz",
+      "fasta_sha256": "580c47f19444b3b8940802ab723cb96cf51b26c72d81c327b4ba130949546e80",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89013671875,
+        "GCF_019249805.2": 0.897216796875,
+        "GCF_051861805.1": 0.903076171875,
+        "GCF_054890165.1": 0.897705078125
+      },
+      "observed_contigs": 122,
+      "observed_genome_bp": 3911608,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "e077d80ccce5767dbaedbc0a247cb79c9e2e09e4b57660b39bb63a5d31af687b"
+    },
+    {
+      "accession": "GCF_024330505.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_024330505.1/GCF_024330505.1_genomic.fna.gz",
+      "fasta_sha256": "a34872b8c4c1ca2ea41a059e747a336342361d66762becc1ca3cf416f83f4741",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89013671875,
+        "GCF_019249805.2": 0.897216796875,
+        "GCF_051861805.1": 0.903076171875,
+        "GCF_054890165.1": 0.897705078125
+      },
+      "observed_contigs": 124,
+      "observed_genome_bp": 3910320,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "c60f2ddc1c6b5d4d5013b7a3a418b1512748d10908f3f4271ead870bb762c070"
+    },
+    {
+      "accession": "GCF_024330545.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_024330545.1/GCF_024330545.1_genomic.fna.gz",
+      "fasta_sha256": "3c81bcc4ef0138d9dc230ced47dffa81e831cf2e5807d56f869e05d9ae8efe55",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89013671875,
+        "GCF_019249805.2": 0.897216796875,
+        "GCF_051861805.1": 0.90283203125,
+        "GCF_054890165.1": 0.897705078125
+      },
+      "observed_contigs": 130,
+      "observed_genome_bp": 3910835,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "3e895c1c5d19836b3bf23fb15be4d85a00dc555aaab20e35fcbd640dc55187db"
+    },
+    {
+      "accession": "GCF_024330565.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_024330565.1/GCF_024330565.1_genomic.fna.gz",
+      "fasta_sha256": "acb72b99fd6842864c25e29dea4eade552fac999ee0b4dbaa3e5a0f8ac337cc6",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89306640625,
+        "GCF_019249805.2": 0.8974609375,
+        "GCF_051861805.1": 0.9052734375,
+        "GCF_054890165.1": 0.8984375
+      },
+      "observed_contigs": 106,
+      "observed_genome_bp": 3680993,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "c529b1fcbb27318f80a8e50db19dd084f5a6039967bfba4103b07c6b29fb47e1"
+    },
+    {
+      "accession": "GCF_024330575.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_024330575.1/GCF_024330575.1_genomic.fna.gz",
+      "fasta_sha256": "bfab719a5523f20d5e616090f5a2836d7fcdfd8b1105360460fe049b33fba194",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89306640625,
+        "GCF_019249805.2": 0.8974609375,
+        "GCF_051861805.1": 0.905517578125,
+        "GCF_054890165.1": 0.898681640625
+      },
+      "observed_contigs": 109,
+      "observed_genome_bp": 3679116,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "137481c0d104de82f4d065242eaa6529d7755e9de2a50a86285fcdb0cf14f7e2"
+    },
+    {
+      "accession": "GCF_024330605.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_024330605.1/GCF_024330605.1_genomic.fna.gz",
+      "fasta_sha256": "ed2cf9fbf50a559731e37a9223cd18901fc482407a4011b76ff1b966b9c8b816",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.892822265625,
+        "GCF_019249805.2": 0.8974609375,
+        "GCF_051861805.1": 0.905517578125,
+        "GCF_054890165.1": 0.8984375
+      },
+      "observed_contigs": 104,
+      "observed_genome_bp": 3680287,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "868ecac275b8a666476bac8c5a44624c1a73d54bb1bfaad57ff6f85deda8894c"
+    },
+    {
+      "accession": "GCF_024330625.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_024330625.1/GCF_024330625.1_genomic.fna.gz",
+      "fasta_sha256": "794105c4feb0751795333117e254e254231aea15f3d387f628bf59fad47bddb8",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89306640625,
+        "GCF_019249805.2": 0.8974609375,
+        "GCF_051861805.1": 0.9052734375,
+        "GCF_054890165.1": 0.8984375
+      },
+      "observed_contigs": 109,
+      "observed_genome_bp": 3678075,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "d9cb3dab439726ddcc273ff3c5929eb332515be72d03812d1a3a96cc979f6a44"
+    },
+    {
+      "accession": "GCF_024330785.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_024330785.1/GCF_024330785.1_genomic.fna.gz",
+      "fasta_sha256": "a5396e87d80bc1a444acb84b40e00895b374b660f0ef06b79edce6f0f41f5466",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.892822265625,
+        "GCF_019249805.2": 0.8974609375,
+        "GCF_051861805.1": 0.9052734375,
+        "GCF_054890165.1": 0.898193359375
+      },
+      "observed_contigs": 106,
+      "observed_genome_bp": 3680712,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "17803e120bcd4fcd2fbaab57b76023a3e9e7c07cee38d4ff6baeade0fa7c6cc6"
+    },
+    {
+      "accession": "GCF_024330865.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_024330865.1/GCF_024330865.1_genomic.fna.gz",
+      "fasta_sha256": "79ff4cfa329a73a1fc49f9b07df54dc18320ee581dbab74ae890d250b56e5ef0",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89306640625,
+        "GCF_019249805.2": 0.8974609375,
+        "GCF_051861805.1": 0.9052734375,
+        "GCF_054890165.1": 0.8984375
+      },
+      "observed_contigs": 104,
+      "observed_genome_bp": 3679328,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "eccd96c583f70c9f36c63367be6f29eeb65b3618f22a11e88c9407d51cec39df"
+    },
+    {
+      "accession": "GCF_027664145.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_027664145.1/GCF_027664145.1_genomic.fna.gz",
+      "fasta_sha256": "9482065e3bd5872d8f1605b6dcda491beb78dc7fef1c8288afbc0be060020dd8",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.849609375,
+        "GCF_019249805.2": 0.48779296875,
+        "GCF_051861805.1": 0.87353515625,
+        "GCF_054890165.1": 0.43798828125
+      },
+      "observed_contigs": 182,
+      "observed_genome_bp": 3880724,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "914c53a4d6451b7dbbc574e0f2064706bc97ba744b08648d2f1a0b7fc1f2ec5c"
+    },
+    {
+      "accession": "GCF_027671335.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_027671335.1/GCF_027671335.1_genomic.fna.gz",
+      "fasta_sha256": "a44ba43d69b4bf25cc692d63e705cbb5de21180cf27d441ec81c7eb4fe5d7e8e",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.8447265625,
+        "GCF_019249805.2": 0.55322265625,
+        "GCF_051861805.1": 0.872802734375,
+        "GCF_054890165.1": 0.54443359375
+      },
+      "observed_contigs": 198,
+      "observed_genome_bp": 4106291,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "76a074714007b8b349a7d00bc25e471fb82ca06cee80678cb2ac4986074ac663"
+    },
+    {
+      "accession": "GCF_036937995.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036937995.1/GCF_036937995.1_genomic.fna.gz",
+      "fasta_sha256": "8e4a5670c5b3b97f04e1a408b044a8f6b7430f100b7a3597baad47ef2aaf7325",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.884521484375,
+        "GCF_019249805.2": 0.889404296875,
+        "GCF_051861805.1": 0.898193359375,
+        "GCF_054890165.1": 0.897216796875
+      },
+      "observed_contigs": 115,
+      "observed_genome_bp": 4133055,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "f95ce989ffdd27143eacafb042e48e1748ea2bb0f32be791b862e8661d1c6c67"
+    },
+    {
+      "accession": "GCF_036938045.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036938045.1/GCF_036938045.1_genomic.fna.gz",
+      "fasta_sha256": "34c984d1e7129237383ba8219f10109fe4d30e5fe7220ee4e774f9f16be6fe61",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.904541015625,
+        "GCF_019249805.2": 0.908935546875,
+        "GCF_051861805.1": 0.91162109375,
+        "GCF_054890165.1": 0.912109375
+      },
+      "observed_contigs": 167,
+      "observed_genome_bp": 3723507,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "ad57c025079f1d439d70c2293559373139cf6cbae75d33fd044b30098bf39d7c"
+    },
+    {
+      "accession": "GCF_036938075.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036938075.1/GCF_036938075.1_genomic.fna.gz",
+      "fasta_sha256": "95b61e19d7fb075d0f0efeafda26199d8f7755aa3bd390e1cd5a3499507b1eab",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.899658203125,
+        "GCF_019249805.2": 0.91650390625,
+        "GCF_051861805.1": 0.90283203125,
+        "GCF_054890165.1": 0.902099609375
+      },
+      "observed_contigs": 147,
+      "observed_genome_bp": 3658545,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "d51082813fc7d170145a1810d361622041e9b131c53c2c8ca80b8e88cf8f9921"
+    },
+    {
+      "accession": "GCF_036938095.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036938095.1/GCF_036938095.1_genomic.fna.gz",
+      "fasta_sha256": "8b523f7cb108af2c5168736f4e58df790994e036510ae6c310200c1b09085fba",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89208984375,
+        "GCF_019249805.2": 0.90283203125,
+        "GCF_051861805.1": 0.90380859375,
+        "GCF_054890165.1": 0.902587890625
+      },
+      "observed_contigs": 278,
+      "observed_genome_bp": 3753984,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "a827492cba87962fcf6caa4580c8c9c0f6e6c93f93db81621a472b3147c41e36"
+    },
+    {
+      "accession": "GCF_036938175.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036938175.1/GCF_036938175.1_genomic.fna.gz",
+      "fasta_sha256": "72df8729115931fc3cb608926853776569d50cd3735148a430d2f5ce187f832a",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.912353515625,
+        "GCF_019249805.2": 0.909423828125,
+        "GCF_051861805.1": 0.90966796875,
+        "GCF_054890165.1": 0.906005859375
+      },
+      "observed_contigs": 104,
+      "observed_genome_bp": 3548441,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "bc441bfb8d29fe05c7231296938e734f8c958bfed09fdfd683e302c59e3e5765"
+    },
+    {
+      "accession": "GCF_036938195.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036938195.1/GCF_036938195.1_genomic.fna.gz",
+      "fasta_sha256": "5396484ba5f5b2559ee85574a3557fb45f4ffc74243e73fa88eff6fd21454f52",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89892578125,
+        "GCF_019249805.2": 0.90478515625,
+        "GCF_051861805.1": 0.90234375,
+        "GCF_054890165.1": 0.89208984375
+      },
+      "observed_contigs": 164,
+      "observed_genome_bp": 3635398,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "0fa96208a7c8cb39fb47c867326c64be951bdf9cbae79b371eafaff13131d853"
+    },
+    {
+      "accession": "GCF_036938215.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036938215.1/GCF_036938215.1_genomic.fna.gz",
+      "fasta_sha256": "dd79b69fd94f023482a6e22593670c512c1ad96719670eea0339d085ed141f03",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.897216796875,
+        "GCF_019249805.2": 0.8994140625,
+        "GCF_051861805.1": 0.901611328125,
+        "GCF_054890165.1": 0.900146484375
+      },
+      "observed_contigs": 115,
+      "observed_genome_bp": 3613654,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "788d3d50baa957ab7f05a55ac039096cf0168e24f52f996104635c584c6085f7"
+    },
+    {
+      "accession": "GCF_036938235.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036938235.1/GCF_036938235.1_genomic.fna.gz",
+      "fasta_sha256": "736da7ef28387af87ee5926c4702e2e8858fe8fa703c09e291b47e881aa4e72a",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.912109375,
+        "GCF_019249805.2": 0.909912109375,
+        "GCF_051861805.1": 0.90966796875,
+        "GCF_054890165.1": 0.90576171875
+      },
+      "observed_contigs": 107,
+      "observed_genome_bp": 3548900,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "4aafed22dc1cc3a3176a15497107b270a69d5c7bcd1432654789cd87878a0365"
+    },
+    {
+      "accession": "GCF_036938255.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036938255.1/GCF_036938255.1_genomic.fna.gz",
+      "fasta_sha256": "49b645a68a94fddca24f1bd1ea38d85264f09f130265378ff6f9e982f508941c",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.8974609375,
+        "GCF_019249805.2": 0.898681640625,
+        "GCF_051861805.1": 0.90234375,
+        "GCF_054890165.1": 0.89990234375
+      },
+      "observed_contigs": 134,
+      "observed_genome_bp": 3599591,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "81f269f86b76b26ad6c554dc0a7f5393524d78375ef054ce5719c27621f97df7"
+    },
+    {
+      "accession": "GCF_036938275.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036938275.1/GCF_036938275.1_genomic.fna.gz",
+      "fasta_sha256": "1e7c9b9d91485a33f5c0b643789b565be297d6c3a4674d00089eb1c6c3be5889",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.8974609375,
+        "GCF_019249805.2": 0.898681640625,
+        "GCF_051861805.1": 0.90234375,
+        "GCF_054890165.1": 0.89990234375
+      },
+      "observed_contigs": 134,
+      "observed_genome_bp": 3599530,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "04dfc4b69de36b9de118e4ca2b51df1162f518e6667380eb719a4cab2e89f216"
+    },
+    {
+      "accession": "GCF_036938295.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036938295.1/GCF_036938295.1_genomic.fna.gz",
+      "fasta_sha256": "f0b3076b3aee96edd18bfd1aa71d64f38b3cf5bc59645e1629b7a947e2440da6",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89794921875,
+        "GCF_019249805.2": 0.900634765625,
+        "GCF_051861805.1": 0.90185546875,
+        "GCF_054890165.1": 0.900146484375
+      },
+      "observed_contigs": 109,
+      "observed_genome_bp": 3479217,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "c19e974da30f303bb3e75aa21d5fe28bfe26fbc433510afd89f14f0819366397"
+    },
+    {
+      "accession": "GCF_036938315.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036938315.1/GCF_036938315.1_genomic.fna.gz",
+      "fasta_sha256": "33361b00e65c2ae630095bec77fb2ad262ae74b1d899cdba8694e8795aca0398",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.897216796875,
+        "GCF_019249805.2": 0.8994140625,
+        "GCF_051861805.1": 0.901611328125,
+        "GCF_054890165.1": 0.900146484375
+      },
+      "observed_contigs": 114,
+      "observed_genome_bp": 3614099,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "788d3d50baa957ab7f05a55ac039096cf0168e24f52f996104635c584c6085f7"
+    },
+    {
+      "accession": "GCF_036938325.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036938325.1/GCF_036938325.1_genomic.fna.gz",
+      "fasta_sha256": "0af728d5f3bcb9215efe467fb58fbcb2ef2d4ec27f0efcefcb97b65ec2e8de67",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89794921875,
+        "GCF_019249805.2": 0.900634765625,
+        "GCF_051861805.1": 0.90185546875,
+        "GCF_054890165.1": 0.900390625
+      },
+      "observed_contigs": 113,
+      "observed_genome_bp": 3480337,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "1847e4529f6170d44242000eba0085c64cf2b2dface2648bb4a54f937890ed5c"
+    },
+    {
+      "accession": "GCF_036938395.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036938395.1/GCF_036938395.1_genomic.fna.gz",
+      "fasta_sha256": "bb664d7d2f818144a003591a95dc3a5f34c71a94706aa61c225342ac4d9f48de",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.86669921875,
+        "GCF_019249805.2": 0.858154296875,
+        "GCF_051861805.1": 0.8896484375,
+        "GCF_054890165.1": 0.862060546875
+      },
+      "observed_contigs": 117,
+      "observed_genome_bp": 3967182,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "b169a1a1c3a1ca6f215ae07dd0d5eefe39254c076026a50b8e8813d043d642ed"
+    },
+    {
+      "accession": "GCF_036938415.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036938415.1/GCF_036938415.1_genomic.fna.gz",
+      "fasta_sha256": "b5c148fe6b587817284fd56dde91dcb8652d3f532a0fb7cefa8ed42420671793",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.88232421875,
+        "GCF_019249805.2": 0.89453125,
+        "GCF_051861805.1": 0.9052734375,
+        "GCF_054890165.1": 0.893798828125
+      },
+      "observed_contigs": 107,
+      "observed_genome_bp": 3865539,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "7b1f02c84d443a40d2524b7e3bb430e9d59ccdd4313d7348bdb5226f71b37b01"
+    },
+    {
+      "accession": "GCF_036938435.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036938435.1/GCF_036938435.1_genomic.fna.gz",
+      "fasta_sha256": "8237ada7effa017299e7c3c440fda2b5bbd3a84682cf4d4de9413c4ffcf6d310",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.8828125,
+        "GCF_019249805.2": 0.894775390625,
+        "GCF_051861805.1": 0.905517578125,
+        "GCF_054890165.1": 0.89404296875
+      },
+      "observed_contigs": 114,
+      "observed_genome_bp": 3865293,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "07bb137095b2450b951e4c184a0699a41634d3dc01bd38dea8a5d6332c15bee1"
+    },
+    {
+      "accession": "GCF_036938535.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036938535.1/GCF_036938535.1_genomic.fna.gz",
+      "fasta_sha256": "f83320339f3769f1a35ee2ec465bceb1d608958d29f8af8336b4d2fb6fe6d931",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.8994140625,
+        "GCF_019249805.2": 0.8955078125,
+        "GCF_051861805.1": 0.904052734375,
+        "GCF_054890165.1": 0.898681640625
+      },
+      "observed_contigs": 102,
+      "observed_genome_bp": 3725084,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "a25e07c65212c8f83b17a06b1ca954e94c7d09ebff185671893a2053ccc0ab7a"
+    },
+    {
+      "accession": "GCF_036938555.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036938555.1/GCF_036938555.1_genomic.fna.gz",
+      "fasta_sha256": "8be4012c828696d246c3866352dba309631e4724f7b65283f69a55338732e1dc",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.899658203125,
+        "GCF_019249805.2": 0.8955078125,
+        "GCF_051861805.1": 0.904296875,
+        "GCF_054890165.1": 0.898681640625
+      },
+      "observed_contigs": 112,
+      "observed_genome_bp": 3725661,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "a2c80a8de255d1f10b988d5484ad8ea1a167fcd01c2db6cf7bc29b982a8c0903"
+    },
+    {
+      "accession": "GCF_036938575.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036938575.1/GCF_036938575.1_genomic.fna.gz",
+      "fasta_sha256": "da5a30700ea4f5c3ea50ac23d9b72089cb7c4d509272d2bee9e92d156fc12aa8",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89990234375,
+        "GCF_019249805.2": 0.89501953125,
+        "GCF_051861805.1": 0.904541015625,
+        "GCF_054890165.1": 0.89990234375
+      },
+      "observed_contigs": 102,
+      "observed_genome_bp": 3748279,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "60361c793a3f56ef7de5eedd22d9d4524de9093c9ed00cb100376b1a182533fa"
+    },
+    {
+      "accession": "GCF_050313335.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_050313335.1/GCF_050313335.1_genomic.fna.gz",
+      "fasta_sha256": "bd7621c7f293cfac3e1e7ea4543c2d180b1d521b754093b87bae8ee6b69be7c9",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.86962890625,
+        "GCF_019249805.2": 0.634765625,
+        "GCF_051861805.1": 0.875732421875,
+        "GCF_054890165.1": 0.58984375
+      },
+      "observed_contigs": 148,
+      "observed_genome_bp": 3368666,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "46d1944aed693ba458f79fbe145921286f8338487158a695ca208e2b88f253f1"
+    },
+    {
+      "accession": "GCF_050313675.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_050313675.1/GCF_050313675.1_genomic.fna.gz",
+      "fasta_sha256": "9efaa7b2a95761f529d9b94ce1ad1f67ac69aab57510bc706529454905a41f67",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.89697265625,
+        "GCF_019249805.2": 0.904541015625,
+        "GCF_051861805.1": 0.916748046875,
+        "GCF_054890165.1": 0.91162109375
+      },
+      "observed_contigs": 262,
+      "observed_genome_bp": 3915493,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "1ada140ed3c4d8d96abe4aa9539ca3242389b9d541db0c9ee6f621b91026422d"
+    },
+    {
+      "accession": "GCF_052063515.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052063515.1/GCF_052063515.1_genomic.fna.gz",
+      "fasta_sha256": "ef79c4e816fdbe654b3397e602df1efb4551df531a540ffa912f1e9ce0163620",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.860107421875,
+        "GCF_019249805.2": 0.633056640625,
+        "GCF_051861805.1": 0.8701171875,
+        "GCF_054890165.1": 0.597412109375
+      },
+      "observed_contigs": 120,
+      "observed_genome_bp": 3608370,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "ff9c68272d2cb27c1da0bfc6239d8a3d35a01cd859811e0825f7ffb2087ad55e"
+    },
+    {
+      "accession": "GCF_052063775.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052063775.1/GCF_052063775.1_genomic.fna.gz",
+      "fasta_sha256": "e8056a5f9f8462adb55a76df43ff96b37d04cd8de44fe7615e875b326fa6f44d",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.860595703125,
+        "GCF_019249805.2": 0.622802734375,
+        "GCF_051861805.1": 0.873046875,
+        "GCF_054890165.1": 0.599365234375
+      },
+      "observed_contigs": 218,
+      "observed_genome_bp": 3763978,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "e4c00e18bbd3191f0e91b3a9d07fe46d527d24fef05e3e4317d399c278c07e74"
+    },
+    {
+      "accession": "GCF_052064315.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052064315.1/GCF_052064315.1_genomic.fna.gz",
+      "fasta_sha256": "89c4f75cea32a4b37af0167bee8723ddd4cb14038813f374085fba4ae72e59ae",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.8671875,
+        "GCF_019249805.2": 0.633056640625,
+        "GCF_051861805.1": 0.8701171875,
+        "GCF_054890165.1": 0.59228515625
+      },
+      "observed_contigs": 176,
+      "observed_genome_bp": 3585767,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "c76a1e3458bd846b6805121f56db05098a5e39cebd467b38b941d0483665559e"
+    },
+    {
+      "accession": "GCF_052064565.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052064565.1/GCF_052064565.1_genomic.fna.gz",
+      "fasta_sha256": "0f84be60aaf53b903a37a79d4905303569170d78aba28a0c98c58210154472d4",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.866455078125,
+        "GCF_019249805.2": 0.63232421875,
+        "GCF_051861805.1": 0.875244140625,
+        "GCF_054890165.1": 0.5927734375
+      },
+      "observed_contigs": 110,
+      "observed_genome_bp": 3418803,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "9351dbcac0e94589350523d1af797c504a8b4fcb7eaf4bf925dfc4d3fef0a938"
+    },
+    {
+      "accession": "GCF_052064675.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052064675.1/GCF_052064675.1_genomic.fna.gz",
+      "fasta_sha256": "b4c8536d478fe94d0dfc082fc5ea2c3dc9561321667efc4b03eee0f192e31807",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.85986328125,
+        "GCF_019249805.2": 0.6328125,
+        "GCF_051861805.1": 0.8701171875,
+        "GCF_054890165.1": 0.597412109375
+      },
+      "observed_contigs": 119,
+      "observed_genome_bp": 3598972,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "a1b14abb77ed0d3515027cb8ce8df05e51f5ef8289bd38662286a8da3cde6a0f"
+    },
+    {
+      "accession": "GCF_052066175.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052066175.1/GCF_052066175.1_genomic.fna.gz",
+      "fasta_sha256": "43e47b469de6ffab4b71a6b6c05204ae1a6830857b79f2099a1372663b64239e",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.869873046875,
+        "GCF_019249805.2": 0.638671875,
+        "GCF_051861805.1": 0.869873046875,
+        "GCF_054890165.1": 0.59619140625
+      },
+      "observed_contigs": 166,
+      "observed_genome_bp": 3512613,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "94c7a24196b0acc030af82cc87598c704ace647998bc98359864f543c6b02d5c"
+    },
+    {
+      "accession": "GCF_052067295.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052067295.1/GCF_052067295.1_genomic.fna.gz",
+      "fasta_sha256": "ca1810c90893651e23fa4490a1d922b0ad8a153fe16e62dc7d56e72cc3081327",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.908935546875,
+        "GCF_019249805.2": 0.90771484375,
+        "GCF_051861805.1": 0.91015625,
+        "GCF_054890165.1": 0.909912109375
+      },
+      "observed_contigs": 109,
+      "observed_genome_bp": 3698947,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "69381f418e9d935b16f4412d93a8d8f4c331581726c4f31a41fee5d9280a5aab"
+    },
+    {
+      "accession": "GCF_052116645.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052116645.1/GCF_052116645.1_genomic.fna.gz",
+      "fasta_sha256": "079eac6d21c5972ed49596e6f19b40bb843742cfc21aa12888f20d85d39ae0bf",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.86865234375,
+        "GCF_019249805.2": 0.619873046875,
+        "GCF_051861805.1": 0.870361328125,
+        "GCF_054890165.1": 0.580322265625
+      },
+      "observed_contigs": 184,
+      "observed_genome_bp": 3613474,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "6250b9b66f103f40ab4bd61d2253454ca1756f3f0d0772aeb7d32e36928b5533"
+    },
+    {
+      "accession": "GCF_052117425.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052117425.1/GCF_052117425.1_genomic.fna.gz",
+      "fasta_sha256": "8784de0c2cc98e1c15234d6f0d9b4415c55546905d41f0ca8bb45bf458785756",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.86669921875,
+        "GCF_019249805.2": 0.600830078125,
+        "GCF_051861805.1": 0.872802734375,
+        "GCF_054890165.1": 0.60302734375
+      },
+      "observed_contigs": 153,
+      "observed_genome_bp": 3838148,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "49998f8af464382b25b69de97e6e99862a6d7dd5fc8899e5e5d7ed939ea69abf"
+    },
+    {
+      "accession": "GCF_052117445.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052117445.1/GCF_052117445.1_genomic.fna.gz",
+      "fasta_sha256": "959eb309ca877f158f249aaf70cf57495c6571fa30b136ee620a872590af059b",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.86669921875,
+        "GCF_019249805.2": 0.600830078125,
+        "GCF_051861805.1": 0.872802734375,
+        "GCF_054890165.1": 0.602783203125
+      },
+      "observed_contigs": 156,
+      "observed_genome_bp": 3838086,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "f77c5060987aef74de86a80894454afceece16b25f68b136650c4c748c02c6f4"
+    },
+    {
+      "accession": "GCF_052117545.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052117545.1/GCF_052117545.1_genomic.fna.gz",
+      "fasta_sha256": "def1e550114813187caac92eed125f46d24886cc5e53452be06ca85167a292d4",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.866943359375,
+        "GCF_019249805.2": 0.60107421875,
+        "GCF_051861805.1": 0.873046875,
+        "GCF_054890165.1": 0.603271484375
+      },
+      "observed_contigs": 141,
+      "observed_genome_bp": 3838861,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "dfc1931ee1e9222816627b61fec78442b8d4574fb068bd08454759324745315c"
+    },
+    {
+      "accession": "GCF_052117765.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052117765.1/GCF_052117765.1_genomic.fna.gz",
+      "fasta_sha256": "643913a9a528eeaae32713c0281970e5157fe44c81e9f8846e4e8cfd5394c9fd",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.86669921875,
+        "GCF_019249805.2": 0.600830078125,
+        "GCF_051861805.1": 0.872802734375,
+        "GCF_054890165.1": 0.60302734375
+      },
+      "observed_contigs": 144,
+      "observed_genome_bp": 3837738,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "bddfd423286b4cc719576237be22ee8228f1dd3d2ea55f3bef5a0e31abb112a3"
+    },
+    {
+      "accession": "GCF_052118365.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052118365.1/GCF_052118365.1_genomic.fna.gz",
+      "fasta_sha256": "5392755f70f4200e9944dd8f56115c1e87e53bb04b6190ea9e3aaad33ab9d2f0",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.865478515625,
+        "GCF_019249805.2": 0.624755859375,
+        "GCF_051861805.1": 0.868896484375,
+        "GCF_054890165.1": 0.585205078125
+      },
+      "observed_contigs": 134,
+      "observed_genome_bp": 3509064,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "0a154bddc81fa438989f1681804af2a5d4a62b420e07f5cd824e297e472036af"
+    },
+    {
+      "accession": "GCF_052118385.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052118385.1/GCF_052118385.1_genomic.fna.gz",
+      "fasta_sha256": "55adfdea9fcbfc6820a71c9eb3f0d01a3e7d4214f06f0f1960bfa171b4ce9553",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.866943359375,
+        "GCF_019249805.2": 0.61669921875,
+        "GCF_051861805.1": 0.8701171875,
+        "GCF_054890165.1": 0.58544921875
+      },
+      "observed_contigs": 136,
+      "observed_genome_bp": 3570754,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "4e0758b6b6671d82d98b41c02bcc73aa511c712c33aefd28b9f7579cdb374623"
+    },
+    {
+      "accession": "GCF_052122175.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052122175.1/GCF_052122175.1_genomic.fna.gz",
+      "fasta_sha256": "c39a9ec2a3c0300b546044fc358ebba8ce2c2d82c2da2456264871755965d9a8",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.86083984375,
+        "GCF_019249805.2": 0.623046875,
+        "GCF_051861805.1": 0.871826171875,
+        "GCF_054890165.1": 0.594970703125
+      },
+      "observed_contigs": 230,
+      "observed_genome_bp": 3824215,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "4d9a1947f5c0c6094dd2a1041cd4a1b6d0ef0452206706bea615866f2d92ea6a"
+    },
+    {
+      "accession": "GCF_052122295.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052122295.1/GCF_052122295.1_genomic.fna.gz",
+      "fasta_sha256": "ba915747d615cae3d5d862cf4c61a69c45e15db2892b331462db244f03a65a36",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.86083984375,
+        "GCF_019249805.2": 0.62255859375,
+        "GCF_051861805.1": 0.8720703125,
+        "GCF_054890165.1": 0.595947265625
+      },
+      "observed_contigs": 214,
+      "observed_genome_bp": 3732599,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "08d450219f146fc6d56500f34b58fa7b579f525489d04ecf4044c582cdadd476"
+    },
+    {
+      "accession": "GCF_052122505.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052122505.1/GCF_052122505.1_genomic.fna.gz",
+      "fasta_sha256": "dba6a49f533a998ef48ce71a72d2ce13d57873ec72fe402e6ad05b306a97681e",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.861083984375,
+        "GCF_019249805.2": 0.623291015625,
+        "GCF_051861805.1": 0.87451171875,
+        "GCF_054890165.1": 0.6044921875
+      },
+      "observed_contigs": 220,
+      "observed_genome_bp": 3817077,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "6db39eeed9fdf7a3e3f665b6665a086cfd873e4540e93d5d811bd7a289053916"
+    },
+    {
+      "accession": "GCF_052338525.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052338525.1/GCF_052338525.1_genomic.fna.gz",
+      "fasta_sha256": "9b2766c93340552ff90826c9fe516ee53292b9be964b45b280719216d3c033be",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.87109375,
+        "GCF_019249805.2": 0.64013671875,
+        "GCF_051861805.1": 0.876708984375,
+        "GCF_054890165.1": 0.6044921875
+      },
+      "observed_contigs": 214,
+      "observed_genome_bp": 3242989,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "8b7f413280a5c234ab4b54e83c2fa7ea1e9544b30450beead0ac8d4482b4a5c6"
+    },
+    {
+      "accession": "GCF_052349145.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052349145.1/GCF_052349145.1_genomic.fna.gz",
+      "fasta_sha256": "c8c773fc3d5b61d155993aff23327833845aa2b161da7b0663e134fecfc9cee0",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.909912109375,
+        "GCF_019249805.2": 0.927490234375,
+        "GCF_051861805.1": 0.90673828125,
+        "GCF_054890165.1": 0.916259765625
+      },
+      "observed_contigs": 88,
+      "observed_genome_bp": 3064160,
+      "panel_class": "catalog_delta_challenge",
+      "sketch_sha256": "0c324b819eb3a59146a502d41153d2f795a3056c7691be745c365588450d5804"
+    },
+    {
+      "accession": "GCF_052350985.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052350985.1/GCF_052350985.1_genomic.fna.gz",
+      "fasta_sha256": "2b5a8a9b33f139a23bab19559a7b0404a4dce25dd5afcda34622aa868105f248",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.85791015625,
+        "GCF_019249805.2": 0.53125,
+        "GCF_051861805.1": 0.85986328125,
+        "GCF_054890165.1": 0.4677734375
+      },
+      "observed_contigs": 35,
+      "observed_genome_bp": 3675343,
+      "panel_class": "catalog_delta_challenge",
+      "sketch_sha256": "f2bc93aa54c5cb4db7cc496ec65309d7f1c4ea3d4c4746444df4924481aec42a"
+    },
+    {
+      "accession": "GCF_052356565.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052356565.1/GCF_052356565.1_genomic.fna.gz",
+      "fasta_sha256": "bf3f5569cb27edf2350ac765a80515fe260727c51fc150acb21321991c29ca75",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.866455078125,
+        "GCF_019249805.2": 0.594970703125,
+        "GCF_051861805.1": 0.86328125,
+        "GCF_054890165.1": 0.566650390625
+      },
+      "observed_contigs": 82,
+      "observed_genome_bp": 3465023,
+      "panel_class": "catalog_delta_challenge",
+      "sketch_sha256": "99e6c7fbdfa888c6175275854dd49c13cac63be62153f1b50bd7c939dc4c181b"
+    },
+    {
+      "accession": "GCF_052358445.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052358445.1/GCF_052358445.1_genomic.fna.gz",
+      "fasta_sha256": "92c2acbb80cd5dad8d952bee938b7c318c57bbb731829a08c2222b6756d79818",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.870361328125,
+        "GCF_019249805.2": 0.54345703125,
+        "GCF_051861805.1": 0.86865234375,
+        "GCF_054890165.1": 0.464599609375
+      },
+      "observed_contigs": 172,
+      "observed_genome_bp": 3333352,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "03f7d996fe75ade921745da2f7243a4caf61cc67727664fdc4e00392c03131cd"
+    },
+    {
+      "accession": "GCF_052368925.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052368925.1/GCF_052368925.1_genomic.fna.gz",
+      "fasta_sha256": "c3411b1b3e19a7d43ab0630569c66d94391ca8c8a8571df54160c900ec4a0bb2",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.907470703125,
+        "GCF_019249805.2": 0.915283203125,
+        "GCF_051861805.1": 0.906494140625,
+        "GCF_054890165.1": 0.90576171875
+      },
+      "observed_contigs": 105,
+      "observed_genome_bp": 3189060,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "765ad2d6034939cfa8a3a622429a2d15b677a6ed81aa9b49b675127872dd918c"
+    },
+    {
+      "accession": "GCF_052370395.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052370395.1/GCF_052370395.1_genomic.fna.gz",
+      "fasta_sha256": "e69a15d9da12157768c435d40383808d2055562ba962fd4d156e448a2ce1f953",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.90673828125,
+        "GCF_019249805.2": 0.917724609375,
+        "GCF_051861805.1": 0.905517578125,
+        "GCF_054890165.1": 0.90576171875
+      },
+      "observed_contigs": 85,
+      "observed_genome_bp": 3108203,
+      "panel_class": "catalog_delta_challenge",
+      "sketch_sha256": "94ce7382c3e6df9984153d595bc42b6c07abe731c8cae55ada3a4f859d391426"
+    },
+    {
+      "accession": "GCF_902167755.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_902167755.1/GCF_902167755.1_genomic.fna.gz",
+      "fasta_sha256": "cda312d5b325963a8d0a4676dbb348f6515ad98991aab0ec9408fc47f5e63a95",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.903076171875,
+        "GCF_019249805.2": 0.903564453125,
+        "GCF_051861805.1": 0.90966796875,
+        "GCF_054890165.1": 0.910400390625
+      },
+      "observed_contigs": 213,
+      "observed_genome_bp": 4130666,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "c37e16deaa28cb1914d4cdf28c5b4163dddff5d31d83111d8ed5aaacfb21cd27"
+    },
+    {
+      "accession": "GCF_902399905.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_902399905.1/GCF_902399905.1_genomic.fna.gz",
+      "fasta_sha256": "01e7c35899921608a552b5705bddf4194465c1dd07bbae7ae65bfb40736c1f7e",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.849853515625,
+        "GCF_019249805.2": 0.43603515625,
+        "GCF_051861805.1": 0.87353515625,
+        "GCF_054890165.1": 0.366455078125
+      },
+      "observed_contigs": 138,
+      "observed_genome_bp": 3900702,
+      "panel_class": "fragmented_presence_only",
+      "sketch_sha256": "959204e46a96154d2e342ed9c02feee9cb187d8b8321a564ef84a87cf32421f8"
+    },
+    {
+      "accession": "GCF_964244035.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_964244035.1/GCF_964244035.1_genomic.fna.gz",
+      "fasta_sha256": "e85eff0735e42ba9cc742236e1d4a16bdcac128c32703ac3d9121c77a141f2c3",
+      "focal_sketch_distances": {
+        "GCF_019249655.2": 0.908203125,
+        "GCF_019249805.2": 0.914794921875,
+        "GCF_051861805.1": 0.896728515625,
+        "GCF_054890165.1": 0.903564453125
+      },
+      "observed_contigs": 43,
+      "observed_genome_bp": 3412255,
+      "panel_class": "catalog_delta_challenge",
+      "sketch_sha256": "e1a11ed10669ae6a8db0960be87849c695838f912ef4502ac4ea4bef042a496a"
+    }
+  ],
+  "experiment": "kmer_sphere_v6b_nearest_neighbor_identity_scope",
+  "panel_sha256": "81c08650000a22bbd09774af4873cf3cb8590e232242bbc0f14b52de89defda6",
+  "schema_version": 1
+}
