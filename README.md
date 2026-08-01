@@ -42,6 +42,10 @@ uv run python kmer_sphere_v4_validation.py --development-only
 uv run python kmer_sphere_v4_validation.py
 uv run python kmer_sphere_v4_paralog_diagnostic.py
 uv run python summarize_kmer_sphere_v4.py
+uv run python kmer_sphere_v5_validation.py --panel-only
+uv run python kmer_sphere_v5_validation.py --development-only
+uv run python kmer_sphere_v5_validation.py
+uv run python summarize_kmer_sphere_v5.py
 ```
 
 Run these commands from the repository root.
@@ -100,6 +104,14 @@ Outputs:
 - `results/kmer_sphere_v4_summary.json`
 - `results/kmer_sphere_v4_summary.png`
 - `results/kmer_sphere_v4_summary.pdf`
+- `results/kmer_sphere_v5_panel.json`
+- `results/kmer_sphere_v5_development.json`
+- `results/kmer_sphere_v5_development_candidates.json.gz`
+- `results/kmer_sphere_v5_heldout.json`
+- `results/kmer_sphere_v5_heldout_candidates.json.gz`
+- `results/kmer_sphere_v5_summary.json`
+- `results/kmer_sphere_v5_summary.png`
+- `results/kmer_sphere_v5_summary.pdf`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -119,8 +131,10 @@ The frozen global branch-identifiability v4 design is specified in
 [`docs/kmer-sphere-v4-preregistration.md`](docs/kmer-sphere-v4-preregistration.md).
 Its completed findings are summarized in
 [`docs/kmer-sphere-v4-findings.md`](docs/kmer-sphere-v4-findings.md).
-The mechanism-driven next experiment is drafted in
-[`docs/kmer-sphere-v5-experiment-draft.md`](docs/kmer-sphere-v5-experiment-draft.md).
+The frozen candidate-path v5 design is specified in
+[`docs/kmer-sphere-v5-preregistration.md`](docs/kmer-sphere-v5-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v5-findings.md`](docs/kmer-sphere-v5-findings.md).
 
 This remains a mechanism research project, not a validated strain caller.
 Flow–Band v1 produced highly specific local branch calls on held-out genomic
@@ -143,6 +157,14 @@ and cross-locus co-abundance in a full factorial. Its selected `F` module
 retained 59/60 and 58/60 standard-positive truth branches, but called every
 standard and stress single-strain library positive. More aggressive filters
 reduced false branches only by discarding too many true branches, so v4 also
-rejected panel expansion. The next test targets multi-site fragment phasing,
-path-level copy localization, explicit error likelihood, and local
-branch-density conservation.
+rejected panel expansion. K-mer sphere v5 then tested multi-site fragment
+phase, complete-path localization, explicit error likelihood, and local mass
+conservation in a full factorial. Development selected multi-event phase `P`.
+Its held-out phase permutation produced zero calls, confirming that fragment
+phase carries information beyond local k-mer density. However, `P` still
+called every standard single-strain library, failed the paralog or clustered-
+error control depending on frontend, and called both heterogeneous-abundance
+controls. All stress-positive samples were called, but only 4/26 and 6/26
+recoverable target paths were retained. V5 therefore also rejected panel
+expansion. The unresolved stage is strain identity: local phased path presence
+must be tied to a unique, copy-aware phylogenetic branch or left unidentified.

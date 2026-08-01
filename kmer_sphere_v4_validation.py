@@ -446,6 +446,11 @@ def evaluate_frontend_library(
     error_rate: float,
     seed: int,
     library_id: str,
+    *,
+    pair_stream=None,
+    candidate_worker=v4_call_chunk_worker,
+    worker_context=None,
+    replay_function=replay_factorial,
 ) -> dict:
     started = time.perf_counter()
     longest_contigs = (
@@ -468,14 +473,17 @@ def evaluate_frontend_library(
     gc_was_enabled = gc.isenabled()
     gc.disable()
     try:
-        for reads, origin in neutral_stream_library(
-            major,
-            minor,
-            major_coverage,
-            minor_coverage,
-            error_rate,
-            seed,
-        ):
+        stream = pair_stream
+        if stream is None:
+            stream = neutral_stream_library(
+                major,
+                minor,
+                major_coverage,
+                minor_coverage,
+                error_rate,
+                seed,
+            )
+        for reads, origin in stream:
             total_pairs += 1
             fragment = reads[0].name.rsplit("/", 1)[0]
             memberships = truth_memberships(origin, windows, longest_contigs)
@@ -529,11 +537,14 @@ def evaluate_frontend_library(
                 if len(fragments) >= CALL_CONFIG.min_fragments:
                     assigned_truth_fragments[window_id].update(fragments)
 
-    tasks = [
-        (chunk_id, reads)
-        for chunk_id, reads in sorted(chunk_reads.items())
-        if len(reads) >= MIN_CHUNK_READS
-    ]
+    tasks = []
+    for chunk_id, reads in sorted(chunk_reads.items()):
+        if len(reads) < MIN_CHUNK_READS:
+            continue
+        task = (chunk_id, reads)
+        if worker_context is not None:
+            task = (*task, worker_context)
+        tasks.append(task)
     candidate_records = []
     chunks_with_candidates = 0
     raw_graph_candidates = 0
@@ -544,7 +555,7 @@ def evaluate_frontend_library(
         maxtasksperchild=250,
     ) as pool:
         for chunk_id, n_reads, candidates, graph, worker_rss in (
-            pool.imap_unordered(v4_call_chunk_worker, tasks, chunksize=4)
+            pool.imap_unordered(candidate_worker, tasks, chunksize=4)
         ):
             max_worker_rss_gb = max(max_worker_rss_gb, worker_rss)
             raw_graph_candidates += graph["candidate_bubbles"]
@@ -658,7 +669,7 @@ def evaluate_frontend_library(
         "call_workers": CALL_WORKERS,
         "peak_rss_gb": peak_rss_gb() + CALL_WORKERS * max_worker_rss_gb,
     }
-    return replay_factorial(row)
+    return replay_function(row)
 
 
 def compact_library(row: dict) -> dict:

@@ -1,0 +1,1132 @@
+{
+  "schema_version": 1,
+  "experiment": "kmer_sphere_v5",
+  "development_source": "results/kmer_sphere_v5_development.json",
+  "heldout_source": "results/kmer_sphere_v5_heldout.json",
+  "independent_unit": "complete simulated whole-genome library",
+  "paired_block": "same library seed across frontends",
+  "nested_observation": "candidate path or truth locus within library",
+  "selected_configuration": "P",
+  "development_factorial": {
+    "baseline": {
+      "configuration": "baseline",
+      "enabled_modules": 0,
+      "maximum_negative_branches_per_mb": 786.8852311709642,
+      "negative_sample_calls": 18,
+      "heterogeneous_sample_calls": 2,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 108,
+      "ceiling_positive_loci": 112,
+      "pooled_bubble_retention": 0.9642857142857143,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "retention": 1.0,
+            "retention_threshold": 0.9,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": true
+          },
+          "reference_free_unitig": {
+            "retention": 0.9166666666666666,
+            "retention_threshold": 0.8,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": true
+          }
+        },
+        "pass": true
+      }
+    },
+    "B": {
+      "configuration": "B",
+      "enabled_modules": 1,
+      "maximum_negative_branches_per_mb": 146.69206841161818,
+      "negative_sample_calls": 9,
+      "heterogeneous_sample_calls": 2,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 36,
+      "ceiling_positive_loci": 112,
+      "pooled_bubble_retention": 0.32142857142857145,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "retention": 0.2777777777777778,
+            "retention_threshold": 0.9,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "retention": 0.4166666666666667,
+            "retention_threshold": 0.8,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    },
+    "L": {
+      "configuration": "L",
+      "enabled_modules": 1,
+      "maximum_negative_branches_per_mb": 620.724770963977,
+      "negative_sample_calls": 16,
+      "heterogeneous_sample_calls": 2,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 78,
+      "ceiling_positive_loci": 112,
+      "pooled_bubble_retention": 0.6964285714285714,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "retention": 1.0,
+            "retention_threshold": 0.9,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": true
+          },
+          "reference_free_unitig": {
+            "retention": 0.8888888888888888,
+            "retention_threshold": 0.8,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": true
+          }
+        },
+        "pass": true
+      }
+    },
+    "LB": {
+      "configuration": "LB",
+      "enabled_modules": 2,
+      "maximum_negative_branches_per_mb": 70.62951442040875,
+      "negative_sample_calls": 4,
+      "heterogeneous_sample_calls": 2,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 17,
+      "ceiling_positive_loci": 112,
+      "pooled_bubble_retention": 0.15178571428571427,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "retention": 0.19444444444444445,
+            "retention_threshold": 0.9,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "retention": 0.2777777777777778,
+            "retention_threshold": 0.8,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    },
+    "G": {
+      "configuration": "G",
+      "enabled_modules": 1,
+      "maximum_negative_branches_per_mb": 630.2325902128781,
+      "negative_sample_calls": 16,
+      "heterogeneous_sample_calls": 2,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 91,
+      "ceiling_positive_loci": 112,
+      "pooled_bubble_retention": 0.8125,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "retention": 0.8611111111111112,
+            "retention_threshold": 0.9,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "retention": 0.8611111111111112,
+            "retention_threshold": 0.8,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": true
+          }
+        },
+        "pass": false
+      }
+    },
+    "GB": {
+      "configuration": "GB",
+      "enabled_modules": 2,
+      "maximum_negative_branches_per_mb": 116.81035077221448,
+      "negative_sample_calls": 4,
+      "heterogeneous_sample_calls": 2,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 29,
+      "ceiling_positive_loci": 112,
+      "pooled_bubble_retention": 0.25892857142857145,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "retention": 0.16666666666666666,
+            "retention_threshold": 0.9,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "retention": 0.4166666666666667,
+            "retention_threshold": 0.8,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    },
+    "GL": {
+      "configuration": "GL",
+      "enabled_modules": 2,
+      "maximum_negative_branches_per_mb": 512.9694861430969,
+      "negative_sample_calls": 10,
+      "heterogeneous_sample_calls": 2,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 68,
+      "ceiling_positive_loci": 112,
+      "pooled_bubble_retention": 0.6071428571428571,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "retention": 0.8333333333333334,
+            "retention_threshold": 0.9,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "retention": 0.8055555555555556,
+            "retention_threshold": 0.8,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": true
+          }
+        },
+        "pass": false
+      }
+    },
+    "GLB": {
+      "configuration": "GLB",
+      "enabled_modules": 3,
+      "maximum_negative_branches_per_mb": 56.59416219584035,
+      "negative_sample_calls": 2,
+      "heterogeneous_sample_calls": 2,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 4,
+      "retained_loci": 12,
+      "ceiling_positive_loci": 112,
+      "pooled_bubble_retention": 0.10714285714285714,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "retention": 0.08333333333333333,
+            "retention_threshold": 0.9,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "retention": 0.25,
+            "retention_threshold": 0.8,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    },
+    "P": {
+      "configuration": "P",
+      "enabled_modules": 1,
+      "maximum_negative_branches_per_mb": 8.18583482213204,
+      "negative_sample_calls": 9,
+      "heterogeneous_sample_calls": 2,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 70,
+      "ceiling_positive_loci": 112,
+      "pooled_bubble_retention": 0.625,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "retention": 1.0,
+            "retention_threshold": 0.9,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": true
+          },
+          "reference_free_unitig": {
+            "retention": 0.8333333333333334,
+            "retention_threshold": 0.8,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": true
+          }
+        },
+        "pass": true
+      }
+    },
+    "PB": {
+      "configuration": "PB",
+      "enabled_modules": 2,
+      "maximum_negative_branches_per_mb": 2.368447082669174,
+      "negative_sample_calls": 1,
+      "heterogeneous_sample_calls": 2,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 16,
+      "ceiling_positive_loci": 112,
+      "pooled_bubble_retention": 0.14285714285714285,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "retention": 0.19444444444444445,
+            "retention_threshold": 0.9,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "retention": 0.25,
+            "retention_threshold": 0.8,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    },
+    "PL": {
+      "configuration": "PL",
+      "enabled_modules": 2,
+      "maximum_negative_branches_per_mb": 8.18583482213204,
+      "negative_sample_calls": 9,
+      "heterogeneous_sample_calls": 2,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 70,
+      "ceiling_positive_loci": 112,
+      "pooled_bubble_retention": 0.625,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "retention": 1.0,
+            "retention_threshold": 0.9,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": true
+          },
+          "reference_free_unitig": {
+            "retention": 0.8333333333333334,
+            "retention_threshold": 0.8,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": true
+          }
+        },
+        "pass": true
+      }
+    },
+    "PLB": {
+      "configuration": "PLB",
+      "enabled_modules": 3,
+      "maximum_negative_branches_per_mb": 2.368447082669174,
+      "negative_sample_calls": 1,
+      "heterogeneous_sample_calls": 2,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 16,
+      "ceiling_positive_loci": 112,
+      "pooled_bubble_retention": 0.14285714285714285,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "retention": 0.19444444444444445,
+            "retention_threshold": 0.9,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "retention": 0.25,
+            "retention_threshold": 0.8,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    },
+    "PG": {
+      "configuration": "PG",
+      "enabled_modules": 2,
+      "maximum_negative_branches_per_mb": 5.730084375492429,
+      "negative_sample_calls": 4,
+      "heterogeneous_sample_calls": 2,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 59,
+      "ceiling_positive_loci": 112,
+      "pooled_bubble_retention": 0.5267857142857143,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "retention": 0.8055555555555556,
+            "retention_threshold": 0.9,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "retention": 0.7222222222222222,
+            "retention_threshold": 0.8,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    },
+    "PGB": {
+      "configuration": "PGB",
+      "enabled_modules": 3,
+      "maximum_negative_branches_per_mb": 0.9473788330676696,
+      "negative_sample_calls": 0,
+      "heterogeneous_sample_calls": 2,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 4,
+      "retained_loci": 11,
+      "ceiling_positive_loci": 112,
+      "pooled_bubble_retention": 0.09821428571428571,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "retention": 0.08333333333333333,
+            "retention_threshold": 0.9,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "retention": 0.2222222222222222,
+            "retention_threshold": 0.8,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    },
+    "PGL": {
+      "configuration": "PGL",
+      "enabled_modules": 3,
+      "maximum_negative_branches_per_mb": 5.730084375492429,
+      "negative_sample_calls": 4,
+      "heterogeneous_sample_calls": 2,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 59,
+      "ceiling_positive_loci": 112,
+      "pooled_bubble_retention": 0.5267857142857143,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "retention": 0.8055555555555556,
+            "retention_threshold": 0.9,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "retention": 0.7222222222222222,
+            "retention_threshold": 0.8,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    },
+    "PGLB": {
+      "configuration": "PGLB",
+      "enabled_modules": 4,
+      "maximum_negative_branches_per_mb": 0.9473788330676696,
+      "negative_sample_calls": 0,
+      "heterogeneous_sample_calls": 2,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 4,
+      "retained_loci": 11,
+      "ceiling_positive_loci": 112,
+      "pooled_bubble_retention": 0.09821428571428571,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "retention": 0.08333333333333333,
+            "retention_threshold": 0.9,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "retention": 0.2222222222222222,
+            "retention_threshold": 0.8,
+            "sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    }
+  },
+  "heldout_groups": {
+    "major20_minor0_e002": {
+      "external_pangenome": {
+        "n_libraries": 5,
+        "sample_calls": {
+          "calls": 5,
+          "libraries": 5,
+          "rate": 1.0,
+          "wilson_95_ci": [
+            0.5655085052479191,
+            1.0000000000000002
+          ]
+        },
+        "branch_signatures_per_callable_mb": {
+          "median": 5.443521798678549,
+          "range": [
+            4.9720431242396765,
+            6.155163400752967
+          ],
+          "per_library": [
+            5.209676675623362,
+            5.679208725567226,
+            5.443521798678549,
+            6.155163400752967,
+            4.9720431242396765
+          ]
+        },
+        "retained_loci": 0,
+        "ceiling_positive_loci": 0,
+        "pooled_retention": null,
+        "shared_fraction": {
+          "median": 0.27586206896551724,
+          "range": [
+            0.25357142857142856,
+            0.3130671506352087
+          ]
+        },
+        "median_absolute_fraction_error": null,
+        "median_abundance_cv": 0.14919755512394378,
+        "assigned_pair_fraction": {
+          "mean": 0.970261321941052,
+          "range": [
+            0.9699298892353275,
+            0.9706258290124201
+          ]
+        },
+        "peak_rss_gb": 3.707855224609375
+      },
+      "reference_free_unitig": {
+        "n_libraries": 5,
+        "sample_calls": {
+          "calls": 5,
+          "libraries": 5,
+          "rate": 1.0,
+          "wilson_95_ci": [
+            0.5655085052479191,
+            1.0000000000000002
+          ]
+        },
+        "branch_signatures_per_callable_mb": {
+          "median": 4.9769746019824845,
+          "range": [
+            4.144075711966991,
+            5.8215729939545495
+          ],
+          "per_library": [
+            5.383115662504394,
+            5.8215729939545495,
+            4.9769746019824845,
+            4.555849549461741,
+            4.144075711966991
+          ]
+        },
+        "retained_loci": 0,
+        "ceiling_positive_loci": 0,
+        "pooled_retention": null,
+        "shared_fraction": {
+          "median": 0.2590476190476191,
+          "range": [
+            0.21428571428571427,
+            0.2857142857142857
+          ]
+        },
+        "median_absolute_fraction_error": null,
+        "median_abundance_cv": 0.1382336987219079,
+        "assigned_pair_fraction": {
+          "mean": 0.5539246524607672,
+          "range": [
+            0.5523522419941086,
+            0.5546743380820314
+          ]
+        },
+        "peak_rss_gb": 3.295318603515625
+      }
+    },
+    "major15_minor5_e002": {
+      "external_pangenome": {
+        "n_libraries": 5,
+        "sample_calls": {
+          "calls": 5,
+          "libraries": 5,
+          "rate": 1.0,
+          "wilson_95_ci": [
+            0.5655085052479191,
+            1.0000000000000002
+          ]
+        },
+        "branch_signatures_per_callable_mb": {
+          "median": 47.84974313302203,
+          "range": [
+            46.48289836376833,
+            49.74301372404993
+          ],
+          "per_library": [
+            47.52586331495123,
+            46.48289836376833,
+            49.74301372404993,
+            47.84974313302203,
+            48.10687732023114
+          ]
+        },
+        "retained_loci": 54,
+        "ceiling_positive_loci": 57,
+        "pooled_retention": 0.9473684210526315,
+        "shared_fraction": {
+          "median": 0.2972972972972973,
+          "range": [
+            0.28205128205128205,
+            0.3
+          ]
+        },
+        "median_absolute_fraction_error": 0.047297297297297314,
+        "median_abundance_cv": 0.13267872367401928,
+        "assigned_pair_fraction": {
+          "mean": 0.8594915859115492,
+          "range": [
+            0.858834106569303,
+            0.8602375984846405
+          ]
+        },
+        "peak_rss_gb": 4.26544189453125
+      },
+      "reference_free_unitig": {
+        "n_libraries": 5,
+        "sample_calls": {
+          "calls": 5,
+          "libraries": 5,
+          "rate": 1.0,
+          "wilson_95_ci": [
+            0.5655085052479191,
+            1.0000000000000002
+          ]
+        },
+        "branch_signatures_per_callable_mb": {
+          "median": 470.36103091842875,
+          "range": [
+            466.9961608222248,
+            480.3517533956355
+          ],
+          "per_library": [
+            480.3517533956355,
+            466.9961608222248,
+            470.9968894599323,
+            470.36103091842875,
+            468.92954658802176
+          ]
+        },
+        "retained_loci": 39,
+        "ceiling_positive_loci": 57,
+        "pooled_retention": 0.6842105263157895,
+        "shared_fraction": {
+          "median": 0.2857142857142857,
+          "range": [
+            0.2857142857142857,
+            0.2857142857142857
+          ]
+        },
+        "median_absolute_fraction_error": 0.0357142857142857,
+        "median_abundance_cv": 0.1373271074238778,
+        "assigned_pair_fraction": {
+          "mean": 0.506485573887501,
+          "range": [
+            0.5051095341367667,
+            0.507322864907898
+          ]
+        },
+        "peak_rss_gb": 3.94683837890625
+      }
+    },
+    "major100_minor0_e010": {
+      "external_pangenome": {
+        "n_libraries": 5,
+        "sample_calls": {
+          "calls": 0,
+          "libraries": 5,
+          "rate": 0.0,
+          "wilson_95_ci": [
+            -2.7755575615628914e-17,
+            0.43449149475208104
+          ]
+        },
+        "branch_signatures_per_callable_mb": {
+          "median": 0.23691758845377395,
+          "range": [
+            0.0,
+            0.47382877818037433
+          ],
+          "per_library": [
+            0.47382877818037433,
+            0.47372574879460483,
+            0.0,
+            0.23687650845921543,
+            0.23691758845377395
+          ]
+        },
+        "retained_loci": 0,
+        "ceiling_positive_loci": 0,
+        "pooled_retention": null,
+        "shared_fraction": null,
+        "median_absolute_fraction_error": null,
+        "median_abundance_cv": null,
+        "assigned_pair_fraction": {
+          "mean": 0.9696328130329359,
+          "range": [
+            0.9694627559039384,
+            0.9699078811281375
+          ]
+        },
+        "peak_rss_gb": 5.801361083984375
+      },
+      "reference_free_unitig": {
+        "n_libraries": 5,
+        "sample_calls": {
+          "calls": 3,
+          "libraries": 5,
+          "rate": 0.6,
+          "wilson_95_ci": [
+            0.23071993220883708,
+            0.8823817688407467
+          ]
+        },
+        "branch_signatures_per_callable_mb": {
+          "median": 5.312983788043008,
+          "range": [
+            2.044969701728899,
+            6.5371654197023625
+          ],
+          "per_library": [
+            5.312983788043008,
+            6.5371654197023625,
+            2.044969701728899,
+            4.082265820821188,
+            5.717055569371773
+          ]
+        },
+        "retained_loci": 0,
+        "ceiling_positive_loci": 0,
+        "pooled_retention": null,
+        "shared_fraction": {
+          "median": 0.2853860294117647,
+          "range": [
+            0.16666666666666663,
+            0.3333333333333333
+          ]
+        },
+        "median_absolute_fraction_error": null,
+        "median_abundance_cv": 0.04836731588301656,
+        "assigned_pair_fraction": {
+          "mean": 0.5621640803237424,
+          "range": [
+            0.5615799051456063,
+            0.5626355271943261
+          ]
+        },
+        "peak_rss_gb": 5.6457672119140625
+      }
+    },
+    "major95_minor5_e010": {
+      "external_pangenome": {
+        "n_libraries": 5,
+        "sample_calls": {
+          "calls": 5,
+          "libraries": 5,
+          "rate": 1.0,
+          "wilson_95_ci": [
+            0.5655085052479191,
+            1.0000000000000002
+          ]
+        },
+        "branch_signatures_per_callable_mb": {
+          "median": 18.43926387699411,
+          "range": [
+            17.469081224271733,
+            22.80680628082983
+          ],
+          "per_library": [
+            19.40359864628825,
+            18.43926387699411,
+            22.80680628082983,
+            17.469081224271733,
+            17.71345943317107
+          ]
+        },
+        "retained_loci": 4,
+        "ceiling_positive_loci": 26,
+        "pooled_retention": 0.15384615384615385,
+        "shared_fraction": {
+          "median": 0.0958904109589041,
+          "range": [
+            0.08450704225352113,
+            0.1111111111111111
+          ]
+        },
+        "median_absolute_fraction_error": 0.0458904109589041,
+        "median_abundance_cv": 0.14090900488607477,
+        "assigned_pair_fraction": {
+          "mean": 0.9467014404067096,
+          "range": [
+            0.9465594721147974,
+            0.9469698169352612
+          ]
+        },
+        "peak_rss_gb": 5.872955322265625
+      },
+      "reference_free_unitig": {
+        "n_libraries": 5,
+        "sample_calls": {
+          "calls": 5,
+          "libraries": 5,
+          "rate": 1.0,
+          "wilson_95_ci": [
+            0.5655085052479191,
+            1.0000000000000002
+          ]
+        },
+        "branch_signatures_per_callable_mb": {
+          "median": 85.2284023813261,
+          "range": [
+            83.24718275865632,
+            87.34404486992452
+          ],
+          "per_library": [
+            85.2284023813261,
+            87.34404486992452,
+            83.24718275865632,
+            86.6231123886929,
+            84.50464179799096
+          ]
+        },
+        "retained_loci": 6,
+        "ceiling_positive_loci": 26,
+        "pooled_retention": 0.23076923076923078,
+        "shared_fraction": {
+          "median": 0.13114754098360656,
+          "range": [
+            0.10344827586206896,
+            0.15789473684210525
+          ]
+        },
+        "median_absolute_fraction_error": 0.08114754098360656,
+        "median_abundance_cv": 0.15325799606171955,
+        "assigned_pair_fraction": {
+          "mean": 0.5519512378161668,
+          "range": [
+            0.5515158316677419,
+            0.5524563199643082
+          ]
+        },
+        "peak_rss_gb": 5.7266693115234375
+      }
+    }
+  },
+  "mechanism_controls": {
+    "clustered_error": {
+      "external_pangenome": {
+        "n_libraries": 1,
+        "calls": 0,
+        "abstentions": 1,
+        "branch_signatures_per_callable_mb": [
+          0.0
+        ]
+      },
+      "reference_free_unitig": {
+        "n_libraries": 1,
+        "calls": 1,
+        "abstentions": 0,
+        "branch_signatures_per_callable_mb": [
+          6.94516789943397
+        ]
+      }
+    },
+    "heterogeneous_abundance": {
+      "external_pangenome": {
+        "n_libraries": 1,
+        "calls": 1,
+        "abstentions": 0,
+        "branch_signatures_per_callable_mb": [
+          43.08642879878906
+        ]
+      },
+      "reference_free_unitig": {
+        "n_libraries": 1,
+        "calls": 1,
+        "abstentions": 0,
+        "branch_signatures_per_callable_mb": [
+          394.8242950346642
+        ]
+      }
+    },
+    "phase_permuted": {
+      "external_pangenome": {
+        "n_libraries": 1,
+        "calls": 0,
+        "abstentions": 1,
+        "branch_signatures_per_callable_mb": [
+          0.0
+        ]
+      },
+      "reference_free_unitig": {
+        "n_libraries": 1,
+        "calls": 0,
+        "abstentions": 1,
+        "branch_signatures_per_callable_mb": [
+          0.0
+        ]
+      }
+    },
+    "synthetic_paralog": {
+      "external_pangenome": {
+        "n_libraries": 1,
+        "calls": 1,
+        "abstentions": 0,
+        "branch_signatures_per_callable_mb": [
+          5.916717067046243
+        ]
+      },
+      "reference_free_unitig": {
+        "n_libraries": 1,
+        "calls": 0,
+        "abstentions": 1,
+        "branch_signatures_per_callable_mb": [
+          3.316587626848658
+        ]
+      }
+    }
+  },
+  "gates": {
+    "evaluated": true,
+    "selected_configuration": "P",
+    "all_pass": false,
+    "expand_panel": false,
+    "gates": {
+      "coordinate_ceiling_power": {
+        "value": 0.95,
+        "threshold": 0.75,
+        "pass": true
+      },
+      "external_pangenome_standard_retention": {
+        "value": 0.9473684210526315,
+        "threshold": 0.9,
+        "pass": true
+      },
+      "external_pangenome_standard_positive_calls": {
+        "value": 5,
+        "threshold": 4,
+        "pass": true
+      },
+      "external_pangenome_stress_positive_calls": {
+        "value": 5,
+        "threshold": 3,
+        "pass": true
+      },
+      "external_pangenome_standard_negative_calls": {
+        "value": 5,
+        "threshold": 0,
+        "pass": false
+      },
+      "external_pangenome_stress_negative_calls": {
+        "value": 0,
+        "threshold": 0,
+        "pass": true
+      },
+      "external_pangenome_paralog_calls": {
+        "value": 1,
+        "threshold": 0,
+        "pass": false
+      },
+      "external_pangenome_clustered_error_calls": {
+        "value": 0,
+        "threshold": 0,
+        "pass": true
+      },
+      "external_pangenome_phase_permuted_calls": {
+        "value": 0,
+        "threshold": 0,
+        "pass": true
+      },
+      "external_pangenome_negative_branches_per_mb": {
+        "value": 6.155163400752967,
+        "threshold": 0.5,
+        "pass": false
+      },
+      "external_pangenome_heterogeneous_abstention": {
+        "value": 0,
+        "threshold": 1,
+        "pass": false
+      },
+      "external_pangenome_fraction_error": {
+        "value": 0.04659385412810071,
+        "threshold": 0.05,
+        "pass": true
+      },
+      "external_pangenome_abundance_cv": {
+        "value": 0.13359899627953034,
+        "threshold": 0.3,
+        "pass": true
+      },
+      "external_pangenome_peak_rss_gb": {
+        "value": 5.9398040771484375,
+        "threshold": 16.0,
+        "pass": true
+      },
+      "reference_free_unitig_standard_retention": {
+        "value": 0.6842105263157895,
+        "threshold": 0.8,
+        "pass": false
+      },
+      "reference_free_unitig_standard_positive_calls": {
+        "value": 5,
+        "threshold": 4,
+        "pass": true
+      },
+      "reference_free_unitig_stress_positive_calls": {
+        "value": 5,
+        "threshold": 3,
+        "pass": true
+      },
+      "reference_free_unitig_standard_negative_calls": {
+        "value": 5,
+        "threshold": 0,
+        "pass": false
+      },
+      "reference_free_unitig_stress_negative_calls": {
+        "value": 3,
+        "threshold": 0,
+        "pass": false
+      },
+      "reference_free_unitig_paralog_calls": {
+        "value": 0,
+        "threshold": 0,
+        "pass": true
+      },
+      "reference_free_unitig_clustered_error_calls": {
+        "value": 1,
+        "threshold": 0,
+        "pass": false
+      },
+      "reference_free_unitig_phase_permuted_calls": {
+        "value": 0,
+        "threshold": 0,
+        "pass": true
+      },
+      "reference_free_unitig_negative_branches_per_mb": {
+        "value": 6.94516789943397,
+        "threshold": 0.5,
+        "pass": false
+      },
+      "reference_free_unitig_heterogeneous_abstention": {
+        "value": 0,
+        "threshold": 1,
+        "pass": false
+      },
+      "reference_free_unitig_fraction_error": {
+        "value": 0.04458128078817733,
+        "threshold": 0.05,
+        "pass": true
+      },
+      "reference_free_unitig_abundance_cv": {
+        "value": 0.14505258905294272,
+        "threshold": 0.3,
+        "pass": true
+      },
+      "reference_free_unitig_peak_rss_gb": {
+        "value": 5.7810516357421875,
+        "threshold": 16.0,
+        "pass": true
+      }
+    }
+  },
+  "all_mandatory_gates_pass": false,
+  "expand_panel": false,
+  "peak_rss_gb": 6.1635284423828125
+}
