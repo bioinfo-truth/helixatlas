@@ -1,0 +1,439 @@
+{
+  "advance_to_caller": false,
+  "all_pass": false,
+  "experiment": "kmer_sphere_v6_identity_anchor_feasibility",
+  "limitations": [
+    "Finite RefSeq absence does not prove uniqueness against unsampled strains.",
+    "The MinHash neighbor-joining tree is an operational guide tree, not a recombination-aware phylogeny.",
+    "Coordinate feasibility does not establish read-level sensitivity or open-set calibration."
+  ],
+  "panel": {
+    "assemblies": 129,
+    "challenge": 17,
+    "discovery": 112,
+    "panel_sha256": "84ec2bca92fe14681848acbf90ed6ca341f51d6f366914d4dc77507357bd1d47",
+    "tables_sha256": "8ad27ac9358d21a9d527ee9c820e30442d32a07bada429cc4a9e4a532fb74987",
+    "tree_sha256": "fa66f6df0b361d59f9ded453fafc6a9b69d88fd85b181a0b0c6bb4066e847297"
+  },
+  "parameters": {
+    "anchor_bp": 150,
+    "marker_k": 31,
+    "minimum_anchor_separation": 10000,
+    "minimum_islands": 2,
+    "minimum_marker_span": 60,
+    "prior_exclusion_bp": 10000,
+    "sketch_k": 21,
+    "sketch_size": 4096
+  },
+  "preregistration": "docs/kmer-sphere-v6-identity-anchor-preregistration.md",
+  "resource": {
+    "elapsed_seconds": 251.77460833312944,
+    "peak_rss_gb": 1.48101806640625
+  },
+  "schema_version": 1,
+  "seed": 20260801,
+  "status": "complete",
+  "target_pair_sketch_distance": 0.825927734375,
+  "targets": {
+    "HDE04": {
+      "accession": "GCF_019249805.2",
+      "challenge_marker_overlap": [
+        {
+          "accession": "GCF_052064705.1",
+          "fraction_of_discovery_markers": 0.008193788617607486,
+          "isolate": "HCP3S3_A1",
+          "shared_discovery_markers": 7649
+        },
+        {
+          "accession": "GCF_051861805.1",
+          "fraction_of_discovery_markers": 0.005011183573430229,
+          "isolate": "1A8_2",
+          "shared_discovery_markers": 4678
+        },
+        {
+          "accession": "GCF_032451715.1",
+          "fraction_of_discovery_markers": 0.004347024998071798,
+          "isolate": "H-2489",
+          "shared_discovery_markers": 4058
+        },
+        {
+          "accession": "GCF_032490455.1",
+          "fraction_of_discovery_markers": 0.0037482110567405667,
+          "isolate": "N-01",
+          "shared_discovery_markers": 3499
+        },
+        {
+          "accession": "GCF_032452555.1",
+          "fraction_of_discovery_markers": 0.0035832426364096016,
+          "isolate": "H-2383",
+          "shared_discovery_markers": 3345
+        },
+        {
+          "accession": "GCF_009695805.1",
+          "fraction_of_discovery_markers": 0.0033979209694144264,
+          "isolate": "LKV-178-WT-2C",
+          "shared_discovery_markers": 3172
+        },
+        {
+          "accession": "GCF_032452275.1",
+          "fraction_of_discovery_markers": 0.002951220766310449,
+          "isolate": "H-2477",
+          "shared_discovery_markers": 2755
+        },
+        {
+          "accession": "GCF_032490515.1",
+          "fraction_of_discovery_markers": 0.00265449185441644,
+          "isolate": "H-2632",
+          "shared_discovery_markers": 2478
+        },
+        {
+          "accession": "GCF_015074785.1",
+          "fraction_of_discovery_markers": 0.0025291587039052523,
+          "isolate": "YF2",
+          "shared_discovery_markers": 2361
+        },
+        {
+          "accession": "GCF_032490555.1",
+          "fraction_of_discovery_markers": 0.0024916658811027603,
+          "isolate": "H-2446",
+          "shared_discovery_markers": 2326
+        },
+        {
+          "accession": "GCF_032452695.1",
+          "fraction_of_discovery_markers": 0.0019153476334530248,
+          "isolate": "H-2379",
+          "shared_discovery_markers": 1788
+        },
+        {
+          "accession": "GCF_032450655.1",
+          "fraction_of_discovery_markers": 0.001339029385803289,
+          "isolate": "H-2497",
+          "shared_discovery_markers": 1250
+        },
+        {
+          "accession": "GCF_051861795.1",
+          "fraction_of_discovery_markers": 0.0008130586430597571,
+          "isolate": "2D7",
+          "shared_discovery_markers": 759
+        },
+        {
+          "accession": "GCF_016803435.1",
+          "fraction_of_discovery_markers": 0.0005120448371311778,
+          "isolate": "Y8CS",
+          "shared_discovery_markers": 478
+        },
+        {
+          "accession": "GCF_000157935.1",
+          "fraction_of_discovery_markers": 0.0,
+          "isolate": "DSM 18205",
+          "shared_discovery_markers": 0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "fraction_of_discovery_markers": 0.0,
+          "isolate": "DSM 18205",
+          "shared_discovery_markers": 0
+        },
+        {
+          "accession": "GCF_051861815.1",
+          "fraction_of_discovery_markers": 0.0,
+          "isolate": "G8",
+          "shared_discovery_markers": 0
+        }
+      ],
+      "challenge_surviving_markers": 900777,
+      "contigs": 2,
+      "discovery_terminal_markers": 933512,
+      "distinct_target_31mers": 4139392,
+      "gate_summary": {
+        "all_pass": false,
+        "gates": {
+          "challenge_survival_fraction": {
+            "pass": true,
+            "threshold": 0.8,
+            "value": 0.9492753623188406
+          },
+          "copy_and_panel_violations": {
+            "pass": true,
+            "threshold": 0,
+            "value": 0
+          },
+          "minimum_surviving_anchors": {
+            "pass": true,
+            "threshold": 12,
+            "value": 131
+          },
+          "prior_window_overlap_count": {
+            "pass": true,
+            "threshold": 0,
+            "value": 0
+          },
+          "three_island_redundancy_fraction": {
+            "pass": false,
+            "threshold": 0.9,
+            "value": 0.0
+          }
+        },
+        "redundant_fraction": 0.0,
+        "selected_discovery_anchors": 138,
+        "survival_fraction": 0.9492753623188406,
+        "surviving_anchors": 131
+      },
+      "genome_bp": 4423464,
+      "marker_survival_fraction": 0.9649334984445834,
+      "nearest_neighbors": [
+        {
+          "accession": "GCF_054890165.1",
+          "isolate": "Ncuspy 516",
+          "sketch_distance": 0.48046875
+        },
+        {
+          "accession": "GCF_024330875.1",
+          "isolate": "HF2117",
+          "sketch_distance": 0.542724609375
+        },
+        {
+          "accession": "GCF_024330365.1",
+          "isolate": "HF2107",
+          "sketch_distance": 0.5478515625
+        },
+        {
+          "accession": "GCF_024330295.1",
+          "isolate": "HF2112",
+          "sketch_distance": 0.548095703125
+        },
+        {
+          "accession": "GCF_024330435.1",
+          "isolate": "HF2100",
+          "sketch_distance": 0.548095703125
+        },
+        {
+          "accession": "GCF_024329925.1",
+          "isolate": "HF2130",
+          "sketch_distance": 0.548583984375
+        },
+        {
+          "accession": "GCF_024330665.1",
+          "isolate": "HF2128",
+          "sketch_distance": 0.548583984375
+        },
+        {
+          "accession": "GCF_024330905.1",
+          "isolate": "HF2119",
+          "sketch_distance": 0.548583984375
+        },
+        {
+          "accession": "GCF_002224675.1",
+          "isolate": "Indica",
+          "sketch_distance": 0.560302734375
+        },
+        {
+          "accession": "GCF_949820635.1",
+          "isolate": "Prevotella copri BgG5_1",
+          "sketch_distance": 0.60595703125
+        }
+      ],
+      "single_copy_target_31mers": 4024168
+    },
+    "HDE06": {
+      "accession": "GCF_019249655.2",
+      "challenge_marker_overlap": [
+        {
+          "accession": "GCF_051861805.1",
+          "fraction_of_discovery_markers": 0.3762814248197258,
+          "isolate": "1A8_2",
+          "shared_discovery_markers": 935620
+        },
+        {
+          "accession": "GCF_032452555.1",
+          "fraction_of_discovery_markers": 0.004095733342985494,
+          "isolate": "H-2383",
+          "shared_discovery_markers": 10184
+        },
+        {
+          "accession": "GCF_032490555.1",
+          "fraction_of_discovery_markers": 0.0034076147501095923,
+          "isolate": "H-2446",
+          "shared_discovery_markers": 8473
+        },
+        {
+          "accession": "GCF_032490515.1",
+          "fraction_of_discovery_markers": 0.0030742130473076505,
+          "isolate": "H-2632",
+          "shared_discovery_markers": 7644
+        },
+        {
+          "accession": "GCF_009695805.1",
+          "fraction_of_discovery_markers": 0.003025147899247534,
+          "isolate": "LKV-178-WT-2C",
+          "shared_discovery_markers": 7522
+        },
+        {
+          "accession": "GCF_032451715.1",
+          "fraction_of_discovery_markers": 0.00285623509445041,
+          "isolate": "H-2489",
+          "shared_discovery_markers": 7102
+        },
+        {
+          "accession": "GCF_032452695.1",
+          "fraction_of_discovery_markers": 0.002812800373216864,
+          "isolate": "H-2379",
+          "shared_discovery_markers": 6994
+        },
+        {
+          "accession": "GCF_032452275.1",
+          "fraction_of_discovery_markers": 0.002744028731263749,
+          "isolate": "H-2477",
+          "shared_discovery_markers": 6823
+        },
+        {
+          "accession": "GCF_032450655.1",
+          "fraction_of_discovery_markers": 0.0021021600730346795,
+          "isolate": "H-2497",
+          "shared_discovery_markers": 5227
+        },
+        {
+          "accession": "GCF_052064705.1",
+          "fraction_of_discovery_markers": 0.001550780417375497,
+          "isolate": "HCP3S3_A1",
+          "shared_discovery_markers": 3856
+        },
+        {
+          "accession": "GCF_016803435.1",
+          "fraction_of_discovery_markers": 0.0012559873556700408,
+          "isolate": "Y8CS",
+          "shared_discovery_markers": 3123
+        },
+        {
+          "accession": "GCF_015074785.1",
+          "fraction_of_discovery_markers": 0.0011839983269588859,
+          "isolate": "YF2",
+          "shared_discovery_markers": 2944
+        },
+        {
+          "accession": "GCF_051861795.1",
+          "fraction_of_discovery_markers": 0.0008751291981870026,
+          "isolate": "2D7",
+          "shared_discovery_markers": 2176
+        },
+        {
+          "accession": "GCF_032490455.1",
+          "fraction_of_discovery_markers": 0.0008409444638828228,
+          "isolate": "N-01",
+          "shared_discovery_markers": 2091
+        },
+        {
+          "accession": "GCF_051861815.1",
+          "fraction_of_discovery_markers": 1.206520034265169e-05,
+          "isolate": "G8",
+          "shared_discovery_markers": 30
+        },
+        {
+          "accession": "GCF_000157935.1",
+          "fraction_of_discovery_markers": 0.0,
+          "isolate": "DSM 18205",
+          "shared_discovery_markers": 0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "fraction_of_discovery_markers": 0.0,
+          "isolate": "DSM 18205",
+          "shared_discovery_markers": 0
+        }
+      ],
+      "challenge_surviving_markers": 1514646,
+      "contigs": 2,
+      "discovery_terminal_markers": 2486490,
+      "distinct_target_31mers": 4055762,
+      "gate_summary": {
+        "all_pass": false,
+        "gates": {
+          "challenge_survival_fraction": {
+            "pass": false,
+            "threshold": 0.8,
+            "value": 0.6986301369863014
+          },
+          "copy_and_panel_violations": {
+            "pass": true,
+            "threshold": 0,
+            "value": 0
+          },
+          "minimum_surviving_anchors": {
+            "pass": true,
+            "threshold": 12,
+            "value": 51
+          },
+          "prior_window_overlap_count": {
+            "pass": true,
+            "threshold": 0,
+            "value": 0
+          },
+          "three_island_redundancy_fraction": {
+            "pass": false,
+            "threshold": 0.9,
+            "value": 0.0
+          }
+        },
+        "redundant_fraction": 0.0,
+        "selected_discovery_anchors": 73,
+        "survival_fraction": 0.6986301369863014,
+        "surviving_anchors": 51
+      },
+      "genome_bp": 4353831,
+      "marker_survival_fraction": 0.609150247939867,
+      "nearest_neighbors": [
+        {
+          "accession": "GCF_051861805.1",
+          "isolate": "1A8_2",
+          "sketch_distance": 0.56591796875
+        },
+        {
+          "accession": "GCF_019249805.2",
+          "isolate": "HDE04",
+          "sketch_distance": 0.825927734375
+        },
+        {
+          "accession": "GCF_949820635.1",
+          "isolate": "Prevotella copri BgG5_1",
+          "sketch_distance": 0.843994140625
+        },
+        {
+          "accession": "GCF_024330295.1",
+          "isolate": "HF2112",
+          "sketch_distance": 0.8544921875
+        },
+        {
+          "accession": "GCF_024330435.1",
+          "isolate": "HF2100",
+          "sketch_distance": 0.8544921875
+        },
+        {
+          "accession": "GCF_024330905.1",
+          "isolate": "HF2119",
+          "sketch_distance": 0.8544921875
+        },
+        {
+          "accession": "GCF_002224675.1",
+          "isolate": "Indica",
+          "sketch_distance": 0.854736328125
+        },
+        {
+          "accession": "GCF_024329925.1",
+          "isolate": "HF2130",
+          "sketch_distance": 0.854736328125
+        },
+        {
+          "accession": "GCF_024330365.1",
+          "isolate": "HF2107",
+          "sketch_distance": 0.854736328125
+        },
+        {
+          "accession": "GCF_024330875.1",
+          "isolate": "HF2117",
+          "sketch_distance": 0.854736328125
+        }
+      ],
+      "single_copy_target_31mers": 3953192
+    }
+  }
+}

@@ -46,6 +46,8 @@ uv run python kmer_sphere_v5_validation.py --panel-only
 uv run python kmer_sphere_v5_validation.py --development-only
 uv run python kmer_sphere_v5_validation.py
 uv run python summarize_kmer_sphere_v5.py
+scripts/download_v6_identity_panel.sh
+uv run python kmer_sphere_v6_identity_audit.py
 ```
 
 Run these commands from the repository root.
@@ -112,6 +114,11 @@ Outputs:
 - `results/kmer_sphere_v5_summary.json`
 - `results/kmer_sphere_v5_summary.png`
 - `results/kmer_sphere_v5_summary.pdf`
+- `results/kmer_sphere_v6_identity_anchor_panel.json`
+- `results/kmer_sphere_v6_identity_anchor_audit.json`
+- `results/kmer_sphere_v6_identity_anchor_tables.json.gz`
+- `results/kmer_sphere_v6_identity_anchor_tree.nwk`
+- `results/kmer_sphere_v6_identity_anchor_summary.png`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -135,6 +142,10 @@ The frozen candidate-path v5 design is specified in
 [`docs/kmer-sphere-v5-preregistration.md`](docs/kmer-sphere-v5-preregistration.md).
 Its completed findings are summarized in
 [`docs/kmer-sphere-v5-findings.md`](docs/kmer-sphere-v5-findings.md).
+The frozen v6 identity-anchor feasibility design is specified in
+[`docs/kmer-sphere-v6-identity-anchor-preregistration.md`](docs/kmer-sphere-v6-identity-anchor-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v6-identity-anchor-findings.md`](docs/kmer-sphere-v6-identity-anchor-findings.md).
 
 This remains a mechanism research project, not a validated strain caller.
 Flow–Band v1 produced highly specific local branch calls on held-out genomic
@@ -168,3 +179,13 @@ controls. All stress-positive samples were called, but only 4/26 and 6/26
 recoverable target paths were retained. V5 therefore also rejected panel
 expansion. The unresolved stage is strain identity: local phased path presence
 must be tied to a unique, copy-aware phylogenetic branch or left unidentified.
+The v6 finite-panel audit then screened 129 source-blocked RefSeq assemblies.
+HDE04 retained 131 and HDE06 retained 51 independent two-island, copy-aware
+anchors after external challenge, demonstrating substantial coordinate-level
+identity information. The frozen audit nevertheless failed: HDE06 anchor
+survival was 69.9% rather than 80%, driven mainly by the previously unseen
+near neighbor 1A8_2, and neither target met the preregistered three-island
+redundancy rule. The guide tree also showed that HDE04 and HDE06 are not each
+other's nearest strains. Caller implementation is therefore deferred until a
+new audit tests the actual HDE04--Ncuspy 516 and HDE06--1A8_2 terminal edges or
+selects the coarser identifiable clade.
