@@ -55,6 +55,9 @@ scripts/download_v7_neighborhood_panel.sh
 uv run python kmer_sphere_v7_neighborhood_audit.py
 uv run python kmer_sphere_v8_read_validation.py --prepare-panel
 uv run python kmer_sphere_v8_read_validation.py
+uv run python kmer_sphere_v8b_aggregation.py --prepare-panel
+uv run python kmer_sphere_v8b_aggregation.py --development-only
+uv run python kmer_sphere_v8b_aggregation.py
 ```
 
 Run these commands from the repository root.
@@ -139,6 +142,11 @@ Outputs:
 - `results/kmer_sphere_v8_read_panel.json`
 - `results/kmer_sphere_v8_read_validation.json`
 - `results/kmer_sphere_v8_read_summary.png`
+- `results/kmer_sphere_v8b_aggregation_panel.json`
+- `results/kmer_sphere_v8b_development.json`
+- `results/kmer_sphere_v8b_selection.json`
+- `results/kmer_sphere_v8b_heldout.json`
+- `results/kmer_sphere_v8b_summary.png`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -178,6 +186,10 @@ The frozen v8 neighborhood-labelled paired-fragment design is specified in
 [`docs/kmer-sphere-v8-read-preregistration.md`](docs/kmer-sphere-v8-read-preregistration.md).
 Its completed findings are summarized in
 [`docs/kmer-sphere-v8-read-findings.md`](docs/kmer-sphere-v8-read-findings.md).
+The frozen v8b sparse cross-anchor aggregation design is specified in
+[`docs/kmer-sphere-v8b-aggregation-preregistration.md`](docs/kmer-sphere-v8b-aggregation-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v8b-aggregation-findings.md`](docs/kmer-sphere-v8b-aggregation-findings.md).
 
 This remains a mechanism research project, not a validated strain caller.
 Flow–Band v1 produced highly specific local branch calls on held-out genomic
@@ -253,3 +265,13 @@ was 7/14 (50%) rather than 70%; HDE06 reached 4/5 (80%). Failed low-abundance
 libraries contained phased reads across many distinct anchors but rarely two
 reads at the same anchor. Full FASTQ implementation remains deferred until a
 new sparse cross-anchor aggregation audit passes held-out controls.
+
+V8b froze 27 sparse aggregation candidates before replaying v8 as development
+data, then locked `sparse_o8_t8_c050` before opening 108 independent-seed
+held-out libraries. The rule pools exact phased fragments across at least eight
+identity anchors while limiting single-anchor concentration. It recovered all
+19 low-abundance neighborhood members, all standard and high-error members,
+and all six dual positives, with zero false calls for either absent label and
+zero calls across 18 concentration/phase controls. Every frozen gate passed,
+so the next authorized experiment is a small materialized FASTQ equivalence
+audit—not a broader strain-identity or abundance claim.
