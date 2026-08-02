@@ -60,6 +60,9 @@ uv run python kmer_sphere_v8b_aggregation.py --development-only
 uv run python kmer_sphere_v8b_aggregation.py
 uv run python kmer_sphere_v9_fastq_audit.py --prepare-panel
 uv run python kmer_sphere_v9_fastq_audit.py
+uv run python kmer_sphere_v10_validation.py --freeze-catalog
+uv run python kmer_sphere_v10_validation.py --prepare-panel
+uv run python kmer_sphere_v10_validation.py
 ```
 
 Run these commands from the repository root.
@@ -152,6 +155,10 @@ Outputs:
 - `results/kmer_sphere_v9_fastq_panel.json`
 - `results/kmer_sphere_v9_fastq_audit.json`
 - `results/kmer_sphere_v9_fastq_summary.png`
+- `results/kmer_sphere_v10_catalog_manifest.json`
+- `results/kmer_sphere_v10_panel.json`
+- `results/kmer_sphere_v10_validation.json`
+- `results/kmer_sphere_v10_summary.png`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -199,6 +206,10 @@ The frozen v9 materialized FASTQ equivalence design is specified in
 [`docs/kmer-sphere-v9-fastq-preregistration.md`](docs/kmer-sphere-v9-fastq-preregistration.md).
 Its completed findings are summarized in
 [`docs/kmer-sphere-v9-fastq-findings.md`](docs/kmer-sphere-v9-fastq-findings.md).
+The frozen v10 full-depth and catalog-delta design is specified in
+[`docs/kmer-sphere-v10-preregistration.md`](docs/kmer-sphere-v10-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v10-findings.md`](docs/kmer-sphere-v10-findings.md).
 
 This remains a mechanism research project, not a validated strain caller.
 Flow–Band v1 produced highly specific local branch calls on held-out genomic
@@ -291,3 +302,11 @@ library-by-anchor counts, all pair totals and all calls. Eight-anchor sparse
 bands called correctly while one- and two-anchor high-mass controls abstained.
 The pipeline-scale audit passed every gate and authorizes full-depth FASTQ plus
 fresh catalog-delta validation; it does not itself add biological replication.
+
+V10 restored approximately 10x materialized depth for eight biological
+sentinels. Both 0.5x, both standard, both high-error, the dual-positive and the
+background library returned exactly their expected calls; all 3,486 anchor
+counts matched the manifest oracle. The full-depth stage passed. However, the
+metadata-first current RefSeq snapshot contained zero newly eligible
+accessions relative to v7, so the catalog/open-world endpoint was correctly
+recorded as not evaluable and no open-world claim was authorized.

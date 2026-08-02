@@ -1,0 +1,366 @@
+{
+  "caller": {
+    "candidate_id": "sparse_o8_t8_c050",
+    "maximum_single_anchor_fraction": 0.5,
+    "minimum_occupied_anchors": 8,
+    "minimum_total_phased_fragments": 8,
+    "mode": "sparse_cross_anchor"
+  },
+  "catalog_delta_accessions": [],
+  "catalog_stage_predeclared_status": "not_evaluable_empty_registered_delta",
+  "experiment": "kmer_sphere_v10_full_depth_and_catalog_delta",
+  "libraries": [
+    {
+      "category": "sentinel_positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 0.5,
+          "weight": 2211732.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5,
+          "weight": 31592383.0
+        }
+      ],
+      "condition": "low",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "full_depth": true,
+      "library_id": "HDE04_low",
+      "run_order": 0,
+      "seed": 5895694615401433286,
+      "uniform_pairs": 112680
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0,
+          "weight": 33255140.0
+        }
+      ],
+      "condition": "one_anchor",
+      "control": {
+        "target": "HDE04",
+        "type": "one_anchor"
+      },
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "full_depth": false,
+      "library_id": "control_one_anchor_HDE04",
+      "run_order": 1,
+      "seed": 1047858420290619304,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "sentinel_dual",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 1.5,
+          "weight": 6635196.0
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 1.5,
+          "weight": 6530746.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0,
+          "weight": 23278598.0
+        }
+      ],
+      "condition": "dual",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "full_depth": true,
+      "library_id": "dual",
+      "run_order": 2,
+      "seed": 217908569027630360,
+      "uniform_pairs": 121481
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0,
+          "weight": 33255140.0
+        }
+      ],
+      "condition": "two_anchor",
+      "control": {
+        "target": "HDE04",
+        "type": "two_anchor"
+      },
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "full_depth": false,
+      "library_id": "control_two_anchor_HDE04",
+      "run_order": 3,
+      "seed": 5847442048248445484,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "sentinel_negative",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0,
+          "weight": 33255140.0
+        }
+      ],
+      "condition": "background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "full_depth": true,
+      "library_id": "background",
+      "run_order": 4,
+      "seed": 7190727828098851216,
+      "uniform_pairs": 110850
+    },
+    {
+      "category": "sentinel_positive",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 0.5,
+          "weight": 2176915.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5,
+          "weight": 31592383.0
+        }
+      ],
+      "condition": "low",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "full_depth": true,
+      "library_id": "HDE06_low",
+      "run_order": 5,
+      "seed": 7840318955779476558,
+      "uniform_pairs": 112564
+    },
+    {
+      "category": "sentinel_positive",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 3.0,
+          "weight": 13061493.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0,
+          "weight": 23278598.0
+        }
+      ],
+      "condition": "standard",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "full_depth": true,
+      "library_id": "HDE06_standard",
+      "run_order": 6,
+      "seed": 408677237529729996,
+      "uniform_pairs": 121133
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0,
+          "weight": 33255140.0
+        }
+      ],
+      "condition": "broad_eight",
+      "control": {
+        "target": "HDE06",
+        "type": "broad_eight"
+      },
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "full_depth": false,
+      "library_id": "control_broad_eight_HDE06",
+      "run_order": 7,
+      "seed": 690754035438632741,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "sentinel_positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 3.0,
+          "weight": 13270392.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0,
+          "weight": 23278598.0
+        }
+      ],
+      "condition": "standard",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "full_depth": true,
+      "library_id": "HDE04_standard",
+      "run_order": 8,
+      "seed": 5754728358819438621,
+      "uniform_pairs": 121830
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0,
+          "weight": 33255140.0
+        }
+      ],
+      "condition": "two_anchor",
+      "control": {
+        "target": "HDE06",
+        "type": "two_anchor"
+      },
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "full_depth": false,
+      "library_id": "control_two_anchor_HDE06",
+      "run_order": 9,
+      "seed": 1461851025593297242,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0,
+          "weight": 33255140.0
+        }
+      ],
+      "condition": "broad_eight",
+      "control": {
+        "target": "HDE04",
+        "type": "broad_eight"
+      },
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "full_depth": false,
+      "library_id": "control_broad_eight_HDE04",
+      "run_order": 10,
+      "seed": 6468563884939692311,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "sentinel_positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 3.0,
+          "weight": 13270392.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0,
+          "weight": 23278598.0
+        }
+      ],
+      "condition": "high_error",
+      "control": null,
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "full_depth": true,
+      "library_id": "HDE04_high_error",
+      "run_order": 11,
+      "seed": 1897336792891121376,
+      "uniform_pairs": 121830
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0,
+          "weight": 33255140.0
+        }
+      ],
+      "condition": "one_anchor",
+      "control": {
+        "target": "HDE06",
+        "type": "one_anchor"
+      },
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "full_depth": false,
+      "library_id": "control_one_anchor_HDE06",
+      "run_order": 12,
+      "seed": 995002617916008695,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "sentinel_positive",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 3.0,
+          "weight": 13061493.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0,
+          "weight": 23278598.0
+        }
+      ],
+      "condition": "high_error",
+      "control": null,
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "full_depth": true,
+      "library_id": "HDE06_high_error",
+      "run_order": 13,
+      "seed": 7501607015715295624,
+      "uniform_pairs": 121133
+    }
+  ],
+  "preregistration": "docs/kmer-sphere-v10-preregistration.md",
+  "schema_version": 1,
+  "seed": 20260806,
+  "source_artifacts": {
+    "catalog_manifest_sha256": "495411e3879e55bdfc3dd4f920464e579f72307c24c65172c67f06b0299005be",
+    "v8_panel_sha256": "d71ca0e551f2b1631bc0c7964edbf5d6316076e8ddae712d889b7d187d350393",
+    "v8b_selection_sha256": "ac523f4bd1853464f59b284abea4277847b520623e639c48268dc6e9e0b6534c"
+  },
+  "status": "frozen_before_v10_fastq_generation"
+}

@@ -1,0 +1,2827 @@
+{
+  "catalog_delta_accessions": [],
+  "current_eligible_assemblies": [
+    {
+      "accession": "GCF_000157935.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM15793v1",
+      "contig_count": 73,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/157/935/GCF_000157935.1_ASM15793v1/",
+      "genome_size": 3512473,
+      "organism": "Segatella copri DSM 18205",
+      "release_date": "2009-10-02"
+    },
+    {
+      "accession": "GCF_002224675.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM222467v1",
+      "contig_count": 88,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/224/675/GCF_002224675.1_ASM222467v1/",
+      "genome_size": 3920563,
+      "organism": "Segatella copri",
+      "release_date": "2017-07-24"
+    },
+    {
+      "accession": "GCF_003437315.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM343731v1",
+      "contig_count": 139,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/437/315/GCF_003437315.1_ASM343731v1/",
+      "genome_size": 3693570,
+      "organism": "Segatella copri",
+      "release_date": "2018-08-31"
+    },
+    {
+      "accession": "GCF_003438885.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM343888v1",
+      "contig_count": 148,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/438/885/GCF_003438885.1_ASM343888v1/",
+      "genome_size": 3612475,
+      "organism": "Segatella copri",
+      "release_date": "2018-08-31"
+    },
+    {
+      "accession": "GCF_003457655.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM345765v1",
+      "contig_count": 187,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/457/655/GCF_003457655.1_ASM345765v1/",
+      "genome_size": 3693028,
+      "organism": "Segatella copri",
+      "release_date": "2018-09-05"
+    },
+    {
+      "accession": "GCF_003459205.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM345920v1",
+      "contig_count": 217,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/459/205/GCF_003459205.1_ASM345920v1/",
+      "genome_size": 3868997,
+      "organism": "Segatella copri",
+      "release_date": "2018-09-05"
+    },
+    {
+      "accession": "GCF_003464975.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM346497v1",
+      "contig_count": 164,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/464/975/GCF_003464975.1_ASM346497v1/",
+      "genome_size": 3912809,
+      "organism": "Segatella copri",
+      "release_date": "2018-09-06"
+    },
+    {
+      "accession": "GCF_003465215.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM346521v1",
+      "contig_count": 197,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/465/215/GCF_003465215.1_ASM346521v1/",
+      "genome_size": 3784859,
+      "organism": "Segatella copri",
+      "release_date": "2018-09-06"
+    },
+    {
+      "accession": "GCF_003465445.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM346544v1",
+      "contig_count": 163,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/465/445/GCF_003465445.1_ASM346544v1/",
+      "genome_size": 3836054,
+      "organism": "Segatella copri",
+      "release_date": "2018-09-06"
+    },
+    {
+      "accession": "GCF_003465495.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM346549v1",
+      "contig_count": 197,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/465/495/GCF_003465495.1_ASM346549v1/",
+      "genome_size": 3692512,
+      "organism": "Segatella copri",
+      "release_date": "2018-09-06"
+    },
+    {
+      "accession": "GCF_003467935.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM346793v1",
+      "contig_count": 221,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/467/935/GCF_003467935.1_ASM346793v1/",
+      "genome_size": 3986027,
+      "organism": "Segatella copri",
+      "release_date": "2018-09-06"
+    },
+    {
+      "accession": "GCF_003471065.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM347106v1",
+      "contig_count": 237,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/471/065/GCF_003471065.1_ASM347106v1/",
+      "genome_size": 3814772,
+      "organism": "Segatella copri",
+      "release_date": "2018-09-06"
+    },
+    {
+      "accession": "GCF_003471085.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM347108v1",
+      "contig_count": 258,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/471/085/GCF_003471085.1_ASM347108v1/",
+      "genome_size": 3733692,
+      "organism": "Segatella copri",
+      "release_date": "2018-09-06"
+    },
+    {
+      "accession": "GCF_003471195.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM347119v1",
+      "contig_count": 231,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/471/195/GCF_003471195.1_ASM347119v1/",
+      "genome_size": 3756228,
+      "organism": "Segatella copri",
+      "release_date": "2018-09-06"
+    },
+    {
+      "accession": "GCF_003471795.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM347179v1",
+      "contig_count": 218,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/471/795/GCF_003471795.1_ASM347179v1/",
+      "genome_size": 3862109,
+      "organism": "Segatella copri",
+      "release_date": "2018-09-06"
+    },
+    {
+      "accession": "GCF_003474655.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM347465v1",
+      "contig_count": 171,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/474/655/GCF_003474655.1_ASM347465v1/",
+      "genome_size": 3686043,
+      "organism": "Segatella copri",
+      "release_date": "2018-09-06"
+    },
+    {
+      "accession": "GCF_009493705.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949370v1",
+      "contig_count": 84,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/493/705/GCF_009493705.1_ASM949370v1/",
+      "genome_size": 3403007,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009493745.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949374v1",
+      "contig_count": 87,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/493/745/GCF_009493745.1_ASM949374v1/",
+      "genome_size": 3410039,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009493795.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949379v1",
+      "contig_count": 85,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/493/795/GCF_009493795.1_ASM949379v1/",
+      "genome_size": 3396852,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009493805.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949380v1",
+      "contig_count": 86,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/493/805/GCF_009493805.1_ASM949380v1/",
+      "genome_size": 3402310,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009493815.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949381v1",
+      "contig_count": 91,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/493/815/GCF_009493815.1_ASM949381v1/",
+      "genome_size": 3400778,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009493825.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949382v1",
+      "contig_count": 90,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/493/825/GCF_009493825.1_ASM949382v1/",
+      "genome_size": 3404954,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009493835.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949383v1",
+      "contig_count": 86,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/493/835/GCF_009493835.1_ASM949383v1/",
+      "genome_size": 3397475,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009493895.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949389v1",
+      "contig_count": 415,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/493/895/GCF_009493895.1_ASM949389v1/",
+      "genome_size": 3911964,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009493905.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949390v1",
+      "contig_count": 119,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/493/905/GCF_009493905.1_ASM949390v1/",
+      "genome_size": 3617728,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009493935.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949393v1",
+      "contig_count": 122,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/493/935/GCF_009493935.1_ASM949393v1/",
+      "genome_size": 3808732,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009493945.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949394v1",
+      "contig_count": 123,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/493/945/GCF_009493945.1_ASM949394v1/",
+      "genome_size": 3531927,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009493955.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949395v1",
+      "contig_count": 110,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/493/955/GCF_009493955.1_ASM949395v1/",
+      "genome_size": 3567813,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009493995.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949399v1",
+      "contig_count": 180,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/493/995/GCF_009493995.1_ASM949399v1/",
+      "genome_size": 3947750,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494015.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949401v1",
+      "contig_count": 125,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/015/GCF_009494015.1_ASM949401v1/",
+      "genome_size": 3961825,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494035.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949403v1",
+      "contig_count": 95,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/035/GCF_009494035.1_ASM949403v1/",
+      "genome_size": 3584982,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494045.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949404v1",
+      "contig_count": 151,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/045/GCF_009494045.1_ASM949404v1/",
+      "genome_size": 3732972,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494055.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949405v1",
+      "contig_count": 174,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/055/GCF_009494055.1_ASM949405v1/",
+      "genome_size": 3808587,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494095.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949409v1",
+      "contig_count": 83,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/095/GCF_009494095.1_ASM949409v1/",
+      "genome_size": 3680014,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494105.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949410v1",
+      "contig_count": 74,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/105/GCF_009494105.1_ASM949410v1/",
+      "genome_size": 3684859,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494135.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949413v1",
+      "contig_count": 419,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/135/GCF_009494135.1_ASM949413v1/",
+      "genome_size": 3429348,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494145.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949414v1",
+      "contig_count": 87,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/145/GCF_009494145.1_ASM949414v1/",
+      "genome_size": 3836577,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494175.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949417v1",
+      "contig_count": 132,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/175/GCF_009494175.1_ASM949417v1/",
+      "genome_size": 3653099,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494195.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949419v1",
+      "contig_count": 118,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/195/GCF_009494195.1_ASM949419v1/",
+      "genome_size": 3685135,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494235.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949423v1",
+      "contig_count": 100,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/235/GCF_009494235.1_ASM949423v1/",
+      "genome_size": 3476354,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494245.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949424v1",
+      "contig_count": 92,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/245/GCF_009494245.1_ASM949424v1/",
+      "genome_size": 3411828,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494275.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949427v1",
+      "contig_count": 105,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/275/GCF_009494275.1_ASM949427v1/",
+      "genome_size": 3698267,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494285.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949428v1",
+      "contig_count": 116,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/285/GCF_009494285.1_ASM949428v1/",
+      "genome_size": 3726649,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494305.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949430v1",
+      "contig_count": 116,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/305/GCF_009494305.1_ASM949430v1/",
+      "genome_size": 3493032,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494335.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949433v1",
+      "contig_count": 96,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/335/GCF_009494335.1_ASM949433v1/",
+      "genome_size": 3501703,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494345.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949434v1",
+      "contig_count": 134,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/345/GCF_009494345.1_ASM949434v1/",
+      "genome_size": 3784389,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494365.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949436v1",
+      "contig_count": 111,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/365/GCF_009494365.1_ASM949436v1/",
+      "genome_size": 3819285,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494375.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949437v1",
+      "contig_count": 170,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/375/GCF_009494375.1_ASM949437v1/",
+      "genome_size": 3908415,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494395.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949439v1",
+      "contig_count": 112,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/395/GCF_009494395.1_ASM949439v1/",
+      "genome_size": 3930347,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494435.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949443v1",
+      "contig_count": 77,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/435/GCF_009494435.1_ASM949443v1/",
+      "genome_size": 3563953,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494445.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949444v1",
+      "contig_count": 131,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/445/GCF_009494445.1_ASM949444v1/",
+      "genome_size": 3642032,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494455.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949445v1",
+      "contig_count": 183,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/455/GCF_009494455.1_ASM949445v1/",
+      "genome_size": 3770953,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494475.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949447v1",
+      "contig_count": 103,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/475/GCF_009494475.1_ASM949447v1/",
+      "genome_size": 3455642,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494485.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949448v1",
+      "contig_count": 139,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/485/GCF_009494485.1_ASM949448v1/",
+      "genome_size": 3700791,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494535.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949453v1",
+      "contig_count": 109,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/535/GCF_009494535.1_ASM949453v1/",
+      "genome_size": 3469584,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494555.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949455v1",
+      "contig_count": 100,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/555/GCF_009494555.1_ASM949455v1/",
+      "genome_size": 3475156,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494565.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949456v1",
+      "contig_count": 107,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/565/GCF_009494565.1_ASM949456v1/",
+      "genome_size": 3686258,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494595.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949459v1",
+      "contig_count": 166,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/595/GCF_009494595.1_ASM949459v1/",
+      "genome_size": 4070409,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494605.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949460v1",
+      "contig_count": 93,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/605/GCF_009494605.1_ASM949460v1/",
+      "genome_size": 3389354,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494635.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949463v1",
+      "contig_count": 101,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/635/GCF_009494635.1_ASM949463v1/",
+      "genome_size": 3456768,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494655.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949465v1",
+      "contig_count": 214,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/655/GCF_009494655.1_ASM949465v1/",
+      "genome_size": 3983032,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494665.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949466v1",
+      "contig_count": 91,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/665/GCF_009494665.1_ASM949466v1/",
+      "genome_size": 3389229,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494675.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949467v1",
+      "contig_count": 110,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/675/GCF_009494675.1_ASM949467v1/",
+      "genome_size": 3687970,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494715.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949471v1",
+      "contig_count": 108,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/715/GCF_009494715.1_ASM949471v1/",
+      "genome_size": 3694876,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494735.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949473v1",
+      "contig_count": 103,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/735/GCF_009494735.1_ASM949473v1/",
+      "genome_size": 3819758,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494745.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949474v1",
+      "contig_count": 118,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/745/GCF_009494745.1_ASM949474v1/",
+      "genome_size": 3494064,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494765.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949476v1",
+      "contig_count": 123,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/765/GCF_009494765.1_ASM949476v1/",
+      "genome_size": 3802998,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494795.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949479v1",
+      "contig_count": 123,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/795/GCF_009494795.1_ASM949479v1/",
+      "genome_size": 3689500,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494805.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949480v1",
+      "contig_count": 121,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/805/GCF_009494805.1_ASM949480v1/",
+      "genome_size": 3700955,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494835.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949483v1",
+      "contig_count": 89,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/835/GCF_009494835.1_ASM949483v1/",
+      "genome_size": 3575629,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494845.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949484v1",
+      "contig_count": 93,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/845/GCF_009494845.1_ASM949484v1/",
+      "genome_size": 3661946,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494875.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949487v1",
+      "contig_count": 90,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/875/GCF_009494875.1_ASM949487v1/",
+      "genome_size": 3660141,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494885.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949488v1",
+      "contig_count": 120,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/885/GCF_009494885.1_ASM949488v1/",
+      "genome_size": 3468850,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494895.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949489v1",
+      "contig_count": 93,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/895/GCF_009494895.1_ASM949489v1/",
+      "genome_size": 3816404,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494935.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949493v1",
+      "contig_count": 115,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/935/GCF_009494935.1_ASM949493v1/",
+      "genome_size": 3492430,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494955.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949495v1",
+      "contig_count": 75,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/955/GCF_009494955.1_ASM949495v1/",
+      "genome_size": 3564393,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494975.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949497v1",
+      "contig_count": 95,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/975/GCF_009494975.1_ASM949497v1/",
+      "genome_size": 3480236,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009494985.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949498v1",
+      "contig_count": 102,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/494/985/GCF_009494985.1_ASM949498v1/",
+      "genome_size": 3388030,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009495005.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949500v1",
+      "contig_count": 98,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/495/005/GCF_009495005.1_ASM949500v1/",
+      "genome_size": 3387712,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009495035.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949503v1",
+      "contig_count": 118,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/495/035/GCF_009495035.1_ASM949503v1/",
+      "genome_size": 3533049,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009495055.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949505v1",
+      "contig_count": 129,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/495/055/GCF_009495055.1_ASM949505v1/",
+      "genome_size": 3583197,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009495075.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949507v1",
+      "contig_count": 209,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/495/075/GCF_009495075.1_ASM949507v1/",
+      "genome_size": 4256317,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009495085.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949508v1",
+      "contig_count": 119,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/495/085/GCF_009495085.1_ASM949508v1/",
+      "genome_size": 3685130,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009495095.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949509v1",
+      "contig_count": 107,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/495/095/GCF_009495095.1_ASM949509v1/",
+      "genome_size": 3391949,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009495135.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949513v1",
+      "contig_count": 113,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/495/135/GCF_009495135.1_ASM949513v1/",
+      "genome_size": 3470587,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009495155.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949515v1",
+      "contig_count": 199,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/495/155/GCF_009495155.1_ASM949515v1/",
+      "genome_size": 3759906,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009495195.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949519v1",
+      "contig_count": 96,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/495/195/GCF_009495195.1_ASM949519v1/",
+      "genome_size": 3664190,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009495205.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949520v1",
+      "contig_count": 236,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/495/205/GCF_009495205.1_ASM949520v1/",
+      "genome_size": 3670249,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009495235.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949523v1",
+      "contig_count": 126,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/495/235/GCF_009495235.1_ASM949523v1/",
+      "genome_size": 3386754,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009495255.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949525v1",
+      "contig_count": 94,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/495/255/GCF_009495255.1_ASM949525v1/",
+      "genome_size": 3569388,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009495265.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949526v1",
+      "contig_count": 121,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/495/265/GCF_009495265.1_ASM949526v1/",
+      "genome_size": 3475907,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009495285.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949528v1",
+      "contig_count": 91,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/495/285/GCF_009495285.1_ASM949528v1/",
+      "genome_size": 3394185,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009495315.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949531v1",
+      "contig_count": 92,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/495/315/GCF_009495315.1_ASM949531v1/",
+      "genome_size": 3398483,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009495335.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949533v1",
+      "contig_count": 167,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/495/335/GCF_009495335.1_ASM949533v1/",
+      "genome_size": 3905699,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009495355.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949535v1",
+      "contig_count": 100,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/495/355/GCF_009495355.1_ASM949535v1/",
+      "genome_size": 3138803,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009495365.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949536v1",
+      "contig_count": 91,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/495/365/GCF_009495365.1_ASM949536v1/",
+      "genome_size": 3395987,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009495385.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949538v1",
+      "contig_count": 91,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/495/385/GCF_009495385.1_ASM949538v1/",
+      "genome_size": 3391168,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009495405.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM949540v1",
+      "contig_count": 129,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/495/405/GCF_009495405.1_ASM949540v1/",
+      "genome_size": 3383878,
+      "organism": "Segatella copri DSM 18205",
+      "release_date": "2019-11-01"
+    },
+    {
+      "accession": "GCF_009695805.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM969580v1",
+      "contig_count": 77,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/695/805/GCF_009695805.1_ASM969580v1/",
+      "genome_size": 3513342,
+      "organism": "Segatella copri",
+      "release_date": "2019-11-22"
+    },
+    {
+      "accession": "GCF_015074785.1",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM1507478v1",
+      "contig_count": 2,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/074/785/GCF_015074785.1_ASM1507478v1/",
+      "genome_size": 3864035,
+      "organism": "Segatella copri",
+      "release_date": "2020-09-21"
+    },
+    {
+      "accession": "GCF_016803185.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM1680318v1",
+      "contig_count": 162,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/803/185/GCF_016803185.1_ASM1680318v1/",
+      "genome_size": 4127533,
+      "organism": "Segatella copri",
+      "release_date": "2021-02-02"
+    },
+    {
+      "accession": "GCF_016803255.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM1680325v1",
+      "contig_count": 185,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/803/255/GCF_016803255.1_ASM1680325v1/",
+      "genome_size": 4122125,
+      "organism": "Segatella copri",
+      "release_date": "2021-02-02"
+    },
+    {
+      "accession": "GCF_016803265.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1680326v1",
+      "contig_count": 113,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/803/265/GCF_016803265.1_ASM1680326v1/",
+      "genome_size": 3786780,
+      "organism": "Segatella copri",
+      "release_date": "2021-02-02"
+    },
+    {
+      "accession": "GCF_016803295.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM1680329v1",
+      "contig_count": 116,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/803/295/GCF_016803295.1_ASM1680329v1/",
+      "genome_size": 3736055,
+      "organism": "Segatella copri",
+      "release_date": "2021-02-02"
+    },
+    {
+      "accession": "GCF_016803435.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1680343v1",
+      "contig_count": 81,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/803/435/GCF_016803435.1_ASM1680343v1/",
+      "genome_size": 3671673,
+      "organism": "Segatella copri",
+      "release_date": "2021-02-02"
+    },
+    {
+      "accession": "GCF_018784085.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM1878408v1",
+      "contig_count": 186,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/784/085/GCF_018784085.1_ASM1878408v1/",
+      "genome_size": 3488528,
+      "organism": "Segatella copri",
+      "release_date": "2021-06-08"
+    },
+    {
+      "accession": "GCF_019052335.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1905233v1",
+      "contig_count": 227,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/052/335/GCF_019052335.1_ASM1905233v1/",
+      "genome_size": 3880120,
+      "organism": "Segatella copri",
+      "release_date": "2021-06-28"
+    },
+    {
+      "accession": "GCF_019052415.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1905241v1",
+      "contig_count": 178,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/052/415/GCF_019052415.1_ASM1905241v1/",
+      "genome_size": 3762693,
+      "organism": "Segatella copri",
+      "release_date": "2021-06-28"
+    },
+    {
+      "accession": "GCF_019127135.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1912713v1",
+      "contig_count": 221,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/127/135/GCF_019127135.1_ASM1912713v1/",
+      "genome_size": 3884802,
+      "organism": "Segatella copri",
+      "release_date": "2021-07-05"
+    },
+    {
+      "accession": "GCF_019127275.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1912727v1",
+      "contig_count": 251,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/127/275/GCF_019127275.1_ASM1912727v1/",
+      "genome_size": 4096475,
+      "organism": "Segatella copri",
+      "release_date": "2021-07-05"
+    },
+    {
+      "accession": "GCF_019127285.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1912728v1",
+      "contig_count": 193,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/127/285/GCF_019127285.1_ASM1912728v1/",
+      "genome_size": 3757268,
+      "organism": "Segatella copri",
+      "release_date": "2021-07-05"
+    },
+    {
+      "accession": "GCF_019127335.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1912733v1",
+      "contig_count": 242,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/127/335/GCF_019127335.1_ASM1912733v1/",
+      "genome_size": 4115854,
+      "organism": "Segatella copri",
+      "release_date": "2021-07-05"
+    },
+    {
+      "accession": "GCF_019127365.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1912736v1",
+      "contig_count": 260,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/127/365/GCF_019127365.1_ASM1912736v1/",
+      "genome_size": 4058048,
+      "organism": "Segatella copri",
+      "release_date": "2021-07-05"
+    },
+    {
+      "accession": "GCF_019127395.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1912739v1",
+      "contig_count": 238,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/127/395/GCF_019127395.1_ASM1912739v1/",
+      "genome_size": 4115179,
+      "organism": "Segatella copri",
+      "release_date": "2021-07-05"
+    },
+    {
+      "accession": "GCF_019127415.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1912741v1",
+      "contig_count": 188,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/127/415/GCF_019127415.1_ASM1912741v1/",
+      "genome_size": 3772541,
+      "organism": "Segatella copri",
+      "release_date": "2021-07-05"
+    },
+    {
+      "accession": "GCF_019127435.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1912743v1",
+      "contig_count": 200,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/127/435/GCF_019127435.1_ASM1912743v1/",
+      "genome_size": 3756948,
+      "organism": "Segatella copri",
+      "release_date": "2021-07-05"
+    },
+    {
+      "accession": "GCF_019127455.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1912745v1",
+      "contig_count": 174,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/127/455/GCF_019127455.1_ASM1912745v1/",
+      "genome_size": 3806865,
+      "organism": "Segatella copri",
+      "release_date": "2021-07-05"
+    },
+    {
+      "accession": "GCF_019127475.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1912747v1",
+      "contig_count": 190,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/127/475/GCF_019127475.1_ASM1912747v1/",
+      "genome_size": 3759077,
+      "organism": "Segatella copri",
+      "release_date": "2021-07-05"
+    },
+    {
+      "accession": "GCF_019127485.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1912748v1",
+      "contig_count": 265,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/127/485/GCF_019127485.1_ASM1912748v1/",
+      "genome_size": 3501268,
+      "organism": "Segatella copri",
+      "release_date": "2021-07-05"
+    },
+    {
+      "accession": "GCF_019127545.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1912754v1",
+      "contig_count": 199,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/127/545/GCF_019127545.1_ASM1912754v1/",
+      "genome_size": 3753472,
+      "organism": "Segatella copri",
+      "release_date": "2021-07-05"
+    },
+    {
+      "accession": "GCF_019127575.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1912757v1",
+      "contig_count": 389,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/127/575/GCF_019127575.1_ASM1912757v1/",
+      "genome_size": 4205061,
+      "organism": "Segatella copri",
+      "release_date": "2021-07-05"
+    },
+    {
+      "accession": "GCF_019127615.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1912761v1",
+      "contig_count": 188,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/127/615/GCF_019127615.1_ASM1912761v1/",
+      "genome_size": 3704198,
+      "organism": "Segatella copri",
+      "release_date": "2021-07-05"
+    },
+    {
+      "accession": "GCF_019127725.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1912772v1",
+      "contig_count": 193,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/127/725/GCF_019127725.1_ASM1912772v1/",
+      "genome_size": 3756461,
+      "organism": "Segatella copri",
+      "release_date": "2021-07-05"
+    },
+    {
+      "accession": "GCF_019131775.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1913177v1",
+      "contig_count": 131,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/131/775/GCF_019131775.1_ASM1913177v1/",
+      "genome_size": 3581005,
+      "organism": "Segatella copri",
+      "release_date": "2021-07-06"
+    },
+    {
+      "accession": "GCF_019249635.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1924963v1",
+      "contig_count": 101,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/249/635/GCF_019249635.1_ASM1924963v1/",
+      "genome_size": 3548547,
+      "organism": "Segatella copri",
+      "release_date": "2021-07-15"
+    },
+    {
+      "accession": "GCF_019249655.2",
+      "assembly_level": "Complete Genome",
+      "assembly_name": "ASM1924965v2",
+      "contig_count": 2,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/249/655/GCF_019249655.2_ASM1924965v2/",
+      "genome_size": 4353831,
+      "organism": "Segatella copri",
+      "release_date": "2023-11-08"
+    },
+    {
+      "accession": "GCF_019249715.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1924971v1",
+      "contig_count": 112,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/249/715/GCF_019249715.1_ASM1924971v1/",
+      "genome_size": 3479729,
+      "organism": "Segatella copri",
+      "release_date": "2021-07-15"
+    },
+    {
+      "accession": "GCF_019249755.2",
+      "assembly_level": "Complete Genome",
+      "assembly_name": "HDD05",
+      "contig_count": 5,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/249/755/GCF_019249755.2_HDD05/",
+      "genome_size": 4083567,
+      "organism": "Segatella copri",
+      "release_date": "2024-05-03"
+    },
+    {
+      "accession": "GCF_019249765.2",
+      "assembly_level": "Complete Genome",
+      "assembly_name": "P4D",
+      "contig_count": 4,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/249/765/GCF_019249765.2_P4D/",
+      "genome_size": 4004812,
+      "organism": "Segatella copri",
+      "release_date": "2024-05-03"
+    },
+    {
+      "accession": "GCF_019249795.2",
+      "assembly_level": "Chromosome",
+      "assembly_name": "P1C_raw",
+      "contig_count": 3,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/249/795/GCF_019249795.2_P1C_raw/",
+      "genome_size": 3762510,
+      "organism": "Segatella copri",
+      "release_date": "2024-08-07"
+    },
+    {
+      "accession": "GCF_019249805.2",
+      "assembly_level": "Complete Genome",
+      "assembly_name": "P4E",
+      "contig_count": 2,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/249/805/GCF_019249805.2_P4E/",
+      "genome_size": 4423464,
+      "organism": "Segatella copri",
+      "release_date": "2024-05-03"
+    },
+    {
+      "accession": "GCF_019249865.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM1924986v1",
+      "contig_count": 109,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/249/865/GCF_019249865.1_ASM1924986v1/",
+      "genome_size": 3721555,
+      "organism": "Segatella copri",
+      "release_date": "2021-07-15"
+    },
+    {
+      "accession": "GCF_020735445.1",
+      "assembly_level": "Complete Genome",
+      "assembly_name": "ASM2073544v1",
+      "contig_count": 3,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/735/445/GCF_020735445.1_ASM2073544v1/",
+      "genome_size": 3551614,
+      "organism": "Segatella copri DSM 18205",
+      "release_date": "2021-11-03"
+    },
+    {
+      "accession": "GCF_021344195.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2134419v1",
+      "contig_count": 66,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/344/195/GCF_021344195.1_ASM2134419v1/",
+      "genome_size": 3779019,
+      "organism": "Segatella copri",
+      "release_date": "2022-01-02"
+    },
+    {
+      "accession": "GCF_021347525.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2134752v1",
+      "contig_count": 286,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/347/525/GCF_021347525.1_ASM2134752v1/",
+      "genome_size": 3741922,
+      "organism": "Segatella copri",
+      "release_date": "2022-01-03"
+    },
+    {
+      "accession": "GCF_021347545.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2134754v1",
+      "contig_count": 288,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/347/545/GCF_021347545.1_ASM2134754v1/",
+      "genome_size": 4039596,
+      "organism": "Segatella copri",
+      "release_date": "2022-01-03"
+    },
+    {
+      "accession": "GCF_021347565.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2134756v1",
+      "contig_count": 513,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/347/565/GCF_021347565.1_ASM2134756v1/",
+      "genome_size": 3927814,
+      "organism": "Segatella copri",
+      "release_date": "2022-01-03"
+    },
+    {
+      "accession": "GCF_021440055.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2144005v1",
+      "contig_count": 67,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/440/055/GCF_021440055.1_ASM2144005v1/",
+      "genome_size": 3686579,
+      "organism": "Segatella copri",
+      "release_date": "2022-01-11"
+    },
+    {
+      "accession": "GCF_021531415.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2153141v1",
+      "contig_count": 170,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/531/415/GCF_021531415.1_ASM2153141v1/",
+      "genome_size": 3367825,
+      "organism": "Segatella copri",
+      "release_date": "2022-01-19"
+    },
+    {
+      "accession": "GCF_024329865.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2432986v1",
+      "contig_count": 83,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/329/865/GCF_024329865.1_ASM2432986v1/",
+      "genome_size": 3842978,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024329905.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2432990v1",
+      "contig_count": 55,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/329/905/GCF_024329905.1_ASM2432990v1/",
+      "genome_size": 3673715,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024329915.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2432991v1",
+      "contig_count": 109,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/329/915/GCF_024329915.1_ASM2432991v1/",
+      "genome_size": 3680704,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024329925.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2432992v1",
+      "contig_count": 85,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/329/925/GCF_024329925.1_ASM2432992v1/",
+      "genome_size": 3615176,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330005.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433000v1",
+      "contig_count": 52,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/005/GCF_024330005.1_ASM2433000v1/",
+      "genome_size": 3674355,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330295.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433029v1",
+      "contig_count": 82,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/295/GCF_024330295.1_ASM2433029v1/",
+      "genome_size": 3602531,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330365.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433036v1",
+      "contig_count": 85,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/365/GCF_024330365.1_ASM2433036v1/",
+      "genome_size": 3654088,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330385.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433038v1",
+      "contig_count": 110,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/385/GCF_024330385.1_ASM2433038v1/",
+      "genome_size": 3752012,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330405.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433040v1",
+      "contig_count": 157,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/405/GCF_024330405.1_ASM2433040v1/",
+      "genome_size": 3854762,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330415.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433041v1",
+      "contig_count": 145,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/415/GCF_024330415.1_ASM2433041v1/",
+      "genome_size": 3658968,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330435.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433043v1",
+      "contig_count": 88,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/435/GCF_024330435.1_ASM2433043v1/",
+      "genome_size": 3597500,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330465.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433046v1",
+      "contig_count": 103,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/465/GCF_024330465.1_ASM2433046v1/",
+      "genome_size": 3575457,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330485.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433048v1",
+      "contig_count": 122,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/485/GCF_024330485.1_ASM2433048v1/",
+      "genome_size": 3911608,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330505.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433050v1",
+      "contig_count": 124,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/505/GCF_024330505.1_ASM2433050v1/",
+      "genome_size": 3910320,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330525.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433052v1",
+      "contig_count": 66,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/525/GCF_024330525.1_ASM2433052v1/",
+      "genome_size": 3685378,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330545.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433054v1",
+      "contig_count": 130,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/545/GCF_024330545.1_ASM2433054v1/",
+      "genome_size": 3910835,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330565.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433056v1",
+      "contig_count": 106,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/565/GCF_024330565.1_ASM2433056v1/",
+      "genome_size": 3680993,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330575.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433057v1",
+      "contig_count": 109,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/575/GCF_024330575.1_ASM2433057v1/",
+      "genome_size": 3679116,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330605.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433060v1",
+      "contig_count": 104,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/605/GCF_024330605.1_ASM2433060v1/",
+      "genome_size": 3680287,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330625.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433062v1",
+      "contig_count": 109,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/625/GCF_024330625.1_ASM2433062v1/",
+      "genome_size": 3678075,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330645.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433064v1",
+      "contig_count": 70,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/645/GCF_024330645.1_ASM2433064v1/",
+      "genome_size": 3712369,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330665.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433066v1",
+      "contig_count": 83,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/665/GCF_024330665.1_ASM2433066v1/",
+      "genome_size": 3663674,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330685.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433068v1",
+      "contig_count": 64,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/685/GCF_024330685.1_ASM2433068v1/",
+      "genome_size": 3687714,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330705.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433070v1",
+      "contig_count": 69,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/705/GCF_024330705.1_ASM2433070v1/",
+      "genome_size": 3758341,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330725.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433072v1",
+      "contig_count": 66,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/725/GCF_024330725.1_ASM2433072v1/",
+      "genome_size": 3770809,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330735.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433073v1",
+      "contig_count": 68,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/735/GCF_024330735.1_ASM2433073v1/",
+      "genome_size": 3776429,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330745.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433074v1",
+      "contig_count": 74,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/745/GCF_024330745.1_ASM2433074v1/",
+      "genome_size": 3766549,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330785.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433078v1",
+      "contig_count": 106,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/785/GCF_024330785.1_ASM2433078v1/",
+      "genome_size": 3680712,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330795.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433079v1",
+      "contig_count": 62,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/795/GCF_024330795.1_ASM2433079v1/",
+      "genome_size": 3778352,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330825.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433082v1",
+      "contig_count": 53,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/825/GCF_024330825.1_ASM2433082v1/",
+      "genome_size": 3693688,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330845.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433084v1",
+      "contig_count": 65,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/845/GCF_024330845.1_ASM2433084v1/",
+      "genome_size": 3684618,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330865.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433086v1",
+      "contig_count": 104,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/865/GCF_024330865.1_ASM2433086v1/",
+      "genome_size": 3679328,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330875.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433087v1",
+      "contig_count": 86,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/875/GCF_024330875.1_ASM2433087v1/",
+      "genome_size": 3675783,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330905.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433090v1",
+      "contig_count": 89,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/905/GCF_024330905.1_ASM2433090v1/",
+      "genome_size": 3609956,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024330985.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433098v1",
+      "contig_count": 83,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/330/985/GCF_024330985.1_ASM2433098v1/",
+      "genome_size": 3794141,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024331165.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433116v1",
+      "contig_count": 60,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/331/165/GCF_024331165.1_ASM2433116v1/",
+      "genome_size": 3685093,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_024331205.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2433120v1",
+      "contig_count": 64,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/331/205/GCF_024331205.1_ASM2433120v1/",
+      "genome_size": 3777706,
+      "organism": "Segatella copri",
+      "release_date": "2022-07-19"
+    },
+    {
+      "accession": "GCF_025151535.1",
+      "assembly_level": "Complete Genome",
+      "assembly_name": "ASM2515153v1",
+      "contig_count": 1,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/151/535/GCF_025151535.1_ASM2515153v1/",
+      "genome_size": 3325514,
+      "organism": "Segatella copri DSM 18205",
+      "release_date": "2022-09-12"
+    },
+    {
+      "accession": "GCF_026015265.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601526v1",
+      "contig_count": 6,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/265/GCF_026015265.1_ASM2601526v1/",
+      "genome_size": 3816070,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015285.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601528v1",
+      "contig_count": 4,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/285/GCF_026015285.1_ASM2601528v1/",
+      "genome_size": 4231873,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015295.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601529v1",
+      "contig_count": 9,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/295/GCF_026015295.1_ASM2601529v1/",
+      "genome_size": 4131409,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015325.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601532v1",
+      "contig_count": 3,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/325/GCF_026015325.1_ASM2601532v1/",
+      "genome_size": 3622149,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015345.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601534v1",
+      "contig_count": 5,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/345/GCF_026015345.1_ASM2601534v1/",
+      "genome_size": 4230566,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015365.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601536v1",
+      "contig_count": 10,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/365/GCF_026015365.1_ASM2601536v1/",
+      "genome_size": 3995384,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015385.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601538v1",
+      "contig_count": 4,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/385/GCF_026015385.1_ASM2601538v1/",
+      "genome_size": 3915656,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015395.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601539v1",
+      "contig_count": 2,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/395/GCF_026015395.1_ASM2601539v1/",
+      "genome_size": 3491451,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015425.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601542v1",
+      "contig_count": 52,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/425/GCF_026015425.1_ASM2601542v1/",
+      "genome_size": 3795621,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015445.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601544v1",
+      "contig_count": 3,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/445/GCF_026015445.1_ASM2601544v1/",
+      "genome_size": 3622251,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015465.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601546v1",
+      "contig_count": 14,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/465/GCF_026015465.1_ASM2601546v1/",
+      "genome_size": 3839639,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015485.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601548v1",
+      "contig_count": 6,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/485/GCF_026015485.1_ASM2601548v1/",
+      "genome_size": 4302361,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015505.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601550v1",
+      "contig_count": 2,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/505/GCF_026015505.1_ASM2601550v1/",
+      "genome_size": 3889538,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015515.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601551v1",
+      "contig_count": 10,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/515/GCF_026015515.1_ASM2601551v1/",
+      "genome_size": 3640985,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015545.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601554v1",
+      "contig_count": 3,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/545/GCF_026015545.1_ASM2601554v1/",
+      "genome_size": 3636462,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015565.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601556v1",
+      "contig_count": 9,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/565/GCF_026015565.1_ASM2601556v1/",
+      "genome_size": 3847590,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015575.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601557v1",
+      "contig_count": 8,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/575/GCF_026015575.1_ASM2601557v1/",
+      "genome_size": 3726408,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015605.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601560v1",
+      "contig_count": 4,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/605/GCF_026015605.1_ASM2601560v1/",
+      "genome_size": 3893667,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015625.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601562v1",
+      "contig_count": 2,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/625/GCF_026015625.1_ASM2601562v1/",
+      "genome_size": 3909735,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015645.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601564v1",
+      "contig_count": 6,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/645/GCF_026015645.1_ASM2601564v1/",
+      "genome_size": 3761241,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015665.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601566v1",
+      "contig_count": 2,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/665/GCF_026015665.1_ASM2601566v1/",
+      "genome_size": 3579976,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015675.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601567v1",
+      "contig_count": 14,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/675/GCF_026015675.1_ASM2601567v1/",
+      "genome_size": 4069667,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015685.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601568v1",
+      "contig_count": 21,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/685/GCF_026015685.1_ASM2601568v1/",
+      "genome_size": 4139778,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015725.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601572v1",
+      "contig_count": 79,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/725/GCF_026015725.1_ASM2601572v1/",
+      "genome_size": 3559675,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015735.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601573v1",
+      "contig_count": 2,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/735/GCF_026015735.1_ASM2601573v1/",
+      "genome_size": 3743638,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015765.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601576v1",
+      "contig_count": 6,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/765/GCF_026015765.1_ASM2601576v1/",
+      "genome_size": 3741391,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026015775.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2601577v1",
+      "contig_count": 77,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/015/775/GCF_026015775.1_ASM2601577v1/",
+      "genome_size": 3695405,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-06"
+    },
+    {
+      "accession": "GCF_026095215.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2609521v1",
+      "contig_count": 10,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/095/215/GCF_026095215.1_ASM2609521v1/",
+      "genome_size": 4135515,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-08"
+    },
+    {
+      "accession": "GCF_026095235.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM2609523v1",
+      "contig_count": 16,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/095/235/GCF_026095235.1_ASM2609523v1/",
+      "genome_size": 4136228,
+      "organism": "Segatella copri",
+      "release_date": "2022-11-08"
+    },
+    {
+      "accession": "GCF_027664145.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM2766414v1",
+      "contig_count": 217,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/664/145/GCF_027664145.1_ASM2766414v1/",
+      "genome_size": 3880724,
+      "organism": "Segatella copri",
+      "release_date": "2023-01-11"
+    },
+    {
+      "accession": "GCF_027671335.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM2767133v1",
+      "contig_count": 248,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/671/335/GCF_027671335.1_ASM2767133v1/",
+      "genome_size": 4106291,
+      "organism": "Segatella copri",
+      "release_date": "2023-01-11"
+    },
+    {
+      "accession": "GCF_032450655.1",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM3245065v1",
+      "contig_count": 11,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/032/450/655/GCF_032450655.1_ASM3245065v1/",
+      "genome_size": 4438848,
+      "organism": "Segatella copri",
+      "release_date": "2023-10-06"
+    },
+    {
+      "accession": "GCF_032451715.1",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM3245171v1",
+      "contig_count": 13,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/032/451/715/GCF_032451715.1_ASM3245171v1/",
+      "genome_size": 4231262,
+      "organism": "Segatella copri",
+      "release_date": "2023-10-06"
+    },
+    {
+      "accession": "GCF_032452275.1",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM3245227v1",
+      "contig_count": 11,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/032/452/275/GCF_032452275.1_ASM3245227v1/",
+      "genome_size": 4250144,
+      "organism": "Segatella copri",
+      "release_date": "2023-10-06"
+    },
+    {
+      "accession": "GCF_032452555.1",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM3245255v1",
+      "contig_count": 49,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/032/452/555/GCF_032452555.1_ASM3245255v1/",
+      "genome_size": 4454319,
+      "organism": "Segatella copri",
+      "release_date": "2023-10-06"
+    },
+    {
+      "accession": "GCF_032452695.1",
+      "assembly_level": "Chromosome",
+      "assembly_name": "ASM3245269v1",
+      "contig_count": 57,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/032/452/695/GCF_032452695.1_ASM3245269v1/",
+      "genome_size": 4679183,
+      "organism": "Segatella copri",
+      "release_date": "2023-10-06"
+    },
+    {
+      "accession": "GCF_032490455.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM3249045v1",
+      "contig_count": 37,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/032/490/455/GCF_032490455.1_ASM3249045v1/",
+      "genome_size": 4259909,
+      "organism": "Segatella copri",
+      "release_date": "2023-10-11"
+    },
+    {
+      "accession": "GCF_032490515.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM3249051v1",
+      "contig_count": 50,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/032/490/515/GCF_032490515.1_ASM3249051v1/",
+      "genome_size": 4297188,
+      "organism": "Segatella copri",
+      "release_date": "2023-10-11"
+    },
+    {
+      "accession": "GCF_032490555.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "ASM3249055v1",
+      "contig_count": 50,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/032/490/555/GCF_032490555.1_ASM3249055v1/",
+      "genome_size": 4308217,
+      "organism": "Segatella copri",
+      "release_date": "2023-10-11"
+    },
+    {
+      "accession": "GCF_036937995.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693799v1",
+      "contig_count": 115,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/937/995/GCF_036937995.1_ASM3693799v1/",
+      "genome_size": 4133055,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938015.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693801v1",
+      "contig_count": 79,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/015/GCF_036938015.1_ASM3693801v1/",
+      "genome_size": 3856189,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938025.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693802v1",
+      "contig_count": 77,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/025/GCF_036938025.1_ASM3693802v1/",
+      "genome_size": 3700486,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938045.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693804v1",
+      "contig_count": 167,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/045/GCF_036938045.1_ASM3693804v1/",
+      "genome_size": 3723507,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938075.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693807v1",
+      "contig_count": 147,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/075/GCF_036938075.1_ASM3693807v1/",
+      "genome_size": 3658545,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938095.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693809v1",
+      "contig_count": 278,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/095/GCF_036938095.1_ASM3693809v1/",
+      "genome_size": 3753984,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938135.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693813v1",
+      "contig_count": 95,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/135/GCF_036938135.1_ASM3693813v1/",
+      "genome_size": 3659759,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938155.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693815v1",
+      "contig_count": 71,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/155/GCF_036938155.1_ASM3693815v1/",
+      "genome_size": 3635894,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938175.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693817v1",
+      "contig_count": 104,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/175/GCF_036938175.1_ASM3693817v1/",
+      "genome_size": 3548441,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938195.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693819v1",
+      "contig_count": 164,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/195/GCF_036938195.1_ASM3693819v1/",
+      "genome_size": 3635398,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938215.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693821v1",
+      "contig_count": 115,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/215/GCF_036938215.1_ASM3693821v1/",
+      "genome_size": 3613654,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938235.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693823v1",
+      "contig_count": 107,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/235/GCF_036938235.1_ASM3693823v1/",
+      "genome_size": 3548900,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938255.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693825v1",
+      "contig_count": 134,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/255/GCF_036938255.1_ASM3693825v1/",
+      "genome_size": 3599591,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938275.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693827v1",
+      "contig_count": 134,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/275/GCF_036938275.1_ASM3693827v1/",
+      "genome_size": 3599530,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938295.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693829v1",
+      "contig_count": 109,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/295/GCF_036938295.1_ASM3693829v1/",
+      "genome_size": 3479217,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938315.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693831v1",
+      "contig_count": 114,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/315/GCF_036938315.1_ASM3693831v1/",
+      "genome_size": 3614099,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938325.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693832v1",
+      "contig_count": 113,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/325/GCF_036938325.1_ASM3693832v1/",
+      "genome_size": 3480337,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938355.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693835v1",
+      "contig_count": 96,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/355/GCF_036938355.1_ASM3693835v1/",
+      "genome_size": 3767451,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938375.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693837v1",
+      "contig_count": 99,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/375/GCF_036938375.1_ASM3693837v1/",
+      "genome_size": 3830728,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938395.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693839v1",
+      "contig_count": 117,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/395/GCF_036938395.1_ASM3693839v1/",
+      "genome_size": 3967182,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938415.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693841v1",
+      "contig_count": 107,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/415/GCF_036938415.1_ASM3693841v1/",
+      "genome_size": 3865539,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938435.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693843v1",
+      "contig_count": 114,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/435/GCF_036938435.1_ASM3693843v1/",
+      "genome_size": 3865293,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938455.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693845v1",
+      "contig_count": 28,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/455/GCF_036938455.1_ASM3693845v1/",
+      "genome_size": 3677146,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938475.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693847v1",
+      "contig_count": 97,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/475/GCF_036938475.1_ASM3693847v1/",
+      "genome_size": 3585534,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938495.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693849v1",
+      "contig_count": 26,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/495/GCF_036938495.1_ASM3693849v1/",
+      "genome_size": 3676760,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938515.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693851v1",
+      "contig_count": 29,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/515/GCF_036938515.1_ASM3693851v1/",
+      "genome_size": 3677689,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938535.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693853v1",
+      "contig_count": 102,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/535/GCF_036938535.1_ASM3693853v1/",
+      "genome_size": 3725084,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938555.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693855v1",
+      "contig_count": 112,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/555/GCF_036938555.1_ASM3693855v1/",
+      "genome_size": 3725661,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_036938575.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM3693857v1",
+      "contig_count": 102,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/938/575/GCF_036938575.1_ASM3693857v1/",
+      "genome_size": 3748279,
+      "organism": "Segatella copri",
+      "release_date": "2024-03-01"
+    },
+    {
+      "accession": "GCF_040097505.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM4009750v1",
+      "contig_count": 89,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/097/505/GCF_040097505.1_ASM4009750v1/",
+      "genome_size": 3356720,
+      "organism": "Segatella copri",
+      "release_date": "2024-06-07"
+    },
+    {
+      "accession": "GCF_050313335.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5031333v1",
+      "contig_count": 148,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/313/335/GCF_050313335.1_ASM5031333v1/",
+      "genome_size": 3368666,
+      "organism": "Segatella copri",
+      "release_date": "2025-05-11"
+    },
+    {
+      "accession": "GCF_050313675.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5031367v1",
+      "contig_count": 262,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/313/675/GCF_050313675.1_ASM5031367v1/",
+      "genome_size": 3915493,
+      "organism": "Segatella copri",
+      "release_date": "2025-05-11"
+    },
+    {
+      "accession": "GCF_050314935.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5031493v1",
+      "contig_count": 71,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/314/935/GCF_050314935.1_ASM5031493v1/",
+      "genome_size": 3375311,
+      "organism": "Segatella copri",
+      "release_date": "2025-05-11"
+    },
+    {
+      "accession": "GCF_051861795.1",
+      "assembly_level": "Complete Genome",
+      "assembly_name": "ASM5186179v1",
+      "contig_count": 3,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/051/861/795/GCF_051861795.1_ASM5186179v1/",
+      "genome_size": 4113920,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-07"
+    },
+    {
+      "accession": "GCF_051861805.1",
+      "assembly_level": "Complete Genome",
+      "assembly_name": "ASM5186180v1",
+      "contig_count": 3,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/051/861/805/GCF_051861805.1_ASM5186180v1/",
+      "genome_size": 3753255,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-07"
+    },
+    {
+      "accession": "GCF_051861815.1",
+      "assembly_level": "Complete Genome",
+      "assembly_name": "ASM5186181v1",
+      "contig_count": 4,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/051/861/815/GCF_051861815.1_ASM5186181v1/",
+      "genome_size": 4246773,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-07"
+    },
+    {
+      "accession": "GCF_052063515.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5206351v1",
+      "contig_count": 120,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/063/515/GCF_052063515.1_ASM5206351v1/",
+      "genome_size": 3608370,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-16"
+    },
+    {
+      "accession": "GCF_052063775.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5206377v1",
+      "contig_count": 218,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/063/775/GCF_052063775.1_ASM5206377v1/",
+      "genome_size": 3763978,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-16"
+    },
+    {
+      "accession": "GCF_052064315.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5206431v1",
+      "contig_count": 176,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/064/315/GCF_052064315.1_ASM5206431v1/",
+      "genome_size": 3585767,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-16"
+    },
+    {
+      "accession": "GCF_052064565.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5206456v1",
+      "contig_count": 110,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/064/565/GCF_052064565.1_ASM5206456v1/",
+      "genome_size": 3418803,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-16"
+    },
+    {
+      "accession": "GCF_052064675.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5206467v1",
+      "contig_count": 119,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/064/675/GCF_052064675.1_ASM5206467v1/",
+      "genome_size": 3598972,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-16"
+    },
+    {
+      "accession": "GCF_052064705.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5206470v1",
+      "contig_count": 99,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/064/705/GCF_052064705.1_ASM5206470v1/",
+      "genome_size": 3345210,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-16"
+    },
+    {
+      "accession": "GCF_052066175.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5206617v1",
+      "contig_count": 166,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/066/175/GCF_052066175.1_ASM5206617v1/",
+      "genome_size": 3512613,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-16"
+    },
+    {
+      "accession": "GCF_052067295.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5206729v1",
+      "contig_count": 109,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/067/295/GCF_052067295.1_ASM5206729v1/",
+      "genome_size": 3698947,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-16"
+    },
+    {
+      "accession": "GCF_052116645.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5211664v1",
+      "contig_count": 184,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/116/645/GCF_052116645.1_ASM5211664v1/",
+      "genome_size": 3613474,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-18"
+    },
+    {
+      "accession": "GCF_052117425.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5211742v1",
+      "contig_count": 153,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/117/425/GCF_052117425.1_ASM5211742v1/",
+      "genome_size": 3838148,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-18"
+    },
+    {
+      "accession": "GCF_052117445.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5211744v1",
+      "contig_count": 156,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/117/445/GCF_052117445.1_ASM5211744v1/",
+      "genome_size": 3838086,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-18"
+    },
+    {
+      "accession": "GCF_052117545.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5211754v1",
+      "contig_count": 141,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/117/545/GCF_052117545.1_ASM5211754v1/",
+      "genome_size": 3838861,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-18"
+    },
+    {
+      "accession": "GCF_052117765.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5211776v1",
+      "contig_count": 144,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/117/765/GCF_052117765.1_ASM5211776v1/",
+      "genome_size": 3837738,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-18"
+    },
+    {
+      "accession": "GCF_052118365.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5211836v1",
+      "contig_count": 134,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/118/365/GCF_052118365.1_ASM5211836v1/",
+      "genome_size": 3509064,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-18"
+    },
+    {
+      "accession": "GCF_052118385.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5211838v1",
+      "contig_count": 136,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/118/385/GCF_052118385.1_ASM5211838v1/",
+      "genome_size": 3570754,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-18"
+    },
+    {
+      "accession": "GCF_052122175.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5212217v1",
+      "contig_count": 230,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/122/175/GCF_052122175.1_ASM5212217v1/",
+      "genome_size": 3824215,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-18"
+    },
+    {
+      "accession": "GCF_052122295.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5212229v1",
+      "contig_count": 214,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/122/295/GCF_052122295.1_ASM5212229v1/",
+      "genome_size": 3732599,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-18"
+    },
+    {
+      "accession": "GCF_052122505.1",
+      "assembly_level": "Contig",
+      "assembly_name": "ASM5212250v1",
+      "contig_count": 220,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/052/122/505/GCF_052122505.1_ASM5212250v1/",
+      "genome_size": 3817077,
+      "organism": "Segatella copri",
+      "release_date": "2025-08-18"
+    },
+    {
+      "accession": "GCF_054890165.1",
+      "assembly_level": "Complete Genome",
+      "assembly_name": "ASM5489016v1",
+      "contig_count": 1,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/054/890/165/GCF_054890165.1_ASM5489016v1/",
+      "genome_size": 3779749,
+      "organism": "Segatella copri",
+      "release_date": "2026-02-02"
+    },
+    {
+      "accession": "GCF_902167755.1",
+      "assembly_level": "Contig",
+      "assembly_name": "NZ_Prevotella_copri_PS131S11_mod",
+      "contig_count": 213,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/167/755/GCF_902167755.1_NZ_Prevotella_copri_PS131S11_mod/",
+      "genome_size": 4130666,
+      "organism": "Segatella copri DSM 18205",
+      "release_date": "2019-07-19"
+    },
+    {
+      "accession": "GCF_902399905.1",
+      "assembly_level": "Scaffold",
+      "assembly_name": "UHGG_MGYG-HGUT-03697",
+      "contig_count": 192,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/399/905/GCF_902399905.1_UHGG_MGYG-HGUT-03697/",
+      "genome_size": 3900702,
+      "organism": "Segatella copri",
+      "release_date": "2019-08-16"
+    },
+    {
+      "accession": "GCF_949820605.1",
+      "assembly_level": "Contig",
+      "assembly_name": "Prevotella_copri_Bg131",
+      "contig_count": 11,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/820/605/GCF_949820605.1_Prevotella_copri_Bg131/",
+      "genome_size": 4110205,
+      "organism": "Segatella copri",
+      "release_date": "2023-08-19"
+    },
+    {
+      "accession": "GCF_949820615.1",
+      "assembly_level": "Contig",
+      "assembly_name": "Prevotella_copri_Bg2C6",
+      "contig_count": 6,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/820/615/GCF_949820615.1_Prevotella_copri_Bg2C6/",
+      "genome_size": 4009320,
+      "organism": "Segatella copri",
+      "release_date": "2023-08-19"
+    },
+    {
+      "accession": "GCF_949820625.1",
+      "assembly_level": "Contig",
+      "assembly_name": "Prevotella_copri_Bg2H3",
+      "contig_count": 8,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/820/625/GCF_949820625.1_Prevotella_copri_Bg2H3/",
+      "genome_size": 4250208,
+      "organism": "Segatella copri",
+      "release_date": "2023-08-19"
+    },
+    {
+      "accession": "GCF_949820635.1",
+      "assembly_level": "Contig",
+      "assembly_name": "Prevotella_copri_BgG5_1",
+      "contig_count": 4,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/820/635/GCF_949820635.1_Prevotella_copri_BgG5_1/",
+      "genome_size": 4067075,
+      "organism": "Segatella copri",
+      "release_date": "2023-08-19"
+    },
+    {
+      "accession": "GCF_949820645.1",
+      "assembly_level": "Contig",
+      "assembly_name": "Prevotella_copri_BgF5_2",
+      "contig_count": 10,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/820/645/GCF_949820645.1_Prevotella_copri_BgF5_2/",
+      "genome_size": 3584600,
+      "organism": "Segatella copri",
+      "release_date": "2023-08-19"
+    },
+    {
+      "accession": "GCF_949820655.1",
+      "assembly_level": "Contig",
+      "assembly_name": "Prevotella_copri_BgD5_2",
+      "contig_count": 3,
+      "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/820/655/GCF_949820655.1_Prevotella_copri_BgD5_2/",
+      "genome_size": 3579736,
+      "organism": "Segatella copri",
+      "release_date": "2023-08-19"
+    }
+  ],
+  "current_eligible_count": 279,
+  "eligibility": {
+    "historical_species_taxid": 165179,
+    "maximum_genome_bp": 5000000,
+    "minimum_genome_bp": 3000000,
+    "organism_prefix": "Segatella copri",
+    "version_status": "latest"
+  },
+  "experiment": "kmer_sphere_v10_refseq_catalog_freeze",
+  "no_longer_current_accessions": [
+    "GCF_003439165.1",
+    "GCF_003459305.1",
+    "GCF_003463005.1",
+    "GCF_003472885.1",
+    "GCF_003473935.1",
+    "GCF_052338525.1",
+    "GCF_052349145.1",
+    "GCF_052350985.1",
+    "GCF_052356565.1",
+    "GCF_052358445.1",
+    "GCF_052368925.1",
+    "GCF_052370395.1",
+    "GCF_964244035.1"
+  ],
+  "schema_version": 1,
+  "sequence_retrieval_authorized": false,
+  "snapshot_date": "2026-08-02",
+  "source": "NCBI RefSeq bacteria assembly_summary.txt",
+  "source_sha256": "5fecc4a81f80f69784ca7eef664c031e0cad53e6a4aba9fb2fffdbf8964c71d1",
+  "status": "frozen_before_catalog_delta_sequence_retrieval",
+  "v7_accession_count": 292,
+  "v7_panel_sha256": "08d767506757fee92e2f275e2009200f7016c0f4a1279b1b7ff8de1f030bb86a"
+}
