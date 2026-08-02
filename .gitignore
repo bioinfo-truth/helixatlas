@@ -7,6 +7,7 @@ __pycache__/
 data/**/segatella_mix_R*.fastq.gz
 data/**/segatella_synthetic_haplotypes.fasta
 data/ncbi/
+data/v9/
 
 # Repeated sensitivity-run artifacts; top-level summaries remain tracked
 results/*/

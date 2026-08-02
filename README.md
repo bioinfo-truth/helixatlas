@@ -58,6 +58,8 @@ uv run python kmer_sphere_v8_read_validation.py
 uv run python kmer_sphere_v8b_aggregation.py --prepare-panel
 uv run python kmer_sphere_v8b_aggregation.py --development-only
 uv run python kmer_sphere_v8b_aggregation.py
+uv run python kmer_sphere_v9_fastq_audit.py --prepare-panel
+uv run python kmer_sphere_v9_fastq_audit.py
 ```
 
 Run these commands from the repository root.
@@ -147,6 +149,9 @@ Outputs:
 - `results/kmer_sphere_v8b_selection.json`
 - `results/kmer_sphere_v8b_heldout.json`
 - `results/kmer_sphere_v8b_summary.png`
+- `results/kmer_sphere_v9_fastq_panel.json`
+- `results/kmer_sphere_v9_fastq_audit.json`
+- `results/kmer_sphere_v9_fastq_summary.png`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -190,6 +195,10 @@ The frozen v8b sparse cross-anchor aggregation design is specified in
 [`docs/kmer-sphere-v8b-aggregation-preregistration.md`](docs/kmer-sphere-v8b-aggregation-preregistration.md).
 Its completed findings are summarized in
 [`docs/kmer-sphere-v8b-aggregation-findings.md`](docs/kmer-sphere-v8b-aggregation-findings.md).
+The frozen v9 materialized FASTQ equivalence design is specified in
+[`docs/kmer-sphere-v9-fastq-preregistration.md`](docs/kmer-sphere-v9-fastq-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v9-fastq-findings.md`](docs/kmer-sphere-v9-fastq-findings.md).
 
 This remains a mechanism research project, not a validated strain caller.
 Flow–Band v1 produced highly specific local branch calls on held-out genomic
@@ -275,3 +284,10 @@ and all six dual positives, with zero false calls for either absent label and
 zero calls across 18 concentration/phase controls. Every frozen gate passed,
 so the next authorized experiment is a small materialized FASTQ equivalence
 audit—not a broader strain-identity or abundance claim.
+
+V9 then materialized 19 paired gzip FASTQ libraries from shared seeded
+fragment manifests. Manifest-oracle and FASTQ paths agreed on all 4,731
+library-by-anchor counts, all pair totals and all calls. Eight-anchor sparse
+bands called correctly while one- and two-anchor high-mass controls abstained.
+The pipeline-scale audit passed every gate and authorizes full-depth FASTQ plus
+fresh catalog-delta validation; it does not itself add biological replication.
