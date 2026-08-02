@@ -1,0 +1,335 @@
+{
+  "advance_to_neighborhood_read_validation": true,
+  "all_pass": true,
+  "experiment": "kmer_sphere_v7_quality_aware_neighborhood_edge",
+  "limitations": [
+    "The distance graph is operational and is not a recombination-aware phylogeny.",
+    "The same catalog supplied scope definition and exact audit; a future temporal cohort remains required.",
+    "Presence-only genomes can invalidate markers but their absences do not confirm uniqueness.",
+    "Coordinate feasibility does not establish read-level performance or abundance calibration."
+  ],
+  "panel": {
+    "assemblies": 292,
+    "core_reference_quality": 287,
+    "graph_sha256": "4d31c91e4cc01000ac152e764ddba48b02bcc644969ed7e95ab3e11a2674efe7",
+    "panel_sha256": "08d767506757fee92e2f275e2009200f7016c0f4a1279b1b7ff8de1f030bb86a",
+    "presence_only_quality": 5,
+    "tables_sha256": "2e5adc10d053946b60f8ef0d2216d1b92c520fa2a434641aeff8b3b3c8ea08f6"
+  },
+  "parameters": {
+    "anchor_bp": 150,
+    "marker_k": 31,
+    "minimum_anchor_separation": 10000,
+    "minimum_anchor_survival": 0.8,
+    "minimum_core_prevalence": 0.8,
+    "minimum_islands": 2,
+    "minimum_marker_span": 60,
+    "minimum_markers_per_island": 3,
+    "minimum_submitter_support": 3,
+    "minimum_surviving_anchors": 12
+  },
+  "preregistration": "docs/kmer-sphere-v7-neighborhood-preregistration.md",
+  "resource": {
+    "elapsed_seconds": 273.82618070812896,
+    "peak_rss_gb": 1.6441497802734375
+  },
+  "schema_version": 1,
+  "status": "complete",
+  "targets": {
+    "HDE04": {
+      "accession": "GCF_019249805.2",
+      "boundary": {
+        "after_neighbor_rank": 45,
+        "gap": 0.162353515625,
+        "left_distance": 0.66357421875,
+        "right_distance": 0.825927734375
+      },
+      "gate_summary": {
+        "all_pass": true,
+        "gates": {
+          "anchor_structure_violations": {
+            "pass": true,
+            "threshold": 0,
+            "value": 0
+          },
+          "minimum_neighborhood_boundary_gap": {
+            "pass": true,
+            "threshold": 0.1,
+            "value": 0.162353515625
+          },
+          "minimum_surviving_anchors": {
+            "pass": true,
+            "threshold": 12,
+            "value": 108
+          },
+          "presence_only_survival_fraction": {
+            "pass": true,
+            "threshold": 0.8,
+            "value": 1.0
+          },
+          "prior_window_overlap_count": {
+            "pass": true,
+            "threshold": 0,
+            "value": 0
+          },
+          "scope_rule_violations": {
+            "pass": true,
+            "threshold": 0,
+            "value": 0
+          }
+        },
+        "presence_only_surviving_anchors": 108,
+        "reference_selected_anchors": 108,
+        "survival_fraction": 1.0
+      },
+      "marker_metrics": {
+        "core_neighborhood_members": 46,
+        "marker_survival_fraction": 0.9997162254080072,
+        "minimum_core_member_support": 37,
+        "presence_only_core_support_histogram": {
+          "37": 27958,
+          "38": 30940,
+          "39": 35201,
+          "40": 37707,
+          "41": 44313,
+          "42": 54036,
+          "43": 58555,
+          "44": 42372,
+          "45": 54976,
+          "46": 75445
+        },
+        "presence_only_marker_codes_sha256": "2821cebbf695f607ae6851af7de0ade838fd657ecf26bbb7114afa5a401895ab",
+        "presence_only_submitter_support_histogram": {
+          "10": 38759,
+          "11": 89516,
+          "12": 159816,
+          "13": 160071,
+          "7": 4,
+          "8": 1792,
+          "9": 11545
+        },
+        "presence_only_surviving_markers": 461503,
+        "reference_core_support_histogram": {
+          "37": 27996,
+          "38": 30940,
+          "39": 35203,
+          "40": 37714,
+          "41": 44316,
+          "42": 54046,
+          "43": 58586,
+          "44": 42394,
+          "45": 54980,
+          "46": 75459
+        },
+        "reference_edge_markers": 461634,
+        "reference_marker_codes_sha256": "d2e8294651111df86ef69f92ad632be92213a43b9a451ba224b94a9c9544033e",
+        "reference_submitter_support_histogram": {
+          "10": 38770,
+          "11": 89549,
+          "12": 159857,
+          "13": 160107,
+          "7": 4,
+          "8": 1792,
+          "9": 11555
+        },
+        "target_candidate_codes_sha256": "c626531597f1b16457ed391a7349d2582c9c539d6b9ea0e8d4ad68163f089d73",
+        "target_single_copy_candidates": 4024168
+      },
+      "neighborhood_members": [
+        "GCF_002224675.1",
+        "GCF_009493895.1",
+        "GCF_009494375.1",
+        "GCF_009494655.1",
+        "GCF_009495335.1",
+        "GCF_019249805.2",
+        "GCF_021347525.1",
+        "GCF_021347565.1",
+        "GCF_024329925.1",
+        "GCF_024330295.1",
+        "GCF_024330365.1",
+        "GCF_024330435.1",
+        "GCF_024330665.1",
+        "GCF_024330875.1",
+        "GCF_024330905.1",
+        "GCF_026015685.1",
+        "GCF_026095215.1",
+        "GCF_026095235.1",
+        "GCF_027664145.1",
+        "GCF_027671335.1",
+        "GCF_050313335.1",
+        "GCF_050314935.1",
+        "GCF_052063515.1",
+        "GCF_052063775.1",
+        "GCF_052064315.1",
+        "GCF_052064565.1",
+        "GCF_052064675.1",
+        "GCF_052064705.1",
+        "GCF_052066175.1",
+        "GCF_052116645.1",
+        "GCF_052117425.1",
+        "GCF_052117445.1",
+        "GCF_052117545.1",
+        "GCF_052117765.1",
+        "GCF_052118365.1",
+        "GCF_052118385.1",
+        "GCF_052122175.1",
+        "GCF_052122295.1",
+        "GCF_052122505.1",
+        "GCF_052338525.1",
+        "GCF_052350985.1",
+        "GCF_052356565.1",
+        "GCF_052358445.1",
+        "GCF_054890165.1",
+        "GCF_902399905.1",
+        "GCF_949820635.1"
+      ],
+      "neighborhood_size": 46,
+      "presence_only_overlap": [
+        {
+          "accession": "GCF_003463005.1",
+          "fraction_of_reference_markers": 0.0001148095677528085,
+          "label": "OF03-3",
+          "shared_reference_markers": 53
+        },
+        {
+          "accession": "GCF_003472885.1",
+          "fraction_of_reference_markers": 8.448251211999116e-05,
+          "label": "AF43-2",
+          "shared_reference_markers": 39
+        },
+        {
+          "accession": "GCF_003459305.1",
+          "fraction_of_reference_markers": 8.015007560101725e-05,
+          "label": "AF22-1",
+          "shared_reference_markers": 37
+        },
+        {
+          "accession": "GCF_003439165.1",
+          "fraction_of_reference_markers": 6.498654778460859e-06,
+          "label": "OM04-1",
+          "shared_reference_markers": 3
+        },
+        {
+          "accession": "GCF_003473935.1",
+          "fraction_of_reference_markers": 4.332436518973906e-06,
+          "label": "AF46-2NS",
+          "shared_reference_markers": 2
+        }
+      ]
+    },
+    "HDE06": {
+      "accession": "GCF_019249655.2",
+      "boundary": {
+        "after_neighbor_rank": 4,
+        "gap": 0.248291015625,
+        "left_distance": 0.57763671875,
+        "right_distance": 0.825927734375
+      },
+      "gate_summary": {
+        "all_pass": true,
+        "gates": {
+          "anchor_structure_violations": {
+            "pass": true,
+            "threshold": 0,
+            "value": 0
+          },
+          "minimum_neighborhood_boundary_gap": {
+            "pass": true,
+            "threshold": 0.1,
+            "value": 0.248291015625
+          },
+          "minimum_surviving_anchors": {
+            "pass": true,
+            "threshold": 12,
+            "value": 141
+          },
+          "presence_only_survival_fraction": {
+            "pass": true,
+            "threshold": 0.8,
+            "value": 0.9929577464788732
+          },
+          "prior_window_overlap_count": {
+            "pass": true,
+            "threshold": 0,
+            "value": 0
+          },
+          "scope_rule_violations": {
+            "pass": true,
+            "threshold": 0,
+            "value": 0
+          }
+        },
+        "presence_only_surviving_anchors": 141,
+        "reference_selected_anchors": 142,
+        "survival_fraction": 0.9929577464788732
+      },
+      "marker_metrics": {
+        "core_neighborhood_members": 5,
+        "marker_survival_fraction": 0.9992614641543344,
+        "minimum_core_member_support": 4,
+        "presence_only_core_support_histogram": {
+          "4": 304526,
+          "5": 407168
+        },
+        "presence_only_marker_codes_sha256": "954561b68b3181d66ea8881ab6b48157b31ff20ac803908212dafeb9c1efffa4",
+        "presence_only_submitter_support_histogram": {
+          "3": 169710,
+          "4": 541984
+        },
+        "presence_only_surviving_markers": 711694,
+        "reference_core_support_histogram": {
+          "4": 304917,
+          "5": 407303
+        },
+        "reference_edge_markers": 712220,
+        "reference_marker_codes_sha256": "399b20c87a9118913eb806e0f1fdc7cadf589ced35affcf4c2c2326cf3d4a69e",
+        "reference_submitter_support_histogram": {
+          "3": 170070,
+          "4": 542150
+        },
+        "target_candidate_codes_sha256": "c07ddd9a6a37a4d14c274024ca8a5adb3ebce28afe74f6aafb9ddec3609c1535",
+        "target_single_copy_candidates": 3953192
+      },
+      "neighborhood_members": [
+        "GCF_016803185.1",
+        "GCF_016803255.1",
+        "GCF_019127575.1",
+        "GCF_019249655.2",
+        "GCF_051861805.1"
+      ],
+      "neighborhood_size": 5,
+      "presence_only_overlap": [
+        {
+          "accession": "GCF_003463005.1",
+          "fraction_of_reference_markers": 0.0004394709499873635,
+          "label": "OF03-3",
+          "shared_reference_markers": 313
+        },
+        {
+          "accession": "GCF_003472885.1",
+          "fraction_of_reference_markers": 0.00013338575159360872,
+          "label": "AF43-2",
+          "shared_reference_markers": 95
+        },
+        {
+          "accession": "GCF_003459305.1",
+          "fraction_of_reference_markers": 8.424363258543709e-05,
+          "label": "AF22-1",
+          "shared_reference_markers": 60
+        },
+        {
+          "accession": "GCF_003473935.1",
+          "fraction_of_reference_markers": 8.143551149925584e-05,
+          "label": "AF46-2NS",
+          "shared_reference_markers": 58
+        },
+        {
+          "accession": "GCF_003439165.1",
+          "fraction_of_reference_markers": 0.0,
+          "label": "OM04-1",
+          "shared_reference_markers": 0
+        }
+      ]
+    }
+  }
+}

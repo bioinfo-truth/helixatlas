@@ -51,6 +51,8 @@ uv run python kmer_sphere_v6_identity_audit.py
 uv run python kmer_sphere_v6b_identity_scope.py --prepare-panel
 scripts/download_v6b_identity_panel.sh
 uv run python kmer_sphere_v6b_identity_scope.py
+scripts/download_v7_neighborhood_panel.sh
+uv run python kmer_sphere_v7_neighborhood_audit.py
 ```
 
 Run these commands from the repository root.
@@ -127,6 +129,11 @@ Outputs:
 - `results/kmer_sphere_v6b_identity_scope_audit.json`
 - `results/kmer_sphere_v6b_identity_scope_tables.json.gz`
 - `results/kmer_sphere_v6b_identity_scope_summary.png`
+- `results/kmer_sphere_v7_neighborhood_panel.json`
+- `results/kmer_sphere_v7_neighborhood_audit.json`
+- `results/kmer_sphere_v7_neighborhood_tables.json.gz`
+- `results/kmer_sphere_v7_neighborhood_graph.graphml`
+- `results/kmer_sphere_v7_neighborhood_summary.png`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -158,6 +165,10 @@ The frozen v6b nearest-neighbor identity-scope design is specified in
 [`docs/kmer-sphere-v6b-identity-scope-preregistration.md`](docs/kmer-sphere-v6b-identity-scope-preregistration.md).
 Its completed findings are summarized in
 [`docs/kmer-sphere-v6b-identity-scope-findings.md`](docs/kmer-sphere-v6b-identity-scope-findings.md).
+The frozen v7 quality-aware neighborhood-edge design is specified in
+[`docs/kmer-sphere-v7-neighborhood-preregistration.md`](docs/kmer-sphere-v7-neighborhood-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v7-neighborhood-findings.md`](docs/kmer-sphere-v7-neighborhood-findings.md).
 
 This remains a mechanism research project, not a validated strain caller.
 Flow–Band v1 produced highly specific local branch calls on held-out genomic
@@ -212,3 +223,13 @@ distance, and MGYG-HGUT-03697 is closer to HDE04 than Ncuspy 516. The old
 100-contig eligibility threshold had truncated neighbor discovery. Read-caller
 development remains deferred until a larger, assembly-quality-aware
 neighborhood edge is frozen and audited.
+
+V7 removed the contig-count exclusion and built a CheckM-aware distance graph
+from all 292 current 3--5 Mb RefSeq assemblies. It froze a five-member HDE06
+neighborhood and a 46-member HDE04 neighborhood before exact marker scanning.
+Neighborhood markers had to be single-copy in at least 80% of members, span at
+least three submitter cohorts, and be absent outside the edge. HDE06 retained
+141/142 independent anchors after low-completeness presence-only challenge;
+HDE04 retained 108/108. Both frozen gates passed. The project may now advance
+to a neighborhood-labelled read feasibility experiment, but terminal strain
+labels and open-set validation remain unsupported.
