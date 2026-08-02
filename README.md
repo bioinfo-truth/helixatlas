@@ -53,6 +53,8 @@ scripts/download_v6b_identity_panel.sh
 uv run python kmer_sphere_v6b_identity_scope.py
 scripts/download_v7_neighborhood_panel.sh
 uv run python kmer_sphere_v7_neighborhood_audit.py
+uv run python kmer_sphere_v8_read_validation.py --prepare-panel
+uv run python kmer_sphere_v8_read_validation.py
 ```
 
 Run these commands from the repository root.
@@ -134,6 +136,9 @@ Outputs:
 - `results/kmer_sphere_v7_neighborhood_tables.json.gz`
 - `results/kmer_sphere_v7_neighborhood_graph.graphml`
 - `results/kmer_sphere_v7_neighborhood_summary.png`
+- `results/kmer_sphere_v8_read_panel.json`
+- `results/kmer_sphere_v8_read_validation.json`
+- `results/kmer_sphere_v8_read_summary.png`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -169,6 +174,10 @@ The frozen v7 quality-aware neighborhood-edge design is specified in
 [`docs/kmer-sphere-v7-neighborhood-preregistration.md`](docs/kmer-sphere-v7-neighborhood-preregistration.md).
 Its completed findings are summarized in
 [`docs/kmer-sphere-v7-neighborhood-findings.md`](docs/kmer-sphere-v7-neighborhood-findings.md).
+The frozen v8 neighborhood-labelled paired-fragment design is specified in
+[`docs/kmer-sphere-v8-read-preregistration.md`](docs/kmer-sphere-v8-read-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v8-read-findings.md`](docs/kmer-sphere-v8-read-findings.md).
 
 This remains a mechanism research project, not a validated strain caller.
 Flow–Band v1 produced highly specific local branch calls on held-out genomic
@@ -233,3 +242,14 @@ least three submitter cohorts, and be absent outside the edge. HDE06 retained
 HDE04 retained 108/108. Both frozen gates passed. The project may now advance
 to a neighborhood-labelled read feasibility experiment, but terminal strain
 labels and open-set validation remain unsupported.
+
+V8 then tested 102 complete whole-genome library units using Poisson-thinned
+paired-fragment simulation and exact two-island signatures from all 249 v7
+anchors. Standard 3x and high-error 3x sensitivity were 100% for both
+neighborhoods; all six dual positives passed, all source cohorts were covered,
+and HDE04/HDE06 produced zero false calls in 47/78 absent-label libraries.
+The complete frozen gate nevertheless failed because HDE04 0.5x sensitivity
+was 7/14 (50%) rather than 70%; HDE06 reached 4/5 (80%). Failed low-abundance
+libraries contained phased reads across many distinct anchors but rarely two
+reads at the same anchor. Full FASTQ implementation remains deferred until a
+new sparse cross-anchor aggregation audit passes held-out controls.
