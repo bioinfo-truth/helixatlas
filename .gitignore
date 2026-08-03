@@ -10,6 +10,8 @@ data/ncbi/
 data/v9/
 data/v10/
 data/v11/
+data/v12a3/
+data/v12b/
 results/kmer_sphere_v10_refseq_assembly_summary.txt
 
 # Repeated sensitivity-run artifacts; top-level summaries remain tracked

@@ -1,0 +1,1068 @@
+{
+  "accessed_on": "2026-08-03",
+  "advance_to_open_world_claim": false,
+  "candidate_audit": [
+    {
+      "assembly_accession": "GCF_016803185.1",
+      "biosample": "SAMN12329126",
+      "eligible": false,
+      "eligible_run_count": 0,
+      "genome_size": 4127533,
+      "organism": "Segatella copri",
+      "role": "HDE06_positive",
+      "run_count": 0,
+      "runs": [],
+      "selected_run": null,
+      "strain": "Y7FG",
+      "submitter": "Xiamen University",
+      "v11_metrics": {
+        "effective_anchors": 30.857142857142858,
+        "occupied_anchors": 33,
+        "phased_mass": 36
+      }
+    },
+    {
+      "assembly_accession": "GCF_016803255.1",
+      "biosample": "SAMN12329125",
+      "eligible": false,
+      "eligible_run_count": 0,
+      "genome_size": 4122125,
+      "organism": "Segatella copri",
+      "role": "HDE06_positive",
+      "run_count": 0,
+      "runs": [],
+      "selected_run": null,
+      "strain": "Y7XP",
+      "submitter": "Xiamen University",
+      "v11_metrics": {
+        "effective_anchors": 27.923076923076923,
+        "occupied_anchors": 30,
+        "phased_mass": 33
+      }
+    },
+    {
+      "assembly_accession": "GCF_019127575.1",
+      "biosample": "SAMN19732073",
+      "eligible": false,
+      "eligible_run_count": 0,
+      "genome_size": 4205061,
+      "organism": "Segatella copri",
+      "role": "HDE06_positive",
+      "run_count": 0,
+      "runs": [],
+      "selected_run": null,
+      "strain": "MSK.21.44",
+      "submitter": "University of Chicago",
+      "v11_metrics": {
+        "effective_anchors": 22.348837209302324,
+        "occupied_anchors": 26,
+        "phased_mass": 31
+      }
+    },
+    {
+      "assembly_accession": "GCF_019249655.2",
+      "biosample": "SAMN19158400",
+      "eligible": false,
+      "eligible_run_count": 0,
+      "genome_size": 4353831,
+      "organism": "Segatella copri",
+      "role": "HDE06_positive",
+      "run_count": 1,
+      "runs": [
+        {
+          "base_count": 424317894,
+          "eligible": false,
+          "experiment_accession": "SRX10867846",
+          "fastq_bytes": [
+            127016061,
+            165631051
+          ],
+          "fastq_ftp": [
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR145/038/SRR14522738/SRR14522738_1.fastq.gz",
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR145/038/SRR14522738/SRR14522738_2.fastq.gz"
+          ],
+          "fastq_md5": [
+            "a969978f69071444924af3080edfd3e5",
+            "b410582bace7b80047f994a3840743e4"
+          ],
+          "first_public": "2021-05-16",
+          "ineligibility_reasons": [
+            "strategy_not_wgs"
+          ],
+          "instrument_model": "Illumina MiSeq",
+          "instrument_platform": "ILLUMINA",
+          "library_layout": "PAIRED",
+          "library_source": "GENOMIC",
+          "library_strategy": "AMPLICON",
+          "mean_read_length": 301.0,
+          "metadata_implied_coverage": 97.45851274429347,
+          "read_count": 704847,
+          "reads_per_spot": 2,
+          "run_accession": "SRR14522738",
+          "sample_accession": "SAMN19158400",
+          "scientific_name": "Segatella copri",
+          "secondary_sample_accession": "SRS8962438",
+          "study_accession": "PRJNA684333"
+        }
+      ],
+      "selected_run": null,
+      "strain": "HDE06",
+      "submitter": "Helmholtz Centre for Infection Research - HZI",
+      "v11_metrics": {
+        "effective_anchors": 36.0,
+        "occupied_anchors": 40,
+        "phased_mass": 48
+      }
+    },
+    {
+      "assembly_accession": "GCF_051861805.1",
+      "biosample": "SAMN40022636",
+      "eligible": false,
+      "eligible_run_count": 0,
+      "genome_size": 3753255,
+      "organism": "Segatella copri",
+      "role": "HDE06_positive",
+      "run_count": 0,
+      "runs": [],
+      "selected_run": null,
+      "strain": "1A8_2",
+      "submitter": "Washington University in St. Louis",
+      "v11_metrics": {
+        "effective_anchors": 24.142857142857142,
+        "occupied_anchors": 25,
+        "phased_mass": 26
+      }
+    },
+    {
+      "assembly_accession": "GCF_019249755.2",
+      "biosample": "SAMN19158397",
+      "challenge_distance": 0.856201171875,
+      "eligible": false,
+      "eligible_run_count": 0,
+      "farther_distance": 0.865478515625,
+      "genome_size": 4083567,
+      "hde04_sketch_distance": 0.856201171875,
+      "hde06_sketch_distance": 0.865478515625,
+      "organism": "Segatella copri",
+      "role": "outside_both_control_candidate",
+      "run_count": 1,
+      "runs": [
+        {
+          "base_count": 993214882,
+          "eligible": false,
+          "experiment_accession": "SRX10867843",
+          "fastq_bytes": [
+            211081607,
+            265251688
+          ],
+          "fastq_ftp": [
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR145/041/SRR14522741/SRR14522741_1.fastq.gz",
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR145/041/SRR14522741/SRR14522741_2.fastq.gz"
+          ],
+          "fastq_md5": [
+            "ee3091c957179a10f6180442db5a47a2",
+            "c50fde782fa157e16076642cdba86f4a"
+          ],
+          "first_public": "2021-05-16",
+          "ineligibility_reasons": [
+            "strategy_not_wgs"
+          ],
+          "instrument_model": "Illumina NovaSeq 6000",
+          "instrument_platform": "ILLUMINA",
+          "library_layout": "PAIRED",
+          "library_source": "GENOMIC",
+          "library_strategy": "AMPLICON",
+          "mean_read_length": 151.0,
+          "metadata_implied_coverage": 243.22237935608746,
+          "read_count": 3288791,
+          "reads_per_spot": 2,
+          "run_accession": "SRR14522741",
+          "sample_accession": "SAMN19158397",
+          "scientific_name": "Segatella copri",
+          "secondary_sample_accession": "SRS8962435",
+          "study_accession": "PRJNA684333"
+        }
+      ],
+      "selected_run": null,
+      "strain": "HDD05",
+      "submitter": "Helmholtz Centre for Infection Research - HZI"
+    },
+    {
+      "assembly_accession": "GCF_026015505.1",
+      "biosample": "SAMN31497810",
+      "challenge_distance": 0.857177734375,
+      "eligible": true,
+      "eligible_run_count": 1,
+      "farther_distance": 0.873046875,
+      "genome_size": 3889538,
+      "hde04_sketch_distance": 0.857177734375,
+      "hde06_sketch_distance": 0.873046875,
+      "organism": "Segatella copri",
+      "role": "outside_both_control_candidate",
+      "run_count": 2,
+      "runs": [
+        {
+          "base_count": 1830686321,
+          "eligible": false,
+          "experiment_accession": "SRX18100994",
+          "fastq_bytes": [
+            1908642686
+          ],
+          "fastq_ftp": [
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/071/SRR22121271/SRR22121271_1.fastq.gz"
+          ],
+          "fastq_md5": [
+            "6102668e9142b5491ec1b9d1cf637191"
+          ],
+          "first_public": "2022-11-02",
+          "ineligibility_reasons": [
+            "layout_not_paired",
+            "platform_not_illumina",
+            "fewer_than_two_fastq_files"
+          ],
+          "instrument_model": "GridION",
+          "instrument_platform": "OXFORD_NANOPORE",
+          "library_layout": "SINGLE",
+          "library_source": "GENOMIC",
+          "library_strategy": "WGS",
+          "mean_read_length": 4437.833793919295,
+          "metadata_implied_coverage": 470.66934967597695,
+          "read_count": 412518,
+          "reads_per_spot": 1,
+          "run_accession": "SRR22121271",
+          "sample_accession": "SAMN31497810",
+          "scientific_name": "Segatella copri",
+          "secondary_sample_accession": "SRS15603914",
+          "study_accession": "PRJNA895213"
+        },
+        {
+          "base_count": 216622788,
+          "eligible": true,
+          "experiment_accession": "SRX18100973",
+          "fastq_bytes": [
+            80667885,
+            96582849
+          ],
+          "fastq_ftp": [
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/093/SRR22121293/SRR22121293_1.fastq.gz",
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/093/SRR22121293/SRR22121293_2.fastq.gz"
+          ],
+          "fastq_md5": [
+            "9fc96baa523b7d358d915f7671fc19b0",
+            "b901f60d73e400e2a96e2d3cc64e3ed9"
+          ],
+          "first_public": "2022-11-02",
+          "ineligibility_reasons": [],
+          "instrument_model": "Illumina MiSeq",
+          "instrument_platform": "ILLUMINA",
+          "library_layout": "PAIRED",
+          "library_source": "GENOMIC",
+          "library_strategy": "WGS",
+          "mean_read_length": 151.0,
+          "metadata_implied_coverage": 55.6937065533233,
+          "read_count": 717294,
+          "reads_per_spot": 2,
+          "run_accession": "SRR22121293",
+          "sample_accession": "SAMN31497810",
+          "scientific_name": "Segatella copri",
+          "secondary_sample_accession": "SRS15603914",
+          "study_accession": "PRJNA895213"
+        }
+      ],
+      "selected_run": {
+        "base_count": 216622788,
+        "eligible": true,
+        "experiment_accession": "SRX18100973",
+        "fastq_bytes": [
+          80667885,
+          96582849
+        ],
+        "fastq_ftp": [
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/093/SRR22121293/SRR22121293_1.fastq.gz",
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/093/SRR22121293/SRR22121293_2.fastq.gz"
+        ],
+        "fastq_md5": [
+          "9fc96baa523b7d358d915f7671fc19b0",
+          "b901f60d73e400e2a96e2d3cc64e3ed9"
+        ],
+        "first_public": "2022-11-02",
+        "ineligibility_reasons": [],
+        "instrument_model": "Illumina MiSeq",
+        "instrument_platform": "ILLUMINA",
+        "library_layout": "PAIRED",
+        "library_source": "GENOMIC",
+        "library_strategy": "WGS",
+        "mean_read_length": 151.0,
+        "metadata_implied_coverage": 55.6937065533233,
+        "read_count": 717294,
+        "reads_per_spot": 2,
+        "run_accession": "SRR22121293",
+        "sample_accession": "SAMN31497810",
+        "scientific_name": "Segatella copri",
+        "secondary_sample_accession": "SRS15603914",
+        "study_accession": "PRJNA895213"
+      },
+      "strain": "Ind63-37",
+      "submitter": "Research Institute for Microbial Diseases, Osaka University"
+    },
+    {
+      "assembly_accession": "GCF_036938395.1",
+      "biosample": "SAMN38057523",
+      "challenge_distance": 0.858154296875,
+      "eligible": false,
+      "eligible_run_count": 0,
+      "farther_distance": 0.86669921875,
+      "genome_size": 3967182,
+      "hde04_sketch_distance": 0.858154296875,
+      "hde06_sketch_distance": 0.86669921875,
+      "organism": "Segatella copri",
+      "role": "outside_both_control_candidate",
+      "run_count": 0,
+      "runs": [],
+      "selected_run": null,
+      "strain": "HDD06",
+      "submitter": "HELMHOLTZ CENTRE FOR INFECTION RESEARCH"
+    },
+    {
+      "assembly_accession": "GCF_019127365.1",
+      "biosample": "SAMN19732081",
+      "challenge_distance": 0.8583984375,
+      "eligible": false,
+      "eligible_run_count": 0,
+      "farther_distance": 0.86767578125,
+      "genome_size": 4058048,
+      "hde04_sketch_distance": 0.8583984375,
+      "hde06_sketch_distance": 0.86767578125,
+      "organism": "Segatella copri",
+      "role": "outside_both_control_candidate",
+      "run_count": 0,
+      "runs": [],
+      "selected_run": null,
+      "strain": "MSK.21.64",
+      "submitter": "University of Chicago"
+    },
+    {
+      "assembly_accession": "GCF_003467935.1",
+      "biosample": "SAMN09736550",
+      "challenge_distance": 0.873779296875,
+      "eligible": false,
+      "eligible_run_count": 0,
+      "farther_distance": 0.8828125,
+      "genome_size": 3986027,
+      "hde04_sketch_distance": 0.8828125,
+      "hde06_sketch_distance": 0.873779296875,
+      "organism": "Segatella copri",
+      "role": "outside_both_control_candidate",
+      "run_count": 0,
+      "runs": [],
+      "selected_run": null,
+      "strain": "AM42-23AC",
+      "submitter": "BGI"
+    },
+    {
+      "assembly_accession": "GCF_026015365.1",
+      "biosample": "SAMN31497807",
+      "challenge_distance": 0.878662109375,
+      "eligible": true,
+      "eligible_run_count": 1,
+      "farther_distance": 0.885986328125,
+      "genome_size": 3995384,
+      "hde04_sketch_distance": 0.885986328125,
+      "hde06_sketch_distance": 0.878662109375,
+      "organism": "Segatella copri",
+      "role": "outside_both_control_candidate",
+      "run_count": 2,
+      "runs": [
+        {
+          "base_count": 218976878,
+          "eligible": true,
+          "experiment_accession": "SRX18101023",
+          "fastq_bytes": [
+            81564351,
+            86192990
+          ],
+          "fastq_ftp": [
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/042/SRR22121242/SRR22121242_1.fastq.gz",
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/042/SRR22121242/SRR22121242_2.fastq.gz"
+          ],
+          "fastq_md5": [
+            "f817ad69d4d160c444ffc35cd3fa2820",
+            "3976a6a9aa3b7a8bbdc4f9afcae2832f"
+          ],
+          "first_public": "2022-11-02",
+          "ineligibility_reasons": [],
+          "instrument_model": "Illumina MiSeq",
+          "instrument_platform": "ILLUMINA",
+          "library_layout": "PAIRED",
+          "library_source": "GENOMIC",
+          "library_strategy": "WGS",
+          "mean_read_length": 151.0,
+          "metadata_implied_coverage": 54.80746731728414,
+          "read_count": 725089,
+          "reads_per_spot": 2,
+          "run_accession": "SRR22121242",
+          "sample_accession": "SAMN31497807",
+          "scientific_name": "Segatella copri",
+          "secondary_sample_accession": "SRS15603932",
+          "study_accession": "PRJNA895213"
+        },
+        {
+          "base_count": 621959343,
+          "eligible": false,
+          "experiment_accession": "SRX18100991",
+          "fastq_bytes": [
+            648982035
+          ],
+          "fastq_ftp": [
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/074/SRR22121274/SRR22121274_1.fastq.gz"
+          ],
+          "fastq_md5": [
+            "5f41593ffad072b45df55ff6434253c5"
+          ],
+          "first_public": "2022-11-02",
+          "ineligibility_reasons": [
+            "layout_not_paired",
+            "platform_not_illumina",
+            "fewer_than_two_fastq_files"
+          ],
+          "instrument_model": "GridION",
+          "instrument_platform": "OXFORD_NANOPORE",
+          "library_layout": "SINGLE",
+          "library_source": "GENOMIC",
+          "library_strategy": "WGS",
+          "mean_read_length": 4074.120718454615,
+          "metadata_implied_coverage": 155.6694783279905,
+          "read_count": 152661,
+          "reads_per_spot": 1,
+          "run_accession": "SRR22121274",
+          "sample_accession": "SAMN31497807",
+          "scientific_name": "Segatella copri",
+          "secondary_sample_accession": "SRS15603932",
+          "study_accession": "PRJNA895213"
+        }
+      ],
+      "selected_run": {
+        "base_count": 218976878,
+        "eligible": true,
+        "experiment_accession": "SRX18101023",
+        "fastq_bytes": [
+          81564351,
+          86192990
+        ],
+        "fastq_ftp": [
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/042/SRR22121242/SRR22121242_1.fastq.gz",
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/042/SRR22121242/SRR22121242_2.fastq.gz"
+        ],
+        "fastq_md5": [
+          "f817ad69d4d160c444ffc35cd3fa2820",
+          "3976a6a9aa3b7a8bbdc4f9afcae2832f"
+        ],
+        "first_public": "2022-11-02",
+        "ineligibility_reasons": [],
+        "instrument_model": "Illumina MiSeq",
+        "instrument_platform": "ILLUMINA",
+        "library_layout": "PAIRED",
+        "library_source": "GENOMIC",
+        "library_strategy": "WGS",
+        "mean_read_length": 151.0,
+        "metadata_implied_coverage": 54.80746731728414,
+        "read_count": 725089,
+        "reads_per_spot": 2,
+        "run_accession": "SRR22121242",
+        "sample_accession": "SAMN31497807",
+        "scientific_name": "Segatella copri",
+        "secondary_sample_accession": "SRS15603932",
+        "study_accession": "PRJNA895213"
+      },
+      "strain": "Ind117-32",
+      "submitter": "Research Institute for Microbial Diseases, Osaka University"
+    },
+    {
+      "assembly_accession": "GCF_026015295.1",
+      "biosample": "SAMN31497809",
+      "challenge_distance": 0.879638671875,
+      "eligible": true,
+      "eligible_run_count": 1,
+      "farther_distance": 0.894775390625,
+      "genome_size": 4131409,
+      "hde04_sketch_distance": 0.894775390625,
+      "hde06_sketch_distance": 0.879638671875,
+      "organism": "Segatella copri",
+      "role": "outside_both_control_candidate",
+      "run_count": 2,
+      "runs": [
+        {
+          "base_count": 856164503,
+          "eligible": false,
+          "experiment_accession": "SRX18100993",
+          "fastq_bytes": [
+            894971934
+          ],
+          "fastq_ftp": [
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/072/SRR22121272/SRR22121272_1.fastq.gz"
+          ],
+          "fastq_md5": [
+            "7cf1ae049002c04d2d3f590c49a21ab7"
+          ],
+          "first_public": "2022-11-02",
+          "ineligibility_reasons": [
+            "layout_not_paired",
+            "platform_not_illumina",
+            "fewer_than_two_fastq_files"
+          ],
+          "instrument_model": "GridION",
+          "instrument_platform": "OXFORD_NANOPORE",
+          "library_layout": "SINGLE",
+          "library_source": "GENOMIC",
+          "library_strategy": "WGS",
+          "mean_read_length": 3269.875199553916,
+          "metadata_implied_coverage": 207.23305366280607,
+          "read_count": 261834,
+          "reads_per_spot": 1,
+          "run_accession": "SRR22121272",
+          "sample_accession": "SAMN31497809",
+          "scientific_name": "Segatella copri",
+          "secondary_sample_accession": "SRS15603913",
+          "study_accession": "PRJNA895213"
+        },
+        {
+          "base_count": 244757108,
+          "eligible": true,
+          "experiment_accession": "SRX18100972",
+          "fastq_bytes": [
+            89864300,
+            101402544
+          ],
+          "fastq_ftp": [
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/094/SRR22121294/SRR22121294_1.fastq.gz",
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/094/SRR22121294/SRR22121294_2.fastq.gz"
+          ],
+          "fastq_md5": [
+            "ca50ac6458777b2859bf14f00425001d",
+            "5e147f2e2ad21ba615ca9a175b9e5805"
+          ],
+          "first_public": "2022-11-02",
+          "ineligibility_reasons": [],
+          "instrument_model": "Illumina MiSeq",
+          "instrument_platform": "ILLUMINA",
+          "library_layout": "PAIRED",
+          "library_source": "GENOMIC",
+          "library_strategy": "WGS",
+          "mean_read_length": 151.0,
+          "metadata_implied_coverage": 59.243010798495135,
+          "read_count": 810454,
+          "reads_per_spot": 2,
+          "run_accession": "SRR22121294",
+          "sample_accession": "SAMN31497809",
+          "scientific_name": "Segatella copri",
+          "secondary_sample_accession": "SRS15603913",
+          "study_accession": "PRJNA895213"
+        }
+      ],
+      "selected_run": {
+        "base_count": 244757108,
+        "eligible": true,
+        "experiment_accession": "SRX18100972",
+        "fastq_bytes": [
+          89864300,
+          101402544
+        ],
+        "fastq_ftp": [
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/094/SRR22121294/SRR22121294_1.fastq.gz",
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/094/SRR22121294/SRR22121294_2.fastq.gz"
+        ],
+        "fastq_md5": [
+          "ca50ac6458777b2859bf14f00425001d",
+          "5e147f2e2ad21ba615ca9a175b9e5805"
+        ],
+        "first_public": "2022-11-02",
+        "ineligibility_reasons": [],
+        "instrument_model": "Illumina MiSeq",
+        "instrument_platform": "ILLUMINA",
+        "library_layout": "PAIRED",
+        "library_source": "GENOMIC",
+        "library_strategy": "WGS",
+        "mean_read_length": 151.0,
+        "metadata_implied_coverage": 59.243010798495135,
+        "read_count": 810454,
+        "reads_per_spot": 2,
+        "run_accession": "SRR22121294",
+        "sample_accession": "SAMN31497809",
+        "scientific_name": "Segatella copri",
+        "secondary_sample_accession": "SRS15603913",
+        "study_accession": "PRJNA895213"
+      },
+      "strain": "Ind63-31",
+      "submitter": "Research Institute for Microbial Diseases, Osaka University"
+    },
+    {
+      "assembly_accession": "GCF_019127455.1",
+      "biosample": "SAMN19732067",
+      "challenge_distance": 0.88037109375,
+      "eligible": false,
+      "eligible_run_count": 0,
+      "farther_distance": 0.893798828125,
+      "genome_size": 3806865,
+      "hde04_sketch_distance": 0.893798828125,
+      "hde06_sketch_distance": 0.88037109375,
+      "organism": "Segatella copri",
+      "role": "outside_both_control_candidate",
+      "run_count": 0,
+      "runs": [],
+      "selected_run": null,
+      "strain": "MSK.21.28",
+      "submitter": "University of Chicago"
+    },
+    {
+      "assembly_accession": "GCF_026015675.1",
+      "biosample": "SAMN31497808",
+      "challenge_distance": 0.88037109375,
+      "eligible": true,
+      "eligible_run_count": 1,
+      "farther_distance": 0.89697265625,
+      "genome_size": 4069667,
+      "hde04_sketch_distance": 0.89697265625,
+      "hde06_sketch_distance": 0.88037109375,
+      "organism": "Segatella copri",
+      "role": "outside_both_control_candidate",
+      "run_count": 2,
+      "runs": [
+        {
+          "base_count": 683963905,
+          "eligible": false,
+          "experiment_accession": "SRX18100992",
+          "fastq_bytes": [
+            714426977
+          ],
+          "fastq_ftp": [
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/073/SRR22121273/SRR22121273_1.fastq.gz"
+          ],
+          "fastq_md5": [
+            "588f490c5d06168e3e70b05af58b1cd0"
+          ],
+          "first_public": "2022-11-02",
+          "ineligibility_reasons": [
+            "layout_not_paired",
+            "platform_not_illumina",
+            "fewer_than_two_fastq_files"
+          ],
+          "instrument_model": "GridION",
+          "instrument_platform": "OXFORD_NANOPORE",
+          "library_layout": "SINGLE",
+          "library_source": "GENOMIC",
+          "library_strategy": "WGS",
+          "mean_read_length": 3313.8267755829784,
+          "metadata_implied_coverage": 168.0638501872512,
+          "read_count": 206397,
+          "reads_per_spot": 1,
+          "run_accession": "SRR22121273",
+          "sample_accession": "SAMN31497808",
+          "scientific_name": "Segatella copri",
+          "secondary_sample_accession": "SRS15603912",
+          "study_accession": "PRJNA895213"
+        },
+        {
+          "base_count": 138738800,
+          "eligible": true,
+          "experiment_accession": "SRX18100971",
+          "fastq_bytes": [
+            51846843,
+            58455979
+          ],
+          "fastq_ftp": [
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/095/SRR22121295/SRR22121295_1.fastq.gz",
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/095/SRR22121295/SRR22121295_2.fastq.gz"
+          ],
+          "fastq_md5": [
+            "fdc6fff036d90ed5a34a597b9e5c6ca7",
+            "68a9e0939c9bf91e8e70ea3b05803959"
+          ],
+          "first_public": "2022-11-02",
+          "ineligibility_reasons": [],
+          "instrument_model": "Illumina MiSeq",
+          "instrument_platform": "ILLUMINA",
+          "library_layout": "PAIRED",
+          "library_source": "GENOMIC",
+          "library_strategy": "WGS",
+          "mean_read_length": 151.0,
+          "metadata_implied_coverage": 34.090946507416945,
+          "read_count": 459400,
+          "reads_per_spot": 2,
+          "run_accession": "SRR22121295",
+          "sample_accession": "SAMN31497808",
+          "scientific_name": "Segatella copri",
+          "secondary_sample_accession": "SRS15603912",
+          "study_accession": "PRJNA895213"
+        }
+      ],
+      "selected_run": {
+        "base_count": 138738800,
+        "eligible": true,
+        "experiment_accession": "SRX18100971",
+        "fastq_bytes": [
+          51846843,
+          58455979
+        ],
+        "fastq_ftp": [
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/095/SRR22121295/SRR22121295_1.fastq.gz",
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/095/SRR22121295/SRR22121295_2.fastq.gz"
+        ],
+        "fastq_md5": [
+          "fdc6fff036d90ed5a34a597b9e5c6ca7",
+          "68a9e0939c9bf91e8e70ea3b05803959"
+        ],
+        "first_public": "2022-11-02",
+        "ineligibility_reasons": [],
+        "instrument_model": "Illumina MiSeq",
+        "instrument_platform": "ILLUMINA",
+        "library_layout": "PAIRED",
+        "library_source": "GENOMIC",
+        "library_strategy": "WGS",
+        "mean_read_length": 151.0,
+        "metadata_implied_coverage": 34.090946507416945,
+        "read_count": 459400,
+        "reads_per_spot": 2,
+        "run_accession": "SRR22121295",
+        "sample_accession": "SAMN31497808",
+        "scientific_name": "Segatella copri",
+        "secondary_sample_accession": "SRS15603912",
+        "study_accession": "PRJNA895213"
+      },
+      "strain": "Ind63-29",
+      "submitter": "Research Institute for Microbial Diseases, Osaka University"
+    },
+    {
+      "assembly_accession": "GCF_036938515.1",
+      "biosample": "SAMN38057518",
+      "challenge_distance": 0.880615234375,
+      "eligible": false,
+      "eligible_run_count": 0,
+      "farther_distance": 0.904296875,
+      "genome_size": 3677689,
+      "hde04_sketch_distance": 0.904296875,
+      "hde06_sketch_distance": 0.880615234375,
+      "organism": "Segatella copri",
+      "role": "outside_both_control_candidate",
+      "run_count": 0,
+      "runs": [],
+      "selected_run": null,
+      "strain": "HDB02",
+      "submitter": "HELMHOLTZ CENTRE FOR INFECTION RESEARCH"
+    },
+    {
+      "assembly_accession": "GCF_009495075.1",
+      "biosample": "SAMN12583260",
+      "challenge_distance": 0.880859375,
+      "eligible": false,
+      "eligible_run_count": 0,
+      "farther_distance": 0.892333984375,
+      "genome_size": 4256317,
+      "hde04_sketch_distance": 0.892333984375,
+      "hde06_sketch_distance": 0.880859375,
+      "organism": "Segatella copri",
+      "role": "outside_both_control_candidate",
+      "run_count": 1,
+      "runs": [
+        {
+          "base_count": 1049816220,
+          "eligible": false,
+          "experiment_accession": "SRX6720299",
+          "fastq_bytes": [
+            281768379,
+            250399574
+          ],
+          "fastq_ftp": [
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR997/006/SRR9972996/SRR9972996_1.fastq.gz",
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR997/006/SRR9972996/SRR9972996_2.fastq.gz"
+          ],
+          "fastq_md5": [
+            "1fbac39a2416cc61dff829302810aa87",
+            "a65e7e37bc9a29cb0f4e02b792618916"
+          ],
+          "first_public": "2019-11-14",
+          "ineligibility_reasons": [
+            "strategy_not_wgs"
+          ],
+          "instrument_model": "Illumina HiSeq 2500",
+          "instrument_platform": "ILLUMINA",
+          "library_layout": "PAIRED",
+          "library_source": "GENOMIC",
+          "library_strategy": "WGA",
+          "mean_read_length": 101.0,
+          "metadata_implied_coverage": 246.64897374890074,
+          "read_count": 5197110,
+          "reads_per_spot": 2,
+          "run_accession": "SRR9972996",
+          "sample_accession": "SAMN12583260",
+          "scientific_name": "Segatella copri",
+          "secondary_sample_accession": "SRS5272717",
+          "study_accession": "PRJNA559898"
+        }
+      ],
+      "selected_run": null,
+      "strain": "iP105",
+      "submitter": "New York University"
+    },
+    {
+      "assembly_accession": "GCF_003465495.1",
+      "biosample": "SAMN09734200",
+      "challenge_distance": 0.881103515625,
+      "eligible": false,
+      "eligible_run_count": 0,
+      "farther_distance": 0.896728515625,
+      "genome_size": 3692512,
+      "hde04_sketch_distance": 0.896728515625,
+      "hde06_sketch_distance": 0.881103515625,
+      "organism": "Segatella copri",
+      "role": "outside_both_control_candidate",
+      "run_count": 0,
+      "runs": [],
+      "selected_run": null,
+      "strain": "AF10-17",
+      "submitter": "BGI"
+    },
+    {
+      "assembly_accession": "GCF_019249765.2",
+      "biosample": "SAMN19158396",
+      "challenge_distance": 0.88134765625,
+      "eligible": false,
+      "eligible_run_count": 0,
+      "farther_distance": 0.892822265625,
+      "genome_size": 4004812,
+      "hde04_sketch_distance": 0.892822265625,
+      "hde06_sketch_distance": 0.88134765625,
+      "organism": "Segatella copri",
+      "role": "outside_both_control_candidate",
+      "run_count": 1,
+      "runs": [
+        {
+          "base_count": 422644936,
+          "eligible": false,
+          "experiment_accession": "SRX10867842",
+          "fastq_bytes": [
+            124644401,
+            171205241
+          ],
+          "fastq_ftp": [
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR145/042/SRR14522742/SRR14522742_1.fastq.gz",
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR145/042/SRR14522742/SRR14522742_2.fastq.gz"
+          ],
+          "fastq_md5": [
+            "51875b568e1083d07bb306ae6d7d153a",
+            "8d550170279a29b7d1fa0f54b33adaf8"
+          ],
+          "first_public": "2021-05-16",
+          "ineligibility_reasons": [
+            "strategy_not_wgs"
+          ],
+          "instrument_model": "Illumina MiSeq",
+          "instrument_platform": "ILLUMINA",
+          "library_layout": "PAIRED",
+          "library_source": "GENOMIC",
+          "library_strategy": "AMPLICON",
+          "mean_read_length": 301.0,
+          "metadata_implied_coverage": 105.53427626565242,
+          "read_count": 702068,
+          "reads_per_spot": 2,
+          "run_accession": "SRR14522742",
+          "sample_accession": "SAMN19158396",
+          "scientific_name": "Segatella copri",
+          "secondary_sample_accession": "SRS8962434",
+          "study_accession": "PRJNA684333"
+        }
+      ],
+      "selected_run": null,
+      "strain": "HDD04",
+      "submitter": "Helmholtz Centre for Infection Research - HZI"
+    },
+    {
+      "assembly_accession": "GCF_036938455.1",
+      "biosample": "SAMN38057519",
+      "challenge_distance": 0.8818359375,
+      "eligible": false,
+      "eligible_run_count": 0,
+      "farther_distance": 0.905029296875,
+      "genome_size": 3677146,
+      "hde04_sketch_distance": 0.905029296875,
+      "hde06_sketch_distance": 0.8818359375,
+      "organism": "Segatella copri",
+      "role": "outside_both_control_candidate",
+      "run_count": 0,
+      "runs": [],
+      "selected_run": null,
+      "strain": "HDB03",
+      "submitter": "HELMHOLTZ CENTRE FOR INFECTION RESEARCH"
+    },
+    {
+      "assembly_accession": "GCF_036938495.1",
+      "biosample": "SAMN38057520",
+      "challenge_distance": 0.8818359375,
+      "eligible": false,
+      "eligible_run_count": 0,
+      "farther_distance": 0.905029296875,
+      "genome_size": 3676760,
+      "hde04_sketch_distance": 0.905029296875,
+      "hde06_sketch_distance": 0.8818359375,
+      "organism": "Segatella copri",
+      "role": "outside_both_control_candidate",
+      "run_count": 0,
+      "runs": [],
+      "selected_run": null,
+      "strain": "HDB04",
+      "submitter": "HELMHOLTZ CENTRE FOR INFECTION RESEARCH"
+    },
+    {
+      "assembly_accession": "GCF_009494595.1",
+      "biosample": "SAMN12583285",
+      "challenge_distance": 0.882080078125,
+      "eligible": false,
+      "eligible_run_count": 0,
+      "farther_distance": 0.89208984375,
+      "genome_size": 4070409,
+      "hde04_sketch_distance": 0.89208984375,
+      "hde06_sketch_distance": 0.882080078125,
+      "organism": "Segatella copri",
+      "role": "outside_both_control_candidate",
+      "run_count": 1,
+      "runs": [
+        {
+          "base_count": 821805286,
+          "eligible": false,
+          "experiment_accession": "SRX6720351",
+          "fastq_bytes": [
+            223264914,
+            204723359
+          ],
+          "fastq_ftp": [
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR997/004/SRR9972944/SRR9972944_1.fastq.gz",
+            "ftp.sra.ebi.ac.uk/vol1/fastq/SRR997/004/SRR9972944/SRR9972944_2.fastq.gz"
+          ],
+          "fastq_md5": [
+            "d4fc0a0cf61b0664e82235efb23035ff",
+            "2af7263897351cae4939ae9651ecb4ee"
+          ],
+          "first_public": "2019-11-14",
+          "ineligibility_reasons": [
+            "strategy_not_wgs"
+          ],
+          "instrument_model": "Illumina HiSeq 2500",
+          "instrument_platform": "ILLUMINA",
+          "library_layout": "PAIRED",
+          "library_source": "GENOMIC",
+          "library_strategy": "WGA",
+          "mean_read_length": 101.0,
+          "metadata_implied_coverage": 201.89747172827103,
+          "read_count": 4068343,
+          "reads_per_spot": 2,
+          "run_accession": "SRR9972944",
+          "sample_accession": "SAMN12583285",
+          "scientific_name": "Segatella copri",
+          "secondary_sample_accession": "SRS5272769",
+          "study_accession": "PRJNA559898"
+        }
+      ],
+      "selected_run": null,
+      "strain": "iP54",
+      "submitter": "New York University"
+    },
+    {
+      "assembly_accession": "GCF_036938415.1",
+      "biosample": "SAMN38057524",
+      "challenge_distance": 0.88232421875,
+      "eligible": false,
+      "eligible_run_count": 0,
+      "farther_distance": 0.89453125,
+      "genome_size": 3865539,
+      "hde04_sketch_distance": 0.89453125,
+      "hde06_sketch_distance": 0.88232421875,
+      "organism": "Segatella copri",
+      "role": "outside_both_control_candidate",
+      "run_count": 0,
+      "runs": [],
+      "selected_run": null,
+      "strain": "HDD08",
+      "submitter": "HELMHOLTZ CENTRE FOR INFECTION RESEARCH"
+    },
+    {
+      "assembly_accession": "GCF_036938435.1",
+      "biosample": "SAMN38057522",
+      "challenge_distance": 0.8828125,
+      "eligible": false,
+      "eligible_run_count": 0,
+      "farther_distance": 0.894775390625,
+      "genome_size": 3865293,
+      "hde04_sketch_distance": 0.894775390625,
+      "hde06_sketch_distance": 0.8828125,
+      "organism": "Segatella copri",
+      "role": "outside_both_control_candidate",
+      "run_count": 0,
+      "runs": [],
+      "selected_run": null,
+      "strain": "HDD02",
+      "submitter": "HELMHOLTZ CENTRE FOR INFECTION RESEARCH"
+    },
+    {
+      "assembly_accession": "GCF_003465445.1",
+      "biosample": "SAMN09734207",
+      "challenge_distance": 0.883056640625,
+      "eligible": false,
+      "eligible_run_count": 0,
+      "farther_distance": 0.89794921875,
+      "genome_size": 3836054,
+      "hde04_sketch_distance": 0.89794921875,
+      "hde06_sketch_distance": 0.883056640625,
+      "organism": "Segatella copri",
+      "role": "outside_both_control_candidate",
+      "run_count": 0,
+      "runs": [],
+      "selected_run": null,
+      "strain": "AF11-14",
+      "submitter": "BGI"
+    },
+    {
+      "assembly_accession": "GCF_036938375.1",
+      "biosample": "SAMN38057526",
+      "challenge_distance": 0.884033203125,
+      "eligible": false,
+      "eligible_run_count": 0,
+      "farther_distance": 0.88623046875,
+      "genome_size": 3830728,
+      "hde04_sketch_distance": 0.88623046875,
+      "hde06_sketch_distance": 0.884033203125,
+      "organism": "Segatella copri",
+      "role": "outside_both_control_candidate",
+      "run_count": 0,
+      "runs": [],
+      "selected_run": null,
+      "strain": "HDE07",
+      "submitter": "HELMHOLTZ CENTRE FOR INFECTION RESEARCH"
+    }
+  ],
+  "contract_sha256": "3c68f708c8f38bfa2ab9844578f8e1c6bea920bceecab4c094b6697634c1afd6",
+  "count_reconciliation": {
+    "candidate_biosample_count": 25,
+    "matched_count": 13,
+    "retrieved_count": 13,
+    "server_count": 13
+  },
+  "download_authorized": false,
+  "eligible_counts": {
+    "HDE06": 0,
+    "outside_both": 4
+  },
+  "experiment": "kmer_sphere_v12a2_empirical_data_recovery",
+  "gates": {
+    "all_rows_match_frozen_biosamples": true,
+    "ena_count_reconciled": true,
+    "outside_both_available": true,
+    "selected_biosamples_unique": true,
+    "two_hde06_biosamples": false
+  },
+  "raw_metadata": {
+    "path": "results/kmer_sphere_v12a2_ena_raw.json.gz",
+    "sha256": "a04e1d73c69fd90234da4e6e5d1acab5a665891a382d166d7cb508f424e33f68"
+  },
+  "reads_downloaded": false,
+  "schema_version": 1,
+  "status": "complete_metadata_only_no_reads_downloaded"
+}

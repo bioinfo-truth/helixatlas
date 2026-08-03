@@ -1,0 +1,581 @@
+{
+  "candidates": [
+    {
+      "assembly_accession": "GCF_002224675.1",
+      "biosample": "SAMN07313576",
+      "genome_size": 3920563,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "low_abundance_representative",
+          "expected_labels": [
+            "HDE04"
+          ],
+          "target_label": "HDE04"
+        }
+      ],
+      "strain": "Indica",
+      "submitter": "Translational Health Science and Technology Institute",
+      "v11_metrics": {
+        "effective_anchors": 16.2,
+        "label": "HDE04",
+        "maximum_single_anchor_fraction": 0.1111111111111111,
+        "occupied_anchors": 17,
+        "phased_mass": 18
+      }
+    },
+    {
+      "assembly_accession": "GCF_009494395.1",
+      "biosample": "SAMN12583299",
+      "genome_size": 3930347,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "nearest_outside_control",
+          "expected_labels": [],
+          "target_label": null
+        }
+      ],
+      "strain": "iA622",
+      "submitter": "New York University",
+      "v11_metrics": null
+    },
+    {
+      "assembly_accession": "GCF_009494655.1",
+      "biosample": "SAMN12583283",
+      "genome_size": 3983032,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "nearest_outside_control",
+          "expected_labels": [
+            "HDE04"
+          ],
+          "target_label": null
+        }
+      ],
+      "strain": "iA624",
+      "submitter": "New York University",
+      "v11_metrics": null
+    },
+    {
+      "assembly_accession": "GCF_009495335.1",
+      "biosample": "SAMN12583250",
+      "genome_size": 3905699,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "low_abundance_representative",
+          "expected_labels": [
+            "HDE04"
+          ],
+          "target_label": "HDE04"
+        }
+      ],
+      "strain": "iAA917",
+      "submitter": "New York University",
+      "v11_metrics": {
+        "effective_anchors": 19.0,
+        "label": "HDE04",
+        "maximum_single_anchor_fraction": 0.05263157894736842,
+        "occupied_anchors": 19,
+        "phased_mass": 19
+      }
+    },
+    {
+      "assembly_accession": "GCF_016803185.1",
+      "biosample": "SAMN12329126",
+      "genome_size": 4127533,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "low_abundance_representative",
+          "expected_labels": [
+            "HDE06"
+          ],
+          "target_label": "HDE06"
+        }
+      ],
+      "strain": "Y7FG",
+      "submitter": "Xiamen University",
+      "v11_metrics": {
+        "effective_anchors": 30.857142857142858,
+        "label": "HDE06",
+        "maximum_single_anchor_fraction": 0.05555555555555555,
+        "occupied_anchors": 33,
+        "phased_mass": 36
+      }
+    },
+    {
+      "assembly_accession": "GCF_016803255.1",
+      "biosample": "SAMN12329125",
+      "genome_size": 4122125,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "low_abundance_representative",
+          "expected_labels": [
+            "HDE06"
+          ],
+          "target_label": "HDE06"
+        }
+      ],
+      "strain": "Y7XP",
+      "submitter": "Xiamen University",
+      "v11_metrics": {
+        "effective_anchors": 27.923076923076923,
+        "label": "HDE06",
+        "maximum_single_anchor_fraction": 0.06060606060606061,
+        "occupied_anchors": 30,
+        "phased_mass": 33
+      }
+    },
+    {
+      "assembly_accession": "GCF_019127575.1",
+      "biosample": "SAMN19732073",
+      "genome_size": 4205061,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "low_abundance_representative",
+          "expected_labels": [
+            "HDE06"
+          ],
+          "target_label": "HDE06"
+        }
+      ],
+      "strain": "MSK.21.44",
+      "submitter": "University of Chicago",
+      "v11_metrics": {
+        "effective_anchors": 22.348837209302324,
+        "label": "HDE06",
+        "maximum_single_anchor_fraction": 0.0967741935483871,
+        "occupied_anchors": 26,
+        "phased_mass": 31
+      }
+    },
+    {
+      "assembly_accession": "GCF_019249655.2",
+      "biosample": "SAMN19158400",
+      "genome_size": 4353831,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "low_abundance_representative",
+          "expected_labels": [
+            "HDE06"
+          ],
+          "target_label": "HDE06"
+        },
+        {
+          "category": "nearest_outside_control",
+          "expected_labels": [
+            "HDE06"
+          ],
+          "target_label": null
+        }
+      ],
+      "strain": "HDE06",
+      "submitter": "Helmholtz Centre for Infection Research - HZI",
+      "v11_metrics": {
+        "effective_anchors": 36.0,
+        "label": "HDE06",
+        "maximum_single_anchor_fraction": 0.041666666666666664,
+        "occupied_anchors": 40,
+        "phased_mass": 48
+      }
+    },
+    {
+      "assembly_accession": "GCF_019249805.2",
+      "biosample": "SAMN19158399",
+      "genome_size": 4423464,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "nearest_outside_control",
+          "expected_labels": [
+            "HDE04"
+          ],
+          "target_label": null
+        },
+        {
+          "category": "low_abundance_representative",
+          "expected_labels": [
+            "HDE04"
+          ],
+          "target_label": "HDE04"
+        }
+      ],
+      "strain": "HDE04",
+      "submitter": "Helmholtz Centre for Infection Research - HZI",
+      "v11_metrics": {
+        "effective_anchors": 17.64,
+        "label": "HDE04",
+        "maximum_single_anchor_fraction": 0.09523809523809523,
+        "occupied_anchors": 19,
+        "phased_mass": 21
+      }
+    },
+    {
+      "assembly_accession": "GCF_021347525.1",
+      "biosample": "SAMN12628461",
+      "genome_size": 3741922,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "low_abundance_representative",
+          "expected_labels": [
+            "HDE04"
+          ],
+          "target_label": "HDE04"
+        }
+      ],
+      "strain": "SG-1727",
+      "submitter": "South Dakota State University",
+      "v11_metrics": {
+        "effective_anchors": 23.516129032258064,
+        "label": "HDE04",
+        "maximum_single_anchor_fraction": 0.07407407407407407,
+        "occupied_anchors": 25,
+        "phased_mass": 27
+      }
+    },
+    {
+      "assembly_accession": "GCF_024330295.1",
+      "biosample": "SAMN29625263",
+      "genome_size": 3602531,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "low_abundance_representative",
+          "expected_labels": [
+            "HDE04"
+          ],
+          "target_label": "HDE04"
+        }
+      ],
+      "strain": "HF2112",
+      "submitter": "China CDC",
+      "v11_metrics": {
+        "effective_anchors": 19.6,
+        "label": "HDE04",
+        "maximum_single_anchor_fraction": 0.10714285714285714,
+        "occupied_anchors": 23,
+        "phased_mass": 28
+      }
+    },
+    {
+      "assembly_accession": "GCF_025151535.1",
+      "biosample": "SAMN20222705",
+      "genome_size": 3325514,
+      "organism": "Segatella copri DSM 18205",
+      "roles": [
+        {
+          "category": "empirical_background",
+          "expected_labels": [],
+          "target_label": null
+        }
+      ],
+      "strain": "DSM 18205",
+      "submitter": "Stanford University",
+      "v11_metrics": null
+    },
+    {
+      "assembly_accession": "GCF_026095215.1",
+      "biosample": "SAMN31497795",
+      "genome_size": 4135515,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "low_abundance_representative",
+          "expected_labels": [
+            "HDE04"
+          ],
+          "target_label": "HDE04"
+        }
+      ],
+      "strain": "F3-7",
+      "submitter": "Research Institute for Microbial Diseases, Osaka University",
+      "v11_metrics": {
+        "effective_anchors": 12.25,
+        "label": "HDE04",
+        "maximum_single_anchor_fraction": 0.14285714285714285,
+        "occupied_anchors": 13,
+        "phased_mass": 14
+      }
+    },
+    {
+      "assembly_accession": "GCF_026095235.1",
+      "biosample": "SAMN31497793",
+      "genome_size": 4136228,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "low_abundance_representative",
+          "expected_labels": [
+            "HDE04"
+          ],
+          "target_label": "HDE04"
+        }
+      ],
+      "strain": "F3-48",
+      "submitter": "Research Institute for Microbial Diseases, Osaka University",
+      "v11_metrics": {
+        "effective_anchors": 16.666666666666668,
+        "label": "HDE04",
+        "maximum_single_anchor_fraction": 0.1,
+        "occupied_anchors": 18,
+        "phased_mass": 20
+      }
+    },
+    {
+      "assembly_accession": "GCF_027671335.1",
+      "biosample": "SAMN31809091",
+      "genome_size": 4106291,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "low_abundance_representative",
+          "expected_labels": [
+            "HDE04"
+          ],
+          "target_label": "HDE04"
+        }
+      ],
+      "strain": "AM23-20AC",
+      "submitter": "BGI-Shenzhen",
+      "v11_metrics": {
+        "effective_anchors": 16.941176470588236,
+        "label": "HDE04",
+        "maximum_single_anchor_fraction": 0.08333333333333333,
+        "occupied_anchors": 19,
+        "phased_mass": 24
+      }
+    },
+    {
+      "assembly_accession": "GCF_050314935.1",
+      "biosample": "SAMN44795552",
+      "genome_size": 3375311,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "low_abundance_representative",
+          "expected_labels": [
+            "HDE04"
+          ],
+          "target_label": "HDE04"
+        }
+      ],
+      "strain": "SGI.055",
+      "submitter": "University of Manitoba",
+      "v11_metrics": {
+        "effective_anchors": 23.0,
+        "label": "HDE04",
+        "maximum_single_anchor_fraction": 0.043478260869565216,
+        "occupied_anchors": 23,
+        "phased_mass": 23
+      }
+    },
+    {
+      "assembly_accession": "GCF_051861805.1",
+      "biosample": "SAMN40022636",
+      "genome_size": 3753255,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "low_abundance_representative",
+          "expected_labels": [
+            "HDE06"
+          ],
+          "target_label": "HDE06"
+        }
+      ],
+      "strain": "1A8_2",
+      "submitter": "Washington University in St. Louis",
+      "v11_metrics": {
+        "effective_anchors": 24.142857142857142,
+        "label": "HDE06",
+        "maximum_single_anchor_fraction": 0.07692307692307693,
+        "occupied_anchors": 25,
+        "phased_mass": 26
+      }
+    },
+    {
+      "assembly_accession": "GCF_052064565.1",
+      "biosample": "SAMN48950596",
+      "genome_size": 3418803,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "low_abundance_representative",
+          "expected_labels": [
+            "HDE04"
+          ],
+          "target_label": "HDE04"
+        }
+      ],
+      "strain": "HCP3S3_A5",
+      "submitter": "Quadram Institute Bioscience",
+      "v11_metrics": {
+        "effective_anchors": 14.727272727272727,
+        "label": "HDE04",
+        "maximum_single_anchor_fraction": 0.1111111111111111,
+        "occupied_anchors": 16,
+        "phased_mass": 18
+      }
+    },
+    {
+      "assembly_accession": "GCF_052350985.1",
+      "biosample": "SAMN37996325",
+      "genome_size": 3675343,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "low_abundance_representative",
+          "expected_labels": [
+            "HDE04"
+          ],
+          "target_label": "HDE04"
+        }
+      ],
+      "strain": null,
+      "submitter": "NFDI4Microbiota",
+      "v11_metrics": {
+        "effective_anchors": 18.24137931034483,
+        "label": "HDE04",
+        "maximum_single_anchor_fraction": 0.08695652173913043,
+        "occupied_anchors": 20,
+        "phased_mass": 23
+      }
+    },
+    {
+      "assembly_accession": "GCF_054890165.1",
+      "biosample": "SAMN54926458",
+      "genome_size": 3779749,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "low_abundance_representative",
+          "expected_labels": [
+            "HDE04"
+          ],
+          "target_label": "HDE04"
+        }
+      ],
+      "strain": "Ncuspy 516",
+      "submitter": "Nanchang University",
+      "v11_metrics": {
+        "effective_anchors": 21.551724137931036,
+        "label": "HDE04",
+        "maximum_single_anchor_fraction": 0.08,
+        "occupied_anchors": 23,
+        "phased_mass": 25
+      }
+    },
+    {
+      "assembly_accession": "GCF_902399905.1",
+      "biosample": "SAMEA5853203",
+      "genome_size": 3900702,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "low_abundance_representative",
+          "expected_labels": [
+            "HDE04"
+          ],
+          "target_label": "HDE04"
+        }
+      ],
+      "strain": null,
+      "submitter": "EMG",
+      "v11_metrics": {
+        "effective_anchors": 20.571428571428573,
+        "label": "HDE04",
+        "maximum_single_anchor_fraction": 0.08333333333333333,
+        "occupied_anchors": 22,
+        "phased_mass": 24
+      }
+    },
+    {
+      "assembly_accession": "GCF_949820635.1",
+      "biosample": "SAMEA112900397",
+      "genome_size": 4067075,
+      "organism": "Segatella copri",
+      "roles": [
+        {
+          "category": "low_abundance_representative",
+          "expected_labels": [
+            "HDE04"
+          ],
+          "target_label": "HDE04"
+        }
+      ],
+      "strain": null,
+      "submitter": "WASHINGTON UNIVERSITY CENTER FOR GENOME SCIENCES",
+      "v11_metrics": {
+        "effective_anchors": 16.89189189189189,
+        "label": "HDE04",
+        "maximum_single_anchor_fraction": 0.12,
+        "occupied_anchors": 20,
+        "phased_mass": 25
+      }
+    }
+  ],
+  "database": {
+    "base_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils",
+    "esearch_database": "sra",
+    "name": "NCBI Sequence Read Archive",
+    "query": "\"SAMEA112900397\"[All Fields] OR \"SAMEA5853203\"[All Fields] OR \"SAMN07313576\"[All Fields] OR \"SAMN12329125\"[All Fields] OR \"SAMN12329126\"[All Fields] OR \"SAMN12583250\"[All Fields] OR \"SAMN12583283\"[All Fields] OR \"SAMN12583299\"[All Fields] OR \"SAMN12628461\"[All Fields] OR \"SAMN19158399\"[All Fields] OR \"SAMN19158400\"[All Fields] OR \"SAMN19732073\"[All Fields] OR \"SAMN20222705\"[All Fields] OR \"SAMN29625263\"[All Fields] OR \"SAMN31497793\"[All Fields] OR \"SAMN31497795\"[All Fields] OR \"SAMN31809091\"[All Fields] OR \"SAMN37996325\"[All Fields] OR \"SAMN40022636\"[All Fields] OR \"SAMN44795552\"[All Fields] OR \"SAMN48950596\"[All Fields] OR \"SAMN54926458\"[All Fields]",
+    "query_biosample_count": 22,
+    "tool": "helixatlas_v12a"
+  },
+  "eligibility": {
+    "exact_biosample": true,
+    "library_layout": "PAIRED",
+    "library_source": "GENOMIC",
+    "library_strategy": "WGS",
+    "minimum_mean_read_length": 75.0,
+    "minimum_single_run_coverage": 20.0,
+    "nreads": 2,
+    "platform": "ILLUMINA"
+  },
+  "experiment": "kmer_sphere_v12a_empirical_fastq_metadata_audit",
+  "frozen_on": "2026-08-03",
+  "preregistration": "docs/kmer-sphere-v12a-preregistration.md",
+  "schema_version": 1,
+  "selection": {
+    "biological_unit": "BioSample",
+    "positive_choice": "lowest- and highest-V11-margin eligible representative per label, distinct BioSamples",
+    "required_background_accession": "GCF_025151535.1",
+    "required_outside_both_accession": "GCF_009494395.1",
+    "required_positive_biosamples_per_label": 2,
+    "run_choice": "maximum eligible total_bases; accession tie-break",
+    "runs_do_not_increase_biological_n": true
+  },
+  "source_artifacts": {
+    "results/kmer_sphere_v11_panel.json": "365246760fd0d94f61aec490eef034dd42301219eaf68f6651bb32c471ef6f70",
+    "results/kmer_sphere_v11_validation.json": "df75d7de9c0cea637e273c60a55978d5a85feb44dfc3803acf6889fdefbee06d",
+    "results/kmer_sphere_v7_neighborhood_panel.json": "08d767506757fee92e2f275e2009200f7016c0f4a1279b1b7ff8de1f030bb86a"
+  },
+  "status": "frozen_before_sra_metadata_query",
+  "v12b_design": {
+    "advance_gated_coverages": [
+      1.0,
+      0.5
+    ],
+    "caller": "sparse_o8_t8_c050",
+    "caller_frozen": true,
+    "exploratory_coverages": [
+      0.25
+    ],
+    "independent_string_oracle_required": true,
+    "target_coverages": [
+      1.0,
+      0.5,
+      0.25
+    ],
+    "technical_downsampling_replicates": 3,
+    "technical_replicates_are_not_biological_replicates": true,
+    "total_mixture_coverage": 10.0
+  }
+}

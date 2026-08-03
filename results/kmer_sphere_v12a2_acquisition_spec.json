@@ -1,0 +1,127 @@
+{
+  "new_hde06_data_request": {
+    "preferred_existing_extremes": [
+      {
+        "assembly_accession": "GCF_051861805.1",
+        "biosample": "SAMN40022636",
+        "strain": "1A8_2",
+        "submitter": "Washington University in St. Louis",
+        "v11_metrics": {
+          "effective_anchors": 24.142857142857142,
+          "occupied_anchors": 25,
+          "phased_mass": 26
+        }
+      },
+      {
+        "assembly_accession": "GCF_019249655.2",
+        "biosample": "SAMN19158400",
+        "strain": "HDE06",
+        "submitter": "Helmholtz Centre for Infection Research - HZI",
+        "v11_metrics": {
+          "effective_anchors": 36.0,
+          "occupied_anchors": 40,
+          "phased_mass": 48
+        }
+      }
+    ],
+    "required_biological_units": 2,
+    "sequencing_specification": {
+      "assay": "whole-genome sequencing",
+      "forbidden_substitutes": [
+        "amplicon",
+        "WGA",
+        "metagenome"
+      ],
+      "identity_requirement": "explicit isolate and BioSample link",
+      "layout": "paired 2x150",
+      "minimum_raw_coverage": 30.0,
+      "platform": "Illumina",
+      "preferred_library": "PCR-free",
+      "target_insert_bp": [
+        300,
+        500
+      ]
+    }
+  },
+  "public_download_authorized": false,
+  "public_download_manifest": [
+    {
+      "assembly_accession": "GCF_026015505.1",
+      "biosample": "SAMN31497810",
+      "role": "outside_both_control_candidate",
+      "selected_run": {
+        "base_count": 216622788,
+        "eligible": true,
+        "experiment_accession": "SRX18100973",
+        "fastq_bytes": [
+          80667885,
+          96582849
+        ],
+        "fastq_ftp": [
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/093/SRR22121293/SRR22121293_1.fastq.gz",
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/093/SRR22121293/SRR22121293_2.fastq.gz"
+        ],
+        "fastq_md5": [
+          "9fc96baa523b7d358d915f7671fc19b0",
+          "b901f60d73e400e2a96e2d3cc64e3ed9"
+        ],
+        "first_public": "2022-11-02",
+        "ineligibility_reasons": [],
+        "instrument_model": "Illumina MiSeq",
+        "instrument_platform": "ILLUMINA",
+        "library_layout": "PAIRED",
+        "library_source": "GENOMIC",
+        "library_strategy": "WGS",
+        "mean_read_length": 151.0,
+        "metadata_implied_coverage": 55.6937065533233,
+        "read_count": 717294,
+        "reads_per_spot": 2,
+        "run_accession": "SRR22121293",
+        "sample_accession": "SAMN31497810",
+        "scientific_name": "Segatella copri",
+        "secondary_sample_accession": "SRS15603914",
+        "study_accession": "PRJNA895213"
+      }
+    }
+  ],
+  "retained_outside_both": [
+    {
+      "assembly_accession": "GCF_026015505.1",
+      "biosample": "SAMN31497810",
+      "role": "outside_both_control_candidate",
+      "selected_run": {
+        "base_count": 216622788,
+        "eligible": true,
+        "experiment_accession": "SRX18100973",
+        "fastq_bytes": [
+          80667885,
+          96582849
+        ],
+        "fastq_ftp": [
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/093/SRR22121293/SRR22121293_1.fastq.gz",
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/093/SRR22121293/SRR22121293_2.fastq.gz"
+        ],
+        "fastq_md5": [
+          "9fc96baa523b7d358d915f7671fc19b0",
+          "b901f60d73e400e2a96e2d3cc64e3ed9"
+        ],
+        "first_public": "2022-11-02",
+        "ineligibility_reasons": [],
+        "instrument_model": "Illumina MiSeq",
+        "instrument_platform": "ILLUMINA",
+        "library_layout": "PAIRED",
+        "library_source": "GENOMIC",
+        "library_strategy": "WGS",
+        "mean_read_length": 151.0,
+        "metadata_implied_coverage": 55.6937065533233,
+        "read_count": 717294,
+        "reads_per_spot": 2,
+        "run_accession": "SRR22121293",
+        "sample_accession": "SAMN31497810",
+        "scientific_name": "Segatella copri",
+        "secondary_sample_accession": "SRS15603914",
+        "study_accession": "PRJNA895213"
+      }
+    }
+  ]
+}
