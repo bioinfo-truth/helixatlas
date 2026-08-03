@@ -1,0 +1,1586 @@
+{
+  "advance_gates": {
+    "absent_label_calls": 0,
+    "half_x_sensitivity_per_unit": ">=2/3",
+    "materialization_reconciliation_all": true,
+    "numeric_oracle_exact_all": true,
+    "one_x_sensitivity_per_unit": "3/3",
+    "quarter_x_is_gating": false,
+    "source_integrity_all": true
+  },
+  "caller": {
+    "candidate_id": "sparse_o8_t8_c050",
+    "maximum_single_anchor_fraction": 0.5,
+    "minimum_occupied_anchors": 8,
+    "minimum_total_phased_fragments": 8,
+    "mode": "sparse_cross_anchor"
+  },
+  "claim_boundary": {
+    "closed_panel_only": true,
+    "open_world_claim": false,
+    "terminal_strain_claim": false
+  },
+  "coverage_definition": "raw paired sequence bases / linked assembly length",
+  "experiment": "kmer_sphere_v12b_empirical_caller_validation",
+  "frozen_at_utc": "2026-08-03T15:25:29.923373+00:00",
+  "libraries": [
+    {
+      "biological_unit": "SRR9729120",
+      "block_id": "c100_r2",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 13740,
+          "requested_coverage": 1.0,
+          "role": "positive",
+          "run_accession": "SRR9729120",
+          "sampling_seed": 1148722164014413874,
+          "selected_indices_sha256": "e3f736c4b553bb07d715ed1b90862b7e147e4b7c721e4cf62b5ae6024b331d68",
+          "target_assembly": "GCF_016803255.1"
+        },
+        {
+          "expected_pair_count": 102499,
+          "requested_coverage": 9.0,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 7706406455092333833,
+          "selected_indices_sha256": "912d2a581b7200f955da336b3bb576d975a78322a3209402d1e5fde33b68c229",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE06"
+      ],
+      "expected_pair_count": 116239,
+      "library_id": "pos_HDE06_Y7XP_c100_r2",
+      "run_order": 0,
+      "strain": "Y7XP",
+      "target_coverage": 1.0,
+      "target_label": "HDE06",
+      "technical_replicate": 2
+    },
+    {
+      "biological_unit": "SRR31382218",
+      "block_id": "c100_r2",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 11177,
+          "requested_coverage": 1.0,
+          "role": "positive",
+          "run_accession": "SRR31382218",
+          "sampling_seed": 7159740416259690935,
+          "selected_indices_sha256": "338ea0464db324b36fcc8ecacd5d9553b232e78d90f83cda81c3dcd956c1f8fb",
+          "target_assembly": "GCF_050314935.1"
+        },
+        {
+          "expected_pair_count": 102499,
+          "requested_coverage": 9.0,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 6642834308478015850,
+          "selected_indices_sha256": "d3f49fc24803285b7c860716453db1a52b987955b94b0ccb798b689ef435789d",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE04"
+      ],
+      "expected_pair_count": 113676,
+      "library_id": "pos_HDE04_SGI-055_c100_r2",
+      "run_order": 1,
+      "strain": "SGI.055",
+      "target_coverage": 1.0,
+      "target_label": "HDE04",
+      "technical_replicate": 2
+    },
+    {
+      "biological_unit": "SRR22121255",
+      "block_id": "c100_r2",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 8238,
+          "requested_coverage": 1.0,
+          "role": "positive",
+          "run_accession": "SRR22121255",
+          "sampling_seed": 5335789837252471115,
+          "selected_indices_sha256": "17da2712bede6e09b3f05fd72d3263206ac641631aaff0f87ed0936de9fd1db8",
+          "target_assembly": "GCF_026095215.1"
+        },
+        {
+          "expected_pair_count": 102499,
+          "requested_coverage": 9.0,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 5017211984288367879,
+          "selected_indices_sha256": "5ee94998d4c8a7c28ba3eb34a2265b20083208daf804c7b35187ff38c01ad827",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE04"
+      ],
+      "expected_pair_count": 110737,
+      "library_id": "pos_HDE04_F3-7_c100_r2",
+      "run_order": 2,
+      "strain": "F3-7",
+      "target_coverage": 1.0,
+      "target_label": "HDE04",
+      "technical_replicate": 2
+    },
+    {
+      "biological_unit": "SRR9729124",
+      "block_id": "c100_r2",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 13758,
+          "requested_coverage": 1.0,
+          "role": "positive",
+          "run_accession": "SRR9729124",
+          "sampling_seed": 4168752017993975309,
+          "selected_indices_sha256": "e6cba5ae50f03cb0e91e37c9970fdb1bdb1bf1cc7b0bd036fffa1fc6b4378d73",
+          "target_assembly": "GCF_016803185.1"
+        },
+        {
+          "expected_pair_count": 102499,
+          "requested_coverage": 9.0,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 3627873812811984735,
+          "selected_indices_sha256": "d94a34ef338b0902621f21b4c9ab5295eb3b92818514baa423444fcd72096498",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE06"
+      ],
+      "expected_pair_count": 116257,
+      "library_id": "pos_HDE06_Y7FG_c100_r2",
+      "run_order": 3,
+      "strain": "Y7FG",
+      "target_coverage": 1.0,
+      "target_label": "HDE06",
+      "technical_replicate": 2
+    },
+    {
+      "biological_unit": "SRR22121255",
+      "block_id": "c025_r2",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 2060,
+          "requested_coverage": 0.25,
+          "role": "positive",
+          "run_accession": "SRR22121255",
+          "sampling_seed": 7562771694840219027,
+          "selected_indices_sha256": "810efc64a6bf965ce95e54cefebae6f03d3edc1195d000b81a4acbdcfa294bfd",
+          "target_assembly": "GCF_026095215.1"
+        },
+        {
+          "expected_pair_count": 111040,
+          "requested_coverage": 9.75,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 7031095395493095831,
+          "selected_indices_sha256": "6cb3ed034169eea79660e58b343696ab9f4b19a08b91e05adbc0120ab3de24ae",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE04"
+      ],
+      "expected_pair_count": 113100,
+      "library_id": "pos_HDE04_F3-7_c025_r2",
+      "run_order": 4,
+      "strain": "F3-7",
+      "target_coverage": 0.25,
+      "target_label": "HDE04",
+      "technical_replicate": 2
+    },
+    {
+      "biological_unit": "SRR9729120",
+      "block_id": "c025_r2",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 3435,
+          "requested_coverage": 0.25,
+          "role": "positive",
+          "run_accession": "SRR9729120",
+          "sampling_seed": 3877154245190530121,
+          "selected_indices_sha256": "53d92e0fb1f671e4f11af0b46e93ec9c04d74f8de6fda3ed5f65afca02ce8555",
+          "target_assembly": "GCF_016803255.1"
+        },
+        {
+          "expected_pair_count": 111040,
+          "requested_coverage": 9.75,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 9111914211735655532,
+          "selected_indices_sha256": "b4033863475468d5921f03e78abbb9c53df3ca0f328ea73b79086e3f6bb19a69",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE06"
+      ],
+      "expected_pair_count": 114475,
+      "library_id": "pos_HDE06_Y7XP_c025_r2",
+      "run_order": 5,
+      "strain": "Y7XP",
+      "target_coverage": 0.25,
+      "target_label": "HDE06",
+      "technical_replicate": 2
+    },
+    {
+      "biological_unit": "SRR9729124",
+      "block_id": "c025_r2",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 3440,
+          "requested_coverage": 0.25,
+          "role": "positive",
+          "run_accession": "SRR9729124",
+          "sampling_seed": 4147649380318160599,
+          "selected_indices_sha256": "c5bccef9ee6d7afd4eff4deca1e7b9a5363312da9c007333b7568dddfe6de9df",
+          "target_assembly": "GCF_016803185.1"
+        },
+        {
+          "expected_pair_count": 111040,
+          "requested_coverage": 9.75,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 7562321547744618360,
+          "selected_indices_sha256": "68954e00057846558f1bbabd2c69902a807a186e80b71c80f741631015c88666",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE06"
+      ],
+      "expected_pair_count": 114480,
+      "library_id": "pos_HDE06_Y7FG_c025_r2",
+      "run_order": 6,
+      "strain": "Y7FG",
+      "target_coverage": 0.25,
+      "target_label": "HDE06",
+      "technical_replicate": 2
+    },
+    {
+      "biological_unit": "SRR31382218",
+      "block_id": "c025_r2",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 2794,
+          "requested_coverage": 0.25,
+          "role": "positive",
+          "run_accession": "SRR31382218",
+          "sampling_seed": 8580443046581297638,
+          "selected_indices_sha256": "fc4850f0ce30a5e8eff77b8f47f1b6f2695e8dd535b27327f372e2e346a95d36",
+          "target_assembly": "GCF_050314935.1"
+        },
+        {
+          "expected_pair_count": 111040,
+          "requested_coverage": 9.75,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 557203086490023888,
+          "selected_indices_sha256": "0f4ee5c12898c198ec520ac816dbfad86f20cb8dc71b6ffb9ef93878be6e08b9",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE04"
+      ],
+      "expected_pair_count": 113834,
+      "library_id": "pos_HDE04_SGI-055_c025_r2",
+      "run_order": 7,
+      "strain": "SGI.055",
+      "target_coverage": 0.25,
+      "target_label": "HDE04",
+      "technical_replicate": 2
+    },
+    {
+      "biological_unit": "SRR9729120",
+      "block_id": "c025_r1",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 3435,
+          "requested_coverage": 0.25,
+          "role": "positive",
+          "run_accession": "SRR9729120",
+          "sampling_seed": 5274081404584757820,
+          "selected_indices_sha256": "33d8fa5cf1e33fb6ef46c3b004bddf6347d71450a46be9d1cb63fcf84d2ed427",
+          "target_assembly": "GCF_016803255.1"
+        },
+        {
+          "expected_pair_count": 111040,
+          "requested_coverage": 9.75,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 6919854769338891518,
+          "selected_indices_sha256": "663257b5be21121822590028ff42a68292c4eb2150b7da3f5fd6d7a369339f1d",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE06"
+      ],
+      "expected_pair_count": 114475,
+      "library_id": "pos_HDE06_Y7XP_c025_r1",
+      "run_order": 8,
+      "strain": "Y7XP",
+      "target_coverage": 0.25,
+      "target_label": "HDE06",
+      "technical_replicate": 1
+    },
+    {
+      "biological_unit": "SRR22121255",
+      "block_id": "c025_r1",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 2060,
+          "requested_coverage": 0.25,
+          "role": "positive",
+          "run_accession": "SRR22121255",
+          "sampling_seed": 2740455408156172197,
+          "selected_indices_sha256": "a4b93ae755d75dbef10ba87762fbfc51e4ddf3fbb231f965fe22c14166100ee9",
+          "target_assembly": "GCF_026095215.1"
+        },
+        {
+          "expected_pair_count": 111040,
+          "requested_coverage": 9.75,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 30662085592314530,
+          "selected_indices_sha256": "cd312157281a4bc4cb78c5d825a5fdd1a5dbff233b1ae4c2746e17aac25ef769",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE04"
+      ],
+      "expected_pair_count": 113100,
+      "library_id": "pos_HDE04_F3-7_c025_r1",
+      "run_order": 9,
+      "strain": "F3-7",
+      "target_coverage": 0.25,
+      "target_label": "HDE04",
+      "technical_replicate": 1
+    },
+    {
+      "biological_unit": "SRR31382218",
+      "block_id": "c025_r1",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 2794,
+          "requested_coverage": 0.25,
+          "role": "positive",
+          "run_accession": "SRR31382218",
+          "sampling_seed": 6892424685651509146,
+          "selected_indices_sha256": "abbd02e600d5f063c539199cced9b171a4dae1a7346b987e798730f8f488ffa8",
+          "target_assembly": "GCF_050314935.1"
+        },
+        {
+          "expected_pair_count": 111040,
+          "requested_coverage": 9.75,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 713915219153310971,
+          "selected_indices_sha256": "129f3fc7fc4ac4eceebdeb3f78fa2230b833a9324e7672dcd84a8544db0963ee",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE04"
+      ],
+      "expected_pair_count": 113834,
+      "library_id": "pos_HDE04_SGI-055_c025_r1",
+      "run_order": 10,
+      "strain": "SGI.055",
+      "target_coverage": 0.25,
+      "target_label": "HDE04",
+      "technical_replicate": 1
+    },
+    {
+      "biological_unit": "SRR9729124",
+      "block_id": "c025_r1",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 3440,
+          "requested_coverage": 0.25,
+          "role": "positive",
+          "run_accession": "SRR9729124",
+          "sampling_seed": 5149646556646152233,
+          "selected_indices_sha256": "0432c91e9281452e2eceac71436f011c3d0ca93fcb10540f3837be82dcd6edb2",
+          "target_assembly": "GCF_016803185.1"
+        },
+        {
+          "expected_pair_count": 111040,
+          "requested_coverage": 9.75,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 6134845077409954483,
+          "selected_indices_sha256": "ca26970b51a588817d57d06caf8a3897c654868af1a4637dda0806288520ffae",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE06"
+      ],
+      "expected_pair_count": 114480,
+      "library_id": "pos_HDE06_Y7FG_c025_r1",
+      "run_order": 11,
+      "strain": "Y7FG",
+      "target_coverage": 0.25,
+      "target_label": "HDE06",
+      "technical_replicate": 1
+    },
+    {
+      "biological_unit": "SRR9729124",
+      "block_id": "c050_r3",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 6879,
+          "requested_coverage": 0.5,
+          "role": "positive",
+          "run_accession": "SRR9729124",
+          "sampling_seed": 2110374701929343880,
+          "selected_indices_sha256": "0d92b28e035bfe509b15fae068d6e2e1c7c0d0500c352646e424f939d814f027",
+          "target_assembly": "GCF_016803185.1"
+        },
+        {
+          "expected_pair_count": 108193,
+          "requested_coverage": 9.5,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 5414096267983456138,
+          "selected_indices_sha256": "e8661add8c8e5c8a983b5cc8a86afb1d8828e4eff04b327c5e4fd3b2807e44cc",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE06"
+      ],
+      "expected_pair_count": 115072,
+      "library_id": "pos_HDE06_Y7FG_c050_r3",
+      "run_order": 12,
+      "strain": "Y7FG",
+      "target_coverage": 0.5,
+      "target_label": "HDE06",
+      "technical_replicate": 3
+    },
+    {
+      "biological_unit": "SRR9729120",
+      "block_id": "c050_r3",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 6870,
+          "requested_coverage": 0.5,
+          "role": "positive",
+          "run_accession": "SRR9729120",
+          "sampling_seed": 6741099220726085110,
+          "selected_indices_sha256": "6b8b4ea8cf0955614c8fdb2d96cecc451f7abe296a9a500f956c37abe2dc5415",
+          "target_assembly": "GCF_016803255.1"
+        },
+        {
+          "expected_pair_count": 108193,
+          "requested_coverage": 9.5,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 344384487923209946,
+          "selected_indices_sha256": "86c22b7ec41fb31b1dd53abb5428fef61e84c2727b772a10eecf1897fa5b8443",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE06"
+      ],
+      "expected_pair_count": 115063,
+      "library_id": "pos_HDE06_Y7XP_c050_r3",
+      "run_order": 13,
+      "strain": "Y7XP",
+      "target_coverage": 0.5,
+      "target_label": "HDE06",
+      "technical_replicate": 3
+    },
+    {
+      "biological_unit": "SRR22121255",
+      "block_id": "c050_r3",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 4119,
+          "requested_coverage": 0.5,
+          "role": "positive",
+          "run_accession": "SRR22121255",
+          "sampling_seed": 3821827004221526655,
+          "selected_indices_sha256": "ea47bdb76f0fa16b0c97fa1f1b2923886b6163e1181a794f2094b7763586b965",
+          "target_assembly": "GCF_026095215.1"
+        },
+        {
+          "expected_pair_count": 108193,
+          "requested_coverage": 9.5,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 4552471974595446380,
+          "selected_indices_sha256": "817134b0b53f1417e6e1e330d39d307e76e641768ab353a7acb921bd9c954048",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE04"
+      ],
+      "expected_pair_count": 112312,
+      "library_id": "pos_HDE04_F3-7_c050_r3",
+      "run_order": 14,
+      "strain": "F3-7",
+      "target_coverage": 0.5,
+      "target_label": "HDE04",
+      "technical_replicate": 3
+    },
+    {
+      "biological_unit": "SRR31382218",
+      "block_id": "c050_r3",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 5588,
+          "requested_coverage": 0.5,
+          "role": "positive",
+          "run_accession": "SRR31382218",
+          "sampling_seed": 3022680032134646710,
+          "selected_indices_sha256": "d4a367ac93749acdecc7d930968ae5e104a686adaeb785738886f8580612d58a",
+          "target_assembly": "GCF_050314935.1"
+        },
+        {
+          "expected_pair_count": 108193,
+          "requested_coverage": 9.5,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 24601884491642540,
+          "selected_indices_sha256": "8bc472c30e3e8950f8886f70ec6c42fa6e7b0038e20809765bafb100952649b9",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE04"
+      ],
+      "expected_pair_count": 113781,
+      "library_id": "pos_HDE04_SGI-055_c050_r3",
+      "run_order": 15,
+      "strain": "SGI.055",
+      "target_coverage": 0.5,
+      "target_label": "HDE04",
+      "technical_replicate": 3
+    },
+    {
+      "biological_unit": "SRR9729120",
+      "block_id": "c050_r2",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 6870,
+          "requested_coverage": 0.5,
+          "role": "positive",
+          "run_accession": "SRR9729120",
+          "sampling_seed": 6524709519489228573,
+          "selected_indices_sha256": "ada27987ebfc3647a558e7069f9d508d70d2b4b0df17d666fdcbe883ba194d5b",
+          "target_assembly": "GCF_016803255.1"
+        },
+        {
+          "expected_pair_count": 108193,
+          "requested_coverage": 9.5,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 2790507603502217291,
+          "selected_indices_sha256": "d831720837e1a32d4ea6258e37933a0fb56d1c947b7b1365b2772ac593349702",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE06"
+      ],
+      "expected_pair_count": 115063,
+      "library_id": "pos_HDE06_Y7XP_c050_r2",
+      "run_order": 16,
+      "strain": "Y7XP",
+      "target_coverage": 0.5,
+      "target_label": "HDE06",
+      "technical_replicate": 2
+    },
+    {
+      "biological_unit": "SRR22121255",
+      "block_id": "c050_r2",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 4119,
+          "requested_coverage": 0.5,
+          "role": "positive",
+          "run_accession": "SRR22121255",
+          "sampling_seed": 8848440579867040683,
+          "selected_indices_sha256": "81a53b4a6b3780c18a712a4344080f686a3424bea695fc06ffeac6766bd43844",
+          "target_assembly": "GCF_026095215.1"
+        },
+        {
+          "expected_pair_count": 108193,
+          "requested_coverage": 9.5,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 2221129225924505641,
+          "selected_indices_sha256": "cf2023c76fedc3508c16a57debe164578a1387f83b5d1f4dd689684eed3e7b94",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE04"
+      ],
+      "expected_pair_count": 112312,
+      "library_id": "pos_HDE04_F3-7_c050_r2",
+      "run_order": 17,
+      "strain": "F3-7",
+      "target_coverage": 0.5,
+      "target_label": "HDE04",
+      "technical_replicate": 2
+    },
+    {
+      "biological_unit": "SRR31382218",
+      "block_id": "c050_r2",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 5588,
+          "requested_coverage": 0.5,
+          "role": "positive",
+          "run_accession": "SRR31382218",
+          "sampling_seed": 857934442871934318,
+          "selected_indices_sha256": "4f27a48eea1897553877fe0870ba588a510e9773119f830de71205ad29eadd52",
+          "target_assembly": "GCF_050314935.1"
+        },
+        {
+          "expected_pair_count": 108193,
+          "requested_coverage": 9.5,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 736519197184087733,
+          "selected_indices_sha256": "ec210ed4dc96679a712aca312784851672ccfd74fce3dc1d2c55136dfaaafe88",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE04"
+      ],
+      "expected_pair_count": 113781,
+      "library_id": "pos_HDE04_SGI-055_c050_r2",
+      "run_order": 18,
+      "strain": "SGI.055",
+      "target_coverage": 0.5,
+      "target_label": "HDE04",
+      "technical_replicate": 2
+    },
+    {
+      "biological_unit": "SRR9729124",
+      "block_id": "c050_r2",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 6879,
+          "requested_coverage": 0.5,
+          "role": "positive",
+          "run_accession": "SRR9729124",
+          "sampling_seed": 5398074045036475694,
+          "selected_indices_sha256": "914721c4dba7a561d4bdfbbf147f679dfeb0804c7c3f039e32d3020147f9c76a",
+          "target_assembly": "GCF_016803185.1"
+        },
+        {
+          "expected_pair_count": 108193,
+          "requested_coverage": 9.5,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 7920348692504353957,
+          "selected_indices_sha256": "a140196eed41b5c005e8543ce5f637987510bf89f1da01c434ca7e7c9886d5b6",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE06"
+      ],
+      "expected_pair_count": 115072,
+      "library_id": "pos_HDE06_Y7FG_c050_r2",
+      "run_order": 19,
+      "strain": "Y7FG",
+      "target_coverage": 0.5,
+      "target_label": "HDE06",
+      "technical_replicate": 2
+    },
+    {
+      "biological_unit": "SRR22121293",
+      "block_id": "negative_control",
+      "category": "outside_both",
+      "components": [
+        {
+          "expected_pair_count": 128793,
+          "requested_coverage": 10.0,
+          "role": "outside_both",
+          "run_accession": "SRR22121293",
+          "sampling_seed": 1990631406569184629,
+          "selected_indices_sha256": "3a2581c29c1cd029a7f5006d88a32f6655d40ca69a036705e7748ec0a8780bc9",
+          "target_assembly": "GCF_026015505.1"
+        }
+      ],
+      "expected_labels": [],
+      "expected_pair_count": 128793,
+      "library_id": "outside_Ind63-37_c1000",
+      "run_order": 20,
+      "strain": "Ind63-37",
+      "target_coverage": null,
+      "target_label": null,
+      "technical_replicate": null
+    },
+    {
+      "biological_unit": "SRR9729124",
+      "block_id": "c100_r1",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 13758,
+          "requested_coverage": 1.0,
+          "role": "positive",
+          "run_accession": "SRR9729124",
+          "sampling_seed": 1132652266338132757,
+          "selected_indices_sha256": "6f1cba66a38cc36c6b68e97d6ffbc79f3375c8b9369e51637cb3c06fcececb46",
+          "target_assembly": "GCF_016803185.1"
+        },
+        {
+          "expected_pair_count": 102499,
+          "requested_coverage": 9.0,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 9054915286234987102,
+          "selected_indices_sha256": "fdf31a268fbce2db9b5ee6956bb870c2a7870194d953146feb206377c019aebb",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE06"
+      ],
+      "expected_pair_count": 116257,
+      "library_id": "pos_HDE06_Y7FG_c100_r1",
+      "run_order": 21,
+      "strain": "Y7FG",
+      "target_coverage": 1.0,
+      "target_label": "HDE06",
+      "technical_replicate": 1
+    },
+    {
+      "biological_unit": "SRR31382218",
+      "block_id": "c100_r1",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 11177,
+          "requested_coverage": 1.0,
+          "role": "positive",
+          "run_accession": "SRR31382218",
+          "sampling_seed": 4337276697953540990,
+          "selected_indices_sha256": "bb1f35ddd15a10548e8e2ce306b66690753d5326eca72c5517d1ef32558c32be",
+          "target_assembly": "GCF_050314935.1"
+        },
+        {
+          "expected_pair_count": 102499,
+          "requested_coverage": 9.0,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 5878190765661912156,
+          "selected_indices_sha256": "ad193b93bce37f36fbf79ea3419792f60f5507c6b6f411ab187171564c8f62f3",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE04"
+      ],
+      "expected_pair_count": 113676,
+      "library_id": "pos_HDE04_SGI-055_c100_r1",
+      "run_order": 22,
+      "strain": "SGI.055",
+      "target_coverage": 1.0,
+      "target_label": "HDE04",
+      "technical_replicate": 1
+    },
+    {
+      "biological_unit": "SRR9729120",
+      "block_id": "c100_r1",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 13740,
+          "requested_coverage": 1.0,
+          "role": "positive",
+          "run_accession": "SRR9729120",
+          "sampling_seed": 1681855309221019031,
+          "selected_indices_sha256": "c73b95ee8f5c4131d9b2a1e4abf15605ec366ea1a00a9613f6344aa528938f15",
+          "target_assembly": "GCF_016803255.1"
+        },
+        {
+          "expected_pair_count": 102499,
+          "requested_coverage": 9.0,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 2996706642815246433,
+          "selected_indices_sha256": "3207dc453e05d3942e458fbb259ec8aaed6f7b82f1e1f6cb2de64537008d411e",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE06"
+      ],
+      "expected_pair_count": 116239,
+      "library_id": "pos_HDE06_Y7XP_c100_r1",
+      "run_order": 23,
+      "strain": "Y7XP",
+      "target_coverage": 1.0,
+      "target_label": "HDE06",
+      "technical_replicate": 1
+    },
+    {
+      "biological_unit": "SRR22121255",
+      "block_id": "c100_r1",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 8238,
+          "requested_coverage": 1.0,
+          "role": "positive",
+          "run_accession": "SRR22121255",
+          "sampling_seed": 4874181276993270268,
+          "selected_indices_sha256": "d04916a9fa744007c9ee7f1f44e1f3fb97efc54f3b25209cda008d74408f2c59",
+          "target_assembly": "GCF_026095215.1"
+        },
+        {
+          "expected_pair_count": 102499,
+          "requested_coverage": 9.0,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 3957753729643001996,
+          "selected_indices_sha256": "dc2667b1478848928defbf3d04af100c4f841d6ae81586f3c64382073a9608fc",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE04"
+      ],
+      "expected_pair_count": 110737,
+      "library_id": "pos_HDE04_F3-7_c100_r1",
+      "run_order": 24,
+      "strain": "F3-7",
+      "target_coverage": 1.0,
+      "target_label": "HDE04",
+      "technical_replicate": 1
+    },
+    {
+      "biological_unit": "SRR31382218",
+      "block_id": "c025_r3",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 2794,
+          "requested_coverage": 0.25,
+          "role": "positive",
+          "run_accession": "SRR31382218",
+          "sampling_seed": 6755208257043064320,
+          "selected_indices_sha256": "3b0f9584a2f3bcdbed85682064c38fb38f4a8c96645f798270dbde59eb62f9db",
+          "target_assembly": "GCF_050314935.1"
+        },
+        {
+          "expected_pair_count": 111040,
+          "requested_coverage": 9.75,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 3607076633921475461,
+          "selected_indices_sha256": "19b6f5d263cb2327fac210c32ee38aed523232f65ff07aac74cfd3106c13a02f",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE04"
+      ],
+      "expected_pair_count": 113834,
+      "library_id": "pos_HDE04_SGI-055_c025_r3",
+      "run_order": 25,
+      "strain": "SGI.055",
+      "target_coverage": 0.25,
+      "target_label": "HDE04",
+      "technical_replicate": 3
+    },
+    {
+      "biological_unit": "SRR9729124",
+      "block_id": "c025_r3",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 3440,
+          "requested_coverage": 0.25,
+          "role": "positive",
+          "run_accession": "SRR9729124",
+          "sampling_seed": 8892244944889254547,
+          "selected_indices_sha256": "8a996a5de38bd44321c997f2408e191767b0ae18aa889616138fdc657c9a6ddd",
+          "target_assembly": "GCF_016803185.1"
+        },
+        {
+          "expected_pair_count": 111040,
+          "requested_coverage": 9.75,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 1502162910779585904,
+          "selected_indices_sha256": "ce0687726d70f42bae9af97396e1c7bdc7dffeea157f40f1bd5fc1710c6342dc",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE06"
+      ],
+      "expected_pair_count": 114480,
+      "library_id": "pos_HDE06_Y7FG_c025_r3",
+      "run_order": 26,
+      "strain": "Y7FG",
+      "target_coverage": 0.25,
+      "target_label": "HDE06",
+      "technical_replicate": 3
+    },
+    {
+      "biological_unit": "SRR9729120",
+      "block_id": "c025_r3",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 3435,
+          "requested_coverage": 0.25,
+          "role": "positive",
+          "run_accession": "SRR9729120",
+          "sampling_seed": 6366995637700563559,
+          "selected_indices_sha256": "a63b80906634ec246f6611b12e4c114164c34349d4e0c8054ae201072e542348",
+          "target_assembly": "GCF_016803255.1"
+        },
+        {
+          "expected_pair_count": 111040,
+          "requested_coverage": 9.75,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 6044372959988949895,
+          "selected_indices_sha256": "6599c6b0fd21d65b88d8fbd78e5e496647ce90e6d8497cb57103b6b32eb350af",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE06"
+      ],
+      "expected_pair_count": 114475,
+      "library_id": "pos_HDE06_Y7XP_c025_r3",
+      "run_order": 27,
+      "strain": "Y7XP",
+      "target_coverage": 0.25,
+      "target_label": "HDE06",
+      "technical_replicate": 3
+    },
+    {
+      "biological_unit": "SRR22121255",
+      "block_id": "c025_r3",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 2060,
+          "requested_coverage": 0.25,
+          "role": "positive",
+          "run_accession": "SRR22121255",
+          "sampling_seed": 2931981957287635091,
+          "selected_indices_sha256": "c1ae5295937c6f79dd41169e0ab06611c08ed424d7309665b8e2730d178f5414",
+          "target_assembly": "GCF_026095215.1"
+        },
+        {
+          "expected_pair_count": 111040,
+          "requested_coverage": 9.75,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 4227177090450455222,
+          "selected_indices_sha256": "b91afc4858a89bd22c68f8ecbe4bfcb32da7c78dc88207a18d83299f8a5aabe7",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE04"
+      ],
+      "expected_pair_count": 113100,
+      "library_id": "pos_HDE04_F3-7_c025_r3",
+      "run_order": 28,
+      "strain": "F3-7",
+      "target_coverage": 0.25,
+      "target_label": "HDE04",
+      "technical_replicate": 3
+    },
+    {
+      "biological_unit": "SRR15171190",
+      "block_id": "negative_control",
+      "category": "background",
+      "components": [
+        {
+          "expected_pair_count": 113887,
+          "requested_coverage": 10.0,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 6576234801806548803,
+          "selected_indices_sha256": "a7b578f588d8c53cd5f85858774c184f9bcadffa38d7c1863d75ba2d3c80f54e",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [],
+      "expected_pair_count": 113887,
+      "library_id": "background_DSM18205_c1000",
+      "run_order": 29,
+      "strain": "DSM 18205",
+      "target_coverage": null,
+      "target_label": null,
+      "technical_replicate": null
+    },
+    {
+      "biological_unit": "SRR22121255",
+      "block_id": "c050_r1",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 4119,
+          "requested_coverage": 0.5,
+          "role": "positive",
+          "run_accession": "SRR22121255",
+          "sampling_seed": 3948092221934677341,
+          "selected_indices_sha256": "ab8aed9043b3cdfcbd695d6c842adbed91bbaf61f40f4536c93ecd992dfaa5f9",
+          "target_assembly": "GCF_026095215.1"
+        },
+        {
+          "expected_pair_count": 108193,
+          "requested_coverage": 9.5,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 839745349528841885,
+          "selected_indices_sha256": "40ba7a158c061c271eac88923763c08f4194114aadc5c96274bf66a4de71a4f5",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE04"
+      ],
+      "expected_pair_count": 112312,
+      "library_id": "pos_HDE04_F3-7_c050_r1",
+      "run_order": 30,
+      "strain": "F3-7",
+      "target_coverage": 0.5,
+      "target_label": "HDE04",
+      "technical_replicate": 1
+    },
+    {
+      "biological_unit": "SRR9729120",
+      "block_id": "c050_r1",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 6870,
+          "requested_coverage": 0.5,
+          "role": "positive",
+          "run_accession": "SRR9729120",
+          "sampling_seed": 7586388607549510193,
+          "selected_indices_sha256": "38ee4887319fc7597a303b53f82035502a161c0967bdb67b4d723bc343af8d74",
+          "target_assembly": "GCF_016803255.1"
+        },
+        {
+          "expected_pair_count": 108193,
+          "requested_coverage": 9.5,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 8013986796735477840,
+          "selected_indices_sha256": "e24d54bf83c13f2319fa865acdd5ea23e6eb766476103ff6d4d6d486cda188c8",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE06"
+      ],
+      "expected_pair_count": 115063,
+      "library_id": "pos_HDE06_Y7XP_c050_r1",
+      "run_order": 31,
+      "strain": "Y7XP",
+      "target_coverage": 0.5,
+      "target_label": "HDE06",
+      "technical_replicate": 1
+    },
+    {
+      "biological_unit": "SRR9729124",
+      "block_id": "c050_r1",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 6879,
+          "requested_coverage": 0.5,
+          "role": "positive",
+          "run_accession": "SRR9729124",
+          "sampling_seed": 7553088410876725899,
+          "selected_indices_sha256": "2620a816ffd7e3ebba23197768457d303d44a0d7d19548cbd9382ca0ea987ace",
+          "target_assembly": "GCF_016803185.1"
+        },
+        {
+          "expected_pair_count": 108193,
+          "requested_coverage": 9.5,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 3727731178237543050,
+          "selected_indices_sha256": "ccd18757d77f3864599a5a429e4475e0b32fbacc7ca3511d04764ccf7dd9aa8c",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE06"
+      ],
+      "expected_pair_count": 115072,
+      "library_id": "pos_HDE06_Y7FG_c050_r1",
+      "run_order": 32,
+      "strain": "Y7FG",
+      "target_coverage": 0.5,
+      "target_label": "HDE06",
+      "technical_replicate": 1
+    },
+    {
+      "biological_unit": "SRR31382218",
+      "block_id": "c050_r1",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 5588,
+          "requested_coverage": 0.5,
+          "role": "positive",
+          "run_accession": "SRR31382218",
+          "sampling_seed": 132359556314473467,
+          "selected_indices_sha256": "be079c2089b6fdd80971f215f5a87c1c5a4548fc6912a681d800a40a8bb014aa",
+          "target_assembly": "GCF_050314935.1"
+        },
+        {
+          "expected_pair_count": 108193,
+          "requested_coverage": 9.5,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 7635219370797851820,
+          "selected_indices_sha256": "dd14ac4b119b753f81b5a9ed7c6c21c1a1b172d31aaf89725743c2dd99c45550",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE04"
+      ],
+      "expected_pair_count": 113781,
+      "library_id": "pos_HDE04_SGI-055_c050_r1",
+      "run_order": 33,
+      "strain": "SGI.055",
+      "target_coverage": 0.5,
+      "target_label": "HDE04",
+      "technical_replicate": 1
+    },
+    {
+      "biological_unit": "SRR9729120",
+      "block_id": "c100_r3",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 13740,
+          "requested_coverage": 1.0,
+          "role": "positive",
+          "run_accession": "SRR9729120",
+          "sampling_seed": 4312650434942398586,
+          "selected_indices_sha256": "aba45ba9b659ecb119bdc41c027492ba086d1d5df8da68366787aa6b31e0e0c3",
+          "target_assembly": "GCF_016803255.1"
+        },
+        {
+          "expected_pair_count": 102499,
+          "requested_coverage": 9.0,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 4978917987101987017,
+          "selected_indices_sha256": "4987fb5987756665f5e1001c10315f2047ede548567ab9bfacb6329bed7b9606",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE06"
+      ],
+      "expected_pair_count": 116239,
+      "library_id": "pos_HDE06_Y7XP_c100_r3",
+      "run_order": 34,
+      "strain": "Y7XP",
+      "target_coverage": 1.0,
+      "target_label": "HDE06",
+      "technical_replicate": 3
+    },
+    {
+      "biological_unit": "SRR31382218",
+      "block_id": "c100_r3",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 11177,
+          "requested_coverage": 1.0,
+          "role": "positive",
+          "run_accession": "SRR31382218",
+          "sampling_seed": 1942709422897703617,
+          "selected_indices_sha256": "08e766502e7bb6413963848265208259921fa30cd7dc6f7620e252feff254a6e",
+          "target_assembly": "GCF_050314935.1"
+        },
+        {
+          "expected_pair_count": 102499,
+          "requested_coverage": 9.0,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 5308593846347462815,
+          "selected_indices_sha256": "d746f4de1fb3ad82958347abda4b25862e0b3837774db83be99c59e1e32edddb",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE04"
+      ],
+      "expected_pair_count": 113676,
+      "library_id": "pos_HDE04_SGI-055_c100_r3",
+      "run_order": 35,
+      "strain": "SGI.055",
+      "target_coverage": 1.0,
+      "target_label": "HDE04",
+      "technical_replicate": 3
+    },
+    {
+      "biological_unit": "SRR9729124",
+      "block_id": "c100_r3",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 13758,
+          "requested_coverage": 1.0,
+          "role": "positive",
+          "run_accession": "SRR9729124",
+          "sampling_seed": 2891010631096615185,
+          "selected_indices_sha256": "a25131c0153447f696486a1fba8a5cde218e9be41c7e0ae4ce05da0ba18ef33b",
+          "target_assembly": "GCF_016803185.1"
+        },
+        {
+          "expected_pair_count": 102499,
+          "requested_coverage": 9.0,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 4451219626287691785,
+          "selected_indices_sha256": "01498169ac7025f8cbd1caedf7002a41b954496e73a5ef5317e3bb9447f9b463",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE06"
+      ],
+      "expected_pair_count": 116257,
+      "library_id": "pos_HDE06_Y7FG_c100_r3",
+      "run_order": 36,
+      "strain": "Y7FG",
+      "target_coverage": 1.0,
+      "target_label": "HDE06",
+      "technical_replicate": 3
+    },
+    {
+      "biological_unit": "SRR22121255",
+      "block_id": "c100_r3",
+      "category": "positive",
+      "components": [
+        {
+          "expected_pair_count": 8238,
+          "requested_coverage": 1.0,
+          "role": "positive",
+          "run_accession": "SRR22121255",
+          "sampling_seed": 5003506547721420739,
+          "selected_indices_sha256": "ad75b6760e563df1dcaed7c30157a32f3623826cd9802803b7caab23f9279ebe",
+          "target_assembly": "GCF_026095215.1"
+        },
+        {
+          "expected_pair_count": 102499,
+          "requested_coverage": 9.0,
+          "role": "background",
+          "run_accession": "SRR15171190",
+          "sampling_seed": 402023120933415928,
+          "selected_indices_sha256": "7247aa2ba87372acd58c8cdf969884d48eb945726f1aacc876abcd1935109467",
+          "target_assembly": "GCF_025151535.1"
+        }
+      ],
+      "expected_labels": [
+        "HDE04"
+      ],
+      "expected_pair_count": 110737,
+      "library_id": "pos_HDE04_F3-7_c100_r3",
+      "run_order": 37,
+      "strain": "F3-7",
+      "target_coverage": 1.0,
+      "target_label": "HDE04",
+      "technical_replicate": 3
+    }
+  ],
+  "oracle": "V11 Aho-Corasick exact DNA string matcher",
+  "preregistration": "docs/kmer-sphere-v12b-preregistration.md",
+  "schema_version": 1,
+  "seed": 20260809,
+  "source_artifacts": {
+    "ena_raw_snapshot_sha256": "0bc87794941736ad7bb8ee475ef310ea83ee91240d8ad06f5a84c4c82e7f9602",
+    "v12a3_panel_sha256": "3d43fcad0e4a4cef5ebdbb87d4d731ef5eec4d9390d33489bbdb9fceed45797a",
+    "v12a3_result_sha256": "9bb38df401222287228fb7f311961bded4c425cbc60fdf70727d5df557a058e7",
+    "v12a_result_sha256": "3008b277e352aedfef26a420faaad1a41c47bed1677b05a6085d2962a02b045c",
+    "v7_panel_sha256": "08d767506757fee92e2f275e2009200f7016c0f4a1279b1b7ff8de1f030bb86a",
+    "v8_panel_sha256": "d71ca0e551f2b1631bc0c7964edbf5d6316076e8ddae712d889b7d187d350393",
+    "v8b_selection_sha256": "ac523f4bd1853464f59b284abea4277847b520623e639c48268dc6e9e0b6534c"
+  },
+  "sources": [
+    {
+      "assembly_biosample": "SAMN20222705",
+      "expected_label": null,
+      "experiment_accession": "SRX11478633",
+      "files": [
+        {
+          "bytes": 269519257,
+          "local_path": "data/v12b/source_reads/SRR15171190_1.fastq.gz",
+          "mate": 1,
+          "md5": "f2aceb944aa55030e1a8010e5ab8dc95",
+          "name": "SRR15171190_1.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR151/090/SRR15171190/SRR15171190_1.fastq.gz"
+        },
+        {
+          "bytes": 290916187,
+          "local_path": "data/v12b/source_reads/SRR15171190_2.fastq.gz",
+          "mate": 2,
+          "md5": "5c3bc7f9e412bf3d7caeeb8e5c051b15",
+          "name": "SRR15171190_2.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR151/090/SRR15171190/SRR15171190_2.fastq.gz"
+        }
+      ],
+      "first_public": "2022-06-20",
+      "genome_size": 3325514,
+      "instrument_model": "Illumina NovaSeq 6000",
+      "mean_pair_bases": 292.0,
+      "provenance": "exact_biosample_background",
+      "role": "background",
+      "run_accession": "SRR15171190",
+      "run_biosample": "SAMN20222705",
+      "scientific_name": "Segatella copri DSM 18205",
+      "secondary_sample_accession": "SRS9518571",
+      "source_base_count": 1216614204,
+      "source_directory": "data/v12b/source_reads",
+      "source_pair_count": 4166487,
+      "strain": "DSM 18205",
+      "study_accession": "PRJNA746600",
+      "target_assembly": "GCF_025151535.1"
+    },
+    {
+      "assembly_biosample": "SAMN31497795",
+      "expected_label": "HDE04",
+      "experiment_accession": "SRX18101010",
+      "files": [
+        {
+          "bytes": 86255083,
+          "local_path": "data/v12b/source_reads/SRR22121255_1.fastq.gz",
+          "mate": 1,
+          "md5": "39b46ffbfd557c1a1faa87554d8296c4",
+          "name": "SRR22121255_1.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/055/SRR22121255/SRR22121255_1.fastq.gz"
+        },
+        {
+          "bytes": 95030857,
+          "local_path": "data/v12b/source_reads/SRR22121255_2.fastq.gz",
+          "mate": 2,
+          "md5": "8068cc665b838f2895a30661ed61a975",
+          "name": "SRR22121255_2.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/055/SRR22121255/SRR22121255_2.fastq.gz"
+        }
+      ],
+      "first_public": "2022-11-02",
+      "genome_size": 4135515,
+      "instrument_model": "Illumina MiSeq",
+      "mean_pair_bases": 502.0,
+      "provenance": "exact_biosample_low_margin",
+      "role": "positive",
+      "run_accession": "SRR22121255",
+      "run_biosample": "SAMN31497795",
+      "scientific_name": "Segatella copri",
+      "secondary_sample_accession": "SRS15603933",
+      "source_base_count": 238698490,
+      "source_directory": "data/v12b/source_reads",
+      "source_pair_count": 475495,
+      "strain": "F3-7",
+      "study_accession": "PRJNA895213",
+      "target_assembly": "GCF_026095215.1"
+    },
+    {
+      "assembly_biosample": "SAMN31497810",
+      "expected_label": null,
+      "experiment_accession": "SRX18100973",
+      "files": [
+        {
+          "bytes": 80667885,
+          "local_path": "data/v12a3/reads/SRR22121293_1.fastq.gz",
+          "mate": 1,
+          "md5": "9fc96baa523b7d358d915f7671fc19b0",
+          "name": "SRR22121293_1.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/093/SRR22121293/SRR22121293_1.fastq.gz"
+        },
+        {
+          "bytes": 96582849,
+          "local_path": "data/v12a3/reads/SRR22121293_2.fastq.gz",
+          "mate": 2,
+          "md5": "b901f60d73e400e2a96e2d3cc64e3ed9",
+          "name": "SRR22121293_2.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR221/093/SRR22121293/SRR22121293_2.fastq.gz"
+        }
+      ],
+      "first_public": "2022-11-02",
+      "genome_size": 3889538,
+      "instrument_model": "Illumina MiSeq",
+      "mean_pair_bases": 302.0,
+      "provenance": "exact_biosample_outside_both_identity_audited",
+      "role": "outside_both",
+      "run_accession": "SRR22121293",
+      "run_biosample": "SAMN31497810",
+      "scientific_name": "Segatella copri",
+      "secondary_sample_accession": "SRS15603914",
+      "source_base_count": 216622788,
+      "source_directory": "data/v12a3/reads",
+      "source_pair_count": 717294,
+      "strain": "Ind63-37",
+      "study_accession": "PRJNA895213",
+      "target_assembly": "GCF_026015505.1"
+    },
+    {
+      "assembly_biosample": "SAMN44795552",
+      "expected_label": "HDE04",
+      "experiment_accession": "SRX26755687",
+      "files": [
+        {
+          "bytes": 205526752,
+          "local_path": "data/v12b/source_reads/SRR31382218_1.fastq.gz",
+          "mate": 1,
+          "md5": "7c7a6db0dfd745663b3c28684ccde167",
+          "name": "SRR31382218_1.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR313/018/SRR31382218/SRR31382218_1.fastq.gz"
+        },
+        {
+          "bytes": 221239539,
+          "local_path": "data/v12b/source_reads/SRR31382218_2.fastq.gz",
+          "mate": 2,
+          "md5": "26f0e82971f2f4df9ace1f3e032af8c3",
+          "name": "SRR31382218_2.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR313/018/SRR31382218/SRR31382218_2.fastq.gz"
+        }
+      ],
+      "first_public": "2024-11-20",
+      "genome_size": 3375311,
+      "instrument_model": "Illumina HiSeq 2500",
+      "mean_pair_bases": 302.0,
+      "provenance": "exact_biosample_high_margin",
+      "role": "positive",
+      "run_accession": "SRR31382218",
+      "run_biosample": "SAMN44795552",
+      "scientific_name": "Segatella copri",
+      "secondary_sample_accession": "SRS23243528",
+      "source_base_count": 868730180,
+      "source_directory": "data/v12b/source_reads",
+      "source_pair_count": 2876590,
+      "strain": "SGI.055",
+      "study_accession": "PRJNA1187550",
+      "target_assembly": "GCF_050314935.1"
+    },
+    {
+      "assembly_biosample": "SAMN12329125",
+      "expected_label": "HDE06",
+      "experiment_accession": "SRX6486555",
+      "files": [
+        {
+          "bytes": 954591470,
+          "local_path": "data/v12a3/reads/SRR9729120_1.fastq.gz",
+          "mate": 1,
+          "md5": "5c592fde673b4508a8558e96d201e4ea",
+          "name": "SRR9729120_1.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR972/000/SRR9729120/SRR9729120_1.fastq.gz"
+        },
+        {
+          "bytes": 1170404782,
+          "local_path": "data/v12a3/reads/SRR9729120_2.fastq.gz",
+          "mate": 2,
+          "md5": "120dbf1e73339c15775ad41aefb4c5a4",
+          "name": "SRR9729120_2.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR972/000/SRR9729120/SRR9729120_2.fastq.gz"
+        }
+      ],
+      "first_public": "2020-08-21",
+      "genome_size": 4122125,
+      "instrument_model": "Illumina HiSeq 2500",
+      "mean_pair_bases": 300.0,
+      "provenance": "strain_alias_identity_audited",
+      "role": "positive",
+      "run_accession": "SRR9729120",
+      "run_biosample": "SAMN12328920",
+      "scientific_name": "Segatella copri",
+      "secondary_sample_accession": "SRS5135476",
+      "source_base_count": 3591956400,
+      "source_directory": "data/v12a3/reads",
+      "source_pair_count": 11973188,
+      "strain": "Y7XP",
+      "study_accession": "PRJNA555745",
+      "target_assembly": "GCF_016803255.1"
+    },
+    {
+      "assembly_biosample": "SAMN12329126",
+      "expected_label": "HDE06",
+      "experiment_accession": "SRX6486551",
+      "files": [
+        {
+          "bytes": 935523175,
+          "local_path": "data/v12a3/reads/SRR9729124_1.fastq.gz",
+          "mate": 1,
+          "md5": "7d2cd24ef81cc8d3df1337af9338d58a",
+          "name": "SRR9729124_1.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR972/004/SRR9729124/SRR9729124_1.fastq.gz"
+        },
+        {
+          "bytes": 1175961910,
+          "local_path": "data/v12a3/reads/SRR9729124_2.fastq.gz",
+          "mate": 2,
+          "md5": "decc3e5591be1ed3788150a578eebcec",
+          "name": "SRR9729124_2.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR972/004/SRR9729124/SRR9729124_2.fastq.gz"
+        }
+      ],
+      "first_public": "2020-08-21",
+      "genome_size": 4127533,
+      "instrument_model": "Illumina HiSeq 2500",
+      "mean_pair_bases": 300.0,
+      "provenance": "strain_alias_identity_audited",
+      "role": "positive",
+      "run_accession": "SRR9729124",
+      "run_biosample": "SAMN12328921",
+      "scientific_name": "Segatella copri",
+      "secondary_sample_accession": "SRS5135472",
+      "source_base_count": 3477261900,
+      "source_directory": "data/v12a3/reads",
+      "source_pair_count": 11590873,
+      "strain": "Y7FG",
+      "study_accession": "PRJNA555745",
+      "target_assembly": "GCF_016803185.1"
+    }
+  ],
+  "status": "frozen_before_new_fastq_download_or_caller_outcomes"
+}
