@@ -393,3 +393,17 @@ both 10x empirical controls, and the independent string oracle matched all
 9,462 library-by-anchor counts. All closed-panel gates pass, authorizing a
 broader empirical specificity/titration stage but not terminal-strain or
 open-world claims. See `docs/kmer-sphere-v12b-findings.md`.
+
+V13a then froze a 127-assembly external-panel universe before querying ENA:
+42 current HDE04 members, five HDE06 members, 40 nearest outside-both and 40
+distance-spanning backgrounds. The server count and all 159 returned paired
+Illumina WGS rows reconciled. Twenty new exact-BioSample HDE04 units across
+three studies and ten new exact near-boundary units are available. In contrast,
+there are zero new exact or provisional-alias HDE06 units, and all three new
+distance-spanning backgrounds come from one study. Three preregistered
+biological-replication/provenance gates therefore fail and V13b is not yet
+authorized. This is a public-panel availability result; no new reads were
+downloaded and the locked signatures/caller were not run or changed. The next
+step is targeted acquisition of three new HDE06 units across two studies plus
+an independent-study background, followed by the same metadata gate. See
+`docs/kmer-sphere-v13a-findings.md`.
