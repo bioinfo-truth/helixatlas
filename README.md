@@ -63,6 +63,8 @@ uv run python kmer_sphere_v9_fastq_audit.py
 uv run python kmer_sphere_v10_validation.py --freeze-catalog
 uv run python kmer_sphere_v10_validation.py --prepare-panel
 uv run python kmer_sphere_v10_validation.py
+uv run python kmer_sphere_v11_validation.py --prepare-panel
+uv run python kmer_sphere_v11_validation.py
 ```
 
 Run these commands from the repository root.
@@ -159,6 +161,12 @@ Outputs:
 - `results/kmer_sphere_v10_panel.json`
 - `results/kmer_sphere_v10_validation.json`
 - `results/kmer_sphere_v10_summary.png`
+- `results/kmer_sphere_v11_panel.json`
+- `results/kmer_sphere_v11_validation.json`
+- `results/kmer_sphere_v11_summary.png`
+- `results/kmer_sphere_v11_summary.pdf`
+- `results/kmer_sphere_v11_breadth.png`
+- `results/kmer_sphere_v11_breadth.pdf`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -210,6 +218,10 @@ The frozen v10 full-depth and catalog-delta design is specified in
 [`docs/kmer-sphere-v10-preregistration.md`](docs/kmer-sphere-v10-preregistration.md).
 Its completed findings are summarized in
 [`docs/kmer-sphere-v10-findings.md`](docs/kmer-sphere-v10-findings.md).
+The frozen v11 independent-oracle and full-depth breadth design is specified in
+[`docs/kmer-sphere-v11-preregistration.md`](docs/kmer-sphere-v11-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v11-findings.md`](docs/kmer-sphere-v11-findings.md).
 
 This remains a mechanism research project, not a validated strain caller.
 Flow–Band v1 produced highly specific local branch calls on held-out genomic
@@ -310,3 +322,14 @@ counts matched the manifest oracle. The full-depth stage passed. However, the
 metadata-first current RefSeq snapshot contained zero newly eligible
 accessions relative to v7, so the catalog/open-world endpoint was correctly
 recorded as not evaluable and no open-world claim was authorized.
+
+V11 independently decoded the frozen canonical 31-mers and scanned the 19 V9
+FASTQ libraries with a DNA-string Aho--Corasick oracle. All 4,731
+library-by-anchor counts and all calls matched the numeric production path.
+It then expanded approximately 10x materialized low-abundance testing to all
+19 frozen neighborhood representatives: 19/19 representatives and all source
+cohorts called, four nearest-outside controls returned their exact truth, and
+neither label produced an absent-label false call. This closes the shared-
+scanner and frozen-panel breadth risks, but the panel is not external and the
+temporal catalog delta remains empty; empirical or future-catalog validation,
+not an open-world claim, is the next authorized step.
