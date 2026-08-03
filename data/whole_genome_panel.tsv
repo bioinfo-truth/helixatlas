@@ -1,0 +1,4 @@
+accession	isolate	assembly_level	assembly_name	length_bp	contig_n50_bp	contigs	checkm_completeness_pct	checkm_contamination_pct	role	sha256	path
+GCF_025151535.1	DSM 18205	Complete Genome	ASM2515153v1	3325514	3325514	1	98.88		anchor	77e0b480eb47115be6d15092c04d52c7b6312bde7ac635afc441839a97fca6bf	data/GCF_025151535.1_genomic.fna.gz
+GCF_019249655.2	HDE06	Complete Genome	ASM1924965v2	4353831	4260683	2	99.05		target	81b6f4bc1bf9d59c6a61d376c78b3191d015ba7217a5fda8047ebf6cee9b98ff	data/ncbi/refseq/bacteria/GCF_019249655.2/GCF_019249655.2_ASM1924965v2_genomic.fna.gz
+GCF_019249805.2	HDE04	Complete Genome	P4E	4423464	4241619	2	98.38	1.01	target	44f76737462c62410198033ba453036030e208d3ac374db7061db4eadc1e47ce	data/ncbi/refseq/bacteria/GCF_019249805.2/GCF_019249805.2_P4E_genomic.fna.gz

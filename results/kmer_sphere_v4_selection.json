@@ -1,0 +1,526 @@
+{
+  "schema_version": 1,
+  "experiment": "kmer_sphere_v4",
+  "status": "locked_before_heldout",
+  "seed": 20260811,
+  "panel_sha256": "7f0fa7311db5130622f9c58bfff025f61fd5a1823b50e6af9ef310c6132fd42d",
+  "development_candidates": "results/kmer_sphere_v4_development_candidates.json.gz",
+  "development_candidates_sha256": "d5677a372da49ff449c72f14aaa04f961606d9560dc575e8eaa3d0a4e8adcaa1",
+  "selected_configuration": "F",
+  "advance_to_heldout": true,
+  "selection_rule": "lexicographic: max negative rate, negative calls, standard calls, stress calls, retention, parsimony, name",
+  "factorial": [
+    {
+      "configuration": "baseline",
+      "enabled_modules": 0,
+      "maximum_negative_branches_per_mb": 89.42319588702298,
+      "negative_sample_calls": 12,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 97,
+      "ceiling_positive_loci": 104,
+      "pooled_bubble_retention": 0.9326923076923077,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "standard_retention": 0.9722222222222222,
+            "retention_threshold": 0.9,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": true
+          },
+          "reference_free_unitig": {
+            "standard_retention": 0.9444444444444444,
+            "retention_threshold": 0.8,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": true
+          }
+        },
+        "pass": true
+      }
+    },
+    {
+      "configuration": "C",
+      "enabled_modules": 1,
+      "maximum_negative_branches_per_mb": 89.42319588702298,
+      "negative_sample_calls": 12,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 97,
+      "ceiling_positive_loci": 104,
+      "pooled_bubble_retention": 0.9326923076923077,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "standard_retention": 0.9722222222222222,
+            "retention_threshold": 0.9,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": true
+          },
+          "reference_free_unitig": {
+            "standard_retention": 0.9444444444444444,
+            "retention_threshold": 0.8,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": true
+          }
+        },
+        "pass": true
+      }
+    },
+    {
+      "configuration": "E",
+      "enabled_modules": 1,
+      "maximum_negative_branches_per_mb": 16.333003814981367,
+      "negative_sample_calls": 12,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 58,
+      "ceiling_positive_loci": 104,
+      "pooled_bubble_retention": 0.5576923076923077,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "standard_retention": 0.75,
+            "retention_threshold": 0.9,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "standard_retention": 0.5,
+            "retention_threshold": 0.8,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    },
+    {
+      "configuration": "EC",
+      "enabled_modules": 2,
+      "maximum_negative_branches_per_mb": 16.333003814981367,
+      "negative_sample_calls": 5,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 58,
+      "ceiling_positive_loci": 104,
+      "pooled_bubble_retention": 0.5576923076923077,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "standard_retention": 0.75,
+            "retention_threshold": 0.9,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "standard_retention": 0.5,
+            "retention_threshold": 0.8,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    },
+    {
+      "configuration": "F",
+      "enabled_modules": 1,
+      "maximum_negative_branches_per_mb": 28.581671309146707,
+      "negative_sample_calls": 12,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 92,
+      "ceiling_positive_loci": 104,
+      "pooled_bubble_retention": 0.8846153846153846,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "standard_retention": 0.9444444444444444,
+            "retention_threshold": 0.9,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": true
+          },
+          "reference_free_unitig": {
+            "standard_retention": 0.9166666666666666,
+            "retention_threshold": 0.8,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": true
+          }
+        },
+        "pass": true
+      }
+    },
+    {
+      "configuration": "FC",
+      "enabled_modules": 2,
+      "maximum_negative_branches_per_mb": 28.581671309146707,
+      "negative_sample_calls": 12,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 92,
+      "ceiling_positive_loci": 104,
+      "pooled_bubble_retention": 0.8846153846153846,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "standard_retention": 0.9444444444444444,
+            "retention_threshold": 0.9,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": true
+          },
+          "reference_free_unitig": {
+            "standard_retention": 0.9166666666666666,
+            "retention_threshold": 0.8,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": true
+          }
+        },
+        "pass": true
+      }
+    },
+    {
+      "configuration": "FE",
+      "enabled_modules": 2,
+      "maximum_negative_branches_per_mb": 10.616049343397348,
+      "negative_sample_calls": 12,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 55,
+      "ceiling_positive_loci": 104,
+      "pooled_bubble_retention": 0.5288461538461539,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "standard_retention": 0.75,
+            "retention_threshold": 0.9,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "standard_retention": 0.4444444444444444,
+            "retention_threshold": 0.8,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    },
+    {
+      "configuration": "FEC",
+      "enabled_modules": 3,
+      "maximum_negative_branches_per_mb": 10.616049343397348,
+      "negative_sample_calls": 5,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 55,
+      "ceiling_positive_loci": 104,
+      "pooled_bubble_retention": 0.5288461538461539,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "standard_retention": 0.75,
+            "retention_threshold": 0.9,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "standard_retention": 0.4444444444444444,
+            "retention_threshold": 0.8,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    },
+    {
+      "configuration": "U",
+      "enabled_modules": 1,
+      "maximum_negative_branches_per_mb": 15.923508365353873,
+      "negative_sample_calls": 12,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 81,
+      "ceiling_positive_loci": 104,
+      "pooled_bubble_retention": 0.7788461538461539,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "standard_retention": 0.8333333333333334,
+            "retention_threshold": 0.9,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "standard_retention": 0.75,
+            "retention_threshold": 0.8,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    },
+    {
+      "configuration": "UC",
+      "enabled_modules": 2,
+      "maximum_negative_branches_per_mb": 15.923508365353873,
+      "negative_sample_calls": 5,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 81,
+      "ceiling_positive_loci": 104,
+      "pooled_bubble_retention": 0.7788461538461539,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "standard_retention": 0.8333333333333334,
+            "retention_threshold": 0.9,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "standard_retention": 0.75,
+            "retention_threshold": 0.8,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    },
+    {
+      "configuration": "UE",
+      "enabled_modules": 2,
+      "maximum_negative_branches_per_mb": 3.674786311176005,
+      "negative_sample_calls": 6,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 51,
+      "ceiling_positive_loci": 104,
+      "pooled_bubble_retention": 0.49038461538461536,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "standard_retention": 0.6944444444444444,
+            "retention_threshold": 0.9,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "standard_retention": 0.4166666666666667,
+            "retention_threshold": 0.8,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    },
+    {
+      "configuration": "UEC",
+      "enabled_modules": 3,
+      "maximum_negative_branches_per_mb": 3.674786311176005,
+      "negative_sample_calls": 3,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 51,
+      "ceiling_positive_loci": 104,
+      "pooled_bubble_retention": 0.49038461538461536,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "standard_retention": 0.6944444444444444,
+            "retention_threshold": 0.9,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "standard_retention": 0.4166666666666667,
+            "retention_threshold": 0.8,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    },
+    {
+      "configuration": "UF",
+      "enabled_modules": 2,
+      "maximum_negative_branches_per_mb": 4.083095901306672,
+      "negative_sample_calls": 6,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 78,
+      "ceiling_positive_loci": 104,
+      "pooled_bubble_retention": 0.75,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "standard_retention": 0.8333333333333334,
+            "retention_threshold": 0.9,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "standard_retention": 0.7222222222222222,
+            "retention_threshold": 0.8,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    },
+    {
+      "configuration": "UFC",
+      "enabled_modules": 3,
+      "maximum_negative_branches_per_mb": 4.083095901306672,
+      "negative_sample_calls": 4,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 78,
+      "ceiling_positive_loci": 104,
+      "pooled_bubble_retention": 0.75,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "standard_retention": 0.8333333333333334,
+            "retention_threshold": 0.9,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "standard_retention": 0.7222222222222222,
+            "retention_threshold": 0.8,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    },
+    {
+      "configuration": "UFE",
+      "enabled_modules": 3,
+      "maximum_negative_branches_per_mb": 2.8581671309146706,
+      "negative_sample_calls": 4,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 48,
+      "ceiling_positive_loci": 104,
+      "pooled_bubble_retention": 0.46153846153846156,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "standard_retention": 0.6944444444444444,
+            "retention_threshold": 0.9,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "standard_retention": 0.3611111111111111,
+            "retention_threshold": 0.8,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    },
+    {
+      "configuration": "UFEC",
+      "enabled_modules": 4,
+      "maximum_negative_branches_per_mb": 2.8581671309146706,
+      "negative_sample_calls": 3,
+      "standard_positive_sample_calls": 6,
+      "stress_positive_sample_calls": 6,
+      "retained_loci": 48,
+      "ceiling_positive_loci": 104,
+      "pooled_bubble_retention": 0.46153846153846156,
+      "feasibility": {
+        "coordinate_ceiling_power": 1.0,
+        "coordinate_ceiling_threshold": 0.75,
+        "frontends": {
+          "external_pangenome": {
+            "standard_retention": 0.6944444444444444,
+            "retention_threshold": 0.9,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          },
+          "reference_free_unitig": {
+            "standard_retention": 0.3611111111111111,
+            "retention_threshold": 0.8,
+            "standard_sample_calls": 3,
+            "sample_call_threshold": 2,
+            "pass": false
+          }
+        },
+        "pass": false
+      }
+    }
+  ]
+}

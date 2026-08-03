@@ -22,13 +22,52 @@ plot coloring. They are not inputs to the embedding.
 ## Run
 
 ```bash
-cd prototype
 uv sync
 uv run python -m unittest
 uv run python pilot.py
 uv run python sensitivity.py
 uv run python compare_vectorizers.py
+scripts/download_whole_genome_panel.sh
+uv run python whole_genome_benchmark.py
+uv run python flow_band_validation.py
+uv run python summarize_flow_band.py
+uv run python linkage_diffusion_validation.py --outdir results
+uv run python unitig_bubble_validation.py
+uv run python summarize_unitig_bubble.py
+uv run python kmer_sphere_test.py
+uv run python kmer_sphere_v3_validation.py
+uv run python summarize_kmer_sphere_v3.py
+uv run python kmer_sphere_v4_validation.py --panel-only
+uv run python kmer_sphere_v4_validation.py --development-only
+uv run python kmer_sphere_v4_validation.py
+uv run python kmer_sphere_v4_paralog_diagnostic.py
+uv run python summarize_kmer_sphere_v4.py
+uv run python kmer_sphere_v5_validation.py --panel-only
+uv run python kmer_sphere_v5_validation.py --development-only
+uv run python kmer_sphere_v5_validation.py
+uv run python summarize_kmer_sphere_v5.py
+scripts/download_v6_identity_panel.sh
+uv run python kmer_sphere_v6_identity_audit.py
+uv run python kmer_sphere_v6b_identity_scope.py --prepare-panel
+scripts/download_v6b_identity_panel.sh
+uv run python kmer_sphere_v6b_identity_scope.py
+scripts/download_v7_neighborhood_panel.sh
+uv run python kmer_sphere_v7_neighborhood_audit.py
+uv run python kmer_sphere_v8_read_validation.py --prepare-panel
+uv run python kmer_sphere_v8_read_validation.py
+uv run python kmer_sphere_v8b_aggregation.py --prepare-panel
+uv run python kmer_sphere_v8b_aggregation.py --development-only
+uv run python kmer_sphere_v8b_aggregation.py
+uv run python kmer_sphere_v9_fastq_audit.py --prepare-panel
+uv run python kmer_sphere_v9_fastq_audit.py
+uv run python kmer_sphere_v10_validation.py --freeze-catalog
+uv run python kmer_sphere_v10_validation.py --prepare-panel
+uv run python kmer_sphere_v10_validation.py
+uv run python kmer_sphere_v11_validation.py --prepare-panel
+uv run python kmer_sphere_v11_validation.py
 ```
+
+Run these commands from the repository root.
 
 Inputs:
 
@@ -48,10 +87,249 @@ Outputs:
 - `results/summary.json`
 - `results/sensitivity.json`
 - `results/vectorizer_comparison.json`
+- `results/whole_genome_benchmark.json`
+- `results/whole_genome_metrics.png`
+- `results/whole_genome_umap.png`
+- `results/flow_band_validation.json`
+- `results/flow_band_statistics.json`
+- `results/flow_band_metrics.png`
+- `results/flow_band_conditions.png`
+- `results/flow_band_example.png`
+- `results/linkage_diffusion_validation.json`
+- `results/linkage_diffusion_metrics.png`
+- `results/linkage_diffusion_resources.json`
+- `results/unitig_bubble_v2_validation.json`
+- `results/unitig_bubble_v2_metrics.png`
+- `results/unitig_bubble_v2_matrix_summary.json`
+- `results/unitig_bubble_v2_matrix.png`
+- `results/unitig_bubble_v2_resources.json`
+- `results/kmer_sphere_quick_test.json`
+- `results/kmer_sphere_quick_test.png`
+- `results/kmer_sphere_resources.json`
+- `results/kmer_sphere_v3_panel.json`
+- `results/kmer_sphere_v3_quick.json`
+- `results/kmer_sphere_v3_heldout.json`
+- `results/kmer_sphere_v3_summary.json`
+- `results/kmer_sphere_v3_summary.png`
+- `results/kmer_sphere_v3_summary.pdf`
+- `results/kmer_sphere_v4_panel.json`
+- `results/kmer_sphere_v4_development.json`
+- `results/kmer_sphere_v4_development_candidates.json.gz`
+- `results/kmer_sphere_v4_selection.json`
+- `results/kmer_sphere_v4_heldout.json`
+- `results/kmer_sphere_v4_heldout_candidates.json.gz`
+- `results/kmer_sphere_v4_paralog_diagnostic.json`
+- `results/kmer_sphere_v4_paralog_diagnostic_candidates.json.gz`
+- `results/kmer_sphere_v4_summary.json`
+- `results/kmer_sphere_v4_summary.png`
+- `results/kmer_sphere_v4_summary.pdf`
+- `results/kmer_sphere_v5_panel.json`
+- `results/kmer_sphere_v5_development.json`
+- `results/kmer_sphere_v5_development_candidates.json.gz`
+- `results/kmer_sphere_v5_heldout.json`
+- `results/kmer_sphere_v5_heldout_candidates.json.gz`
+- `results/kmer_sphere_v5_summary.json`
+- `results/kmer_sphere_v5_summary.png`
+- `results/kmer_sphere_v5_summary.pdf`
+- `results/kmer_sphere_v6_identity_anchor_panel.json`
+- `results/kmer_sphere_v6_identity_anchor_audit.json`
+- `results/kmer_sphere_v6_identity_anchor_tables.json.gz`
+- `results/kmer_sphere_v6_identity_anchor_tree.nwk`
+- `results/kmer_sphere_v6_identity_anchor_summary.png`
+- `results/kmer_sphere_v6b_identity_scope_panel.json`
+- `results/kmer_sphere_v6b_identity_scope_sequence_manifest.json`
+- `results/kmer_sphere_v6b_identity_scope_audit.json`
+- `results/kmer_sphere_v6b_identity_scope_tables.json.gz`
+- `results/kmer_sphere_v6b_identity_scope_summary.png`
+- `results/kmer_sphere_v7_neighborhood_panel.json`
+- `results/kmer_sphere_v7_neighborhood_audit.json`
+- `results/kmer_sphere_v7_neighborhood_tables.json.gz`
+- `results/kmer_sphere_v7_neighborhood_graph.graphml`
+- `results/kmer_sphere_v7_neighborhood_summary.png`
+- `results/kmer_sphere_v8_read_panel.json`
+- `results/kmer_sphere_v8_read_validation.json`
+- `results/kmer_sphere_v8_read_summary.png`
+- `results/kmer_sphere_v8b_aggregation_panel.json`
+- `results/kmer_sphere_v8b_development.json`
+- `results/kmer_sphere_v8b_selection.json`
+- `results/kmer_sphere_v8b_heldout.json`
+- `results/kmer_sphere_v8b_summary.png`
+- `results/kmer_sphere_v9_fastq_panel.json`
+- `results/kmer_sphere_v9_fastq_audit.json`
+- `results/kmer_sphere_v9_fastq_summary.png`
+- `results/kmer_sphere_v10_catalog_manifest.json`
+- `results/kmer_sphere_v10_panel.json`
+- `results/kmer_sphere_v10_validation.json`
+- `results/kmer_sphere_v10_summary.png`
+- `results/kmer_sphere_v11_panel.json`
+- `results/kmer_sphere_v11_validation.json`
+- `results/kmer_sphere_v11_summary.png`
+- `results/kmer_sphere_v11_summary.pdf`
+- `results/kmer_sphere_v11_breadth.png`
+- `results/kmer_sphere_v11_breadth.pdf`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
+The natural-isolate whole-genome results are summarized in
+[`docs/whole-genome-findings.md`](docs/whole-genome-findings.md).
+The local density/bandwidth/flow validation is summarized in
+[`docs/flow-band-findings.md`](docs/flow-band-findings.md).
+The linkage-aware diffusion validation is summarized in
+[`docs/linkage-diffusion-findings.md`](docs/linkage-diffusion-findings.md).
+The local unitig/bubble v2 validation is summarized in
+[`docs/unitig-bubble-v2-findings.md`](docs/unitig-bubble-v2-findings.md).
+The fixed-state k-mer sphere quick test is summarized in
+[`docs/kmer-sphere-quick-test-findings.md`](docs/kmer-sphere-quick-test-findings.md).
+The no-coordinate whole-genome k-mer sphere v3 validation is summarized in
+[`docs/kmer-sphere-v3-findings.md`](docs/kmer-sphere-v3-findings.md).
+The frozen global branch-identifiability v4 design is specified in
+[`docs/kmer-sphere-v4-preregistration.md`](docs/kmer-sphere-v4-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v4-findings.md`](docs/kmer-sphere-v4-findings.md).
+The frozen candidate-path v5 design is specified in
+[`docs/kmer-sphere-v5-preregistration.md`](docs/kmer-sphere-v5-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v5-findings.md`](docs/kmer-sphere-v5-findings.md).
+The frozen v6 identity-anchor feasibility design is specified in
+[`docs/kmer-sphere-v6-identity-anchor-preregistration.md`](docs/kmer-sphere-v6-identity-anchor-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v6-identity-anchor-findings.md`](docs/kmer-sphere-v6-identity-anchor-findings.md).
+The frozen v6b nearest-neighbor identity-scope design is specified in
+[`docs/kmer-sphere-v6b-identity-scope-preregistration.md`](docs/kmer-sphere-v6b-identity-scope-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v6b-identity-scope-findings.md`](docs/kmer-sphere-v6b-identity-scope-findings.md).
+The frozen v7 quality-aware neighborhood-edge design is specified in
+[`docs/kmer-sphere-v7-neighborhood-preregistration.md`](docs/kmer-sphere-v7-neighborhood-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v7-neighborhood-findings.md`](docs/kmer-sphere-v7-neighborhood-findings.md).
+The frozen v8 neighborhood-labelled paired-fragment design is specified in
+[`docs/kmer-sphere-v8-read-preregistration.md`](docs/kmer-sphere-v8-read-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v8-read-findings.md`](docs/kmer-sphere-v8-read-findings.md).
+The frozen v8b sparse cross-anchor aggregation design is specified in
+[`docs/kmer-sphere-v8b-aggregation-preregistration.md`](docs/kmer-sphere-v8b-aggregation-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v8b-aggregation-findings.md`](docs/kmer-sphere-v8b-aggregation-findings.md).
+The frozen v9 materialized FASTQ equivalence design is specified in
+[`docs/kmer-sphere-v9-fastq-preregistration.md`](docs/kmer-sphere-v9-fastq-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v9-fastq-findings.md`](docs/kmer-sphere-v9-fastq-findings.md).
+The frozen v10 full-depth and catalog-delta design is specified in
+[`docs/kmer-sphere-v10-preregistration.md`](docs/kmer-sphere-v10-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v10-findings.md`](docs/kmer-sphere-v10-findings.md).
+The frozen v11 independent-oracle and full-depth breadth design is specified in
+[`docs/kmer-sphere-v11-preregistration.md`](docs/kmer-sphere-v11-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v11-findings.md`](docs/kmer-sphere-v11-findings.md).
 
-This is a mechanism pilot, not a strain caller. A positive result only shows
-that a deliberately strong variant tract survives direct read embedding and
-produces measurable local branch separation.
+This remains a mechanism research project, not a validated strain caller.
+Flow–Band v1 produced highly specific local branch calls on held-out genomic
+windows but failed its pre-registered sensitivity and flow-error criteria.
+Linkage-aware diffusion improved difficult-condition detection from 1/6 to
+4/6 libraries while preserving specificity, but failed its frozen recall and
+continuity gates. Unitig–Bubble v2 then passed all nine frozen local-branch
+criteria and advanced to the full stress matrix. Its result applies to reads
+already isolated into homologous 2 kb loci; whole-genome candidate-locus
+discovery remained the next unresolved stage. K-mer sphere v3 then showed
+that external-minimizer and independently trained global-unitig frontends can
+recover those local branches from complete ungrouped libraries, but the
+frozen caller produced 26--61 false bubbles per callable megabase in
+single-strain controls and failed all high-error stress sample calls.
+Accordingly, the frozen gate rejected panel expansion. The next unresolved
+stage is global branch identifiability and repeat/copy-number suppression,
+not merely projecting sparse reads into a denser space. K-mer sphere v4
+tested copy compatibility, two-flank fragment linkage, error consistency,
+and cross-locus co-abundance in a full factorial. Its selected `F` module
+retained 59/60 and 58/60 standard-positive truth branches, but called every
+standard and stress single-strain library positive. More aggressive filters
+reduced false branches only by discarding too many true branches, so v4 also
+rejected panel expansion. K-mer sphere v5 then tested multi-site fragment
+phase, complete-path localization, explicit error likelihood, and local mass
+conservation in a full factorial. Development selected multi-event phase `P`.
+Its held-out phase permutation produced zero calls, confirming that fragment
+phase carries information beyond local k-mer density. However, `P` still
+called every standard single-strain library, failed the paralog or clustered-
+error control depending on frontend, and called both heterogeneous-abundance
+controls. All stress-positive samples were called, but only 4/26 and 6/26
+recoverable target paths were retained. V5 therefore also rejected panel
+expansion. The unresolved stage is strain identity: local phased path presence
+must be tied to a unique, copy-aware phylogenetic branch or left unidentified.
+The v6 finite-panel audit then screened 129 source-blocked RefSeq assemblies.
+HDE04 retained 131 and HDE06 retained 51 independent two-island, copy-aware
+anchors after external challenge, demonstrating substantial coordinate-level
+identity information. The frozen audit nevertheless failed: HDE06 anchor
+survival was 69.9% rather than 80%, driven mainly by the previously unseen
+near neighbor 1A8_2, and neither target met the preregistered three-island
+redundancy rule. The guide tree also showed that HDE04 and HDE06 are not each
+other's nearest strains. Caller implementation is therefore deferred until a
+new audit tests the actual HDE04--Ncuspy 516 and HDE06--1A8_2 terminal edges or
+selects the coarser identifiable clade.
+
+V6b then opened five previously uninspected catalog-delta assemblies and 157
+fragmented assemblies as presence-only invalidators. All four terminal genomes
+still retained 48--95 independent exact anchors, but only 28.4--43.5% of the
+reference-selected anchors survived the expanded panel. Neither the terminal
+nor two-member pair-clade scope passed for HDE06--1A8_2 or HDE04--Ncuspy 516.
+Sketch diagnostics showed why: Y7XP is closer to HDE06 than 1A8_2 under the v6
+distance, and MGYG-HGUT-03697 is closer to HDE04 than Ncuspy 516. The old
+100-contig eligibility threshold had truncated neighbor discovery. Read-caller
+development remains deferred until a larger, assembly-quality-aware
+neighborhood edge is frozen and audited.
+
+V7 removed the contig-count exclusion and built a CheckM-aware distance graph
+from all 292 current 3--5 Mb RefSeq assemblies. It froze a five-member HDE06
+neighborhood and a 46-member HDE04 neighborhood before exact marker scanning.
+Neighborhood markers had to be single-copy in at least 80% of members, span at
+least three submitter cohorts, and be absent outside the edge. HDE06 retained
+141/142 independent anchors after low-completeness presence-only challenge;
+HDE04 retained 108/108. Both frozen gates passed. The project may now advance
+to a neighborhood-labelled read feasibility experiment, but terminal strain
+labels and open-set validation remain unsupported.
+
+V8 then tested 102 complete whole-genome library units using Poisson-thinned
+paired-fragment simulation and exact two-island signatures from all 249 v7
+anchors. Standard 3x and high-error 3x sensitivity were 100% for both
+neighborhoods; all six dual positives passed, all source cohorts were covered,
+and HDE04/HDE06 produced zero false calls in 47/78 absent-label libraries.
+The complete frozen gate nevertheless failed because HDE04 0.5x sensitivity
+was 7/14 (50%) rather than 70%; HDE06 reached 4/5 (80%). Failed low-abundance
+libraries contained phased reads across many distinct anchors but rarely two
+reads at the same anchor. Full FASTQ implementation remains deferred until a
+new sparse cross-anchor aggregation audit passes held-out controls.
+
+V8b froze 27 sparse aggregation candidates before replaying v8 as development
+data, then locked `sparse_o8_t8_c050` before opening 108 independent-seed
+held-out libraries. The rule pools exact phased fragments across at least eight
+identity anchors while limiting single-anchor concentration. It recovered all
+19 low-abundance neighborhood members, all standard and high-error members,
+and all six dual positives, with zero false calls for either absent label and
+zero calls across 18 concentration/phase controls. Every frozen gate passed,
+so the next authorized experiment is a small materialized FASTQ equivalence
+audit—not a broader strain-identity or abundance claim.
+
+V9 then materialized 19 paired gzip FASTQ libraries from shared seeded
+fragment manifests. Manifest-oracle and FASTQ paths agreed on all 4,731
+library-by-anchor counts, all pair totals and all calls. Eight-anchor sparse
+bands called correctly while one- and two-anchor high-mass controls abstained.
+The pipeline-scale audit passed every gate and authorizes full-depth FASTQ plus
+fresh catalog-delta validation; it does not itself add biological replication.
+
+V10 restored approximately 10x materialized depth for eight biological
+sentinels. Both 0.5x, both standard, both high-error, the dual-positive and the
+background library returned exactly their expected calls; all 3,486 anchor
+counts matched the manifest oracle. The full-depth stage passed. However, the
+metadata-first current RefSeq snapshot contained zero newly eligible
+accessions relative to v7, so the catalog/open-world endpoint was correctly
+recorded as not evaluable and no open-world claim was authorized.
+
+V11 independently decoded the frozen canonical 31-mers and scanned the 19 V9
+FASTQ libraries with a DNA-string Aho--Corasick oracle. All 4,731
+library-by-anchor counts and all calls matched the numeric production path.
+It then expanded approximately 10x materialized low-abundance testing to all
+19 frozen neighborhood representatives: 19/19 representatives and all source
+cohorts called, four nearest-outside controls returned their exact truth, and
+neither label produced an absent-label false call. This closes the shared-
+scanner and frozen-panel breadth risks, but the panel is not external and the
+temporal catalog delta remains empty; empirical or future-catalog validation,
+not an open-world claim, is the next authorized step.

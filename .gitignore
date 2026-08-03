@@ -6,6 +6,28 @@ __pycache__/
 # Generated reads and synthetic haplotypes
 data/**/segatella_mix_R*.fastq.gz
 data/**/segatella_synthetic_haplotypes.fasta
+data/ncbi/
+data/v9/
+data/v10/
+data/v11/
+results/kmer_sphere_v10_refseq_assembly_summary.txt
 
 # Repeated sensitivity-run artifacts; top-level summaries remain tracked
 results/*/
+
+# Resumable v3 checkpoints; completed machine-readable results are tracked.
+results/*.partial.json
+results/kmer_sphere_v3_quick.png
+results/kmer_sphere_v3_heldout.png
+
+# Rebuildable v4 smoke-test and marker-index artifacts.
+results/kmer_sphere_v4_quick.json
+results/kmer_sphere_v4_quick_candidates.json.gz
+results/kmer_sphere_v4_external_markers.npz
+results/kmer_sphere_v4_training_markers_*.npz
+
+# Rebuildable v5 smoke-test and marker-index artifacts.
+results/kmer_sphere_v5_quick.json
+results/kmer_sphere_v5_quick_candidates.json.gz
+results/kmer_sphere_v5_external_markers.npz
+results/kmer_sphere_v5_training_markers_*.npz

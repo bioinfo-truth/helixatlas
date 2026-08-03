@@ -1,0 +1,441 @@
+{
+  "experiment": "kmer_sphere_v9_materialized_fastq_equivalence",
+  "libraries": [
+    {
+      "category": "biological_positive",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "weight": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "weight": 7.0
+        }
+      ],
+      "condition": "standard",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "HDE06_standard",
+      "run_order": 0,
+      "seed": 6068071724704821201,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "biological_positive",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "weight": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "weight": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "control": null,
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "HDE06_high_error",
+      "run_order": 1,
+      "seed": 985431641511155487,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "dual_positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "weight": 1.5
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "weight": 1.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "weight": 7.0
+        }
+      ],
+      "condition": "dual_high_error",
+      "control": null,
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "library_id": "dual_high_error",
+      "run_order": 2,
+      "seed": 7188531163002021924,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "biological_positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "weight": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "weight": 9.5
+        }
+      ],
+      "condition": "low",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_low",
+      "run_order": 3,
+      "seed": 1297158706195673474,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "boundary",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "weight": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "nearest_outside_HDE04",
+      "run_order": 4,
+      "seed": 7434728075973566653,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "weight": 10.0
+        }
+      ],
+      "condition": "broad_eight",
+      "control": {
+        "target": "HDE04",
+        "type": "broad_eight"
+      },
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "control_broad_eight_HDE04",
+      "run_order": 5,
+      "seed": 4669411456957790287,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "weight": 10.0
+        }
+      ],
+      "condition": "two_anchor",
+      "control": {
+        "target": "HDE06",
+        "type": "two_anchor"
+      },
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "control_two_anchor_HDE06",
+      "run_order": 6,
+      "seed": 7172903865614323922,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "weight": 10.0
+        }
+      ],
+      "condition": "background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "background",
+      "run_order": 7,
+      "seed": 1749589963488185974,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "biological_positive",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "weight": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "weight": 9.5
+        }
+      ],
+      "condition": "low",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "HDE06_low",
+      "run_order": 8,
+      "seed": 6252515199862919506,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "weight": 10.0
+        }
+      ],
+      "condition": "one_anchor",
+      "control": {
+        "target": "HDE04",
+        "type": "one_anchor"
+      },
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "control_one_anchor_HDE04",
+      "run_order": 9,
+      "seed": 1923232429906129368,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "biological_positive",
+      "components": [
+        {
+          "accession": "GCF_019127575.1",
+          "weight": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "weight": 9.5
+        }
+      ],
+      "condition": "boundary_low",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "HDE06_boundary_low",
+      "run_order": 10,
+      "seed": 3980819510766576995,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "dual_positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "weight": 1.5
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "weight": 1.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "weight": 7.0
+        }
+      ],
+      "condition": "dual_standard",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "library_id": "dual_standard",
+      "run_order": 11,
+      "seed": 6381382606082241915,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "weight": 10.0
+        }
+      ],
+      "condition": "two_anchor",
+      "control": {
+        "target": "HDE04",
+        "type": "two_anchor"
+      },
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "control_two_anchor_HDE04",
+      "run_order": 12,
+      "seed": 7139966624024892202,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "biological_positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "weight": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "weight": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "control": null,
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_high_error",
+      "run_order": 13,
+      "seed": 3702444424625133174,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "boundary",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "weight": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "nearest_outside_HDE06",
+      "run_order": 14,
+      "seed": 278010929994675812,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "biological_positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "weight": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "weight": 7.0
+        }
+      ],
+      "condition": "standard",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_standard",
+      "run_order": 15,
+      "seed": 8804053025470742048,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "biological_positive",
+      "components": [
+        {
+          "accession": "GCF_026095215.1",
+          "weight": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "weight": 9.5
+        }
+      ],
+      "condition": "boundary_low",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_boundary_low",
+      "run_order": 16,
+      "seed": 6456704660501653514,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "weight": 10.0
+        }
+      ],
+      "condition": "broad_eight",
+      "control": {
+        "target": "HDE06",
+        "type": "broad_eight"
+      },
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "control_broad_eight_HDE06",
+      "run_order": 17,
+      "seed": 4066445398395714527,
+      "uniform_pairs": 10000
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "weight": 10.0
+        }
+      ],
+      "condition": "one_anchor",
+      "control": {
+        "target": "HDE06",
+        "type": "one_anchor"
+      },
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "control_one_anchor_HDE06",
+      "run_order": 18,
+      "seed": 2404438229784356844,
+      "uniform_pairs": 10000
+    }
+  ],
+  "parameters": {
+    "caller": {
+      "candidate_id": "sparse_o8_t8_c050",
+      "maximum_single_anchor_fraction": 0.5,
+      "minimum_occupied_anchors": 8,
+      "minimum_total_phased_fragments": 8,
+      "mode": "sparse_cross_anchor"
+    },
+    "insert_length": 350,
+    "read_length": 150,
+    "uniform_pairs_per_library": 10000
+  },
+  "preregistration": "docs/kmer-sphere-v9-fastq-preregistration.md",
+  "schema_version": 1,
+  "seed": 20260805,
+  "source_artifacts": {
+    "v7_panel_sha256": "08d767506757fee92e2f275e2009200f7016c0f4a1279b1b7ff8de1f030bb86a",
+    "v8_panel_sha256": "d71ca0e551f2b1631bc0c7964edbf5d6316076e8ddae712d889b7d187d350393",
+    "v8b_selection_sha256": "ac523f4bd1853464f59b284abea4277847b520623e639c48268dc6e9e0b6534c"
+  },
+  "status": "frozen_before_manifest_or_fastq_generation"
+}

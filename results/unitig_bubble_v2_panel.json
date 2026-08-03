@@ -1,0 +1,241 @@
+{
+  "seed": 20260802,
+  "development_smoke_seed": 20260801,
+  "excluded_v1_seed": 20260730,
+  "windows": [
+    {
+      "window_id": "v2_dev_conserved_0",
+      "split": "development",
+      "stratum": "conserved",
+      "anchor_position": 306617,
+      "target_position": 3222683,
+      "divergence": 0.0,
+      "truth_peak_bp": 150
+    },
+    {
+      "window_id": "v2_dev_high_0",
+      "split": "development",
+      "stratum": "high",
+      "anchor_position": 538835,
+      "target_position": 3124682,
+      "divergence": 0.8610871440897325,
+      "truth_peak_bp": 1500
+    },
+    {
+      "window_id": "v2_dev_high_1",
+      "split": "development",
+      "stratum": "high",
+      "anchor_position": 811405,
+      "target_position": 2866805,
+      "divergence": 0.9021347380094261,
+      "truth_peak_bp": 150
+    },
+    {
+      "window_id": "v2_dev_high_2",
+      "split": "development",
+      "stratum": "high",
+      "anchor_position": 1309985,
+      "target_position": 176256,
+      "divergence": 0.9772727272727273,
+      "truth_peak_bp": 150
+    },
+    {
+      "window_id": "v2_dev_high_3",
+      "split": "development",
+      "stratum": "high",
+      "anchor_position": 3635366,
+      "target_position": 3657076,
+      "divergence": 0.8829337094499294,
+      "truth_peak_bp": 150
+    },
+    {
+      "window_id": "v2_dev_low_0",
+      "split": "development",
+      "stratum": "low",
+      "anchor_position": 1827480,
+      "target_position": 1894943,
+      "divergence": 0.5135135135135135,
+      "truth_peak_bp": 1650
+    },
+    {
+      "window_id": "v2_dev_low_1",
+      "split": "development",
+      "stratum": "low",
+      "anchor_position": 2196953,
+      "target_position": 2413007,
+      "divergence": 0.5039667548167737,
+      "truth_peak_bp": 1350
+    },
+    {
+      "window_id": "v2_dev_low_2",
+      "split": "development",
+      "stratum": "low",
+      "anchor_position": 3362505,
+      "target_position": 3349631,
+      "divergence": 0.4786784479446792,
+      "truth_peak_bp": 150
+    },
+    {
+      "window_id": "v2_dev_low_3",
+      "split": "development",
+      "stratum": "low",
+      "anchor_position": 3979328,
+      "target_position": 3965025,
+      "divergence": 0.4045124899274778,
+      "truth_peak_bp": 150
+    },
+    {
+      "window_id": "v2_dev_medium_0",
+      "split": "development",
+      "stratum": "medium",
+      "anchor_position": 75175,
+      "target_position": 198172,
+      "divergence": 0.7254586417766333,
+      "truth_peak_bp": 1500
+    },
+    {
+      "window_id": "v2_dev_medium_1",
+      "split": "development",
+      "stratum": "medium",
+      "anchor_position": 744863,
+      "target_position": 2960154,
+      "divergence": 0.6738111185532485,
+      "truth_peak_bp": 1500
+    },
+    {
+      "window_id": "v2_dev_medium_2",
+      "split": "development",
+      "stratum": "medium",
+      "anchor_position": 1673153,
+      "target_position": 2086836,
+      "divergence": 0.6639676113360324,
+      "truth_peak_bp": 150
+    },
+    {
+      "window_id": "v2_dev_medium_3",
+      "split": "development",
+      "stratum": "medium",
+      "anchor_position": 3227772,
+      "target_position": 517199,
+      "divergence": 0.6567164179104478,
+      "truth_peak_bp": 1200
+    },
+    {
+      "window_id": "v2_hel_conserved_0",
+      "split": "heldout",
+      "stratum": "conserved",
+      "anchor_position": 2658285,
+      "target_position": 3463312,
+      "divergence": 0.0,
+      "truth_peak_bp": 150
+    },
+    {
+      "window_id": "v2_hel_high_0",
+      "split": "heldout",
+      "stratum": "high",
+      "anchor_position": 623322,
+      "target_position": 3073363,
+      "divergence": 0.8561525129982669,
+      "truth_peak_bp": 150
+    },
+    {
+      "window_id": "v2_hel_high_1",
+      "split": "heldout",
+      "stratum": "high",
+      "anchor_position": 1220842,
+      "target_position": 2542471,
+      "divergence": 0.8528389339513326,
+      "truth_peak_bp": 150
+    },
+    {
+      "window_id": "v2_hel_high_2",
+      "split": "heldout",
+      "stratum": "high",
+      "anchor_position": 1921473,
+      "target_position": 1820921,
+      "divergence": 0.833578792341679,
+      "truth_peak_bp": 300
+    },
+    {
+      "window_id": "v2_hel_high_3",
+      "split": "heldout",
+      "stratum": "high",
+      "anchor_position": 2781378,
+      "target_position": 952467,
+      "divergence": 0.9051700304119437,
+      "truth_peak_bp": 150
+    },
+    {
+      "window_id": "v2_hel_low_0",
+      "split": "heldout",
+      "stratum": "low",
+      "anchor_position": 3167438,
+      "target_position": 61093,
+      "divergence": 0.248562582927908,
+      "truth_peak_bp": 1650
+    },
+    {
+      "window_id": "v2_hel_low_1",
+      "split": "heldout",
+      "stratum": "low",
+      "anchor_position": 3477935,
+      "target_position": 3525961,
+      "divergence": 0.2945736434108527,
+      "truth_peak_bp": 900
+    },
+    {
+      "window_id": "v2_hel_low_2",
+      "split": "heldout",
+      "stratum": "low",
+      "anchor_position": 3768935,
+      "target_position": 3732621,
+      "divergence": 0.5251396648044693,
+      "truth_peak_bp": 1800
+    },
+    {
+      "window_id": "v2_hel_low_3",
+      "split": "heldout",
+      "stratum": "low",
+      "anchor_position": 4138214,
+      "target_position": 4120546,
+      "divergence": 0.5129553135561398,
+      "truth_peak_bp": 450
+    },
+    {
+      "window_id": "v2_hel_medium_0",
+      "split": "heldout",
+      "stratum": "medium",
+      "anchor_position": 925962,
+      "target_position": 2803830,
+      "divergence": 0.7360357484838813,
+      "truth_peak_bp": 750
+    },
+    {
+      "window_id": "v2_hel_medium_1",
+      "split": "heldout",
+      "stratum": "medium",
+      "anchor_position": 1150129,
+      "target_position": 2593719,
+      "divergence": 0.6729222520107239,
+      "truth_peak_bp": 1650
+    },
+    {
+      "window_id": "v2_hel_medium_2",
+      "split": "heldout",
+      "stratum": "medium",
+      "anchor_position": 1269051,
+      "target_position": 2476622,
+      "divergence": 0.653061224489796,
+      "truth_peak_bp": 150
+    },
+    {
+      "window_id": "v2_hel_medium_3",
+      "split": "heldout",
+      "stratum": "medium",
+      "anchor_position": 2831915,
+      "target_position": 898670,
+      "divergence": 0.6456529269137513,
+      "truth_peak_bp": 300
+    }
+  ]
+}

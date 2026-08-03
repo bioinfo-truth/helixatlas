@@ -1,0 +1,5446 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "v8_baseline_r2_a3",
+      "minimum_called_anchors": 3,
+      "minimum_phased_fragments_per_anchor": 2,
+      "mode": "v8_baseline"
+    },
+    {
+      "candidate_id": "sparse_o3_t3_c050",
+      "maximum_single_anchor_fraction": 0.5,
+      "minimum_occupied_anchors": 3,
+      "minimum_total_phased_fragments": 3,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o3_t3_c070",
+      "maximum_single_anchor_fraction": 0.7,
+      "minimum_occupied_anchors": 3,
+      "minimum_total_phased_fragments": 3,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o3_t3_c100",
+      "maximum_single_anchor_fraction": 1.0,
+      "minimum_occupied_anchors": 3,
+      "minimum_total_phased_fragments": 3,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o3_t5_c050",
+      "maximum_single_anchor_fraction": 0.5,
+      "minimum_occupied_anchors": 3,
+      "minimum_total_phased_fragments": 5,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o3_t5_c070",
+      "maximum_single_anchor_fraction": 0.7,
+      "minimum_occupied_anchors": 3,
+      "minimum_total_phased_fragments": 5,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o3_t5_c100",
+      "maximum_single_anchor_fraction": 1.0,
+      "minimum_occupied_anchors": 3,
+      "minimum_total_phased_fragments": 5,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o3_t8_c050",
+      "maximum_single_anchor_fraction": 0.5,
+      "minimum_occupied_anchors": 3,
+      "minimum_total_phased_fragments": 8,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o3_t8_c070",
+      "maximum_single_anchor_fraction": 0.7,
+      "minimum_occupied_anchors": 3,
+      "minimum_total_phased_fragments": 8,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o3_t8_c100",
+      "maximum_single_anchor_fraction": 1.0,
+      "minimum_occupied_anchors": 3,
+      "minimum_total_phased_fragments": 8,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o5_t3_c050",
+      "maximum_single_anchor_fraction": 0.5,
+      "minimum_occupied_anchors": 5,
+      "minimum_total_phased_fragments": 3,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o5_t3_c070",
+      "maximum_single_anchor_fraction": 0.7,
+      "minimum_occupied_anchors": 5,
+      "minimum_total_phased_fragments": 3,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o5_t3_c100",
+      "maximum_single_anchor_fraction": 1.0,
+      "minimum_occupied_anchors": 5,
+      "minimum_total_phased_fragments": 3,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o5_t5_c050",
+      "maximum_single_anchor_fraction": 0.5,
+      "minimum_occupied_anchors": 5,
+      "minimum_total_phased_fragments": 5,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o5_t5_c070",
+      "maximum_single_anchor_fraction": 0.7,
+      "minimum_occupied_anchors": 5,
+      "minimum_total_phased_fragments": 5,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o5_t5_c100",
+      "maximum_single_anchor_fraction": 1.0,
+      "minimum_occupied_anchors": 5,
+      "minimum_total_phased_fragments": 5,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o5_t8_c050",
+      "maximum_single_anchor_fraction": 0.5,
+      "minimum_occupied_anchors": 5,
+      "minimum_total_phased_fragments": 8,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o5_t8_c070",
+      "maximum_single_anchor_fraction": 0.7,
+      "minimum_occupied_anchors": 5,
+      "minimum_total_phased_fragments": 8,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o5_t8_c100",
+      "maximum_single_anchor_fraction": 1.0,
+      "minimum_occupied_anchors": 5,
+      "minimum_total_phased_fragments": 8,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o8_t3_c050",
+      "maximum_single_anchor_fraction": 0.5,
+      "minimum_occupied_anchors": 8,
+      "minimum_total_phased_fragments": 3,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o8_t3_c070",
+      "maximum_single_anchor_fraction": 0.7,
+      "minimum_occupied_anchors": 8,
+      "minimum_total_phased_fragments": 3,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o8_t3_c100",
+      "maximum_single_anchor_fraction": 1.0,
+      "minimum_occupied_anchors": 8,
+      "minimum_total_phased_fragments": 3,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o8_t5_c050",
+      "maximum_single_anchor_fraction": 0.5,
+      "minimum_occupied_anchors": 8,
+      "minimum_total_phased_fragments": 5,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o8_t5_c070",
+      "maximum_single_anchor_fraction": 0.7,
+      "minimum_occupied_anchors": 8,
+      "minimum_total_phased_fragments": 5,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o8_t5_c100",
+      "maximum_single_anchor_fraction": 1.0,
+      "minimum_occupied_anchors": 8,
+      "minimum_total_phased_fragments": 5,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o8_t8_c050",
+      "maximum_single_anchor_fraction": 0.5,
+      "minimum_occupied_anchors": 8,
+      "minimum_total_phased_fragments": 8,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o8_t8_c070",
+      "maximum_single_anchor_fraction": 0.7,
+      "minimum_occupied_anchors": 8,
+      "minimum_total_phased_fragments": 8,
+      "mode": "sparse_cross_anchor"
+    },
+    {
+      "candidate_id": "sparse_o8_t8_c100",
+      "maximum_single_anchor_fraction": 1.0,
+      "minimum_occupied_anchors": 8,
+      "minimum_total_phased_fragments": 8,
+      "mode": "sparse_cross_anchor"
+    }
+  ],
+  "development_libraries": [
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_009494395.1",
+          "coverage": 3.3333333333333335
+        },
+        {
+          "accession": "GCF_019249755.2",
+          "coverage": 3.3333333333333335
+        },
+        {
+          "accession": "GCF_026015505.1",
+          "coverage": 3.3333333333333335
+        }
+      ],
+      "condition": "outside_mix",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "outside_mix_r0",
+      "positive_submitters": {},
+      "run_order": 0,
+      "seed": 2837956352110631592,
+      "source_library_id": "outside_mix_r0",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_051861805.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "HDE06_low_GCF_051861805.1",
+      "positive_submitters": {
+        "HDE06": "Washington University in St. Louis"
+      },
+      "run_order": 1,
+      "seed": 8782629960304255151,
+      "source_library_id": "HDE06_low_GCF_051861805.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_021347525.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_high_error_GCF_021347525.1",
+      "positive_submitters": {
+        "HDE04": "South Dakota State University"
+      },
+      "run_order": 2,
+      "seed": 3941108145982373517,
+      "source_library_id": "HDE04_high_error_GCF_021347525.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_052350985.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_low_GCF_052350985.1",
+      "positive_submitters": {
+        "HDE04": "NFDI4Microbiota"
+      },
+      "run_order": 3,
+      "seed": 1495705957194049010,
+      "source_library_id": "HDE04_low_GCF_052350985.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_050314935.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_high_error_GCF_050314935.1",
+      "positive_submitters": {
+        "HDE04": "University of Manitoba"
+      },
+      "run_order": 4,
+      "seed": 6411194700674874978,
+      "source_library_id": "HDE04_high_error_GCF_050314935.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_052064565.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_low_GCF_052064565.1",
+      "positive_submitters": {
+        "HDE04": "Quadram Institute Bioscience"
+      },
+      "run_order": 5,
+      "seed": 8113720566099880329,
+      "source_library_id": "HDE04_low_GCF_052064565.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_949820635.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_standard_GCF_949820635.1",
+      "positive_submitters": {
+        "HDE04": "WASHINGTON UNIVERSITY CENTER FOR GENOME SCIENCES"
+      },
+      "run_order": 6,
+      "seed": 5409190377786211733,
+      "source_library_id": "HDE04_standard_GCF_949820635.1",
+      "spike": null
+    },
+    {
+      "category": "dual_positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "dual_high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "library_id": "dual_high_error_r2",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI",
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 7,
+      "seed": 4450132263253083861,
+      "source_library_id": "dual_high_error_r2",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "HDE06_high_error_GCF_019249655.2",
+      "positive_submitters": {
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 8,
+      "seed": 8150697213607959360,
+      "source_library_id": "HDE06_high_error_GCF_019249655.2",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "one_anchor_phased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "one_anchor_spike_HDE04_r1",
+      "positive_submitters": {},
+      "run_order": 9,
+      "seed": 4481281753896935684,
+      "source_library_id": "one_anchor_spike_HDE04_r1",
+      "spike": {
+        "anchor_id": "HDE04_neighborhood_edge_0000",
+        "fragments": 20,
+        "target": "HDE04",
+        "type": "one_anchor_phased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_024330295.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_high_error_GCF_024330295.1",
+      "positive_submitters": {
+        "HDE04": "China CDC"
+      },
+      "run_order": 10,
+      "seed": 5679390732495920340,
+      "source_library_id": "HDE04_high_error_GCF_024330295.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_054890165.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_standard_GCF_054890165.1",
+      "positive_submitters": {
+        "HDE04": "Nanchang University"
+      },
+      "run_order": 11,
+      "seed": 3170203372227118903,
+      "source_library_id": "HDE04_standard_GCF_054890165.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_low_GCF_019249805.2",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 12,
+      "seed": 3989082444463126121,
+      "source_library_id": "HDE04_low_GCF_019249805.2",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_026095235.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_standard_GCF_026095235.1",
+      "positive_submitters": {
+        "HDE04": "Research Institute for Microbial Diseases, Osaka University"
+      },
+      "run_order": 13,
+      "seed": 5100998611394431737,
+      "source_library_id": "HDE04_standard_GCF_026095235.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_021347525.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_standard_GCF_021347525.1",
+      "positive_submitters": {
+        "HDE04": "South Dakota State University"
+      },
+      "run_order": 14,
+      "seed": 4661960729247688190,
+      "source_library_id": "HDE04_standard_GCF_021347525.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "nearest_outside_GCF_019249805.2",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 15,
+      "seed": 6827565514591107343,
+      "source_library_id": "nearest_outside_GCF_019249805.2",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_052064565.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_high_error_GCF_052064565.1",
+      "positive_submitters": {
+        "HDE04": "Quadram Institute Bioscience"
+      },
+      "run_order": 16,
+      "seed": 8135860852723065431,
+      "source_library_id": "HDE04_high_error_GCF_052064565.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_016803185.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "HDE06_standard_GCF_016803185.1",
+      "positive_submitters": {
+        "HDE06": "Xiamen University"
+      },
+      "run_order": 17,
+      "seed": 6565135210637737810,
+      "source_library_id": "HDE06_standard_GCF_016803185.1",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_003439165.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "low_completeness",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "low_completeness_GCF_003439165.1",
+      "positive_submitters": {},
+      "run_order": 18,
+      "seed": 1301686225467512492,
+      "source_library_id": "low_completeness_GCF_003439165.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_009494655.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "nearest_outside_GCF_009494655.1",
+      "positive_submitters": {
+        "HDE04": "New York University"
+      },
+      "run_order": 19,
+      "seed": 412760072532736697,
+      "source_library_id": "nearest_outside_GCF_009494655.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_051861805.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "HDE06_high_error_GCF_051861805.1",
+      "positive_submitters": {
+        "HDE06": "Washington University in St. Louis"
+      },
+      "run_order": 20,
+      "seed": 6215727163047473774,
+      "source_library_id": "HDE06_high_error_GCF_051861805.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_027671335.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_low_GCF_027671335.1",
+      "positive_submitters": {
+        "HDE04": "BGI-Shenzhen"
+      },
+      "run_order": 21,
+      "seed": 3385261657407319273,
+      "source_library_id": "HDE04_low_GCF_027671335.1",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "three_anchor_unphased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "unphased_spike_HDE04_r1",
+      "positive_submitters": {},
+      "run_order": 22,
+      "seed": 9053327285516619823,
+      "source_library_id": "unphased_spike_HDE04_r1",
+      "spike": {
+        "anchors": [
+          "HDE04_neighborhood_edge_0000",
+          "HDE04_neighborhood_edge_0001",
+          "HDE04_neighborhood_edge_0002"
+        ],
+        "marginal_fragments": 20,
+        "target": "HDE04",
+        "type": "three_anchor_unphased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_054890165.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_high_error_GCF_054890165.1",
+      "positive_submitters": {
+        "HDE04": "Nanchang University"
+      },
+      "run_order": 23,
+      "seed": 4994397267801902751,
+      "source_library_id": "HDE04_high_error_GCF_054890165.1",
+      "spike": null
+    },
+    {
+      "category": "dual_positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "dual_standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "library_id": "dual_standard_r1",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI",
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 24,
+      "seed": 7118693328513338098,
+      "source_library_id": "dual_standard_r1",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "one_anchor_phased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "one_anchor_spike_HDE06_r0",
+      "positive_submitters": {},
+      "run_order": 25,
+      "seed": 4843740695692894603,
+      "source_library_id": "one_anchor_spike_HDE06_r0",
+      "spike": {
+        "anchor_id": "HDE06_neighborhood_edge_0000",
+        "fragments": 20,
+        "target": "HDE06",
+        "type": "one_anchor_phased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_050314935.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_standard_GCF_050314935.1",
+      "positive_submitters": {
+        "HDE04": "University of Manitoba"
+      },
+      "run_order": 26,
+      "seed": 4383500190042750961,
+      "source_library_id": "HDE04_standard_GCF_050314935.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_026095215.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_standard_GCF_026095215.1",
+      "positive_submitters": {
+        "HDE04": "Research Institute for Microbial Diseases, Osaka University"
+      },
+      "run_order": 27,
+      "seed": 280740356108694027,
+      "source_library_id": "HDE04_standard_GCF_026095215.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_016803255.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "HDE06_low_GCF_016803255.1",
+      "positive_submitters": {
+        "HDE06": "Xiamen University"
+      },
+      "run_order": 28,
+      "seed": 6501251962745362786,
+      "source_library_id": "HDE06_low_GCF_016803255.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_052350985.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_high_error_GCF_052350985.1",
+      "positive_submitters": {
+        "HDE04": "NFDI4Microbiota"
+      },
+      "run_order": 29,
+      "seed": 2444565520114333317,
+      "source_library_id": "HDE04_high_error_GCF_052350985.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_949820635.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "nearest_outside_GCF_949820635.1",
+      "positive_submitters": {
+        "HDE04": "WASHINGTON UNIVERSITY CENTER FOR GENOME SCIENCES"
+      },
+      "run_order": 30,
+      "seed": 8438682470239159864,
+      "source_library_id": "nearest_outside_GCF_949820635.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_027671335.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "nearest_outside_GCF_027671335.1",
+      "positive_submitters": {
+        "HDE04": "BGI-Shenzhen"
+      },
+      "run_order": 31,
+      "seed": 2428136206945451657,
+      "source_library_id": "nearest_outside_GCF_027671335.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_052064565.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_standard_GCF_052064565.1",
+      "positive_submitters": {
+        "HDE04": "Quadram Institute Bioscience"
+      },
+      "run_order": 32,
+      "seed": 64426335938272331,
+      "source_library_id": "HDE04_standard_GCF_052064565.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_024330295.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_standard_GCF_024330295.1",
+      "positive_submitters": {
+        "HDE04": "China CDC"
+      },
+      "run_order": 33,
+      "seed": 1061324678315521746,
+      "source_library_id": "HDE04_standard_GCF_024330295.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_019127575.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "HDE06_high_error_GCF_019127575.1",
+      "positive_submitters": {
+        "HDE06": "University of Chicago"
+      },
+      "run_order": 34,
+      "seed": 3252109348817146965,
+      "source_library_id": "HDE06_high_error_GCF_019127575.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_026015505.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "nearest_outside_GCF_026015505.1",
+      "positive_submitters": {},
+      "run_order": 35,
+      "seed": 2103656106139209697,
+      "source_library_id": "nearest_outside_GCF_026015505.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_016803185.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "HDE06_low_GCF_016803185.1",
+      "positive_submitters": {
+        "HDE06": "Xiamen University"
+      },
+      "run_order": 36,
+      "seed": 4554302389079016526,
+      "source_library_id": "HDE06_low_GCF_016803185.1",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "three_anchor_unphased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "unphased_spike_HDE04_r2",
+      "positive_submitters": {},
+      "run_order": 37,
+      "seed": 568867961757059834,
+      "source_library_id": "unphased_spike_HDE04_r2",
+      "spike": {
+        "anchors": [
+          "HDE04_neighborhood_edge_0000",
+          "HDE04_neighborhood_edge_0001",
+          "HDE04_neighborhood_edge_0002"
+        ],
+        "marginal_fragments": 20,
+        "target": "HDE04",
+        "type": "three_anchor_unphased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_052350985.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_standard_GCF_052350985.1",
+      "positive_submitters": {
+        "HDE04": "NFDI4Microbiota"
+      },
+      "run_order": 38,
+      "seed": 2590969709247970679,
+      "source_library_id": "HDE04_standard_GCF_052350985.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_051861805.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "HDE06_standard_GCF_051861805.1",
+      "positive_submitters": {
+        "HDE06": "Washington University in St. Louis"
+      },
+      "run_order": 39,
+      "seed": 3104487078643315109,
+      "source_library_id": "HDE06_standard_GCF_051861805.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "nearest_outside_GCF_019249655.2",
+      "positive_submitters": {
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 40,
+      "seed": 6692736236625600340,
+      "source_library_id": "nearest_outside_GCF_019249655.2",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "HDE06_standard_GCF_019249655.2",
+      "positive_submitters": {
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 41,
+      "seed": 5356734832239072025,
+      "source_library_id": "HDE06_standard_GCF_019249655.2",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "one_anchor_phased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "one_anchor_spike_HDE04_r2",
+      "positive_submitters": {},
+      "run_order": 42,
+      "seed": 6648143920192321115,
+      "source_library_id": "one_anchor_spike_HDE04_r2",
+      "spike": {
+        "anchor_id": "HDE04_neighborhood_edge_0000",
+        "fragments": 20,
+        "target": "HDE04",
+        "type": "one_anchor_phased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_019127575.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "HDE06_low_GCF_019127575.1",
+      "positive_submitters": {
+        "HDE06": "University of Chicago"
+      },
+      "run_order": 43,
+      "seed": 5533097964997283778,
+      "source_library_id": "HDE06_low_GCF_019127575.1",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "three_anchor_unphased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "unphased_spike_HDE04_r0",
+      "positive_submitters": {},
+      "run_order": 44,
+      "seed": 860903963994013671,
+      "source_library_id": "unphased_spike_HDE04_r0",
+      "spike": {
+        "anchors": [
+          "HDE04_neighborhood_edge_0000",
+          "HDE04_neighborhood_edge_0001",
+          "HDE04_neighborhood_edge_0002"
+        ],
+        "marginal_fragments": 20,
+        "target": "HDE04",
+        "type": "three_anchor_unphased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_002224675.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_standard_GCF_002224675.1",
+      "positive_submitters": {
+        "HDE04": "Translational Health Science and Technology Institute"
+      },
+      "run_order": 45,
+      "seed": 6092214403722718075,
+      "source_library_id": "HDE04_standard_GCF_002224675.1",
+      "spike": null
+    },
+    {
+      "category": "dual_positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "dual_standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "library_id": "dual_standard_r2",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI",
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 46,
+      "seed": 8095662908147045975,
+      "source_library_id": "dual_standard_r2",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_009494395.1",
+          "coverage": 3.3333333333333335
+        },
+        {
+          "accession": "GCF_019249755.2",
+          "coverage": 3.3333333333333335
+        },
+        {
+          "accession": "GCF_026015505.1",
+          "coverage": 3.3333333333333335
+        }
+      ],
+      "condition": "outside_mix",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "outside_mix_r1",
+      "positive_submitters": {},
+      "run_order": 47,
+      "seed": 1212390654661462560,
+      "source_library_id": "outside_mix_r1",
+      "spike": null
+    },
+    {
+      "category": "dual_positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "dual_high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "library_id": "dual_high_error_r1",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI",
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 48,
+      "seed": 5449569219183632252,
+      "source_library_id": "dual_high_error_r1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_024330295.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_low_GCF_024330295.1",
+      "positive_submitters": {
+        "HDE04": "China CDC"
+      },
+      "run_order": 49,
+      "seed": 4100031150008482957,
+      "source_library_id": "HDE04_low_GCF_024330295.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_002224675.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_high_error_GCF_002224675.1",
+      "positive_submitters": {
+        "HDE04": "Translational Health Science and Technology Institute"
+      },
+      "run_order": 50,
+      "seed": 8583645766567004980,
+      "source_library_id": "HDE04_high_error_GCF_002224675.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_902399905.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_low_GCF_902399905.1",
+      "positive_submitters": {
+        "HDE04": "EMG"
+      },
+      "run_order": 51,
+      "seed": 8941764355981585659,
+      "source_library_id": "HDE04_low_GCF_902399905.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_016803185.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "HDE06_high_error_GCF_016803185.1",
+      "positive_submitters": {
+        "HDE06": "Xiamen University"
+      },
+      "run_order": 52,
+      "seed": 84743223141861160,
+      "source_library_id": "HDE06_high_error_GCF_016803185.1",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "three_anchor_unphased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "unphased_spike_HDE06_r0",
+      "positive_submitters": {},
+      "run_order": 53,
+      "seed": 6424236093196504374,
+      "source_library_id": "unphased_spike_HDE06_r0",
+      "spike": {
+        "anchors": [
+          "HDE06_neighborhood_edge_0000",
+          "HDE06_neighborhood_edge_0001",
+          "HDE06_neighborhood_edge_0002"
+        ],
+        "marginal_fragments": 20,
+        "target": "HDE06",
+        "type": "three_anchor_unphased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_054890165.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_low_GCF_054890165.1",
+      "positive_submitters": {
+        "HDE04": "Nanchang University"
+      },
+      "run_order": 54,
+      "seed": 7704650961912648079,
+      "source_library_id": "HDE04_low_GCF_054890165.1",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "one_anchor_phased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "one_anchor_spike_HDE04_r0",
+      "positive_submitters": {},
+      "run_order": 55,
+      "seed": 1898993603055337282,
+      "source_library_id": "one_anchor_spike_HDE04_r0",
+      "spike": {
+        "anchor_id": "HDE04_neighborhood_edge_0000",
+        "fragments": 20,
+        "target": "HDE04",
+        "type": "one_anchor_phased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_standard_GCF_019249805.2",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 56,
+      "seed": 5383509166475780719,
+      "source_library_id": "HDE04_standard_GCF_019249805.2",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_019127575.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "HDE06_standard_GCF_019127575.1",
+      "positive_submitters": {
+        "HDE06": "University of Chicago"
+      },
+      "run_order": 57,
+      "seed": 1336402520000941839,
+      "source_library_id": "HDE06_standard_GCF_019127575.1",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_003459305.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "low_completeness",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "low_completeness_GCF_003459305.1",
+      "positive_submitters": {},
+      "run_order": 58,
+      "seed": 8773072023962920135,
+      "source_library_id": "low_completeness_GCF_003459305.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_021347525.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_low_GCF_021347525.1",
+      "positive_submitters": {
+        "HDE04": "South Dakota State University"
+      },
+      "run_order": 59,
+      "seed": 4239250528612163420,
+      "source_library_id": "HDE04_low_GCF_021347525.1",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_009494395.1",
+          "coverage": 3.3333333333333335
+        },
+        {
+          "accession": "GCF_019249755.2",
+          "coverage": 3.3333333333333335
+        },
+        {
+          "accession": "GCF_026015505.1",
+          "coverage": 3.3333333333333335
+        }
+      ],
+      "condition": "outside_mix",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "outside_mix_r2",
+      "positive_submitters": {},
+      "run_order": 60,
+      "seed": 3661960230541687099,
+      "source_library_id": "outside_mix_r2",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_009495335.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_standard_GCF_009495335.1",
+      "positive_submitters": {
+        "HDE04": "New York University"
+      },
+      "run_order": 61,
+      "seed": 2288887992920983796,
+      "source_library_id": "HDE04_standard_GCF_009495335.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_027671335.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_standard_GCF_027671335.1",
+      "positive_submitters": {
+        "HDE04": "BGI-Shenzhen"
+      },
+      "run_order": 62,
+      "seed": 7767748706163646931,
+      "source_library_id": "HDE04_standard_GCF_027671335.1",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_003463005.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "low_completeness",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "low_completeness_GCF_003463005.1",
+      "positive_submitters": {},
+      "run_order": 63,
+      "seed": 3094936479086904258,
+      "source_library_id": "low_completeness_GCF_003463005.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_009494655.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside_high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "nearest_outside_high_error_HDE06_GCF_009494655.1",
+      "positive_submitters": {
+        "HDE04": "New York University"
+      },
+      "run_order": 64,
+      "seed": 15082908420673705,
+      "source_library_id": "nearest_outside_high_error_HDE06_GCF_009494655.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_019249755.2",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "nearest_outside_GCF_019249755.2",
+      "positive_submitters": {},
+      "run_order": 65,
+      "seed": 8799827669769022288,
+      "source_library_id": "nearest_outside_GCF_019249755.2",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "three_anchor_unphased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "unphased_spike_HDE06_r1",
+      "positive_submitters": {},
+      "run_order": 66,
+      "seed": 1897528680150481940,
+      "source_library_id": "unphased_spike_HDE06_r1",
+      "spike": {
+        "anchors": [
+          "HDE06_neighborhood_edge_0000",
+          "HDE06_neighborhood_edge_0001",
+          "HDE06_neighborhood_edge_0002"
+        ],
+        "marginal_fragments": 20,
+        "target": "HDE06",
+        "type": "three_anchor_unphased"
+      }
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "three_anchor_unphased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "unphased_spike_HDE06_r2",
+      "positive_submitters": {},
+      "run_order": 67,
+      "seed": 8721929383019270947,
+      "source_library_id": "unphased_spike_HDE06_r2",
+      "spike": {
+        "anchors": [
+          "HDE06_neighborhood_edge_0000",
+          "HDE06_neighborhood_edge_0001",
+          "HDE06_neighborhood_edge_0002"
+        ],
+        "marginal_fragments": 20,
+        "target": "HDE06",
+        "type": "three_anchor_unphased"
+      }
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_016803255.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "nearest_outside_GCF_016803255.1",
+      "positive_submitters": {
+        "HDE06": "Xiamen University"
+      },
+      "run_order": 68,
+      "seed": 844210894927982840,
+      "source_library_id": "nearest_outside_GCF_016803255.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_949820635.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_high_error_GCF_949820635.1",
+      "positive_submitters": {
+        "HDE04": "WASHINGTON UNIVERSITY CENTER FOR GENOME SCIENCES"
+      },
+      "run_order": 69,
+      "seed": 4847866078511688027,
+      "source_library_id": "HDE04_high_error_GCF_949820635.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_027664145.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "nearest_outside_GCF_027664145.1",
+      "positive_submitters": {
+        "HDE04": "BGI-Shenzhen"
+      },
+      "run_order": 70,
+      "seed": 2398366490611727506,
+      "source_library_id": "nearest_outside_GCF_027664145.1",
+      "spike": null
+    },
+    {
+      "category": "dual_positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "dual_standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "library_id": "dual_standard_r0",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI",
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 71,
+      "seed": 1718678395915642361,
+      "source_library_id": "dual_standard_r0",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_026095215.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_low_GCF_026095215.1",
+      "positive_submitters": {
+        "HDE04": "Research Institute for Microbial Diseases, Osaka University"
+      },
+      "run_order": 72,
+      "seed": 8802096679716316848,
+      "source_library_id": "HDE04_low_GCF_026095215.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside_high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "nearest_outside_high_error_HDE04_GCF_019249655.2",
+      "positive_submitters": {
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 73,
+      "seed": 4163918134165611588,
+      "source_library_id": "nearest_outside_high_error_HDE04_GCF_019249655.2",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "one_anchor_phased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "one_anchor_spike_HDE06_r2",
+      "positive_submitters": {},
+      "run_order": 74,
+      "seed": 3242287922787383328,
+      "source_library_id": "one_anchor_spike_HDE06_r2",
+      "spike": {
+        "anchor_id": "HDE06_neighborhood_edge_0000",
+        "fragments": 20,
+        "target": "HDE06",
+        "type": "one_anchor_phased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_016803255.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "HDE06_standard_GCF_016803255.1",
+      "positive_submitters": {
+        "HDE06": "Xiamen University"
+      },
+      "run_order": 75,
+      "seed": 5247262775132003430,
+      "source_library_id": "HDE06_standard_GCF_016803255.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_002224675.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_low_GCF_002224675.1",
+      "positive_submitters": {
+        "HDE04": "Translational Health Science and Technology Institute"
+      },
+      "run_order": 76,
+      "seed": 4754300457800516290,
+      "source_library_id": "HDE04_low_GCF_002224675.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_026095235.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_low_GCF_026095235.1",
+      "positive_submitters": {
+        "HDE04": "Research Institute for Microbial Diseases, Osaka University"
+      },
+      "run_order": 77,
+      "seed": 6607254659162041085,
+      "source_library_id": "HDE04_low_GCF_026095235.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_050314935.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_low_GCF_050314935.1",
+      "positive_submitters": {
+        "HDE04": "University of Manitoba"
+      },
+      "run_order": 78,
+      "seed": 3546290191138769858,
+      "source_library_id": "HDE04_low_GCF_050314935.1",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "background_only",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "background_only_r4",
+      "positive_submitters": {},
+      "run_order": 79,
+      "seed": 5960357975663298891,
+      "source_library_id": "background_only_r4",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_009494395.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "nearest_outside_GCF_009494395.1",
+      "positive_submitters": {},
+      "run_order": 80,
+      "seed": 7785609881235531940,
+      "source_library_id": "nearest_outside_GCF_009494395.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_949820635.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_low_GCF_949820635.1",
+      "positive_submitters": {
+        "HDE04": "WASHINGTON UNIVERSITY CENTER FOR GENOME SCIENCES"
+      },
+      "run_order": 81,
+      "seed": 6306246958471404184,
+      "source_library_id": "HDE04_low_GCF_949820635.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_027671335.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_high_error_GCF_027671335.1",
+      "positive_submitters": {
+        "HDE04": "BGI-Shenzhen"
+      },
+      "run_order": 82,
+      "seed": 5890125508994642674,
+      "source_library_id": "HDE04_high_error_GCF_027671335.1",
+      "spike": null
+    },
+    {
+      "category": "dual_positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "dual_high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "library_id": "dual_high_error_r0",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI",
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 83,
+      "seed": 3381807048646446603,
+      "source_library_id": "dual_high_error_r0",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_003472885.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "low_completeness",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "low_completeness_GCF_003472885.1",
+      "positive_submitters": {},
+      "run_order": 84,
+      "seed": 2040778382859911369,
+      "source_library_id": "low_completeness_GCF_003472885.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "HDE06_low_GCF_019249655.2",
+      "positive_submitters": {
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 85,
+      "seed": 7046774927801514359,
+      "source_library_id": "HDE06_low_GCF_019249655.2",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_003473935.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "low_completeness",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "low_completeness_GCF_003473935.1",
+      "positive_submitters": {},
+      "run_order": 86,
+      "seed": 5958253005934175601,
+      "source_library_id": "low_completeness_GCF_003473935.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside_high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "nearest_outside_high_error_HDE06_GCF_019249805.2",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 87,
+      "seed": 585691795448490664,
+      "source_library_id": "nearest_outside_high_error_HDE06_GCF_019249805.2",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_009495335.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_low_GCF_009495335.1",
+      "positive_submitters": {
+        "HDE04": "New York University"
+      },
+      "run_order": 88,
+      "seed": 359537102990656138,
+      "source_library_id": "HDE04_low_GCF_009495335.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_026095215.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_high_error_GCF_026095215.1",
+      "positive_submitters": {
+        "HDE04": "Research Institute for Microbial Diseases, Osaka University"
+      },
+      "run_order": 89,
+      "seed": 6912454147819407029,
+      "source_library_id": "HDE04_high_error_GCF_026095215.1",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "one_anchor_phased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "one_anchor_spike_HDE06_r1",
+      "positive_submitters": {},
+      "run_order": 90,
+      "seed": 6601205399318423298,
+      "source_library_id": "one_anchor_spike_HDE06_r1",
+      "spike": {
+        "anchor_id": "HDE06_neighborhood_edge_0000",
+        "fragments": 20,
+        "target": "HDE06",
+        "type": "one_anchor_phased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_026095235.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_high_error_GCF_026095235.1",
+      "positive_submitters": {
+        "HDE04": "Research Institute for Microbial Diseases, Osaka University"
+      },
+      "run_order": 91,
+      "seed": 8177616080920595748,
+      "source_library_id": "HDE04_high_error_GCF_026095235.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_high_error_GCF_019249805.2",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 92,
+      "seed": 7532647680847834397,
+      "source_library_id": "HDE04_high_error_GCF_019249805.2",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "background_only",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "background_only_r0",
+      "positive_submitters": {},
+      "run_order": 93,
+      "seed": 708540098023339853,
+      "source_library_id": "background_only_r0",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_009494395.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside_high_error",
+      "error_rate": 0.01,
+      "expected_labels": [],
+      "library_id": "nearest_outside_high_error_HDE04_GCF_009494395.1",
+      "positive_submitters": {},
+      "run_order": 94,
+      "seed": 8092116475684670405,
+      "source_library_id": "nearest_outside_high_error_HDE04_GCF_009494395.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_902399905.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_high_error_GCF_902399905.1",
+      "positive_submitters": {
+        "HDE04": "EMG"
+      },
+      "run_order": 95,
+      "seed": 7157959952815874197,
+      "source_library_id": "HDE04_high_error_GCF_902399905.1",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "background_only",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "background_only_r1",
+      "positive_submitters": {},
+      "run_order": 96,
+      "seed": 6495520845137706764,
+      "source_library_id": "background_only_r1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_016803255.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "HDE06_high_error_GCF_016803255.1",
+      "positive_submitters": {
+        "HDE06": "Xiamen University"
+      },
+      "run_order": 97,
+      "seed": 1543920553599079921,
+      "source_library_id": "HDE06_high_error_GCF_016803255.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_902399905.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_standard_GCF_902399905.1",
+      "positive_submitters": {
+        "HDE04": "EMG"
+      },
+      "run_order": 98,
+      "seed": 6700948312395614764,
+      "source_library_id": "HDE04_standard_GCF_902399905.1",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "background_only",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "background_only_r3",
+      "positive_submitters": {},
+      "run_order": 99,
+      "seed": 5428405633044649218,
+      "source_library_id": "background_only_r3",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "background_only",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "background_only_r2",
+      "positive_submitters": {},
+      "run_order": 100,
+      "seed": 2588820717862571344,
+      "source_library_id": "background_only_r2",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_009495335.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "HDE04_high_error_GCF_009495335.1",
+      "positive_submitters": {
+        "HDE04": "New York University"
+      },
+      "run_order": 101,
+      "seed": 8221427061235680585,
+      "source_library_id": "HDE04_high_error_GCF_009495335.1",
+      "spike": null
+    }
+  ],
+  "experiment": "kmer_sphere_v8b_sparse_cross_anchor_aggregation",
+  "heldout_libraries": [
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_009495335.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_standard_GCF_009495335.1",
+      "positive_submitters": {
+        "HDE04": "New York University"
+      },
+      "run_order": 0,
+      "seed": 4698144384552843347,
+      "source_library_id": "HDE04_standard_GCF_009495335.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_021347525.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_low_GCF_021347525.1",
+      "positive_submitters": {
+        "HDE04": "South Dakota State University"
+      },
+      "run_order": 1,
+      "seed": 817350137413552265,
+      "source_library_id": "HDE04_low_GCF_021347525.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_027671335.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_low_GCF_027671335.1",
+      "positive_submitters": {
+        "HDE04": "BGI-Shenzhen"
+      },
+      "run_order": 2,
+      "seed": 7202690225425160208,
+      "source_library_id": "HDE04_low_GCF_027671335.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_051861805.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "heldout__HDE06_low_GCF_051861805.1",
+      "positive_submitters": {
+        "HDE06": "Washington University in St. Louis"
+      },
+      "run_order": 3,
+      "seed": 2235039832834293677,
+      "source_library_id": "HDE06_low_GCF_051861805.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_low_GCF_019249805.2",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 4,
+      "seed": 919227600890197263,
+      "source_library_id": "HDE04_low_GCF_019249805.2",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_009494655.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside_high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__nearest_outside_high_error_HDE06_GCF_009494655.1",
+      "positive_submitters": {
+        "HDE04": "New York University"
+      },
+      "run_order": 5,
+      "seed": 3506812200694551159,
+      "source_library_id": "nearest_outside_high_error_HDE06_GCF_009494655.1",
+      "spike": null
+    },
+    {
+      "category": "dual_positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "dual_high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "library_id": "heldout__dual_high_error_r2",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI",
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 6,
+      "seed": 1853798801305403368,
+      "source_library_id": "dual_high_error_r2",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_052350985.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_high_error_GCF_052350985.1",
+      "positive_submitters": {
+        "HDE04": "NFDI4Microbiota"
+      },
+      "run_order": 7,
+      "seed": 7229580231227336223,
+      "source_library_id": "HDE04_high_error_GCF_052350985.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_019127575.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "heldout__HDE06_standard_GCF_019127575.1",
+      "positive_submitters": {
+        "HDE06": "University of Chicago"
+      },
+      "run_order": 8,
+      "seed": 8427783221985153094,
+      "source_library_id": "HDE06_standard_GCF_019127575.1",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "three_anchor_unphased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__unphased_spike_HDE06_r1",
+      "positive_submitters": {},
+      "run_order": 9,
+      "seed": 442604322098865673,
+      "source_library_id": "unphased_spike_HDE06_r1",
+      "spike": {
+        "anchors": [
+          "HDE06_neighborhood_edge_0000",
+          "HDE06_neighborhood_edge_0001",
+          "HDE06_neighborhood_edge_0002"
+        ],
+        "marginal_fragments": 20,
+        "target": "HDE06",
+        "type": "three_anchor_unphased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_026095235.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_low_GCF_026095235.1",
+      "positive_submitters": {
+        "HDE04": "Research Institute for Microbial Diseases, Osaka University"
+      },
+      "run_order": 10,
+      "seed": 3267638255231046650,
+      "source_library_id": "HDE04_low_GCF_026095235.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_949820635.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__nearest_outside_GCF_949820635.1",
+      "positive_submitters": {
+        "HDE04": "WASHINGTON UNIVERSITY CENTER FOR GENOME SCIENCES"
+      },
+      "run_order": 11,
+      "seed": 2376112712487042456,
+      "source_library_id": "nearest_outside_GCF_949820635.1",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "two_anchor_phased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__two_anchor_spike_HDE06_r1",
+      "positive_submitters": {},
+      "run_order": 12,
+      "seed": 8353709011881487491,
+      "source_library_id": null,
+      "spike": {
+        "anchors": [
+          "HDE06_neighborhood_edge_0000",
+          "HDE06_neighborhood_edge_0001"
+        ],
+        "fragments_per_anchor": 20,
+        "target": "HDE06",
+        "type": "two_anchor_phased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_021347525.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_standard_GCF_021347525.1",
+      "positive_submitters": {
+        "HDE04": "South Dakota State University"
+      },
+      "run_order": 13,
+      "seed": 1409766093417591274,
+      "source_library_id": "HDE04_standard_GCF_021347525.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_052064565.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_low_GCF_052064565.1",
+      "positive_submitters": {
+        "HDE04": "Quadram Institute Bioscience"
+      },
+      "run_order": 14,
+      "seed": 8213101179740647880,
+      "source_library_id": "HDE04_low_GCF_052064565.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_949820635.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_high_error_GCF_949820635.1",
+      "positive_submitters": {
+        "HDE04": "WASHINGTON UNIVERSITY CENTER FOR GENOME SCIENCES"
+      },
+      "run_order": 15,
+      "seed": 1626333175739680187,
+      "source_library_id": "HDE04_high_error_GCF_949820635.1",
+      "spike": null
+    },
+    {
+      "category": "dual_positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "dual_standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "library_id": "heldout__dual_standard_r2",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI",
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 16,
+      "seed": 3931300110518710355,
+      "source_library_id": "dual_standard_r2",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside_high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__nearest_outside_high_error_HDE06_GCF_019249805.2",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 17,
+      "seed": 3635381987535527634,
+      "source_library_id": "nearest_outside_high_error_HDE06_GCF_019249805.2",
+      "spike": null
+    },
+    {
+      "category": "dual_positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "dual_standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "library_id": "heldout__dual_standard_r0",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI",
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 18,
+      "seed": 6382112455652958042,
+      "source_library_id": "dual_standard_r0",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "three_anchor_unphased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__unphased_spike_HDE06_r0",
+      "positive_submitters": {},
+      "run_order": 19,
+      "seed": 6288221889265332822,
+      "source_library_id": "unphased_spike_HDE06_r0",
+      "spike": {
+        "anchors": [
+          "HDE06_neighborhood_edge_0000",
+          "HDE06_neighborhood_edge_0001",
+          "HDE06_neighborhood_edge_0002"
+        ],
+        "marginal_fragments": 20,
+        "target": "HDE06",
+        "type": "three_anchor_unphased"
+      }
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "two_anchor_phased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__two_anchor_spike_HDE06_r2",
+      "positive_submitters": {},
+      "run_order": 20,
+      "seed": 4220449008345279502,
+      "source_library_id": null,
+      "spike": {
+        "anchors": [
+          "HDE06_neighborhood_edge_0000",
+          "HDE06_neighborhood_edge_0001"
+        ],
+        "fragments_per_anchor": 20,
+        "target": "HDE06",
+        "type": "two_anchor_phased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "heldout__HDE06_standard_GCF_019249655.2",
+      "positive_submitters": {
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 21,
+      "seed": 36159020809346054,
+      "source_library_id": "HDE06_standard_GCF_019249655.2",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "three_anchor_unphased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__unphased_spike_HDE04_r0",
+      "positive_submitters": {},
+      "run_order": 22,
+      "seed": 3558929404101969466,
+      "source_library_id": "unphased_spike_HDE04_r0",
+      "spike": {
+        "anchors": [
+          "HDE04_neighborhood_edge_0000",
+          "HDE04_neighborhood_edge_0001",
+          "HDE04_neighborhood_edge_0002"
+        ],
+        "marginal_fragments": 20,
+        "target": "HDE04",
+        "type": "three_anchor_unphased"
+      }
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "three_anchor_unphased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__unphased_spike_HDE04_r1",
+      "positive_submitters": {},
+      "run_order": 23,
+      "seed": 2672607508671062407,
+      "source_library_id": "unphased_spike_HDE04_r1",
+      "spike": {
+        "anchors": [
+          "HDE04_neighborhood_edge_0000",
+          "HDE04_neighborhood_edge_0001",
+          "HDE04_neighborhood_edge_0002"
+        ],
+        "marginal_fragments": 20,
+        "target": "HDE04",
+        "type": "three_anchor_unphased"
+      }
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_009494655.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__nearest_outside_GCF_009494655.1",
+      "positive_submitters": {
+        "HDE04": "New York University"
+      },
+      "run_order": 24,
+      "seed": 4975856303398433269,
+      "source_library_id": "nearest_outside_GCF_009494655.1",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_009494395.1",
+          "coverage": 3.3333333333333335
+        },
+        {
+          "accession": "GCF_019249755.2",
+          "coverage": 3.3333333333333335
+        },
+        {
+          "accession": "GCF_026015505.1",
+          "coverage": 3.3333333333333335
+        }
+      ],
+      "condition": "outside_mix",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__outside_mix_r0",
+      "positive_submitters": {},
+      "run_order": 25,
+      "seed": 1421135772429531050,
+      "source_library_id": "outside_mix_r0",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "two_anchor_phased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__two_anchor_spike_HDE04_r1",
+      "positive_submitters": {},
+      "run_order": 26,
+      "seed": 3037254528379641257,
+      "source_library_id": null,
+      "spike": {
+        "anchors": [
+          "HDE04_neighborhood_edge_0000",
+          "HDE04_neighborhood_edge_0001"
+        ],
+        "fragments_per_anchor": 20,
+        "target": "HDE04",
+        "type": "two_anchor_phased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_052064565.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_standard_GCF_052064565.1",
+      "positive_submitters": {
+        "HDE04": "Quadram Institute Bioscience"
+      },
+      "run_order": 27,
+      "seed": 1440765692543887715,
+      "source_library_id": "HDE04_standard_GCF_052064565.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_026095235.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_standard_GCF_026095235.1",
+      "positive_submitters": {
+        "HDE04": "Research Institute for Microbial Diseases, Osaka University"
+      },
+      "run_order": 28,
+      "seed": 4339379992859239347,
+      "source_library_id": "HDE04_standard_GCF_026095235.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_009495335.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_low_GCF_009495335.1",
+      "positive_submitters": {
+        "HDE04": "New York University"
+      },
+      "run_order": 29,
+      "seed": 7519514380685960011,
+      "source_library_id": "HDE04_low_GCF_009495335.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_016803255.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "heldout__nearest_outside_GCF_016803255.1",
+      "positive_submitters": {
+        "HDE06": "Xiamen University"
+      },
+      "run_order": 30,
+      "seed": 2997523176500098507,
+      "source_library_id": "nearest_outside_GCF_016803255.1",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "background_only",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__background_only_r0",
+      "positive_submitters": {},
+      "run_order": 31,
+      "seed": 1992925192575185471,
+      "source_library_id": "background_only_r0",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "three_anchor_unphased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__unphased_spike_HDE06_r2",
+      "positive_submitters": {},
+      "run_order": 32,
+      "seed": 8574236949404771667,
+      "source_library_id": "unphased_spike_HDE06_r2",
+      "spike": {
+        "anchors": [
+          "HDE06_neighborhood_edge_0000",
+          "HDE06_neighborhood_edge_0001",
+          "HDE06_neighborhood_edge_0002"
+        ],
+        "marginal_fragments": 20,
+        "target": "HDE06",
+        "type": "three_anchor_unphased"
+      }
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_003472885.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "low_completeness",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__low_completeness_GCF_003472885.1",
+      "positive_submitters": {},
+      "run_order": 33,
+      "seed": 5971859980184344820,
+      "source_library_id": "low_completeness_GCF_003472885.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_009494395.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside_high_error",
+      "error_rate": 0.01,
+      "expected_labels": [],
+      "library_id": "heldout__nearest_outside_high_error_HDE04_GCF_009494395.1",
+      "positive_submitters": {},
+      "run_order": 34,
+      "seed": 6847904299118786978,
+      "source_library_id": "nearest_outside_high_error_HDE04_GCF_009494395.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_054890165.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_high_error_GCF_054890165.1",
+      "positive_submitters": {
+        "HDE04": "Nanchang University"
+      },
+      "run_order": 35,
+      "seed": 6284524159064685615,
+      "source_library_id": "HDE04_high_error_GCF_054890165.1",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "background_only",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__background_only_r2",
+      "positive_submitters": {},
+      "run_order": 36,
+      "seed": 9137818002423259073,
+      "source_library_id": "background_only_r2",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_051861805.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "heldout__HDE06_standard_GCF_051861805.1",
+      "positive_submitters": {
+        "HDE06": "Washington University in St. Louis"
+      },
+      "run_order": 37,
+      "seed": 4936983099780888804,
+      "source_library_id": "HDE06_standard_GCF_051861805.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_027671335.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_high_error_GCF_027671335.1",
+      "positive_submitters": {
+        "HDE04": "BGI-Shenzhen"
+      },
+      "run_order": 38,
+      "seed": 5570637046495744816,
+      "source_library_id": "HDE04_high_error_GCF_027671335.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_009495335.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_high_error_GCF_009495335.1",
+      "positive_submitters": {
+        "HDE04": "New York University"
+      },
+      "run_order": 39,
+      "seed": 1774772917515811018,
+      "source_library_id": "HDE04_high_error_GCF_009495335.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_024330295.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_standard_GCF_024330295.1",
+      "positive_submitters": {
+        "HDE04": "China CDC"
+      },
+      "run_order": 40,
+      "seed": 214642675775087819,
+      "source_library_id": "HDE04_standard_GCF_024330295.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_027671335.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__nearest_outside_GCF_027671335.1",
+      "positive_submitters": {
+        "HDE04": "BGI-Shenzhen"
+      },
+      "run_order": 41,
+      "seed": 516571235036595955,
+      "source_library_id": "nearest_outside_GCF_027671335.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_019127575.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "heldout__HDE06_low_GCF_019127575.1",
+      "positive_submitters": {
+        "HDE06": "University of Chicago"
+      },
+      "run_order": 42,
+      "seed": 1770414306961395413,
+      "source_library_id": "HDE06_low_GCF_019127575.1",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "one_anchor_phased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__one_anchor_spike_HDE04_r1",
+      "positive_submitters": {},
+      "run_order": 43,
+      "seed": 3591158457407730287,
+      "source_library_id": "one_anchor_spike_HDE04_r1",
+      "spike": {
+        "anchor_id": "HDE04_neighborhood_edge_0000",
+        "fragments": 20,
+        "target": "HDE04",
+        "type": "one_anchor_phased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_902399905.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_standard_GCF_902399905.1",
+      "positive_submitters": {
+        "HDE04": "EMG"
+      },
+      "run_order": 44,
+      "seed": 3814349662124844234,
+      "source_library_id": "HDE04_standard_GCF_902399905.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_054890165.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_standard_GCF_054890165.1",
+      "positive_submitters": {
+        "HDE04": "Nanchang University"
+      },
+      "run_order": 45,
+      "seed": 4682805605935849044,
+      "source_library_id": "HDE04_standard_GCF_054890165.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__nearest_outside_GCF_019249805.2",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 46,
+      "seed": 484335176037761479,
+      "source_library_id": "nearest_outside_GCF_019249805.2",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_003459305.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "low_completeness",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__low_completeness_GCF_003459305.1",
+      "positive_submitters": {},
+      "run_order": 47,
+      "seed": 4840493855105104454,
+      "source_library_id": "low_completeness_GCF_003459305.1",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_003439165.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "low_completeness",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__low_completeness_GCF_003439165.1",
+      "positive_submitters": {},
+      "run_order": 48,
+      "seed": 3198856458927805674,
+      "source_library_id": "low_completeness_GCF_003439165.1",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "three_anchor_unphased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__unphased_spike_HDE04_r2",
+      "positive_submitters": {},
+      "run_order": 49,
+      "seed": 7657527942971122091,
+      "source_library_id": "unphased_spike_HDE04_r2",
+      "spike": {
+        "anchors": [
+          "HDE04_neighborhood_edge_0000",
+          "HDE04_neighborhood_edge_0001",
+          "HDE04_neighborhood_edge_0002"
+        ],
+        "marginal_fragments": 20,
+        "target": "HDE04",
+        "type": "three_anchor_unphased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_002224675.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_high_error_GCF_002224675.1",
+      "positive_submitters": {
+        "HDE04": "Translational Health Science and Technology Institute"
+      },
+      "run_order": 50,
+      "seed": 45241739540578003,
+      "source_library_id": "HDE04_high_error_GCF_002224675.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_016803185.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "heldout__HDE06_high_error_GCF_016803185.1",
+      "positive_submitters": {
+        "HDE06": "Xiamen University"
+      },
+      "run_order": 51,
+      "seed": 3703970077168225904,
+      "source_library_id": "HDE06_high_error_GCF_016803185.1",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_009494395.1",
+          "coverage": 3.3333333333333335
+        },
+        {
+          "accession": "GCF_019249755.2",
+          "coverage": 3.3333333333333335
+        },
+        {
+          "accession": "GCF_026015505.1",
+          "coverage": 3.3333333333333335
+        }
+      ],
+      "condition": "outside_mix",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__outside_mix_r2",
+      "positive_submitters": {},
+      "run_order": 52,
+      "seed": 3320990294553134705,
+      "source_library_id": "outside_mix_r2",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "two_anchor_phased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__two_anchor_spike_HDE04_r0",
+      "positive_submitters": {},
+      "run_order": 53,
+      "seed": 4218280626858734502,
+      "source_library_id": null,
+      "spike": {
+        "anchors": [
+          "HDE04_neighborhood_edge_0000",
+          "HDE04_neighborhood_edge_0001"
+        ],
+        "fragments_per_anchor": 20,
+        "target": "HDE04",
+        "type": "two_anchor_phased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_054890165.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_low_GCF_054890165.1",
+      "positive_submitters": {
+        "HDE04": "Nanchang University"
+      },
+      "run_order": 54,
+      "seed": 38101895909056785,
+      "source_library_id": "HDE04_low_GCF_054890165.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_052064565.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_high_error_GCF_052064565.1",
+      "positive_submitters": {
+        "HDE04": "Quadram Institute Bioscience"
+      },
+      "run_order": 55,
+      "seed": 8379528286219677001,
+      "source_library_id": "HDE04_high_error_GCF_052064565.1",
+      "spike": null
+    },
+    {
+      "category": "dual_positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "dual_high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "library_id": "heldout__dual_high_error_r1",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI",
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 56,
+      "seed": 9195290300100297620,
+      "source_library_id": "dual_high_error_r1",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "two_anchor_phased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__two_anchor_spike_HDE04_r2",
+      "positive_submitters": {},
+      "run_order": 57,
+      "seed": 8129185642504809698,
+      "source_library_id": null,
+      "spike": {
+        "anchors": [
+          "HDE04_neighborhood_edge_0000",
+          "HDE04_neighborhood_edge_0001"
+        ],
+        "fragments_per_anchor": 20,
+        "target": "HDE04",
+        "type": "two_anchor_phased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_050314935.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_high_error_GCF_050314935.1",
+      "positive_submitters": {
+        "HDE04": "University of Manitoba"
+      },
+      "run_order": 58,
+      "seed": 1230265900675860690,
+      "source_library_id": "HDE04_high_error_GCF_050314935.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_016803255.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "heldout__HDE06_high_error_GCF_016803255.1",
+      "positive_submitters": {
+        "HDE06": "Xiamen University"
+      },
+      "run_order": 59,
+      "seed": 6871547695915474872,
+      "source_library_id": "HDE06_high_error_GCF_016803255.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_949820635.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_standard_GCF_949820635.1",
+      "positive_submitters": {
+        "HDE04": "WASHINGTON UNIVERSITY CENTER FOR GENOME SCIENCES"
+      },
+      "run_order": 60,
+      "seed": 7965814691896311273,
+      "source_library_id": "HDE04_standard_GCF_949820635.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_052350985.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_standard_GCF_052350985.1",
+      "positive_submitters": {
+        "HDE04": "NFDI4Microbiota"
+      },
+      "run_order": 61,
+      "seed": 2903288987280983291,
+      "source_library_id": "HDE04_standard_GCF_052350985.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_019249755.2",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__nearest_outside_GCF_019249755.2",
+      "positive_submitters": {},
+      "run_order": 62,
+      "seed": 7559513446492755189,
+      "source_library_id": "nearest_outside_GCF_019249755.2",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_026095215.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_low_GCF_026095215.1",
+      "positive_submitters": {
+        "HDE04": "Research Institute for Microbial Diseases, Osaka University"
+      },
+      "run_order": 63,
+      "seed": 5716004231566720455,
+      "source_library_id": "HDE04_low_GCF_026095215.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_016803185.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "heldout__HDE06_standard_GCF_016803185.1",
+      "positive_submitters": {
+        "HDE06": "Xiamen University"
+      },
+      "run_order": 64,
+      "seed": 4904969933202544378,
+      "source_library_id": "HDE06_standard_GCF_016803185.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_902399905.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_high_error_GCF_902399905.1",
+      "positive_submitters": {
+        "HDE04": "EMG"
+      },
+      "run_order": 65,
+      "seed": 4319514607517503353,
+      "source_library_id": "HDE04_high_error_GCF_902399905.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_026015505.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__nearest_outside_GCF_026015505.1",
+      "positive_submitters": {},
+      "run_order": 66,
+      "seed": 6045745430378028629,
+      "source_library_id": "nearest_outside_GCF_026015505.1",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "background_only",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__background_only_r3",
+      "positive_submitters": {},
+      "run_order": 67,
+      "seed": 9139249232718953038,
+      "source_library_id": "background_only_r3",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_050314935.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_low_GCF_050314935.1",
+      "positive_submitters": {
+        "HDE04": "University of Manitoba"
+      },
+      "run_order": 68,
+      "seed": 5751614112749032591,
+      "source_library_id": "HDE04_low_GCF_050314935.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_009494395.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__nearest_outside_GCF_009494395.1",
+      "positive_submitters": {},
+      "run_order": 69,
+      "seed": 8139322392692206449,
+      "source_library_id": "nearest_outside_GCF_009494395.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "heldout__HDE06_high_error_GCF_019249655.2",
+      "positive_submitters": {
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 70,
+      "seed": 5960801364779152552,
+      "source_library_id": "HDE06_high_error_GCF_019249655.2",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_024330295.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_high_error_GCF_024330295.1",
+      "positive_submitters": {
+        "HDE04": "China CDC"
+      },
+      "run_order": 71,
+      "seed": 1776284900215836556,
+      "source_library_id": "HDE04_high_error_GCF_024330295.1",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "two_anchor_phased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__two_anchor_spike_HDE06_r0",
+      "positive_submitters": {},
+      "run_order": 72,
+      "seed": 5557945094658754306,
+      "source_library_id": null,
+      "spike": {
+        "anchors": [
+          "HDE06_neighborhood_edge_0000",
+          "HDE06_neighborhood_edge_0001"
+        ],
+        "fragments_per_anchor": 20,
+        "target": "HDE06",
+        "type": "two_anchor_phased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_019127575.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "heldout__HDE06_high_error_GCF_019127575.1",
+      "positive_submitters": {
+        "HDE06": "University of Chicago"
+      },
+      "run_order": 73,
+      "seed": 1185497807414364933,
+      "source_library_id": "HDE06_high_error_GCF_019127575.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_902399905.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_low_GCF_902399905.1",
+      "positive_submitters": {
+        "HDE04": "EMG"
+      },
+      "run_order": 74,
+      "seed": 4406417454159905085,
+      "source_library_id": "HDE04_low_GCF_902399905.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_high_error_GCF_019249805.2",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 75,
+      "seed": 4519901430505743141,
+      "source_library_id": "HDE04_high_error_GCF_019249805.2",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_002224675.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_standard_GCF_002224675.1",
+      "positive_submitters": {
+        "HDE04": "Translational Health Science and Technology Institute"
+      },
+      "run_order": 76,
+      "seed": 20694004989678439,
+      "source_library_id": "HDE04_standard_GCF_002224675.1",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "background_only",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__background_only_r4",
+      "positive_submitters": {},
+      "run_order": 77,
+      "seed": 6677934070307752779,
+      "source_library_id": "background_only_r4",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_052350985.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_low_GCF_052350985.1",
+      "positive_submitters": {
+        "HDE04": "NFDI4Microbiota"
+      },
+      "run_order": 78,
+      "seed": 4437952715948896395,
+      "source_library_id": "HDE04_low_GCF_052350985.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_016803185.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "heldout__HDE06_low_GCF_016803185.1",
+      "positive_submitters": {
+        "HDE06": "Xiamen University"
+      },
+      "run_order": 79,
+      "seed": 251284998789806602,
+      "source_library_id": "HDE06_low_GCF_016803185.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_016803255.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "heldout__HDE06_standard_GCF_016803255.1",
+      "positive_submitters": {
+        "HDE06": "Xiamen University"
+      },
+      "run_order": 80,
+      "seed": 4726590612537511602,
+      "source_library_id": "HDE06_standard_GCF_016803255.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_026095215.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_standard_GCF_026095215.1",
+      "positive_submitters": {
+        "HDE04": "Research Institute for Microbial Diseases, Osaka University"
+      },
+      "run_order": 81,
+      "seed": 6799790812695413201,
+      "source_library_id": "HDE04_standard_GCF_026095215.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "heldout__nearest_outside_GCF_019249655.2",
+      "positive_submitters": {
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 82,
+      "seed": 7460285519092447392,
+      "source_library_id": "nearest_outside_GCF_019249655.2",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "one_anchor_phased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__one_anchor_spike_HDE04_r0",
+      "positive_submitters": {},
+      "run_order": 83,
+      "seed": 6952516884789159541,
+      "source_library_id": "one_anchor_spike_HDE04_r0",
+      "spike": {
+        "anchor_id": "HDE04_neighborhood_edge_0000",
+        "fragments": 20,
+        "target": "HDE04",
+        "type": "one_anchor_phased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_002224675.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_low_GCF_002224675.1",
+      "positive_submitters": {
+        "HDE04": "Translational Health Science and Technology Institute"
+      },
+      "run_order": 84,
+      "seed": 986565000445891304,
+      "source_library_id": "HDE04_low_GCF_002224675.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "heldout__HDE06_low_GCF_019249655.2",
+      "positive_submitters": {
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 85,
+      "seed": 6206466671109601356,
+      "source_library_id": "HDE06_low_GCF_019249655.2",
+      "spike": null
+    },
+    {
+      "category": "dual_positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "dual_high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "library_id": "heldout__dual_high_error_r0",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI",
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 86,
+      "seed": 7707727139471110099,
+      "source_library_id": "dual_high_error_r0",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_050314935.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_standard_GCF_050314935.1",
+      "positive_submitters": {
+        "HDE04": "University of Manitoba"
+      },
+      "run_order": 87,
+      "seed": 198056690224882343,
+      "source_library_id": "HDE04_standard_GCF_050314935.1",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_003473935.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "low_completeness",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__low_completeness_GCF_003473935.1",
+      "positive_submitters": {},
+      "run_order": 88,
+      "seed": 685861718926258786,
+      "source_library_id": "low_completeness_GCF_003473935.1",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "one_anchor_phased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__one_anchor_spike_HDE06_r0",
+      "positive_submitters": {},
+      "run_order": 89,
+      "seed": 3582965547070989153,
+      "source_library_id": "one_anchor_spike_HDE06_r0",
+      "spike": {
+        "anchor_id": "HDE06_neighborhood_edge_0000",
+        "fragments": 20,
+        "target": "HDE06",
+        "type": "one_anchor_phased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_024330295.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_low_GCF_024330295.1",
+      "positive_submitters": {
+        "HDE04": "China CDC"
+      },
+      "run_order": 90,
+      "seed": 5155277818805358993,
+      "source_library_id": "HDE04_low_GCF_024330295.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_051861805.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "heldout__HDE06_high_error_GCF_051861805.1",
+      "positive_submitters": {
+        "HDE06": "Washington University in St. Louis"
+      },
+      "run_order": 91,
+      "seed": 2982698100924629633,
+      "source_library_id": "HDE06_high_error_GCF_051861805.1",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "background_only",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__background_only_r1",
+      "positive_submitters": {},
+      "run_order": 92,
+      "seed": 9154169234699607080,
+      "source_library_id": "background_only_r1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_021347525.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_high_error_GCF_021347525.1",
+      "positive_submitters": {
+        "HDE04": "South Dakota State University"
+      },
+      "run_order": 93,
+      "seed": 5867351422042472090,
+      "source_library_id": "HDE04_high_error_GCF_021347525.1",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "one_anchor_phased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__one_anchor_spike_HDE06_r2",
+      "positive_submitters": {},
+      "run_order": 94,
+      "seed": 1835336846458413749,
+      "source_library_id": "one_anchor_spike_HDE06_r2",
+      "spike": {
+        "anchor_id": "HDE06_neighborhood_edge_0000",
+        "fragments": 20,
+        "target": "HDE06",
+        "type": "one_anchor_phased"
+      }
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_026095235.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_high_error_GCF_026095235.1",
+      "positive_submitters": {
+        "HDE04": "Research Institute for Microbial Diseases, Osaka University"
+      },
+      "run_order": 95,
+      "seed": 2351060798679113222,
+      "source_library_id": "HDE04_high_error_GCF_026095235.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_027671335.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_standard_GCF_027671335.1",
+      "positive_submitters": {
+        "HDE04": "BGI-Shenzhen"
+      },
+      "run_order": 96,
+      "seed": 5225923566642738179,
+      "source_library_id": "HDE04_standard_GCF_027671335.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_949820635.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_low_GCF_949820635.1",
+      "positive_submitters": {
+        "HDE04": "WASHINGTON UNIVERSITY CENTER FOR GENOME SCIENCES"
+      },
+      "run_order": 97,
+      "seed": 5661513879255237736,
+      "source_library_id": "HDE04_low_GCF_949820635.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_026095215.1",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_high_error_GCF_026095215.1",
+      "positive_submitters": {
+        "HDE04": "Research Institute for Microbial Diseases, Osaka University"
+      },
+      "run_order": 98,
+      "seed": 7726680135387282212,
+      "source_library_id": "HDE04_high_error_GCF_026095215.1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside_high_error",
+      "error_rate": 0.01,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "heldout__nearest_outside_high_error_HDE04_GCF_019249655.2",
+      "positive_submitters": {
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 99,
+      "seed": 1457290623241545314,
+      "source_library_id": "nearest_outside_high_error_HDE04_GCF_019249655.2",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_009494395.1",
+          "coverage": 3.3333333333333335
+        },
+        {
+          "accession": "GCF_019249755.2",
+          "coverage": 3.3333333333333335
+        },
+        {
+          "accession": "GCF_026015505.1",
+          "coverage": 3.3333333333333335
+        }
+      ],
+      "condition": "outside_mix",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__outside_mix_r1",
+      "positive_submitters": {},
+      "run_order": 100,
+      "seed": 6528467943968228092,
+      "source_library_id": "outside_mix_r1",
+      "spike": null
+    },
+    {
+      "category": "negative_or_cross_neighborhood",
+      "components": [
+        {
+          "accession": "GCF_027664145.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "nearest_outside",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__nearest_outside_GCF_027664145.1",
+      "positive_submitters": {
+        "HDE04": "BGI-Shenzhen"
+      },
+      "run_order": 101,
+      "seed": 7725737935562287603,
+      "source_library_id": "nearest_outside_GCF_027664145.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_016803255.1",
+          "coverage": 0.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5
+        }
+      ],
+      "condition": "low",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "library_id": "heldout__HDE06_low_GCF_016803255.1",
+      "positive_submitters": {
+        "HDE06": "Xiamen University"
+      },
+      "run_order": 102,
+      "seed": 6564418489361294696,
+      "source_library_id": "HDE06_low_GCF_016803255.1",
+      "spike": null
+    },
+    {
+      "category": "positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 3.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "library_id": "heldout__HDE04_standard_GCF_019249805.2",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 103,
+      "seed": 2820468318489421652,
+      "source_library_id": "HDE04_standard_GCF_019249805.2",
+      "spike": null
+    },
+    {
+      "category": "negative",
+      "components": [
+        {
+          "accession": "GCF_003463005.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "low_completeness",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__low_completeness_GCF_003463005.1",
+      "positive_submitters": {},
+      "run_order": 104,
+      "seed": 7653679929835640443,
+      "source_library_id": "low_completeness_GCF_003463005.1",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "one_anchor_phased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__one_anchor_spike_HDE06_r1",
+      "positive_submitters": {},
+      "run_order": 105,
+      "seed": 3405693726210189561,
+      "source_library_id": "one_anchor_spike_HDE06_r1",
+      "spike": {
+        "anchor_id": "HDE06_neighborhood_edge_0000",
+        "fragments": 20,
+        "target": "HDE06",
+        "type": "one_anchor_phased"
+      }
+    },
+    {
+      "category": "dual_positive",
+      "components": [
+        {
+          "accession": "GCF_019249805.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 1.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 7.0
+        }
+      ],
+      "condition": "dual_standard",
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "library_id": "heldout__dual_standard_r1",
+      "positive_submitters": {
+        "HDE04": "Helmholtz Centre for Infection Research - HZI",
+        "HDE06": "Helmholtz Centre for Infection Research - HZI"
+      },
+      "run_order": 106,
+      "seed": 3260285387334613237,
+      "source_library_id": "dual_standard_r1",
+      "spike": null
+    },
+    {
+      "category": "mechanism_control",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0
+        }
+      ],
+      "condition": "one_anchor_phased_spike",
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "library_id": "heldout__one_anchor_spike_HDE04_r2",
+      "positive_submitters": {},
+      "run_order": 107,
+      "seed": 7415191511830740451,
+      "source_library_id": "one_anchor_spike_HDE04_r2",
+      "spike": {
+        "anchor_id": "HDE04_neighborhood_edge_0000",
+        "fragments": 20,
+        "target": "HDE04",
+        "type": "one_anchor_phased"
+      }
+    }
+  ],
+  "immutable_evidence": {
+    "insert_length": 350,
+    "labels": [
+      "HDE06",
+      "HDE04"
+    ],
+    "read_length": 150,
+    "signature_counts": {
+      "HDE04": {
+        "anchors": 108,
+        "markers": 4452,
+        "submitter_representatives": 14
+      },
+      "HDE06": {
+        "anchors": 141,
+        "markers": 6101,
+        "submitter_representatives": 5
+      }
+    },
+    "simulation": "Poisson-thinned uniform whole-genome paired fragments"
+  },
+  "preregistration": "docs/kmer-sphere-v8b-aggregation-preregistration.md",
+  "schema_version": 1,
+  "seed": 20260804,
+  "selection_order": [
+    "maximize_minimum_low_abundance_sensitivity",
+    "maximize_sum_low_abundance_sensitivity",
+    "maximize_complete_dual_positive_calls",
+    "prefer_more_occupied_anchors",
+    "prefer_more_total_phased_fragments",
+    "prefer_lower_single_anchor_concentration",
+    "candidate_id"
+  ],
+  "source_artifacts": {
+    "v8_panel_sha256": "d71ca0e551f2b1631bc0c7964edbf5d6316076e8ddae712d889b7d187d350393",
+    "v8_result_sha256": "641021740ce781ee319a0a136e48934b1996da3ee782c9117682d9d910126c63"
+  },
+  "status": "frozen_before_v8b_development_replay_and_heldout_generation"
+}

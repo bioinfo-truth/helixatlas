@@ -1,0 +1,4819 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d4" for="edge" attr.name="sketch_distance" attr.type="double" />
+  <key id="d3" for="node" attr.name="contig_count" attr.type="long" />
+  <key id="d2" for="node" attr.name="neighborhood" attr.type="string" />
+  <key id="d1" for="node" attr.name="quality_class" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="GCF_000157935.1">
+      <data key="d0">DSM 18205</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">73</data>
+    </node>
+    <node id="GCF_002224675.1">
+      <data key="d0">Indica</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">88</data>
+    </node>
+    <node id="GCF_003437315.1">
+      <data key="d0">TF06-40</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">139</data>
+    </node>
+    <node id="GCF_003438885.1">
+      <data key="d0">OM06-11</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">148</data>
+    </node>
+    <node id="GCF_003439165.1">
+      <data key="d0">OM04-1</data>
+      <data key="d1">presence_only_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">297</data>
+    </node>
+    <node id="GCF_003457655.1">
+      <data key="d0">AF29-19</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">187</data>
+    </node>
+    <node id="GCF_003459205.1">
+      <data key="d0">AF24-12</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">217</data>
+    </node>
+    <node id="GCF_003459305.1">
+      <data key="d0">AF22-1</data>
+      <data key="d1">presence_only_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">139</data>
+    </node>
+    <node id="GCF_003463005.1">
+      <data key="d0">OF03-3</data>
+      <data key="d1">presence_only_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">334</data>
+    </node>
+    <node id="GCF_003464975.1">
+      <data key="d0">AF12-50</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">164</data>
+    </node>
+    <node id="GCF_003465215.1">
+      <data key="d0">AF15-25</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">197</data>
+    </node>
+    <node id="GCF_003465445.1">
+      <data key="d0">AF11-14</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">163</data>
+    </node>
+    <node id="GCF_003465495.1">
+      <data key="d0">AF10-17</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">197</data>
+    </node>
+    <node id="GCF_003467935.1">
+      <data key="d0">AM42-23AC</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">221</data>
+    </node>
+    <node id="GCF_003471065.1">
+      <data key="d0">AM22-2</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">237</data>
+    </node>
+    <node id="GCF_003471085.1">
+      <data key="d0">AM22-19</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">258</data>
+    </node>
+    <node id="GCF_003471195.1">
+      <data key="d0">AM22-1</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">231</data>
+    </node>
+    <node id="GCF_003471795.1">
+      <data key="d0">AM16-54</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">218</data>
+    </node>
+    <node id="GCF_003472885.1">
+      <data key="d0">AF43-2</data>
+      <data key="d1">presence_only_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">212</data>
+    </node>
+    <node id="GCF_003473935.1">
+      <data key="d0">AF46-2NS</data>
+      <data key="d1">presence_only_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">209</data>
+    </node>
+    <node id="GCF_003474655.1">
+      <data key="d0">AF38-11</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">171</data>
+    </node>
+    <node id="GCF_009493705.1">
+      <data key="d0">iT2515</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">84</data>
+    </node>
+    <node id="GCF_009493745.1">
+      <data key="d0">iT2513</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">87</data>
+    </node>
+    <node id="GCF_009493795.1">
+      <data key="d0">iT212</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">85</data>
+    </node>
+    <node id="GCF_009493805.1">
+      <data key="d0">iT2213</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">86</data>
+    </node>
+    <node id="GCF_009493815.1">
+      <data key="d0">iT2110</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">91</data>
+    </node>
+    <node id="GCF_009493825.1">
+      <data key="d0">iT2112</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">90</data>
+    </node>
+    <node id="GCF_009493835.1">
+      <data key="d0">iT211</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">86</data>
+    </node>
+    <node id="GCF_009493895.1">
+      <data key="d0">iAQ1179</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">415</data>
+    </node>
+    <node id="GCF_009493905.1">
+      <data key="d0">iK21614</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">119</data>
+    </node>
+    <node id="GCF_009493935.1">
+      <data key="d0">iAQ1183</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">122</data>
+    </node>
+    <node id="GCF_009493945.1">
+      <data key="d0">iK21513</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">123</data>
+    </node>
+    <node id="GCF_009493955.1">
+      <data key="d0">iK2152</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">110</data>
+    </node>
+    <node id="GCF_009493995.1">
+      <data key="d0">iAQ1174</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">180</data>
+    </node>
+    <node id="GCF_009494015.1">
+      <data key="d0">iAQ1172</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">125</data>
+    </node>
+    <node id="GCF_009494035.1">
+      <data key="d0">iAP146</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">95</data>
+    </node>
+    <node id="GCF_009494045.1">
+      <data key="d0">iAQ1149</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">151</data>
+    </node>
+    <node id="GCF_009494055.1">
+      <data key="d0">iAQ1144</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">174</data>
+    </node>
+    <node id="GCF_009494095.1">
+      <data key="d0">iAP142</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">83</data>
+    </node>
+    <node id="GCF_009494105.1">
+      <data key="d0">iAP1411</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">74</data>
+    </node>
+    <node id="GCF_009494135.1">
+      <data key="d0">iAK278</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">419</data>
+    </node>
+    <node id="GCF_009494145.1">
+      <data key="d0">iAP1319</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">87</data>
+    </node>
+    <node id="GCF_009494175.1">
+      <data key="d0">iAK2718</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">132</data>
+    </node>
+    <node id="GCF_009494195.1">
+      <data key="d0">iAK2711</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">118</data>
+    </node>
+    <node id="GCF_009494235.1">
+      <data key="d0">iAK2616</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">100</data>
+    </node>
+    <node id="GCF_009494245.1">
+      <data key="d0">iAK128</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">92</data>
+    </node>
+    <node id="GCF_009494275.1">
+      <data key="d0">iAK1214</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">105</data>
+    </node>
+    <node id="GCF_009494285.1">
+      <data key="d0">iAK1218</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">116</data>
+    </node>
+    <node id="GCF_009494305.1">
+      <data key="d0">iAK1213</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">116</data>
+    </node>
+    <node id="GCF_009494335.1">
+      <data key="d0">iAK1212</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">96</data>
+    </node>
+    <node id="GCF_009494345.1">
+      <data key="d0">BU41813</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">134</data>
+    </node>
+    <node id="GCF_009494365.1">
+      <data key="d0">iAA108</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">111</data>
+    </node>
+    <node id="GCF_009494375.1">
+      <data key="d0">iAA615</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">170</data>
+    </node>
+    <node id="GCF_009494395.1">
+      <data key="d0">iA622</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">112</data>
+    </node>
+    <node id="GCF_009494435.1">
+      <data key="d0">BVe41210</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">77</data>
+    </node>
+    <node id="GCF_009494445.1">
+      <data key="d0">iAK2717</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">131</data>
+    </node>
+    <node id="GCF_009494455.1">
+      <data key="d0">BU41712</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">183</data>
+    </node>
+    <node id="GCF_009494475.1">
+      <data key="d0">iAK2712</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">103</data>
+    </node>
+    <node id="GCF_009494485.1">
+      <data key="d0">BU4165</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">139</data>
+    </node>
+    <node id="GCF_009494535.1">
+      <data key="d0">iAK2620</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">109</data>
+    </node>
+    <node id="GCF_009494555.1">
+      <data key="d0">iAK269</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">100</data>
+    </node>
+    <node id="GCF_009494565.1">
+      <data key="d0">iAK279</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">107</data>
+    </node>
+    <node id="GCF_009494595.1">
+      <data key="d0">iP54</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">166</data>
+    </node>
+    <node id="GCF_009494605.1">
+      <data key="d0">iT218</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">93</data>
+    </node>
+    <node id="GCF_009494635.1">
+      <data key="d0">iAK261</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">101</data>
+    </node>
+    <node id="GCF_009494655.1">
+      <data key="d0">iA624</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">214</data>
+    </node>
+    <node id="GCF_009494665.1">
+      <data key="d0">iT2120</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">91</data>
+    </node>
+    <node id="GCF_009494675.1">
+      <data key="d0">iAK1219</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">110</data>
+    </node>
+    <node id="GCF_009494715.1">
+      <data key="d0">iAK2617</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">108</data>
+    </node>
+    <node id="GCF_009494735.1">
+      <data key="d0">iAP144</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">103</data>
+    </node>
+    <node id="GCF_009494745.1">
+      <data key="d0">iAK127</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">118</data>
+    </node>
+    <node id="GCF_009494765.1">
+      <data key="d0">iAQ11815</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">123</data>
+    </node>
+    <node id="GCF_009494795.1">
+      <data key="d0">iAK2651</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">123</data>
+    </node>
+    <node id="GCF_009494805.1">
+      <data key="d0">iAK2713</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">121</data>
+    </node>
+    <node id="GCF_009494835.1">
+      <data key="d0">iAP1412</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">89</data>
+    </node>
+    <node id="GCF_009494845.1">
+      <data key="d0">iAP188</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">93</data>
+    </node>
+    <node id="GCF_009494875.1">
+      <data key="d0">iAP171</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">90</data>
+    </node>
+    <node id="GCF_009494885.1">
+      <data key="d0">iAK2612</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">120</data>
+    </node>
+    <node id="GCF_009494895.1">
+      <data key="d0">iAP145</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">93</data>
+    </node>
+    <node id="GCF_009494935.1">
+      <data key="d0">iAK264</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">115</data>
+    </node>
+    <node id="GCF_009494955.1">
+      <data key="d0">BVe41219</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">75</data>
+    </node>
+    <node id="GCF_009494975.1">
+      <data key="d0">iAK2615</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">95</data>
+    </node>
+    <node id="GCF_009494985.1">
+      <data key="d0">iT2510</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">102</data>
+    </node>
+    <node id="GCF_009495005.1">
+      <data key="d0">iT257</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">98</data>
+    </node>
+    <node id="GCF_009495035.1">
+      <data key="d0">iK21616</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">118</data>
+    </node>
+    <node id="GCF_009495055.1">
+      <data key="d0">iK21316</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">129</data>
+    </node>
+    <node id="GCF_009495075.1">
+      <data key="d0">iP105</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">209</data>
+    </node>
+    <node id="GCF_009495085.1">
+      <data key="d0">iAK2716</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">119</data>
+    </node>
+    <node id="GCF_009495095.1">
+      <data key="d0">iT213</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">107</data>
+    </node>
+    <node id="GCF_009495135.1">
+      <data key="d0">iAK263</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">113</data>
+    </node>
+    <node id="GCF_009495155.1">
+      <data key="d0">iAU3127</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">199</data>
+    </node>
+    <node id="GCF_009495195.1">
+      <data key="d0">iAP139</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">96</data>
+    </node>
+    <node id="GCF_009495205.1">
+      <data key="d0">iAK268</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">236</data>
+    </node>
+    <node id="GCF_009495235.1">
+      <data key="d0">iT2117</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">126</data>
+    </node>
+    <node id="GCF_009495255.1">
+      <data key="d0">BVe4116</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">94</data>
+    </node>
+    <node id="GCF_009495265.1">
+      <data key="d0">iAK266</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">121</data>
+    </node>
+    <node id="GCF_009495285.1">
+      <data key="d0">iT2113</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">91</data>
+    </node>
+    <node id="GCF_009495315.1">
+      <data key="d0">iT214</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">92</data>
+    </node>
+    <node id="GCF_009495335.1">
+      <data key="d0">iAA917</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">167</data>
+    </node>
+    <node id="GCF_009495355.1">
+      <data key="d0">iAQ1173</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">100</data>
+    </node>
+    <node id="GCF_009495365.1">
+      <data key="d0">iT255</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">91</data>
+    </node>
+    <node id="GCF_009495385.1">
+      <data key="d0">iT2119</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">91</data>
+    </node>
+    <node id="GCF_009495405.1">
+      <data key="d0">DSM 18205</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">129</data>
+    </node>
+    <node id="GCF_009695805.1">
+      <data key="d0">LKV-178-WT-2C</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">77</data>
+    </node>
+    <node id="GCF_015074785.1">
+      <data key="d0">YF2</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="GCF_016803185.1">
+      <data key="d0">Y7FG</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE06</data>
+      <data key="d3">162</data>
+    </node>
+    <node id="GCF_016803255.1">
+      <data key="d0">Y7XP</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE06</data>
+      <data key="d3">185</data>
+    </node>
+    <node id="GCF_016803265.1">
+      <data key="d0">YG5</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">113</data>
+    </node>
+    <node id="GCF_016803295.1">
+      <data key="d0">YF2</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">116</data>
+    </node>
+    <node id="GCF_016803435.1">
+      <data key="d0">Y8CS</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">81</data>
+    </node>
+    <node id="GCF_018784085.1">
+      <data key="d0">MCC688</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">186</data>
+    </node>
+    <node id="GCF_019052335.1">
+      <data key="d0">MSK.21.77</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">227</data>
+    </node>
+    <node id="GCF_019052415.1">
+      <data key="d0">MSK.21.61</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">178</data>
+    </node>
+    <node id="GCF_019127135.1">
+      <data key="d0">MSK.21.95</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">221</data>
+    </node>
+    <node id="GCF_019127275.1">
+      <data key="d0">MSK.21.74</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">251</data>
+    </node>
+    <node id="GCF_019127285.1">
+      <data key="d0">MSK.21.37</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">193</data>
+    </node>
+    <node id="GCF_019127335.1">
+      <data key="d0">MSK.21.66</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">242</data>
+    </node>
+    <node id="GCF_019127365.1">
+      <data key="d0">MSK.21.64</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">260</data>
+    </node>
+    <node id="GCF_019127395.1">
+      <data key="d0">MSK.21.65</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">238</data>
+    </node>
+    <node id="GCF_019127415.1">
+      <data key="d0">MSK.21.71</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">188</data>
+    </node>
+    <node id="GCF_019127435.1">
+      <data key="d0">MSK.21.57</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">200</data>
+    </node>
+    <node id="GCF_019127455.1">
+      <data key="d0">MSK.21.28</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">174</data>
+    </node>
+    <node id="GCF_019127475.1">
+      <data key="d0">MSK.21.60</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">190</data>
+    </node>
+    <node id="GCF_019127485.1">
+      <data key="d0">MSK.21.56</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">265</data>
+    </node>
+    <node id="GCF_019127545.1">
+      <data key="d0">MSK.21.26</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">199</data>
+    </node>
+    <node id="GCF_019127575.1">
+      <data key="d0">MSK.21.44</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE06</data>
+      <data key="d3">389</data>
+    </node>
+    <node id="GCF_019127615.1">
+      <data key="d0">MSK.21.19</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">188</data>
+    </node>
+    <node id="GCF_019127725.1">
+      <data key="d0">MSK.21.22</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">193</data>
+    </node>
+    <node id="GCF_019131775.1">
+      <data key="d0">MSK.10.30</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">131</data>
+    </node>
+    <node id="GCF_019249635.1">
+      <data key="d0">RHA03</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">101</data>
+    </node>
+    <node id="GCF_019249655.2">
+      <data key="d0">HDE06</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE06</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="GCF_019249715.1">
+      <data key="d0">RPA01</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">112</data>
+    </node>
+    <node id="GCF_019249755.2">
+      <data key="d0">HDD05</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">5</data>
+    </node>
+    <node id="GCF_019249765.2">
+      <data key="d0">HDD04</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">4</data>
+    </node>
+    <node id="GCF_019249795.2">
+      <data key="d0">HDC01</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="GCF_019249805.2">
+      <data key="d0">HDE04</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="GCF_019249865.1">
+      <data key="d0">HDA04</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">109</data>
+    </node>
+    <node id="GCF_020735445.1">
+      <data key="d0">FDAARGOS_1573</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="GCF_021344195.1">
+      <data key="d0">HF2106</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">66</data>
+    </node>
+    <node id="GCF_021347525.1">
+      <data key="d0">SG-1727</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">286</data>
+    </node>
+    <node id="GCF_021347545.1">
+      <data key="d0">SG-1969</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">288</data>
+    </node>
+    <node id="GCF_021347565.1">
+      <data key="d0">SG-805</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">513</data>
+    </node>
+    <node id="GCF_021440055.1">
+      <data key="d0">HF2110</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">67</data>
+    </node>
+    <node id="GCF_021531415.1">
+      <data key="d0">An893</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">170</data>
+    </node>
+    <node id="GCF_024329865.1">
+      <data key="d0">HF288</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">83</data>
+    </node>
+    <node id="GCF_024329905.1">
+      <data key="d0">HF2123</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">55</data>
+    </node>
+    <node id="GCF_024329915.1">
+      <data key="d0">HF1481</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">109</data>
+    </node>
+    <node id="GCF_024329925.1">
+      <data key="d0">HF2130</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">85</data>
+    </node>
+    <node id="GCF_024330005.1">
+      <data key="d0">HF2129</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">52</data>
+    </node>
+    <node id="GCF_024330295.1">
+      <data key="d0">HF2112</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">82</data>
+    </node>
+    <node id="GCF_024330365.1">
+      <data key="d0">HF2107</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">85</data>
+    </node>
+    <node id="GCF_024330385.1">
+      <data key="d0">HF1482</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">110</data>
+    </node>
+    <node id="GCF_024330405.1">
+      <data key="d0">HF1822</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">157</data>
+    </node>
+    <node id="GCF_024330415.1">
+      <data key="d0">HF1484</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">145</data>
+    </node>
+    <node id="GCF_024330435.1">
+      <data key="d0">HF2100</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">88</data>
+    </node>
+    <node id="GCF_024330465.1">
+      <data key="d0">HF1479</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">103</data>
+    </node>
+    <node id="GCF_024330485.1">
+      <data key="d0">HF1825</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">122</data>
+    </node>
+    <node id="GCF_024330505.1">
+      <data key="d0">HF1805</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">124</data>
+    </node>
+    <node id="GCF_024330525.1">
+      <data key="d0">HF123</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">66</data>
+    </node>
+    <node id="GCF_024330545.1">
+      <data key="d0">HF1816</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">130</data>
+    </node>
+    <node id="GCF_024330565.1">
+      <data key="d0">HF1470</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">106</data>
+    </node>
+    <node id="GCF_024330575.1">
+      <data key="d0">HF1478</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">109</data>
+    </node>
+    <node id="GCF_024330605.1">
+      <data key="d0">HF1476</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">104</data>
+    </node>
+    <node id="GCF_024330625.1">
+      <data key="d0">HF1474</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">109</data>
+    </node>
+    <node id="GCF_024330645.1">
+      <data key="d0">HF89</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">70</data>
+    </node>
+    <node id="GCF_024330665.1">
+      <data key="d0">HF2128</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">83</data>
+    </node>
+    <node id="GCF_024330685.1">
+      <data key="d0">HF40</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">64</data>
+    </node>
+    <node id="GCF_024330705.1">
+      <data key="d0">HF41</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">69</data>
+    </node>
+    <node id="GCF_024330725.1">
+      <data key="d0">HF298</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">66</data>
+    </node>
+    <node id="GCF_024330735.1">
+      <data key="d0">HF32</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">68</data>
+    </node>
+    <node id="GCF_024330745.1">
+      <data key="d0">HF299</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">74</data>
+    </node>
+    <node id="GCF_024330785.1">
+      <data key="d0">HF1500</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">106</data>
+    </node>
+    <node id="GCF_024330795.1">
+      <data key="d0">HF29</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">62</data>
+    </node>
+    <node id="GCF_024330825.1">
+      <data key="d0">HF44</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">53</data>
+    </node>
+    <node id="GCF_024330845.1">
+      <data key="d0">HF43</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">65</data>
+    </node>
+    <node id="GCF_024330865.1">
+      <data key="d0">HF1463</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">104</data>
+    </node>
+    <node id="GCF_024330875.1">
+      <data key="d0">HF2117</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">86</data>
+    </node>
+    <node id="GCF_024330905.1">
+      <data key="d0">HF2119</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">89</data>
+    </node>
+    <node id="GCF_024330985.1">
+      <data key="d0">HF129</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">83</data>
+    </node>
+    <node id="GCF_024331165.1">
+      <data key="d0">HF88</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">60</data>
+    </node>
+    <node id="GCF_024331205.1">
+      <data key="d0">HF52</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">64</data>
+    </node>
+    <node id="GCF_025151535.1">
+      <data key="d0">DSM 18205</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="GCF_026015265.1">
+      <data key="d0">Ind117-13</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">6</data>
+    </node>
+    <node id="GCF_026015285.1">
+      <data key="d0">H012_6</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">4</data>
+    </node>
+    <node id="GCF_026015295.1">
+      <data key="d0">Ind63-31</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">9</data>
+    </node>
+    <node id="GCF_026015325.1">
+      <data key="d0">H105_8-8</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="GCF_026015345.1">
+      <data key="d0">H012_8</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">5</data>
+    </node>
+    <node id="GCF_026015365.1">
+      <data key="d0">Ind117-32</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">10</data>
+    </node>
+    <node id="GCF_026015385.1">
+      <data key="d0">Ind117-18</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">4</data>
+    </node>
+    <node id="GCF_026015395.1">
+      <data key="d0">JCM13464</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="GCF_026015425.1">
+      <data key="d0">H019-6</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">52</data>
+    </node>
+    <node id="GCF_026015445.1">
+      <data key="d0">H105_6-4</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="GCF_026015465.1">
+      <data key="d0">N016-9</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">14</data>
+    </node>
+    <node id="GCF_026015485.1">
+      <data key="d0">H012_18</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">6</data>
+    </node>
+    <node id="GCF_026015505.1">
+      <data key="d0">Ind63-37</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="GCF_026015515.1">
+      <data key="d0">N115-17</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">10</data>
+    </node>
+    <node id="GCF_026015545.1">
+      <data key="d0">H105_2-2</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="GCF_026015565.1">
+      <data key="d0">N016-5</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">9</data>
+    </node>
+    <node id="GCF_026015575.1">
+      <data key="d0">RA-N001-8</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">8</data>
+    </node>
+    <node id="GCF_026015605.1">
+      <data key="d0">H019-5</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">4</data>
+    </node>
+    <node id="GCF_026015625.1">
+      <data key="d0">H019-1</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="GCF_026015645.1">
+      <data key="d0">RA-N001-13</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">6</data>
+    </node>
+    <node id="GCF_026015665.1">
+      <data key="d0">Ind63-40</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="GCF_026015675.1">
+      <data key="d0">Ind63-29</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">14</data>
+    </node>
+    <node id="GCF_026015685.1">
+      <data key="d0">F3-75</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">21</data>
+    </node>
+    <node id="GCF_026015725.1">
+      <data key="d0">N115-20</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">79</data>
+    </node>
+    <node id="GCF_026015735.1">
+      <data key="d0">RAP9-13</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="GCF_026015765.1">
+      <data key="d0">RA-N001-16</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">6</data>
+    </node>
+    <node id="GCF_026015775.1">
+      <data key="d0">N016-13</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">77</data>
+    </node>
+    <node id="GCF_026095215.1">
+      <data key="d0">F3-7</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">10</data>
+    </node>
+    <node id="GCF_026095235.1">
+      <data key="d0">F3-48</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">16</data>
+    </node>
+    <node id="GCF_027664145.1">
+      <data key="d0">AF98-27</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">217</data>
+    </node>
+    <node id="GCF_027671335.1">
+      <data key="d0">AM23-20AC</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">248</data>
+    </node>
+    <node id="GCF_032450655.1">
+      <data key="d0">H-2497</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">11</data>
+    </node>
+    <node id="GCF_032451715.1">
+      <data key="d0">H-2489</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">13</data>
+    </node>
+    <node id="GCF_032452275.1">
+      <data key="d0">H-2477</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">11</data>
+    </node>
+    <node id="GCF_032452555.1">
+      <data key="d0">H-2383</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">49</data>
+    </node>
+    <node id="GCF_032452695.1">
+      <data key="d0">H-2379</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">57</data>
+    </node>
+    <node id="GCF_032490455.1">
+      <data key="d0">N-01</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">37</data>
+    </node>
+    <node id="GCF_032490515.1">
+      <data key="d0">H-2632</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">50</data>
+    </node>
+    <node id="GCF_032490555.1">
+      <data key="d0">H-2446</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">50</data>
+    </node>
+    <node id="GCF_036937995.1">
+      <data key="d0">RPG05</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">115</data>
+    </node>
+    <node id="GCF_036938015.1">
+      <data key="d0">RPF02</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">79</data>
+    </node>
+    <node id="GCF_036938025.1">
+      <data key="d0">RPG01</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">77</data>
+    </node>
+    <node id="GCF_036938045.1">
+      <data key="d0">RPH03</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">167</data>
+    </node>
+    <node id="GCF_036938075.1">
+      <data key="d0">RPE02</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">147</data>
+    </node>
+    <node id="GCF_036938095.1">
+      <data key="d0">RPD04</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">278</data>
+    </node>
+    <node id="GCF_036938135.1">
+      <data key="d0">RPF01</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">95</data>
+    </node>
+    <node id="GCF_036938155.1">
+      <data key="d0">RPC01</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">71</data>
+    </node>
+    <node id="GCF_036938175.1">
+      <data key="d0">RHA02</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">104</data>
+    </node>
+    <node id="GCF_036938195.1">
+      <data key="d0">RPB01</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">164</data>
+    </node>
+    <node id="GCF_036938215.1">
+      <data key="d0">HDF07</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">115</data>
+    </node>
+    <node id="GCF_036938235.1">
+      <data key="d0">RHA01</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">107</data>
+    </node>
+    <node id="GCF_036938255.1">
+      <data key="d0">HDF06</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">134</data>
+    </node>
+    <node id="GCF_036938275.1">
+      <data key="d0">HDF04</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">134</data>
+    </node>
+    <node id="GCF_036938295.1">
+      <data key="d0">HDF03</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">109</data>
+    </node>
+    <node id="GCF_036938315.1">
+      <data key="d0">HDF01</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">114</data>
+    </node>
+    <node id="GCF_036938325.1">
+      <data key="d0">HDF02</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">113</data>
+    </node>
+    <node id="GCF_036938355.1">
+      <data key="d0">HDE03</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">96</data>
+    </node>
+    <node id="GCF_036938375.1">
+      <data key="d0">HDE07</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">99</data>
+    </node>
+    <node id="GCF_036938395.1">
+      <data key="d0">HDD06</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">117</data>
+    </node>
+    <node id="GCF_036938415.1">
+      <data key="d0">HDD08</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">107</data>
+    </node>
+    <node id="GCF_036938435.1">
+      <data key="d0">HDD02</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">114</data>
+    </node>
+    <node id="GCF_036938455.1">
+      <data key="d0">HDB03</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">28</data>
+    </node>
+    <node id="GCF_036938475.1">
+      <data key="d0">HDC02</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">97</data>
+    </node>
+    <node id="GCF_036938495.1">
+      <data key="d0">HDB04</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">26</data>
+    </node>
+    <node id="GCF_036938515.1">
+      <data key="d0">HDB02</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">29</data>
+    </node>
+    <node id="GCF_036938535.1">
+      <data key="d0">HDA06</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">102</data>
+    </node>
+    <node id="GCF_036938555.1">
+      <data key="d0">HDA05</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">112</data>
+    </node>
+    <node id="GCF_036938575.1">
+      <data key="d0">HDA01</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">102</data>
+    </node>
+    <node id="GCF_040097505.1">
+      <data key="d0">CLA-KB-H127</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">89</data>
+    </node>
+    <node id="GCF_050313335.1">
+      <data key="d0">SGI.191</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">148</data>
+    </node>
+    <node id="GCF_050313675.1">
+      <data key="d0">SGI.164</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">262</data>
+    </node>
+    <node id="GCF_050314935.1">
+      <data key="d0">SGI.055</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">71</data>
+    </node>
+    <node id="GCF_051861795.1">
+      <data key="d0">2D7</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="GCF_051861805.1">
+      <data key="d0">1A8_2</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE06</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="GCF_051861815.1">
+      <data key="d0">G8</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">4</data>
+    </node>
+    <node id="GCF_052063515.1">
+      <data key="d0">HCP3S3_F5</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">120</data>
+    </node>
+    <node id="GCF_052063775.1">
+      <data key="d0">HCP3S3_E7</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">218</data>
+    </node>
+    <node id="GCF_052064315.1">
+      <data key="d0">HCP3S3_B6</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">176</data>
+    </node>
+    <node id="GCF_052064565.1">
+      <data key="d0">HCP3S3_A5</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">110</data>
+    </node>
+    <node id="GCF_052064675.1">
+      <data key="d0">HCP3S3_A11</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">119</data>
+    </node>
+    <node id="GCF_052064705.1">
+      <data key="d0">HCP3S3_A1</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">99</data>
+    </node>
+    <node id="GCF_052066175.1">
+      <data key="d0">HCP28S3_B4</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">166</data>
+    </node>
+    <node id="GCF_052067295.1">
+      <data key="d0">HCP3S3_E2</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">109</data>
+    </node>
+    <node id="GCF_052116645.1">
+      <data key="d0">Sow4_B10</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">184</data>
+    </node>
+    <node id="GCF_052117425.1">
+      <data key="d0">LCP21S3_H4</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">153</data>
+    </node>
+    <node id="GCF_052117445.1">
+      <data key="d0">LCP21S3_H5</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">156</data>
+    </node>
+    <node id="GCF_052117545.1">
+      <data key="d0">LCP21S3_H10</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">141</data>
+    </node>
+    <node id="GCF_052117765.1">
+      <data key="d0">LCP21S3_G10</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">144</data>
+    </node>
+    <node id="GCF_052118365.1">
+      <data key="d0">LCP21S3_D11</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">134</data>
+    </node>
+    <node id="GCF_052118385.1">
+      <data key="d0">LCP21S3_D12</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">136</data>
+    </node>
+    <node id="GCF_052122175.1">
+      <data key="d0">HCP3S3_H9</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">230</data>
+    </node>
+    <node id="GCF_052122295.1">
+      <data key="d0">HCP3S3_H3</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">214</data>
+    </node>
+    <node id="GCF_052122505.1">
+      <data key="d0">HCP3S3_G7</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">220</data>
+    </node>
+    <node id="GCF_052338525.1">
+      <data key="d0">gSpreadC_ID_2154</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">214</data>
+    </node>
+    <node id="GCF_052349145.1">
+      <data key="d0">gSpreadC_ID_2961</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">91</data>
+    </node>
+    <node id="GCF_052350985.1">
+      <data key="d0">gSpreadC_ID_2869</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">45</data>
+    </node>
+    <node id="GCF_052356565.1">
+      <data key="d0">gSpreadC_ID_2536</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">95</data>
+    </node>
+    <node id="GCF_052358445.1">
+      <data key="d0">gSpreadC_ID_2441</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">183</data>
+    </node>
+    <node id="GCF_052368925.1">
+      <data key="d0">gSpreadC_ID_3242</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">153</data>
+    </node>
+    <node id="GCF_052370395.1">
+      <data key="d0">gSpreadC_ID_3663</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">88</data>
+    </node>
+    <node id="GCF_054890165.1">
+      <data key="d0">Ncuspy 516</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="GCF_902167755.1">
+      <data key="d0">NZ_Prevotella_copri_PS131S11_mod</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">213</data>
+    </node>
+    <node id="GCF_902399905.1">
+      <data key="d0">MGYG-HGUT-03697</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">192</data>
+    </node>
+    <node id="GCF_949820605.1">
+      <data key="d0">Prevotella copri Bg131</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">11</data>
+    </node>
+    <node id="GCF_949820615.1">
+      <data key="d0">Prevotella copri Bg2C6</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">6</data>
+    </node>
+    <node id="GCF_949820625.1">
+      <data key="d0">Prevotella copri Bg2H3</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">8</data>
+    </node>
+    <node id="GCF_949820635.1">
+      <data key="d0">Prevotella copri BgG5_1</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">HDE04</data>
+      <data key="d3">4</data>
+    </node>
+    <node id="GCF_949820645.1">
+      <data key="d0">Prevotella copri BgF5_2</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">10</data>
+    </node>
+    <node id="GCF_949820655.1">
+      <data key="d0">Prevotella copri BgD5_2</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="GCF_964244035.1">
+      <data key="d0">CC00987</data>
+      <data key="d1">core_reference_quality</data>
+      <data key="d2">outside</data>
+      <data key="d3">48</data>
+    </node>
+    <edge source="GCF_000157935.1" target="GCF_009495405.1">
+      <data key="d4">0.013427734375</data>
+    </edge>
+    <edge source="GCF_000157935.1" target="GCF_009695805.1">
+      <data key="d4">0.41845703125</data>
+    </edge>
+    <edge source="GCF_000157935.1" target="GCF_019249635.1">
+      <data key="d4">0.4189453125</data>
+    </edge>
+    <edge source="GCF_000157935.1" target="GCF_020735445.1">
+      <data key="d4">0.001220703125</data>
+    </edge>
+    <edge source="GCF_000157935.1" target="GCF_021531415.1">
+      <data key="d4">0.39404296875</data>
+    </edge>
+    <edge source="GCF_000157935.1" target="GCF_025151535.1">
+      <data key="d4">0.0517578125</data>
+    </edge>
+    <edge source="GCF_000157935.1" target="GCF_026015395.1">
+      <data key="d4">0.010498046875</data>
+    </edge>
+    <edge source="GCF_000157935.1" target="GCF_036938045.1">
+      <data key="d4">0.47998046875</data>
+    </edge>
+    <edge source="GCF_000157935.1" target="GCF_036938175.1">
+      <data key="d4">0.41845703125</data>
+    </edge>
+    <edge source="GCF_000157935.1" target="GCF_036938235.1">
+      <data key="d4">0.418701171875</data>
+    </edge>
+    <edge source="GCF_000157935.1" target="GCF_050313675.1">
+      <data key="d4">0.4560546875</data>
+    </edge>
+    <edge source="GCF_000157935.1" target="GCF_052067295.1">
+      <data key="d4">0.426025390625</data>
+    </edge>
+    <edge source="GCF_002224675.1" target="GCF_009493895.1">
+      <data key="d4">0.5498046875</data>
+    </edge>
+    <edge source="GCF_002224675.1" target="GCF_009494375.1">
+      <data key="d4">0.537109375</data>
+    </edge>
+    <edge source="GCF_002224675.1" target="GCF_009495335.1">
+      <data key="d4">0.536865234375</data>
+    </edge>
+    <edge source="GCF_002224675.1" target="GCF_009495355.1">
+      <data key="d4">0.95751953125</data>
+    </edge>
+    <edge source="GCF_002224675.1" target="GCF_021347525.1">
+      <data key="d4">0.47998046875</data>
+    </edge>
+    <edge source="GCF_002224675.1" target="GCF_021347565.1">
+      <data key="d4">0.48486328125</data>
+    </edge>
+    <edge source="GCF_002224675.1" target="GCF_024330295.1">
+      <data key="d4">0.52685546875</data>
+    </edge>
+    <edge source="GCF_002224675.1" target="GCF_024330365.1">
+      <data key="d4">0.526611328125</data>
+    </edge>
+    <edge source="GCF_002224675.1" target="GCF_026015505.1">
+      <data key="d4">0.845703125</data>
+    </edge>
+    <edge source="GCF_002224675.1" target="GCF_052356565.1">
+      <data key="d4">0.461181640625</data>
+    </edge>
+    <edge source="GCF_003437315.1" target="GCF_003474655.1">
+      <data key="d4">0.45361328125</data>
+    </edge>
+    <edge source="GCF_003437315.1" target="GCF_015074785.1">
+      <data key="d4">0.42919921875</data>
+    </edge>
+    <edge source="GCF_003437315.1" target="GCF_016803295.1">
+      <data key="d4">0.43115234375</data>
+    </edge>
+    <edge source="GCF_003437315.1" target="GCF_021344195.1">
+      <data key="d4">0.429443359375</data>
+    </edge>
+    <edge source="GCF_003437315.1" target="GCF_024330735.1">
+      <data key="d4">0.42919921875</data>
+    </edge>
+    <edge source="GCF_003437315.1" target="GCF_024330795.1">
+      <data key="d4">0.42919921875</data>
+    </edge>
+    <edge source="GCF_003437315.1" target="GCF_024331205.1">
+      <data key="d4">0.429443359375</data>
+    </edge>
+    <edge source="GCF_003438885.1" target="GCF_003457655.1">
+      <data key="d4">0.04736328125</data>
+    </edge>
+    <edge source="GCF_003438885.1" target="GCF_003465445.1">
+      <data key="d4">0.462158203125</data>
+    </edge>
+    <edge source="GCF_003438885.1" target="GCF_015074785.1">
+      <data key="d4">0.466796875</data>
+    </edge>
+    <edge source="GCF_003438885.1" target="GCF_016803295.1">
+      <data key="d4">0.468505859375</data>
+    </edge>
+    <edge source="GCF_003438885.1" target="GCF_021440055.1">
+      <data key="d4">0.469482421875</data>
+    </edge>
+    <edge source="GCF_003439165.1" target="GCF_003459205.1">
+      <data key="d4">0.024658203125</data>
+    </edge>
+    <edge source="GCF_003439165.1" target="GCF_024330385.1">
+      <data key="d4">0.390869140625</data>
+    </edge>
+    <edge source="GCF_003439165.1" target="GCF_026015465.1">
+      <data key="d4">0.388427734375</data>
+    </edge>
+    <edge source="GCF_003439165.1" target="GCF_026015565.1">
+      <data key="d4">0.388916015625</data>
+    </edge>
+    <edge source="GCF_003439165.1" target="GCF_026015775.1">
+      <data key="d4">0.386962890625</data>
+    </edge>
+    <edge source="GCF_003457655.1" target="GCF_003465445.1">
+      <data key="d4">0.464599609375</data>
+    </edge>
+    <edge source="GCF_003457655.1" target="GCF_003474655.1">
+      <data key="d4">0.471435546875</data>
+    </edge>
+    <edge source="GCF_003457655.1" target="GCF_015074785.1">
+      <data key="d4">0.4716796875</data>
+    </edge>
+    <edge source="GCF_003457655.1" target="GCF_021440055.1">
+      <data key="d4">0.471435546875</data>
+    </edge>
+    <edge source="GCF_003459205.1" target="GCF_024330385.1">
+      <data key="d4">0.38671875</data>
+    </edge>
+    <edge source="GCF_003459205.1" target="GCF_026015465.1">
+      <data key="d4">0.383056640625</data>
+    </edge>
+    <edge source="GCF_003459205.1" target="GCF_026015565.1">
+      <data key="d4">0.383544921875</data>
+    </edge>
+    <edge source="GCF_003459205.1" target="GCF_026015775.1">
+      <data key="d4">0.38134765625</data>
+    </edge>
+    <edge source="GCF_003459305.1" target="GCF_003465495.1">
+      <data key="d4">0.40673828125</data>
+    </edge>
+    <edge source="GCF_003459305.1" target="GCF_009494285.1">
+      <data key="d4">0.49365234375</data>
+    </edge>
+    <edge source="GCF_003459305.1" target="GCF_016803435.1">
+      <data key="d4">0.462646484375</data>
+    </edge>
+    <edge source="GCF_003459305.1" target="GCF_026015515.1">
+      <data key="d4">0.4873046875</data>
+    </edge>
+    <edge source="GCF_003459305.1" target="GCF_026015725.1">
+      <data key="d4">0.487060546875</data>
+    </edge>
+    <edge source="GCF_003463005.1" target="GCF_009494145.1">
+      <data key="d4">0.495849609375</data>
+    </edge>
+    <edge source="GCF_003463005.1" target="GCF_009494345.1">
+      <data key="d4">0.493408203125</data>
+    </edge>
+    <edge source="GCF_003463005.1" target="GCF_009494485.1">
+      <data key="d4">0.490966796875</data>
+    </edge>
+    <edge source="GCF_003463005.1" target="GCF_026015295.1">
+      <data key="d4">0.4931640625</data>
+    </edge>
+    <edge source="GCF_003463005.1" target="GCF_026015675.1">
+      <data key="d4">0.494140625</data>
+    </edge>
+    <edge source="GCF_003464975.1" target="GCF_003465445.1">
+      <data key="d4">0.474609375</data>
+    </edge>
+    <edge source="GCF_003464975.1" target="GCF_003474655.1">
+      <data key="d4">0.46337890625</data>
+    </edge>
+    <edge source="GCF_003464975.1" target="GCF_015074785.1">
+      <data key="d4">0.469970703125</data>
+    </edge>
+    <edge source="GCF_003464975.1" target="GCF_016803265.1">
+      <data key="d4">0.468017578125</data>
+    </edge>
+    <edge source="GCF_003464975.1" target="GCF_016803295.1">
+      <data key="d4">0.471435546875</data>
+    </edge>
+    <edge source="GCF_003465215.1" target="GCF_036938455.1">
+      <data key="d4">0.481201171875</data>
+    </edge>
+    <edge source="GCF_003465215.1" target="GCF_036938495.1">
+      <data key="d4">0.481201171875</data>
+    </edge>
+    <edge source="GCF_003465215.1" target="GCF_036938515.1">
+      <data key="d4">0.481689453125</data>
+    </edge>
+    <edge source="GCF_003465215.1" target="GCF_949820645.1">
+      <data key="d4">0.478515625</data>
+    </edge>
+    <edge source="GCF_003465215.1" target="GCF_949820655.1">
+      <data key="d4">0.4775390625</data>
+    </edge>
+    <edge source="GCF_003465445.1" target="GCF_003467935.1">
+      <data key="d4">0.422607421875</data>
+    </edge>
+    <edge source="GCF_003465445.1" target="GCF_015074785.1">
+      <data key="d4">0.4619140625</data>
+    </edge>
+    <edge source="GCF_003465445.1" target="GCF_016803295.1">
+      <data key="d4">0.463134765625</data>
+    </edge>
+    <edge source="GCF_003465495.1" target="GCF_003472885.1">
+      <data key="d4">0.481201171875</data>
+    </edge>
+    <edge source="GCF_003465495.1" target="GCF_016803435.1">
+      <data key="d4">0.438232421875</data>
+    </edge>
+    <edge source="GCF_003465495.1" target="GCF_019249795.2">
+      <data key="d4">0.480224609375</data>
+    </edge>
+    <edge source="GCF_003465495.1" target="GCF_026015515.1">
+      <data key="d4">0.470458984375</data>
+    </edge>
+    <edge source="GCF_003465495.1" target="GCF_026015725.1">
+      <data key="d4">0.469970703125</data>
+    </edge>
+    <edge source="GCF_003467935.1" target="GCF_036938355.1">
+      <data key="d4">0.485595703125</data>
+    </edge>
+    <edge source="GCF_003467935.1" target="GCF_036938455.1">
+      <data key="d4">0.4765625</data>
+    </edge>
+    <edge source="GCF_003467935.1" target="GCF_036938495.1">
+      <data key="d4">0.4765625</data>
+    </edge>
+    <edge source="GCF_003467935.1" target="GCF_036938515.1">
+      <data key="d4">0.47705078125</data>
+    </edge>
+    <edge source="GCF_003471065.1" target="GCF_003471085.1">
+      <data key="d4">0.01953125</data>
+    </edge>
+    <edge source="GCF_003471065.1" target="GCF_003471195.1">
+      <data key="d4">0.015869140625</data>
+    </edge>
+    <edge source="GCF_003471065.1" target="GCF_024329915.1">
+      <data key="d4">0.35498046875</data>
+    </edge>
+    <edge source="GCF_003471065.1" target="GCF_024330385.1">
+      <data key="d4">0.353759765625</data>
+    </edge>
+    <edge source="GCF_003471065.1" target="GCF_024330565.1">
+      <data key="d4">0.354736328125</data>
+    </edge>
+    <edge source="GCF_003471085.1" target="GCF_003471195.1">
+      <data key="d4">0.006591796875</data>
+    </edge>
+    <edge source="GCF_003471085.1" target="GCF_024329915.1">
+      <data key="d4">0.346435546875</data>
+    </edge>
+    <edge source="GCF_003471085.1" target="GCF_024330385.1">
+      <data key="d4">0.34521484375</data>
+    </edge>
+    <edge source="GCF_003471085.1" target="GCF_024330565.1">
+      <data key="d4">0.34619140625</data>
+    </edge>
+    <edge source="GCF_003471195.1" target="GCF_024330385.1">
+      <data key="d4">0.346923828125</data>
+    </edge>
+    <edge source="GCF_003471195.1" target="GCF_024330565.1">
+      <data key="d4">0.347900390625</data>
+    </edge>
+    <edge source="GCF_003471195.1" target="GCF_024330605.1">
+      <data key="d4">0.347900390625</data>
+    </edge>
+    <edge source="GCF_003471795.1" target="GCF_009494275.1">
+      <data key="d4">0.399658203125</data>
+    </edge>
+    <edge source="GCF_003471795.1" target="GCF_009494675.1">
+      <data key="d4">0.40087890625</data>
+    </edge>
+    <edge source="GCF_003471795.1" target="GCF_009494715.1">
+      <data key="d4">0.39990234375</data>
+    </edge>
+    <edge source="GCF_003471795.1" target="GCF_009494795.1">
+      <data key="d4">0.400634765625</data>
+    </edge>
+    <edge source="GCF_003471795.1" target="GCF_009495255.1">
+      <data key="d4">0.39990234375</data>
+    </edge>
+    <edge source="GCF_003472885.1" target="GCF_009495155.1">
+      <data key="d4">0.48876953125</data>
+    </edge>
+    <edge source="GCF_003472885.1" target="GCF_036938025.1">
+      <data key="d4">0.492919921875</data>
+    </edge>
+    <edge source="GCF_003472885.1" target="GCF_036938355.1">
+      <data key="d4">0.4892578125</data>
+    </edge>
+    <edge source="GCF_003472885.1" target="GCF_036938375.1">
+      <data key="d4">0.489501953125</data>
+    </edge>
+    <edge source="GCF_003473935.1" target="GCF_024329915.1">
+      <data key="d4">0.329833984375</data>
+    </edge>
+    <edge source="GCF_003473935.1" target="GCF_024330415.1">
+      <data key="d4">0.3291015625</data>
+    </edge>
+    <edge source="GCF_003473935.1" target="GCF_024330575.1">
+      <data key="d4">0.329833984375</data>
+    </edge>
+    <edge source="GCF_003473935.1" target="GCF_024330625.1">
+      <data key="d4">0.32958984375</data>
+    </edge>
+    <edge source="GCF_003473935.1" target="GCF_024330865.1">
+      <data key="d4">0.329345703125</data>
+    </edge>
+    <edge source="GCF_003473935.1" target="GCF_026015465.1">
+      <data key="d4">0.347412109375</data>
+    </edge>
+    <edge source="GCF_003473935.1" target="GCF_026015565.1">
+      <data key="d4">0.34716796875</data>
+    </edge>
+    <edge source="GCF_003473935.1" target="GCF_026015775.1">
+      <data key="d4">0.3525390625</data>
+    </edge>
+    <edge source="GCF_003474655.1" target="GCF_015074785.1">
+      <data key="d4">0.45458984375</data>
+    </edge>
+    <edge source="GCF_003474655.1" target="GCF_016803295.1">
+      <data key="d4">0.45556640625</data>
+    </edge>
+    <edge source="GCF_009493705.1" target="GCF_009493745.1">
+      <data key="d4">0.00390625</data>
+    </edge>
+    <edge source="GCF_009493705.1" target="GCF_009493795.1">
+      <data key="d4">0.00244140625</data>
+    </edge>
+    <edge source="GCF_009493705.1" target="GCF_009493805.1">
+      <data key="d4">0.002197265625</data>
+    </edge>
+    <edge source="GCF_009493705.1" target="GCF_009493815.1">
+      <data key="d4">0.002685546875</data>
+    </edge>
+    <edge source="GCF_009493705.1" target="GCF_009493825.1">
+      <data key="d4">0.0029296875</data>
+    </edge>
+    <edge source="GCF_009493705.1" target="GCF_009493835.1">
+      <data key="d4">0.00244140625</data>
+    </edge>
+    <edge source="GCF_009493705.1" target="GCF_019249715.1">
+      <data key="d4">0.337890625</data>
+    </edge>
+    <edge source="GCF_009493745.1" target="GCF_009493795.1">
+      <data key="d4">0.003173828125</data>
+    </edge>
+    <edge source="GCF_009493745.1" target="GCF_009493805.1">
+      <data key="d4">0.003662109375</data>
+    </edge>
+    <edge source="GCF_009493745.1" target="GCF_009493815.1">
+      <data key="d4">0.00341796875</data>
+    </edge>
+    <edge source="GCF_009493745.1" target="GCF_009493835.1">
+      <data key="d4">0.00341796875</data>
+    </edge>
+    <edge source="GCF_009493745.1" target="GCF_019249715.1">
+      <data key="d4">0.337646484375</data>
+    </edge>
+    <edge source="GCF_009493795.1" target="GCF_009493805.1">
+      <data key="d4">0.002197265625</data>
+    </edge>
+    <edge source="GCF_009493795.1" target="GCF_009493815.1">
+      <data key="d4">0.003173828125</data>
+    </edge>
+    <edge source="GCF_009493795.1" target="GCF_009493825.1">
+      <data key="d4">0.001953125</data>
+    </edge>
+    <edge source="GCF_009493795.1" target="GCF_009493835.1">
+      <data key="d4">0.002197265625</data>
+    </edge>
+    <edge source="GCF_009493795.1" target="GCF_009495285.1">
+      <data key="d4">0.0029296875</data>
+    </edge>
+    <edge source="GCF_009493795.1" target="GCF_009495315.1">
+      <data key="d4">0.002685546875</data>
+    </edge>
+    <edge source="GCF_009493795.1" target="GCF_018784085.1">
+      <data key="d4">0.310791015625</data>
+    </edge>
+    <edge source="GCF_009493795.1" target="GCF_019249715.1">
+      <data key="d4">0.337890625</data>
+    </edge>
+    <edge source="GCF_009493795.1" target="GCF_026015325.1">
+      <data key="d4">0.30908203125</data>
+    </edge>
+    <edge source="GCF_009493795.1" target="GCF_026015445.1">
+      <data key="d4">0.310791015625</data>
+    </edge>
+    <edge source="GCF_009493795.1" target="GCF_026015545.1">
+      <data key="d4">0.309326171875</data>
+    </edge>
+    <edge source="GCF_009493795.1" target="GCF_040097505.1">
+      <data key="d4">0.294677734375</data>
+    </edge>
+    <edge source="GCF_009493805.1" target="GCF_009493815.1">
+      <data key="d4">0.002685546875</data>
+    </edge>
+    <edge source="GCF_009493805.1" target="GCF_009493825.1">
+      <data key="d4">0.001708984375</data>
+    </edge>
+    <edge source="GCF_009493805.1" target="GCF_009493835.1">
+      <data key="d4">0.0009765625</data>
+    </edge>
+    <edge source="GCF_009493815.1" target="GCF_009493825.1">
+      <data key="d4">0.00341796875</data>
+    </edge>
+    <edge source="GCF_009493815.1" target="GCF_009493835.1">
+      <data key="d4">0.0029296875</data>
+    </edge>
+    <edge source="GCF_009493815.1" target="GCF_009495315.1">
+      <data key="d4">0.00341796875</data>
+    </edge>
+    <edge source="GCF_009493825.1" target="GCF_009493835.1">
+      <data key="d4">0.00146484375</data>
+    </edge>
+    <edge source="GCF_009493825.1" target="GCF_009494985.1">
+      <data key="d4">0.003662109375</data>
+    </edge>
+    <edge source="GCF_009493825.1" target="GCF_009495315.1">
+      <data key="d4">0.003662109375</data>
+    </edge>
+    <edge source="GCF_009493825.1" target="GCF_018784085.1">
+      <data key="d4">0.310791015625</data>
+    </edge>
+    <edge source="GCF_009493825.1" target="GCF_019249715.1">
+      <data key="d4">0.337646484375</data>
+    </edge>
+    <edge source="GCF_009493825.1" target="GCF_026015325.1">
+      <data key="d4">0.30908203125</data>
+    </edge>
+    <edge source="GCF_009493825.1" target="GCF_026015445.1">
+      <data key="d4">0.310791015625</data>
+    </edge>
+    <edge source="GCF_009493825.1" target="GCF_026015545.1">
+      <data key="d4">0.309326171875</data>
+    </edge>
+    <edge source="GCF_009493825.1" target="GCF_040097505.1">
+      <data key="d4">0.294189453125</data>
+    </edge>
+    <edge source="GCF_009493835.1" target="GCF_009494985.1">
+      <data key="d4">0.00390625</data>
+    </edge>
+    <edge source="GCF_009493835.1" target="GCF_018784085.1">
+      <data key="d4">0.310791015625</data>
+    </edge>
+    <edge source="GCF_009493835.1" target="GCF_019249715.1">
+      <data key="d4">0.337890625</data>
+    </edge>
+    <edge source="GCF_009493835.1" target="GCF_040097505.1">
+      <data key="d4">0.294921875</data>
+    </edge>
+    <edge source="GCF_009493895.1" target="GCF_009494375.1">
+      <data key="d4">0.480224609375</data>
+    </edge>
+    <edge source="GCF_009493895.1" target="GCF_009494655.1">
+      <data key="d4">0.46240234375</data>
+    </edge>
+    <edge source="GCF_009493895.1" target="GCF_009495335.1">
+      <data key="d4">0.482177734375</data>
+    </edge>
+    <edge source="GCF_009493895.1" target="GCF_902399905.1">
+      <data key="d4">0.543212890625</data>
+    </edge>
+    <edge source="GCF_009493895.1" target="GCF_949820635.1">
+      <data key="d4">0.57373046875</data>
+    </edge>
+    <edge source="GCF_009493905.1" target="GCF_009493945.1">
+      <data key="d4">0.02734375</data>
+    </edge>
+    <edge source="GCF_009493905.1" target="GCF_009493955.1">
+      <data key="d4">0.03857421875</data>
+    </edge>
+    <edge source="GCF_009493905.1" target="GCF_009495035.1">
+      <data key="d4">0.02685546875</data>
+    </edge>
+    <edge source="GCF_009493905.1" target="GCF_009495055.1">
+      <data key="d4">0.00390625</data>
+    </edge>
+    <edge source="GCF_009493905.1" target="GCF_026015515.1">
+      <data key="d4">0.2998046875</data>
+    </edge>
+    <edge source="GCF_009493935.1" target="GCF_009493995.1">
+      <data key="d4">0.292236328125</data>
+    </edge>
+    <edge source="GCF_009493935.1" target="GCF_009494015.1">
+      <data key="d4">0.2861328125</data>
+    </edge>
+    <edge source="GCF_009493935.1" target="GCF_009494045.1">
+      <data key="d4">0.029052734375</data>
+    </edge>
+    <edge source="GCF_009493935.1" target="GCF_009494055.1">
+      <data key="d4">0.005126953125</data>
+    </edge>
+    <edge source="GCF_009493935.1" target="GCF_009494765.1">
+      <data key="d4">0.0078125</data>
+    </edge>
+    <edge source="GCF_009493945.1" target="GCF_009493955.1">
+      <data key="d4">0.027099609375</data>
+    </edge>
+    <edge source="GCF_009493945.1" target="GCF_009495035.1">
+      <data key="d4">0.02880859375</data>
+    </edge>
+    <edge source="GCF_009493945.1" target="GCF_009495055.1">
+      <data key="d4">0.02978515625</data>
+    </edge>
+    <edge source="GCF_009493945.1" target="GCF_019249795.2">
+      <data key="d4">0.33544921875</data>
+    </edge>
+    <edge source="GCF_009493945.1" target="GCF_026015515.1">
+      <data key="d4">0.283203125</data>
+    </edge>
+    <edge source="GCF_009493945.1" target="GCF_026015725.1">
+      <data key="d4">0.288330078125</data>
+    </edge>
+    <edge source="GCF_009493945.1" target="GCF_036938475.1">
+      <data key="d4">0.335205078125</data>
+    </edge>
+    <edge source="GCF_009493955.1" target="GCF_009495035.1">
+      <data key="d4">0.052978515625</data>
+    </edge>
+    <edge source="GCF_009493955.1" target="GCF_009495055.1">
+      <data key="d4">0.038818359375</data>
+    </edge>
+    <edge source="GCF_009493955.1" target="GCF_019249795.2">
+      <data key="d4">0.334716796875</data>
+    </edge>
+    <edge source="GCF_009493955.1" target="GCF_026015515.1">
+      <data key="d4">0.292724609375</data>
+    </edge>
+    <edge source="GCF_009493955.1" target="GCF_026015725.1">
+      <data key="d4">0.29443359375</data>
+    </edge>
+    <edge source="GCF_009493955.1" target="GCF_036938475.1">
+      <data key="d4">0.33447265625</data>
+    </edge>
+    <edge source="GCF_009493995.1" target="GCF_009494015.1">
+      <data key="d4">0.01220703125</data>
+    </edge>
+    <edge source="GCF_009493995.1" target="GCF_009494045.1">
+      <data key="d4">0.315185546875</data>
+    </edge>
+    <edge source="GCF_009493995.1" target="GCF_009494055.1">
+      <data key="d4">0.293701171875</data>
+    </edge>
+    <edge source="GCF_009493995.1" target="GCF_009494765.1">
+      <data key="d4">0.295166015625</data>
+    </edge>
+    <edge source="GCF_009494015.1" target="GCF_009494045.1">
+      <data key="d4">0.310546875</data>
+    </edge>
+    <edge source="GCF_009494015.1" target="GCF_009494055.1">
+      <data key="d4">0.287841796875</data>
+    </edge>
+    <edge source="GCF_009494015.1" target="GCF_009494765.1">
+      <data key="d4">0.28955078125</data>
+    </edge>
+    <edge source="GCF_009494035.1" target="GCF_009494095.1">
+      <data key="d4">0.026611328125</data>
+    </edge>
+    <edge source="GCF_009494035.1" target="GCF_009494105.1">
+      <data key="d4">0.026123046875</data>
+    </edge>
+    <edge source="GCF_009494035.1" target="GCF_009494835.1">
+      <data key="d4">0.006103515625</data>
+    </edge>
+    <edge source="GCF_009494035.1" target="GCF_009494845.1">
+      <data key="d4">0.026611328125</data>
+    </edge>
+    <edge source="GCF_009494035.1" target="GCF_009495195.1">
+      <data key="d4">0.02685546875</data>
+    </edge>
+    <edge source="GCF_009494045.1" target="GCF_009494055.1">
+      <data key="d4">0.030029296875</data>
+    </edge>
+    <edge source="GCF_009494045.1" target="GCF_009494765.1">
+      <data key="d4">0.025634765625</data>
+    </edge>
+    <edge source="GCF_009494055.1" target="GCF_009494765.1">
+      <data key="d4">0.00927734375</data>
+    </edge>
+    <edge source="GCF_009494095.1" target="GCF_009494105.1">
+      <data key="d4">0.002197265625</data>
+    </edge>
+    <edge source="GCF_009494095.1" target="GCF_009494145.1">
+      <data key="d4">0.041259765625</data>
+    </edge>
+    <edge source="GCF_009494095.1" target="GCF_009494365.1">
+      <data key="d4">0.449951171875</data>
+    </edge>
+    <edge source="GCF_009494095.1" target="GCF_009494835.1">
+      <data key="d4">0.029052734375</data>
+    </edge>
+    <edge source="GCF_009494095.1" target="GCF_009494845.1">
+      <data key="d4">0.004150390625</data>
+    </edge>
+    <edge source="GCF_009494095.1" target="GCF_009494875.1">
+      <data key="d4">0.00537109375</data>
+    </edge>
+    <edge source="GCF_009494095.1" target="GCF_009494895.1">
+      <data key="d4">0.041259765625</data>
+    </edge>
+    <edge source="GCF_009494095.1" target="GCF_009495195.1">
+      <data key="d4">0.004150390625</data>
+    </edge>
+    <edge source="GCF_009494105.1" target="GCF_009494145.1">
+      <data key="d4">0.040283203125</data>
+    </edge>
+    <edge source="GCF_009494105.1" target="GCF_009494845.1">
+      <data key="d4">0.004150390625</data>
+    </edge>
+    <edge source="GCF_009494105.1" target="GCF_009494875.1">
+      <data key="d4">0.005126953125</data>
+    </edge>
+    <edge source="GCF_009494105.1" target="GCF_009495195.1">
+      <data key="d4">0.005126953125</data>
+    </edge>
+    <edge source="GCF_009494135.1" target="GCF_009494235.1">
+      <data key="d4">0.02685546875</data>
+    </edge>
+    <edge source="GCF_009494135.1" target="GCF_009494335.1">
+      <data key="d4">0.026611328125</data>
+    </edge>
+    <edge source="GCF_009494135.1" target="GCF_009494475.1">
+      <data key="d4">0.027587890625</data>
+    </edge>
+    <edge source="GCF_009494135.1" target="GCF_009494975.1">
+      <data key="d4">0.02685546875</data>
+    </edge>
+    <edge source="GCF_009494135.1" target="GCF_009495265.1">
+      <data key="d4">0.02587890625</data>
+    </edge>
+    <edge source="GCF_009494145.1" target="GCF_009494365.1">
+      <data key="d4">0.445068359375</data>
+    </edge>
+    <edge source="GCF_009494145.1" target="GCF_009494735.1">
+      <data key="d4">0.005126953125</data>
+    </edge>
+    <edge source="GCF_009494145.1" target="GCF_009494845.1">
+      <data key="d4">0.04296875</data>
+    </edge>
+    <edge source="GCF_009494145.1" target="GCF_009494895.1">
+      <data key="d4">0.004638671875</data>
+    </edge>
+    <edge source="GCF_009494175.1" target="GCF_009494195.1">
+      <data key="d4">0.0439453125</data>
+    </edge>
+    <edge source="GCF_009494175.1" target="GCF_009494285.1">
+      <data key="d4">0.0517578125</data>
+    </edge>
+    <edge source="GCF_009494175.1" target="GCF_009494445.1">
+      <data key="d4">0.0341796875</data>
+    </edge>
+    <edge source="GCF_009494175.1" target="GCF_009494795.1">
+      <data key="d4">0.04345703125</data>
+    </edge>
+    <edge source="GCF_009494175.1" target="GCF_009494805.1">
+      <data key="d4">0.051513671875</data>
+    </edge>
+    <edge source="GCF_009494175.1" target="GCF_019131775.1">
+      <data key="d4">0.284423828125</data>
+    </edge>
+    <edge source="GCF_009494175.1" target="GCF_026015515.1">
+      <data key="d4">0.298095703125</data>
+    </edge>
+    <edge source="GCF_009494175.1" target="GCF_026015575.1">
+      <data key="d4">0.302978515625</data>
+    </edge>
+    <edge source="GCF_009494175.1" target="GCF_026015645.1">
+      <data key="d4">0.298828125</data>
+    </edge>
+    <edge source="GCF_009494175.1" target="GCF_026015725.1">
+      <data key="d4">0.298828125</data>
+    </edge>
+    <edge source="GCF_009494175.1" target="GCF_026015765.1">
+      <data key="d4">0.29931640625</data>
+    </edge>
+    <edge source="GCF_009494195.1" target="GCF_009494275.1">
+      <data key="d4">0.048583984375</data>
+    </edge>
+    <edge source="GCF_009494195.1" target="GCF_009494445.1">
+      <data key="d4">0.041748046875</data>
+    </edge>
+    <edge source="GCF_009494195.1" target="GCF_009494565.1">
+      <data key="d4">0.050048828125</data>
+    </edge>
+    <edge source="GCF_009494195.1" target="GCF_009495085.1">
+      <data key="d4">0.04931640625</data>
+    </edge>
+    <edge source="GCF_009494235.1" target="GCF_009494245.1">
+      <data key="d4">0.0390625</data>
+    </edge>
+    <edge source="GCF_009494235.1" target="GCF_009494335.1">
+      <data key="d4">0.010009765625</data>
+    </edge>
+    <edge source="GCF_009494235.1" target="GCF_009494475.1">
+      <data key="d4">0.011962890625</data>
+    </edge>
+    <edge source="GCF_009494235.1" target="GCF_009494555.1">
+      <data key="d4">0.013916015625</data>
+    </edge>
+    <edge source="GCF_009494235.1" target="GCF_009494635.1">
+      <data key="d4">0.018310546875</data>
+    </edge>
+    <edge source="GCF_009494235.1" target="GCF_009494885.1">
+      <data key="d4">0.02685546875</data>
+    </edge>
+    <edge source="GCF_009494235.1" target="GCF_009494975.1">
+      <data key="d4">0.011962890625</data>
+    </edge>
+    <edge source="GCF_009494235.1" target="GCF_009495265.1">
+      <data key="d4">0.01123046875</data>
+    </edge>
+    <edge source="GCF_009494235.1" target="GCF_016803435.1">
+      <data key="d4">0.42626953125</data>
+    </edge>
+    <edge source="GCF_009494245.1" target="GCF_009494335.1">
+      <data key="d4">0.03857421875</data>
+    </edge>
+    <edge source="GCF_009494245.1" target="GCF_009494555.1">
+      <data key="d4">0.037841796875</data>
+    </edge>
+    <edge source="GCF_009494245.1" target="GCF_009494975.1">
+      <data key="d4">0.039306640625</data>
+    </edge>
+    <edge source="GCF_009494245.1" target="GCF_009495265.1">
+      <data key="d4">0.0390625</data>
+    </edge>
+    <edge source="GCF_009494245.1" target="GCF_052349145.1">
+      <data key="d4">0.482421875</data>
+    </edge>
+    <edge source="GCF_009494245.1" target="GCF_052368925.1">
+      <data key="d4">0.347412109375</data>
+    </edge>
+    <edge source="GCF_009494245.1" target="GCF_052370395.1">
+      <data key="d4">0.320068359375</data>
+    </edge>
+    <edge source="GCF_009494275.1" target="GCF_009494285.1">
+      <data key="d4">0.047119140625</data>
+    </edge>
+    <edge source="GCF_009494275.1" target="GCF_009494435.1">
+      <data key="d4">0.29931640625</data>
+    </edge>
+    <edge source="GCF_009494275.1" target="GCF_009494565.1">
+      <data key="d4">0.003662109375</data>
+    </edge>
+    <edge source="GCF_009494275.1" target="GCF_009494675.1">
+      <data key="d4">0.004638671875</data>
+    </edge>
+    <edge source="GCF_009494275.1" target="GCF_009494715.1">
+      <data key="d4">0.0048828125</data>
+    </edge>
+    <edge source="GCF_009494275.1" target="GCF_009494795.1">
+      <data key="d4">0.016845703125</data>
+    </edge>
+    <edge source="GCF_009494275.1" target="GCF_009494805.1">
+      <data key="d4">0.0478515625</data>
+    </edge>
+    <edge source="GCF_009494275.1" target="GCF_009494955.1">
+      <data key="d4">0.299072265625</data>
+    </edge>
+    <edge source="GCF_009494275.1" target="GCF_009495085.1">
+      <data key="d4">0.003662109375</data>
+    </edge>
+    <edge source="GCF_009494275.1" target="GCF_009495205.1">
+      <data key="d4">0.011474609375</data>
+    </edge>
+    <edge source="GCF_009494275.1" target="GCF_009495255.1">
+      <data key="d4">0.297119140625</data>
+    </edge>
+    <edge source="GCF_009494275.1" target="GCF_019131775.1">
+      <data key="d4">0.288330078125</data>
+    </edge>
+    <edge source="GCF_009494275.1" target="GCF_026015735.1">
+      <data key="d4">0.279541015625</data>
+    </edge>
+    <edge source="GCF_009494285.1" target="GCF_009494445.1">
+      <data key="d4">0.049560546875</data>
+    </edge>
+    <edge source="GCF_009494285.1" target="GCF_009494675.1">
+      <data key="d4">0.04931640625</data>
+    </edge>
+    <edge source="GCF_009494285.1" target="GCF_009494715.1">
+      <data key="d4">0.04931640625</data>
+    </edge>
+    <edge source="GCF_009494285.1" target="GCF_009494795.1">
+      <data key="d4">0.03759765625</data>
+    </edge>
+    <edge source="GCF_009494285.1" target="GCF_009494805.1">
+      <data key="d4">0.00390625</data>
+    </edge>
+    <edge source="GCF_009494305.1" target="GCF_009494335.1">
+      <data key="d4">0.0234375</data>
+    </edge>
+    <edge source="GCF_009494305.1" target="GCF_009494535.1">
+      <data key="d4">0.02587890625</data>
+    </edge>
+    <edge source="GCF_009494305.1" target="GCF_009494635.1">
+      <data key="d4">0.022705078125</data>
+    </edge>
+    <edge source="GCF_009494305.1" target="GCF_009494745.1">
+      <data key="d4">0.014892578125</data>
+    </edge>
+    <edge source="GCF_009494305.1" target="GCF_009494935.1">
+      <data key="d4">0.006103515625</data>
+    </edge>
+    <edge source="GCF_009494305.1" target="GCF_009495135.1">
+      <data key="d4">0.016357421875</data>
+    </edge>
+    <edge source="GCF_009494305.1" target="GCF_016803435.1">
+      <data key="d4">0.420166015625</data>
+    </edge>
+    <edge source="GCF_009494335.1" target="GCF_009494475.1">
+      <data key="d4">0.019287109375</data>
+    </edge>
+    <edge source="GCF_009494335.1" target="GCF_009494555.1">
+      <data key="d4">0.012939453125</data>
+    </edge>
+    <edge source="GCF_009494335.1" target="GCF_009494635.1">
+      <data key="d4">0.017822265625</data>
+    </edge>
+    <edge source="GCF_009494335.1" target="GCF_009494745.1">
+      <data key="d4">0.0166015625</data>
+    </edge>
+    <edge source="GCF_009494335.1" target="GCF_009494975.1">
+      <data key="d4">0.009033203125</data>
+    </edge>
+    <edge source="GCF_009494335.1" target="GCF_009495265.1">
+      <data key="d4">0.009521484375</data>
+    </edge>
+    <edge source="GCF_009494345.1" target="GCF_009494365.1">
+      <data key="d4">0.446533203125</data>
+    </edge>
+    <edge source="GCF_009494345.1" target="GCF_009494455.1">
+      <data key="d4">0.03662109375</data>
+    </edge>
+    <edge source="GCF_009494345.1" target="GCF_009494485.1">
+      <data key="d4">0.03125</data>
+    </edge>
+    <edge source="GCF_009494345.1" target="GCF_009495155.1">
+      <data key="d4">0.431640625</data>
+    </edge>
+    <edge source="GCF_009494345.1" target="GCF_019127455.1">
+      <data key="d4">0.4296875</data>
+    </edge>
+    <edge source="GCF_009494345.1" target="GCF_036937995.1">
+      <data key="d4">0.412841796875</data>
+    </edge>
+    <edge source="GCF_009494345.1" target="GCF_036938155.1">
+      <data key="d4">0.4482421875</data>
+    </edge>
+    <edge source="GCF_009494365.1" target="GCF_009494735.1">
+      <data key="d4">0.446044921875</data>
+    </edge>
+    <edge source="GCF_009494365.1" target="GCF_009494895.1">
+      <data key="d4">0.446044921875</data>
+    </edge>
+    <edge source="GCF_009494375.1" target="GCF_009494655.1">
+      <data key="d4">0.482666015625</data>
+    </edge>
+    <edge source="GCF_009494375.1" target="GCF_009495335.1">
+      <data key="d4">0.01025390625</data>
+    </edge>
+    <edge source="GCF_009494375.1" target="GCF_902399905.1">
+      <data key="d4">0.5400390625</data>
+    </edge>
+    <edge source="GCF_009494375.1" target="GCF_949820635.1">
+      <data key="d4">0.57080078125</data>
+    </edge>
+    <edge source="GCF_009494395.1" target="GCF_009494655.1">
+      <data key="d4">0.82958984375</data>
+    </edge>
+    <edge source="GCF_009494395.1" target="GCF_019127365.1">
+      <data key="d4">0.440673828125</data>
+    </edge>
+    <edge source="GCF_009494395.1" target="GCF_019249755.2">
+      <data key="d4">0.42333984375</data>
+    </edge>
+    <edge source="GCF_009494395.1" target="GCF_026015505.1">
+      <data key="d4">0.438720703125</data>
+    </edge>
+    <edge source="GCF_009494395.1" target="GCF_036938395.1">
+      <data key="d4">0.42333984375</data>
+    </edge>
+    <edge source="GCF_009494435.1" target="GCF_009494715.1">
+      <data key="d4">0.299560546875</data>
+    </edge>
+    <edge source="GCF_009494435.1" target="GCF_009494955.1">
+      <data key="d4">0.001708984375</data>
+    </edge>
+    <edge source="GCF_009494435.1" target="GCF_009495255.1">
+      <data key="d4">0.02001953125</data>
+    </edge>
+    <edge source="GCF_009494435.1" target="GCF_026015735.1">
+      <data key="d4">0.29296875</data>
+    </edge>
+    <edge source="GCF_009494435.1" target="GCF_036938075.1">
+      <data key="d4">0.472412109375</data>
+    </edge>
+    <edge source="GCF_009494445.1" target="GCF_009494795.1">
+      <data key="d4">0.050048828125</data>
+    </edge>
+    <edge source="GCF_009494445.1" target="GCF_009494805.1">
+      <data key="d4">0.04736328125</data>
+    </edge>
+    <edge source="GCF_009494445.1" target="GCF_019131775.1">
+      <data key="d4">0.28759765625</data>
+    </edge>
+    <edge source="GCF_009494445.1" target="GCF_026015515.1">
+      <data key="d4">0.296630859375</data>
+    </edge>
+    <edge source="GCF_009494445.1" target="GCF_026015575.1">
+      <data key="d4">0.30224609375</data>
+    </edge>
+    <edge source="GCF_009494445.1" target="GCF_026015645.1">
+      <data key="d4">0.29931640625</data>
+    </edge>
+    <edge source="GCF_009494445.1" target="GCF_026015725.1">
+      <data key="d4">0.29736328125</data>
+    </edge>
+    <edge source="GCF_009494445.1" target="GCF_026015765.1">
+      <data key="d4">0.298828125</data>
+    </edge>
+    <edge source="GCF_009494455.1" target="GCF_009494485.1">
+      <data key="d4">0.063232421875</data>
+    </edge>
+    <edge source="GCF_009494455.1" target="GCF_019127455.1">
+      <data key="d4">0.4482421875</data>
+    </edge>
+    <edge source="GCF_009494455.1" target="GCF_036937995.1">
+      <data key="d4">0.4111328125</data>
+    </edge>
+    <edge source="GCF_009494455.1" target="GCF_036938095.1">
+      <data key="d4">0.482421875</data>
+    </edge>
+    <edge source="GCF_009494455.1" target="GCF_036938255.1">
+      <data key="d4">0.451171875</data>
+    </edge>
+    <edge source="GCF_009494475.1" target="GCF_009494555.1">
+      <data key="d4">0.016845703125</data>
+    </edge>
+    <edge source="GCF_009494475.1" target="GCF_009494975.1">
+      <data key="d4">0.018310546875</data>
+    </edge>
+    <edge source="GCF_009494475.1" target="GCF_009495265.1">
+      <data key="d4">0.0185546875</data>
+    </edge>
+    <edge source="GCF_009494475.1" target="GCF_052368925.1">
+      <data key="d4">0.358642578125</data>
+    </edge>
+    <edge source="GCF_009494485.1" target="GCF_009495155.1">
+      <data key="d4">0.424072265625</data>
+    </edge>
+    <edge source="GCF_009494485.1" target="GCF_019127455.1">
+      <data key="d4">0.4287109375</data>
+    </edge>
+    <edge source="GCF_009494485.1" target="GCF_036937995.1">
+      <data key="d4">0.4130859375</data>
+    </edge>
+    <edge source="GCF_009494485.1" target="GCF_036938025.1">
+      <data key="d4">0.460205078125</data>
+    </edge>
+    <edge source="GCF_009494485.1" target="GCF_036938155.1">
+      <data key="d4">0.4521484375</data>
+    </edge>
+    <edge source="GCF_009494535.1" target="GCF_009494635.1">
+      <data key="d4">0.02783203125</data>
+    </edge>
+    <edge source="GCF_009494535.1" target="GCF_009494885.1">
+      <data key="d4">0.02978515625</data>
+    </edge>
+    <edge source="GCF_009494535.1" target="GCF_009494935.1">
+      <data key="d4">0.022705078125</data>
+    </edge>
+    <edge source="GCF_009494535.1" target="GCF_009495135.1">
+      <data key="d4">0.018310546875</data>
+    </edge>
+    <edge source="GCF_009494535.1" target="GCF_052370395.1">
+      <data key="d4">0.330322265625</data>
+    </edge>
+    <edge source="GCF_009494555.1" target="GCF_009494635.1">
+      <data key="d4">0.0166015625</data>
+    </edge>
+    <edge source="GCF_009494555.1" target="GCF_009494745.1">
+      <data key="d4">0.017822265625</data>
+    </edge>
+    <edge source="GCF_009494555.1" target="GCF_009494885.1">
+      <data key="d4">0.026123046875</data>
+    </edge>
+    <edge source="GCF_009494555.1" target="GCF_009494975.1">
+      <data key="d4">0.011962890625</data>
+    </edge>
+    <edge source="GCF_009494555.1" target="GCF_009495265.1">
+      <data key="d4">0.01318359375</data>
+    </edge>
+    <edge source="GCF_009494565.1" target="GCF_009494675.1">
+      <data key="d4">0.00390625</data>
+    </edge>
+    <edge source="GCF_009494565.1" target="GCF_009494715.1">
+      <data key="d4">0.0048828125</data>
+    </edge>
+    <edge source="GCF_009494565.1" target="GCF_009494795.1">
+      <data key="d4">0.015869140625</data>
+    </edge>
+    <edge source="GCF_009494565.1" target="GCF_009494805.1">
+      <data key="d4">0.047607421875</data>
+    </edge>
+    <edge source="GCF_009494565.1" target="GCF_009495085.1">
+      <data key="d4">0.002197265625</data>
+    </edge>
+    <edge source="GCF_009494565.1" target="GCF_009495205.1">
+      <data key="d4">0.010986328125</data>
+    </edge>
+    <edge source="GCF_009494565.1" target="GCF_026015735.1">
+      <data key="d4">0.28125</data>
+    </edge>
+    <edge source="GCF_009494595.1" target="GCF_009495075.1">
+      <data key="d4">0.0537109375</data>
+    </edge>
+    <edge source="GCF_009494595.1" target="GCF_009495155.1">
+      <data key="d4">0.510009765625</data>
+    </edge>
+    <edge source="GCF_009494595.1" target="GCF_019249765.2">
+      <data key="d4">0.50244140625</data>
+    </edge>
+    <edge source="GCF_009494595.1" target="GCF_036938415.1">
+      <data key="d4">0.503662109375</data>
+    </edge>
+    <edge source="GCF_009494595.1" target="GCF_036938435.1">
+      <data key="d4">0.503662109375</data>
+    </edge>
+    <edge source="GCF_009494605.1" target="GCF_009494665.1">
+      <data key="d4">0.0029296875</data>
+    </edge>
+    <edge source="GCF_009494605.1" target="GCF_009494985.1">
+      <data key="d4">0.00390625</data>
+    </edge>
+    <edge source="GCF_009494605.1" target="GCF_009495005.1">
+      <data key="d4">0.002685546875</data>
+    </edge>
+    <edge source="GCF_009494605.1" target="GCF_009495095.1">
+      <data key="d4">0.002685546875</data>
+    </edge>
+    <edge source="GCF_009494605.1" target="GCF_009495235.1">
+      <data key="d4">0.0048828125</data>
+    </edge>
+    <edge source="GCF_009494605.1" target="GCF_009495285.1">
+      <data key="d4">0.0029296875</data>
+    </edge>
+    <edge source="GCF_009494605.1" target="GCF_009495315.1">
+      <data key="d4">0.00341796875</data>
+    </edge>
+    <edge source="GCF_009494605.1" target="GCF_009495365.1">
+      <data key="d4">0.00244140625</data>
+    </edge>
+    <edge source="GCF_009494605.1" target="GCF_009495385.1">
+      <data key="d4">0.00341796875</data>
+    </edge>
+    <edge source="GCF_009494635.1" target="GCF_009494935.1">
+      <data key="d4">0.0205078125</data>
+    </edge>
+    <edge source="GCF_009494635.1" target="GCF_009494975.1">
+      <data key="d4">0.016357421875</data>
+    </edge>
+    <edge source="GCF_009494635.1" target="GCF_009495135.1">
+      <data key="d4">0.020263671875</data>
+    </edge>
+    <edge source="GCF_009494635.1" target="GCF_009495265.1">
+      <data key="d4">0.015625</data>
+    </edge>
+    <edge source="GCF_009494635.1" target="GCF_016803435.1">
+      <data key="d4">0.425048828125</data>
+    </edge>
+    <edge source="GCF_009494635.1" target="GCF_052368925.1">
+      <data key="d4">0.357666015625</data>
+    </edge>
+    <edge source="GCF_009494655.1" target="GCF_009495335.1">
+      <data key="d4">0.4833984375</data>
+    </edge>
+    <edge source="GCF_009494655.1" target="GCF_016803255.1">
+      <data key="d4">0.84912109375</data>
+    </edge>
+    <edge source="GCF_009494655.1" target="GCF_019249755.2">
+      <data key="d4">0.84765625</data>
+    </edge>
+    <edge source="GCF_009494655.1" target="GCF_036938395.1">
+      <data key="d4">0.849609375</data>
+    </edge>
+    <edge source="GCF_009494655.1" target="GCF_052350985.1">
+      <data key="d4">0.545654296875</data>
+    </edge>
+    <edge source="GCF_009494655.1" target="GCF_902399905.1">
+      <data key="d4">0.53125</data>
+    </edge>
+    <edge source="GCF_009494655.1" target="GCF_949820635.1">
+      <data key="d4">0.5771484375</data>
+    </edge>
+    <edge source="GCF_009494665.1" target="GCF_009494985.1">
+      <data key="d4">0.002685546875</data>
+    </edge>
+    <edge source="GCF_009494665.1" target="GCF_009495005.1">
+      <data key="d4">0.00390625</data>
+    </edge>
+    <edge source="GCF_009494665.1" target="GCF_009495285.1">
+      <data key="d4">0.00244140625</data>
+    </edge>
+    <edge source="GCF_009494665.1" target="GCF_009495365.1">
+      <data key="d4">0.0029296875</data>
+    </edge>
+    <edge source="GCF_009494665.1" target="GCF_009495385.1">
+      <data key="d4">0.003173828125</data>
+    </edge>
+    <edge source="GCF_009494675.1" target="GCF_009494715.1">
+      <data key="d4">0.0048828125</data>
+    </edge>
+    <edge source="GCF_009494675.1" target="GCF_009494795.1">
+      <data key="d4">0.017578125</data>
+    </edge>
+    <edge source="GCF_009494675.1" target="GCF_009495085.1">
+      <data key="d4">0.00390625</data>
+    </edge>
+    <edge source="GCF_009494675.1" target="GCF_009495205.1">
+      <data key="d4">0.010986328125</data>
+    </edge>
+    <edge source="GCF_009494675.1" target="GCF_026015735.1">
+      <data key="d4">0.279541015625</data>
+    </edge>
+    <edge source="GCF_009494715.1" target="GCF_009494795.1">
+      <data key="d4">0.0185546875</data>
+    </edge>
+    <edge source="GCF_009494715.1" target="GCF_009494955.1">
+      <data key="d4">0.299560546875</data>
+    </edge>
+    <edge source="GCF_009494715.1" target="GCF_009495085.1">
+      <data key="d4">0.003662109375</data>
+    </edge>
+    <edge source="GCF_009494715.1" target="GCF_009495205.1">
+      <data key="d4">0.0107421875</data>
+    </edge>
+    <edge source="GCF_009494715.1" target="GCF_009495255.1">
+      <data key="d4">0.297119140625</data>
+    </edge>
+    <edge source="GCF_009494715.1" target="GCF_019131775.1">
+      <data key="d4">0.288330078125</data>
+    </edge>
+    <edge source="GCF_009494715.1" target="GCF_026015645.1">
+      <data key="d4">0.302001953125</data>
+    </edge>
+    <edge source="GCF_009494715.1" target="GCF_026015735.1">
+      <data key="d4">0.2802734375</data>
+    </edge>
+    <edge source="GCF_009494715.1" target="GCF_026015765.1">
+      <data key="d4">0.302978515625</data>
+    </edge>
+    <edge source="GCF_009494735.1" target="GCF_009494845.1">
+      <data key="d4">0.041015625</data>
+    </edge>
+    <edge source="GCF_009494735.1" target="GCF_009494875.1">
+      <data key="d4">0.041259765625</data>
+    </edge>
+    <edge source="GCF_009494735.1" target="GCF_009494895.1">
+      <data key="d4">0.00244140625</data>
+    </edge>
+    <edge source="GCF_009494735.1" target="GCF_009495195.1">
+      <data key="d4">0.041015625</data>
+    </edge>
+    <edge source="GCF_009494745.1" target="GCF_009494885.1">
+      <data key="d4">0.02294921875</data>
+    </edge>
+    <edge source="GCF_009494745.1" target="GCF_009494935.1">
+      <data key="d4">0.0126953125</data>
+    </edge>
+    <edge source="GCF_009494745.1" target="GCF_009494975.1">
+      <data key="d4">0.017333984375</data>
+    </edge>
+    <edge source="GCF_009494795.1" target="GCF_009494805.1">
+      <data key="d4">0.03564453125</data>
+    </edge>
+    <edge source="GCF_009494795.1" target="GCF_009495085.1">
+      <data key="d4">0.015625</data>
+    </edge>
+    <edge source="GCF_009494835.1" target="GCF_009494845.1">
+      <data key="d4">0.0263671875</data>
+    </edge>
+    <edge source="GCF_009494835.1" target="GCF_009494875.1">
+      <data key="d4">0.025634765625</data>
+    </edge>
+    <edge source="GCF_009494835.1" target="GCF_009495195.1">
+      <data key="d4">0.02587890625</data>
+    </edge>
+    <edge source="GCF_009494845.1" target="GCF_009494875.1">
+      <data key="d4">0.00244140625</data>
+    </edge>
+    <edge source="GCF_009494845.1" target="GCF_009494895.1">
+      <data key="d4">0.04052734375</data>
+    </edge>
+    <edge source="GCF_009494845.1" target="GCF_009495195.1">
+      <data key="d4">0.002685546875</data>
+    </edge>
+    <edge source="GCF_009494875.1" target="GCF_009494895.1">
+      <data key="d4">0.04150390625</data>
+    </edge>
+    <edge source="GCF_009494875.1" target="GCF_009495195.1">
+      <data key="d4">0.002197265625</data>
+    </edge>
+    <edge source="GCF_009494885.1" target="GCF_009494975.1">
+      <data key="d4">0.0263671875</data>
+    </edge>
+    <edge source="GCF_009494885.1" target="GCF_009495135.1">
+      <data key="d4">0.022216796875</data>
+    </edge>
+    <edge source="GCF_009494935.1" target="GCF_009495135.1">
+      <data key="d4">0.0146484375</data>
+    </edge>
+    <edge source="GCF_009494935.1" target="GCF_016803435.1">
+      <data key="d4">0.421630859375</data>
+    </edge>
+    <edge source="GCF_009494955.1" target="GCF_009495255.1">
+      <data key="d4">0.01904296875</data>
+    </edge>
+    <edge source="GCF_009494955.1" target="GCF_026015735.1">
+      <data key="d4">0.292724609375</data>
+    </edge>
+    <edge source="GCF_009494955.1" target="GCF_036938075.1">
+      <data key="d4">0.472412109375</data>
+    </edge>
+    <edge source="GCF_009494975.1" target="GCF_009495265.1">
+      <data key="d4">0.0107421875</data>
+    </edge>
+    <edge source="GCF_009494985.1" target="GCF_009495285.1">
+      <data key="d4">0.00390625</data>
+    </edge>
+    <edge source="GCF_009494985.1" target="GCF_040097505.1">
+      <data key="d4">0.294921875</data>
+    </edge>
+    <edge source="GCF_009495005.1" target="GCF_009495095.1">
+      <data key="d4">0.003173828125</data>
+    </edge>
+    <edge source="GCF_009495005.1" target="GCF_009495235.1">
+      <data key="d4">0.0048828125</data>
+    </edge>
+    <edge source="GCF_009495005.1" target="GCF_009495285.1">
+      <data key="d4">0.00341796875</data>
+    </edge>
+    <edge source="GCF_009495005.1" target="GCF_009495365.1">
+      <data key="d4">0.002685546875</data>
+    </edge>
+    <edge source="GCF_009495035.1" target="GCF_009495055.1">
+      <data key="d4">0.027587890625</data>
+    </edge>
+    <edge source="GCF_009495035.1" target="GCF_019249795.2">
+      <data key="d4">0.3369140625</data>
+    </edge>
+    <edge source="GCF_009495035.1" target="GCF_026015515.1">
+      <data key="d4">0.299072265625</data>
+    </edge>
+    <edge source="GCF_009495035.1" target="GCF_036938475.1">
+      <data key="d4">0.336669921875</data>
+    </edge>
+    <edge source="GCF_009495055.1" target="GCF_026015515.1">
+      <data key="d4">0.301513671875</data>
+    </edge>
+    <edge source="GCF_009495075.1" target="GCF_009495155.1">
+      <data key="d4">0.525146484375</data>
+    </edge>
+    <edge source="GCF_009495075.1" target="GCF_019249765.2">
+      <data key="d4">0.51708984375</data>
+    </edge>
+    <edge source="GCF_009495075.1" target="GCF_036938415.1">
+      <data key="d4">0.517822265625</data>
+    </edge>
+    <edge source="GCF_009495075.1" target="GCF_036938435.1">
+      <data key="d4">0.517822265625</data>
+    </edge>
+    <edge source="GCF_009495085.1" target="GCF_009495205.1">
+      <data key="d4">0.010009765625</data>
+    </edge>
+    <edge source="GCF_009495085.1" target="GCF_019131775.1">
+      <data key="d4">0.288818359375</data>
+    </edge>
+    <edge source="GCF_009495085.1" target="GCF_026015735.1">
+      <data key="d4">0.281005859375</data>
+    </edge>
+    <edge source="GCF_009495095.1" target="GCF_009495235.1">
+      <data key="d4">0.0048828125</data>
+    </edge>
+    <edge source="GCF_009495095.1" target="GCF_009495285.1">
+      <data key="d4">0.002685546875</data>
+    </edge>
+    <edge source="GCF_009495095.1" target="GCF_009495365.1">
+      <data key="d4">0.003173828125</data>
+    </edge>
+    <edge source="GCF_009495095.1" target="GCF_009495385.1">
+      <data key="d4">0.00341796875</data>
+    </edge>
+    <edge source="GCF_009495135.1" target="GCF_016803435.1">
+      <data key="d4">0.424560546875</data>
+    </edge>
+    <edge source="GCF_009495135.1" target="GCF_052368925.1">
+      <data key="d4">0.357666015625</data>
+    </edge>
+    <edge source="GCF_009495155.1" target="GCF_019127455.1">
+      <data key="d4">0.394287109375</data>
+    </edge>
+    <edge source="GCF_009495155.1" target="GCF_019127485.1">
+      <data key="d4">0.937744140625</data>
+    </edge>
+    <edge source="GCF_009495155.1" target="GCF_019127615.1">
+      <data key="d4">0.417236328125</data>
+    </edge>
+    <edge source="GCF_009495155.1" target="GCF_019127725.1">
+      <data key="d4">0.419921875</data>
+    </edge>
+    <edge source="GCF_009495155.1" target="GCF_019249765.2">
+      <data key="d4">0.4228515625</data>
+    </edge>
+    <edge source="GCF_009495155.1" target="GCF_019249865.1">
+      <data key="d4">0.463134765625</data>
+    </edge>
+    <edge source="GCF_009495155.1" target="GCF_036938025.1">
+      <data key="d4">0.449951171875</data>
+    </edge>
+    <edge source="GCF_009495155.1" target="GCF_036938415.1">
+      <data key="d4">0.418701171875</data>
+    </edge>
+    <edge source="GCF_009495155.1" target="GCF_036938435.1">
+      <data key="d4">0.41845703125</data>
+    </edge>
+    <edge source="GCF_009495155.1" target="GCF_036938535.1">
+      <data key="d4">0.463134765625</data>
+    </edge>
+    <edge source="GCF_009495155.1" target="GCF_036938555.1">
+      <data key="d4">0.463134765625</data>
+    </edge>
+    <edge source="GCF_009495155.1" target="GCF_036938575.1">
+      <data key="d4">0.46435546875</data>
+    </edge>
+    <edge source="GCF_009495235.1" target="GCF_009495315.1">
+      <data key="d4">0.00537109375</data>
+    </edge>
+    <edge source="GCF_009495235.1" target="GCF_009495365.1">
+      <data key="d4">0.00439453125</data>
+    </edge>
+    <edge source="GCF_009495255.1" target="GCF_026015735.1">
+      <data key="d4">0.29296875</data>
+    </edge>
+    <edge source="GCF_009495285.1" target="GCF_009495365.1">
+      <data key="d4">0.002685546875</data>
+    </edge>
+    <edge source="GCF_009495285.1" target="GCF_009495385.1">
+      <data key="d4">0.0029296875</data>
+    </edge>
+    <edge source="GCF_009495315.1" target="GCF_009495365.1">
+      <data key="d4">0.0029296875</data>
+    </edge>
+    <edge source="GCF_009495335.1" target="GCF_902399905.1">
+      <data key="d4">0.54052734375</data>
+    </edge>
+    <edge source="GCF_009495335.1" target="GCF_949820635.1">
+      <data key="d4">0.571044921875</data>
+    </edge>
+    <edge source="GCF_009495355.1" target="GCF_019127485.1">
+      <data key="d4">0.47216796875</data>
+    </edge>
+    <edge source="GCF_009495355.1" target="GCF_026015285.1">
+      <data key="d4">0.95849609375</data>
+    </edge>
+    <edge source="GCF_009495355.1" target="GCF_026015485.1">
+      <data key="d4">0.957763671875</data>
+    </edge>
+    <edge source="GCF_009495355.1" target="GCF_036938155.1">
+      <data key="d4">0.958251953125</data>
+    </edge>
+    <edge source="GCF_009495365.1" target="GCF_009495385.1">
+      <data key="d4">0.0029296875</data>
+    </edge>
+    <edge source="GCF_009495365.1" target="GCF_040097505.1">
+      <data key="d4">0.294677734375</data>
+    </edge>
+    <edge source="GCF_009495365.1" target="GCF_052370395.1">
+      <data key="d4">0.33056640625</data>
+    </edge>
+    <edge source="GCF_009495405.1" target="GCF_020735445.1">
+      <data key="d4">0.012451171875</data>
+    </edge>
+    <edge source="GCF_009495405.1" target="GCF_021531415.1">
+      <data key="d4">0.392333984375</data>
+    </edge>
+    <edge source="GCF_009495405.1" target="GCF_025151535.1">
+      <data key="d4">0.05029296875</data>
+    </edge>
+    <edge source="GCF_009495405.1" target="GCF_026015395.1">
+      <data key="d4">0.011962890625</data>
+    </edge>
+    <edge source="GCF_009695805.1" target="GCF_019249635.1">
+      <data key="d4">0.397705078125</data>
+    </edge>
+    <edge source="GCF_009695805.1" target="GCF_021531415.1">
+      <data key="d4">0.39404296875</data>
+    </edge>
+    <edge source="GCF_009695805.1" target="GCF_036938175.1">
+      <data key="d4">0.3974609375</data>
+    </edge>
+    <edge source="GCF_009695805.1" target="GCF_036938235.1">
+      <data key="d4">0.397705078125</data>
+    </edge>
+    <edge source="GCF_009695805.1" target="GCF_050313675.1">
+      <data key="d4">0.45458984375</data>
+    </edge>
+    <edge source="GCF_009695805.1" target="GCF_052067295.1">
+      <data key="d4">0.430419921875</data>
+    </edge>
+    <edge source="GCF_015074785.1" target="GCF_016803265.1">
+      <data key="d4">0.367919921875</data>
+    </edge>
+    <edge source="GCF_015074785.1" target="GCF_016803295.1">
+      <data key="d4">0.00341796875</data>
+    </edge>
+    <edge source="GCF_015074785.1" target="GCF_021344195.1">
+      <data key="d4">0.455078125</data>
+    </edge>
+    <edge source="GCF_016803185.1" target="GCF_016803255.1">
+      <data key="d4">0.49267578125</data>
+    </edge>
+    <edge source="GCF_016803185.1" target="GCF_019127575.1">
+      <data key="d4">0.54833984375</data>
+    </edge>
+    <edge source="GCF_016803185.1" target="GCF_019249655.2">
+      <data key="d4">0.559814453125</data>
+    </edge>
+    <edge source="GCF_016803185.1" target="GCF_051861805.1">
+      <data key="d4">0.51025390625</data>
+    </edge>
+    <edge source="GCF_016803185.1" target="GCF_052063775.1">
+      <data key="d4">0.856689453125</data>
+    </edge>
+    <edge source="GCF_016803255.1" target="GCF_019127575.1">
+      <data key="d4">0.54052734375</data>
+    </edge>
+    <edge source="GCF_016803255.1" target="GCF_019249655.2">
+      <data key="d4">0.51171875</data>
+    </edge>
+    <edge source="GCF_016803255.1" target="GCF_051861805.1">
+      <data key="d4">0.483154296875</data>
+    </edge>
+    <edge source="GCF_016803265.1" target="GCF_016803295.1">
+      <data key="d4">0.36865234375</data>
+    </edge>
+    <edge source="GCF_016803265.1" target="GCF_021344195.1">
+      <data key="d4">0.4541015625</data>
+    </edge>
+    <edge source="GCF_016803265.1" target="GCF_024330735.1">
+      <data key="d4">0.454345703125</data>
+    </edge>
+    <edge source="GCF_016803265.1" target="GCF_024330795.1">
+      <data key="d4">0.454345703125</data>
+    </edge>
+    <edge source="GCF_016803295.1" target="GCF_021344195.1">
+      <data key="d4">0.45654296875</data>
+    </edge>
+    <edge source="GCF_018784085.1" target="GCF_026015575.1">
+      <data key="d4">0.304443359375</data>
+    </edge>
+    <edge source="GCF_018784085.1" target="GCF_026015765.1">
+      <data key="d4">0.3056640625</data>
+    </edge>
+    <edge source="GCF_019052335.1" target="GCF_019127135.1">
+      <data key="d4">0.016845703125</data>
+    </edge>
+    <edge source="GCF_019052335.1" target="GCF_019127275.1">
+      <data key="d4">0.322509765625</data>
+    </edge>
+    <edge source="GCF_019052335.1" target="GCF_019127335.1">
+      <data key="d4">0.3212890625</data>
+    </edge>
+    <edge source="GCF_019052335.1" target="GCF_019127395.1">
+      <data key="d4">0.321533203125</data>
+    </edge>
+    <edge source="GCF_019052335.1" target="GCF_021347545.1">
+      <data key="d4">0.492431640625</data>
+    </edge>
+    <edge source="GCF_019052335.1" target="GCF_026015365.1">
+      <data key="d4">0.474609375</data>
+    </edge>
+    <edge source="GCF_019052335.1" target="GCF_032452555.1">
+      <data key="d4">0.54833984375</data>
+    </edge>
+    <edge source="GCF_019052415.1" target="GCF_019127285.1">
+      <data key="d4">0.001953125</data>
+    </edge>
+    <edge source="GCF_019052415.1" target="GCF_019127415.1">
+      <data key="d4">0.010009765625</data>
+    </edge>
+    <edge source="GCF_019052415.1" target="GCF_019127435.1">
+      <data key="d4">0.00244140625</data>
+    </edge>
+    <edge source="GCF_019052415.1" target="GCF_019127455.1">
+      <data key="d4">0.32666015625</data>
+    </edge>
+    <edge source="GCF_019052415.1" target="GCF_019127475.1">
+      <data key="d4">0.001708984375</data>
+    </edge>
+    <edge source="GCF_019052415.1" target="GCF_019127485.1">
+      <data key="d4">0.939453125</data>
+    </edge>
+    <edge source="GCF_019052415.1" target="GCF_019127545.1">
+      <data key="d4">0.0029296875</data>
+    </edge>
+    <edge source="GCF_019052415.1" target="GCF_019127725.1">
+      <data key="d4">0.00927734375</data>
+    </edge>
+    <edge source="GCF_019052415.1" target="GCF_036938415.1">
+      <data key="d4">0.43212890625</data>
+    </edge>
+    <edge source="GCF_019052415.1" target="GCF_036938435.1">
+      <data key="d4">0.43212890625</data>
+    </edge>
+    <edge source="GCF_019127135.1" target="GCF_019127275.1">
+      <data key="d4">0.32763671875</data>
+    </edge>
+    <edge source="GCF_019127135.1" target="GCF_019127335.1">
+      <data key="d4">0.326171875</data>
+    </edge>
+    <edge source="GCF_019127135.1" target="GCF_019127395.1">
+      <data key="d4">0.325927734375</data>
+    </edge>
+    <edge source="GCF_019127135.1" target="GCF_021347545.1">
+      <data key="d4">0.48974609375</data>
+    </edge>
+    <edge source="GCF_019127135.1" target="GCF_026015365.1">
+      <data key="d4">0.471923828125</data>
+    </edge>
+    <edge source="GCF_019127135.1" target="GCF_032452555.1">
+      <data key="d4">0.54541015625</data>
+    </edge>
+    <edge source="GCF_019127275.1" target="GCF_019127335.1">
+      <data key="d4">0.00732421875</data>
+    </edge>
+    <edge source="GCF_019127275.1" target="GCF_019127395.1">
+      <data key="d4">0.00830078125</data>
+    </edge>
+    <edge source="GCF_019127275.1" target="GCF_021347545.1">
+      <data key="d4">0.501953125</data>
+    </edge>
+    <edge source="GCF_019127275.1" target="GCF_026015365.1">
+      <data key="d4">0.498779296875</data>
+    </edge>
+    <edge source="GCF_019127285.1" target="GCF_019127415.1">
+      <data key="d4">0.0107421875</data>
+    </edge>
+    <edge source="GCF_019127285.1" target="GCF_019127435.1">
+      <data key="d4">0.00146484375</data>
+    </edge>
+    <edge source="GCF_019127285.1" target="GCF_019127455.1">
+      <data key="d4">0.327392578125</data>
+    </edge>
+    <edge source="GCF_019127285.1" target="GCF_019127475.1">
+      <data key="d4">0.0009765625</data>
+    </edge>
+    <edge source="GCF_019127285.1" target="GCF_019127545.1">
+      <data key="d4">0.002197265625</data>
+    </edge>
+    <edge source="GCF_019127285.1" target="GCF_019127615.1">
+      <data key="d4">0.028564453125</data>
+    </edge>
+    <edge source="GCF_019127285.1" target="GCF_019127725.1">
+      <data key="d4">0.00830078125</data>
+    </edge>
+    <edge source="GCF_019127335.1" target="GCF_019127395.1">
+      <data key="d4">0.002197265625</data>
+    </edge>
+    <edge source="GCF_019127335.1" target="GCF_026015365.1">
+      <data key="d4">0.501708984375</data>
+    </edge>
+    <edge source="GCF_019127335.1" target="GCF_032452555.1">
+      <data key="d4">0.549560546875</data>
+    </edge>
+    <edge source="GCF_019127365.1" target="GCF_019127455.1">
+      <data key="d4">0.83984375</data>
+    </edge>
+    <edge source="GCF_019127365.1" target="GCF_019127485.1">
+      <data key="d4">0.939208984375</data>
+    </edge>
+    <edge source="GCF_019127365.1" target="GCF_019249755.2">
+      <data key="d4">0.35791015625</data>
+    </edge>
+    <edge source="GCF_019127365.1" target="GCF_026015505.1">
+      <data key="d4">0.452880859375</data>
+    </edge>
+    <edge source="GCF_019127365.1" target="GCF_036938395.1">
+      <data key="d4">0.35888671875</data>
+    </edge>
+    <edge source="GCF_019127395.1" target="GCF_021347545.1">
+      <data key="d4">0.50341796875</data>
+    </edge>
+    <edge source="GCF_019127395.1" target="GCF_026015365.1">
+      <data key="d4">0.501708984375</data>
+    </edge>
+    <edge source="GCF_019127415.1" target="GCF_019127435.1">
+      <data key="d4">0.010986328125</data>
+    </edge>
+    <edge source="GCF_019127415.1" target="GCF_019127455.1">
+      <data key="d4">0.321044921875</data>
+    </edge>
+    <edge source="GCF_019127415.1" target="GCF_019127475.1">
+      <data key="d4">0.01025390625</data>
+    </edge>
+    <edge source="GCF_019127415.1" target="GCF_019127725.1">
+      <data key="d4">0.0048828125</data>
+    </edge>
+    <edge source="GCF_019127435.1" target="GCF_019127475.1">
+      <data key="d4">0.001708984375</data>
+    </edge>
+    <edge source="GCF_019127435.1" target="GCF_019127545.1">
+      <data key="d4">0.002197265625</data>
+    </edge>
+    <edge source="GCF_019127435.1" target="GCF_019127615.1">
+      <data key="d4">0.028076171875</data>
+    </edge>
+    <edge source="GCF_019127435.1" target="GCF_019127725.1">
+      <data key="d4">0.00830078125</data>
+    </edge>
+    <edge source="GCF_019127455.1" target="GCF_019127475.1">
+      <data key="d4">0.327392578125</data>
+    </edge>
+    <edge source="GCF_019127455.1" target="GCF_019127485.1">
+      <data key="d4">0.935791015625</data>
+    </edge>
+    <edge source="GCF_019127455.1" target="GCF_019127725.1">
+      <data key="d4">0.321044921875</data>
+    </edge>
+    <edge source="GCF_019127455.1" target="GCF_019249765.2">
+      <data key="d4">0.423828125</data>
+    </edge>
+    <edge source="GCF_019127455.1" target="GCF_036938415.1">
+      <data key="d4">0.423583984375</data>
+    </edge>
+    <edge source="GCF_019127455.1" target="GCF_036938435.1">
+      <data key="d4">0.42333984375</data>
+    </edge>
+    <edge source="GCF_019127475.1" target="GCF_019127545.1">
+      <data key="d4">0.001953125</data>
+    </edge>
+    <edge source="GCF_019127475.1" target="GCF_019127615.1">
+      <data key="d4">0.028564453125</data>
+    </edge>
+    <edge source="GCF_019127475.1" target="GCF_019127725.1">
+      <data key="d4">0.008544921875</data>
+    </edge>
+    <edge source="GCF_019127545.1" target="GCF_019127615.1">
+      <data key="d4">0.029296875</data>
+    </edge>
+    <edge source="GCF_019127545.1" target="GCF_019127725.1">
+      <data key="d4">0.009033203125</data>
+    </edge>
+    <edge source="GCF_019127575.1" target="GCF_019249655.2">
+      <data key="d4">0.57763671875</data>
+    </edge>
+    <edge source="GCF_019127575.1" target="GCF_021347565.1">
+      <data key="d4">0.856689453125</data>
+    </edge>
+    <edge source="GCF_019127575.1" target="GCF_051861805.1">
+      <data key="d4">0.543212890625</data>
+    </edge>
+    <edge source="GCF_019127615.1" target="GCF_019127725.1">
+      <data key="d4">0.029296875</data>
+    </edge>
+    <edge source="GCF_019127615.1" target="GCF_036938025.1">
+      <data key="d4">0.462158203125</data>
+    </edge>
+    <edge source="GCF_019131775.1" target="GCF_019249795.2">
+      <data key="d4">0.324951171875</data>
+    </edge>
+    <edge source="GCF_019131775.1" target="GCF_036938195.1">
+      <data key="d4">0.320556640625</data>
+    </edge>
+    <edge source="GCF_019131775.1" target="GCF_036938475.1">
+      <data key="d4">0.324951171875</data>
+    </edge>
+    <edge source="GCF_019131775.1" target="GCF_052370395.1">
+      <data key="d4">0.329345703125</data>
+    </edge>
+    <edge source="GCF_019249635.1" target="GCF_021531415.1">
+      <data key="d4">0.405029296875</data>
+    </edge>
+    <edge source="GCF_019249635.1" target="GCF_032490455.1">
+      <data key="d4">0.47021484375</data>
+    </edge>
+    <edge source="GCF_019249635.1" target="GCF_036938175.1">
+      <data key="d4">0.000732421875</data>
+    </edge>
+    <edge source="GCF_019249635.1" target="GCF_036938235.1">
+      <data key="d4">0.0009765625</data>
+    </edge>
+    <edge source="GCF_019249655.2" target="GCF_019249805.2">
+      <data key="d4">0.825927734375</data>
+    </edge>
+    <edge source="GCF_019249655.2" target="GCF_051861805.1">
+      <data key="d4">0.56591796875</data>
+    </edge>
+    <edge source="GCF_019249755.2" target="GCF_026015505.1">
+      <data key="d4">0.4453125</data>
+    </edge>
+    <edge source="GCF_019249755.2" target="GCF_036938395.1">
+      <data key="d4">0.01220703125</data>
+    </edge>
+    <edge source="GCF_019249765.2" target="GCF_036937995.1">
+      <data key="d4">0.42578125</data>
+    </edge>
+    <edge source="GCF_019249765.2" target="GCF_036938415.1">
+      <data key="d4">0.037109375</data>
+    </edge>
+    <edge source="GCF_019249765.2" target="GCF_036938435.1">
+      <data key="d4">0.03759765625</data>
+    </edge>
+    <edge source="GCF_019249795.2" target="GCF_036938475.1">
+      <data key="d4">0.00048828125</data>
+    </edge>
+    <edge source="GCF_019249805.2" target="GCF_024330875.1">
+      <data key="d4">0.542724609375</data>
+    </edge>
+    <edge source="GCF_019249805.2" target="GCF_027664145.1">
+      <data key="d4">0.48779296875</data>
+    </edge>
+    <edge source="GCF_019249805.2" target="GCF_052350985.1">
+      <data key="d4">0.53125</data>
+    </edge>
+    <edge source="GCF_019249805.2" target="GCF_054890165.1">
+      <data key="d4">0.48046875</data>
+    </edge>
+    <edge source="GCF_019249805.2" target="GCF_902399905.1">
+      <data key="d4">0.43603515625</data>
+    </edge>
+    <edge source="GCF_019249865.1" target="GCF_036938025.1">
+      <data key="d4">0.464599609375</data>
+    </edge>
+    <edge source="GCF_019249865.1" target="GCF_036938155.1">
+      <data key="d4">0.458740234375</data>
+    </edge>
+    <edge source="GCF_019249865.1" target="GCF_036938535.1">
+      <data key="d4">0.00048828125</data>
+    </edge>
+    <edge source="GCF_019249865.1" target="GCF_036938555.1">
+      <data key="d4">0.00048828125</data>
+    </edge>
+    <edge source="GCF_019249865.1" target="GCF_036938575.1">
+      <data key="d4">0.01318359375</data>
+    </edge>
+    <edge source="GCF_020735445.1" target="GCF_021531415.1">
+      <data key="d4">0.393798828125</data>
+    </edge>
+    <edge source="GCF_020735445.1" target="GCF_025151535.1">
+      <data key="d4">0.05078125</data>
+    </edge>
+    <edge source="GCF_020735445.1" target="GCF_026015395.1">
+      <data key="d4">0.009765625</data>
+    </edge>
+    <edge source="GCF_020735445.1" target="GCF_050313675.1">
+      <data key="d4">0.4560546875</data>
+    </edge>
+    <edge source="GCF_020735445.1" target="GCF_052067295.1">
+      <data key="d4">0.42626953125</data>
+    </edge>
+    <edge source="GCF_021344195.1" target="GCF_024330685.1">
+      <data key="d4">0.416015625</data>
+    </edge>
+    <edge source="GCF_021344195.1" target="GCF_024330735.1">
+      <data key="d4">0.000244140625</data>
+    </edge>
+    <edge source="GCF_021344195.1" target="GCF_024330795.1">
+      <data key="d4">0.00048828125</data>
+    </edge>
+    <edge source="GCF_021344195.1" target="GCF_024330825.1">
+      <data key="d4">0.40966796875</data>
+    </edge>
+    <edge source="GCF_021344195.1" target="GCF_024331205.1">
+      <data key="d4">0.000244140625</data>
+    </edge>
+    <edge source="GCF_021344195.1" target="GCF_032490515.1">
+      <data key="d4">0.598388671875</data>
+    </edge>
+    <edge source="GCF_021347525.1" target="GCF_021347565.1">
+      <data key="d4">0.055908203125</data>
+    </edge>
+    <edge source="GCF_021347525.1" target="GCF_024330295.1">
+      <data key="d4">0.501953125</data>
+    </edge>
+    <edge source="GCF_021347525.1" target="GCF_024330365.1">
+      <data key="d4">0.501953125</data>
+    </edge>
+    <edge source="GCF_021347525.1" target="GCF_052356565.1">
+      <data key="d4">0.47119140625</data>
+    </edge>
+    <edge source="GCF_021347545.1" target="GCF_026015365.1">
+      <data key="d4">0.3896484375</data>
+    </edge>
+    <edge source="GCF_021347545.1" target="GCF_032452555.1">
+      <data key="d4">0.537353515625</data>
+    </edge>
+    <edge source="GCF_021347565.1" target="GCF_024330295.1">
+      <data key="d4">0.521484375</data>
+    </edge>
+    <edge source="GCF_021347565.1" target="GCF_024330365.1">
+      <data key="d4">0.521484375</data>
+    </edge>
+    <edge source="GCF_021347565.1" target="GCF_052356565.1">
+      <data key="d4">0.49365234375</data>
+    </edge>
+    <edge source="GCF_021440055.1" target="GCF_024329905.1">
+      <data key="d4">0.016357421875</data>
+    </edge>
+    <edge source="GCF_021440055.1" target="GCF_024330005.1">
+      <data key="d4">0.013427734375</data>
+    </edge>
+    <edge source="GCF_021440055.1" target="GCF_024330525.1">
+      <data key="d4">0.0068359375</data>
+    </edge>
+    <edge source="GCF_021440055.1" target="GCF_024330685.1">
+      <data key="d4">0.0068359375</data>
+    </edge>
+    <edge source="GCF_021440055.1" target="GCF_024330705.1">
+      <data key="d4">0.040771484375</data>
+    </edge>
+    <edge source="GCF_021440055.1" target="GCF_024330725.1">
+      <data key="d4">0.041748046875</data>
+    </edge>
+    <edge source="GCF_021440055.1" target="GCF_024330745.1">
+      <data key="d4">0.04150390625</data>
+    </edge>
+    <edge source="GCF_021440055.1" target="GCF_024330825.1">
+      <data key="d4">0.01611328125</data>
+    </edge>
+    <edge source="GCF_021440055.1" target="GCF_024330845.1">
+      <data key="d4">0.00537109375</data>
+    </edge>
+    <edge source="GCF_021440055.1" target="GCF_024331165.1">
+      <data key="d4">0.001708984375</data>
+    </edge>
+    <edge source="GCF_021440055.1" target="GCF_036938355.1">
+      <data key="d4">0.40283203125</data>
+    </edge>
+    <edge source="GCF_021531415.1" target="GCF_025151535.1">
+      <data key="d4">0.3896484375</data>
+    </edge>
+    <edge source="GCF_021531415.1" target="GCF_026015395.1">
+      <data key="d4">0.39208984375</data>
+    </edge>
+    <edge source="GCF_021531415.1" target="GCF_036938175.1">
+      <data key="d4">0.40478515625</data>
+    </edge>
+    <edge source="GCF_021531415.1" target="GCF_036938235.1">
+      <data key="d4">0.40478515625</data>
+    </edge>
+    <edge source="GCF_024329865.1" target="GCF_024330645.1">
+      <data key="d4">0.04833984375</data>
+    </edge>
+    <edge source="GCF_024329865.1" target="GCF_024330705.1">
+      <data key="d4">0.092529296875</data>
+    </edge>
+    <edge source="GCF_024329865.1" target="GCF_024330725.1">
+      <data key="d4">0.092529296875</data>
+    </edge>
+    <edge source="GCF_024329865.1" target="GCF_024330745.1">
+      <data key="d4">0.092529296875</data>
+    </edge>
+    <edge source="GCF_024329865.1" target="GCF_024330985.1">
+      <data key="d4">0.02294921875</data>
+    </edge>
+    <edge source="GCF_024329905.1" target="GCF_024330005.1">
+      <data key="d4">0.003662109375</data>
+    </edge>
+    <edge source="GCF_024329905.1" target="GCF_024330525.1">
+      <data key="d4">0.01953125</data>
+    </edge>
+    <edge source="GCF_024329905.1" target="GCF_024330845.1">
+      <data key="d4">0.01806640625</data>
+    </edge>
+    <edge source="GCF_024329905.1" target="GCF_024331165.1">
+      <data key="d4">0.015625</data>
+    </edge>
+    <edge source="GCF_024329915.1" target="GCF_024330385.1">
+      <data key="d4">0.018798828125</data>
+    </edge>
+    <edge source="GCF_024329915.1" target="GCF_024330415.1">
+      <data key="d4">0.003173828125</data>
+    </edge>
+    <edge source="GCF_024329915.1" target="GCF_024330465.1">
+      <data key="d4">0.028076171875</data>
+    </edge>
+    <edge source="GCF_024329915.1" target="GCF_024330565.1">
+      <data key="d4">0.001220703125</data>
+    </edge>
+    <edge source="GCF_024329915.1" target="GCF_024330575.1">
+      <data key="d4">0.00244140625</data>
+    </edge>
+    <edge source="GCF_024329915.1" target="GCF_024330605.1">
+      <data key="d4">0.001708984375</data>
+    </edge>
+    <edge source="GCF_024329915.1" target="GCF_024330625.1">
+      <data key="d4">0.00146484375</data>
+    </edge>
+    <edge source="GCF_024329915.1" target="GCF_024330785.1">
+      <data key="d4">0.001220703125</data>
+    </edge>
+    <edge source="GCF_024329915.1" target="GCF_024330865.1">
+      <data key="d4">0.001708984375</data>
+    </edge>
+    <edge source="GCF_024329925.1" target="GCF_024330295.1">
+      <data key="d4">0.000732421875</data>
+    </edge>
+    <edge source="GCF_024329925.1" target="GCF_024330365.1">
+      <data key="d4">0.001953125</data>
+    </edge>
+    <edge source="GCF_024329925.1" target="GCF_024330435.1">
+      <data key="d4">0.001708984375</data>
+    </edge>
+    <edge source="GCF_024329925.1" target="GCF_024330665.1">
+      <data key="d4">0.001953125</data>
+    </edge>
+    <edge source="GCF_024329925.1" target="GCF_024330875.1">
+      <data key="d4">0.014404296875</data>
+    </edge>
+    <edge source="GCF_024329925.1" target="GCF_024330905.1">
+      <data key="d4">0.000732421875</data>
+    </edge>
+    <edge source="GCF_024329925.1" target="GCF_052358445.1">
+      <data key="d4">0.52294921875</data>
+    </edge>
+    <edge source="GCF_024330005.1" target="GCF_024330525.1">
+      <data key="d4">0.016357421875</data>
+    </edge>
+    <edge source="GCF_024330005.1" target="GCF_024330845.1">
+      <data key="d4">0.0146484375</data>
+    </edge>
+    <edge source="GCF_024330005.1" target="GCF_024331165.1">
+      <data key="d4">0.012451171875</data>
+    </edge>
+    <edge source="GCF_024330295.1" target="GCF_024330365.1">
+      <data key="d4">0.002197265625</data>
+    </edge>
+    <edge source="GCF_024330295.1" target="GCF_024330435.1">
+      <data key="d4">0.001953125</data>
+    </edge>
+    <edge source="GCF_024330295.1" target="GCF_024330665.1">
+      <data key="d4">0.001953125</data>
+    </edge>
+    <edge source="GCF_024330295.1" target="GCF_024330875.1">
+      <data key="d4">0.0146484375</data>
+    </edge>
+    <edge source="GCF_024330295.1" target="GCF_024330905.1">
+      <data key="d4">0.001220703125</data>
+    </edge>
+    <edge source="GCF_024330295.1" target="GCF_027671335.1">
+      <data key="d4">0.497802734375</data>
+    </edge>
+    <edge source="GCF_024330365.1" target="GCF_024330435.1">
+      <data key="d4">0.001708984375</data>
+    </edge>
+    <edge source="GCF_024330365.1" target="GCF_024330665.1">
+      <data key="d4">0.00244140625</data>
+    </edge>
+    <edge source="GCF_024330365.1" target="GCF_024330875.1">
+      <data key="d4">0.013671875</data>
+    </edge>
+    <edge source="GCF_024330365.1" target="GCF_024330905.1">
+      <data key="d4">0.002197265625</data>
+    </edge>
+    <edge source="GCF_024330365.1" target="GCF_027671335.1">
+      <data key="d4">0.49755859375</data>
+    </edge>
+    <edge source="GCF_024330385.1" target="GCF_024330565.1">
+      <data key="d4">0.01806640625</data>
+    </edge>
+    <edge source="GCF_024330385.1" target="GCF_024330605.1">
+      <data key="d4">0.01904296875</data>
+    </edge>
+    <edge source="GCF_024330385.1" target="GCF_024330625.1">
+      <data key="d4">0.019287109375</data>
+    </edge>
+    <edge source="GCF_024330385.1" target="GCF_024330785.1">
+      <data key="d4">0.018798828125</data>
+    </edge>
+    <edge source="GCF_024330405.1" target="GCF_024330485.1">
+      <data key="d4">0.015380859375</data>
+    </edge>
+    <edge source="GCF_024330405.1" target="GCF_024330505.1">
+      <data key="d4">0.014404296875</data>
+    </edge>
+    <edge source="GCF_024330405.1" target="GCF_024330545.1">
+      <data key="d4">0.015380859375</data>
+    </edge>
+    <edge source="GCF_024330405.1" target="GCF_024330645.1">
+      <data key="d4">0.428955078125</data>
+    </edge>
+    <edge source="GCF_024330405.1" target="GCF_024330985.1">
+      <data key="d4">0.428466796875</data>
+    </edge>
+    <edge source="GCF_024330415.1" target="GCF_024330565.1">
+      <data key="d4">0.00341796875</data>
+    </edge>
+    <edge source="GCF_024330415.1" target="GCF_024330575.1">
+      <data key="d4">0.003662109375</data>
+    </edge>
+    <edge source="GCF_024330415.1" target="GCF_024330625.1">
+      <data key="d4">0.00341796875</data>
+    </edge>
+    <edge source="GCF_024330415.1" target="GCF_024330785.1">
+      <data key="d4">0.00341796875</data>
+    </edge>
+    <edge source="GCF_024330435.1" target="GCF_024330665.1">
+      <data key="d4">0.00146484375</data>
+    </edge>
+    <edge source="GCF_024330435.1" target="GCF_024330875.1">
+      <data key="d4">0.013671875</data>
+    </edge>
+    <edge source="GCF_024330435.1" target="GCF_024330905.1">
+      <data key="d4">0.002197265625</data>
+    </edge>
+    <edge source="GCF_024330435.1" target="GCF_052350985.1">
+      <data key="d4">0.511962890625</data>
+    </edge>
+    <edge source="GCF_024330435.1" target="GCF_052356565.1">
+      <data key="d4">0.525634765625</data>
+    </edge>
+    <edge source="GCF_024330465.1" target="GCF_024330605.1">
+      <data key="d4">0.02783203125</data>
+    </edge>
+    <edge source="GCF_024330465.1" target="GCF_024330625.1">
+      <data key="d4">0.027099609375</data>
+    </edge>
+    <edge source="GCF_024330465.1" target="GCF_024330785.1">
+      <data key="d4">0.02734375</data>
+    </edge>
+    <edge source="GCF_024330465.1" target="GCF_024330865.1">
+      <data key="d4">0.027587890625</data>
+    </edge>
+    <edge source="GCF_024330485.1" target="GCF_024330505.1">
+      <data key="d4">0.001953125</data>
+    </edge>
+    <edge source="GCF_024330485.1" target="GCF_024330545.1">
+      <data key="d4">0.001953125</data>
+    </edge>
+    <edge source="GCF_024330485.1" target="GCF_024330645.1">
+      <data key="d4">0.43505859375</data>
+    </edge>
+    <edge source="GCF_024330485.1" target="GCF_024330985.1">
+      <data key="d4">0.434814453125</data>
+    </edge>
+    <edge source="GCF_024330505.1" target="GCF_024330545.1">
+      <data key="d4">0.00244140625</data>
+    </edge>
+    <edge source="GCF_024330505.1" target="GCF_024330645.1">
+      <data key="d4">0.435302734375</data>
+    </edge>
+    <edge source="GCF_024330505.1" target="GCF_024330985.1">
+      <data key="d4">0.434814453125</data>
+    </edge>
+    <edge source="GCF_024330525.1" target="GCF_024330685.1">
+      <data key="d4">0.007080078125</data>
+    </edge>
+    <edge source="GCF_024330525.1" target="GCF_024330825.1">
+      <data key="d4">0.01708984375</data>
+    </edge>
+    <edge source="GCF_024330525.1" target="GCF_024330845.1">
+      <data key="d4">0.010498046875</data>
+    </edge>
+    <edge source="GCF_024330525.1" target="GCF_024331165.1">
+      <data key="d4">0.0068359375</data>
+    </edge>
+    <edge source="GCF_024330545.1" target="GCF_024330645.1">
+      <data key="d4">0.434814453125</data>
+    </edge>
+    <edge source="GCF_024330545.1" target="GCF_024330985.1">
+      <data key="d4">0.4345703125</data>
+    </edge>
+    <edge source="GCF_024330565.1" target="GCF_024330605.1">
+      <data key="d4">0.00146484375</data>
+    </edge>
+    <edge source="GCF_024330565.1" target="GCF_024330625.1">
+      <data key="d4">0.001708984375</data>
+    </edge>
+    <edge source="GCF_024330565.1" target="GCF_024330785.1">
+      <data key="d4">0.001220703125</data>
+    </edge>
+    <edge source="GCF_024330565.1" target="GCF_024330865.1">
+      <data key="d4">0.001953125</data>
+    </edge>
+    <edge source="GCF_024330565.1" target="GCF_026015465.1">
+      <data key="d4">0.35205078125</data>
+    </edge>
+    <edge source="GCF_024330565.1" target="GCF_026015565.1">
+      <data key="d4">0.35205078125</data>
+    </edge>
+    <edge source="GCF_024330565.1" target="GCF_026015775.1">
+      <data key="d4">0.35595703125</data>
+    </edge>
+    <edge source="GCF_024330575.1" target="GCF_024330605.1">
+      <data key="d4">0.00146484375</data>
+    </edge>
+    <edge source="GCF_024330575.1" target="GCF_024330625.1">
+      <data key="d4">0.001220703125</data>
+    </edge>
+    <edge source="GCF_024330575.1" target="GCF_024330785.1">
+      <data key="d4">0.001708984375</data>
+    </edge>
+    <edge source="GCF_024330575.1" target="GCF_024330865.1">
+      <data key="d4">0.001220703125</data>
+    </edge>
+    <edge source="GCF_024330605.1" target="GCF_024330625.1">
+      <data key="d4">0.00146484375</data>
+    </edge>
+    <edge source="GCF_024330605.1" target="GCF_024330785.1">
+      <data key="d4">0.00048828125</data>
+    </edge>
+    <edge source="GCF_024330605.1" target="GCF_024330865.1">
+      <data key="d4">0.001220703125</data>
+    </edge>
+    <edge source="GCF_024330605.1" target="GCF_026015465.1">
+      <data key="d4">0.35205078125</data>
+    </edge>
+    <edge source="GCF_024330605.1" target="GCF_026015565.1">
+      <data key="d4">0.35205078125</data>
+    </edge>
+    <edge source="GCF_024330605.1" target="GCF_026015775.1">
+      <data key="d4">0.35595703125</data>
+    </edge>
+    <edge source="GCF_024330625.1" target="GCF_024330785.1">
+      <data key="d4">0.0009765625</data>
+    </edge>
+    <edge source="GCF_024330625.1" target="GCF_024330865.1">
+      <data key="d4">0.001220703125</data>
+    </edge>
+    <edge source="GCF_024330645.1" target="GCF_024330705.1">
+      <data key="d4">0.072998046875</data>
+    </edge>
+    <edge source="GCF_024330645.1" target="GCF_024330725.1">
+      <data key="d4">0.078857421875</data>
+    </edge>
+    <edge source="GCF_024330645.1" target="GCF_024330745.1">
+      <data key="d4">0.078369140625</data>
+    </edge>
+    <edge source="GCF_024330645.1" target="GCF_024330985.1">
+      <data key="d4">0.028076171875</data>
+    </edge>
+    <edge source="GCF_024330645.1" target="GCF_026015425.1">
+      <data key="d4">0.470947265625</data>
+    </edge>
+    <edge source="GCF_024330645.1" target="GCF_026015605.1">
+      <data key="d4">0.470458984375</data>
+    </edge>
+    <edge source="GCF_024330645.1" target="GCF_026015625.1">
+      <data key="d4">0.470703125</data>
+    </edge>
+    <edge source="GCF_024330645.1" target="GCF_036938355.1">
+      <data key="d4">0.4013671875</data>
+    </edge>
+    <edge source="GCF_024330645.1" target="GCF_036938375.1">
+      <data key="d4">0.41015625</data>
+    </edge>
+    <edge source="GCF_024330665.1" target="GCF_024330875.1">
+      <data key="d4">0.013916015625</data>
+    </edge>
+    <edge source="GCF_024330665.1" target="GCF_024330905.1">
+      <data key="d4">0.00244140625</data>
+    </edge>
+    <edge source="GCF_024330665.1" target="GCF_027671335.1">
+      <data key="d4">0.497802734375</data>
+    </edge>
+    <edge source="GCF_024330665.1" target="GCF_052356565.1">
+      <data key="d4">0.525390625</data>
+    </edge>
+    <edge source="GCF_024330685.1" target="GCF_024330735.1">
+      <data key="d4">0.416015625</data>
+    </edge>
+    <edge source="GCF_024330685.1" target="GCF_024330795.1">
+      <data key="d4">0.416015625</data>
+    </edge>
+    <edge source="GCF_024330685.1" target="GCF_024330825.1">
+      <data key="d4">0.016357421875</data>
+    </edge>
+    <edge source="GCF_024330685.1" target="GCF_024330845.1">
+      <data key="d4">0.0107421875</data>
+    </edge>
+    <edge source="GCF_024330685.1" target="GCF_024331165.1">
+      <data key="d4">0.0068359375</data>
+    </edge>
+    <edge source="GCF_024330685.1" target="GCF_024331205.1">
+      <data key="d4">0.416259765625</data>
+    </edge>
+    <edge source="GCF_024330705.1" target="GCF_024330725.1">
+      <data key="d4">0.019775390625</data>
+    </edge>
+    <edge source="GCF_024330705.1" target="GCF_024330745.1">
+      <data key="d4">0.01953125</data>
+    </edge>
+    <edge source="GCF_024330705.1" target="GCF_024330845.1">
+      <data key="d4">0.04248046875</data>
+    </edge>
+    <edge source="GCF_024330705.1" target="GCF_024330985.1">
+      <data key="d4">0.083984375</data>
+    </edge>
+    <edge source="GCF_024330705.1" target="GCF_024331165.1">
+      <data key="d4">0.039306640625</data>
+    </edge>
+    <edge source="GCF_024330705.1" target="GCF_026015425.1">
+      <data key="d4">0.473388671875</data>
+    </edge>
+    <edge source="GCF_024330705.1" target="GCF_026015605.1">
+      <data key="d4">0.472412109375</data>
+    </edge>
+    <edge source="GCF_024330705.1" target="GCF_026015625.1">
+      <data key="d4">0.47265625</data>
+    </edge>
+    <edge source="GCF_024330725.1" target="GCF_024330745.1">
+      <data key="d4">0.00048828125</data>
+    </edge>
+    <edge source="GCF_024330725.1" target="GCF_024330845.1">
+      <data key="d4">0.04345703125</data>
+    </edge>
+    <edge source="GCF_024330725.1" target="GCF_024330985.1">
+      <data key="d4">0.08349609375</data>
+    </edge>
+    <edge source="GCF_024330725.1" target="GCF_024331165.1">
+      <data key="d4">0.040771484375</data>
+    </edge>
+    <edge source="GCF_024330725.1" target="GCF_036938375.1">
+      <data key="d4">0.409912109375</data>
+    </edge>
+    <edge source="GCF_024330735.1" target="GCF_024330795.1">
+      <data key="d4">0.000244140625</data>
+    </edge>
+    <edge source="GCF_024330735.1" target="GCF_024330825.1">
+      <data key="d4">0.409423828125</data>
+    </edge>
+    <edge source="GCF_024330735.1" target="GCF_024331205.1">
+      <data key="d4">0.000244140625</data>
+    </edge>
+    <edge source="GCF_024330745.1" target="GCF_024330845.1">
+      <data key="d4">0.043212890625</data>
+    </edge>
+    <edge source="GCF_024330745.1" target="GCF_024330985.1">
+      <data key="d4">0.083740234375</data>
+    </edge>
+    <edge source="GCF_024330745.1" target="GCF_024331165.1">
+      <data key="d4">0.04052734375</data>
+    </edge>
+    <edge source="GCF_024330745.1" target="GCF_026015425.1">
+      <data key="d4">0.476318359375</data>
+    </edge>
+    <edge source="GCF_024330745.1" target="GCF_026015605.1">
+      <data key="d4">0.474365234375</data>
+    </edge>
+    <edge source="GCF_024330745.1" target="GCF_026015625.1">
+      <data key="d4">0.474365234375</data>
+    </edge>
+    <edge source="GCF_024330745.1" target="GCF_036938375.1">
+      <data key="d4">0.41015625</data>
+    </edge>
+    <edge source="GCF_024330785.1" target="GCF_024330865.1">
+      <data key="d4">0.0009765625</data>
+    </edge>
+    <edge source="GCF_024330795.1" target="GCF_024330825.1">
+      <data key="d4">0.409423828125</data>
+    </edge>
+    <edge source="GCF_024330795.1" target="GCF_024331205.1">
+      <data key="d4">0.00048828125</data>
+    </edge>
+    <edge source="GCF_024330825.1" target="GCF_024330845.1">
+      <data key="d4">0.01806640625</data>
+    </edge>
+    <edge source="GCF_024330825.1" target="GCF_024331165.1">
+      <data key="d4">0.014892578125</data>
+    </edge>
+    <edge source="GCF_024330825.1" target="GCF_024331205.1">
+      <data key="d4">0.40966796875</data>
+    </edge>
+    <edge source="GCF_024330845.1" target="GCF_024331165.1">
+      <data key="d4">0.004150390625</data>
+    </edge>
+    <edge source="GCF_024330845.1" target="GCF_036938355.1">
+      <data key="d4">0.40283203125</data>
+    </edge>
+    <edge source="GCF_024330875.1" target="GCF_027671335.1">
+      <data key="d4">0.497314453125</data>
+    </edge>
+    <edge source="GCF_024330905.1" target="GCF_027671335.1">
+      <data key="d4">0.497802734375</data>
+    </edge>
+    <edge source="GCF_024330985.1" target="GCF_036938375.1">
+      <data key="d4">0.4111328125</data>
+    </edge>
+    <edge source="GCF_024331165.1" target="GCF_036938355.1">
+      <data key="d4">0.40283203125</data>
+    </edge>
+    <edge source="GCF_025151535.1" target="GCF_026015395.1">
+      <data key="d4">0.0419921875</data>
+    </edge>
+    <edge source="GCF_026015265.1" target="GCF_026015295.1">
+      <data key="d4">0.453369140625</data>
+    </edge>
+    <edge source="GCF_026015265.1" target="GCF_026015385.1">
+      <data key="d4">0.041748046875</data>
+    </edge>
+    <edge source="GCF_026015265.1" target="GCF_026015675.1">
+      <data key="d4">0.453125</data>
+    </edge>
+    <edge source="GCF_026015265.1" target="GCF_036938015.1">
+      <data key="d4">0.467041015625</data>
+    </edge>
+    <edge source="GCF_026015265.1" target="GCF_036938135.1">
+      <data key="d4">0.44384765625</data>
+    </edge>
+    <edge source="GCF_026015265.1" target="GCF_036938455.1">
+      <data key="d4">0.4267578125</data>
+    </edge>
+    <edge source="GCF_026015265.1" target="GCF_036938495.1">
+      <data key="d4">0.4267578125</data>
+    </edge>
+    <edge source="GCF_026015265.1" target="GCF_036938515.1">
+      <data key="d4">0.42724609375</data>
+    </edge>
+    <edge source="GCF_026015265.1" target="GCF_949820645.1">
+      <data key="d4">0.43359375</data>
+    </edge>
+    <edge source="GCF_026015265.1" target="GCF_949820655.1">
+      <data key="d4">0.43212890625</data>
+    </edge>
+    <edge source="GCF_026015265.1" target="GCF_964244035.1">
+      <data key="d4">0.44384765625</data>
+    </edge>
+    <edge source="GCF_026015285.1" target="GCF_026015345.1">
+      <data key="d4">0.006103515625</data>
+    </edge>
+    <edge source="GCF_026015285.1" target="GCF_026015485.1">
+      <data key="d4">0.060546875</data>
+    </edge>
+    <edge source="GCF_026015285.1" target="GCF_051861795.1">
+      <data key="d4">0.431884765625</data>
+    </edge>
+    <edge source="GCF_026015285.1" target="GCF_051861815.1">
+      <data key="d4">0.422119140625</data>
+    </edge>
+    <edge source="GCF_026015285.1" target="GCF_949820625.1">
+      <data key="d4">0.421630859375</data>
+    </edge>
+    <edge source="GCF_026015295.1" target="GCF_026015385.1">
+      <data key="d4">0.45361328125</data>
+    </edge>
+    <edge source="GCF_026015295.1" target="GCF_026015675.1">
+      <data key="d4">0.0224609375</data>
+    </edge>
+    <edge source="GCF_026015295.1" target="GCF_032451715.1">
+      <data key="d4">0.601318359375</data>
+    </edge>
+    <edge source="GCF_026015295.1" target="GCF_032452275.1">
+      <data key="d4">0.6083984375</data>
+    </edge>
+    <edge source="GCF_026015295.1" target="GCF_949820645.1">
+      <data key="d4">0.470947265625</data>
+    </edge>
+    <edge source="GCF_026015295.1" target="GCF_949820655.1">
+      <data key="d4">0.469970703125</data>
+    </edge>
+    <edge source="GCF_026015325.1" target="GCF_026015445.1">
+      <data key="d4">0.0029296875</data>
+    </edge>
+    <edge source="GCF_026015325.1" target="GCF_026015545.1">
+      <data key="d4">0.00048828125</data>
+    </edge>
+    <edge source="GCF_026015325.1" target="GCF_036938195.1">
+      <data key="d4">0.3037109375</data>
+    </edge>
+    <edge source="GCF_026015345.1" target="GCF_026015485.1">
+      <data key="d4">0.060302734375</data>
+    </edge>
+    <edge source="GCF_026015345.1" target="GCF_051861795.1">
+      <data key="d4">0.433349609375</data>
+    </edge>
+    <edge source="GCF_026015345.1" target="GCF_051861815.1">
+      <data key="d4">0.421630859375</data>
+    </edge>
+    <edge source="GCF_026015345.1" target="GCF_949820625.1">
+      <data key="d4">0.421142578125</data>
+    </edge>
+    <edge source="GCF_026015365.1" target="GCF_032452555.1">
+      <data key="d4">0.538330078125</data>
+    </edge>
+    <edge source="GCF_026015385.1" target="GCF_026015675.1">
+      <data key="d4">0.45361328125</data>
+    </edge>
+    <edge source="GCF_026015385.1" target="GCF_036938015.1">
+      <data key="d4">0.468017578125</data>
+    </edge>
+    <edge source="GCF_026015385.1" target="GCF_036938455.1">
+      <data key="d4">0.44287109375</data>
+    </edge>
+    <edge source="GCF_026015385.1" target="GCF_036938495.1">
+      <data key="d4">0.44287109375</data>
+    </edge>
+    <edge source="GCF_026015385.1" target="GCF_036938515.1">
+      <data key="d4">0.443359375</data>
+    </edge>
+    <edge source="GCF_026015385.1" target="GCF_949820655.1">
+      <data key="d4">0.447021484375</data>
+    </edge>
+    <edge source="GCF_026015385.1" target="GCF_964244035.1">
+      <data key="d4">0.4599609375</data>
+    </edge>
+    <edge source="GCF_026015395.1" target="GCF_052067295.1">
+      <data key="d4">0.429443359375</data>
+    </edge>
+    <edge source="GCF_026015425.1" target="GCF_026015605.1">
+      <data key="d4">0.005126953125</data>
+    </edge>
+    <edge source="GCF_026015425.1" target="GCF_026015625.1">
+      <data key="d4">0.005615234375</data>
+    </edge>
+    <edge source="GCF_026015445.1" target="GCF_026015545.1">
+      <data key="d4">0.002685546875</data>
+    </edge>
+    <edge source="GCF_026015445.1" target="GCF_036938195.1">
+      <data key="d4">0.30224609375</data>
+    </edge>
+    <edge source="GCF_026015465.1" target="GCF_026015565.1">
+      <data key="d4">0.000732421875</data>
+    </edge>
+    <edge source="GCF_026015465.1" target="GCF_026015775.1">
+      <data key="d4">0.010009765625</data>
+    </edge>
+    <edge source="GCF_026015485.1" target="GCF_051861795.1">
+      <data key="d4">0.427490234375</data>
+    </edge>
+    <edge source="GCF_026015485.1" target="GCF_051861815.1">
+      <data key="d4">0.423583984375</data>
+    </edge>
+    <edge source="GCF_026015485.1" target="GCF_949820625.1">
+      <data key="d4">0.423095703125</data>
+    </edge>
+    <edge source="GCF_026015505.1" target="GCF_036938395.1">
+      <data key="d4">0.4453125</data>
+    </edge>
+    <edge source="GCF_026015515.1" target="GCF_026015725.1">
+      <data key="d4">0.01806640625</data>
+    </edge>
+    <edge source="GCF_026015545.1" target="GCF_036938195.1">
+      <data key="d4">0.303955078125</data>
+    </edge>
+    <edge source="GCF_026015565.1" target="GCF_026015775.1">
+      <data key="d4">0.01025390625</data>
+    </edge>
+    <edge source="GCF_026015575.1" target="GCF_026015645.1">
+      <data key="d4">0.031005859375</data>
+    </edge>
+    <edge source="GCF_026015575.1" target="GCF_026015765.1">
+      <data key="d4">0.005615234375</data>
+    </edge>
+    <edge source="GCF_026015605.1" target="GCF_026015625.1">
+      <data key="d4">0.0009765625</data>
+    </edge>
+    <edge source="GCF_026015645.1" target="GCF_026015765.1">
+      <data key="d4">0.025634765625</data>
+    </edge>
+    <edge source="GCF_026015665.1" target="GCF_036938155.1">
+      <data key="d4">0.404541015625</data>
+    </edge>
+    <edge source="GCF_026015665.1" target="GCF_036938295.1">
+      <data key="d4">0.467529296875</data>
+    </edge>
+    <edge source="GCF_026015665.1" target="GCF_036938325.1">
+      <data key="d4">0.468017578125</data>
+    </edge>
+    <edge source="GCF_026015665.1" target="GCF_949820655.1">
+      <data key="d4">0.468017578125</data>
+    </edge>
+    <edge source="GCF_026015665.1" target="GCF_964244035.1">
+      <data key="d4">0.46337890625</data>
+    </edge>
+    <edge source="GCF_026015675.1" target="GCF_032452695.1">
+      <data key="d4">0.591552734375</data>
+    </edge>
+    <edge source="GCF_026015675.1" target="GCF_036938015.1">
+      <data key="d4">0.4833984375</data>
+    </edge>
+    <edge source="GCF_026015675.1" target="GCF_949820645.1">
+      <data key="d4">0.46875</data>
+    </edge>
+    <edge source="GCF_026015675.1" target="GCF_949820655.1">
+      <data key="d4">0.4677734375</data>
+    </edge>
+    <edge source="GCF_026015685.1" target="GCF_026095215.1">
+      <data key="d4">0.004638671875</data>
+    </edge>
+    <edge source="GCF_026015685.1" target="GCF_026095235.1">
+      <data key="d4">0.0029296875</data>
+    </edge>
+    <edge source="GCF_026015685.1" target="GCF_027664145.1">
+      <data key="d4">0.638916015625</data>
+    </edge>
+    <edge source="GCF_026015685.1" target="GCF_054890165.1">
+      <data key="d4">0.63427734375</data>
+    </edge>
+    <edge source="GCF_026015685.1" target="GCF_902399905.1">
+      <data key="d4">0.63134765625</data>
+    </edge>
+    <edge source="GCF_026015735.1" target="GCF_036938195.1">
+      <data key="d4">0.31787109375</data>
+    </edge>
+    <edge source="GCF_026095215.1" target="GCF_026095235.1">
+      <data key="d4">0.001708984375</data>
+    </edge>
+    <edge source="GCF_026095215.1" target="GCF_027664145.1">
+      <data key="d4">0.639892578125</data>
+    </edge>
+    <edge source="GCF_026095215.1" target="GCF_054890165.1">
+      <data key="d4">0.634521484375</data>
+    </edge>
+    <edge source="GCF_026095215.1" target="GCF_902399905.1">
+      <data key="d4">0.63232421875</data>
+    </edge>
+    <edge source="GCF_026095235.1" target="GCF_027664145.1">
+      <data key="d4">0.638916015625</data>
+    </edge>
+    <edge source="GCF_026095235.1" target="GCF_054890165.1">
+      <data key="d4">0.6337890625</data>
+    </edge>
+    <edge source="GCF_026095235.1" target="GCF_902399905.1">
+      <data key="d4">0.63134765625</data>
+    </edge>
+    <edge source="GCF_027664145.1" target="GCF_052350985.1">
+      <data key="d4">0.48828125</data>
+    </edge>
+    <edge source="GCF_027664145.1" target="GCF_052358445.1">
+      <data key="d4">0.498291015625</data>
+    </edge>
+    <edge source="GCF_027664145.1" target="GCF_054890165.1">
+      <data key="d4">0.43798828125</data>
+    </edge>
+    <edge source="GCF_027664145.1" target="GCF_902399905.1">
+      <data key="d4">0.43994140625</data>
+    </edge>
+    <edge source="GCF_032450655.1" target="GCF_051861795.1">
+      <data key="d4">0.45703125</data>
+    </edge>
+    <edge source="GCF_032450655.1" target="GCF_051861815.1">
+      <data key="d4">0.46337890625</data>
+    </edge>
+    <edge source="GCF_032450655.1" target="GCF_902167755.1">
+      <data key="d4">0.434814453125</data>
+    </edge>
+    <edge source="GCF_032450655.1" target="GCF_949820605.1">
+      <data key="d4">0.45263671875</data>
+    </edge>
+    <edge source="GCF_032450655.1" target="GCF_949820615.1">
+      <data key="d4">0.46044921875</data>
+    </edge>
+    <edge source="GCF_032451715.1" target="GCF_032452275.1">
+      <data key="d4">0.458251953125</data>
+    </edge>
+    <edge source="GCF_032451715.1" target="GCF_032452695.1">
+      <data key="d4">0.0546875</data>
+    </edge>
+    <edge source="GCF_032451715.1" target="GCF_032490515.1">
+      <data key="d4">0.30712890625</data>
+    </edge>
+    <edge source="GCF_032451715.1" target="GCF_032490555.1">
+      <data key="d4">0.343017578125</data>
+    </edge>
+    <edge source="GCF_032452275.1" target="GCF_032452695.1">
+      <data key="d4">0.461181640625</data>
+    </edge>
+    <edge source="GCF_032452275.1" target="GCF_032490515.1">
+      <data key="d4">0.475830078125</data>
+    </edge>
+    <edge source="GCF_032452275.1" target="GCF_032490555.1">
+      <data key="d4">0.455078125</data>
+    </edge>
+    <edge source="GCF_032452695.1" target="GCF_032490515.1">
+      <data key="d4">0.303466796875</data>
+    </edge>
+    <edge source="GCF_032452695.1" target="GCF_032490555.1">
+      <data key="d4">0.363037109375</data>
+    </edge>
+    <edge source="GCF_032490455.1" target="GCF_036938045.1">
+      <data key="d4">0.39697265625</data>
+    </edge>
+    <edge source="GCF_032490455.1" target="GCF_036938175.1">
+      <data key="d4">0.47021484375</data>
+    </edge>
+    <edge source="GCF_032490455.1" target="GCF_050313675.1">
+      <data key="d4">0.43701171875</data>
+    </edge>
+    <edge source="GCF_032490455.1" target="GCF_052067295.1">
+      <data key="d4">0.445556640625</data>
+    </edge>
+    <edge source="GCF_032490515.1" target="GCF_032490555.1">
+      <data key="d4">0.33203125</data>
+    </edge>
+    <edge source="GCF_032490555.1" target="GCF_036938375.1">
+      <data key="d4">0.601806640625</data>
+    </edge>
+    <edge source="GCF_036937995.1" target="GCF_036938415.1">
+      <data key="d4">0.432373046875</data>
+    </edge>
+    <edge source="GCF_036938015.1" target="GCF_036938135.1">
+      <data key="d4">0.381103515625</data>
+    </edge>
+    <edge source="GCF_036938015.1" target="GCF_036938455.1">
+      <data key="d4">0.483642578125</data>
+    </edge>
+    <edge source="GCF_036938025.1" target="GCF_036938155.1">
+      <data key="d4">0.4638671875</data>
+    </edge>
+    <edge source="GCF_036938045.1" target="GCF_036938075.1">
+      <data key="d4">0.468017578125</data>
+    </edge>
+    <edge source="GCF_036938045.1" target="GCF_050313675.1">
+      <data key="d4">0.470703125</data>
+    </edge>
+    <edge source="GCF_036938045.1" target="GCF_052067295.1">
+      <data key="d4">0.459716796875</data>
+    </edge>
+    <edge source="GCF_036938075.1" target="GCF_036938195.1">
+      <data key="d4">0.47216796875</data>
+    </edge>
+    <edge source="GCF_036938075.1" target="GCF_052349145.1">
+      <data key="d4">0.379150390625</data>
+    </edge>
+    <edge source="GCF_036938095.1" target="GCF_036938215.1">
+      <data key="d4">0.465087890625</data>
+    </edge>
+    <edge source="GCF_036938095.1" target="GCF_036938255.1">
+      <data key="d4">0.46826171875</data>
+    </edge>
+    <edge source="GCF_036938095.1" target="GCF_036938275.1">
+      <data key="d4">0.46875</data>
+    </edge>
+    <edge source="GCF_036938095.1" target="GCF_036938315.1">
+      <data key="d4">0.465087890625</data>
+    </edge>
+    <edge source="GCF_036938135.1" target="GCF_949820645.1">
+      <data key="d4">0.450927734375</data>
+    </edge>
+    <edge source="GCF_036938135.1" target="GCF_949820655.1">
+      <data key="d4">0.4501953125</data>
+    </edge>
+    <edge source="GCF_036938135.1" target="GCF_964244035.1">
+      <data key="d4">0.44091796875</data>
+    </edge>
+    <edge source="GCF_036938155.1" target="GCF_036938295.1">
+      <data key="d4">0.45263671875</data>
+    </edge>
+    <edge source="GCF_036938155.1" target="GCF_036938325.1">
+      <data key="d4">0.453125</data>
+    </edge>
+    <edge source="GCF_036938155.1" target="GCF_036938535.1">
+      <data key="d4">0.458740234375</data>
+    </edge>
+    <edge source="GCF_036938155.1" target="GCF_036938555.1">
+      <data key="d4">0.45849609375</data>
+    </edge>
+    <edge source="GCF_036938155.1" target="GCF_036938575.1">
+      <data key="d4">0.46240234375</data>
+    </edge>
+    <edge source="GCF_036938175.1" target="GCF_036938235.1">
+      <data key="d4">0.000732421875</data>
+    </edge>
+    <edge source="GCF_036938215.1" target="GCF_036938255.1">
+      <data key="d4">0.009765625</data>
+    </edge>
+    <edge source="GCF_036938215.1" target="GCF_036938275.1">
+      <data key="d4">0.010009765625</data>
+    </edge>
+    <edge source="GCF_036938215.1" target="GCF_036938295.1">
+      <data key="d4">0.041259765625</data>
+    </edge>
+    <edge source="GCF_036938215.1" target="GCF_036938315.1">
+      <data key="d4">0.0</data>
+    </edge>
+    <edge source="GCF_036938215.1" target="GCF_036938325.1">
+      <data key="d4">0.04150390625</data>
+    </edge>
+    <edge source="GCF_036938255.1" target="GCF_036938275.1">
+      <data key="d4">0.00048828125</data>
+    </edge>
+    <edge source="GCF_036938255.1" target="GCF_036938295.1">
+      <data key="d4">0.040283203125</data>
+    </edge>
+    <edge source="GCF_036938255.1" target="GCF_036938315.1">
+      <data key="d4">0.009765625</data>
+    </edge>
+    <edge source="GCF_036938255.1" target="GCF_036938325.1">
+      <data key="d4">0.040771484375</data>
+    </edge>
+    <edge source="GCF_036938275.1" target="GCF_036938295.1">
+      <data key="d4">0.040283203125</data>
+    </edge>
+    <edge source="GCF_036938275.1" target="GCF_036938315.1">
+      <data key="d4">0.010009765625</data>
+    </edge>
+    <edge source="GCF_036938275.1" target="GCF_036938325.1">
+      <data key="d4">0.04052734375</data>
+    </edge>
+    <edge source="GCF_036938295.1" target="GCF_036938315.1">
+      <data key="d4">0.041259765625</data>
+    </edge>
+    <edge source="GCF_036938295.1" target="GCF_036938325.1">
+      <data key="d4">0.00048828125</data>
+    </edge>
+    <edge source="GCF_036938315.1" target="GCF_036938325.1">
+      <data key="d4">0.04150390625</data>
+    </edge>
+    <edge source="GCF_036938355.1" target="GCF_036938375.1">
+      <data key="d4">0.067138671875</data>
+    </edge>
+    <edge source="GCF_036938415.1" target="GCF_036938435.1">
+      <data key="d4">0.00048828125</data>
+    </edge>
+    <edge source="GCF_036938455.1" target="GCF_036938495.1">
+      <data key="d4">0.0</data>
+    </edge>
+    <edge source="GCF_036938455.1" target="GCF_036938515.1">
+      <data key="d4">0.002197265625</data>
+    </edge>
+    <edge source="GCF_036938455.1" target="GCF_949820645.1">
+      <data key="d4">0.43408203125</data>
+    </edge>
+    <edge source="GCF_036938455.1" target="GCF_949820655.1">
+      <data key="d4">0.432373046875</data>
+    </edge>
+    <edge source="GCF_036938495.1" target="GCF_036938515.1">
+      <data key="d4">0.002197265625</data>
+    </edge>
+    <edge source="GCF_036938495.1" target="GCF_949820645.1">
+      <data key="d4">0.43408203125</data>
+    </edge>
+    <edge source="GCF_036938495.1" target="GCF_949820655.1">
+      <data key="d4">0.432373046875</data>
+    </edge>
+    <edge source="GCF_036938515.1" target="GCF_949820645.1">
+      <data key="d4">0.43505859375</data>
+    </edge>
+    <edge source="GCF_036938515.1" target="GCF_949820655.1">
+      <data key="d4">0.433349609375</data>
+    </edge>
+    <edge source="GCF_036938535.1" target="GCF_036938555.1">
+      <data key="d4">0.00048828125</data>
+    </edge>
+    <edge source="GCF_036938535.1" target="GCF_036938575.1">
+      <data key="d4">0.012939453125</data>
+    </edge>
+    <edge source="GCF_036938555.1" target="GCF_036938575.1">
+      <data key="d4">0.01318359375</data>
+    </edge>
+    <edge source="GCF_040097505.1" target="GCF_052349145.1">
+      <data key="d4">0.470947265625</data>
+    </edge>
+    <edge source="GCF_040097505.1" target="GCF_052370395.1">
+      <data key="d4">0.31884765625</data>
+    </edge>
+    <edge source="GCF_050313335.1" target="GCF_050314935.1">
+      <data key="d4">0.154296875</data>
+    </edge>
+    <edge source="GCF_050313335.1" target="GCF_052064565.1">
+      <data key="d4">0.292236328125</data>
+    </edge>
+    <edge source="GCF_050313335.1" target="GCF_052064705.1">
+      <data key="d4">0.300048828125</data>
+    </edge>
+    <edge source="GCF_050313335.1" target="GCF_052066175.1">
+      <data key="d4">0.3095703125</data>
+    </edge>
+    <edge source="GCF_050313335.1" target="GCF_052118365.1">
+      <data key="d4">0.3095703125</data>
+    </edge>
+    <edge source="GCF_050313675.1" target="GCF_052067295.1">
+      <data key="d4">0.422607421875</data>
+    </edge>
+    <edge source="GCF_050314935.1" target="GCF_052064565.1">
+      <data key="d4">0.30712890625</data>
+    </edge>
+    <edge source="GCF_050314935.1" target="GCF_052064705.1">
+      <data key="d4">0.305419921875</data>
+    </edge>
+    <edge source="GCF_050314935.1" target="GCF_052066175.1">
+      <data key="d4">0.308349609375</data>
+    </edge>
+    <edge source="GCF_050314935.1" target="GCF_052118365.1">
+      <data key="d4">0.3173828125</data>
+    </edge>
+    <edge source="GCF_050314935.1" target="GCF_052338525.1">
+      <data key="d4">0.327392578125</data>
+    </edge>
+    <edge source="GCF_051861795.1" target="GCF_051861815.1">
+      <data key="d4">0.384521484375</data>
+    </edge>
+    <edge source="GCF_051861795.1" target="GCF_902167755.1">
+      <data key="d4">0.410400390625</data>
+    </edge>
+    <edge source="GCF_051861795.1" target="GCF_949820605.1">
+      <data key="d4">0.3701171875</data>
+    </edge>
+    <edge source="GCF_051861795.1" target="GCF_949820615.1">
+      <data key="d4">0.360107421875</data>
+    </edge>
+    <edge source="GCF_051861795.1" target="GCF_949820625.1">
+      <data key="d4">0.38427734375</data>
+    </edge>
+    <edge source="GCF_051861805.1" target="GCF_052350985.1">
+      <data key="d4">0.85986328125</data>
+    </edge>
+    <edge source="GCF_051861815.1" target="GCF_902167755.1">
+      <data key="d4">0.371337890625</data>
+    </edge>
+    <edge source="GCF_051861815.1" target="GCF_949820605.1">
+      <data key="d4">0.374267578125</data>
+    </edge>
+    <edge source="GCF_051861815.1" target="GCF_949820615.1">
+      <data key="d4">0.39111328125</data>
+    </edge>
+    <edge source="GCF_051861815.1" target="GCF_949820625.1">
+      <data key="d4">0.0009765625</data>
+    </edge>
+    <edge source="GCF_052063515.1" target="GCF_052064315.1">
+      <data key="d4">0.303466796875</data>
+    </edge>
+    <edge source="GCF_052063515.1" target="GCF_052064675.1">
+      <data key="d4">0.000244140625</data>
+    </edge>
+    <edge source="GCF_052063515.1" target="GCF_052066175.1">
+      <data key="d4">0.297119140625</data>
+    </edge>
+    <edge source="GCF_052063515.1" target="GCF_052116645.1">
+      <data key="d4">0.3203125</data>
+    </edge>
+    <edge source="GCF_052063515.1" target="GCF_052118365.1">
+      <data key="d4">0.302978515625</data>
+    </edge>
+    <edge source="GCF_052063515.1" target="GCF_052118385.1">
+      <data key="d4">0.3017578125</data>
+    </edge>
+    <edge source="GCF_052063515.1" target="GCF_052122175.1">
+      <data key="d4">0.330322265625</data>
+    </edge>
+    <edge source="GCF_052063515.1" target="GCF_052122295.1">
+      <data key="d4">0.33154296875</data>
+    </edge>
+    <edge source="GCF_052063515.1" target="GCF_052122505.1">
+      <data key="d4">0.346435546875</data>
+    </edge>
+    <edge source="GCF_052063515.1" target="GCF_052338525.1">
+      <data key="d4">0.32666015625</data>
+    </edge>
+    <edge source="GCF_052063775.1" target="GCF_052064675.1">
+      <data key="d4">0.336669921875</data>
+    </edge>
+    <edge source="GCF_052063775.1" target="GCF_052116645.1">
+      <data key="d4">0.33056640625</data>
+    </edge>
+    <edge source="GCF_052063775.1" target="GCF_052122175.1">
+      <data key="d4">0.0107421875</data>
+    </edge>
+    <edge source="GCF_052063775.1" target="GCF_052122295.1">
+      <data key="d4">0.01025390625</data>
+    </edge>
+    <edge source="GCF_052063775.1" target="GCF_052122505.1">
+      <data key="d4">0.015869140625</data>
+    </edge>
+    <edge source="GCF_052064315.1" target="GCF_052064675.1">
+      <data key="d4">0.3037109375</data>
+    </edge>
+    <edge source="GCF_052064315.1" target="GCF_052064705.1">
+      <data key="d4">0.310791015625</data>
+    </edge>
+    <edge source="GCF_052064315.1" target="GCF_052066175.1">
+      <data key="d4">0.30419921875</data>
+    </edge>
+    <edge source="GCF_052064315.1" target="GCF_052116645.1">
+      <data key="d4">0.311767578125</data>
+    </edge>
+    <edge source="GCF_052064565.1" target="GCF_052064705.1">
+      <data key="d4">0.220947265625</data>
+    </edge>
+    <edge source="GCF_052064565.1" target="GCF_052066175.1">
+      <data key="d4">0.30029296875</data>
+    </edge>
+    <edge source="GCF_052064565.1" target="GCF_052117765.1">
+      <data key="d4">0.294677734375</data>
+    </edge>
+    <edge source="GCF_052064565.1" target="GCF_052118365.1">
+      <data key="d4">0.236083984375</data>
+    </edge>
+    <edge source="GCF_052064565.1" target="GCF_052118385.1">
+      <data key="d4">0.24267578125</data>
+    </edge>
+    <edge source="GCF_052064675.1" target="GCF_052066175.1">
+      <data key="d4">0.297119140625</data>
+    </edge>
+    <edge source="GCF_052064675.1" target="GCF_052116645.1">
+      <data key="d4">0.320068359375</data>
+    </edge>
+    <edge source="GCF_052064675.1" target="GCF_052118365.1">
+      <data key="d4">0.30322265625</data>
+    </edge>
+    <edge source="GCF_052064675.1" target="GCF_052118385.1">
+      <data key="d4">0.302001953125</data>
+    </edge>
+    <edge source="GCF_052064675.1" target="GCF_052122175.1">
+      <data key="d4">0.330322265625</data>
+    </edge>
+    <edge source="GCF_052064675.1" target="GCF_052122295.1">
+      <data key="d4">0.33154296875</data>
+    </edge>
+    <edge source="GCF_052064675.1" target="GCF_052338525.1">
+      <data key="d4">0.32666015625</data>
+    </edge>
+    <edge source="GCF_052064705.1" target="GCF_052066175.1">
+      <data key="d4">0.302734375</data>
+    </edge>
+    <edge source="GCF_052064705.1" target="GCF_052116645.1">
+      <data key="d4">0.324951171875</data>
+    </edge>
+    <edge source="GCF_052064705.1" target="GCF_052118365.1">
+      <data key="d4">0.256591796875</data>
+    </edge>
+    <edge source="GCF_052064705.1" target="GCF_052118385.1">
+      <data key="d4">0.262939453125</data>
+    </edge>
+    <edge source="GCF_052064705.1" target="GCF_052338525.1">
+      <data key="d4">0.32861328125</data>
+    </edge>
+    <edge source="GCF_052066175.1" target="GCF_052116645.1">
+      <data key="d4">0.326171875</data>
+    </edge>
+    <edge source="GCF_052066175.1" target="GCF_052338525.1">
+      <data key="d4">0.3173828125</data>
+    </edge>
+    <edge source="GCF_052116645.1" target="GCF_052122505.1">
+      <data key="d4">0.33056640625</data>
+    </edge>
+    <edge source="GCF_052117425.1" target="GCF_052117445.1">
+      <data key="d4">0.000244140625</data>
+    </edge>
+    <edge source="GCF_052117425.1" target="GCF_052117545.1">
+      <data key="d4">0.000732421875</data>
+    </edge>
+    <edge source="GCF_052117425.1" target="GCF_052117765.1">
+      <data key="d4">0.000732421875</data>
+    </edge>
+    <edge source="GCF_052117425.1" target="GCF_052118365.1">
+      <data key="d4">0.116455078125</data>
+    </edge>
+    <edge source="GCF_052117425.1" target="GCF_052118385.1">
+      <data key="d4">0.072998046875</data>
+    </edge>
+    <edge source="GCF_052117445.1" target="GCF_052117545.1">
+      <data key="d4">0.000732421875</data>
+    </edge>
+    <edge source="GCF_052117445.1" target="GCF_052117765.1">
+      <data key="d4">0.0009765625</data>
+    </edge>
+    <edge source="GCF_052117445.1" target="GCF_052118365.1">
+      <data key="d4">0.1162109375</data>
+    </edge>
+    <edge source="GCF_052117445.1" target="GCF_052118385.1">
+      <data key="d4">0.07275390625</data>
+    </edge>
+    <edge source="GCF_052117545.1" target="GCF_052117765.1">
+      <data key="d4">0.000732421875</data>
+    </edge>
+    <edge source="GCF_052117545.1" target="GCF_052118365.1">
+      <data key="d4">0.11669921875</data>
+    </edge>
+    <edge source="GCF_052117545.1" target="GCF_052118385.1">
+      <data key="d4">0.0732421875</data>
+    </edge>
+    <edge source="GCF_052117765.1" target="GCF_052118365.1">
+      <data key="d4">0.116455078125</data>
+    </edge>
+    <edge source="GCF_052117765.1" target="GCF_052118385.1">
+      <data key="d4">0.072998046875</data>
+    </edge>
+    <edge source="GCF_052118365.1" target="GCF_052118385.1">
+      <data key="d4">0.04638671875</data>
+    </edge>
+    <edge source="GCF_052122175.1" target="GCF_052122295.1">
+      <data key="d4">0.003662109375</data>
+    </edge>
+    <edge source="GCF_052122175.1" target="GCF_052122505.1">
+      <data key="d4">0.025146484375</data>
+    </edge>
+    <edge source="GCF_052122295.1" target="GCF_052122505.1">
+      <data key="d4">0.02392578125</data>
+    </edge>
+    <edge source="GCF_052349145.1" target="GCF_052368925.1">
+      <data key="d4">0.466064453125</data>
+    </edge>
+    <edge source="GCF_052349145.1" target="GCF_052370395.1">
+      <data key="d4">0.4453125</data>
+    </edge>
+    <edge source="GCF_052350985.1" target="GCF_052358445.1">
+      <data key="d4">0.43017578125</data>
+    </edge>
+    <edge source="GCF_052350985.1" target="GCF_054890165.1">
+      <data key="d4">0.4677734375</data>
+    </edge>
+    <edge source="GCF_052350985.1" target="GCF_902399905.1">
+      <data key="d4">0.5</data>
+    </edge>
+    <edge source="GCF_052350985.1" target="GCF_949820635.1">
+      <data key="d4">0.577880859375</data>
+    </edge>
+    <edge source="GCF_052358445.1" target="GCF_054890165.1">
+      <data key="d4">0.464599609375</data>
+    </edge>
+    <edge source="GCF_052358445.1" target="GCF_902399905.1">
+      <data key="d4">0.503662109375</data>
+    </edge>
+    <edge source="GCF_052368925.1" target="GCF_052370395.1">
+      <data key="d4">0.341796875</data>
+    </edge>
+    <edge source="GCF_054890165.1" target="GCF_902399905.1">
+      <data key="d4">0.366455078125</data>
+    </edge>
+    <edge source="GCF_902167755.1" target="GCF_949820605.1">
+      <data key="d4">0.3759765625</data>
+    </edge>
+    <edge source="GCF_902167755.1" target="GCF_949820615.1">
+      <data key="d4">0.40576171875</data>
+    </edge>
+    <edge source="GCF_902167755.1" target="GCF_949820625.1">
+      <data key="d4">0.37109375</data>
+    </edge>
+    <edge source="GCF_949820605.1" target="GCF_949820615.1">
+      <data key="d4">0.37841796875</data>
+    </edge>
+    <edge source="GCF_949820605.1" target="GCF_949820625.1">
+      <data key="d4">0.373779296875</data>
+    </edge>
+    <edge source="GCF_949820615.1" target="GCF_949820625.1">
+      <data key="d4">0.390625</data>
+    </edge>
+    <edge source="GCF_949820645.1" target="GCF_949820655.1">
+      <data key="d4">0.002197265625</data>
+    </edge>
+    <edge source="GCF_949820645.1" target="GCF_964244035.1">
+      <data key="d4">0.416015625</data>
+    </edge>
+    <edge source="GCF_949820655.1" target="GCF_964244035.1">
+      <data key="d4">0.416259765625</data>
+    </edge>
+  </graph>
+</graphml>
