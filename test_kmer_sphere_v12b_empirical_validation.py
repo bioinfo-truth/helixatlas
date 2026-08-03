@@ -1,5 +1,9 @@
+import gzip
+import hashlib
 import json
+import tempfile
 import unittest
+from pathlib import Path
 
 import numpy as np
 
@@ -12,6 +16,7 @@ from kmer_sphere_v12b_empirical_validation import (
     build_panel,
     failure_reasons,
     indices_sha256,
+    materialize_libraries,
     scan_pairs_variable,
     selected_indices,
 )
@@ -148,6 +153,68 @@ class EmpiricalV12bTests(unittest.TestCase):
         failed = aggregate_decision({}, {"all_pass": True}, rows)
         self.assertFalse(failed["gates"]["one_x_all_units_three_of_three"])
         self.assertFalse(failed["advance_to_next_closed_panel_stage"])
+
+    def test_one_pass_materialization_reconciles_a_variable_length_source(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            source_paths = [root / f"source_{mate}.fastq.gz" for mate in (1, 2)]
+            for mate, path in enumerate(source_paths, 1):
+                with gzip.open(path, "wt") as handle:
+                    for index in range(10):
+                        sequence = ("ACGT" * 3)[:7 + mate]
+                        handle.write(
+                            f"@read{index} {mate}/2\n{sequence}\n+\n"
+                            f"{'F' * len(sequence)}\n"
+                        )
+            files = []
+            for mate, path in enumerate(source_paths, 1):
+                files.append({
+                    "mate": mate, "local_path": str(path),
+                    "bytes": path.stat().st_size,
+                    "md5": hashlib.md5(path.read_bytes()).hexdigest(),
+                })
+            seed = 991
+            indexes = selected_indices(10, 5, seed)
+            panel = {
+                "sources": [{
+                    "run_accession": "RUN1", "source_pair_count": 10,
+                    "source_base_count": 170, "genome_size": 17, "files": files,
+                }],
+                "libraries": [{
+                    "library_id": "tiny", "components": [{
+                        "run_accession": "RUN1", "expected_pair_count": 5,
+                        "sampling_seed": seed,
+                        "selected_indices_sha256": indices_sha256(indexes),
+                    }],
+                }],
+            }
+            result = materialize_libraries(
+                panel, path=root / "materialization.json", library_dir=root / "libraries"
+            )
+            self.assertTrue(result["all_pass"])
+            self.assertEqual(result["libraries"][0]["written_pair_count"], 5)
+
+    def test_completed_formal_result_preserves_frozen_decision_boundary(self):
+        root = Path(__file__).parent
+        result_path = root / "results/kmer_sphere_v12b_validation.json"
+        if not result_path.exists():
+            self.skipTest("formal V12b result is absent")
+        result = json.loads(result_path.read_text())
+        panel_path = root / "results/kmer_sphere_v12b_panel.json"
+        materialization_path = root / "results/kmer_sphere_v12b_materialization.json"
+        self.assertEqual(
+            result["panel_sha256"], hashlib.sha256(panel_path.read_bytes()).hexdigest()
+        )
+        self.assertEqual(
+            result["materialization_sha256"],
+            hashlib.sha256(materialization_path.read_bytes()).hexdigest(),
+        )
+        self.assertEqual(len(result["libraries"]), 38)
+        self.assertTrue(result["all_gates_pass"])
+        self.assertTrue(result["advance_to_next_closed_panel_stage"])
+        self.assertFalse(result["advance_to_open_world_claim"])
+        self.assertEqual(result["absent_label_call_count"], 0)
+        self.assertTrue(all(row["numeric_oracle_exact"] for row in result["libraries"]))
 
 
 if __name__ == "__main__":

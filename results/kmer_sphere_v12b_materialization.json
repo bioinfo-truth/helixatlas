@@ -1,0 +1,1532 @@
+{
+  "all_pass": true,
+  "experiment": "kmer_sphere_v12b_empirical_fastq_materialization",
+  "libraries": [
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.000024657842367,
+        "SRR9729120": 0.9999696758346727
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR9729120": 13740
+      },
+      "files": [
+        {
+          "bytes": 7689429,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE06_Y7XP_c100_r2_R1.fastq.gz",
+          "sha256": "2b2d7b4fe24f4dae60adfde20c257245022103bbec87896f5eca6a9c44ce4fac"
+        },
+        {
+          "bytes": 8467175,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE06_Y7XP_c100_r2_R2.fastq.gz",
+          "sha256": "566c15d1877d1b174fe7ef08f660a356e48f48fbdcf812cb36fa7b3633f0ea14"
+        }
+      ],
+      "library_id": "pos_HDE06_Y7XP_c100_r2",
+      "written_bases_by_run": {
+        "SRR15171190": 29929708,
+        "SRR9729120": 4122000
+      },
+      "written_pair_count": 116239,
+      "written_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR9729120": 13740
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.000024657842367,
+        "SRR31382218": 1.000042366466379
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR31382218": 11177
+      },
+      "files": [
+        {
+          "bytes": 7341268,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE04_SGI-055_c100_r2_R1.fastq.gz",
+          "sha256": "103ddfbc70f33e3de7773e94c3fba69470cb79afa1a056251105ab5a4a2ac214"
+        },
+        {
+          "bytes": 7928770,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE04_SGI-055_c100_r2_R2.fastq.gz",
+          "sha256": "586f01d599c4f9d8068d01b19f5902ae98f1386a745ebf5574f7d3ed79293f0e"
+        }
+      ],
+      "library_id": "pos_HDE04_SGI-055_c100_r2",
+      "written_bases_by_run": {
+        "SRR15171190": 29929708,
+        "SRR31382218": 3375454
+      },
+      "written_pair_count": 113676,
+      "written_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR31382218": 11177
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.000024657842367,
+        "SRR22121255": 0.9999905694937632
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR22121255": 8238
+      },
+      "files": [
+        {
+          "bytes": 8109824,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE04_F3-7_c100_r2_R1.fastq.gz",
+          "sha256": "c0c0ac19f968d8a1e16564afbd8b114c0e3eda7878505bc995cb53726ee44ae7"
+        },
+        {
+          "bytes": 8781736,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE04_F3-7_c100_r2_R2.fastq.gz",
+          "sha256": "1d59c5e897d66a14e11a6e12557b3475a34ec0f65860a90e97bdb20a2a53daad"
+        }
+      ],
+      "library_id": "pos_HDE04_F3-7_c100_r2",
+      "written_bases_by_run": {
+        "SRR15171190": 29929708,
+        "SRR22121255": 4135476
+      },
+      "written_pair_count": 110737,
+      "written_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR22121255": 8238
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.000024657842367,
+        "SRR9729124": 0.9999677773624099
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR9729124": 13758
+      },
+      "files": [
+        {
+          "bytes": 7704386,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE06_Y7FG_c100_r2_R1.fastq.gz",
+          "sha256": "5beabdeb704fe9ef8337118debca181ad4f322018e6c95287a19f80323347cab"
+        },
+        {
+          "bytes": 8516298,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE06_Y7FG_c100_r2_R2.fastq.gz",
+          "sha256": "f330d494e508129352c3909f35cf98554e18afc7067ccf8ee66b8c83eef71c2a"
+        }
+      ],
+      "library_id": "pos_HDE06_Y7FG_c100_r2",
+      "written_bases_by_run": {
+        "SRR15171190": 29929708,
+        "SRR9729124": 4127400
+      },
+      "written_pair_count": 116257,
+      "written_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR9729124": 13758
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.74997549251033,
+        "SRR22121255": 0.25005833614434964
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR22121255": 2060
+      },
+      "files": [
+        {
+          "bytes": 7508770,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE04_F3-7_c025_r2_R1.fastq.gz",
+          "sha256": "b27dce39bb02b37077c0c01f9efab5508f0ec2257363c180328c4420af94412c"
+        },
+        {
+          "bytes": 8120009,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE04_F3-7_c025_r2_R2.fastq.gz",
+          "sha256": "5d212050831560b6974757a88590e931f3b43828fef5f667a6627b031fba282a"
+        }
+      ],
+      "library_id": "pos_HDE04_F3-7_c025_r2",
+      "written_bases_by_run": {
+        "SRR15171190": 32423680,
+        "SRR22121255": 1034120
+      },
+      "written_pair_count": 113100,
+      "written_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR22121255": 2060
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.74997549251033,
+        "SRR9729120": 0.24999241895866817
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR9729120": 3435
+      },
+      "files": [
+        {
+          "bytes": 7407521,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE06_Y7XP_c025_r2_R1.fastq.gz",
+          "sha256": "2525e468e7419419432ed00f35a7c93d869faa4c9f1d0a565d8ffff67e44260c"
+        },
+        {
+          "bytes": 8045404,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE06_Y7XP_c025_r2_R2.fastq.gz",
+          "sha256": "b3210f161f508e38af4abff86d746446b97272741821718a94bfc323652a0ed5"
+        }
+      ],
+      "library_id": "pos_HDE06_Y7XP_c025_r2",
+      "written_bases_by_run": {
+        "SRR15171190": 32423680,
+        "SRR9729120": 1030500
+      },
+      "written_pair_count": 114475,
+      "written_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR9729120": 3435
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.74997549251033,
+        "SRR9729124": 0.2500282856611928
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR9729124": 3440
+      },
+      "files": [
+        {
+          "bytes": 7404791,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE06_Y7FG_c025_r2_R1.fastq.gz",
+          "sha256": "8cfa0ab9a7fef294ac7bd7374fdb48e609d3b436d5c95b80d802a344e5b93776"
+        },
+        {
+          "bytes": 8047787,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE06_Y7FG_c025_r2_R2.fastq.gz",
+          "sha256": "1cf66e57358dde6a7520f7cd02a3c483f2c6e837c562b63ce55f3d44b9b874d4"
+        }
+      ],
+      "library_id": "pos_HDE06_Y7FG_c025_r2",
+      "written_bases_by_run": {
+        "SRR15171190": 32423680,
+        "SRR9729124": 1032000
+      },
+      "written_pair_count": 114480,
+      "written_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR9729124": 3440
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.74997549251033,
+        "SRR31382218": 0.24998822330742262
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR31382218": 2794
+      },
+      "files": [
+        {
+          "bytes": 7321528,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE04_SGI-055_c025_r2_R1.fastq.gz",
+          "sha256": "0d7f751b0ca796eb6eb046622c9405990ef8e55cb1e6053b899a0b4a967103d3"
+        },
+        {
+          "bytes": 7909514,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE04_SGI-055_c025_r2_R2.fastq.gz",
+          "sha256": "85fb4a2fb344bea6b49d36bea5c1cd515746d5bd3d5246a09aaf6e32d135794e"
+        }
+      ],
+      "library_id": "pos_HDE04_SGI-055_c025_r2",
+      "written_bases_by_run": {
+        "SRR15171190": 32423680,
+        "SRR31382218": 843788
+      },
+      "written_pair_count": 113834,
+      "written_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR31382218": 2794
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.74997549251033,
+        "SRR9729120": 0.24999241895866817
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR9729120": 3435
+      },
+      "files": [
+        {
+          "bytes": 7416016,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE06_Y7XP_c025_r1_R1.fastq.gz",
+          "sha256": "a8603aa3e9ffb23fb28582280ff7b4f173c3b8528a19301bcbf1117cae9f0b22"
+        },
+        {
+          "bytes": 8043230,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE06_Y7XP_c025_r1_R2.fastq.gz",
+          "sha256": "04381cd20cfed0cfc5e986abba3722a1dfae3ccf1d46cbecf1f9b895fcbda6b0"
+        }
+      ],
+      "library_id": "pos_HDE06_Y7XP_c025_r1",
+      "written_bases_by_run": {
+        "SRR15171190": 32423680,
+        "SRR9729120": 1030500
+      },
+      "written_pair_count": 114475,
+      "written_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR9729120": 3435
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.74997549251033,
+        "SRR22121255": 0.25005833614434964
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR22121255": 2060
+      },
+      "files": [
+        {
+          "bytes": 7518641,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE04_F3-7_c025_r1_R1.fastq.gz",
+          "sha256": "daf5a26db75340ef3c77fbedb2227971b9562e541b02f998e0fe11a0c630f07d"
+        },
+        {
+          "bytes": 8124407,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE04_F3-7_c025_r1_R2.fastq.gz",
+          "sha256": "91b0b6dfae46ed7c211380348c2c05fbc4e25c3473a5b4a6fc271c4779234e07"
+        }
+      ],
+      "library_id": "pos_HDE04_F3-7_c025_r1",
+      "written_bases_by_run": {
+        "SRR15171190": 32423680,
+        "SRR22121255": 1034120
+      },
+      "written_pair_count": 113100,
+      "written_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR22121255": 2060
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.74997549251033,
+        "SRR31382218": 0.24998822330742262
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR31382218": 2794
+      },
+      "files": [
+        {
+          "bytes": 7326927,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE04_SGI-055_c025_r1_R1.fastq.gz",
+          "sha256": "6f604b4820b5880e73a749a1e17a443b78684470d86e31df3fe06131924532ea"
+        },
+        {
+          "bytes": 7915167,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE04_SGI-055_c025_r1_R2.fastq.gz",
+          "sha256": "507a4c909133ea43498c6ea2fa4f3623f1444747581e16c8dd8939c5e6cc9564"
+        }
+      ],
+      "library_id": "pos_HDE04_SGI-055_c025_r1",
+      "written_bases_by_run": {
+        "SRR15171190": 32423680,
+        "SRR31382218": 843788
+      },
+      "written_pair_count": 113834,
+      "written_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR31382218": 2794
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.74997549251033,
+        "SRR9729124": 0.2500282856611928
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR9729124": 3440
+      },
+      "files": [
+        {
+          "bytes": 7419907,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE06_Y7FG_c025_r1_R1.fastq.gz",
+          "sha256": "0c3d13003999a8946b3b4836fb9f12049f93cdbddb04ded8d69115d5b3f32a06"
+        },
+        {
+          "bytes": 8055244,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE06_Y7FG_c025_r1_R2.fastq.gz",
+          "sha256": "54d8fc1c0b87cc20ef3c7e667b31ba169078633800318ee42800c4f22d8e6139"
+        }
+      ],
+      "library_id": "pos_HDE06_Y7FG_c025_r1",
+      "written_bases_by_run": {
+        "SRR15171190": 32423680,
+        "SRR9729124": 1032000
+      },
+      "written_pair_count": 114480,
+      "written_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR9729124": 3440
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.499991880954342,
+        "SRR9729124": 0.49998388868120497
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR9729124": 6879
+      },
+      "files": [
+        {
+          "bytes": 7511062,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE06_Y7FG_c050_r3_R1.fastq.gz",
+          "sha256": "b010fc097893cebbbdea5e4fe4151724169317434e4f55430a4222cec681daa7"
+        },
+        {
+          "bytes": 8205575,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE06_Y7FG_c050_r3_R2.fastq.gz",
+          "sha256": "764d7756890951a2baf3bf42bfa8d7bdda405a4862f3d18998204cced359024b"
+        }
+      ],
+      "library_id": "pos_HDE06_Y7FG_c050_r3",
+      "written_bases_by_run": {
+        "SRR15171190": 31592356,
+        "SRR9729124": 2063700
+      },
+      "written_pair_count": 115072,
+      "written_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR9729124": 6879
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.499991880954342,
+        "SRR9729120": 0.49998483791733633
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR9729120": 6870
+      },
+      "files": [
+        {
+          "bytes": 7506282,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE06_Y7XP_c050_r3_R1.fastq.gz",
+          "sha256": "9925ccbfff23cdcefadbbc1527401e85a4d5ce5f26d2e0572bac595a59b4af65"
+        },
+        {
+          "bytes": 8181166,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE06_Y7XP_c050_r3_R2.fastq.gz",
+          "sha256": "ab8c69a602ba3fd0f3745a0b0a474367d4e5779a4349ca139d7a135c9e2160a0"
+        }
+      ],
+      "library_id": "pos_HDE06_Y7XP_c050_r3",
+      "written_bases_by_run": {
+        "SRR15171190": 31592356,
+        "SRR9729120": 2061000
+      },
+      "written_pair_count": 115063,
+      "written_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR9729120": 6870
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.499991880954342,
+        "SRR22121255": 0.4999952847468816
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR22121255": 4119
+      },
+      "files": [
+        {
+          "bytes": 7717465,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE04_F3-7_c050_r3_R1.fastq.gz",
+          "sha256": "c61b475ef3126c948914ab28b5db2d2c4a48f87531e6b20736c2d2cd40a85a37"
+        },
+        {
+          "bytes": 8344259,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE04_F3-7_c050_r3_R2.fastq.gz",
+          "sha256": "90fa7553de221898d310d8ab9e856283cb096cc400f0060fd9baa3c6f59ffdf0"
+        }
+      ],
+      "library_id": "pos_HDE04_F3-7_c050_r3",
+      "written_bases_by_run": {
+        "SRR15171190": 31592356,
+        "SRR22121255": 2067738
+      },
+      "written_pair_count": 112312,
+      "written_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR22121255": 4119
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.499991880954342,
+        "SRR31382218": 0.49997644661484525
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR31382218": 5588
+      },
+      "files": [
+        {
+          "bytes": 7334631,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE04_SGI-055_c050_r3_R1.fastq.gz",
+          "sha256": "8839932a99d913a47ca19bc9e053259748b94ca49b7ce3c20934556904bd4390"
+        },
+        {
+          "bytes": 7919438,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE04_SGI-055_c050_r3_R2.fastq.gz",
+          "sha256": "aa4825e6124a2e768ad333220fcaa1a40f034dcf1c9be2f76331f81c32f7e78f"
+        }
+      ],
+      "library_id": "pos_HDE04_SGI-055_c050_r3",
+      "written_bases_by_run": {
+        "SRR15171190": 31592356,
+        "SRR31382218": 1687576
+      },
+      "written_pair_count": 113781,
+      "written_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR31382218": 5588
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.499991880954342,
+        "SRR9729120": 0.49998483791733633
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR9729120": 6870
+      },
+      "files": [
+        {
+          "bytes": 7498135,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE06_Y7XP_c050_r2_R1.fastq.gz",
+          "sha256": "c4e3f0da74c1a695003958ccde2f9237e5aa8d239c1fb74d167df2d749acc2e7"
+        },
+        {
+          "bytes": 8180888,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE06_Y7XP_c050_r2_R2.fastq.gz",
+          "sha256": "08f3825a12b1d2bfa1d1b31e96898e6826fc9868196203a56ef845dc8c806deb"
+        }
+      ],
+      "library_id": "pos_HDE06_Y7XP_c050_r2",
+      "written_bases_by_run": {
+        "SRR15171190": 31592356,
+        "SRR9729120": 2061000
+      },
+      "written_pair_count": 115063,
+      "written_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR9729120": 6870
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.499991880954342,
+        "SRR22121255": 0.4999952847468816
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR22121255": 4119
+      },
+      "files": [
+        {
+          "bytes": 7708433,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE04_F3-7_c050_r2_R1.fastq.gz",
+          "sha256": "81a18aaa41be3c3fd8855378976246b59c6185c61d1fc2b85802fcae8b69370b"
+        },
+        {
+          "bytes": 8340854,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE04_F3-7_c050_r2_R2.fastq.gz",
+          "sha256": "7f3ed68313cbd729852ed4519253979ed46ed98bbb430962d1f8b9656257bb30"
+        }
+      ],
+      "library_id": "pos_HDE04_F3-7_c050_r2",
+      "written_bases_by_run": {
+        "SRR15171190": 31592356,
+        "SRR22121255": 2067738
+      },
+      "written_pair_count": 112312,
+      "written_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR22121255": 4119
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.499991880954342,
+        "SRR31382218": 0.49997644661484525
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR31382218": 5588
+      },
+      "files": [
+        {
+          "bytes": 7332656,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE04_SGI-055_c050_r2_R1.fastq.gz",
+          "sha256": "8c104b4c09324a5c9b4fbdb67e299807780eacaebf050d828be1942f176d987a"
+        },
+        {
+          "bytes": 7920511,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE04_SGI-055_c050_r2_R2.fastq.gz",
+          "sha256": "18eca5c7746fc6ab4398458fd734e7e4b51d8034ea6a558134240b576cf34101"
+        }
+      ],
+      "library_id": "pos_HDE04_SGI-055_c050_r2",
+      "written_bases_by_run": {
+        "SRR15171190": 31592356,
+        "SRR31382218": 1687576
+      },
+      "written_pair_count": 113781,
+      "written_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR31382218": 5588
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.499991880954342,
+        "SRR9729124": 0.49998388868120497
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR9729124": 6879
+      },
+      "files": [
+        {
+          "bytes": 7512143,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE06_Y7FG_c050_r2_R1.fastq.gz",
+          "sha256": "d08f37d3ff15d8c50035f0309fe4c4c127bb8ea2f735b5ccfb22138995dde24e"
+        },
+        {
+          "bytes": 8205054,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE06_Y7FG_c050_r2_R2.fastq.gz",
+          "sha256": "69f2bf3b7f9a9115d11e07f123bba5c4b240c5d2871afa0f049e64bdd4fd57b6"
+        }
+      ],
+      "library_id": "pos_HDE06_Y7FG_c050_r2",
+      "written_bases_by_run": {
+        "SRR15171190": 31592356,
+        "SRR9729124": 2063700
+      },
+      "written_pair_count": 115072,
+      "written_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR9729124": 6879
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR22121293": 10.000027252594009
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR22121293": 128793
+      },
+      "files": [
+        {
+          "bytes": 14201492,
+          "mate": 1,
+          "path": "data/v12b/libraries/outside_Ind63-37_c1000_R1.fastq.gz",
+          "sha256": "096cc46a38888ffa62b24a9fde9236fc655619fb7c8995c1e1916b8fcc6b5c71"
+        },
+        {
+          "bytes": 17058530,
+          "mate": 2,
+          "path": "data/v12b/libraries/outside_Ind63-37_c1000_R2.fastq.gz",
+          "sha256": "a6474fe53fccdbdb40ed8ab6b816efd730855f7b714a12cfd4281c6b322aa016"
+        }
+      ],
+      "library_id": "outside_Ind63-37_c1000",
+      "written_bases_by_run": {
+        "SRR22121293": 38895486
+      },
+      "written_pair_count": 128793,
+      "written_pairs_by_run": {
+        "SRR22121293": 128793
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.000024657842367,
+        "SRR9729124": 0.9999677773624099
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR9729124": 13758
+      },
+      "files": [
+        {
+          "bytes": 7702369,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE06_Y7FG_c100_r1_R1.fastq.gz",
+          "sha256": "bfb806c422a71e15efd225e28489bdacd4315a9b1c2e4678c92ed6a122220a57"
+        },
+        {
+          "bytes": 8519599,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE06_Y7FG_c100_r1_R2.fastq.gz",
+          "sha256": "b61243818751e7fae6ff331743cf4ca72124dc8002d4a512905e5577ac343249"
+        }
+      ],
+      "library_id": "pos_HDE06_Y7FG_c100_r1",
+      "written_bases_by_run": {
+        "SRR15171190": 29929708,
+        "SRR9729124": 4127400
+      },
+      "written_pair_count": 116257,
+      "written_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR9729124": 13758
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.000024657842367,
+        "SRR31382218": 1.000042366466379
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR31382218": 11177
+      },
+      "files": [
+        {
+          "bytes": 7339727,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE04_SGI-055_c100_r1_R1.fastq.gz",
+          "sha256": "f6d62842f92fedcf23cfc924119df6e5479526a472e9bf29820e026b7a2d4713"
+        },
+        {
+          "bytes": 7932870,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE04_SGI-055_c100_r1_R2.fastq.gz",
+          "sha256": "b28e292b5cf5bfa5d83364a7449db1e4e8eb394618c6eeb56f86d1513736a4a2"
+        }
+      ],
+      "library_id": "pos_HDE04_SGI-055_c100_r1",
+      "written_bases_by_run": {
+        "SRR15171190": 29929708,
+        "SRR31382218": 3375454
+      },
+      "written_pair_count": 113676,
+      "written_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR31382218": 11177
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.000024657842367,
+        "SRR9729120": 0.9999696758346727
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR9729120": 13740
+      },
+      "files": [
+        {
+          "bytes": 7693624,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE06_Y7XP_c100_r1_R1.fastq.gz",
+          "sha256": "4ebf88b778e6af650bd69016392b91783f92e0edcb0d1092d266115efaaa0222"
+        },
+        {
+          "bytes": 8463082,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE06_Y7XP_c100_r1_R2.fastq.gz",
+          "sha256": "7fb848f9bbf01d25deb16fe9089a5713b37a6086be20e4cc3080fe16203e79c2"
+        }
+      ],
+      "library_id": "pos_HDE06_Y7XP_c100_r1",
+      "written_bases_by_run": {
+        "SRR15171190": 29929708,
+        "SRR9729120": 4122000
+      },
+      "written_pair_count": 116239,
+      "written_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR9729120": 13740
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.000024657842367,
+        "SRR22121255": 0.9999905694937632
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR22121255": 8238
+      },
+      "files": [
+        {
+          "bytes": 8107854,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE04_F3-7_c100_r1_R1.fastq.gz",
+          "sha256": "af1fa8dc61b5f60c842e99d0cfb356800cca2665db55b7ba3dad3f2e31dd3061"
+        },
+        {
+          "bytes": 8781706,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE04_F3-7_c100_r1_R2.fastq.gz",
+          "sha256": "9b69cb0df975c71fa9574bf54d63979a5a8237f087f6cdebbd870fafecc49eaf"
+        }
+      ],
+      "library_id": "pos_HDE04_F3-7_c100_r1",
+      "written_bases_by_run": {
+        "SRR15171190": 29929708,
+        "SRR22121255": 4135476
+      },
+      "written_pair_count": 110737,
+      "written_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR22121255": 8238
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.74997549251033,
+        "SRR31382218": 0.24998822330742262
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR31382218": 2794
+      },
+      "files": [
+        {
+          "bytes": 7323022,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE04_SGI-055_c025_r3_R1.fastq.gz",
+          "sha256": "75eb8bf501df0283b2c3caec34ede5dd34c946badcf4d64ae679025060c9949d"
+        },
+        {
+          "bytes": 7912050,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE04_SGI-055_c025_r3_R2.fastq.gz",
+          "sha256": "6eb68bd40145412037813fdf13ed1dc93afab080b37fd8a370d79301002209cd"
+        }
+      ],
+      "library_id": "pos_HDE04_SGI-055_c025_r3",
+      "written_bases_by_run": {
+        "SRR15171190": 32423680,
+        "SRR31382218": 843788
+      },
+      "written_pair_count": 113834,
+      "written_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR31382218": 2794
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.74997549251033,
+        "SRR9729124": 0.2500282856611928
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR9729124": 3440
+      },
+      "files": [
+        {
+          "bytes": 7407747,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE06_Y7FG_c025_r3_R1.fastq.gz",
+          "sha256": "7aba740aad5fa974151fc60877b6887eba2209b77d5914e3f9c92af2a78a2e43"
+        },
+        {
+          "bytes": 8054097,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE06_Y7FG_c025_r3_R2.fastq.gz",
+          "sha256": "31b080a37d3289860bcb0ae666f285df1580dbe1a5ca5b3e60df3980f850b465"
+        }
+      ],
+      "library_id": "pos_HDE06_Y7FG_c025_r3",
+      "written_bases_by_run": {
+        "SRR15171190": 32423680,
+        "SRR9729124": 1032000
+      },
+      "written_pair_count": 114480,
+      "written_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR9729124": 3440
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.74997549251033,
+        "SRR9729120": 0.24999241895866817
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR9729120": 3435
+      },
+      "files": [
+        {
+          "bytes": 7410871,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE06_Y7XP_c025_r3_R1.fastq.gz",
+          "sha256": "4ff68cc802ec5f0569937ec83e5523f0a0c6d5d4c19634e8481dec2c467d950f"
+        },
+        {
+          "bytes": 8046026,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE06_Y7XP_c025_r3_R2.fastq.gz",
+          "sha256": "d61a61fc6a0d1a2a4d9bb257d71ed6e7fac0445b238d284a353f6cb84ca6c41e"
+        }
+      ],
+      "library_id": "pos_HDE06_Y7XP_c025_r3",
+      "written_bases_by_run": {
+        "SRR15171190": 32423680,
+        "SRR9729120": 1030500
+      },
+      "written_pair_count": 114475,
+      "written_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR9729120": 3435
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.74997549251033,
+        "SRR22121255": 0.25005833614434964
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR22121255": 2060
+      },
+      "files": [
+        {
+          "bytes": 7509522,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE04_F3-7_c025_r3_R1.fastq.gz",
+          "sha256": "c12bb26a66225828153e35603cf9e8da413c46cbf7a7ae8fa1d639cb75b92284"
+        },
+        {
+          "bytes": 8118884,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE04_F3-7_c025_r3_R2.fastq.gz",
+          "sha256": "392e79c3e090f4555c46cea350b4d1583645d18ed34bfced5da5ce8fdb8de9ae"
+        }
+      ],
+      "library_id": "pos_HDE04_F3-7_c025_r3",
+      "written_bases_by_run": {
+        "SRR15171190": 32423680,
+        "SRR22121255": 1034120
+      },
+      "written_pair_count": 113100,
+      "written_pairs_by_run": {
+        "SRR15171190": 111040,
+        "SRR22121255": 2060
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.999959104066319
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 113887
+      },
+      "files": [
+        {
+          "bytes": 7317496,
+          "mate": 1,
+          "path": "data/v12b/libraries/background_DSM18205_c1000_R1.fastq.gz",
+          "sha256": "e4fb78706f7fb8c648a94fc28ca4c62dd3cf1e22daa2b8d5c6740b58d4aa87ca"
+        },
+        {
+          "bytes": 7903043,
+          "mate": 2,
+          "path": "data/v12b/libraries/background_DSM18205_c1000_R2.fastq.gz",
+          "sha256": "0114ce3427940ce490004106c876738d6f067ecebf8f62c78a5dd9c676476e2d"
+        }
+      ],
+      "library_id": "background_DSM18205_c1000",
+      "written_bases_by_run": {
+        "SRR15171190": 33255004
+      },
+      "written_pair_count": 113887,
+      "written_pairs_by_run": {
+        "SRR15171190": 113887
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.499991880954342,
+        "SRR22121255": 0.4999952847468816
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR22121255": 4119
+      },
+      "files": [
+        {
+          "bytes": 7712146,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE04_F3-7_c050_r1_R1.fastq.gz",
+          "sha256": "c4e81d744cdc3e0b5d76f73f93f7cdf88bac06ca766b402f7b3339d8d4ea9cf1"
+        },
+        {
+          "bytes": 8339919,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE04_F3-7_c050_r1_R2.fastq.gz",
+          "sha256": "177c0987c91f741fbe673c02c47ecda699d3220531d787df4045a421ff6fec6c"
+        }
+      ],
+      "library_id": "pos_HDE04_F3-7_c050_r1",
+      "written_bases_by_run": {
+        "SRR15171190": 31592356,
+        "SRR22121255": 2067738
+      },
+      "written_pair_count": 112312,
+      "written_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR22121255": 4119
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.499991880954342,
+        "SRR9729120": 0.49998483791733633
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR9729120": 6870
+      },
+      "files": [
+        {
+          "bytes": 7505514,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE06_Y7XP_c050_r1_R1.fastq.gz",
+          "sha256": "04293a3db4cc984765aba5759aadbf656cd905a1b3d15e4fa9e585d8a128b8e1"
+        },
+        {
+          "bytes": 8189510,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE06_Y7XP_c050_r1_R2.fastq.gz",
+          "sha256": "77cb442e8c9c9ecf995e59243a61b0d5e7952bc817812b8cd6ef050266071164"
+        }
+      ],
+      "library_id": "pos_HDE06_Y7XP_c050_r1",
+      "written_bases_by_run": {
+        "SRR15171190": 31592356,
+        "SRR9729120": 2061000
+      },
+      "written_pair_count": 115063,
+      "written_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR9729120": 6870
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.499991880954342,
+        "SRR9729124": 0.49998388868120497
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR9729124": 6879
+      },
+      "files": [
+        {
+          "bytes": 7512263,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE06_Y7FG_c050_r1_R1.fastq.gz",
+          "sha256": "f2d27b82fdd8d37e7aae637702f02eb91975abf69eef9f0114b94fb17c9127c8"
+        },
+        {
+          "bytes": 8210394,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE06_Y7FG_c050_r1_R2.fastq.gz",
+          "sha256": "ef241622d6f0a88074899b7d7a06e2f768ba6fba548a47df6d00368f8fd5b436"
+        }
+      ],
+      "library_id": "pos_HDE06_Y7FG_c050_r1",
+      "written_bases_by_run": {
+        "SRR15171190": 31592356,
+        "SRR9729124": 2063700
+      },
+      "written_pair_count": 115072,
+      "written_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR9729124": 6879
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.499991880954342,
+        "SRR31382218": 0.49997644661484525
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR31382218": 5588
+      },
+      "files": [
+        {
+          "bytes": 7326124,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE04_SGI-055_c050_r1_R1.fastq.gz",
+          "sha256": "4d8e4a9a5b83c5bccaa46b9104a9d37657f41638237372d3f0aee60c5ac60c48"
+        },
+        {
+          "bytes": 7912229,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE04_SGI-055_c050_r1_R2.fastq.gz",
+          "sha256": "d73deb4ea35afdc922f6f59526650b99bbbaa24756deb865168337847942d0b0"
+        }
+      ],
+      "library_id": "pos_HDE04_SGI-055_c050_r1",
+      "written_bases_by_run": {
+        "SRR15171190": 31592356,
+        "SRR31382218": 1687576
+      },
+      "written_pair_count": 113781,
+      "written_pairs_by_run": {
+        "SRR15171190": 108193,
+        "SRR31382218": 5588
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.000024657842367,
+        "SRR9729120": 0.9999696758346727
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR9729120": 13740
+      },
+      "files": [
+        {
+          "bytes": 7685694,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE06_Y7XP_c100_r3_R1.fastq.gz",
+          "sha256": "6f5c7840301e8f3c4d456cd8ebe12964c2ddabdb81d84dead216fb336ffb02f5"
+        },
+        {
+          "bytes": 8468594,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE06_Y7XP_c100_r3_R2.fastq.gz",
+          "sha256": "1519a4c5501c25eb47861cfa62fdc2711cdf725935afbfe18a8d2ba850455ae0"
+        }
+      ],
+      "library_id": "pos_HDE06_Y7XP_c100_r3",
+      "written_bases_by_run": {
+        "SRR15171190": 29929708,
+        "SRR9729120": 4122000
+      },
+      "written_pair_count": 116239,
+      "written_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR9729120": 13740
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.000024657842367,
+        "SRR31382218": 1.000042366466379
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR31382218": 11177
+      },
+      "files": [
+        {
+          "bytes": 7344019,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE04_SGI-055_c100_r3_R1.fastq.gz",
+          "sha256": "f6495fef5a5f70d89786e2f8450e9be3a77aaa9e97a5dc6f00155f975f293a63"
+        },
+        {
+          "bytes": 7931889,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE04_SGI-055_c100_r3_R2.fastq.gz",
+          "sha256": "682744ba1a30da85ae6ee89867feeafc44bd9a9a24b60ecabaa476120cbc8d3e"
+        }
+      ],
+      "library_id": "pos_HDE04_SGI-055_c100_r3",
+      "written_bases_by_run": {
+        "SRR15171190": 29929708,
+        "SRR31382218": 3375454
+      },
+      "written_pair_count": 113676,
+      "written_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR31382218": 11177
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.000024657842367,
+        "SRR9729124": 0.9999677773624099
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR9729124": 13758
+      },
+      "files": [
+        {
+          "bytes": 7696322,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE06_Y7FG_c100_r3_R1.fastq.gz",
+          "sha256": "cad23559cac758b6f8e9baad07738b648ccead16cb1d1d496c39cc35580ca575"
+        },
+        {
+          "bytes": 8508023,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE06_Y7FG_c100_r3_R2.fastq.gz",
+          "sha256": "631e7bedde9c73a420c749f52cca85b857065c055f0e61cdeb00d44fc39a6b0c"
+        }
+      ],
+      "library_id": "pos_HDE06_Y7FG_c100_r3",
+      "written_bases_by_run": {
+        "SRR15171190": 29929708,
+        "SRR9729124": 4127400
+      },
+      "written_pair_count": 116257,
+      "written_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR9729124": 13758
+      }
+    },
+    {
+      "achieved_coverage_by_run": {
+        "SRR15171190": 9.000024657842367,
+        "SRR22121255": 0.9999905694937632
+      },
+      "all_pass": true,
+      "expected_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR22121255": 8238
+      },
+      "files": [
+        {
+          "bytes": 8111139,
+          "mate": 1,
+          "path": "data/v12b/libraries/pos_HDE04_F3-7_c100_r3_R1.fastq.gz",
+          "sha256": "84a0a7112f646d65ab65ef43704e76f88755d6c433339a5165ed378cae2f04e1"
+        },
+        {
+          "bytes": 8781534,
+          "mate": 2,
+          "path": "data/v12b/libraries/pos_HDE04_F3-7_c100_r3_R2.fastq.gz",
+          "sha256": "28f3bfc40dcef4d3c23384892a2cb78b2829c5700f9c1cdd571baad0e451350d"
+        }
+      ],
+      "library_id": "pos_HDE04_F3-7_c100_r3",
+      "written_bases_by_run": {
+        "SRR15171190": 29929708,
+        "SRR22121255": 4135476
+      },
+      "written_pair_count": 110737,
+      "written_pairs_by_run": {
+        "SRR15171190": 102499,
+        "SRR22121255": 8238
+      }
+    }
+  ],
+  "panel_sha256": "b8ebafd49291428ba9e3ff951fd42d10b5d3ac8697c5e21f3d558e42ae7f93d5",
+  "schema_version": 1,
+  "source_file_audits": [
+    {
+      "all_pass": true,
+      "files": [
+        {
+          "all_pass": true,
+          "expected_bytes": 269519257,
+          "expected_md5": "f2aceb944aa55030e1a8010e5ab8dc95",
+          "observed_bytes": 269519257,
+          "observed_md5": "f2aceb944aa55030e1a8010e5ab8dc95",
+          "path": "data/v12b/source_reads/SRR15171190_1.fastq.gz"
+        },
+        {
+          "all_pass": true,
+          "expected_bytes": 290916187,
+          "expected_md5": "5c3bc7f9e412bf3d7caeeb8e5c051b15",
+          "observed_bytes": 290916187,
+          "observed_md5": "5c3bc7f9e412bf3d7caeeb8e5c051b15",
+          "path": "data/v12b/source_reads/SRR15171190_2.fastq.gz"
+        }
+      ],
+      "run_accession": "SRR15171190"
+    },
+    {
+      "all_pass": true,
+      "files": [
+        {
+          "all_pass": true,
+          "expected_bytes": 86255083,
+          "expected_md5": "39b46ffbfd557c1a1faa87554d8296c4",
+          "observed_bytes": 86255083,
+          "observed_md5": "39b46ffbfd557c1a1faa87554d8296c4",
+          "path": "data/v12b/source_reads/SRR22121255_1.fastq.gz"
+        },
+        {
+          "all_pass": true,
+          "expected_bytes": 95030857,
+          "expected_md5": "8068cc665b838f2895a30661ed61a975",
+          "observed_bytes": 95030857,
+          "observed_md5": "8068cc665b838f2895a30661ed61a975",
+          "path": "data/v12b/source_reads/SRR22121255_2.fastq.gz"
+        }
+      ],
+      "run_accession": "SRR22121255"
+    },
+    {
+      "all_pass": true,
+      "files": [
+        {
+          "all_pass": true,
+          "expected_bytes": 80667885,
+          "expected_md5": "9fc96baa523b7d358d915f7671fc19b0",
+          "observed_bytes": 80667885,
+          "observed_md5": "9fc96baa523b7d358d915f7671fc19b0",
+          "path": "data/v12a3/reads/SRR22121293_1.fastq.gz"
+        },
+        {
+          "all_pass": true,
+          "expected_bytes": 96582849,
+          "expected_md5": "b901f60d73e400e2a96e2d3cc64e3ed9",
+          "observed_bytes": 96582849,
+          "observed_md5": "b901f60d73e400e2a96e2d3cc64e3ed9",
+          "path": "data/v12a3/reads/SRR22121293_2.fastq.gz"
+        }
+      ],
+      "run_accession": "SRR22121293"
+    },
+    {
+      "all_pass": true,
+      "files": [
+        {
+          "all_pass": true,
+          "expected_bytes": 205526752,
+          "expected_md5": "7c7a6db0dfd745663b3c28684ccde167",
+          "observed_bytes": 205526752,
+          "observed_md5": "7c7a6db0dfd745663b3c28684ccde167",
+          "path": "data/v12b/source_reads/SRR31382218_1.fastq.gz"
+        },
+        {
+          "all_pass": true,
+          "expected_bytes": 221239539,
+          "expected_md5": "26f0e82971f2f4df9ace1f3e032af8c3",
+          "observed_bytes": 221239539,
+          "observed_md5": "26f0e82971f2f4df9ace1f3e032af8c3",
+          "path": "data/v12b/source_reads/SRR31382218_2.fastq.gz"
+        }
+      ],
+      "run_accession": "SRR31382218"
+    },
+    {
+      "all_pass": true,
+      "files": [
+        {
+          "all_pass": true,
+          "expected_bytes": 954591470,
+          "expected_md5": "5c592fde673b4508a8558e96d201e4ea",
+          "observed_bytes": 954591470,
+          "observed_md5": "5c592fde673b4508a8558e96d201e4ea",
+          "path": "data/v12a3/reads/SRR9729120_1.fastq.gz"
+        },
+        {
+          "all_pass": true,
+          "expected_bytes": 1170404782,
+          "expected_md5": "120dbf1e73339c15775ad41aefb4c5a4",
+          "observed_bytes": 1170404782,
+          "observed_md5": "120dbf1e73339c15775ad41aefb4c5a4",
+          "path": "data/v12a3/reads/SRR9729120_2.fastq.gz"
+        }
+      ],
+      "run_accession": "SRR9729120"
+    },
+    {
+      "all_pass": true,
+      "files": [
+        {
+          "all_pass": true,
+          "expected_bytes": 935523175,
+          "expected_md5": "7d2cd24ef81cc8d3df1337af9338d58a",
+          "observed_bytes": 935523175,
+          "observed_md5": "7d2cd24ef81cc8d3df1337af9338d58a",
+          "path": "data/v12a3/reads/SRR9729124_1.fastq.gz"
+        },
+        {
+          "all_pass": true,
+          "expected_bytes": 1175961910,
+          "expected_md5": "decc3e5591be1ed3788150a578eebcec",
+          "observed_bytes": 1175961910,
+          "observed_md5": "decc3e5591be1ed3788150a578eebcec",
+          "path": "data/v12a3/reads/SRR9729124_2.fastq.gz"
+        }
+      ],
+      "run_accession": "SRR9729124"
+    }
+  ],
+  "source_stream_audits": [
+    {
+      "all_pass": true,
+      "discordant_pair_ids": 0,
+      "expected_base_count": 1216614204,
+      "expected_pair_count": 4166487,
+      "parsed_base_count": 1216614204,
+      "parsed_pair_count": 4166487,
+      "run_accession": "SRR15171190",
+      "selected_events": 3974671,
+      "written_events": 3974671
+    },
+    {
+      "all_pass": true,
+      "discordant_pair_ids": 0,
+      "expected_base_count": 238698490,
+      "expected_pair_count": 475495,
+      "parsed_base_count": 238698490,
+      "parsed_pair_count": 475495,
+      "run_accession": "SRR22121255",
+      "selected_events": 43251,
+      "written_events": 43251
+    },
+    {
+      "all_pass": true,
+      "discordant_pair_ids": 0,
+      "expected_base_count": 216622788,
+      "expected_pair_count": 717294,
+      "parsed_base_count": 216622788,
+      "parsed_pair_count": 717294,
+      "run_accession": "SRR22121293",
+      "selected_events": 128793,
+      "written_events": 128793
+    },
+    {
+      "all_pass": true,
+      "discordant_pair_ids": 0,
+      "expected_base_count": 868730180,
+      "expected_pair_count": 2876590,
+      "parsed_base_count": 868730180,
+      "parsed_pair_count": 2876590,
+      "run_accession": "SRR31382218",
+      "selected_events": 58677,
+      "written_events": 58677
+    },
+    {
+      "all_pass": true,
+      "discordant_pair_ids": 0,
+      "expected_base_count": 3591956400,
+      "expected_pair_count": 11973188,
+      "parsed_base_count": 3591956400,
+      "parsed_pair_count": 11973188,
+      "run_accession": "SRR9729120",
+      "selected_events": 72135,
+      "written_events": 72135
+    },
+    {
+      "all_pass": true,
+      "discordant_pair_ids": 0,
+      "expected_base_count": 3477261900,
+      "expected_pair_count": 11590873,
+      "parsed_base_count": 3477261900,
+      "parsed_pair_count": 11590873,
+      "run_accession": "SRR9729124",
+      "selected_events": 72231,
+      "written_events": 72231
+    }
+  ]
+}

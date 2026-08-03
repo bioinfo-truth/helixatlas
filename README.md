@@ -380,3 +380,16 @@ and the exact outside control also passed (0.8725, margin 0.7342); all three
 covered 100/100 assembly bins. The missing empirical strata are therefore
 recovered with alias provenance retained, authorizing a consolidated V12b
 caller validation but still no open-world claim.
+
+V12b then froze a six-unit empirical panel and 38-library blocked depth design
+before downloading the remaining FASTQs or running the caller. All 12 source
+files, 31,799,927 parsed source pairs, 4,349,758 selected/materialized pair
+events and 38 library manifests reconciled. The unchanged
+`sparse_o8_t8_c050` caller detected every biological unit in all three 1.0x and
+all three 0.5x technical downsamplings; the exploratory 0.25x arm called 11/12,
+with one F3-7 replicate falling to five occupied anchors and five phased
+fragments. There were zero absent-label calls in 40 opportunities, including
+both 10x empirical controls, and the independent string oracle matched all
+9,462 library-by-anchor counts. All closed-panel gates pass, authorizing a
+broader empirical specificity/titration stage but not terminal-strain or
+open-world claims. See `docs/kmer-sphere-v12b-findings.md`.
