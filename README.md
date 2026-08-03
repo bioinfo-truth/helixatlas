@@ -67,6 +67,11 @@ uv run python kmer_sphere_v11_validation.py --prepare-panel
 uv run python kmer_sphere_v11_validation.py
 uv run python kmer_sphere_v12a_metadata_audit.py --freeze-contract
 uv run python kmer_sphere_v12a_metadata_audit.py
+uv run python kmer_sphere_v12a2_data_recovery.py --freeze-contract
+uv run python kmer_sphere_v12a2_data_recovery.py
+uv run python kmer_sphere_v12a3_identity_audit.py --freeze-panel
+scripts/download_v12a3_identity_panel.sh
+uv run python kmer_sphere_v12a3_identity_audit.py
 ```
 
 Run these commands from the repository root.
@@ -172,6 +177,12 @@ Outputs:
 - `results/kmer_sphere_v12a_contract.json`
 - `results/kmer_sphere_v12a_sra_raw.json.gz`
 - `results/kmer_sphere_v12a_metadata_audit.json`
+- `results/kmer_sphere_v12a2_contract.json`
+- `results/kmer_sphere_v12a2_ena_raw.json.gz`
+- `results/kmer_sphere_v12a2_recovery.json`
+- `results/kmer_sphere_v12a2_acquisition_spec.json`
+- `results/kmer_sphere_v12a3_panel.json`
+- `results/kmer_sphere_v12a3_identity.json`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -231,6 +242,13 @@ The frozen v12a empirical-FASTQ metadata audit is specified in
 [`docs/kmer-sphere-v12a-preregistration.md`](docs/kmer-sphere-v12a-preregistration.md).
 Its completed availability findings are summarized in
 [`docs/kmer-sphere-v12a-findings.md`](docs/kmer-sphere-v12a-findings.md).
+The exact-BioSample recovery extension is specified and reported in
+[`docs/kmer-sphere-v12a2-preregistration.md`](docs/kmer-sphere-v12a2-preregistration.md)
+and [`docs/kmer-sphere-v12a2-findings.md`](docs/kmer-sphere-v12a2-findings.md).
+The frozen strain-alias identity adjudication is specified in
+[`docs/kmer-sphere-v12a3-preregistration.md`](docs/kmer-sphere-v12a3-preregistration.md).
+Its completed findings are summarized in
+[`docs/kmer-sphere-v12a3-findings.md`](docs/kmer-sphere-v12a3-findings.md).
 
 This remains a mechanism research project, not a validated strain caller.
 Flow–Band v1 produced highly specific local branch calls on held-out genomic
@@ -350,3 +368,15 @@ units and the exact DSM 18205 background. No HDE06 unit was eligible and the
 outside-both control was WGA rather than WGS. The balanced empirical V12b panel
 is therefore not authorized. The result is a public-data availability stop,
 not a caller failure, and no reads were downloaded or scanned.
+
+V12a2 independently queried ENA by exact NCBI BioSample across all five frozen
+HDE06 members and 20 newly ranked outside-both candidates. It recovered four
+eligible outside controls but still zero exact-BioSample HDE06 WGS units. A
+separately preregistered V12a3 identity audit then tested paired Illumina WGS
+found under the same Y7FG and Y7XP strain names but different BioSamples. Both
+aliases were unique best matches to their declared frozen assemblies
+(21-mer containment 0.9010 and 0.8975; next-best margins 0.4369 and 0.4380),
+and the exact outside control also passed (0.8725, margin 0.7342); all three
+covered 100/100 assembly bins. The missing empirical strata are therefore
+recovered with alias provenance retained, authorizing a consolidated V12b
+caller validation but still no open-world claim.

@@ -1,0 +1,329 @@
+{
+  "advance_to_caller_validation": true,
+  "advance_to_open_world_claim": false,
+  "assemblies": {
+    "GCF_016803185.1": {
+      "observed_bases": 4127533,
+      "path": "data/ncbi/v6b_catalog_delta/GCF_016803185.1/GCF_016803185.1_genomic.fna.gz",
+      "sequence_count": 155,
+      "sha256": "03edb3d0bde3cc63f72339107e04906a4da6b980e004a33729271f1cce69cdbf",
+      "unique_canonical_21mers": 4060941
+    },
+    "GCF_016803255.1": {
+      "observed_bases": 4122125,
+      "path": "data/ncbi/v6b_catalog_delta/GCF_016803255.1/GCF_016803255.1_genomic.fna.gz",
+      "sequence_count": 181,
+      "sha256": "c5180ce578743fc696a4d0fe1c09fbafadbdf80fe9b53a59eaa9772457404751",
+      "unique_canonical_21mers": 4031502
+    },
+    "GCF_019127575.1": {
+      "observed_bases": 4205061,
+      "path": "data/ncbi/v6b_catalog_delta/GCF_019127575.1/GCF_019127575.1_genomic.fna.gz",
+      "sequence_count": 389,
+      "sha256": "aa626d097fcf639977af246d81ccd74f1255c0004e3db9d1a8d86fe438d8e365",
+      "unique_canonical_21mers": 4135950
+    },
+    "GCF_019249655.2": {
+      "observed_bases": 4353831,
+      "path": "data/ncbi/refseq/bacteria/GCF_019249655.2/GCF_019249655.2_ASM1924965v2_genomic.fna.gz",
+      "sequence_count": 2,
+      "sha256": "81b6f4bc1bf9d59c6a61d376c78b3191d015ba7217a5fda8047ebf6cee9b98ff",
+      "unique_canonical_21mers": 4028986
+    },
+    "GCF_026015505.1": {
+      "observed_bases": 3889538,
+      "path": "data/ncbi/refseq/bacteria/GCF_026015505.1/GCF_026015505.1_ASM2601550v1_genomic.fna.gz",
+      "sequence_count": 2,
+      "sha256": "5d9e7244abc6fd995bbdbe9df91957d99eb9acf512d0f0adc3d86f8bb96bb1f9",
+      "unique_canonical_21mers": 3746190
+    },
+    "GCF_051861805.1": {
+      "observed_bases": 3753255,
+      "path": "data/ncbi/refseq/bacteria/GCF_051861805.1/GCF_051861805.1_ASM5186180v1_genomic.fna.gz",
+      "sequence_count": 3,
+      "sha256": "7e14ef64b2a5f035bbde9ca712035c8019ce0bc53595ba4b2b656ba29ab01036",
+      "unique_canonical_21mers": 3640034
+    }
+  },
+  "experiment": "kmer_sphere_v12a3_strain_alias_identity_adjudication",
+  "hde06_alias_stratum_recovered": true,
+  "limitations": [
+    "Sequence compatibility does not merge or erase distinct BioSample records.",
+    "The identity sample is deterministic but does not replace full read-to-assembly contamination analysis.",
+    "V12a3 evaluates identity only and does not run the neighborhood caller."
+  ],
+  "outside_both_stratum_recovered": true,
+  "panel_sha256": "3d43fcad0e4a4cef5ebdbb87d4d731ef5eec4d9390d33489bbdb9fceed45797a",
+  "runs": [
+    {
+      "all_pass": true,
+      "assembly_biosample": "SAMN12329126",
+      "assembly_match_fractions": {
+        "GCF_016803185.1": 0.9010117254096346,
+        "GCF_016803255.1": 0.46411190337464153,
+        "GCF_019127575.1": 0.43139014667360237,
+        "GCF_019249655.2": 0.4096999738180399,
+        "GCF_026015505.1": 0.11959177684876145,
+        "GCF_051861805.1": 0.46102100104027705
+      },
+      "ena_read_count": 11590873,
+      "files": [
+        {
+          "expected_md5": "7d2cd24ef81cc8d3df1337af9338d58a",
+          "expected_size": 935523175,
+          "observed_md5": "7d2cd24ef81cc8d3df1337af9338d58a",
+          "observed_size": 935523175,
+          "path": "data/v12a3/reads/SRR9729124_1.fastq.gz"
+        },
+        {
+          "expected_md5": "decc3e5591be1ed3788150a578eebcec",
+          "expected_size": 1175961910,
+          "observed_md5": "decc3e5591be1ed3788150a578eebcec",
+          "observed_size": 1175961910,
+          "path": "data/v12a3/reads/SRR9729124_2.fastq.gz"
+        }
+      ],
+      "gates": {
+        "bin_breadth_at_least_095": true,
+        "ena_spot_count_exact": true,
+        "fastq_md5_exact": true,
+        "file_sizes_exact": true,
+        "next_best_margin_at_least_002": true,
+        "pair_ids_exact": true,
+        "sample_pairs_sufficient": true,
+        "target_is_unique_best": true,
+        "target_match_at_least_080": true
+      },
+      "next_best_margin": 0.43689982203499306,
+      "next_best_match_fraction": 0.46411190337464153,
+      "pair_metrics": {
+        "discordant_pair_ids": 0,
+        "sampled_pairs": 50000,
+        "sampling_stride": 231,
+        "total_pairs": 11590873
+      },
+      "provenance": "strain_alias",
+      "ranked_assemblies": [
+        {
+          "accession": "GCF_016803185.1",
+          "match_fraction": 0.9010117254096346
+        },
+        {
+          "accession": "GCF_016803255.1",
+          "match_fraction": 0.46411190337464153
+        },
+        {
+          "accession": "GCF_051861805.1",
+          "match_fraction": 0.46102100104027705
+        },
+        {
+          "accession": "GCF_019127575.1",
+          "match_fraction": 0.43139014667360237
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "match_fraction": 0.4096999738180399
+        },
+        {
+          "accession": "GCF_026015505.1",
+          "match_fraction": 0.11959177684876145
+        }
+      ],
+      "run_accession": "SRR9729124",
+      "run_biosample": "SAMN12328921",
+      "sample_read_kmers": 12997499,
+      "sample_unique_read_kmers": 4829546,
+      "strain": "Y7FG",
+      "target_assembly": "GCF_016803185.1",
+      "target_marker_breadth": {
+        "bin_breadth": 1.0,
+        "median_marker_fraction": 0.925,
+        "minimum_marker_fraction": 0.2672727272727273,
+        "supported_bins": 100,
+        "total_bins": 100
+      },
+      "target_match_fraction": 0.9010117254096346
+    },
+    {
+      "all_pass": true,
+      "assembly_biosample": "SAMN12329125",
+      "assembly_match_fractions": {
+        "GCF_016803185.1": 0.4389577926087152,
+        "GCF_016803255.1": 0.8974875755956578,
+        "GCF_019127575.1": 0.42818173040340896,
+        "GCF_019249655.2": 0.4361351187391831,
+        "GCF_026015505.1": 0.13992085464976048,
+        "GCF_051861805.1": 0.4595372762905166
+      },
+      "ena_read_count": 11973188,
+      "files": [
+        {
+          "expected_md5": "5c592fde673b4508a8558e96d201e4ea",
+          "expected_size": 954591470,
+          "observed_md5": "5c592fde673b4508a8558e96d201e4ea",
+          "observed_size": 954591470,
+          "path": "data/v12a3/reads/SRR9729120_1.fastq.gz"
+        },
+        {
+          "expected_md5": "120dbf1e73339c15775ad41aefb4c5a4",
+          "expected_size": 1170404782,
+          "observed_md5": "120dbf1e73339c15775ad41aefb4c5a4",
+          "observed_size": 1170404782,
+          "path": "data/v12a3/reads/SRR9729120_2.fastq.gz"
+        }
+      ],
+      "gates": {
+        "bin_breadth_at_least_095": true,
+        "ena_spot_count_exact": true,
+        "fastq_md5_exact": true,
+        "file_sizes_exact": true,
+        "next_best_margin_at_least_002": true,
+        "pair_ids_exact": true,
+        "sample_pairs_sufficient": true,
+        "target_is_unique_best": true,
+        "target_match_at_least_080": true
+      },
+      "next_best_margin": 0.43795029930514123,
+      "next_best_match_fraction": 0.4595372762905166,
+      "pair_metrics": {
+        "discordant_pair_ids": 0,
+        "sampled_pairs": 50000,
+        "sampling_stride": 239,
+        "total_pairs": 11973188
+      },
+      "provenance": "strain_alias",
+      "ranked_assemblies": [
+        {
+          "accession": "GCF_016803255.1",
+          "match_fraction": 0.8974875755956578
+        },
+        {
+          "accession": "GCF_051861805.1",
+          "match_fraction": 0.4595372762905166
+        },
+        {
+          "accession": "GCF_016803185.1",
+          "match_fraction": 0.4389577926087152
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "match_fraction": 0.4361351187391831
+        },
+        {
+          "accession": "GCF_019127575.1",
+          "match_fraction": 0.42818173040340896
+        },
+        {
+          "accession": "GCF_026015505.1",
+          "match_fraction": 0.13992085464976048
+        }
+      ],
+      "run_accession": "SRR9729120",
+      "run_biosample": "SAMN12328920",
+      "sample_read_kmers": 12997605,
+      "sample_unique_read_kmers": 4747027,
+      "strain": "Y7XP",
+      "target_assembly": "GCF_016803255.1",
+      "target_marker_breadth": {
+        "bin_breadth": 1.0,
+        "median_marker_fraction": 0.9,
+        "minimum_marker_fraction": 0.225,
+        "supported_bins": 100,
+        "total_bins": 100
+      },
+      "target_match_fraction": 0.8974875755956578
+    },
+    {
+      "all_pass": true,
+      "assembly_biosample": "SAMN31497810",
+      "assembly_match_fractions": {
+        "GCF_016803185.1": 0.12199190839694657,
+        "GCF_016803255.1": 0.1335324427480916,
+        "GCF_019127575.1": 0.1349822900763359,
+        "GCF_019249655.2": 0.13834702290076337,
+        "GCF_026015505.1": 0.8725075572519084,
+        "GCF_051861805.1": 0.12787526717557252
+      },
+      "ena_read_count": 717294,
+      "files": [
+        {
+          "expected_md5": "9fc96baa523b7d358d915f7671fc19b0",
+          "expected_size": 80667885,
+          "observed_md5": "9fc96baa523b7d358d915f7671fc19b0",
+          "observed_size": 80667885,
+          "path": "data/v12a3/reads/SRR22121293_1.fastq.gz"
+        },
+        {
+          "expected_md5": "b901f60d73e400e2a96e2d3cc64e3ed9",
+          "expected_size": 96582849,
+          "observed_md5": "b901f60d73e400e2a96e2d3cc64e3ed9",
+          "observed_size": 96582849,
+          "path": "data/v12a3/reads/SRR22121293_2.fastq.gz"
+        }
+      ],
+      "gates": {
+        "bin_breadth_at_least_095": true,
+        "ena_spot_count_exact": true,
+        "fastq_md5_exact": true,
+        "file_sizes_exact": true,
+        "next_best_margin_at_least_002": true,
+        "pair_ids_exact": true,
+        "sample_pairs_sufficient": true,
+        "target_is_unique_best": true,
+        "target_match_at_least_080": true
+      },
+      "next_best_margin": 0.734160534351145,
+      "next_best_match_fraction": 0.13834702290076337,
+      "pair_metrics": {
+        "discordant_pair_ids": 0,
+        "sampled_pairs": 50000,
+        "sampling_stride": 14,
+        "total_pairs": 717294
+      },
+      "provenance": "exact_biosample_outside_both",
+      "ranked_assemblies": [
+        {
+          "accession": "GCF_026015505.1",
+          "match_fraction": 0.8725075572519084
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "match_fraction": 0.13834702290076337
+        },
+        {
+          "accession": "GCF_019127575.1",
+          "match_fraction": 0.1349822900763359
+        },
+        {
+          "accession": "GCF_016803255.1",
+          "match_fraction": 0.1335324427480916
+        },
+        {
+          "accession": "GCF_051861805.1",
+          "match_fraction": 0.12787526717557252
+        },
+        {
+          "accession": "GCF_016803185.1",
+          "match_fraction": 0.12199190839694657
+        }
+      ],
+      "run_accession": "SRR22121293",
+      "run_biosample": "SAMN31497810",
+      "sample_read_kmers": 13100000,
+      "sample_unique_read_kmers": 5168858,
+      "strain": "Ind63-37",
+      "target_assembly": "GCF_026015505.1",
+      "target_marker_breadth": {
+        "bin_breadth": 1.0,
+        "median_marker_fraction": 0.94,
+        "minimum_marker_fraction": 0.82,
+        "supported_bins": 100,
+        "total_bins": 100
+      },
+      "target_match_fraction": 0.8725075572519084
+    }
+  ],
+  "schema_version": 1,
+  "status": "complete",
+  "v12b_empirical_panel_recovered": true
+}

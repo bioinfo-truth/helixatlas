@@ -1,0 +1,125 @@
+{
+  "alias_metadata_caveat": "strain/organism/owner agree, but BioSample, collection date and BioProject differ; sequence identity is required",
+  "assemblies": [
+    {
+      "accession": "GCF_016803185.1",
+      "biosample": "SAMN12329126",
+      "genome_size": 4127533,
+      "strain": "Y7FG"
+    },
+    {
+      "accession": "GCF_016803255.1",
+      "biosample": "SAMN12329125",
+      "genome_size": 4122125,
+      "strain": "Y7XP"
+    },
+    {
+      "accession": "GCF_019127575.1",
+      "biosample": "SAMN19732073",
+      "genome_size": 4205061,
+      "strain": "MSK.21.44"
+    },
+    {
+      "accession": "GCF_019249655.2",
+      "biosample": "SAMN19158400",
+      "genome_size": 4353831,
+      "strain": "HDE06"
+    },
+    {
+      "accession": "GCF_051861805.1",
+      "biosample": "SAMN40022636",
+      "genome_size": 3753255,
+      "strain": "1A8_2"
+    },
+    {
+      "accession": "GCF_026015505.1",
+      "biosample": "SAMN31497810",
+      "genome_size": 3889538,
+      "strain": "Ind63-37"
+    }
+  ],
+  "experiment": "kmer_sphere_v12a3_strain_alias_identity_adjudication",
+  "frozen_on": "2026-08-03",
+  "parameters": {
+    "assembly_bins": 100,
+    "canonical_kmer": 21,
+    "markers_per_bin": 50,
+    "minimum_bin_breadth": 0.95,
+    "minimum_next_best_margin": 0.02,
+    "minimum_sample_pairs": 49000,
+    "minimum_target_match_fraction": 0.8,
+    "sample_pairs": 50000
+  },
+  "preregistration": "docs/kmer-sphere-v12a3-preregistration.md",
+  "runs": [
+    {
+      "assembly_biosample": "SAMN12329126",
+      "ena_read_count": 11590873,
+      "files": [
+        {
+          "md5": "7d2cd24ef81cc8d3df1337af9338d58a",
+          "name": "SRR9729124_1.fastq.gz",
+          "size": 935523175
+        },
+        {
+          "md5": "decc3e5591be1ed3788150a578eebcec",
+          "name": "SRR9729124_2.fastq.gz",
+          "size": 1175961910
+        }
+      ],
+      "provenance": "strain_alias",
+      "run_accession": "SRR9729124",
+      "run_biosample": "SAMN12328921",
+      "strain": "Y7FG",
+      "target_assembly": "GCF_016803185.1"
+    },
+    {
+      "assembly_biosample": "SAMN12329125",
+      "ena_read_count": 11973188,
+      "files": [
+        {
+          "md5": "5c592fde673b4508a8558e96d201e4ea",
+          "name": "SRR9729120_1.fastq.gz",
+          "size": 954591470
+        },
+        {
+          "md5": "120dbf1e73339c15775ad41aefb4c5a4",
+          "name": "SRR9729120_2.fastq.gz",
+          "size": 1170404782
+        }
+      ],
+      "provenance": "strain_alias",
+      "run_accession": "SRR9729120",
+      "run_biosample": "SAMN12328920",
+      "strain": "Y7XP",
+      "target_assembly": "GCF_016803255.1"
+    },
+    {
+      "assembly_biosample": "SAMN31497810",
+      "ena_read_count": 717294,
+      "files": [
+        {
+          "md5": "9fc96baa523b7d358d915f7671fc19b0",
+          "name": "SRR22121293_1.fastq.gz",
+          "size": 80667885
+        },
+        {
+          "md5": "b901f60d73e400e2a96e2d3cc64e3ed9",
+          "name": "SRR22121293_2.fastq.gz",
+          "size": 96582849
+        }
+      ],
+      "provenance": "exact_biosample_outside_both",
+      "run_accession": "SRR22121293",
+      "run_biosample": "SAMN31497810",
+      "strain": "Ind63-37",
+      "target_assembly": "GCF_026015505.1"
+    }
+  ],
+  "schema_version": 1,
+  "source_artifacts": {
+    "results/kmer_sphere_v12a2_recovery.json": "b76fe059584bdbfa1de1faa39d5ed89966eb1504ad0cc129e209aca413ad0e99",
+    "results/kmer_sphere_v7_neighborhood_panel.json": "08d767506757fee92e2f275e2009200f7016c0f4a1279b1b7ff8de1f030bb86a"
+  },
+  "status": "frozen_before_sequence_download_or_inspection"
+}
