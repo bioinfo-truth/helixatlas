@@ -65,6 +65,8 @@ uv run python kmer_sphere_v10_validation.py --prepare-panel
 uv run python kmer_sphere_v10_validation.py
 uv run python kmer_sphere_v11_validation.py --prepare-panel
 uv run python kmer_sphere_v11_validation.py
+uv run python kmer_sphere_v12a_metadata_audit.py --freeze-contract
+uv run python kmer_sphere_v12a_metadata_audit.py
 ```
 
 Run these commands from the repository root.
@@ -167,6 +169,9 @@ Outputs:
 - `results/kmer_sphere_v11_summary.pdf`
 - `results/kmer_sphere_v11_breadth.png`
 - `results/kmer_sphere_v11_breadth.pdf`
+- `results/kmer_sphere_v12a_contract.json`
+- `results/kmer_sphere_v12a_sra_raw.json.gz`
+- `results/kmer_sphere_v12a_metadata_audit.json`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -222,6 +227,10 @@ The frozen v11 independent-oracle and full-depth breadth design is specified in
 [`docs/kmer-sphere-v11-preregistration.md`](docs/kmer-sphere-v11-preregistration.md).
 Its completed findings are summarized in
 [`docs/kmer-sphere-v11-findings.md`](docs/kmer-sphere-v11-findings.md).
+The frozen v12a empirical-FASTQ metadata audit is specified in
+[`docs/kmer-sphere-v12a-preregistration.md`](docs/kmer-sphere-v12a-preregistration.md).
+Its completed availability findings are summarized in
+[`docs/kmer-sphere-v12a-findings.md`](docs/kmer-sphere-v12a-findings.md).
 
 This remains a mechanism research project, not a validated strain caller.
 Flow–Band v1 produced highly specific local branch calls on held-out genomic
@@ -333,3 +342,11 @@ neither label produced an absent-label false call. This closes the shared-
 scanner and frozen-panel breadth risks, but the panel is not external and the
 temporal catalog delta remains empty; empirical or future-catalog validation,
 not an open-world claim, is the next authorized step.
+
+V12a then froze a 22-BioSample metadata-only retrieval contract before querying
+NCBI SRA. All 14 returned UIDs and experiment packages reconciled, but only
+five runs met the paired Illumina WGS, read-length and 20x criteria: four HDE04
+units and the exact DSM 18205 background. No HDE06 unit was eligible and the
+outside-both control was WGA rather than WGS. The balanced empirical V12b panel
+is therefore not authorized. The result is a public-data availability stop,
+not a caller failure, and no reads were downloaded or scanned.
