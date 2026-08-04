@@ -407,3 +407,16 @@ downloaded and the locked signatures/caller were not run or changed. The next
 step is targeted acquisition of three new HDE06 units across two studies plus
 an independent-study background, followed by the same metadata gate. See
 `docs/kmer-sphere-v13a-findings.md`.
+
+V13a2--V13a5 then performed a count-reconciled public-data recovery without
+using or tuning the locked caller. Exact BioSample and exhaustive normalized
+alias searches recovered an independent-study outside-both background but no
+HDE06. A frozen 103-run whole-genome read screen found twelve exploratory
+HDE06-directed runs in PRJNA217052; complete reads for the top three were
+downloaded and matched ENA byte, MD5, pair-ID and pair-count provenance. All
+three de novo assemblies are usable 4.32--4.52 Mb drafts and fall inside the
+frozen HDE06 edge (d06 0.4707--0.4744; d04 0.8621--0.8650). The HDE06 unit-count
+and independent-background gates now pass. V13b remains blocked only because
+all three HDE06 units are from one study; the minimum remaining acquisition is
+one HDE06 unit from a different study. See
+`docs/kmer-sphere-v13-data-recovery-findings.md`.

@@ -1,0 +1,2153 @@
+{
+  "candidate_universe": {
+    "full_current_outside_both": [
+      {
+        "assembly_accession": "GCF_000157935.1",
+        "biosample": "SAMN00008847",
+        "genome_size": 3512473,
+        "hde04_sketch_distance": 0.915283203125,
+        "hde06_sketch_distance": 0.911865234375,
+        "strain": "DSM 18205"
+      },
+      {
+        "assembly_accession": "GCF_003437315.1",
+        "biosample": "SAMN09736895",
+        "genome_size": 3693570,
+        "hde04_sketch_distance": 0.89501953125,
+        "hde06_sketch_distance": 0.889892578125,
+        "strain": "TF06-40"
+      },
+      {
+        "assembly_accession": "GCF_003438885.1",
+        "biosample": "SAMN09736814",
+        "genome_size": 3612475,
+        "hde04_sketch_distance": 0.897705078125,
+        "hde06_sketch_distance": 0.898193359375,
+        "strain": "OM06-11"
+      },
+      {
+        "assembly_accession": "GCF_003457655.1",
+        "biosample": "SAMN09734557",
+        "genome_size": 3693028,
+        "hde04_sketch_distance": 0.897216796875,
+        "hde06_sketch_distance": 0.898681640625,
+        "strain": "AF29-19"
+      },
+      {
+        "assembly_accession": "GCF_003459205.1",
+        "biosample": "SAMN09734458",
+        "genome_size": 3868997,
+        "hde04_sketch_distance": 0.902099609375,
+        "hde06_sketch_distance": 0.892822265625,
+        "strain": "AF24-12"
+      },
+      {
+        "assembly_accession": "GCF_003464975.1",
+        "biosample": "SAMN09734223",
+        "genome_size": 3912809,
+        "hde04_sketch_distance": 0.892822265625,
+        "hde06_sketch_distance": 0.895263671875,
+        "strain": "AF12-50"
+      },
+      {
+        "assembly_accession": "GCF_003465215.1",
+        "biosample": "SAMN09734282",
+        "genome_size": 3784859,
+        "hde04_sketch_distance": 0.904541015625,
+        "hde06_sketch_distance": 0.885498046875,
+        "strain": "AF15-25"
+      },
+      {
+        "assembly_accession": "GCF_003465445.1",
+        "biosample": "SAMN09734207",
+        "genome_size": 3836054,
+        "hde04_sketch_distance": 0.89794921875,
+        "hde06_sketch_distance": 0.883056640625,
+        "strain": "AF11-14"
+      },
+      {
+        "assembly_accession": "GCF_003465495.1",
+        "biosample": "SAMN09734200",
+        "genome_size": 3692512,
+        "hde04_sketch_distance": 0.896728515625,
+        "hde06_sketch_distance": 0.881103515625,
+        "strain": "AF10-17"
+      },
+      {
+        "assembly_accession": "GCF_003467935.1",
+        "biosample": "SAMN09736550",
+        "genome_size": 3986027,
+        "hde04_sketch_distance": 0.8828125,
+        "hde06_sketch_distance": 0.873779296875,
+        "strain": "AM42-23AC"
+      },
+      {
+        "assembly_accession": "GCF_003471065.1",
+        "biosample": "SAMN09734910",
+        "genome_size": 3814772,
+        "hde04_sketch_distance": 0.90576171875,
+        "hde06_sketch_distance": 0.901611328125,
+        "strain": "AM22-2"
+      },
+      {
+        "assembly_accession": "GCF_003471085.1",
+        "biosample": "SAMN09734909",
+        "genome_size": 3733692,
+        "hde04_sketch_distance": 0.90673828125,
+        "hde06_sketch_distance": 0.90234375,
+        "strain": "AM22-19"
+      },
+      {
+        "assembly_accession": "GCF_003471195.1",
+        "biosample": "SAMN09734897",
+        "genome_size": 3756228,
+        "hde04_sketch_distance": 0.905517578125,
+        "hde06_sketch_distance": 0.9013671875,
+        "strain": "AM22-1"
+      },
+      {
+        "assembly_accession": "GCF_003471795.1",
+        "biosample": "SAMN09734839",
+        "genome_size": 3862109,
+        "hde04_sketch_distance": 0.89111328125,
+        "hde06_sketch_distance": 0.888671875,
+        "strain": "AM16-54"
+      },
+      {
+        "assembly_accession": "GCF_003474655.1",
+        "biosample": "SAMN09734673",
+        "genome_size": 3686043,
+        "hde04_sketch_distance": 0.907470703125,
+        "hde06_sketch_distance": 0.907958984375,
+        "strain": "AF38-11"
+      },
+      {
+        "assembly_accession": "GCF_009493705.1",
+        "biosample": "SAMN12583332",
+        "genome_size": 3403007,
+        "hde04_sketch_distance": 0.908935546875,
+        "hde06_sketch_distance": 0.899658203125,
+        "strain": "iT2515"
+      },
+      {
+        "assembly_accession": "GCF_009493745.1",
+        "biosample": "SAMN12583331",
+        "genome_size": 3410039,
+        "hde04_sketch_distance": 0.908935546875,
+        "hde06_sketch_distance": 0.899658203125,
+        "strain": "iT2513"
+      },
+      {
+        "assembly_accession": "GCF_009493795.1",
+        "biosample": "SAMN12583329",
+        "genome_size": 3396852,
+        "hde04_sketch_distance": 0.908935546875,
+        "hde06_sketch_distance": 0.899658203125,
+        "strain": "iT212"
+      },
+      {
+        "assembly_accession": "GCF_009493805.1",
+        "biosample": "SAMN12583330",
+        "genome_size": 3402310,
+        "hde04_sketch_distance": 0.908935546875,
+        "hde06_sketch_distance": 0.899658203125,
+        "strain": "iT2213"
+      },
+      {
+        "assembly_accession": "GCF_009493815.1",
+        "biosample": "SAMN12583327",
+        "genome_size": 3400778,
+        "hde04_sketch_distance": 0.909423828125,
+        "hde06_sketch_distance": 0.900146484375,
+        "strain": "iT2110"
+      },
+      {
+        "assembly_accession": "GCF_009493825.1",
+        "biosample": "SAMN12583328",
+        "genome_size": 3404954,
+        "hde04_sketch_distance": 0.908935546875,
+        "hde06_sketch_distance": 0.899658203125,
+        "strain": "iT2112"
+      },
+      {
+        "assembly_accession": "GCF_009493835.1",
+        "biosample": "SAMN12583326",
+        "genome_size": 3397475,
+        "hde04_sketch_distance": 0.908935546875,
+        "hde06_sketch_distance": 0.899658203125,
+        "strain": "iT211"
+      },
+      {
+        "assembly_accession": "GCF_009493905.1",
+        "biosample": "SAMN12583325",
+        "genome_size": 3617728,
+        "hde04_sketch_distance": 0.912353515625,
+        "hde06_sketch_distance": 0.903564453125,
+        "strain": "iK21614"
+      },
+      {
+        "assembly_accession": "GCF_009493935.1",
+        "biosample": "SAMN12583322",
+        "genome_size": 3808732,
+        "hde04_sketch_distance": 0.902587890625,
+        "hde06_sketch_distance": 0.894287109375,
+        "strain": "iAQ1183"
+      },
+      {
+        "assembly_accession": "GCF_009493945.1",
+        "biosample": "SAMN12583323",
+        "genome_size": 3531927,
+        "hde04_sketch_distance": 0.913330078125,
+        "hde06_sketch_distance": 0.904541015625,
+        "strain": "iK21513"
+      },
+      {
+        "assembly_accession": "GCF_009493955.1",
+        "biosample": "SAMN12583324",
+        "genome_size": 3567813,
+        "hde04_sketch_distance": 0.913330078125,
+        "hde06_sketch_distance": 0.904541015625,
+        "strain": "iK2152"
+      },
+      {
+        "assembly_accession": "GCF_009493995.1",
+        "biosample": "SAMN12583320",
+        "genome_size": 3947750,
+        "hde04_sketch_distance": 0.906005859375,
+        "hde06_sketch_distance": 0.89794921875,
+        "strain": "iAQ1174"
+      },
+      {
+        "assembly_accession": "GCF_009494015.1",
+        "biosample": "SAMN12583319",
+        "genome_size": 3961825,
+        "hde04_sketch_distance": 0.905517578125,
+        "hde06_sketch_distance": 0.8984375,
+        "strain": "iAQ1172"
+      },
+      {
+        "assembly_accession": "GCF_009494035.1",
+        "biosample": "SAMN12583316",
+        "genome_size": 3584982,
+        "hde04_sketch_distance": 0.9033203125,
+        "hde06_sketch_distance": 0.89990234375,
+        "strain": "iAP146"
+      },
+      {
+        "assembly_accession": "GCF_009494045.1",
+        "biosample": "SAMN12583318",
+        "genome_size": 3732972,
+        "hde04_sketch_distance": 0.904052734375,
+        "hde06_sketch_distance": 0.89453125,
+        "strain": "iAQ1149"
+      },
+      {
+        "assembly_accession": "GCF_009494055.1",
+        "biosample": "SAMN12583317",
+        "genome_size": 3808587,
+        "hde04_sketch_distance": 0.903076171875,
+        "hde06_sketch_distance": 0.894287109375,
+        "strain": "iAQ1144"
+      },
+      {
+        "assembly_accession": "GCF_009494095.1",
+        "biosample": "SAMN12583315",
+        "genome_size": 3680014,
+        "hde04_sketch_distance": 0.902587890625,
+        "hde06_sketch_distance": 0.899169921875,
+        "strain": "iAP142"
+      },
+      {
+        "assembly_accession": "GCF_009494105.1",
+        "biosample": "SAMN12583314",
+        "genome_size": 3684859,
+        "hde04_sketch_distance": 0.90234375,
+        "hde06_sketch_distance": 0.899658203125,
+        "strain": "iAP1411"
+      },
+      {
+        "assembly_accession": "GCF_009494135.1",
+        "biosample": "SAMN12583312",
+        "genome_size": 3429348,
+        "hde04_sketch_distance": 0.912841796875,
+        "hde06_sketch_distance": 0.906982421875,
+        "strain": "iAK278"
+      },
+      {
+        "assembly_accession": "GCF_009494145.1",
+        "biosample": "SAMN12583313",
+        "genome_size": 3836577,
+        "hde04_sketch_distance": 0.90234375,
+        "hde06_sketch_distance": 0.898681640625,
+        "strain": "iAP1319"
+      },
+      {
+        "assembly_accession": "GCF_009494175.1",
+        "biosample": "SAMN12583311",
+        "genome_size": 3653099,
+        "hde04_sketch_distance": 0.90771484375,
+        "hde06_sketch_distance": 0.899169921875,
+        "strain": "iAK2718"
+      },
+      {
+        "assembly_accession": "GCF_009494195.1",
+        "biosample": "SAMN12583309",
+        "genome_size": 3685135,
+        "hde04_sketch_distance": 0.91064453125,
+        "hde06_sketch_distance": 0.898193359375,
+        "strain": "iAK2711"
+      },
+      {
+        "assembly_accession": "GCF_009494235.1",
+        "biosample": "SAMN12583307",
+        "genome_size": 3476354,
+        "hde04_sketch_distance": 0.91162109375,
+        "hde06_sketch_distance": 0.905517578125,
+        "strain": "iAK2616"
+      },
+      {
+        "assembly_accession": "GCF_009494245.1",
+        "biosample": "SAMN12583306",
+        "genome_size": 3411828,
+        "hde04_sketch_distance": 0.91259765625,
+        "hde06_sketch_distance": 0.90625,
+        "strain": "iAK128"
+      },
+      {
+        "assembly_accession": "GCF_009494275.1",
+        "biosample": "SAMN12583304",
+        "genome_size": 3698267,
+        "hde04_sketch_distance": 0.908447265625,
+        "hde06_sketch_distance": 0.899169921875,
+        "strain": "iAK1214"
+      },
+      {
+        "assembly_accession": "GCF_009494285.1",
+        "biosample": "SAMN12583305",
+        "genome_size": 3726649,
+        "hde04_sketch_distance": 0.907470703125,
+        "hde06_sketch_distance": 0.899658203125,
+        "strain": "iAK1218"
+      },
+      {
+        "assembly_accession": "GCF_009494305.1",
+        "biosample": "SAMN12583303",
+        "genome_size": 3493032,
+        "hde04_sketch_distance": 0.910400390625,
+        "hde06_sketch_distance": 0.904541015625,
+        "strain": "iAK1213"
+      },
+      {
+        "assembly_accession": "GCF_009494335.1",
+        "biosample": "SAMN12583302",
+        "genome_size": 3501703,
+        "hde04_sketch_distance": 0.91162109375,
+        "hde06_sketch_distance": 0.906005859375,
+        "strain": "iAK1212"
+      },
+      {
+        "assembly_accession": "GCF_009494345.1",
+        "biosample": "SAMN12583298",
+        "genome_size": 3784389,
+        "hde04_sketch_distance": 0.89892578125,
+        "hde06_sketch_distance": 0.89306640625,
+        "strain": "BU41813"
+      },
+      {
+        "assembly_accession": "GCF_009494365.1",
+        "biosample": "SAMN12583300",
+        "genome_size": 3819285,
+        "hde04_sketch_distance": 0.900390625,
+        "hde06_sketch_distance": 0.893310546875,
+        "strain": "iAA108"
+      },
+      {
+        "assembly_accession": "GCF_009494395.1",
+        "biosample": "SAMN12583299",
+        "genome_size": 3930347,
+        "hde04_sketch_distance": 0.855712890625,
+        "hde06_sketch_distance": 0.87109375,
+        "strain": "iA622"
+      },
+      {
+        "assembly_accession": "GCF_009494435.1",
+        "biosample": "SAMN12583295",
+        "genome_size": 3563953,
+        "hde04_sketch_distance": 0.8984375,
+        "hde06_sketch_distance": 0.89013671875,
+        "strain": "BVe41210"
+      },
+      {
+        "assembly_accession": "GCF_009494445.1",
+        "biosample": "SAMN12583291",
+        "genome_size": 3642032,
+        "hde04_sketch_distance": 0.912109375,
+        "hde06_sketch_distance": 0.90185546875,
+        "strain": "iAK2717"
+      },
+      {
+        "assembly_accession": "GCF_009494455.1",
+        "biosample": "SAMN12583297",
+        "genome_size": 3770953,
+        "hde04_sketch_distance": 0.9013671875,
+        "hde06_sketch_distance": 0.89697265625,
+        "strain": "BU41712"
+      },
+      {
+        "assembly_accession": "GCF_009494475.1",
+        "biosample": "SAMN12583290",
+        "genome_size": 3455642,
+        "hde04_sketch_distance": 0.911376953125,
+        "hde06_sketch_distance": 0.905517578125,
+        "strain": "iAK2712"
+      },
+      {
+        "assembly_accession": "GCF_009494485.1",
+        "biosample": "SAMN12583292",
+        "genome_size": 3700791,
+        "hde04_sketch_distance": 0.898681640625,
+        "hde06_sketch_distance": 0.89208984375,
+        "strain": "BU4165"
+      },
+      {
+        "assembly_accession": "GCF_009494535.1",
+        "biosample": "SAMN12583289",
+        "genome_size": 3469584,
+        "hde04_sketch_distance": 0.909912109375,
+        "hde06_sketch_distance": 0.90380859375,
+        "strain": "iAK2620"
+      },
+      {
+        "assembly_accession": "GCF_009494555.1",
+        "biosample": "SAMN12583287",
+        "genome_size": 3475156,
+        "hde04_sketch_distance": 0.912109375,
+        "hde06_sketch_distance": 0.90673828125,
+        "strain": "iAK269"
+      },
+      {
+        "assembly_accession": "GCF_009494565.1",
+        "biosample": "SAMN12583288",
+        "genome_size": 3686258,
+        "hde04_sketch_distance": 0.908935546875,
+        "hde06_sketch_distance": 0.899658203125,
+        "strain": "iAK279"
+      },
+      {
+        "assembly_accession": "GCF_009494595.1",
+        "biosample": "SAMN12583285",
+        "genome_size": 4070409,
+        "hde04_sketch_distance": 0.89208984375,
+        "hde06_sketch_distance": 0.882080078125,
+        "strain": "iP54"
+      },
+      {
+        "assembly_accession": "GCF_009494605.1",
+        "biosample": "SAMN12583286",
+        "genome_size": 3389354,
+        "hde04_sketch_distance": 0.90966796875,
+        "hde06_sketch_distance": 0.900390625,
+        "strain": "iT218"
+      },
+      {
+        "assembly_accession": "GCF_009494635.1",
+        "biosample": "SAMN12583280",
+        "genome_size": 3456768,
+        "hde04_sketch_distance": 0.912109375,
+        "hde06_sketch_distance": 0.90576171875,
+        "strain": "iAK261"
+      },
+      {
+        "assembly_accession": "GCF_009494665.1",
+        "biosample": "SAMN12583281",
+        "genome_size": 3389229,
+        "hde04_sketch_distance": 0.90966796875,
+        "hde06_sketch_distance": 0.900390625,
+        "strain": "iT2120"
+      },
+      {
+        "assembly_accession": "GCF_009494675.1",
+        "biosample": "SAMN12583282",
+        "genome_size": 3687970,
+        "hde04_sketch_distance": 0.908447265625,
+        "hde06_sketch_distance": 0.899169921875,
+        "strain": "iAK1219"
+      },
+      {
+        "assembly_accession": "GCF_009494715.1",
+        "biosample": "SAMN12583308",
+        "genome_size": 3694876,
+        "hde04_sketch_distance": 0.908935546875,
+        "hde06_sketch_distance": 0.899658203125,
+        "strain": "iAK2617"
+      },
+      {
+        "assembly_accession": "GCF_009494735.1",
+        "biosample": "SAMN12583279",
+        "genome_size": 3819758,
+        "hde04_sketch_distance": 0.902587890625,
+        "hde06_sketch_distance": 0.899169921875,
+        "strain": "iAP144"
+      },
+      {
+        "assembly_accession": "GCF_009494745.1",
+        "biosample": "SAMN12583277",
+        "genome_size": 3494064,
+        "hde04_sketch_distance": 0.911376953125,
+        "hde06_sketch_distance": 0.90576171875,
+        "strain": "iAK127"
+      },
+      {
+        "assembly_accession": "GCF_009494765.1",
+        "biosample": "SAMN12583276",
+        "genome_size": 3802998,
+        "hde04_sketch_distance": 0.903564453125,
+        "hde06_sketch_distance": 0.894287109375,
+        "strain": "iAQ11815"
+      },
+      {
+        "assembly_accession": "GCF_009494795.1",
+        "biosample": "SAMN12583278",
+        "genome_size": 3689500,
+        "hde04_sketch_distance": 0.908203125,
+        "hde06_sketch_distance": 0.89990234375,
+        "strain": "iAK2651"
+      },
+      {
+        "assembly_accession": "GCF_009494805.1",
+        "biosample": "SAMN12583275",
+        "genome_size": 3700955,
+        "hde04_sketch_distance": 0.90771484375,
+        "hde06_sketch_distance": 0.900146484375,
+        "strain": "iAK2713"
+      },
+      {
+        "assembly_accession": "GCF_009494835.1",
+        "biosample": "SAMN12583273",
+        "genome_size": 3575629,
+        "hde04_sketch_distance": 0.904296875,
+        "hde06_sketch_distance": 0.901123046875,
+        "strain": "iAP1412"
+      },
+      {
+        "assembly_accession": "GCF_009494845.1",
+        "biosample": "SAMN12583274",
+        "genome_size": 3661946,
+        "hde04_sketch_distance": 0.9033203125,
+        "hde06_sketch_distance": 0.89990234375,
+        "strain": "iAP188"
+      },
+      {
+        "assembly_accession": "GCF_009494875.1",
+        "biosample": "SAMN12583272",
+        "genome_size": 3660141,
+        "hde04_sketch_distance": 0.90380859375,
+        "hde06_sketch_distance": 0.90087890625,
+        "strain": "iAP171"
+      },
+      {
+        "assembly_accession": "GCF_009494885.1",
+        "biosample": "SAMN12583270",
+        "genome_size": 3468850,
+        "hde04_sketch_distance": 0.9130859375,
+        "hde06_sketch_distance": 0.9072265625,
+        "strain": "iAK2612"
+      },
+      {
+        "assembly_accession": "GCF_009494895.1",
+        "biosample": "SAMN12583271",
+        "genome_size": 3816404,
+        "hde04_sketch_distance": 0.90283203125,
+        "hde06_sketch_distance": 0.89892578125,
+        "strain": "iAP145"
+      },
+      {
+        "assembly_accession": "GCF_009494935.1",
+        "biosample": "SAMN12583269",
+        "genome_size": 3492430,
+        "hde04_sketch_distance": 0.9111328125,
+        "hde06_sketch_distance": 0.905029296875,
+        "strain": "iAK264"
+      },
+      {
+        "assembly_accession": "GCF_009494955.1",
+        "biosample": "SAMN12583268",
+        "genome_size": 3564393,
+        "hde04_sketch_distance": 0.8984375,
+        "hde06_sketch_distance": 0.889892578125,
+        "strain": "BVe41219"
+      },
+      {
+        "assembly_accession": "GCF_009494975.1",
+        "biosample": "SAMN12583267",
+        "genome_size": 3480236,
+        "hde04_sketch_distance": 0.91162109375,
+        "hde06_sketch_distance": 0.906494140625,
+        "strain": "iAK2615"
+      },
+      {
+        "assembly_accession": "GCF_009494985.1",
+        "biosample": "SAMN12583264",
+        "genome_size": 3388030,
+        "hde04_sketch_distance": 0.909423828125,
+        "hde06_sketch_distance": 0.900146484375,
+        "strain": "iT2510"
+      },
+      {
+        "assembly_accession": "GCF_009495005.1",
+        "biosample": "SAMN12583296",
+        "genome_size": 3387712,
+        "hde04_sketch_distance": 0.90966796875,
+        "hde06_sketch_distance": 0.900634765625,
+        "strain": "iT257"
+      },
+      {
+        "assembly_accession": "GCF_009495035.1",
+        "biosample": "SAMN12583262",
+        "genome_size": 3533049,
+        "hde04_sketch_distance": 0.912353515625,
+        "hde06_sketch_distance": 0.90380859375,
+        "strain": "iK21616"
+      },
+      {
+        "assembly_accession": "GCF_009495055.1",
+        "biosample": "SAMN12583261",
+        "genome_size": 3583197,
+        "hde04_sketch_distance": 0.912353515625,
+        "hde06_sketch_distance": 0.903076171875,
+        "strain": "iK21316"
+      },
+      {
+        "assembly_accession": "GCF_009495075.1",
+        "biosample": "SAMN12583260",
+        "genome_size": 4256317,
+        "hde04_sketch_distance": 0.892333984375,
+        "hde06_sketch_distance": 0.880859375,
+        "strain": "iP105"
+      },
+      {
+        "assembly_accession": "GCF_009495085.1",
+        "biosample": "SAMN12583284",
+        "genome_size": 3685130,
+        "hde04_sketch_distance": 0.908935546875,
+        "hde06_sketch_distance": 0.89990234375,
+        "strain": "iAK2716"
+      },
+      {
+        "assembly_accession": "GCF_009495095.1",
+        "biosample": "SAMN12583265",
+        "genome_size": 3391949,
+        "hde04_sketch_distance": 0.90869140625,
+        "hde06_sketch_distance": 0.900146484375,
+        "strain": "iT213"
+      },
+      {
+        "assembly_accession": "GCF_009495135.1",
+        "biosample": "SAMN12583259",
+        "genome_size": 3470587,
+        "hde04_sketch_distance": 0.911865234375,
+        "hde06_sketch_distance": 0.90576171875,
+        "strain": "iAK263"
+      },
+      {
+        "assembly_accession": "GCF_009495155.1",
+        "biosample": "SAMN12583257",
+        "genome_size": 3759906,
+        "hde04_sketch_distance": 0.8955078125,
+        "hde06_sketch_distance": 0.895263671875,
+        "strain": "iAU3127"
+      },
+      {
+        "assembly_accession": "GCF_009495195.1",
+        "biosample": "SAMN12583254",
+        "genome_size": 3664190,
+        "hde04_sketch_distance": 0.9033203125,
+        "hde06_sketch_distance": 0.900634765625,
+        "strain": "iAP139"
+      },
+      {
+        "assembly_accession": "GCF_009495205.1",
+        "biosample": "SAMN12583256",
+        "genome_size": 3670249,
+        "hde04_sketch_distance": 0.908935546875,
+        "hde06_sketch_distance": 0.899169921875,
+        "strain": "iAK268"
+      },
+      {
+        "assembly_accession": "GCF_009495235.1",
+        "biosample": "SAMN12583266",
+        "genome_size": 3386754,
+        "hde04_sketch_distance": 0.909423828125,
+        "hde06_sketch_distance": 0.900634765625,
+        "strain": "iT2117"
+      },
+      {
+        "assembly_accession": "GCF_009495255.1",
+        "biosample": "SAMN12583253",
+        "genome_size": 3569388,
+        "hde04_sketch_distance": 0.897705078125,
+        "hde06_sketch_distance": 0.888427734375,
+        "strain": "BVe4116"
+      },
+      {
+        "assembly_accession": "GCF_009495265.1",
+        "biosample": "SAMN12583258",
+        "genome_size": 3475907,
+        "hde04_sketch_distance": 0.911865234375,
+        "hde06_sketch_distance": 0.9052734375,
+        "strain": "iAK266"
+      },
+      {
+        "assembly_accession": "GCF_009495285.1",
+        "biosample": "SAMN12583252",
+        "genome_size": 3394185,
+        "hde04_sketch_distance": 0.9091796875,
+        "hde06_sketch_distance": 0.899658203125,
+        "strain": "iT2113"
+      },
+      {
+        "assembly_accession": "GCF_009495315.1",
+        "biosample": "SAMN12583249",
+        "genome_size": 3398483,
+        "hde04_sketch_distance": 0.90966796875,
+        "hde06_sketch_distance": 0.900390625,
+        "strain": "iT214"
+      },
+      {
+        "assembly_accession": "GCF_009495355.1",
+        "biosample": "SAMN12583246",
+        "genome_size": 3138803,
+        "hde04_sketch_distance": 0.96533203125,
+        "hde06_sketch_distance": 0.967041015625,
+        "strain": "iAQ1173"
+      },
+      {
+        "assembly_accession": "GCF_009495365.1",
+        "biosample": "SAMN12583248",
+        "genome_size": 3395987,
+        "hde04_sketch_distance": 0.9091796875,
+        "hde06_sketch_distance": 0.89990234375,
+        "strain": "iT255"
+      },
+      {
+        "assembly_accession": "GCF_009495385.1",
+        "biosample": "SAMN12583247",
+        "genome_size": 3391168,
+        "hde04_sketch_distance": 0.909423828125,
+        "hde06_sketch_distance": 0.900146484375,
+        "strain": "iT2119"
+      },
+      {
+        "assembly_accession": "GCF_009495405.1",
+        "biosample": "SAMN12583245",
+        "genome_size": 3383878,
+        "hde04_sketch_distance": 0.916748046875,
+        "hde06_sketch_distance": 0.9140625,
+        "strain": "DSM 18205"
+      },
+      {
+        "assembly_accession": "GCF_009695805.1",
+        "biosample": "SAMN12619160",
+        "genome_size": 3513342,
+        "hde04_sketch_distance": 0.9169921875,
+        "hde06_sketch_distance": 0.911865234375,
+        "strain": "LKV-178-WT-2C"
+      },
+      {
+        "assembly_accession": "GCF_015074785.1",
+        "biosample": "SAMN12321477",
+        "genome_size": 3864035,
+        "hde04_sketch_distance": 0.89892578125,
+        "hde06_sketch_distance": 0.9013671875,
+        "strain": "YF2"
+      },
+      {
+        "assembly_accession": "GCF_016803265.1",
+        "biosample": "SAMN12329124",
+        "genome_size": 3786780,
+        "hde04_sketch_distance": 0.8935546875,
+        "hde06_sketch_distance": 0.895263671875,
+        "strain": "YG5"
+      },
+      {
+        "assembly_accession": "GCF_016803295.1",
+        "biosample": "SAMN12329123",
+        "genome_size": 3736055,
+        "hde04_sketch_distance": 0.900390625,
+        "hde06_sketch_distance": 0.90234375,
+        "strain": "YF2"
+      },
+      {
+        "assembly_accession": "GCF_016803435.1",
+        "biosample": "SAMN12329122",
+        "genome_size": 3671673,
+        "hde04_sketch_distance": 0.904296875,
+        "hde06_sketch_distance": 0.89111328125,
+        "strain": "Y8CS"
+      },
+      {
+        "assembly_accession": "GCF_018784085.1",
+        "biosample": "SAMN12147422",
+        "genome_size": 3488528,
+        "hde04_sketch_distance": 0.915771484375,
+        "hde06_sketch_distance": 0.90234375,
+        "strain": "MCC688"
+      },
+      {
+        "assembly_accession": "GCF_019052335.1",
+        "biosample": "SAMN19732089",
+        "genome_size": 3880120,
+        "hde04_sketch_distance": 0.89404296875,
+        "hde06_sketch_distance": 0.892578125,
+        "strain": "MSK.21.77"
+      },
+      {
+        "assembly_accession": "GCF_019052415.1",
+        "biosample": "SAMN19732079",
+        "genome_size": 3762693,
+        "hde04_sketch_distance": 0.908935546875,
+        "hde06_sketch_distance": 0.9013671875,
+        "strain": "MSK.21.61"
+      },
+      {
+        "assembly_accession": "GCF_019127135.1",
+        "biosample": "SAMN19732096",
+        "genome_size": 3884802,
+        "hde04_sketch_distance": 0.892333984375,
+        "hde06_sketch_distance": 0.892578125,
+        "strain": "MSK.21.95"
+      },
+      {
+        "assembly_accession": "GCF_019127275.1",
+        "biosample": "SAMN19732087",
+        "genome_size": 4096475,
+        "hde04_sketch_distance": 0.902099609375,
+        "hde06_sketch_distance": 0.8974609375,
+        "strain": "MSK.21.74"
+      },
+      {
+        "assembly_accession": "GCF_019127285.1",
+        "biosample": "SAMN19732072",
+        "genome_size": 3757268,
+        "hde04_sketch_distance": 0.9091796875,
+        "hde06_sketch_distance": 0.901611328125,
+        "strain": "MSK.21.37"
+      },
+      {
+        "assembly_accession": "GCF_019127335.1",
+        "biosample": "SAMN19732083",
+        "genome_size": 4115854,
+        "hde04_sketch_distance": 0.90087890625,
+        "hde06_sketch_distance": 0.896240234375,
+        "strain": "MSK.21.66"
+      },
+      {
+        "assembly_accession": "GCF_019127365.1",
+        "biosample": "SAMN19732081",
+        "genome_size": 4058048,
+        "hde04_sketch_distance": 0.8583984375,
+        "hde06_sketch_distance": 0.86767578125,
+        "strain": "MSK.21.64"
+      },
+      {
+        "assembly_accession": "GCF_019127395.1",
+        "biosample": "SAMN19732082",
+        "genome_size": 4115179,
+        "hde04_sketch_distance": 0.90087890625,
+        "hde06_sketch_distance": 0.896240234375,
+        "strain": "MSK.21.65"
+      },
+      {
+        "assembly_accession": "GCF_019127415.1",
+        "biosample": "SAMN19732085",
+        "genome_size": 3772541,
+        "hde04_sketch_distance": 0.908935546875,
+        "hde06_sketch_distance": 0.90185546875,
+        "strain": "MSK.21.71"
+      },
+      {
+        "assembly_accession": "GCF_019127435.1",
+        "biosample": "SAMN19732077",
+        "genome_size": 3756948,
+        "hde04_sketch_distance": 0.908935546875,
+        "hde06_sketch_distance": 0.90185546875,
+        "strain": "MSK.21.57"
+      },
+      {
+        "assembly_accession": "GCF_019127455.1",
+        "biosample": "SAMN19732067",
+        "genome_size": 3806865,
+        "hde04_sketch_distance": 0.893798828125,
+        "hde06_sketch_distance": 0.88037109375,
+        "strain": "MSK.21.28"
+      },
+      {
+        "assembly_accession": "GCF_019127475.1",
+        "biosample": "SAMN19732078",
+        "genome_size": 3759077,
+        "hde04_sketch_distance": 0.908935546875,
+        "hde06_sketch_distance": 0.9013671875,
+        "strain": "MSK.21.60"
+      },
+      {
+        "assembly_accession": "GCF_019127485.1",
+        "biosample": "SAMN19732076",
+        "genome_size": 3501268,
+        "hde04_sketch_distance": 0.959228515625,
+        "hde06_sketch_distance": 0.964599609375,
+        "strain": "MSK.21.56"
+      },
+      {
+        "assembly_accession": "GCF_019127545.1",
+        "biosample": "SAMN19732066",
+        "genome_size": 3753472,
+        "hde04_sketch_distance": 0.908935546875,
+        "hde06_sketch_distance": 0.901611328125,
+        "strain": "MSK.21.26"
+      },
+      {
+        "assembly_accession": "GCF_019127615.1",
+        "biosample": "SAMN19732062",
+        "genome_size": 3704198,
+        "hde04_sketch_distance": 0.909423828125,
+        "hde06_sketch_distance": 0.900634765625,
+        "strain": "MSK.21.19"
+      },
+      {
+        "assembly_accession": "GCF_019127725.1",
+        "biosample": "SAMN19732063",
+        "genome_size": 3756461,
+        "hde04_sketch_distance": 0.90966796875,
+        "hde06_sketch_distance": 0.902099609375,
+        "strain": "MSK.21.22"
+      },
+      {
+        "assembly_accession": "GCF_019131775.1",
+        "biosample": "SAMN19731845",
+        "genome_size": 3581005,
+        "hde04_sketch_distance": 0.91064453125,
+        "hde06_sketch_distance": 0.899658203125,
+        "strain": "MSK.10.30"
+      },
+      {
+        "assembly_accession": "GCF_019249635.1",
+        "biosample": "SAMN19158401",
+        "genome_size": 3548547,
+        "hde04_sketch_distance": 0.9091796875,
+        "hde06_sketch_distance": 0.912109375,
+        "strain": "RHA03"
+      },
+      {
+        "assembly_accession": "GCF_019249715.1",
+        "biosample": "SAMN19158402",
+        "genome_size": 3479729,
+        "hde04_sketch_distance": 0.90771484375,
+        "hde06_sketch_distance": 0.90625,
+        "strain": "RPA01"
+      },
+      {
+        "assembly_accession": "GCF_019249755.2",
+        "biosample": "SAMN19158397",
+        "genome_size": 4083567,
+        "hde04_sketch_distance": 0.856201171875,
+        "hde06_sketch_distance": 0.865478515625,
+        "strain": "HDD05"
+      },
+      {
+        "assembly_accession": "GCF_019249765.2",
+        "biosample": "SAMN19158396",
+        "genome_size": 4004812,
+        "hde04_sketch_distance": 0.892822265625,
+        "hde06_sketch_distance": 0.88134765625,
+        "strain": "HDD04"
+      },
+      {
+        "assembly_accession": "GCF_019249795.2",
+        "biosample": "SAMN19158395",
+        "genome_size": 3762510,
+        "hde04_sketch_distance": 0.9013671875,
+        "hde06_sketch_distance": 0.89404296875,
+        "strain": "HDC01"
+      },
+      {
+        "assembly_accession": "GCF_019249865.1",
+        "biosample": "SAMN19158393",
+        "genome_size": 3721555,
+        "hde04_sketch_distance": 0.895751953125,
+        "hde06_sketch_distance": 0.8994140625,
+        "strain": "HDA04"
+      },
+      {
+        "assembly_accession": "GCF_020735445.1",
+        "biosample": "SAMN22091670",
+        "genome_size": 3551614,
+        "hde04_sketch_distance": 0.915283203125,
+        "hde06_sketch_distance": 0.911865234375,
+        "strain": "FDAARGOS_1573"
+      },
+      {
+        "assembly_accession": "GCF_021344195.1",
+        "biosample": "SAMN24371668",
+        "genome_size": 3779019,
+        "hde04_sketch_distance": 0.8935546875,
+        "hde06_sketch_distance": 0.89794921875,
+        "strain": "HF2106"
+      },
+      {
+        "assembly_accession": "GCF_021347545.1",
+        "biosample": "SAMN12628462",
+        "genome_size": 4039596,
+        "hde04_sketch_distance": 0.8896484375,
+        "hde06_sketch_distance": 0.887939453125,
+        "strain": "SG-1969"
+      },
+      {
+        "assembly_accession": "GCF_021440055.1",
+        "biosample": "SAMN24424716",
+        "genome_size": 3686579,
+        "hde04_sketch_distance": 0.88916015625,
+        "hde06_sketch_distance": 0.89111328125,
+        "strain": "HF2110"
+      },
+      {
+        "assembly_accession": "GCF_021531415.1",
+        "biosample": "SAMN15872560",
+        "genome_size": 3367825,
+        "hde04_sketch_distance": 0.919677734375,
+        "hde06_sketch_distance": 0.912109375,
+        "strain": "An893"
+      },
+      {
+        "assembly_accession": "GCF_024329865.1",
+        "biosample": "SAMN29625270",
+        "genome_size": 3842978,
+        "hde04_sketch_distance": 0.888671875,
+        "hde06_sketch_distance": 0.891845703125,
+        "strain": "HF288"
+      },
+      {
+        "assembly_accession": "GCF_024329905.1",
+        "biosample": "SAMN29625266",
+        "genome_size": 3673715,
+        "hde04_sketch_distance": 0.890869140625,
+        "hde06_sketch_distance": 0.89306640625,
+        "strain": "HF2123"
+      },
+      {
+        "assembly_accession": "GCF_024329915.1",
+        "biosample": "SAMN29625253",
+        "genome_size": 3680704,
+        "hde04_sketch_distance": 0.8974609375,
+        "hde06_sketch_distance": 0.89306640625,
+        "strain": "HF1481"
+      },
+      {
+        "assembly_accession": "GCF_024330005.1",
+        "biosample": "SAMN29625268",
+        "genome_size": 3674355,
+        "hde04_sketch_distance": 0.8896484375,
+        "hde06_sketch_distance": 0.8916015625,
+        "strain": "HF2129"
+      },
+      {
+        "assembly_accession": "GCF_024330385.1",
+        "biosample": "SAMN29625254",
+        "genome_size": 3752012,
+        "hde04_sketch_distance": 0.89697265625,
+        "hde06_sketch_distance": 0.89111328125,
+        "strain": "HF1482"
+      },
+      {
+        "assembly_accession": "GCF_024330405.1",
+        "biosample": "SAMN29625259",
+        "genome_size": 3854762,
+        "hde04_sketch_distance": 0.900146484375,
+        "hde06_sketch_distance": 0.890869140625,
+        "strain": "HF1822"
+      },
+      {
+        "assembly_accession": "GCF_024330415.1",
+        "biosample": "SAMN29625255",
+        "genome_size": 3658968,
+        "hde04_sketch_distance": 0.89794921875,
+        "hde06_sketch_distance": 0.892822265625,
+        "strain": "HF1484"
+      },
+      {
+        "assembly_accession": "GCF_024330465.1",
+        "biosample": "SAMN29625252",
+        "genome_size": 3575457,
+        "hde04_sketch_distance": 0.900146484375,
+        "hde06_sketch_distance": 0.89599609375,
+        "strain": "HF1479"
+      },
+      {
+        "assembly_accession": "GCF_024330485.1",
+        "biosample": "SAMN29625260",
+        "genome_size": 3911608,
+        "hde04_sketch_distance": 0.897216796875,
+        "hde06_sketch_distance": 0.89013671875,
+        "strain": "HF1825"
+      },
+      {
+        "assembly_accession": "GCF_024330505.1",
+        "biosample": "SAMN29625257",
+        "genome_size": 3910320,
+        "hde04_sketch_distance": 0.897216796875,
+        "hde06_sketch_distance": 0.89013671875,
+        "strain": "HF1805"
+      },
+      {
+        "assembly_accession": "GCF_024330525.1",
+        "biosample": "SAMN29625245",
+        "genome_size": 3685378,
+        "hde04_sketch_distance": 0.888916015625,
+        "hde06_sketch_distance": 0.8916015625,
+        "strain": "HF123"
+      },
+      {
+        "assembly_accession": "GCF_024330545.1",
+        "biosample": "SAMN29625258",
+        "genome_size": 3910835,
+        "hde04_sketch_distance": 0.897216796875,
+        "hde06_sketch_distance": 0.89013671875,
+        "strain": "HF1816"
+      },
+      {
+        "assembly_accession": "GCF_024330565.1",
+        "biosample": "SAMN29625248",
+        "genome_size": 3680993,
+        "hde04_sketch_distance": 0.8974609375,
+        "hde06_sketch_distance": 0.89306640625,
+        "strain": "HF1470"
+      },
+      {
+        "assembly_accession": "GCF_024330575.1",
+        "biosample": "SAMN29625251",
+        "genome_size": 3679116,
+        "hde04_sketch_distance": 0.8974609375,
+        "hde06_sketch_distance": 0.89306640625,
+        "strain": "HF1478"
+      },
+      {
+        "assembly_accession": "GCF_024330605.1",
+        "biosample": "SAMN29625250",
+        "genome_size": 3680287,
+        "hde04_sketch_distance": 0.8974609375,
+        "hde06_sketch_distance": 0.892822265625,
+        "strain": "HF1476"
+      },
+      {
+        "assembly_accession": "GCF_024330625.1",
+        "biosample": "SAMN29625249",
+        "genome_size": 3678075,
+        "hde04_sketch_distance": 0.8974609375,
+        "hde06_sketch_distance": 0.89306640625,
+        "strain": "HF1474"
+      },
+      {
+        "assembly_accession": "GCF_024330645.1",
+        "biosample": "SAMN29625281",
+        "genome_size": 3712369,
+        "hde04_sketch_distance": 0.88720703125,
+        "hde06_sketch_distance": 0.892822265625,
+        "strain": "HF89"
+      },
+      {
+        "assembly_accession": "GCF_024330685.1",
+        "biosample": "SAMN29625275",
+        "genome_size": 3687714,
+        "hde04_sketch_distance": 0.888916015625,
+        "hde06_sketch_distance": 0.8916015625,
+        "strain": "HF40"
+      },
+      {
+        "assembly_accession": "GCF_024330705.1",
+        "biosample": "SAMN29625276",
+        "genome_size": 3758341,
+        "hde04_sketch_distance": 0.889892578125,
+        "hde06_sketch_distance": 0.890380859375,
+        "strain": "HF41"
+      },
+      {
+        "assembly_accession": "GCF_024330725.1",
+        "biosample": "SAMN29625272",
+        "genome_size": 3770809,
+        "hde04_sketch_distance": 0.88916015625,
+        "hde06_sketch_distance": 0.890869140625,
+        "strain": "HF298"
+      },
+      {
+        "assembly_accession": "GCF_024330735.1",
+        "biosample": "SAMN29625274",
+        "genome_size": 3776429,
+        "hde04_sketch_distance": 0.893310546875,
+        "hde06_sketch_distance": 0.897705078125,
+        "strain": "HF32"
+      },
+      {
+        "assembly_accession": "GCF_024330745.1",
+        "biosample": "SAMN29625273",
+        "genome_size": 3766549,
+        "hde04_sketch_distance": 0.889404296875,
+        "hde06_sketch_distance": 0.89111328125,
+        "strain": "HF299"
+      },
+      {
+        "assembly_accession": "GCF_024330785.1",
+        "biosample": "SAMN29625256",
+        "genome_size": 3680712,
+        "hde04_sketch_distance": 0.8974609375,
+        "hde06_sketch_distance": 0.892822265625,
+        "strain": "HF1500"
+      },
+      {
+        "assembly_accession": "GCF_024330795.1",
+        "biosample": "SAMN29625271",
+        "genome_size": 3778352,
+        "hde04_sketch_distance": 0.893310546875,
+        "hde06_sketch_distance": 0.897705078125,
+        "strain": "HF29"
+      },
+      {
+        "assembly_accession": "GCF_024330825.1",
+        "biosample": "SAMN29625278",
+        "genome_size": 3693688,
+        "hde04_sketch_distance": 0.887939453125,
+        "hde06_sketch_distance": 0.891357421875,
+        "strain": "HF44"
+      },
+      {
+        "assembly_accession": "GCF_024330845.1",
+        "biosample": "SAMN29625277",
+        "genome_size": 3684618,
+        "hde04_sketch_distance": 0.88916015625,
+        "hde06_sketch_distance": 0.89111328125,
+        "strain": "HF43"
+      },
+      {
+        "assembly_accession": "GCF_024330865.1",
+        "biosample": "SAMN29625247",
+        "genome_size": 3679328,
+        "hde04_sketch_distance": 0.8974609375,
+        "hde06_sketch_distance": 0.89306640625,
+        "strain": "HF1463"
+      },
+      {
+        "assembly_accession": "GCF_024330985.1",
+        "biosample": "SAMN29625246",
+        "genome_size": 3794141,
+        "hde04_sketch_distance": 0.88671875,
+        "hde06_sketch_distance": 0.89208984375,
+        "strain": "HF129"
+      },
+      {
+        "assembly_accession": "GCF_024331165.1",
+        "biosample": "SAMN29625280",
+        "genome_size": 3685093,
+        "hde04_sketch_distance": 0.888916015625,
+        "hde06_sketch_distance": 0.89111328125,
+        "strain": "HF88"
+      },
+      {
+        "assembly_accession": "GCF_024331205.1",
+        "biosample": "SAMN29625279",
+        "genome_size": 3777706,
+        "hde04_sketch_distance": 0.8935546875,
+        "hde06_sketch_distance": 0.89794921875,
+        "strain": "HF52"
+      },
+      {
+        "assembly_accession": "GCF_025151535.1",
+        "biosample": "SAMN20222705",
+        "genome_size": 3325514,
+        "hde04_sketch_distance": 0.917724609375,
+        "hde06_sketch_distance": 0.912109375,
+        "strain": "DSM 18205"
+      },
+      {
+        "assembly_accession": "GCF_026015265.1",
+        "biosample": "SAMN31497805",
+        "genome_size": 3816070,
+        "hde04_sketch_distance": 0.90087890625,
+        "hde06_sketch_distance": 0.8876953125,
+        "strain": "Ind117-13"
+      },
+      {
+        "assembly_accession": "GCF_026015285.1",
+        "biosample": "SAMN31497797",
+        "genome_size": 4231873,
+        "hde04_sketch_distance": 0.89501953125,
+        "hde06_sketch_distance": 0.888671875,
+        "strain": "H012_6"
+      },
+      {
+        "assembly_accession": "GCF_026015295.1",
+        "biosample": "SAMN31497809",
+        "genome_size": 4131409,
+        "hde04_sketch_distance": 0.894775390625,
+        "hde06_sketch_distance": 0.879638671875,
+        "strain": "Ind63-31"
+      },
+      {
+        "assembly_accession": "GCF_026015325.1",
+        "biosample": "SAMN31497804",
+        "genome_size": 3622149,
+        "hde04_sketch_distance": 0.909912109375,
+        "hde06_sketch_distance": 0.902587890625,
+        "strain": "H105_8-8"
+      },
+      {
+        "assembly_accession": "GCF_026015345.1",
+        "biosample": "SAMN31497798",
+        "genome_size": 4230566,
+        "hde04_sketch_distance": 0.895263671875,
+        "hde06_sketch_distance": 0.88916015625,
+        "strain": "H012_8"
+      },
+      {
+        "assembly_accession": "GCF_026015365.1",
+        "biosample": "SAMN31497807",
+        "genome_size": 3995384,
+        "hde04_sketch_distance": 0.885986328125,
+        "hde06_sketch_distance": 0.878662109375,
+        "strain": "Ind117-32"
+      },
+      {
+        "assembly_accession": "GCF_026015385.1",
+        "biosample": "SAMN31497806",
+        "genome_size": 3915656,
+        "hde04_sketch_distance": 0.901123046875,
+        "hde06_sketch_distance": 0.8876953125,
+        "strain": "Ind117-18"
+      },
+      {
+        "assembly_accession": "GCF_026015395.1",
+        "biosample": "SAMN31497812",
+        "genome_size": 3491451,
+        "hde04_sketch_distance": 0.915283203125,
+        "hde06_sketch_distance": 0.911865234375,
+        "strain": "JCM13464"
+      },
+      {
+        "assembly_accession": "GCF_026015425.1",
+        "biosample": "SAMN31497801",
+        "genome_size": 3795621,
+        "hde04_sketch_distance": 0.887939453125,
+        "hde06_sketch_distance": 0.893310546875,
+        "strain": "H019-6"
+      },
+      {
+        "assembly_accession": "GCF_026015445.1",
+        "biosample": "SAMN31497803",
+        "genome_size": 3622251,
+        "hde04_sketch_distance": 0.909912109375,
+        "hde06_sketch_distance": 0.90283203125,
+        "strain": "H105_6-4"
+      },
+      {
+        "assembly_accession": "GCF_026015465.1",
+        "biosample": "SAMN31497815",
+        "genome_size": 3839639,
+        "hde04_sketch_distance": 0.9111328125,
+        "hde06_sketch_distance": 0.90087890625,
+        "strain": "N016-9"
+      },
+      {
+        "assembly_accession": "GCF_026015485.1",
+        "biosample": "SAMN31497796",
+        "genome_size": 4302361,
+        "hde04_sketch_distance": 0.89208984375,
+        "hde06_sketch_distance": 0.88623046875,
+        "strain": "H012_18"
+      },
+      {
+        "assembly_accession": "GCF_026015505.1",
+        "biosample": "SAMN31497810",
+        "genome_size": 3889538,
+        "hde04_sketch_distance": 0.857177734375,
+        "hde06_sketch_distance": 0.873046875,
+        "strain": "Ind63-37"
+      },
+      {
+        "assembly_accession": "GCF_026015515.1",
+        "biosample": "SAMN31497816",
+        "genome_size": 3640985,
+        "hde04_sketch_distance": 0.90771484375,
+        "hde06_sketch_distance": 0.901123046875,
+        "strain": "N115-17"
+      },
+      {
+        "assembly_accession": "GCF_026015545.1",
+        "biosample": "SAMN31497802",
+        "genome_size": 3636462,
+        "hde04_sketch_distance": 0.909912109375,
+        "hde06_sketch_distance": 0.90283203125,
+        "strain": "H105_2-2"
+      },
+      {
+        "assembly_accession": "GCF_026015565.1",
+        "biosample": "SAMN31497814",
+        "genome_size": 3847590,
+        "hde04_sketch_distance": 0.9111328125,
+        "hde06_sketch_distance": 0.90087890625,
+        "strain": "N016-5"
+      },
+      {
+        "assembly_accession": "GCF_026015575.1",
+        "biosample": "SAMN31497820",
+        "genome_size": 3726408,
+        "hde04_sketch_distance": 0.9091796875,
+        "hde06_sketch_distance": 0.897705078125,
+        "strain": "RA-N001-8"
+      },
+      {
+        "assembly_accession": "GCF_026015605.1",
+        "biosample": "SAMN31497800",
+        "genome_size": 3893667,
+        "hde04_sketch_distance": 0.886962890625,
+        "hde06_sketch_distance": 0.891845703125,
+        "strain": "H019-5"
+      },
+      {
+        "assembly_accession": "GCF_026015625.1",
+        "biosample": "SAMN31497799",
+        "genome_size": 3909735,
+        "hde04_sketch_distance": 0.886962890625,
+        "hde06_sketch_distance": 0.8916015625,
+        "strain": "H019-1"
+      },
+      {
+        "assembly_accession": "GCF_026015645.1",
+        "biosample": "SAMN31497818",
+        "genome_size": 3761241,
+        "hde04_sketch_distance": 0.90625,
+        "hde06_sketch_distance": 0.8974609375,
+        "strain": "RA-N001-13"
+      },
+      {
+        "assembly_accession": "GCF_026015665.1",
+        "biosample": "SAMN31497811",
+        "genome_size": 3579976,
+        "hde04_sketch_distance": 0.89697265625,
+        "hde06_sketch_distance": 0.903564453125,
+        "strain": "Ind63-40"
+      },
+      {
+        "assembly_accession": "GCF_026015675.1",
+        "biosample": "SAMN31497808",
+        "genome_size": 4069667,
+        "hde04_sketch_distance": 0.89697265625,
+        "hde06_sketch_distance": 0.88037109375,
+        "strain": "Ind63-29"
+      },
+      {
+        "assembly_accession": "GCF_026015725.1",
+        "biosample": "SAMN31497817",
+        "genome_size": 3559675,
+        "hde04_sketch_distance": 0.907470703125,
+        "hde06_sketch_distance": 0.901611328125,
+        "strain": "N115-20"
+      },
+      {
+        "assembly_accession": "GCF_026015735.1",
+        "biosample": "SAMN31497821",
+        "genome_size": 3743638,
+        "hde04_sketch_distance": 0.9052734375,
+        "hde06_sketch_distance": 0.899169921875,
+        "strain": "RAP9-13"
+      },
+      {
+        "assembly_accession": "GCF_026015765.1",
+        "biosample": "SAMN31497819",
+        "genome_size": 3741391,
+        "hde04_sketch_distance": 0.9091796875,
+        "hde06_sketch_distance": 0.8974609375,
+        "strain": "RA-N001-16"
+      },
+      {
+        "assembly_accession": "GCF_026015775.1",
+        "biosample": "SAMN31497813",
+        "genome_size": 3695405,
+        "hde04_sketch_distance": 0.91015625,
+        "hde06_sketch_distance": 0.89990234375,
+        "strain": "N016-13"
+      },
+      {
+        "assembly_accession": "GCF_032450655.1",
+        "biosample": "SAMN37354643",
+        "genome_size": 4438848,
+        "hde04_sketch_distance": 0.90234375,
+        "hde06_sketch_distance": 0.9072265625,
+        "strain": "H-2497"
+      },
+      {
+        "assembly_accession": "GCF_032451715.1",
+        "biosample": "SAMN37354634",
+        "genome_size": 4231262,
+        "hde04_sketch_distance": 0.907958984375,
+        "hde06_sketch_distance": 0.9013671875,
+        "strain": "H-2489"
+      },
+      {
+        "assembly_accession": "GCF_032452275.1",
+        "biosample": "SAMN37354633",
+        "genome_size": 4250144,
+        "hde04_sketch_distance": 0.904296875,
+        "hde06_sketch_distance": 0.905029296875,
+        "strain": "H-2477"
+      },
+      {
+        "assembly_accession": "GCF_032452555.1",
+        "biosample": "SAMN37354616",
+        "genome_size": 4454319,
+        "hde04_sketch_distance": 0.907958984375,
+        "hde06_sketch_distance": 0.902099609375,
+        "strain": "H-2383"
+      },
+      {
+        "assembly_accession": "GCF_032452695.1",
+        "biosample": "SAMN37354597",
+        "genome_size": 4679183,
+        "hde04_sketch_distance": 0.90869140625,
+        "hde06_sketch_distance": 0.904296875,
+        "strain": "H-2379"
+      },
+      {
+        "assembly_accession": "GCF_032490455.1",
+        "biosample": "SAMN37354667",
+        "genome_size": 4259909,
+        "hde04_sketch_distance": 0.908203125,
+        "hde06_sketch_distance": 0.906982421875,
+        "strain": "N-01"
+      },
+      {
+        "assembly_accession": "GCF_032490515.1",
+        "biosample": "SAMN37354659",
+        "genome_size": 4297188,
+        "hde04_sketch_distance": 0.908203125,
+        "hde06_sketch_distance": 0.905029296875,
+        "strain": "H-2632"
+      },
+      {
+        "assembly_accession": "GCF_032490555.1",
+        "biosample": "SAMN37354632",
+        "genome_size": 4308217,
+        "hde04_sketch_distance": 0.901123046875,
+        "hde06_sketch_distance": 0.896728515625,
+        "strain": "H-2446"
+      },
+      {
+        "assembly_accession": "GCF_036937995.1",
+        "biosample": "SAMN38057543",
+        "genome_size": 4133055,
+        "hde04_sketch_distance": 0.889404296875,
+        "hde06_sketch_distance": 0.884521484375,
+        "strain": "RPG05"
+      },
+      {
+        "assembly_accession": "GCF_036938015.1",
+        "biosample": "SAMN38057541",
+        "genome_size": 3856189,
+        "hde04_sketch_distance": 0.89501953125,
+        "hde06_sketch_distance": 0.8876953125,
+        "strain": "RPF02"
+      },
+      {
+        "assembly_accession": "GCF_036938025.1",
+        "biosample": "SAMN38057542",
+        "genome_size": 3700486,
+        "hde04_sketch_distance": 0.8916015625,
+        "hde06_sketch_distance": 0.889404296875,
+        "strain": "RPG01"
+      },
+      {
+        "assembly_accession": "GCF_036938045.1",
+        "biosample": "SAMN38057544",
+        "genome_size": 3723507,
+        "hde04_sketch_distance": 0.908935546875,
+        "hde06_sketch_distance": 0.904541015625,
+        "strain": "RPH03"
+      },
+      {
+        "assembly_accession": "GCF_036938075.1",
+        "biosample": "SAMN38057539",
+        "genome_size": 3658545,
+        "hde04_sketch_distance": 0.91650390625,
+        "hde06_sketch_distance": 0.899658203125,
+        "strain": "RPE02"
+      },
+      {
+        "assembly_accession": "GCF_036938095.1",
+        "biosample": "SAMN38057538",
+        "genome_size": 3753984,
+        "hde04_sketch_distance": 0.90283203125,
+        "hde06_sketch_distance": 0.89208984375,
+        "strain": "RPD04"
+      },
+      {
+        "assembly_accession": "GCF_036938135.1",
+        "biosample": "SAMN38057540",
+        "genome_size": 3659759,
+        "hde04_sketch_distance": 0.89794921875,
+        "hde06_sketch_distance": 0.903076171875,
+        "strain": "RPF01"
+      },
+      {
+        "assembly_accession": "GCF_036938155.1",
+        "biosample": "SAMN38057536",
+        "genome_size": 3635894,
+        "hde04_sketch_distance": 0.90087890625,
+        "hde06_sketch_distance": 0.900634765625,
+        "strain": "RPC01"
+      },
+      {
+        "assembly_accession": "GCF_036938175.1",
+        "biosample": "SAMN38057534",
+        "genome_size": 3548441,
+        "hde04_sketch_distance": 0.909423828125,
+        "hde06_sketch_distance": 0.912353515625,
+        "strain": "RHA02"
+      },
+      {
+        "assembly_accession": "GCF_036938195.1",
+        "biosample": "SAMN38057535",
+        "genome_size": 3635398,
+        "hde04_sketch_distance": 0.90478515625,
+        "hde06_sketch_distance": 0.89892578125,
+        "strain": "RPB01"
+      },
+      {
+        "assembly_accession": "GCF_036938215.1",
+        "biosample": "SAMN38057532",
+        "genome_size": 3613654,
+        "hde04_sketch_distance": 0.8994140625,
+        "hde06_sketch_distance": 0.897216796875,
+        "strain": "HDF07"
+      },
+      {
+        "assembly_accession": "GCF_036938235.1",
+        "biosample": "SAMN38057533",
+        "genome_size": 3548900,
+        "hde04_sketch_distance": 0.909912109375,
+        "hde06_sketch_distance": 0.912109375,
+        "strain": "RHA01"
+      },
+      {
+        "assembly_accession": "GCF_036938255.1",
+        "biosample": "SAMN38057531",
+        "genome_size": 3599591,
+        "hde04_sketch_distance": 0.898681640625,
+        "hde06_sketch_distance": 0.8974609375,
+        "strain": "HDF06"
+      },
+      {
+        "assembly_accession": "GCF_036938275.1",
+        "biosample": "SAMN38057530",
+        "genome_size": 3599530,
+        "hde04_sketch_distance": 0.898681640625,
+        "hde06_sketch_distance": 0.8974609375,
+        "strain": "HDF04"
+      },
+      {
+        "assembly_accession": "GCF_036938295.1",
+        "biosample": "SAMN38057529",
+        "genome_size": 3479217,
+        "hde04_sketch_distance": 0.900634765625,
+        "hde06_sketch_distance": 0.89794921875,
+        "strain": "HDF03"
+      },
+      {
+        "assembly_accession": "GCF_036938315.1",
+        "biosample": "SAMN38057527",
+        "genome_size": 3614099,
+        "hde04_sketch_distance": 0.8994140625,
+        "hde06_sketch_distance": 0.897216796875,
+        "strain": "HDF01"
+      },
+      {
+        "assembly_accession": "GCF_036938325.1",
+        "biosample": "SAMN38057528",
+        "genome_size": 3480337,
+        "hde04_sketch_distance": 0.900634765625,
+        "hde06_sketch_distance": 0.89794921875,
+        "strain": "HDF02"
+      },
+      {
+        "assembly_accession": "GCF_036938355.1",
+        "biosample": "SAMN38057525",
+        "genome_size": 3767451,
+        "hde04_sketch_distance": 0.8935546875,
+        "hde06_sketch_distance": 0.886474609375,
+        "strain": "HDE03"
+      },
+      {
+        "assembly_accession": "GCF_036938375.1",
+        "biosample": "SAMN38057526",
+        "genome_size": 3830728,
+        "hde04_sketch_distance": 0.88623046875,
+        "hde06_sketch_distance": 0.884033203125,
+        "strain": "HDE07"
+      },
+      {
+        "assembly_accession": "GCF_036938395.1",
+        "biosample": "SAMN38057523",
+        "genome_size": 3967182,
+        "hde04_sketch_distance": 0.858154296875,
+        "hde06_sketch_distance": 0.86669921875,
+        "strain": "HDD06"
+      },
+      {
+        "assembly_accession": "GCF_036938415.1",
+        "biosample": "SAMN38057524",
+        "genome_size": 3865539,
+        "hde04_sketch_distance": 0.89453125,
+        "hde06_sketch_distance": 0.88232421875,
+        "strain": "HDD08"
+      },
+      {
+        "assembly_accession": "GCF_036938435.1",
+        "biosample": "SAMN38057522",
+        "genome_size": 3865293,
+        "hde04_sketch_distance": 0.894775390625,
+        "hde06_sketch_distance": 0.8828125,
+        "strain": "HDD02"
+      },
+      {
+        "assembly_accession": "GCF_036938455.1",
+        "biosample": "SAMN38057519",
+        "genome_size": 3677146,
+        "hde04_sketch_distance": 0.905029296875,
+        "hde06_sketch_distance": 0.8818359375,
+        "strain": "HDB03"
+      },
+      {
+        "assembly_accession": "GCF_036938475.1",
+        "biosample": "SAMN38057521",
+        "genome_size": 3585534,
+        "hde04_sketch_distance": 0.9013671875,
+        "hde06_sketch_distance": 0.89404296875,
+        "strain": "HDC02"
+      },
+      {
+        "assembly_accession": "GCF_036938495.1",
+        "biosample": "SAMN38057520",
+        "genome_size": 3676760,
+        "hde04_sketch_distance": 0.905029296875,
+        "hde06_sketch_distance": 0.8818359375,
+        "strain": "HDB04"
+      },
+      {
+        "assembly_accession": "GCF_036938515.1",
+        "biosample": "SAMN38057518",
+        "genome_size": 3677689,
+        "hde04_sketch_distance": 0.904296875,
+        "hde06_sketch_distance": 0.880615234375,
+        "strain": "HDB02"
+      },
+      {
+        "assembly_accession": "GCF_036938535.1",
+        "biosample": "SAMN38057517",
+        "genome_size": 3725084,
+        "hde04_sketch_distance": 0.8955078125,
+        "hde06_sketch_distance": 0.8994140625,
+        "strain": "HDA06"
+      },
+      {
+        "assembly_accession": "GCF_036938555.1",
+        "biosample": "SAMN38057516",
+        "genome_size": 3725661,
+        "hde04_sketch_distance": 0.8955078125,
+        "hde06_sketch_distance": 0.899658203125,
+        "strain": "HDA05"
+      },
+      {
+        "assembly_accession": "GCF_036938575.1",
+        "biosample": "SAMN38057515",
+        "genome_size": 3748279,
+        "hde04_sketch_distance": 0.89501953125,
+        "hde06_sketch_distance": 0.89990234375,
+        "strain": "HDA01"
+      },
+      {
+        "assembly_accession": "GCF_040097505.1",
+        "biosample": "SAMN40631592",
+        "genome_size": 3356720,
+        "hde04_sketch_distance": 0.914794921875,
+        "hde06_sketch_distance": 0.905029296875,
+        "strain": "CLA-KB-H127"
+      },
+      {
+        "assembly_accession": "GCF_050313675.1",
+        "biosample": "SAMN44795610",
+        "genome_size": 3915493,
+        "hde04_sketch_distance": 0.904541015625,
+        "hde06_sketch_distance": 0.89697265625,
+        "strain": "SGI.164"
+      },
+      {
+        "assembly_accession": "GCF_051861795.1",
+        "biosample": "SAMN39996196",
+        "genome_size": 4113920,
+        "hde04_sketch_distance": 0.908935546875,
+        "hde06_sketch_distance": 0.907470703125,
+        "strain": "2D7"
+      },
+      {
+        "assembly_accession": "GCF_051861815.1",
+        "biosample": "SAMN40188318",
+        "genome_size": 4246773,
+        "hde04_sketch_distance": 0.903076171875,
+        "hde06_sketch_distance": 0.88916015625,
+        "strain": "G8"
+      },
+      {
+        "assembly_accession": "GCF_052067295.1",
+        "biosample": "SAMN48950639",
+        "genome_size": 3698947,
+        "hde04_sketch_distance": 0.90771484375,
+        "hde06_sketch_distance": 0.908935546875,
+        "strain": "HCP3S3_E2"
+      },
+      {
+        "assembly_accession": "GCF_902167755.1",
+        "biosample": "SAMEA5771534",
+        "genome_size": 4130666,
+        "hde04_sketch_distance": 0.903564453125,
+        "hde06_sketch_distance": 0.903076171875,
+        "strain": null
+      },
+      {
+        "assembly_accession": "GCF_949820605.1",
+        "biosample": "SAMEA112900392",
+        "genome_size": 4110205,
+        "hde04_sketch_distance": 0.9013671875,
+        "hde06_sketch_distance": 0.907470703125,
+        "strain": null
+      },
+      {
+        "assembly_accession": "GCF_949820615.1",
+        "biosample": "SAMEA112900394",
+        "genome_size": 4009320,
+        "hde04_sketch_distance": 0.901123046875,
+        "hde06_sketch_distance": 0.903076171875,
+        "strain": null
+      },
+      {
+        "assembly_accession": "GCF_949820625.1",
+        "biosample": "SAMEA112900393",
+        "genome_size": 4250208,
+        "hde04_sketch_distance": 0.903076171875,
+        "hde06_sketch_distance": 0.888916015625,
+        "strain": null
+      },
+      {
+        "assembly_accession": "GCF_949820645.1",
+        "biosample": "SAMEA112900395",
+        "genome_size": 3584600,
+        "hde04_sketch_distance": 0.904052734375,
+        "hde06_sketch_distance": 0.88916015625,
+        "strain": null
+      },
+      {
+        "assembly_accession": "GCF_949820655.1",
+        "biosample": "SAMEA112900396",
+        "genome_size": 3579736,
+        "hde04_sketch_distance": 0.9033203125,
+        "hde06_sketch_distance": 0.888427734375,
+        "strain": null
+      }
+    ],
+    "hde06_targets": [
+      {
+        "assembly_accession": "GCF_016803185.1",
+        "biosample": "SAMN12329126",
+        "genome_size": 4127533,
+        "strain": "Y7FG"
+      },
+      {
+        "assembly_accession": "GCF_016803255.1",
+        "biosample": "SAMN12329125",
+        "genome_size": 4122125,
+        "strain": "Y7XP"
+      },
+      {
+        "assembly_accession": "GCF_019127575.1",
+        "biosample": "SAMN19732073",
+        "genome_size": 4205061,
+        "strain": "MSK.21.44"
+      },
+      {
+        "assembly_accession": "GCF_019249655.2",
+        "biosample": "SAMN19158400",
+        "genome_size": 4353831,
+        "strain": "HDE06"
+      },
+      {
+        "assembly_accession": "GCF_051861805.1",
+        "biosample": "SAMN40022636",
+        "genome_size": 3753255,
+        "strain": "1A8_2"
+      }
+    ],
+    "v13a_run_count": 159,
+    "v13a_runs": [
+      "ERR10178584",
+      "ERR1022397",
+      "ERR11773172",
+      "ERR11773173",
+      "ERR11773174",
+      "ERR11773175",
+      "ERR11773176",
+      "ERR11773177",
+      "ERR11773178",
+      "ERR11773179",
+      "ERR11773180",
+      "ERR11773181",
+      "ERR11773182",
+      "ERR11773183",
+      "ERR11773184",
+      "ERR11773185",
+      "ERR11773186",
+      "ERR11773187",
+      "ERR11773188",
+      "ERR11773189",
+      "ERR11773190",
+      "ERR11773191",
+      "ERR11773192",
+      "ERR11773193",
+      "ERR11773194",
+      "ERR11773195",
+      "ERR11773196",
+      "ERR11773197",
+      "ERR11773198",
+      "ERR11773199",
+      "ERR11773200",
+      "ERR11773201",
+      "ERR11773202",
+      "ERR11773203",
+      "ERR11773204",
+      "ERR11773205",
+      "SRR10127263",
+      "SRR11487913",
+      "SRR13041740",
+      "SRR13980267",
+      "SRR22121242",
+      "SRR22121243",
+      "SRR22121244",
+      "SRR22121245",
+      "SRR22121247",
+      "SRR22121248",
+      "SRR22121249",
+      "SRR22121250",
+      "SRR22121251",
+      "SRR22121252",
+      "SRR22121253",
+      "SRR22121254",
+      "SRR22121255",
+      "SRR22121256",
+      "SRR22121258",
+      "SRR22121281",
+      "SRR22121282",
+      "SRR22121283",
+      "SRR22121284",
+      "SRR22121285",
+      "SRR22121286",
+      "SRR22121287",
+      "SRR22121288",
+      "SRR22121290",
+      "SRR22121291",
+      "SRR22121292",
+      "SRR22121293",
+      "SRR22121294",
+      "SRR22121295",
+      "SRR26987548",
+      "SRR26987549",
+      "SRR26987550",
+      "SRR26987551",
+      "SRR26987552",
+      "SRR26987553",
+      "SRR26987554",
+      "SRR26987555",
+      "SRR26987556",
+      "SRR26987557",
+      "SRR26987558",
+      "SRR26987559",
+      "SRR26987560",
+      "SRR26987561",
+      "SRR26987562",
+      "SRR26987563",
+      "SRR26987564",
+      "SRR26987565",
+      "SRR26987566",
+      "SRR26987567",
+      "SRR26987568",
+      "SRR26987569",
+      "SRR26987570",
+      "SRR26987571",
+      "SRR26987572",
+      "SRR26987573",
+      "SRR26987574",
+      "SRR26987575",
+      "SRR26987576",
+      "SRR26987577",
+      "SRR26987578",
+      "SRR26987579",
+      "SRR26987580",
+      "SRR26987581",
+      "SRR26987582",
+      "SRR26987583",
+      "SRR26987584",
+      "SRR26987585",
+      "SRR26987586",
+      "SRR26987587",
+      "SRR26987588",
+      "SRR26987589",
+      "SRR26987590",
+      "SRR26987591",
+      "SRR26987592",
+      "SRR26987593",
+      "SRR26987594",
+      "SRR26987595",
+      "SRR26987596",
+      "SRR26987597",
+      "SRR26987598",
+      "SRR26987599",
+      "SRR26987600",
+      "SRR26987601",
+      "SRR26987602",
+      "SRR26987603",
+      "SRR26987604",
+      "SRR26987605",
+      "SRR26987606",
+      "SRR26987607",
+      "SRR26987608",
+      "SRR26987609",
+      "SRR26987610",
+      "SRR31382136",
+      "SRR31382154",
+      "SRR31382218",
+      "SRR33888658",
+      "SRR33888712",
+      "SRR33888713",
+      "SRR33888745",
+      "SRR33888838",
+      "SRR33888843",
+      "SRR33888897",
+      "SRR33888898",
+      "SRR33888904",
+      "SRR33888916",
+      "SRR33888972",
+      "SRR33888987",
+      "SRR33889013",
+      "SRR33889053",
+      "SRR33889064",
+      "SRR33889080",
+      "SRR33889088",
+      "SRR33889090",
+      "SRR7969861",
+      "SRR9729120",
+      "SRR9729121",
+      "SRR9729122",
+      "SRR9729123",
+      "SRR9729124"
+    ]
+  },
+  "classification": {
+    "hde04_left_max": 0.66357421875,
+    "hde06_left_max": 0.57763671875,
+    "outside_min": 0.825927734375,
+    "sketch_k": 21,
+    "sketch_size": 4096,
+    "targets": {
+      "HDE04": "GCF_019249805.2",
+      "HDE06": "GCF_019249655.2"
+    }
+  },
+  "exclusions": {
+    "biosamples": [
+      "SAMN12328920",
+      "SAMN12328921",
+      "SAMN20222705",
+      "SAMN31497795",
+      "SAMN31497810",
+      "SAMN44795552"
+    ],
+    "runs": [
+      "SRR15171190",
+      "SRR22121255",
+      "SRR22121293",
+      "SRR31382218",
+      "SRR9729120",
+      "SRR9729124"
+    ]
+  },
+  "experiment": "kmer_sphere_v13a2_public_data_recovery",
+  "frozen_at_utc": "2026-08-04T05:48:13.553768+00:00",
+  "preregistration": "docs/kmer-sphere-v13a2-data-recovery-preregistration.md",
+  "requirements": {
+    "hde06_studies": 2,
+    "maximum_genome_bp": 5000000,
+    "minimum_genome_bp": 3000000,
+    "new_hde06_units": 3,
+    "new_non_prjna895213_strict_background_units": 1,
+    "technical_downsampling_is_biological_replication": false
+  },
+  "retrieval": {
+    "ena": {
+      "count_first": true,
+      "queries": {
+        "cross_taxon_hde06_alias": "(strain=\"Y7FG\" OR isolate=\"Y7FG\" OR strain=\"Y7XP\" OR isolate=\"Y7XP\" OR strain=\"MSK.21.44\" OR isolate=\"MSK.21.44\" OR strain=\"HDE06\" OR isolate=\"HDE06\" OR strain=\"1A8_2\" OR isolate=\"1A8_2\") AND library_strategy=\"WGS\" AND library_source=\"GENOMIC\" AND library_layout=\"PAIRED\" AND instrument_platform=\"ILLUMINA\"",
+        "exact_hde06_biosample": "(sample_accession=\"SAMN12329126\" OR sample_accession=\"SAMN12329125\" OR sample_accession=\"SAMN19732073\" OR sample_accession=\"SAMN19158400\" OR sample_accession=\"SAMN40022636\") AND library_strategy=\"WGS\" AND library_source=\"GENOMIC\" AND library_layout=\"PAIRED\" AND instrument_platform=\"ILLUMINA\""
+      },
+      "result": "read_run",
+      "return_fields": [
+        "run_accession",
+        "experiment_accession",
+        "sample_accession",
+        "secondary_sample_accession",
+        "study_accession",
+        "scientific_name",
+        "tax_id",
+        "instrument_platform",
+        "instrument_model",
+        "library_strategy",
+        "library_source",
+        "library_layout",
+        "read_count",
+        "base_count",
+        "fastq_ftp",
+        "fastq_bytes",
+        "fastq_md5",
+        "first_public",
+        "strain",
+        "isolate",
+        "sample_alias",
+        "sample_title",
+        "collection_date",
+        "country"
+      ]
+    },
+    "ncbi_dataset_report": {
+      "page_size": 1000,
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2alpha/genome/taxon/165179/dataset_report"
+    }
+  },
+  "schema_version": 1,
+  "source_artifacts": {
+    "results/kmer_sphere_v10_catalog_manifest.json": "495411e3879e55bdfc3dd4f920464e579f72307c24c65172c67f06b0299005be",
+    "results/kmer_sphere_v12b_panel.json": "b8ebafd49291428ba9e3ff951fd42d10b5d3ac8697c5e21f3d558e42ae7f93d5",
+    "results/kmer_sphere_v13a_contract.json": "7d5bfa3a2f3ff51eaae5a3bafc5a5b70d9fc19f3bf3f19608ebfa611113226ce",
+    "results/kmer_sphere_v13a_ena_raw.json.gz": "6302f74d2515f345850fd9f9d7646781f948d13e98f6c03e45fb9d1b46304f2a",
+    "results/kmer_sphere_v13a_panel_audit.json": "0f08786676be8251fa95404116cd96edaef633cf63d54261574b3be632892fed",
+    "results/kmer_sphere_v7_neighborhood_panel.json": "08d767506757fee92e2f275e2009200f7016c0f4a1279b1b7ff8de1f030bb86a"
+  },
+  "status": "frozen_before_v13a2_external_retrieval_or_novel_assembly_scan",
+  "v13a_decision": {
+    "background_studies": [
+      "PRJNA895213"
+    ],
+    "missing_hde06_units": 3,
+    "v13b_authorized": false
+  }
+}

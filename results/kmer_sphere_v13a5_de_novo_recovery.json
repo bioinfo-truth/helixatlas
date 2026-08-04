@@ -1,0 +1,166 @@
+{
+  "additional_unit_must_be_independent_study": true,
+  "advance_to_open_world_claim": false,
+  "advance_to_terminal_strain_claim": false,
+  "advance_to_v13b": false,
+  "all_three_units_recovered": true,
+  "download_sha256": "7b9d43da5bae1cd83dbbfe1aa18502ec95a26629abfab627d3b09ef6709a21e4",
+  "experiment": "kmer_sphere_v13a5_adaptive_de_novo_hde06_recovery",
+  "hde06_studies": [
+    "PRJNA217052"
+  ],
+  "minimum_additional_hde06_units": 1,
+  "new_hde06_units_recovered": 3,
+  "panel_sha256": "3ae4a6cad6febb5ca25b7eefe5e950a6720bf5107399bc2d17e9a051e5445e62",
+  "schema_version": 1,
+  "spades_version": "SPAdes genome assembler v4.2.0",
+  "status": "complete",
+  "units": [
+    {
+      "all_pass": true,
+      "assembly_metrics": {
+        "classification": "HDE06",
+        "filtered_fasta": "data/v13a5/assemblies/SRR26987571/scaffolds.min500.fasta.gz",
+        "filtered_fasta_sha256": "51c698610101e17b5abde1cb90d07e7024a4e3bb838f4d256338fd81226af643",
+        "hde04_sketch_distance": 0.86474609375,
+        "hde06_sketch_distance": 0.470703125,
+        "n50": 92730,
+        "retained_bp": 4520788,
+        "retained_scaffolds": 124
+      },
+      "ena_read_count": 1920334,
+      "fastq_integrity": {
+        "discordant_pair_ids": 0,
+        "parsed_pairs": 1920334
+      },
+      "files": [
+        {
+          "bytes": 114834607,
+          "md5": "2fbf37fd8b6a126846200f511211e7bf",
+          "name": "SRR26987571_1.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR269/071/SRR26987571/SRR26987571_1.fastq.gz"
+        },
+        {
+          "bytes": 114869178,
+          "md5": "0a5f1e463ef5fc83f525bdaa2bcd60cc",
+          "name": "SRR26987571_2.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR269/071/SRR26987571/SRR26987571_2.fastq.gz"
+        }
+      ],
+      "gates": {
+        "classified_hde06": true,
+        "ena_pair_count_exact": true,
+        "fastq_bytes_and_md5_exact": true,
+        "genome_size_3_to_5_mb": true,
+        "n50_at_least_20kb": true,
+        "pair_ids_exact": true,
+        "scaffolds_at_most_500": true
+      },
+      "run_accession": "SRR26987571",
+      "run_biosample": "SAMN38500408",
+      "screen_best_hde06_accession": "GCF_019249655.2",
+      "screen_best_hde06_sketch_coverage": 0.477294921875,
+      "screen_hde06_margin": 0.3291015625,
+      "strain": "F2-A12",
+      "study_accession": "PRJNA217052"
+    },
+    {
+      "all_pass": true,
+      "assembly_metrics": {
+        "classification": "HDE06",
+        "filtered_fasta": "data/v13a5/assemblies/SRR26987561/scaffolds.min500.fasta.gz",
+        "filtered_fasta_sha256": "d469b31b082c7c274cb6a402328755ecad9160e15c8f67e99753d91fa6bb06df",
+        "hde04_sketch_distance": 0.862060546875,
+        "hde06_sketch_distance": 0.474365234375,
+        "n50": 88898,
+        "retained_bp": 4386567,
+        "retained_scaffolds": 132
+      },
+      "ena_read_count": 1591839,
+      "fastq_integrity": {
+        "discordant_pair_ids": 0,
+        "parsed_pairs": 1591839
+      },
+      "files": [
+        {
+          "bytes": 96600508,
+          "md5": "5e18bfaeea53fec7e1e11878a981a501",
+          "name": "SRR26987561_1.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR269/061/SRR26987561/SRR26987561_1.fastq.gz"
+        },
+        {
+          "bytes": 96587596,
+          "md5": "2bbbb97f57d250bf8ab758e658fc8360",
+          "name": "SRR26987561_2.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR269/061/SRR26987561/SRR26987561_2.fastq.gz"
+        }
+      ],
+      "gates": {
+        "classified_hde06": true,
+        "ena_pair_count_exact": true,
+        "fastq_bytes_and_md5_exact": true,
+        "genome_size_3_to_5_mb": true,
+        "n50_at_least_20kb": true,
+        "pair_ids_exact": true,
+        "scaffolds_at_most_500": true
+      },
+      "run_accession": "SRR26987561",
+      "run_biosample": "SAMN38500417",
+      "screen_best_hde06_accession": "GCF_019249655.2",
+      "screen_best_hde06_sketch_coverage": 0.46875,
+      "screen_hde06_margin": 0.326171875,
+      "strain": "F2-B5",
+      "study_accession": "PRJNA217052"
+    },
+    {
+      "all_pass": true,
+      "assembly_metrics": {
+        "classification": "HDE06",
+        "filtered_fasta": "data/v13a5/assemblies/SRR26987551/scaffolds.min500.fasta.gz",
+        "filtered_fasta_sha256": "a8097fc8452da0be87375d8a996314e2bdbf2ab2c0bf471da9cc3952d3c77dca",
+        "hde04_sketch_distance": 0.864990234375,
+        "hde06_sketch_distance": 0.47119140625,
+        "n50": 97470,
+        "retained_bp": 4320436,
+        "retained_scaffolds": 120
+      },
+      "ena_read_count": 2297090,
+      "fastq_integrity": {
+        "discordant_pair_ids": 0,
+        "parsed_pairs": 2297090
+      },
+      "files": [
+        {
+          "bytes": 135567819,
+          "md5": "ce7e58b623ea76d63262c2fd6f20f238",
+          "name": "SRR26987551_1.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR269/051/SRR26987551/SRR26987551_1.fastq.gz"
+        },
+        {
+          "bytes": 135592062,
+          "md5": "2bb509e04011991fe0891da562b75baf",
+          "name": "SRR26987551_2.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR269/051/SRR26987551/SRR26987551_2.fastq.gz"
+        }
+      ],
+      "gates": {
+        "classified_hde06": true,
+        "ena_pair_count_exact": true,
+        "fastq_bytes_and_md5_exact": true,
+        "genome_size_3_to_5_mb": true,
+        "n50_at_least_20kb": true,
+        "pair_ids_exact": true,
+        "scaffolds_at_most_500": true
+      },
+      "run_accession": "SRR26987551",
+      "run_biosample": "SAMN38500426",
+      "screen_best_hde06_accession": "GCF_019249655.2",
+      "screen_best_hde06_sketch_coverage": 0.46435546875,
+      "screen_hde06_margin": 0.32080078125,
+      "strain": "F2-H5",
+      "study_accession": "PRJNA217052"
+    }
+  ],
+  "v13b_hde06_study_gate_after_recovery": false,
+  "v13b_hde06_unit_count_gate_after_recovery": true
+}
