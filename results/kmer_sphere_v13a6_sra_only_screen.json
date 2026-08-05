@@ -1,0 +1,65 @@
+{
+  "advance_to_open_world_claim": false,
+  "advance_to_terminal_strain_claim": false,
+  "advance_to_v13b": false,
+  "best_hde06_accession": "GCF_051861805.1",
+  "best_hde06_sketch_coverage": 0.081298828125,
+  "best_non_hde06_accession": "GCF_021531415.1",
+  "best_non_hde06_sketch_coverage": 0.585205078125,
+  "complete_fastq_and_de_novo_identity_audit_authorized": false,
+  "contract_sha256": "0926687dda749ccfbe6b77847817aeb02aa9f11d0bf12f9e3ea4ebacdd36e6de",
+  "experiment": "kmer_sphere_v13a6_independent_study_hde06_search",
+  "global_best_accession": "GCF_021531415.1",
+  "global_best_sketch_coverage": 0.585205078125,
+  "hde06_margin": -0.50390625,
+  "high_priority_hde06_candidate": false,
+  "resolution_sha256": "ebd625d533f5fe3f718bd7cd44d9b182b9c15d5bb619db15243636488b1d0722",
+  "run_accession": "SRR37351042",
+  "sample": {
+    "discordant_pair_ids": 0,
+    "first_pair_id": "SRR37351042.1",
+    "last_pair_id": "SRR37351042.50000",
+    "sample_sha256": "6bca2a97c658f71cab73aabfaca8a02e6e7ffca14370cefeb7d3e7564b28ca7c",
+    "sampled_pairs": 50000,
+    "unique_hashed_21mers": 3950563
+  },
+  "sample_identifiers": [
+    "SAMN55927481",
+    "SRS28186304"
+  ],
+  "schema_version": 1,
+  "screen_positive": false,
+  "sra_source": {
+    "bytes_and_md5_exact": true,
+    "expected_bytes": 371132815,
+    "expected_md5": "1778e11ef3531dee33185d310dac67eb",
+    "observed_bytes": 371132815,
+    "observed_md5": "1778e11ef3531dee33185d310dac67eb",
+    "sha256": "bcba37e7e1a00510b9895f5ea3f2cb4bac6bb25a87bba688595411e1e6d13753",
+    "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR37351042/SRR37351042"
+  },
+  "status": "complete",
+  "study_accession": "PRJNA1427662",
+  "top_five": [
+    {
+      "accession": "GCF_021531415.1",
+      "sketch_coverage": 0.585205078125
+    },
+    {
+      "accession": "GCF_025151535.1",
+      "sketch_coverage": 0.56689453125
+    },
+    {
+      "accession": "GCF_026015395.1",
+      "sketch_coverage": 0.55810546875
+    },
+    {
+      "accession": "GCF_000157935.1",
+      "sketch_coverage": 0.55712890625
+    },
+    {
+      "accession": "GCF_009495405.1",
+      "sketch_coverage": 0.556884765625
+    }
+  ]
+}

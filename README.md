@@ -420,3 +420,14 @@ and independent-background gates now pass. V13b remains blocked only because
 all three HDE06 units are from one study; the minimum remaining acquisition is
 one HDE06 unit from a different study. See
 `docs/kmer-sphere-v13-data-recovery-findings.md`.
+
+V13a6 then exhaustively expanded the search to the taxonomic subtree, NCBI SRA
+taxonomy expansion, current/historical species names and a refreshed 1,156-row
+assembly snapshot. The reconciled repository union grew from 159 to 169 runs:
+ten new BioSamples across four independent studies. All ten were screened with
+50,000 synchronized read pairs; every global-best reference was strict
+outside-both, best-HDE06 coverage was only 0.035--0.087 and all HDE06 margins
+were negative. This included the newly public NCBI-only `SRR37351042`, whose
+371 MB SRA object matched NCBI's byte count and MD5. No new independent-study
+HDE06 was found, so V13b remains blocked and the remaining need is unchanged.
+See `docs/kmer-sphere-v13a6-independent-study-search-findings.md`.
