@@ -447,3 +447,18 @@ smoothly with depth, supporting projection onto distributed local branch
 anchors.  The complete frozen gate passed, authorizing a separately frozen
 flank-aware/materialized-read validation but not terminal-strain or open-world
 claims.  See `docs/kmer-sphere-v14-genome-holdout-findings.md`.
+
+V15a then transported selected leakage-free V14 folds through 136 explicitly
+materialized gzip PE150 libraries containing 17,722,042 read pairs.  All
+manifest and parsed pair totals, fold-specific anchor counts, band metrics and
+calls matched exactly; a complete second disk scan again reproduced every
+count with 0.444 GB peak RSS.  The materialized caller agreed with 102/106
+frozen V14 robust-call/abstain predictions.  All four disagreements were 0.25x
+abstentions with only three to seven occupied anchors, demonstrating stochastic
+movement near the locked eight-anchor boundary rather than cross-neighborhood
+confusion.  All selected genomes called in both seeds at 0.5x in clean and 10x
+opposite-neighborhood contexts; 32 zero-target and eight strict-negative
+libraries remained silent for the absent target.  Every frozen gate passed,
+authorizing a separately frozen flank-aware V15b while leaving terminal-strain
+and open-world claims unsupported.  See
+`docs/kmer-sphere-v15a-materialized-holdout-findings.md`.

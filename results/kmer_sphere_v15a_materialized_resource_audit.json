@@ -1,0 +1,1104 @@
+{
+  "all_counts_exact": true,
+  "comparisons": [
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111116,
+      "library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0.1__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 111116
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 147449,
+      "library_id": "positive_HDE06_GCF_016803185.1__opposite_neighborhood_10x__d0__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 147449
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 110850,
+      "library_id": "positive_HDE04_GCF_902399905.1__outside_background__d0__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 110850
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 150884,
+      "library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0.25__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 150884
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111519,
+      "library_id": "positive_HDE06_GCF_016803185.1__outside_background__d0.25__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 111519
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 151662,
+      "library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0.5__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 151662
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111118,
+      "library_id": "positive_HDE06_GCF_016803185.1__outside_background__d0.1__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 111118
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 110850,
+      "library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 110850
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 146507,
+      "library_id": "positive_HDE04_GCF_026095235.1__opposite_neighborhood_10x__d0.1__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 146507
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 150577,
+      "library_id": "positive_HDE06_GCF_051861805.1__opposite_neighborhood_10x__d0.25__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 150577
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111563,
+      "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.5__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 111563
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 131012,
+      "library_id": "negative_GCF_009494395.1__strict_negative_10x__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 131012
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 150884,
+      "library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0.25__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 150884
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 146435,
+      "library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0.1__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 146435
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 152022,
+      "library_id": "positive_HDE04_GCF_026095235.1__opposite_neighborhood_10x__d0.5__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 152022
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 145128,
+      "library_id": "positive_HDE04_GCF_902399905.1__opposite_neighborhood_10x__d0__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 145128
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111608,
+      "library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0.5__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 111608
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 151629,
+      "library_id": "positive_HDE04_GCF_902399905.1__opposite_neighborhood_10x__d0.5__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 151629
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 112187,
+      "library_id": "positive_HDE06_GCF_016803185.1__outside_background__d0.5__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 112187
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 110850,
+      "library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 110850
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111116,
+      "library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0.1__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 111116
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111229,
+      "library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0.25__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 111229
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 148823,
+      "library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0.1__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 148823
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 153704,
+      "library_id": "positive_HDE06_GCF_051861805.1__opposite_neighborhood_10x__d0.5__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 153704
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 154328,
+      "library_id": "positive_HDE06_GCF_016803185.1__opposite_neighborhood_10x__d0.5__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 154328
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111330,
+      "library_id": "positive_HDE04_GCF_902399905.1__outside_background__d0.25__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 111330
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 147449,
+      "library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 147449
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 132868,
+      "library_id": "negative_GCF_003467935.1__strict_negative_10x__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 132868
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 148700,
+      "library_id": "positive_HDE06_GCF_051861805.1__opposite_neighborhood_10x__d0.1__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 148700
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 145128,
+      "library_id": "positive_HDE04_GCF_026095235.1__opposite_neighborhood_10x__d0__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 145128
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 150953,
+      "library_id": "positive_HDE06_GCF_019127575.1__opposite_neighborhood_10x__d0.25__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 150953
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 148395,
+      "library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0.25__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 148395
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111330,
+      "library_id": "positive_HDE04_GCF_902399905.1__outside_background__d0.25__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 111330
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 110850,
+      "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 110850
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111121,
+      "library_id": "positive_HDE04_GCF_026095235.1__outside_background__d0.1__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 111121
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 112316,
+      "library_id": "positive_HDE06_GCF_019127575.1__outside_background__d0.5__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 112316
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111144,
+      "library_id": "positive_HDE06_GCF_019127575.1__outside_background__d0.1__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 111144
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 148395,
+      "library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0.25__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 148395
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 110993,
+      "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.1__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 110993
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 110850,
+      "library_id": "positive_HDE04_GCF_026095235.1__outside_background__d0__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 110850
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 145128,
+      "library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 145128
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 148851,
+      "library_id": "positive_HDE06_GCF_019127575.1__opposite_neighborhood_10x__d0.1__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 148851
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 110850,
+      "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 110850
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111002,
+      "library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0.1__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 111002
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 153704,
+      "library_id": "positive_HDE06_GCF_051861805.1__opposite_neighborhood_10x__d0.5__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 153704
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 148700,
+      "library_id": "positive_HDE06_GCF_051861805.1__opposite_neighborhood_10x__d0.1__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 148700
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 150953,
+      "library_id": "positive_HDE06_GCF_019127575.1__opposite_neighborhood_10x__d0.25__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 150953
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 146428,
+      "library_id": "positive_HDE04_GCF_902399905.1__opposite_neighborhood_10x__d0.1__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 146428
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 145128,
+      "library_id": "positive_HDE04_GCF_026095235.1__opposite_neighborhood_10x__d0__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 145128
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 110850,
+      "library_id": "positive_HDE04_GCF_902399905.1__outside_background__d0__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 110850
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 150889,
+      "library_id": "positive_HDE06_GCF_016803185.1__opposite_neighborhood_10x__d0.25__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 150889
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111207,
+      "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.25__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 111207
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 145128,
+      "library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 145128
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 110850,
+      "library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 110850
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111049,
+      "library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0.1__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 111049
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 151428,
+      "library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0.5__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 151428
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111144,
+      "library_id": "positive_HDE06_GCF_019127575.1__outside_background__d0.1__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 111144
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 110993,
+      "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.1__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 110993
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 145128,
+      "library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 145128
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111842,
+      "library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0.5__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 111842
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 148278,
+      "library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0.25__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 148278
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 151629,
+      "library_id": "positive_HDE04_GCF_902399905.1__opposite_neighborhood_10x__d0.5__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 151629
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111346,
+      "library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0.25__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 111346
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 126973,
+      "library_id": "negative_GCF_003459305.1__strict_negative_10x__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 126973
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 154319,
+      "library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0.5__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 154319
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111583,
+      "library_id": "positive_HDE06_GCF_019127575.1__outside_background__d0.25__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 111583
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 146388,
+      "library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0.1__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 146388
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 146435,
+      "library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0.1__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 146435
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111809,
+      "library_id": "positive_HDE04_GCF_902399905.1__outside_background__d0.5__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 111809
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 148379,
+      "library_id": "positive_HDE04_GCF_902399905.1__opposite_neighborhood_10x__d0.25__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 148379
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111118,
+      "library_id": "positive_HDE06_GCF_016803185.1__outside_background__d0.1__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 111118
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 148278,
+      "library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0.25__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 148278
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 154328,
+      "library_id": "positive_HDE06_GCF_016803185.1__opposite_neighborhood_10x__d0.5__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 154328
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 145128,
+      "library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 145128
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111526,
+      "library_id": "positive_HDE04_GCF_026095235.1__outside_background__d0.25__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 111526
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 147449,
+      "library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 147449
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 110850,
+      "library_id": "positive_HDE04_GCF_026095235.1__outside_background__d0__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 110850
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111608,
+      "library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0.5__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 111608
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 131012,
+      "library_id": "negative_GCF_009494395.1__strict_negative_10x__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 131012
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 110850,
+      "library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 110850
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 150889,
+      "library_id": "positive_HDE06_GCF_016803185.1__opposite_neighborhood_10x__d0.25__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 150889
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 146507,
+      "library_id": "positive_HDE04_GCF_026095235.1__opposite_neighborhood_10x__d0.1__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 146507
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111514,
+      "library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0.25__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 111514
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 136080,
+      "library_id": "negative_GCF_003463005.1__strict_negative_10x__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 136080
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111121,
+      "library_id": "positive_HDE04_GCF_026095235.1__outside_background__d0.1__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 111121
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 146428,
+      "library_id": "positive_HDE04_GCF_902399905.1__opposite_neighborhood_10x__d0.1__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 146428
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111346,
+      "library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0.25__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 111346
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 152022,
+      "library_id": "positive_HDE04_GCF_026095235.1__opposite_neighborhood_10x__d0.5__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 152022
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 110850,
+      "library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 110850
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 151662,
+      "library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0.5__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 151662
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 147449,
+      "library_id": "positive_HDE06_GCF_019127575.1__opposite_neighborhood_10x__d0__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 147449
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 151428,
+      "library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0.5__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 151428
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 110850,
+      "library_id": "positive_HDE06_GCF_016803185.1__outside_background__d0__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 110850
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 147449,
+      "library_id": "positive_HDE06_GCF_051861805.1__opposite_neighborhood_10x__d0__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 147449
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 132868,
+      "library_id": "negative_GCF_003467935.1__strict_negative_10x__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 132868
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 148823,
+      "library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0.1__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 148823
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 126973,
+      "library_id": "negative_GCF_003459305.1__strict_negative_10x__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 126973
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 148379,
+      "library_id": "positive_HDE04_GCF_902399905.1__opposite_neighborhood_10x__d0.25__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 148379
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111207,
+      "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.25__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 111207
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111583,
+      "library_id": "positive_HDE06_GCF_019127575.1__outside_background__d0.25__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 111583
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111526,
+      "library_id": "positive_HDE04_GCF_026095235.1__outside_background__d0.25__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 111526
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 148825,
+      "library_id": "positive_HDE06_GCF_016803185.1__opposite_neighborhood_10x__d0.1__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 148825
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 110850,
+      "library_id": "positive_HDE06_GCF_019127575.1__outside_background__d0__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 110850
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 110850,
+      "library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 110850
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 154457,
+      "library_id": "positive_HDE06_GCF_019127575.1__opposite_neighborhood_10x__d0.5__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 154457
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 148825,
+      "library_id": "positive_HDE06_GCF_016803185.1__opposite_neighborhood_10x__d0.1__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 148825
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 112202,
+      "library_id": "positive_HDE04_GCF_026095235.1__outside_background__d0.5__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 112202
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 112178,
+      "library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0.5__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 112178
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111809,
+      "library_id": "positive_HDE04_GCF_902399905.1__outside_background__d0.5__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 111809
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111002,
+      "library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0.1__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 111002
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111514,
+      "library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0.25__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 111514
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 110850,
+      "library_id": "positive_HDE06_GCF_016803185.1__outside_background__d0__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 110850
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 150577,
+      "library_id": "positive_HDE06_GCF_051861805.1__opposite_neighborhood_10x__d0.25__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 150577
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111049,
+      "library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0.1__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 111049
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 145128,
+      "library_id": "positive_HDE04_GCF_902399905.1__opposite_neighborhood_10x__d0__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 145128
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 148851,
+      "library_id": "positive_HDE06_GCF_019127575.1__opposite_neighborhood_10x__d0.1__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 148851
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 112187,
+      "library_id": "positive_HDE06_GCF_016803185.1__outside_background__d0.5__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 112187
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111042,
+      "library_id": "positive_HDE04_GCF_902399905.1__outside_background__d0.1__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 111042
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 146388,
+      "library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0.1__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 146388
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 148575,
+      "library_id": "positive_HDE04_GCF_026095235.1__opposite_neighborhood_10x__d0.25__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 148575
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111519,
+      "library_id": "positive_HDE06_GCF_016803185.1__outside_background__d0.25__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 111519
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 112202,
+      "library_id": "positive_HDE04_GCF_026095235.1__outside_background__d0.5__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 112202
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 136080,
+      "library_id": "negative_GCF_003463005.1__strict_negative_10x__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 136080
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 154457,
+      "library_id": "positive_HDE06_GCF_019127575.1__opposite_neighborhood_10x__d0.5__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 154457
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111229,
+      "library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0.25__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 111229
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111563,
+      "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.5__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 111563
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 148575,
+      "library_id": "positive_HDE04_GCF_026095235.1__opposite_neighborhood_10x__d0.25__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 148575
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 147449,
+      "library_id": "positive_HDE06_GCF_051861805.1__opposite_neighborhood_10x__d0__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 147449
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 112316,
+      "library_id": "positive_HDE06_GCF_019127575.1__outside_background__d0.5__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 112316
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111842,
+      "library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0.5__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 111842
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 112178,
+      "library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0.5__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 112178
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 154319,
+      "library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0.5__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 154319
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 111042,
+      "library_id": "positive_HDE04_GCF_902399905.1__outside_background__d0.1__fq1",
+      "pair_count_exact": true,
+      "parsed_pairs": 111042
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 147449,
+      "library_id": "positive_HDE06_GCF_019127575.1__opposite_neighborhood_10x__d0__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 147449
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 147449,
+      "library_id": "positive_HDE06_GCF_016803185.1__opposite_neighborhood_10x__d0__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 147449
+    },
+    {
+      "anchor_counts_exact": true,
+      "differing_anchor_counts": 0,
+      "expected_pairs": 110850,
+      "library_id": "positive_HDE06_GCF_019127575.1__outside_background__d0__fq0",
+      "pair_count_exact": true,
+      "parsed_pairs": 110850
+    }
+  ],
+  "contract_sha256": "d46e045f9c65a2e92971d3f007cb17130f96d8172e8943d37092535191933bfc",
+  "count_mismatches": 0,
+  "experiment": "kmer_sphere_v15a_existing_fastq_resource_audit",
+  "libraries": 136,
+  "resource": {
+    "elapsed_seconds": 331.25052279187366,
+    "peak_rss_gb": 0.44439697265625
+  },
+  "schema_version": 1,
+  "source_result_sha256": "9ff68043e0583a64d43579551571467779ebfcbd7e9a62ce9978c89832140939",
+  "status": "complete"
+}
