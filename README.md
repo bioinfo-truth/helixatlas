@@ -72,6 +72,10 @@ uv run python kmer_sphere_v12a2_data_recovery.py
 uv run python kmer_sphere_v12a3_identity_audit.py --freeze-panel
 scripts/download_v12a3_identity_panel.sh
 uv run python kmer_sphere_v12a3_identity_audit.py
+uv run python kmer_sphere_v15b_flank_continuity.py --prepare-contract
+uv run python kmer_sphere_v15b_flank_continuity.py --build-markers
+uv run python kmer_sphere_v15b_flank_continuity.py --development-only
+uv run python kmer_sphere_v15b_flank_continuity.py
 ```
 
 Run these commands from the repository root.
@@ -183,6 +187,12 @@ Outputs:
 - `results/kmer_sphere_v12a2_acquisition_spec.json`
 - `results/kmer_sphere_v12a3_panel.json`
 - `results/kmer_sphere_v12a3_identity.json`
+- `results/kmer_sphere_v15b_flank_contract.json`
+- `results/kmer_sphere_v15b_flank_markers.json.gz`
+- `results/kmer_sphere_v15b_development.json`
+- `results/kmer_sphere_v15b_selection.json`
+- `results/kmer_sphere_v15b_heldout.json`
+- `results/kmer_sphere_v15b_flank_summary.png`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -462,3 +472,14 @@ libraries remained silent for the absent target.  Every frozen gate passed,
 authorizing a separately frozen flank-aware V15b while leaving terminal-strain
 and open-world claims unsupported.  See
 `docs/kmer-sphere-v15a-materialized-holdout-findings.md`.
+
+V15b then froze a genome-stratified 68/68 development/heldout split and built
+fold-specific shared markers in the immediate left and right flanks of each V14
+branch anchor without using the test genome.  The selected composite rule raised
+heldout 0.25x target calls from 11/16 to 14/16, retained 16/16 at 0.5x and made
+no calls in zero-depth or strict-negative controls; all 136 baseline branch
+vectors exactly reproduced V15a.  However, a matched branch-only six-anchor
+ablation also scored 14/16 at heldout 0.25x.  Flanks vetoed only one asymmetric
+true-positive 0.1x call, so their independent value is not established and the
+locked eight-anchor caller/0.5x operating point remain unchanged.  See
+`docs/kmer-sphere-v15b-flank-continuity-findings.md`.
