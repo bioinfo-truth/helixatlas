@@ -431,3 +431,19 @@ were negative. This included the newly public NCBI-only `SRR37351042`, whose
 371 MB SRA object matched NCBI's byte count and MD5. No new independent-study
 HDE06 was found, so V13b remains blocked and the remaining need is unchanged.
 See `docs/kmer-sphere-v13a6-independent-study-search-findings.md`.
+
+V14 replaced the unavailable cross-study HDE06 read stratum with a controlled
+multi-genome synthetic benchmark.  It froze 22 fold-specific signatures before
+opening 540 libraries and removed each test genome from both neighborhood
+support and outside-panel exclusion.  All four non-reference HDE06 members,
+eight submitter-diverse HDE04 members and eight strict outside genomes were
+independent biological holdouts; the exact HDE04/HDE06 references were only
+process controls.  The locked `sparse_o8_t8_c050` rule detected all held-out
+genomes from 0.5x in both clean and 10x opposite-neighborhood contexts, with
+descriptive minimum reliable depths of 0.25x for HDE04, 0.25x for clean HDE06
+and 0.5x for challenged HDE06.  Neither label was called in 24 strict-negative
+libraries or 72 zero-target fold libraries.  Effective band width expanded
+smoothly with depth, supporting projection onto distributed local branch
+anchors.  The complete frozen gate passed, authorizing a separately frozen
+flank-aware/materialized-read validation but not terminal-strain or open-world
+claims.  See `docs/kmer-sphere-v14-genome-holdout-findings.md`.
