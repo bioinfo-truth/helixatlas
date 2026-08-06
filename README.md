@@ -76,6 +76,8 @@ uv run python kmer_sphere_v15b_flank_continuity.py --prepare-contract
 uv run python kmer_sphere_v15b_flank_continuity.py --build-markers
 uv run python kmer_sphere_v15b_flank_continuity.py --development-only
 uv run python kmer_sphere_v15b_flank_continuity.py
+uv run python kmer_sphere_v15c_continuity_decoy.py --prepare-contract
+uv run python kmer_sphere_v15c_continuity_decoy.py
 ```
 
 Run these commands from the repository root.
@@ -193,6 +195,9 @@ Outputs:
 - `results/kmer_sphere_v15b_selection.json`
 - `results/kmer_sphere_v15b_heldout.json`
 - `results/kmer_sphere_v15b_flank_summary.png`
+- `results/kmer_sphere_v15c_continuity_decoy_contract.json`
+- `results/kmer_sphere_v15c_continuity_decoy_validation.json`
+- `results/kmer_sphere_v15c_continuity_decoy_summary.png`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -483,3 +488,14 @@ ablation also scored 14/16 at heldout 0.25x.  Flanks vetoed only one asymmetric
 true-positive 0.1x call, so their independent value is not established and the
 locked eight-anchor caller/0.5x operating point remain unchanged.  See
 `docs/kmer-sphere-v15b-flank-continuity-findings.md`.
+
+V15c then isolated pair topology in 24 independently seeded anchor-set blocks.
+Matched branch relaxation called all 120 six/seven-anchor synthetic libraries;
+the flank composite rejected all 96 anchor-only, one-sided or balanced-but-
+unlinked constructs and retained all 24 balanced same-pair controls.  The
+strongest comparison preserved both branch and flank sequence density while
+changing only whether they occupied the same read pair, proving that the feature
+uses pair-level continuity rather than library-wide flank density.  Because these
+are controlled mechanism constructs rather than natural genomes, the production
+caller remains unchanged.  See
+`docs/kmer-sphere-v15c-continuity-decoy-findings.md`.
