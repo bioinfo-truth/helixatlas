@@ -78,6 +78,9 @@ uv run python kmer_sphere_v15b_flank_continuity.py --development-only
 uv run python kmer_sphere_v15b_flank_continuity.py
 uv run python kmer_sphere_v15c_continuity_decoy.py --prepare-contract
 uv run python kmer_sphere_v15c_continuity_decoy.py
+uv run python kmer_sphere_v15d_materialized_pair_challenge.py --prepare-panel
+uv run python kmer_sphere_v15d_materialized_pair_challenge.py --extract-candidates
+uv run python kmer_sphere_v15d_materialized_pair_challenge.py --prepare-contract
 ```
 
 Run these commands from the repository root.
@@ -198,6 +201,11 @@ Outputs:
 - `results/kmer_sphere_v15c_continuity_decoy_contract.json`
 - `results/kmer_sphere_v15c_continuity_decoy_validation.json`
 - `results/kmer_sphere_v15c_continuity_decoy_summary.png`
+- `results/kmer_sphere_v15d_materialized_pair_panel.json`
+- `results/kmer_sphere_v15d_materialized_pair_inventory.json.gz`
+- `results/kmer_sphere_v15d_materialized_pair_contract.json`
+- `results/kmer_sphere_v15d_materialized_pair_validation.json`
+- `results/kmer_sphere_v15d_materialized_pair_summary.png`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -499,3 +507,14 @@ uses pair-level continuity rather than library-wide flank density.  Because thes
 are controlled mechanism constructs rather than natural genomes, the production
 caller remains unchanged.  See
 `docs/kmer-sphere-v15c-continuity-decoy-findings.md`.
+
+V15d then attempted to transport the V15c mate-perturbation mechanism into the
+16 heldout V15a 0.5x gzip FASTQs.  It preregistered a strict eligibility rule:
+the complete branch had to phase in one mate and the left/right side-flank link
+had to come exclusively from the opposite mate.  Scanning 2,116,608 pairs found
+137 eligible anchor/side opportunities, but only 12/16 source FASTQs supplied
+six distinct anchors balanced three per side.  The frozen 16/16 feasibility gate
+therefore failed and mate perturbation/caller comparison was not performed.  The
+result shows strict cross-mate continuity is not stable at 0.5x and must not be
+confused with V15b's broader same-pair link metric.  See
+`docs/kmer-sphere-v15d-materialized-pair-challenge-findings.md`.

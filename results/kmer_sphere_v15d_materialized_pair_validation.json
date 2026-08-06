@@ -1,0 +1,281 @@
+{
+  "all_pass": false,
+  "caller_comparison_performed": false,
+  "contract_sha256": "c3831e97820a590510826d9afe478c7dc6d0a287675aed0957eb4f4b0cc0c959",
+  "decision": {
+    "promote_caller": false,
+    "reason": "Four of sixteen frozen 0.5x source FASTQs lack six distinct strict cross-mate anchors balanced three per side.",
+    "v15d_primary_design_feasible": false
+  },
+  "experiment": "kmer_sphere_v15d_materialized_pair_challenge",
+  "feasibility": {
+    "eligible_anchor_side_pairs": 137,
+    "feasible_balanced_six": 12,
+    "infeasible_balanced_six": 4,
+    "parsed_source_pairs": 2116608,
+    "source_libraries": 16,
+    "sources": [
+      {
+        "balanced_six_feasible": true,
+        "candidate_anchor_side_pairs": 12,
+        "context": "opposite_neighborhood_10x",
+        "failure_reason": null,
+        "fold_id": "positive_HDE04_GCF_002224675.1",
+        "left_distinct_anchors": 9,
+        "library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0.5__fq0",
+        "parsed_pairs": 151662,
+        "right_distinct_anchors": 3,
+        "technical_replicate": 0,
+        "test_accession": "GCF_002224675.1",
+        "truth_label": "HDE04"
+      },
+      {
+        "balanced_six_feasible": true,
+        "candidate_anchor_side_pairs": 11,
+        "context": "opposite_neighborhood_10x",
+        "failure_reason": null,
+        "fold_id": "positive_HDE04_GCF_002224675.1",
+        "left_distinct_anchors": 5,
+        "library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0.5__fq1",
+        "parsed_pairs": 151662,
+        "right_distinct_anchors": 6,
+        "technical_replicate": 1,
+        "test_accession": "GCF_002224675.1",
+        "truth_label": "HDE04"
+      },
+      {
+        "balanced_six_feasible": true,
+        "candidate_anchor_side_pairs": 9,
+        "context": "outside_background",
+        "failure_reason": null,
+        "fold_id": "positive_HDE04_GCF_002224675.1",
+        "left_distinct_anchors": 5,
+        "library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0.5__fq0",
+        "parsed_pairs": 111842,
+        "right_distinct_anchors": 4,
+        "technical_replicate": 0,
+        "test_accession": "GCF_002224675.1",
+        "truth_label": "HDE04"
+      },
+      {
+        "balanced_six_feasible": true,
+        "candidate_anchor_side_pairs": 14,
+        "context": "outside_background",
+        "failure_reason": null,
+        "fold_id": "positive_HDE04_GCF_002224675.1",
+        "left_distinct_anchors": 4,
+        "library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0.5__fq1",
+        "parsed_pairs": 111842,
+        "right_distinct_anchors": 10,
+        "technical_replicate": 1,
+        "test_accession": "GCF_002224675.1",
+        "truth_label": "HDE04"
+      },
+      {
+        "balanced_six_feasible": true,
+        "candidate_anchor_side_pairs": 8,
+        "context": "opposite_neighborhood_10x",
+        "failure_reason": null,
+        "fold_id": "positive_HDE04_GCF_054890165.1",
+        "left_distinct_anchors": 4,
+        "library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0.5__fq0",
+        "parsed_pairs": 151428,
+        "right_distinct_anchors": 4,
+        "technical_replicate": 0,
+        "test_accession": "GCF_054890165.1",
+        "truth_label": "HDE04"
+      },
+      {
+        "balanced_six_feasible": true,
+        "candidate_anchor_side_pairs": 10,
+        "context": "opposite_neighborhood_10x",
+        "failure_reason": null,
+        "fold_id": "positive_HDE04_GCF_054890165.1",
+        "left_distinct_anchors": 4,
+        "library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0.5__fq1",
+        "parsed_pairs": 151428,
+        "right_distinct_anchors": 6,
+        "technical_replicate": 1,
+        "test_accession": "GCF_054890165.1",
+        "truth_label": "HDE04"
+      },
+      {
+        "balanced_six_feasible": true,
+        "candidate_anchor_side_pairs": 6,
+        "context": "outside_background",
+        "failure_reason": null,
+        "fold_id": "positive_HDE04_GCF_054890165.1",
+        "left_distinct_anchors": 3,
+        "library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0.5__fq0",
+        "parsed_pairs": 111608,
+        "right_distinct_anchors": 3,
+        "technical_replicate": 0,
+        "test_accession": "GCF_054890165.1",
+        "truth_label": "HDE04"
+      },
+      {
+        "balanced_six_feasible": false,
+        "candidate_anchor_side_pairs": 5,
+        "context": "outside_background",
+        "failure_reason": "requires >=3 left and >=3 right candidates on six distinct anchors",
+        "fold_id": "positive_HDE04_GCF_054890165.1",
+        "left_distinct_anchors": 4,
+        "library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0.5__fq1",
+        "parsed_pairs": 111608,
+        "right_distinct_anchors": 1,
+        "technical_replicate": 1,
+        "test_accession": "GCF_054890165.1",
+        "truth_label": "HDE04"
+      },
+      {
+        "balanced_six_feasible": true,
+        "candidate_anchor_side_pairs": 9,
+        "context": "opposite_neighborhood_10x",
+        "failure_reason": null,
+        "fold_id": "positive_HDE06_GCF_016803255.1",
+        "left_distinct_anchors": 4,
+        "library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0.5__fq0",
+        "parsed_pairs": 154319,
+        "right_distinct_anchors": 5,
+        "technical_replicate": 0,
+        "test_accession": "GCF_016803255.1",
+        "truth_label": "HDE06"
+      },
+      {
+        "balanced_six_feasible": true,
+        "candidate_anchor_side_pairs": 7,
+        "context": "opposite_neighborhood_10x",
+        "failure_reason": null,
+        "fold_id": "positive_HDE06_GCF_016803255.1",
+        "left_distinct_anchors": 3,
+        "library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0.5__fq1",
+        "parsed_pairs": 154319,
+        "right_distinct_anchors": 4,
+        "technical_replicate": 1,
+        "test_accession": "GCF_016803255.1",
+        "truth_label": "HDE06"
+      },
+      {
+        "balanced_six_feasible": false,
+        "candidate_anchor_side_pairs": 5,
+        "context": "outside_background",
+        "failure_reason": "requires >=3 left and >=3 right candidates on six distinct anchors",
+        "fold_id": "positive_HDE06_GCF_016803255.1",
+        "left_distinct_anchors": 3,
+        "library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0.5__fq0",
+        "parsed_pairs": 112178,
+        "right_distinct_anchors": 2,
+        "technical_replicate": 0,
+        "test_accession": "GCF_016803255.1",
+        "truth_label": "HDE06"
+      },
+      {
+        "balanced_six_feasible": true,
+        "candidate_anchor_side_pairs": 7,
+        "context": "outside_background",
+        "failure_reason": null,
+        "fold_id": "positive_HDE06_GCF_016803255.1",
+        "left_distinct_anchors": 4,
+        "library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0.5__fq1",
+        "parsed_pairs": 112178,
+        "right_distinct_anchors": 3,
+        "technical_replicate": 1,
+        "test_accession": "GCF_016803255.1",
+        "truth_label": "HDE06"
+      },
+      {
+        "balanced_six_feasible": false,
+        "candidate_anchor_side_pairs": 5,
+        "context": "opposite_neighborhood_10x",
+        "failure_reason": "requires >=3 left and >=3 right candidates on six distinct anchors",
+        "fold_id": "positive_HDE06_GCF_051861805.1",
+        "left_distinct_anchors": 1,
+        "library_id": "positive_HDE06_GCF_051861805.1__opposite_neighborhood_10x__d0.5__fq0",
+        "parsed_pairs": 153704,
+        "right_distinct_anchors": 4,
+        "technical_replicate": 0,
+        "test_accession": "GCF_051861805.1",
+        "truth_label": "HDE06"
+      },
+      {
+        "balanced_six_feasible": false,
+        "candidate_anchor_side_pairs": 6,
+        "context": "opposite_neighborhood_10x",
+        "failure_reason": "requires >=3 left and >=3 right candidates on six distinct anchors",
+        "fold_id": "positive_HDE06_GCF_051861805.1",
+        "left_distinct_anchors": 0,
+        "library_id": "positive_HDE06_GCF_051861805.1__opposite_neighborhood_10x__d0.5__fq1",
+        "parsed_pairs": 153704,
+        "right_distinct_anchors": 6,
+        "technical_replicate": 1,
+        "test_accession": "GCF_051861805.1",
+        "truth_label": "HDE06"
+      },
+      {
+        "balanced_six_feasible": true,
+        "candidate_anchor_side_pairs": 16,
+        "context": "outside_background",
+        "failure_reason": null,
+        "fold_id": "positive_HDE06_GCF_051861805.1",
+        "left_distinct_anchors": 11,
+        "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.5__fq0",
+        "parsed_pairs": 111563,
+        "right_distinct_anchors": 5,
+        "technical_replicate": 0,
+        "test_accession": "GCF_051861805.1",
+        "truth_label": "HDE06"
+      },
+      {
+        "balanced_six_feasible": true,
+        "candidate_anchor_side_pairs": 7,
+        "context": "outside_background",
+        "failure_reason": null,
+        "fold_id": "positive_HDE06_GCF_051861805.1",
+        "left_distinct_anchors": 3,
+        "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.5__fq1",
+        "parsed_pairs": 111563,
+        "right_distinct_anchors": 4,
+        "technical_replicate": 1,
+        "test_accession": "GCF_051861805.1",
+        "truth_label": "HDE06"
+      }
+    ]
+  },
+  "gates": {
+    "balanced_six_source_blocks": {
+      "pass": false,
+      "threshold": 16,
+      "value": 12
+    },
+    "infeasible_source_blocks": {
+      "pass": false,
+      "threshold": 0,
+      "value": 4
+    },
+    "peak_rss_gb": {
+      "pass": true,
+      "threshold": 16.0,
+      "value": 0.464385986328125
+    },
+    "source_libraries_scanned": {
+      "pass": true,
+      "threshold": 16,
+      "value": 16
+    }
+  },
+  "inventory_sha256": "6c577c47c914bbf2afa982b926f46184c2642b0b560c8e32fb9931ec23fea9c9",
+  "limitations": [
+    "This is a preregistered feasibility result; no mate perturbation or caller outcome was generated.",
+    "Strict eligibility requires a fully phased branch in one mate and its side-flank evidence exclusively in the other, which is narrower than the V15b aggregate link definition.",
+    "The 16 FASTQs represent four biological genomes with contexts and seeds nested within genome."
+  ],
+  "mate_perturbation_performed": false,
+  "next_authorized_step": "Freeze a separate higher-depth or scanner-matched pair-topology design; do not lower the V15d eligibility threshold post hoc.",
+  "panel_sha256": "166e76fedfc0f97529c3bc511c2ad10636450666b342cd15e9a295d80dc60ce3",
+  "preregistration": "docs/kmer-sphere-v15d-materialized-pair-challenge-preregistration.md",
+  "resource": {
+    "peak_rss_gb": 0.464385986328125
+  },
+  "schema_version": 1,
+  "status": "complete_preregistered_feasibility_stop"
+}
