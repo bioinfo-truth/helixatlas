@@ -81,6 +81,10 @@ uv run python kmer_sphere_v15c_continuity_decoy.py
 uv run python kmer_sphere_v15d_materialized_pair_challenge.py --prepare-panel
 uv run python kmer_sphere_v15d_materialized_pair_challenge.py --extract-candidates
 uv run python kmer_sphere_v15d_materialized_pair_challenge.py --prepare-contract
+uv run python kmer_sphere_v15e_scanner_matched_pair.py --prepare-panel
+uv run python kmer_sphere_v15e_scanner_matched_pair.py --extract-candidates
+uv run python kmer_sphere_v15e_scanner_matched_pair.py --prepare-contract
+uv run python kmer_sphere_v15e_scanner_matched_pair.py
 ```
 
 Run these commands from the repository root.
@@ -206,6 +210,11 @@ Outputs:
 - `results/kmer_sphere_v15d_materialized_pair_contract.json`
 - `results/kmer_sphere_v15d_materialized_pair_validation.json`
 - `results/kmer_sphere_v15d_materialized_pair_summary.png`
+- `results/kmer_sphere_v15e_scanner_matched_pair_panel.json`
+- `results/kmer_sphere_v15e_scanner_matched_pair_inventory.json.gz`
+- `results/kmer_sphere_v15e_scanner_matched_pair_contract.json`
+- `results/kmer_sphere_v15e_scanner_matched_pair_validation.json`
+- `results/kmer_sphere_v15e_scanner_matched_pair_summary.png`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -518,3 +527,16 @@ therefore failed and mate perturbation/caller comparison was not performed.  The
 result shows strict cross-mate continuity is not stable at 0.5x and must not be
 confused with V15b's broader same-pair link metric.  See
 `docs/kmer-sphere-v15d-materialized-pair-challenge-findings.md`.
+
+V15e then tested that broader deployed definition directly.  Scanning the same
+2,116,608 pairs recovered 219 exact same-pair candidates spanning at least eight
+anchors in every source; all 16/16 FASTQs and all 8/8 genome-by-context cells
+supported a frozen six-anchor mate derangement.  Across 16 paired mini-libraries,
+branch-only o6/t6 called both intact and deranged arms 8/8, whereas the flank
+composite called intact pairs 8/8 and identically composed mate-deranged pairs 0/8.
+Complete branch vectors and unordered read multisets matched in every block, with
+no absent-label calls.  This closes the V15d definition mismatch and proves the
+implemented feature is mate-association-sensitive on materialized reads, but the
+outcome-selected construction does not estimate natural accuracy and does not
+authorize caller promotion.  See
+`docs/kmer-sphere-v15e-scanner-matched-pair-findings.md`.
