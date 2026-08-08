@@ -1,6 +1,9 @@
 {
   "artifacts": {
+    "caller_source_sha256": "6ede9d281e1a2741d49e592bf438b37d742fb999b180e7e8bb4b5366892589e1",
+    "cli_source_sha256": "a1d41443d91508db5e8d7759ab5e9e4d55c4a54228dce8982a6305c1d5eb5672",
     "marker_database_sha256": "f31859d5ac5e4d586b5586a20d4cb3b516505b9907348f544f02350cfcff6907",
+    "monitoring_source_sha256": "c1e979f71a8e280910fb5eb972ffcc17c16ac4fca7939c68547653a360d77a1d",
     "monitoring_spec_sha256": "a59e334ab76bb81d31036b5eacba358629ab39b2984636e563efa42b3599d445",
     "output_schema_sha256": "70ca4eb3419a8b04841eb5cde8491fd108d758b593924393a090a3de389b6379"
   },

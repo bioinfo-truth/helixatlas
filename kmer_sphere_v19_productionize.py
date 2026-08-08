@@ -9,6 +9,7 @@ import json
 import os
 import resource
 import subprocess
+import sys
 import tempfile
 import time
 import zipfile
@@ -181,6 +182,9 @@ def freeze_release() -> dict:
             "marker_database_sha256": sha256(marker_path),
             "output_schema_sha256": sha256(schema_path),
             "monitoring_spec_sha256": sha256(monitoring_path),
+            "caller_source_sha256": sha256(Path("helixatlas_caller/caller.py")),
+            "cli_source_sha256": sha256(Path("helixatlas_caller/cli.py")),
+            "monitoring_source_sha256": sha256(Path("helixatlas_caller/monitoring.py")),
         },
     }
     spec_path = PACKAGE_DATA / "release_spec.json"
@@ -196,6 +200,11 @@ def freeze_release() -> dict:
             str(path): {"sha256": sha256(path), "bytes": path.stat().st_size}
             for path in (
                 marker_path, spec_path, schema_path, monitoring_path,
+                Path("helixatlas_caller/__init__.py"),
+                Path("helixatlas_caller/caller.py"),
+                Path("helixatlas_caller/cli.py"),
+                Path("helixatlas_caller/monitoring.py"),
+                Path("pyproject.toml"), Path("uv.lock"),
                 FIXTURE_DIR / "positive_HDE04_R1.fastq",
                 FIXTURE_DIR / "positive_HDE04_R2.fastq",
                 FIXTURE_DIR / "negative_R1.fastq",
@@ -310,6 +319,7 @@ def _v18_equivalence() -> dict:
 
 def _reproducible_wheel() -> dict:
     hashes, sizes, entries = [], [], []
+    wheel_smoke_valid = False
     environment = os.environ.copy()
     environment["SOURCE_DATE_EPOCH"] = "1786159468"
     with tempfile.TemporaryDirectory() as directory:
@@ -329,6 +339,20 @@ def _reproducible_wheel() -> dict:
             sizes.append(wheel.stat().st_size)
             with zipfile.ZipFile(wheel) as archive:
                 entries.append(sorted(archive.namelist()))
+                if index == 0:
+                    extracted = root / "extracted"
+                    archive.extractall(extracted)
+                    smoke_environment = environment.copy()
+                    smoke_environment["PYTHONPATH"] = str(extracted)
+                    smoke = subprocess.run(
+                        [sys.executable, "-m", "helixatlas_caller.cli", "validate-release"],
+                        cwd=root,
+                        env=smoke_environment,
+                        stdout=subprocess.PIPE,
+                        stderr=subprocess.PIPE,
+                        text=True,
+                    )
+                    wheel_smoke_valid = smoke.returncode == 0 and json.loads(smoke.stdout)["valid"] is True
     required = {
         "helixatlas_caller/data/marker_database.json.gz",
         "helixatlas_caller/data/release_spec.json",
@@ -340,6 +364,7 @@ def _reproducible_wheel() -> dict:
         "bytes": sizes,
         "identical": len(set(hashes)) == 1 and entries[0] == entries[1],
         "required_package_data_present": required.issubset(entries[0]),
+        "installed_wheel_smoke_valid": wheel_smoke_valid,
         "entry_count": len(entries[0]),
     }
 
@@ -385,6 +410,7 @@ def audit_release() -> dict:
         "peak_rss_below_2gb": rss < 2.0,
         "reproducible_wheel": wheel["identical"],
         "wheel_contains_frozen_artifacts": wheel["required_package_data_present"],
+        "installed_wheel_smoke_valid": wheel["installed_wheel_smoke_valid"],
     }
     payload = {
         "schema_version": 1,

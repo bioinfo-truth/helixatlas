@@ -69,6 +69,10 @@ def _read_record(handle: TextIO, path: Path, record_number: int) -> tuple[str, s
         raise InputValidationError(
             f"{path}: non-ASCII FASTQ content at record {record_number}"
         ) from error
+    if any(ord(value) < 33 or ord(value) > 126 for value in quality):
+        raise InputValidationError(
+            f"{path}: invalid FASTQ quality character at record {record_number}"
+        )
     invalid = set(sequence.upper()) - set("ACGTN")
     if invalid:
         raise InputValidationError(
@@ -265,6 +269,16 @@ def validate_release(
     expected = spec.get("artifacts", {}).get("marker_database_sha256")
     if observed != expected:
         raise ReleaseIntegrityError("marker database checksum mismatch")
+    sibling_artifacts = {
+        "caller_source_sha256": Path(__file__),
+        "cli_source_sha256": Path(__file__).with_name("cli.py"),
+        "monitoring_source_sha256": Path(__file__).with_name("monitoring.py"),
+        "output_schema_sha256": Path(__file__).with_name("data") / "output_schema.json",
+        "monitoring_spec_sha256": Path(__file__).with_name("data") / "monitoring_spec.json",
+    }
+    for key, path in sibling_artifacts.items():
+        if _sha256(path) != spec.get("artifacts", {}).get(key):
+            raise ReleaseIntegrityError(f"release artifact checksum mismatch: {path.name}")
     database = _load_database(marker_path)
     if database.get("release_version") != RELEASE_VERSION or database.get("marker_k") != MARKER_K:
         raise ReleaseIntegrityError("marker database metadata mismatch")
@@ -337,6 +351,8 @@ def analyze_fastq(
     r1_path, r2_path = Path(r1), Path(r2)
     if not r1_path.is_file() or not r2_path.is_file():
         raise InputValidationError("both R1 and R2 FASTQ paths must exist")
+    if r1_path.resolve() == r2_path.resolve():
+        raise InputValidationError("R1 and R2 must be distinct files")
     integrity = validate_release(marker_database, release_spec)
     spec = _load_json(Path(release_spec))
     database = _load_database(Path(marker_database))
@@ -345,16 +361,19 @@ def analyze_fastq(
     read_lengths: set[int] = set()
     pair_count = 0
     scanner_eligible = True
-    for pairs in _iter_fastq_pairs(r1_path, r2_path):
-        pair_count += len(pairs)
-        for first, second in pairs:
-            read_lengths.update((len(first), len(second)))
-        if scanner_eligible and read_lengths == {READ_LENGTH}:
-            counts += _scan_pairs(
-                pairs, marker_codes, marker_anchor, marker_island, len(anchor_keys)
-            )
-        else:
-            scanner_eligible = False
+    try:
+        for pairs in _iter_fastq_pairs(r1_path, r2_path):
+            pair_count += len(pairs)
+            for first, second in pairs:
+                read_lengths.update((len(first), len(second)))
+            if scanner_eligible and read_lengths == {READ_LENGTH}:
+                counts += _scan_pairs(
+                    pairs, marker_codes, marker_anchor, marker_island, len(anchor_keys)
+                )
+            else:
+                scanner_eligible = False
+    except (OSError, UnicodeError) as error:
+        raise InputValidationError(f"cannot decode paired FASTQ: {error}") from error
     if pair_count == 0:
         raise InputValidationError("paired FASTQ input is empty")
     if not scanner_eligible:

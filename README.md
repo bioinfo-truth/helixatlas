@@ -19,6 +19,32 @@ lag of 16 bases.
 Genome coordinates and strain labels are retained only for evaluation and
 plot coloring. They are not inputs to the embedding.
 
+## Versioned strain caller
+
+V19 packages the independently validated HDE04/HDE06 branch-evidence caller as
+release `1.0.0`. Verify the frozen marker database, then call a supported PE150
+sample with explicit operating metadata:
+
+```bash
+uv sync
+uv run helixatlas-strain-caller validate-release
+uv run helixatlas-strain-caller call \
+  --r1 sample_R1.fastq.gz \
+  --r2 sample_R2.fastq.gz \
+  --reporting-target-depth 0.5 \
+  --estimated-substitution-error 0.002 \
+  --estimated-insert-size 350 \
+  --context outside_background \
+  --output sample.calls.json
+```
+
+The reporting depth is the abundance floor being assayed, not a pre-call
+estimate of the unknown strain abundance. Missing or unsupported metadata
+returns `abstain_unsupported` and suppresses calls; it is never a negative.
+Malformed or mismatched FASTQ fails without a scientific result. See the
+[release specification](docs/kmer-sphere-v19-production-release-spec.md) and
+[operator runbook](docs/operations/strain-caller-v1-runbook.md).
+
 ## Run
 
 ```bash
