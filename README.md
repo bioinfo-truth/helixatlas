@@ -88,6 +88,9 @@ uv run python kmer_sphere_v15e_scanner_matched_pair.py
 uv run python kmer_sphere_v16_unselected_genome.py --prepare-contract
 uv run python kmer_sphere_v16_unselected_genome.py --build-markers
 uv run python kmer_sphere_v16_unselected_genome.py
+uv run python kmer_sphere_v17_robustness_envelope.py --prepare-contract
+uv run python kmer_sphere_v17_robustness_envelope.py --development-only
+uv run python kmer_sphere_v17_robustness_envelope.py
 ```
 
 Run these commands from the repository root.
@@ -223,6 +226,12 @@ Outputs:
 - `results/kmer_sphere_v16_flank_markers.json.gz`
 - `results/kmer_sphere_v16_unselected_genome_validation.json`
 - `results/kmer_sphere_v16_unselected_genome_summary.png`
+- `results/kmer_sphere_v17_robustness_contract.json`
+- `results/kmer_sphere_v17_robustness_development.json.gz`
+- `results/kmer_sphere_v17_envelope_selection.json`
+- `results/kmer_sphere_v17_robustness_validation.json.gz`
+- `results/kmer_sphere_v17_robustness_summary.json`
+- `results/kmer_sphere_v17_robustness_summary.png`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -559,3 +568,14 @@ no branch-only false call, its frozen independent-specificity gate failed.  The
 production `sparse_o8_t8_c050` architecture remains unchanged and V17 should
 characterize that retained caller rather than tune flank thresholds.  See
 `docs/kmer-sphere-v16-unselected-genome-findings.md`.
+
+V17 then froze an operating envelope for the retained production caller across
+7,488 factor-grid libraries.  Development selected PE150, depth >=0.5x, error <=2%
+and inserts 250/350/500 bp in both background contexts.  The locked envelope then
+passed one-time heldout validation: all 288 positive genome/factor cells met the
+6/8-seed criterion and 288 strict-negative libraries remained silent.  Every 0.5x
+and 1x heldout stress cell achieved 100% genome success, whereas 0.25x ranged from
+62.5% to 100% and 0.1x failed throughout.  Inputs outside the confirmed envelope
+must therefore abstain as unsupported.  The caller itself remains unchanged and is
+authorized to advance to blind validation, not direct production.  See
+`docs/kmer-sphere-v17-robustness-envelope-findings.md`.
