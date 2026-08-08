@@ -1,0 +1,650 @@
+{
+  "experiment": "kmer_sphere_v15d_materialized_pair_challenge",
+  "feasibility": [
+    {
+      "balanced_six_feasible": true,
+      "candidate_anchor_side_pairs": 12,
+      "context": "opposite_neighborhood_10x",
+      "failure_reason": null,
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "left_distinct_anchors": 9,
+      "library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0.5__fq0",
+      "parsed_pairs": 151662,
+      "right_distinct_anchors": 3,
+      "technical_replicate": 0,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04"
+    },
+    {
+      "balanced_six_feasible": true,
+      "candidate_anchor_side_pairs": 11,
+      "context": "opposite_neighborhood_10x",
+      "failure_reason": null,
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "left_distinct_anchors": 5,
+      "library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0.5__fq1",
+      "parsed_pairs": 151662,
+      "right_distinct_anchors": 6,
+      "technical_replicate": 1,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04"
+    },
+    {
+      "balanced_six_feasible": true,
+      "candidate_anchor_side_pairs": 9,
+      "context": "outside_background",
+      "failure_reason": null,
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "left_distinct_anchors": 5,
+      "library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0.5__fq0",
+      "parsed_pairs": 111842,
+      "right_distinct_anchors": 4,
+      "technical_replicate": 0,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04"
+    },
+    {
+      "balanced_six_feasible": true,
+      "candidate_anchor_side_pairs": 14,
+      "context": "outside_background",
+      "failure_reason": null,
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "left_distinct_anchors": 4,
+      "library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0.5__fq1",
+      "parsed_pairs": 111842,
+      "right_distinct_anchors": 10,
+      "technical_replicate": 1,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04"
+    },
+    {
+      "balanced_six_feasible": true,
+      "candidate_anchor_side_pairs": 8,
+      "context": "opposite_neighborhood_10x",
+      "failure_reason": null,
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "left_distinct_anchors": 4,
+      "library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0.5__fq0",
+      "parsed_pairs": 151428,
+      "right_distinct_anchors": 4,
+      "technical_replicate": 0,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04"
+    },
+    {
+      "balanced_six_feasible": true,
+      "candidate_anchor_side_pairs": 10,
+      "context": "opposite_neighborhood_10x",
+      "failure_reason": null,
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "left_distinct_anchors": 4,
+      "library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0.5__fq1",
+      "parsed_pairs": 151428,
+      "right_distinct_anchors": 6,
+      "technical_replicate": 1,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04"
+    },
+    {
+      "balanced_six_feasible": true,
+      "candidate_anchor_side_pairs": 6,
+      "context": "outside_background",
+      "failure_reason": null,
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "left_distinct_anchors": 3,
+      "library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0.5__fq0",
+      "parsed_pairs": 111608,
+      "right_distinct_anchors": 3,
+      "technical_replicate": 0,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04"
+    },
+    {
+      "balanced_six_feasible": false,
+      "candidate_anchor_side_pairs": 5,
+      "context": "outside_background",
+      "failure_reason": "requires >=3 left and >=3 right candidates on six distinct anchors",
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "left_distinct_anchors": 4,
+      "library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0.5__fq1",
+      "parsed_pairs": 111608,
+      "right_distinct_anchors": 1,
+      "technical_replicate": 1,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04"
+    },
+    {
+      "balanced_six_feasible": true,
+      "candidate_anchor_side_pairs": 9,
+      "context": "opposite_neighborhood_10x",
+      "failure_reason": null,
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "left_distinct_anchors": 4,
+      "library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0.5__fq0",
+      "parsed_pairs": 154319,
+      "right_distinct_anchors": 5,
+      "technical_replicate": 0,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06"
+    },
+    {
+      "balanced_six_feasible": true,
+      "candidate_anchor_side_pairs": 7,
+      "context": "opposite_neighborhood_10x",
+      "failure_reason": null,
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "left_distinct_anchors": 3,
+      "library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0.5__fq1",
+      "parsed_pairs": 154319,
+      "right_distinct_anchors": 4,
+      "technical_replicate": 1,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06"
+    },
+    {
+      "balanced_six_feasible": false,
+      "candidate_anchor_side_pairs": 5,
+      "context": "outside_background",
+      "failure_reason": "requires >=3 left and >=3 right candidates on six distinct anchors",
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "left_distinct_anchors": 3,
+      "library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0.5__fq0",
+      "parsed_pairs": 112178,
+      "right_distinct_anchors": 2,
+      "technical_replicate": 0,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06"
+    },
+    {
+      "balanced_six_feasible": true,
+      "candidate_anchor_side_pairs": 7,
+      "context": "outside_background",
+      "failure_reason": null,
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "left_distinct_anchors": 4,
+      "library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0.5__fq1",
+      "parsed_pairs": 112178,
+      "right_distinct_anchors": 3,
+      "technical_replicate": 1,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06"
+    },
+    {
+      "balanced_six_feasible": false,
+      "candidate_anchor_side_pairs": 5,
+      "context": "opposite_neighborhood_10x",
+      "failure_reason": "requires >=3 left and >=3 right candidates on six distinct anchors",
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "left_distinct_anchors": 1,
+      "library_id": "positive_HDE06_GCF_051861805.1__opposite_neighborhood_10x__d0.5__fq0",
+      "parsed_pairs": 153704,
+      "right_distinct_anchors": 4,
+      "technical_replicate": 0,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06"
+    },
+    {
+      "balanced_six_feasible": false,
+      "candidate_anchor_side_pairs": 6,
+      "context": "opposite_neighborhood_10x",
+      "failure_reason": "requires >=3 left and >=3 right candidates on six distinct anchors",
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "left_distinct_anchors": 0,
+      "library_id": "positive_HDE06_GCF_051861805.1__opposite_neighborhood_10x__d0.5__fq1",
+      "parsed_pairs": 153704,
+      "right_distinct_anchors": 6,
+      "technical_replicate": 1,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06"
+    },
+    {
+      "balanced_six_feasible": true,
+      "candidate_anchor_side_pairs": 16,
+      "context": "outside_background",
+      "failure_reason": null,
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "left_distinct_anchors": 11,
+      "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.5__fq0",
+      "parsed_pairs": 111563,
+      "right_distinct_anchors": 5,
+      "technical_replicate": 0,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06"
+    },
+    {
+      "balanced_six_feasible": true,
+      "candidate_anchor_side_pairs": 7,
+      "context": "outside_background",
+      "failure_reason": null,
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "left_distinct_anchors": 3,
+      "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.5__fq1",
+      "parsed_pairs": 111563,
+      "right_distinct_anchors": 4,
+      "technical_replicate": 1,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06"
+    }
+  ],
+  "feasible_source_blocks": 12,
+  "infeasible_source_blocks": 4,
+  "inventory_sha256": "6c577c47c914bbf2afa982b926f46184c2642b0b560c8e32fb9931ec23fea9c9",
+  "libraries": [],
+  "mate_perturbation_authorized": false,
+  "panel_sha256": "166e76fedfc0f97529c3bc511c2ad10636450666b342cd15e9a295d80dc60ce3",
+  "preregistration": "docs/kmer-sphere-v15d-materialized-pair-challenge-preregistration.md",
+  "provisionally_selectable_blocks": [
+    {
+      "block_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0.5__fq0",
+      "context": "opposite_neighborhood_10x",
+      "donor_library_id": "negative_GCF_003463005.1__strict_negative_10x__fq0",
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "selected_anchor_ids": [
+        "HDE04_neighborhood_edge_0004",
+        "HDE04_neighborhood_edge_0040",
+        "HDE04_neighborhood_edge_0037",
+        "HDE04_neighborhood_edge_0094",
+        "HDE04_neighborhood_edge_0086",
+        "HDE04_neighborhood_edge_0096"
+      ],
+      "selected_candidate_ids": [
+        "2439ba510192afe210a52c8a",
+        "a40cd12c2d84a043c92a1f67",
+        "3138da9127fa7079755ce762",
+        "68848f97b4fb0d861601f1f9",
+        "8969e861ef26385d692c9144",
+        "2f214b27ef44e093565a69f8"
+      ],
+      "selected_sides": [
+        "left",
+        "left",
+        "left",
+        "right",
+        "right",
+        "right"
+      ],
+      "source_library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0.5__fq0",
+      "technical_replicate": 0,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04"
+    },
+    {
+      "block_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0.5__fq1",
+      "context": "opposite_neighborhood_10x",
+      "donor_library_id": "negative_GCF_003463005.1__strict_negative_10x__fq1",
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "selected_anchor_ids": [
+        "HDE04_neighborhood_edge_0074",
+        "HDE04_neighborhood_edge_0017",
+        "HDE04_neighborhood_edge_0080",
+        "HDE04_neighborhood_edge_0094",
+        "HDE04_neighborhood_edge_0033",
+        "HDE04_neighborhood_edge_0044"
+      ],
+      "selected_candidate_ids": [
+        "e0bfa4772593c8c9e391f1ce",
+        "dc8812a96ace08fcb6ff479a",
+        "bbfe7a88c24db502b185c621",
+        "55c8ff2cff48a8c24efbc19d",
+        "dad00b468a14322ab2ed0a4a",
+        "7372712e9709ef454b2e03df"
+      ],
+      "selected_sides": [
+        "left",
+        "left",
+        "left",
+        "right",
+        "right",
+        "right"
+      ],
+      "source_library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0.5__fq1",
+      "technical_replicate": 1,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04"
+    },
+    {
+      "block_id": "positive_HDE04_GCF_002224675.1__outside_background__d0.5__fq0",
+      "context": "outside_background",
+      "donor_library_id": "negative_GCF_009494395.1__strict_negative_10x__fq0",
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "selected_anchor_ids": [
+        "HDE04_neighborhood_edge_0056",
+        "HDE04_neighborhood_edge_0074",
+        "HDE04_neighborhood_edge_0054",
+        "HDE04_neighborhood_edge_0007",
+        "HDE04_neighborhood_edge_0084",
+        "HDE04_neighborhood_edge_0061"
+      ],
+      "selected_candidate_ids": [
+        "25994dbf801b6ed8a465d42d",
+        "8371f25aa28acb09900d83f7",
+        "959e2bd46e8399e9880aa09d",
+        "b602ec998112ce5cc17f4377",
+        "5203176efc318ede6b78f2a5",
+        "92e0ce9547719a48b1eca1d9"
+      ],
+      "selected_sides": [
+        "left",
+        "left",
+        "left",
+        "right",
+        "right",
+        "right"
+      ],
+      "source_library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0.5__fq0",
+      "technical_replicate": 0,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04"
+    },
+    {
+      "block_id": "positive_HDE04_GCF_002224675.1__outside_background__d0.5__fq1",
+      "context": "outside_background",
+      "donor_library_id": "negative_GCF_009494395.1__strict_negative_10x__fq1",
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "selected_anchor_ids": [
+        "HDE04_neighborhood_edge_0032",
+        "HDE04_neighborhood_edge_0085",
+        "HDE04_neighborhood_edge_0026",
+        "HDE04_neighborhood_edge_0084",
+        "HDE04_neighborhood_edge_0042",
+        "HDE04_neighborhood_edge_0023"
+      ],
+      "selected_candidate_ids": [
+        "8cb94a5ca82800fa74d52b70",
+        "d8060c4c4939fe84a75491a9",
+        "01bf1273932ff8ca78df6706",
+        "26e726c7345b1f9024e20915",
+        "7d3d834b331186a3f8230278",
+        "a4ff7384e1ee17238d059415"
+      ],
+      "selected_sides": [
+        "left",
+        "left",
+        "left",
+        "right",
+        "right",
+        "right"
+      ],
+      "source_library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0.5__fq1",
+      "technical_replicate": 1,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04"
+    },
+    {
+      "block_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0.5__fq0",
+      "context": "opposite_neighborhood_10x",
+      "donor_library_id": "negative_GCF_003463005.1__strict_negative_10x__fq0",
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "selected_anchor_ids": [
+        "HDE04_neighborhood_edge_0032",
+        "HDE04_neighborhood_edge_0088",
+        "HDE04_neighborhood_edge_0054",
+        "HDE04_neighborhood_edge_0006",
+        "HDE04_neighborhood_edge_0089",
+        "HDE04_neighborhood_edge_0096"
+      ],
+      "selected_candidate_ids": [
+        "2492cb66f1e566c962f4e145",
+        "e321541dcf535ad18e32f9c9",
+        "df57b4ce1bc680603c2469c2",
+        "17e4a622d4e3a9a856b988c3",
+        "fee24cd06dd938814a01bb8d",
+        "96a0a0ca8e0a018745ebb3e3"
+      ],
+      "selected_sides": [
+        "left",
+        "left",
+        "left",
+        "right",
+        "right",
+        "right"
+      ],
+      "source_library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0.5__fq0",
+      "technical_replicate": 0,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04"
+    },
+    {
+      "block_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0.5__fq1",
+      "context": "opposite_neighborhood_10x",
+      "donor_library_id": "negative_GCF_003463005.1__strict_negative_10x__fq1",
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "selected_anchor_ids": [
+        "HDE04_neighborhood_edge_0006",
+        "HDE04_neighborhood_edge_0101",
+        "HDE04_neighborhood_edge_0059",
+        "HDE04_neighborhood_edge_0042",
+        "HDE04_neighborhood_edge_0039",
+        "HDE04_neighborhood_edge_0054"
+      ],
+      "selected_candidate_ids": [
+        "7d8d70a29e82345ab6bcc3f9",
+        "14dd218b019623bb25b8dd60",
+        "ebca7db6e2e23c3b7c4d4478",
+        "c72feacf350f840ee496fdc8",
+        "eefdb2d5ba96a4f31493f1d7",
+        "a98550bff2893789453c10b3"
+      ],
+      "selected_sides": [
+        "left",
+        "left",
+        "left",
+        "right",
+        "right",
+        "right"
+      ],
+      "source_library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0.5__fq1",
+      "technical_replicate": 1,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04"
+    },
+    {
+      "block_id": "positive_HDE04_GCF_054890165.1__outside_background__d0.5__fq0",
+      "context": "outside_background",
+      "donor_library_id": "negative_GCF_009494395.1__strict_negative_10x__fq0",
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "selected_anchor_ids": [
+        "HDE04_neighborhood_edge_0102",
+        "HDE04_neighborhood_edge_0059",
+        "HDE04_neighborhood_edge_0078",
+        "HDE04_neighborhood_edge_0026",
+        "HDE04_neighborhood_edge_0050",
+        "HDE04_neighborhood_edge_0009"
+      ],
+      "selected_candidate_ids": [
+        "bd8461d19bd8ce645c489f10",
+        "3e777f43ae547a657a7bc84c",
+        "0e69e9985b6315174fa4f8aa",
+        "7a64fab85bfbb8460e8ae141",
+        "3f85bc720696e7bbfb2961a4",
+        "4271f9d46cdfec5e27d2b034"
+      ],
+      "selected_sides": [
+        "left",
+        "left",
+        "left",
+        "right",
+        "right",
+        "right"
+      ],
+      "source_library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0.5__fq0",
+      "technical_replicate": 0,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04"
+    },
+    {
+      "block_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0.5__fq0",
+      "context": "opposite_neighborhood_10x",
+      "donor_library_id": "negative_GCF_003463005.1__strict_negative_10x__fq0",
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "selected_anchor_ids": [
+        "HDE06_neighborhood_edge_0127",
+        "HDE06_neighborhood_edge_0140",
+        "HDE06_neighborhood_edge_0001",
+        "HDE06_neighborhood_edge_0084",
+        "HDE06_neighborhood_edge_0000",
+        "HDE06_neighborhood_edge_0095"
+      ],
+      "selected_candidate_ids": [
+        "52b702e617da0de74c04f960",
+        "873c34b8a29e228aae489c66",
+        "a54b634054c42c5fc7a535f8",
+        "0df380a72396393eba5dadfa",
+        "b38e0fe5b6d419b4a7ebed27",
+        "b6f53fa4e6bf424df6bc1a4b"
+      ],
+      "selected_sides": [
+        "left",
+        "left",
+        "left",
+        "right",
+        "right",
+        "right"
+      ],
+      "source_library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0.5__fq0",
+      "technical_replicate": 0,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06"
+    },
+    {
+      "block_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0.5__fq1",
+      "context": "opposite_neighborhood_10x",
+      "donor_library_id": "negative_GCF_003463005.1__strict_negative_10x__fq1",
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "selected_anchor_ids": [
+        "HDE06_neighborhood_edge_0004",
+        "HDE06_neighborhood_edge_0127",
+        "HDE06_neighborhood_edge_0084",
+        "HDE06_neighborhood_edge_0105",
+        "HDE06_neighborhood_edge_0086",
+        "HDE06_neighborhood_edge_0140"
+      ],
+      "selected_candidate_ids": [
+        "980f6baa5e4c6c255717ff58",
+        "3a8c5ee540d04d4ec7694cdc",
+        "bd30364ec85657e6b04487bd",
+        "914332809ea00164d6f9b825",
+        "a3383ecdfc672226011a252a",
+        "61754bba89b6b0d03e3cfe8b"
+      ],
+      "selected_sides": [
+        "left",
+        "left",
+        "left",
+        "right",
+        "right",
+        "right"
+      ],
+      "source_library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0.5__fq1",
+      "technical_replicate": 1,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06"
+    },
+    {
+      "block_id": "positive_HDE06_GCF_016803255.1__outside_background__d0.5__fq1",
+      "context": "outside_background",
+      "donor_library_id": "negative_GCF_009494395.1__strict_negative_10x__fq1",
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "selected_anchor_ids": [
+        "HDE06_neighborhood_edge_0006",
+        "HDE06_neighborhood_edge_0016",
+        "HDE06_neighborhood_edge_0004",
+        "HDE06_neighborhood_edge_0121",
+        "HDE06_neighborhood_edge_0037",
+        "HDE06_neighborhood_edge_0062"
+      ],
+      "selected_candidate_ids": [
+        "42be69a48bdf48461fc1c32e",
+        "edec6da82ba665fef325c11e",
+        "28a42d0fe80f3a8ff8e14f35",
+        "8ae371006b93aa4e15838b02",
+        "608ab24ede0b7efa1761392d",
+        "5000a7108a10cb9c03553e90"
+      ],
+      "selected_sides": [
+        "left",
+        "left",
+        "left",
+        "right",
+        "right",
+        "right"
+      ],
+      "source_library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0.5__fq1",
+      "technical_replicate": 1,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06"
+    },
+    {
+      "block_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.5__fq0",
+      "context": "outside_background",
+      "donor_library_id": "negative_GCF_009494395.1__strict_negative_10x__fq0",
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "selected_anchor_ids": [
+        "HDE06_neighborhood_edge_0016",
+        "HDE06_neighborhood_edge_0124",
+        "HDE06_neighborhood_edge_0010",
+        "HDE06_neighborhood_edge_0121",
+        "HDE06_neighborhood_edge_0109",
+        "HDE06_neighborhood_edge_0001"
+      ],
+      "selected_candidate_ids": [
+        "b3dbbff94bdf8476914df71e",
+        "7a03020451c0bcaffca85575",
+        "980cb22bfae8600ff7e9d39b",
+        "3a9c56e3fddc90de8611a346",
+        "5e5ff9fc237e43f4d01b84ce",
+        "a27d2d5738e746ef4b60e848"
+      ],
+      "selected_sides": [
+        "left",
+        "left",
+        "left",
+        "right",
+        "right",
+        "right"
+      ],
+      "source_library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.5__fq0",
+      "technical_replicate": 0,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06"
+    },
+    {
+      "block_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.5__fq1",
+      "context": "outside_background",
+      "donor_library_id": "negative_GCF_009494395.1__strict_negative_10x__fq1",
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "selected_anchor_ids": [
+        "HDE06_neighborhood_edge_0026",
+        "HDE06_neighborhood_edge_0123",
+        "HDE06_neighborhood_edge_0121",
+        "HDE06_neighborhood_edge_0004",
+        "HDE06_neighborhood_edge_0124",
+        "HDE06_neighborhood_edge_0089"
+      ],
+      "selected_candidate_ids": [
+        "6da574eb710e4ea22400bd64",
+        "de30d5ae64bdbc6dd2a6f439",
+        "c7e298a1072686e179c12176",
+        "de35e441657473ea6949de5a",
+        "5c8e0fbec2fb077b03152e83",
+        "2009d39c5b41a879213a81fd"
+      ],
+      "selected_sides": [
+        "left",
+        "left",
+        "left",
+        "right",
+        "right",
+        "right"
+      ],
+      "source_library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.5__fq1",
+      "technical_replicate": 1,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06"
+    }
+  ],
+  "required_source_blocks": 16,
+  "schema_version": 1,
+  "seed": 20260806,
+  "status": "stopped_before_mate_perturbation_due_to_infeasible_sources"
+}

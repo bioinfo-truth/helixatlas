@@ -1,0 +1,396 @@
+{
+  "advance_to_open_world_claim": false,
+  "advance_to_terminal_strain_claim": false,
+  "advance_to_v13b": false,
+  "assembly_manifest_sha256": "b8090d2f7d189de10150f3b1dc75b9238bc58c430e5e391f48368b3894c60f00",
+  "background_reserve": [
+    {
+      "assembly": {
+        "assembly_accession": "GCF_050313675.1",
+        "assembly_level": "Contig",
+        "assembly_name": "ASM5031367v1",
+        "biosample": "SAMN44795610",
+        "contig_count": 262,
+        "genome_size": 3915493,
+        "isolate": null,
+        "organism": "Segatella copri",
+        "paired_accession": "GCA_050313675.1",
+        "release_date": "2025-05-11",
+        "strain": "SGI.164",
+        "submitter": "University of Manitoba"
+      },
+      "classification": "strict_outside_both",
+      "classification_status": "known_v7",
+      "excluded_as_v12b": false,
+      "hde04_sketch_distance": 0.904541015625,
+      "hde06_sketch_distance": 0.89697265625,
+      "provenance": "exact_run_assembly_biosample",
+      "run": {
+        "base_count": "845108948",
+        "collection_date": "2020-10-20",
+        "country": "Canada: Guelph",
+        "experiment_accession": "SRX26755751",
+        "fastq_bytes": "198115463;211004737",
+        "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR313/054/SRR31382154/SRR31382154_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR313/054/SRR31382154/SRR31382154_2.fastq.gz",
+        "fastq_md5": "ecdbeeef2e1c13ea491c799716a1be15;0ec5b1727ab82120c536d371ff926d0f",
+        "first_public": "2024-11-20",
+        "instrument_model": "Illumina HiSeq 2500",
+        "instrument_platform": "ILLUMINA",
+        "isolate": "",
+        "library_layout": "PAIRED",
+        "library_source": "GENOMIC",
+        "library_strategy": "WGS",
+        "read_count": "2798374",
+        "run_accession": "SRR31382154",
+        "sample_accession": "SAMN44795610",
+        "sample_alias": "PI_283",
+        "sample_title": "MIGS Cultured Bacterial/Archaeal sample from Segatella copri",
+        "scientific_name": "Segatella copri",
+        "secondary_sample_accession": "SRS23243598",
+        "strain": "SGI.164",
+        "study_accession": "PRJNA1187550",
+        "tax_id": "165179"
+      },
+      "run_evaluation": {
+        "base_count": 845108948,
+        "eligible": true,
+        "fastq_bytes": [
+          198115463,
+          211004737
+        ],
+        "fastq_ftp": [
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR313/054/SRR31382154/SRR31382154_1.fastq.gz",
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR313/054/SRR31382154/SRR31382154_2.fastq.gz"
+        ],
+        "fastq_md5": [
+          "ecdbeeef2e1c13ea491c799716a1be15",
+          "0ec5b1727ab82120c536d371ff926d0f"
+        ],
+        "ineligibility_reasons": [],
+        "instrument_model": "Illumina HiSeq 2500",
+        "mean_read_length": 151.0,
+        "metadata_implied_coverage": 215.83717503772831,
+        "read_count": 2798374,
+        "run_accession": "SRR31382154",
+        "run_biosample": "SAMN44795610",
+        "study_accession": "PRJNA1187550"
+      }
+    },
+    {
+      "assembly": {
+        "assembly_accession": "GCF_052067295.1",
+        "assembly_level": "Contig",
+        "assembly_name": "ASM5206729v1",
+        "biosample": "SAMN48950639",
+        "contig_count": 109,
+        "genome_size": 3698947,
+        "isolate": null,
+        "organism": "Segatella copri",
+        "paired_accession": "GCA_052067295.1",
+        "release_date": "2025-08-16",
+        "strain": "HCP3S3_E2",
+        "submitter": "Quadram Institute Bioscience"
+      },
+      "classification": "strict_outside_both",
+      "classification_status": "known_v7",
+      "excluded_as_v12b": false,
+      "hde04_sketch_distance": 0.90771484375,
+      "hde06_sketch_distance": 0.908935546875,
+      "provenance": "exact_run_assembly_biosample",
+      "run": {
+        "base_count": "550813874",
+        "collection_date": "2022-07-26",
+        "country": "United Kingdom:Wincherster",
+        "experiment_accession": "SRX29100605",
+        "fastq_bytes": "141247929;151882220",
+        "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR338/043/SRR33888843/SRR33888843_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR338/043/SRR33888843/SRR33888843_2.fastq.gz",
+        "fastq_md5": "102ffce39998e2d08b58be3b7d161ecc;0cda14241cf4f0ae88b788f12c28c0d2",
+        "first_public": "2025-06-09",
+        "instrument_model": "NextSeq 2000",
+        "instrument_platform": "ILLUMINA",
+        "isolate": "",
+        "library_layout": "PAIRED",
+        "library_source": "GENOMIC",
+        "library_strategy": "WGS",
+        "read_count": "1823887",
+        "run_accession": "SRR33888843",
+        "sample_accession": "SAMN48950639",
+        "sample_alias": "HCP3S3_E2",
+        "sample_title": "Microbe sample from Segatella copri",
+        "scientific_name": "Segatella copri",
+        "secondary_sample_accession": "SRS25307931",
+        "strain": "HCP3S3_E2",
+        "study_accession": "PRJNA1273087",
+        "tax_id": "165179"
+      },
+      "run_evaluation": {
+        "base_count": 550813874,
+        "eligible": true,
+        "fastq_bytes": [
+          141247929,
+          151882220
+        ],
+        "fastq_ftp": [
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR338/043/SRR33888843/SRR33888843_1.fastq.gz",
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR338/043/SRR33888843/SRR33888843_2.fastq.gz"
+        ],
+        "fastq_md5": [
+          "102ffce39998e2d08b58be3b7d161ecc",
+          "0cda14241cf4f0ae88b788f12c28c0d2"
+        ],
+        "ineligibility_reasons": [],
+        "instrument_model": "NextSeq 2000",
+        "mean_read_length": 151.0,
+        "metadata_implied_coverage": 148.91099385852243,
+        "read_count": 1823887,
+        "run_accession": "SRR33888843",
+        "run_biosample": "SAMN48950639",
+        "study_accession": "PRJNA1273087"
+      }
+    },
+    {
+      "assembly": {
+        "assembly_accession": "GCF_015074785.1",
+        "assembly_level": "Chromosome",
+        "assembly_name": "ASM1507478v1",
+        "biosample": "SAMN12321477",
+        "contig_count": 2,
+        "genome_size": 3864035,
+        "isolate": null,
+        "organism": "Segatella copri",
+        "paired_accession": "GCA_015074785.1",
+        "release_date": "2020-09-21",
+        "strain": "YF2",
+        "submitter": "Xiamen University"
+      },
+      "classification": "strict_outside_both",
+      "classification_status": "known_v7",
+      "excluded_as_v12b": false,
+      "hde04_sketch_distance": 0.89892578125,
+      "hde06_sketch_distance": 0.9013671875,
+      "provenance": "exact_run_assembly_biosample",
+      "run": {
+        "base_count": "1842282300",
+        "collection_date": "2017-01-23",
+        "country": "China",
+        "experiment_accession": "SRX6855684",
+        "fastq_bytes": "419544421;440853612",
+        "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR101/063/SRR10127263/SRR10127263_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR101/063/SRR10127263/SRR10127263_2.fastq.gz",
+        "fastq_md5": "a84fa63c5d9358d9b2691500add4685a;c1abde53f733dd7ce6c503ab0b5fd1eb",
+        "first_public": "2020-10-09",
+        "instrument_model": "HiSeq X Ten",
+        "instrument_platform": "ILLUMINA",
+        "isolate": "",
+        "library_layout": "PAIRED",
+        "library_source": "GENOMIC",
+        "library_strategy": "WGS",
+        "read_count": "6140941",
+        "run_accession": "SRR10127263",
+        "sample_accession": "SAMN12321477",
+        "sample_alias": "YF2",
+        "sample_title": "The complete genome of Prevotella copri YF2",
+        "scientific_name": "Segatella copri",
+        "secondary_sample_accession": "SRS5393836",
+        "strain": "YF2",
+        "study_accession": "PRJNA565808",
+        "tax_id": "165179"
+      },
+      "run_evaluation": {
+        "base_count": 1842282300,
+        "eligible": true,
+        "fastq_bytes": [
+          419544421,
+          440853612
+        ],
+        "fastq_ftp": [
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR101/063/SRR10127263/SRR10127263_1.fastq.gz",
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR101/063/SRR10127263/SRR10127263_2.fastq.gz"
+        ],
+        "fastq_md5": [
+          "a84fa63c5d9358d9b2691500add4685a",
+          "c1abde53f733dd7ce6c503ab0b5fd1eb"
+        ],
+        "ineligibility_reasons": [],
+        "instrument_model": "HiSeq X Ten",
+        "mean_read_length": 150.0,
+        "metadata_implied_coverage": 476.77681490980285,
+        "read_count": 6140941,
+        "run_accession": "SRR10127263",
+        "run_biosample": "SAMN12321477",
+        "study_accession": "PRJNA565808"
+      }
+    },
+    {
+      "assembly": {
+        "assembly_accession": "GCF_021531415.1",
+        "assembly_level": "Contig",
+        "assembly_name": "ASM2153141v1",
+        "biosample": "SAMN15872560",
+        "contig_count": 170,
+        "genome_size": 3367825,
+        "isolate": null,
+        "organism": "Segatella copri",
+        "paired_accession": "GCA_021531415.1",
+        "release_date": "2022-01-19",
+        "strain": "An893",
+        "submitter": "Veterinary Research Institute"
+      },
+      "classification": "strict_outside_both",
+      "classification_status": "known_v7",
+      "excluded_as_v12b": false,
+      "hde04_sketch_distance": 0.919677734375,
+      "hde06_sketch_distance": 0.912109375,
+      "provenance": "exact_run_assembly_biosample",
+      "run": {
+        "base_count": "933110842",
+        "collection_date": "2019",
+        "country": "",
+        "experiment_accession": "SRX9491616",
+        "fastq_bytes": "212464806;215350200",
+        "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR130/040/SRR13041740/SRR13041740_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR130/040/SRR13041740/SRR13041740_2.fastq.gz",
+        "fastq_md5": "cbe339b78bd3ec4322f15383c896c9ce;13ef9a24bd471c62ee7e206a9b0356bd",
+        "first_public": "2021-12-02",
+        "instrument_model": "NextSeq 500",
+        "instrument_platform": "ILLUMINA",
+        "isolate": "",
+        "library_layout": "PAIRED",
+        "library_source": "GENOMIC",
+        "library_strategy": "WGS",
+        "read_count": "3089771",
+        "run_accession": "SRR13041740",
+        "sample_accession": "SAMN15872560",
+        "sample_alias": "Prevotella copri An893",
+        "sample_title": "MIGS Cultured Bacterial/Archaeal sample from Segatella copri",
+        "scientific_name": "Segatella copri",
+        "secondary_sample_accession": "SRS7700435",
+        "strain": "An893",
+        "study_accession": "PRJNA658263",
+        "tax_id": "165179"
+      },
+      "run_evaluation": {
+        "base_count": 933110842,
+        "eligible": true,
+        "fastq_bytes": [
+          212464806,
+          215350200
+        ],
+        "fastq_ftp": [
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR130/040/SRR13041740/SRR13041740_1.fastq.gz",
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR130/040/SRR13041740/SRR13041740_2.fastq.gz"
+        ],
+        "fastq_md5": [
+          "cbe339b78bd3ec4322f15383c896c9ce",
+          "13ef9a24bd471c62ee7e206a9b0356bd"
+        ],
+        "ineligibility_reasons": [],
+        "instrument_model": "NextSeq 500",
+        "mean_read_length": 151.0,
+        "metadata_implied_coverage": 277.0663089679541,
+        "read_count": 3089771,
+        "run_accession": "SRR13041740",
+        "run_biosample": "SAMN15872560",
+        "study_accession": "PRJNA658263"
+      }
+    }
+  ],
+  "contract_sha256": "c3681a1d4ace6258a4afdad5b9161457ef94cde3c64014d108764fffc1df1cdb",
+  "counts": {
+    "classified_exact_units": 54,
+    "eligible_exact_units": 49,
+    "eligible_hde06_units": 0,
+    "eligible_non_prjna895213_background_units": 4,
+    "provisional_alias_only_runs": 2
+  },
+  "experiment": "kmer_sphere_v13a2_public_data_recovery",
+  "gates": {
+    "ena_counts_reconciled": true,
+    "hde06_studies_at_least_2": false,
+    "ncbi_count_reconciled": true,
+    "new_hde06_units_at_least_3": false,
+    "new_independent_study_background": true,
+    "selected_biosamples_unique": true,
+    "selected_fastq_tuples_valid": true,
+    "selected_runs_unique": true
+  },
+  "hde06_candidates": [],
+  "public_fastq_download_authorized": false,
+  "raw_sha256": "38b22c1324979ae9396138e9532637534ceefc3537d0a35c42551f0c1b94b120",
+  "resolution_sha256": "289b8c82d3b3d5f7488651af87f83d6564294675335bd29c88018531c2fe4c26",
+  "schema_version": 1,
+  "selected_background": [
+    {
+      "assembly": {
+        "assembly_accession": "GCF_050313675.1",
+        "assembly_level": "Contig",
+        "assembly_name": "ASM5031367v1",
+        "biosample": "SAMN44795610",
+        "contig_count": 262,
+        "genome_size": 3915493,
+        "isolate": null,
+        "organism": "Segatella copri",
+        "paired_accession": "GCA_050313675.1",
+        "release_date": "2025-05-11",
+        "strain": "SGI.164",
+        "submitter": "University of Manitoba"
+      },
+      "classification": "strict_outside_both",
+      "classification_status": "known_v7",
+      "excluded_as_v12b": false,
+      "hde04_sketch_distance": 0.904541015625,
+      "hde06_sketch_distance": 0.89697265625,
+      "provenance": "exact_run_assembly_biosample",
+      "run": {
+        "base_count": "845108948",
+        "collection_date": "2020-10-20",
+        "country": "Canada: Guelph",
+        "experiment_accession": "SRX26755751",
+        "fastq_bytes": "198115463;211004737",
+        "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR313/054/SRR31382154/SRR31382154_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR313/054/SRR31382154/SRR31382154_2.fastq.gz",
+        "fastq_md5": "ecdbeeef2e1c13ea491c799716a1be15;0ec5b1727ab82120c536d371ff926d0f",
+        "first_public": "2024-11-20",
+        "instrument_model": "Illumina HiSeq 2500",
+        "instrument_platform": "ILLUMINA",
+        "isolate": "",
+        "library_layout": "PAIRED",
+        "library_source": "GENOMIC",
+        "library_strategy": "WGS",
+        "read_count": "2798374",
+        "run_accession": "SRR31382154",
+        "sample_accession": "SAMN44795610",
+        "sample_alias": "PI_283",
+        "sample_title": "MIGS Cultured Bacterial/Archaeal sample from Segatella copri",
+        "scientific_name": "Segatella copri",
+        "secondary_sample_accession": "SRS23243598",
+        "strain": "SGI.164",
+        "study_accession": "PRJNA1187550",
+        "tax_id": "165179"
+      },
+      "run_evaluation": {
+        "base_count": 845108948,
+        "eligible": true,
+        "fastq_bytes": [
+          198115463,
+          211004737
+        ],
+        "fastq_ftp": [
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR313/054/SRR31382154/SRR31382154_1.fastq.gz",
+          "ftp.sra.ebi.ac.uk/vol1/fastq/SRR313/054/SRR31382154/SRR31382154_2.fastq.gz"
+        ],
+        "fastq_md5": [
+          "ecdbeeef2e1c13ea491c799716a1be15",
+          "0ec5b1727ab82120c536d371ff926d0f"
+        ],
+        "ineligibility_reasons": [],
+        "instrument_model": "Illumina HiSeq 2500",
+        "mean_read_length": 151.0,
+        "metadata_implied_coverage": 215.83717503772831,
+        "read_count": 2798374,
+        "run_accession": "SRR31382154",
+        "run_biosample": "SAMN44795610",
+        "study_accession": "PRJNA1187550"
+      }
+    }
+  ],
+  "selected_hde06": [],
+  "status": "complete"
+}

@@ -1,0 +1,232 @@
+{
+  "experiment": "kmer_sphere_v16_training_only_flank_marker_build",
+  "libraries": [
+    {
+      "fold_id": "positive_HDE04_GCF_027664145.1"
+    },
+    {
+      "fold_id": "negative_GCF_019249755.2"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_052117545.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_027664145.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_052117545.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_027664145.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_027664145.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_024329925.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_052117545.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_024329925.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_050314935.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_052117545.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_024329925.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_027664145.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_027664145.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_027664145.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_027664145.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_050314935.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_052117545.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_050314935.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_027664145.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_027664145.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_024329925.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_050314935.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_052117545.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_027664145.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_024329925.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_050314935.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_027664145.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_024329925.1"
+    },
+    {
+      "fold_id": "negative_GCF_036938395.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_027664145.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_027664145.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_024329925.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_052117545.1"
+    },
+    {
+      "fold_id": "negative_GCF_019127365.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_052117545.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_052117545.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_052117545.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_024329925.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_052117545.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_027664145.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_052117545.1"
+    },
+    {
+      "fold_id": "negative_GCF_026015505.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_024329925.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_050314935.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_024329925.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_024329925.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_027664145.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_050314935.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_024329925.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_052117545.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_050314935.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_024329925.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_050314935.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_024329925.1"
+    },
+    {
+      "fold_id": "negative_GCF_019249755.2"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_050314935.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_024329925.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_024329925.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_050314935.1"
+    },
+    {
+      "fold_id": "negative_GCF_019127365.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_050314935.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_050314935.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_050314935.1"
+    },
+    {
+      "fold_id": "negative_GCF_036938395.1"
+    },
+    {
+      "fold_id": "negative_GCF_026015505.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_050314935.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_052117545.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_052117545.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_052117545.1"
+    },
+    {
+      "fold_id": "positive_HDE04_GCF_050314935.1"
+    }
+  ],
+  "preregistration": "docs/kmer-sphere-v16-unselected-genome-preregistration.md",
+  "schema_version": 1,
+  "seed": 20260808,
+  "source_artifacts": {
+    "v14_contract_sha256": "a9c04a8b63b65c2bb98cf1d761f9a1c1caea66e7b1d43e37e4ccf82570b29334",
+    "v14_signatures_sha256": "75c3e46bbdf2a736774a8833213a536d6186aeb029a5df109b230eff294df1a3",
+    "v15a_contract_sha256": "d46e045f9c65a2e92971d3f007cb17130f96d8172e8943d37092535191933bfc",
+    "v15a_result_sha256": "66f66976a2e608fc2ee57bffcf85c5c846ce43536ba92fd630a8ff48f416d7ad",
+    "v7_panel_sha256": "08d767506757fee92e2f275e2009200f7016c0f4a1279b1b7ff8de1f030bb86a"
+  },
+  "status": "frozen_before_v15b_flank_outcomes"
+}

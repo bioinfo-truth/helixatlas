@@ -1,0 +1,28 @@
+{
+  "contract_sha256": "d8344258bd03e649850561a125f22234cbf9844fa4163810996cc851b06cab55",
+  "development_sha256": "3eae1dd8ebfba2259f692bf983edd76feebc6c3323dd1a4e68079baf9d4b433c",
+  "experiment": "kmer_sphere_v15b_selection",
+  "markers_sha256": "21ae4d7b4ee443eaf300bf601d4c8a16f678cc440789e72932ba48305b7a0d37",
+  "schema_version": 1,
+  "selected_candidate": {
+    "candidate_id": "flank_o6_t6_s2_u4",
+    "maximum_single_anchor_fraction": 0.5,
+    "minimum_left_linked_anchors": 2,
+    "minimum_linked_union_anchors": 4,
+    "minimum_occupied_anchors": 6,
+    "minimum_right_linked_anchors": 2,
+    "minimum_total_phased_fragments": 6,
+    "mode": "baseline_or_flank_rescue"
+  },
+  "selected_development_outcome": {
+    "added_quarter_x_target_calls": 3,
+    "baseline_quarter_x_target_calls": 12,
+    "candidate_id": "flank_o6_t6_s2_u4",
+    "eligible": true,
+    "half_x_baseline_call_losses": 0,
+    "quarter_x_target_calls": 15,
+    "strict_negative_false_calls": 0,
+    "zero_x_target_false_calls": 0
+  },
+  "status": "locked_before_heldout_flank_scan"
+}

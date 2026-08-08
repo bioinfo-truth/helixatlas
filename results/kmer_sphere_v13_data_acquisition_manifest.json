@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "experiment": "kmer_sphere_v13_public_data_recovery",
+  "status": "three_hde06_units_recovered_one_independent_study_unit_still_required",
+  "recovered_strata": {
+    "HDE06": {
+      "biological_units": 3,
+      "studies": ["PRJNA217052"],
+      "units": [
+        {"run_accession": "SRR26987571", "biosample_accession": "SAMN38500408", "strain": "F2-A12", "study_accession": "PRJNA217052", "complete_fastq_downloaded": true, "de_novo_classification": "HDE06"},
+        {"run_accession": "SRR26987561", "biosample_accession": "SAMN38500417", "strain": "F2-B5", "study_accession": "PRJNA217052", "complete_fastq_downloaded": true, "de_novo_classification": "HDE06"},
+        {"run_accession": "SRR26987551", "biosample_accession": "SAMN38500426", "strain": "F2-H5", "study_accession": "PRJNA217052", "complete_fastq_downloaded": true, "de_novo_classification": "HDE06"}
+      ]
+    },
+    "strict_outside_both_background": {
+      "biological_units": 1,
+      "studies": ["PRJNA1187550"],
+      "units": [
+        {"run_accession": "SRR31382154", "biosample_accession": "SAMN44795610", "strain": "SGI.164", "assembly_accession": "GCF_050313675.1", "study_accession": "PRJNA1187550", "classification": "strict_outside_both", "fastq_download_deferred_until_v13b_is_authorized": true}
+      ]
+    }
+  },
+  "remaining_acquisition": {
+    "HDE06": {
+      "minimum_biological_units": 1,
+      "study_must_differ_from": "PRJNA217052",
+      "minimum_coverage": 20,
+      "paired_illumina_genomic_wgs": true,
+      "exact_fastq_byte_and_md5_tuple_required": true,
+      "identity_must_be_frozen_before_caller_use": true
+    },
+    "strict_outside_both_background": {"minimum_biological_units": 0}
+  },
+  "gates": {
+    "new_hde06_units_at_least_3": true,
+    "hde06_biosamples_distinct": true,
+    "hde06_studies_at_least_2": false,
+    "independent_study_background_available": true,
+    "all_downloaded_fastqs_byte_and_md5_exact": true,
+    "all_downloaded_fastq_pairs_synchronized": true,
+    "all_three_de_novo_assemblies_classified_hde06": true
+  },
+  "v13b_authorized": false,
+  "advance_to_terminal_strain_claim": false,
+  "advance_to_open_world_claim": false,
+  "source_artifacts": {
+    "results/kmer_sphere_v13a2_data_recovery.json": "953088fce47cb316a5f490aae3272d7c41ea9fae264090d4f335bf2819f11e93",
+    "results/kmer_sphere_v13a3_alias_recovery.json": "33050563e10d06d5aca13c18b3d7c9ae8928ae843428736a5577665301442fb0",
+    "results/kmer_sphere_v13a4_whole_genome_screen.json": "27d0ee8110462af7146a611157f9b0a1e8b9f654e54816cbbd9d8f7cc23edf6e",
+    "results/kmer_sphere_v13a5_de_novo_recovery.json": "1b185c6bc1606e7e0b8a8755a389296976bb904f6d5b21867ba796d713f4f968",
+    "results/kmer_sphere_v13a5_download.json": "7b9d43da5bae1cd83dbbfe1aa18502ec95a26629abfab627d3b09ef6709a21e4",
+    "results/kmer_sphere_v13a5_panel.json": "3ae4a6cad6febb5ca25b7eefe5e950a6720bf5107399bc2d17e9a051e5445e62"
+  }
+}

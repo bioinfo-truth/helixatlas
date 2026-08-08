@@ -1,0 +1,241 @@
+{
+  "accessed_at_utc": "2026-08-05T12:38:34.560515+00:00",
+  "advance_to_open_world_claim": false,
+  "advance_to_terminal_strain_claim": false,
+  "candidate_studies": [
+    "PRJDB10679",
+    "PRJNA1427662",
+    "PRJNA231221",
+    "PRJNA746600"
+  ],
+  "candidates": [
+    {
+      "best_hde06_sketch_coverage": 0.062255859375,
+      "biosample_accession": "SAMD00253546",
+      "global_best_accession": "GCF_009495405.1",
+      "global_best_classification": "strict_outside_both",
+      "global_best_sketch_coverage": 0.6865234375,
+      "hde06_margin": -0.624267578125,
+      "high_priority_hde06_candidate": false,
+      "isolate": "MS4",
+      "linked_assembly_accession": null,
+      "linked_assembly_classification": null,
+      "run_accession": "DRR253587",
+      "scientific_name": "Segatella copri DSM 18205",
+      "strain": "JCM 13464",
+      "study_accession": "PRJDB10679"
+    },
+    {
+      "best_hde06_sketch_coverage": 0.069580078125,
+      "biosample_accession": "SAMD00253547",
+      "global_best_accession": "GCF_025151535.1",
+      "global_best_classification": "strict_outside_both",
+      "global_best_sketch_coverage": 0.786865234375,
+      "hde06_margin": -0.71728515625,
+      "high_priority_hde06_candidate": false,
+      "isolate": "Y3",
+      "linked_assembly_accession": null,
+      "linked_assembly_classification": null,
+      "run_accession": "DRR253588",
+      "scientific_name": "Segatella copri DSM 18205",
+      "strain": "JCM 13464",
+      "study_accession": "PRJDB10679"
+    },
+    {
+      "best_hde06_sketch_coverage": 0.035400390625,
+      "biosample_accession": "SAMD00253581",
+      "global_best_accession": "GCF_020735445.1",
+      "global_best_classification": "strict_outside_both",
+      "global_best_sketch_coverage": 0.36865234375,
+      "hde06_margin": -0.333251953125,
+      "high_priority_hde06_candidate": false,
+      "isolate": "CS1-3",
+      "linked_assembly_accession": null,
+      "linked_assembly_classification": null,
+      "run_accession": "DRR253622",
+      "scientific_name": "Segatella copri DSM 18205",
+      "strain": "JCM 13464",
+      "study_accession": "PRJDB10679"
+    },
+    {
+      "best_hde06_sketch_coverage": 0.048583984375,
+      "biosample_accession": "SAMD00253582",
+      "global_best_accession": "GCF_025151535.1",
+      "global_best_classification": "strict_outside_both",
+      "global_best_sketch_coverage": 0.495361328125,
+      "hde06_margin": -0.44677734375,
+      "high_priority_hde06_candidate": false,
+      "isolate": "CS2-47",
+      "linked_assembly_accession": null,
+      "linked_assembly_classification": null,
+      "run_accession": "DRR253623",
+      "scientific_name": "Segatella copri DSM 18205",
+      "strain": "JCM 13464",
+      "study_accession": "PRJDB10679"
+    },
+    {
+      "best_hde06_sketch_coverage": 0.041748046875,
+      "biosample_accession": "SAMD00253583",
+      "global_best_accession": "GCF_026015395.1",
+      "global_best_classification": "strict_outside_both",
+      "global_best_sketch_coverage": 0.421630859375,
+      "hde06_margin": -0.3798828125,
+      "high_priority_hde06_candidate": false,
+      "isolate": "CS2-58",
+      "linked_assembly_accession": null,
+      "linked_assembly_classification": null,
+      "run_accession": "DRR253624",
+      "scientific_name": "Segatella copri DSM 18205",
+      "strain": "JCM 13464",
+      "study_accession": "PRJDB10679"
+    },
+    {
+      "best_hde06_sketch_coverage": 0.0478515625,
+      "biosample_accession": "SAMD00253584",
+      "global_best_accession": "GCF_026015395.1",
+      "global_best_classification": "strict_outside_both",
+      "global_best_sketch_coverage": 0.506103515625,
+      "hde06_margin": -0.458251953125,
+      "high_priority_hde06_candidate": false,
+      "isolate": "F3",
+      "linked_assembly_accession": null,
+      "linked_assembly_classification": null,
+      "run_accession": "DRR253625",
+      "scientific_name": "Segatella copri DSM 18205",
+      "strain": "JCM 13464",
+      "study_accession": "PRJDB10679"
+    },
+    {
+      "best_hde06_sketch_coverage": 0.07080078125,
+      "biosample_accession": "SAMD00253615",
+      "global_best_accession": "GCF_020735445.1",
+      "global_best_classification": "strict_outside_both",
+      "global_best_sketch_coverage": 0.752197265625,
+      "hde06_margin": -0.681396484375,
+      "high_priority_hde06_candidate": false,
+      "isolate": "MS485-2-27",
+      "linked_assembly_accession": null,
+      "linked_assembly_classification": null,
+      "run_accession": "DRR253656",
+      "scientific_name": "Segatella copri DSM 18205",
+      "strain": "JCM 13464",
+      "study_accession": "PRJDB10679"
+    },
+    {
+      "best_hde06_sketch_coverage": 0.085693359375,
+      "biosample_accession": "SAMN20222705",
+      "global_best_accession": "GCF_009495405.1",
+      "global_best_classification": "strict_outside_both",
+      "global_best_sketch_coverage": 0.9365234375,
+      "hde06_margin": -0.850830078125,
+      "high_priority_hde06_candidate": false,
+      "isolate": "",
+      "linked_assembly_accession": "GCF_025151535.1",
+      "linked_assembly_classification": "strict_outside_both",
+      "run_accession": "SRR15171190",
+      "scientific_name": "Segatella copri DSM 18205",
+      "strain": "DSM 18205",
+      "study_accession": "PRJNA746600"
+    },
+    {
+      "best_hde06_sketch_coverage": 0.08740234375,
+      "biosample_accession": "SAMN22091670",
+      "global_best_accession": "GCF_020735445.1",
+      "global_best_classification": "strict_outside_both",
+      "global_best_sketch_coverage": 0.9482421875,
+      "hde06_margin": -0.86083984375,
+      "high_priority_hde06_candidate": false,
+      "isolate": "",
+      "linked_assembly_accession": "GCF_020735445.1",
+      "linked_assembly_classification": "strict_outside_both",
+      "run_accession": "SRR17126950",
+      "scientific_name": "Segatella copri DSM 18205",
+      "strain": "FDAARGOS_1573",
+      "study_accession": "PRJNA231221"
+    },
+    {
+      "best_hde06_sketch_coverage": 0.081298828125,
+      "biosample_accession": "SAMN55927481",
+      "global_best_accession": "GCF_021531415.1",
+      "global_best_classification": "strict_outside_both",
+      "global_best_sketch_coverage": 0.585205078125,
+      "hde06_margin": -0.50390625,
+      "high_priority_hde06_candidate": false,
+      "isolate": "Pig_SRTC",
+      "linked_assembly_accession": null,
+      "linked_assembly_classification": null,
+      "run_accession": "SRR37351042",
+      "scientific_name": "Segatella copri",
+      "strain": "",
+      "study_accession": "PRJNA1427662"
+    }
+  ],
+  "counts": {
+    "confirmed_new_independent_study_hde06_biosamples": 0,
+    "ena_only_runs": 0,
+    "ena_union_runs": 168,
+    "high_priority_hde06_candidates": 0,
+    "ncbi_sra_only_runs": 1,
+    "ncbi_sra_runs": 169,
+    "new_candidate_biosamples": 10,
+    "new_candidate_studies": 4,
+    "new_runs": 10,
+    "previous_v13a_runs": 159,
+    "screen_authorized_runs": 9,
+    "screened_new_runs": 10,
+    "union_runs": 169
+  },
+  "experiment": "kmer_sphere_v13a6_independent_study_hde06_search",
+  "gates": {
+    "all_new_runs_screened": true,
+    "all_route_counts_reconciled": true,
+    "hde06_studies_at_least_2_after_search": false,
+    "new_independent_study_hde06_biosample_found": false
+  },
+  "minimum_additional_independent_study_hde06_biosamples": 1,
+  "route_reconciliation": {
+    "ena": {
+      "current_name": {
+        "expected": 159,
+        "retrieved": 159
+      },
+      "historical_name": {
+        "expected": 0,
+        "retrieved": 0
+      },
+      "taxonomic_subtree": {
+        "expected": 168,
+        "retrieved": 168
+      }
+    },
+    "ncbi_assemblies": {
+      "expected": 1156,
+      "retrieved": 1156
+    },
+    "ncbi_sra": {
+      "current_name": {
+        "expected": 169,
+        "retrieved_uids": 169
+      },
+      "historical_name": {
+        "expected": 169,
+        "retrieved_uids": 169
+      },
+      "taxonomic_subtree": {
+        "expected": 169,
+        "retrieved_uids": 169
+      }
+    },
+    "ncbi_sra_parsed_runs": 169
+  },
+  "schema_version": 1,
+  "source_artifacts": {
+    "results/kmer_sphere_v13a6_ena_screen.json": "a9acff3f4732496723d941339363808fc11e84cc901e2473a9bdd66662a1721a",
+    "results/kmer_sphere_v13a6_search_contract.json": "0926687dda749ccfbe6b77847817aeb02aa9f11d0bf12f9e3ea4ebacdd36e6de",
+    "results/kmer_sphere_v13a6_search_raw.json.gz": "b3c2bb6acba16c868b3e63361e1e7f98a6a9fd4bdeb4b6c6015490c78362d628",
+    "results/kmer_sphere_v13a6_search_resolution.json": "ebd625d533f5fe3f718bd7cd44d9b182b9c15d5bb619db15243636488b1d0722",
+    "results/kmer_sphere_v13a6_sra_only_screen.json": "cce9e8d43975888f842adac63b39cb9b979b5f3769759cf3bde14d7e1d942198"
+  },
+  "status": "complete_no_new_independent_study_hde06_found",
+  "v13b_authorized": false
+}

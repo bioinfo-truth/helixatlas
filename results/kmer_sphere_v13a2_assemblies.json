@@ -1,0 +1,15 @@
+{
+  "assemblies": [
+    {
+      "assembly_accession": "GCA_001405915.1",
+      "bytes": 872438,
+      "observed_bases": 3221471,
+      "path": "data/v13a2/genomes/GCA_001405915.1_genomic.fna.gz",
+      "sequence_count": 2159,
+      "sha256": "9df3ab6591135994a98ab07fa3994b4be3159ef1b77d86b3af67bba79212c8d3",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2alpha/genome/accession/GCA_001405915.1/download?include_annotation_type=GENOME_FASTA"
+    }
+  ],
+  "resolution_sha256": "289b8c82d3b3d5f7488651af87f83d6564294675335bd29c88018531c2fe4c26",
+  "schema_version": 1
+}

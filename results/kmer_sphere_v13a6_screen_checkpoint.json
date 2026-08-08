@@ -1,0 +1,553 @@
+{
+  "runs": [
+    {
+      "best_hde06_accession": "GCF_019249655.2",
+      "best_hde06_sketch_coverage": 0.062255859375,
+      "best_non_hde06_accession": "GCF_025151535.1",
+      "best_non_hde06_sketch_coverage": 0.6865234375,
+      "discordant_pair_ids": 0,
+      "fastq_bytes": [
+        76946592,
+        84367440
+      ],
+      "fastq_ftp": [
+        "ftp.sra.ebi.ac.uk/vol1/fastq/DRR253/DRR253587/DRR253587_1.fastq.gz",
+        "ftp.sra.ebi.ac.uk/vol1/fastq/DRR253/DRR253587/DRR253587_2.fastq.gz"
+      ],
+      "fastq_md5": [
+        "b392d3848f49e78f6af7dcdabe2a261c",
+        "6ddb67dbabaddb6e8b5bc1656c33999b"
+      ],
+      "first_pair_id": "DRR253587.1",
+      "global_best_accession": "GCF_009495405.1",
+      "global_best_sketch_coverage": 0.6865234375,
+      "hde06_margin": -0.624267578125,
+      "high_priority_hde06_candidate": false,
+      "last_pair_id": "DRR253587.50000",
+      "linked_assembly": null,
+      "run_accession": "DRR253587",
+      "sample_identifiers": [
+        "DRS260306",
+        "SAMD00253546"
+      ],
+      "sample_sha256": "ac7ec426d58f2808dbe88929cdde561fdd5cb257b48266c4b6999a9a69627782",
+      "sampled_pairs": 50000,
+      "screen_positive": false,
+      "study_accession": "PRJDB10679",
+      "top_five": [
+        {
+          "accession": "GCF_009495405.1",
+          "sketch_coverage": 0.6865234375
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "sketch_coverage": 0.6865234375
+        },
+        {
+          "accession": "GCF_020735445.1",
+          "sketch_coverage": 0.685791015625
+        },
+        {
+          "accession": "GCF_026015395.1",
+          "sketch_coverage": 0.685302734375
+        },
+        {
+          "accession": "GCF_000157935.1",
+          "sketch_coverage": 0.68505859375
+        }
+      ],
+      "unique_hashed_21mers": 6703011
+    },
+    {
+      "best_hde06_accession": "GCF_019249655.2",
+      "best_hde06_sketch_coverage": 0.069580078125,
+      "best_non_hde06_accession": "GCF_025151535.1",
+      "best_non_hde06_sketch_coverage": 0.786865234375,
+      "discordant_pair_ids": 0,
+      "fastq_bytes": [
+        62369872,
+        70256237
+      ],
+      "fastq_ftp": [
+        "ftp.sra.ebi.ac.uk/vol1/fastq/DRR253/DRR253588/DRR253588_1.fastq.gz",
+        "ftp.sra.ebi.ac.uk/vol1/fastq/DRR253/DRR253588/DRR253588_2.fastq.gz"
+      ],
+      "fastq_md5": [
+        "d60bc40b843cf5373281eed3df1aea5d",
+        "f905fe656b53eaeb68f55061829cc963"
+      ],
+      "first_pair_id": "DRR253588.1",
+      "global_best_accession": "GCF_025151535.1",
+      "global_best_sketch_coverage": 0.786865234375,
+      "hde06_margin": -0.71728515625,
+      "high_priority_hde06_candidate": false,
+      "last_pair_id": "DRR253588.50000",
+      "linked_assembly": null,
+      "run_accession": "DRR253588",
+      "sample_identifiers": [
+        "DRS260307",
+        "SAMD00253547"
+      ],
+      "sample_sha256": "bd1bd6124542de3070db8245cd964ab93dadaffd763f2d5175fd8b435e1abd82",
+      "sampled_pairs": 50000,
+      "screen_positive": false,
+      "study_accession": "PRJDB10679",
+      "top_five": [
+        {
+          "accession": "GCF_025151535.1",
+          "sketch_coverage": 0.786865234375
+        },
+        {
+          "accession": "GCF_026015395.1",
+          "sketch_coverage": 0.778564453125
+        },
+        {
+          "accession": "GCF_009495405.1",
+          "sketch_coverage": 0.77783203125
+        },
+        {
+          "accession": "GCF_000157935.1",
+          "sketch_coverage": 0.7763671875
+        },
+        {
+          "accession": "GCF_020735445.1",
+          "sketch_coverage": 0.7763671875
+        }
+      ],
+      "unique_hashed_21mers": 4233658
+    },
+    {
+      "best_hde06_accession": "GCF_016803185.1",
+      "best_hde06_sketch_coverage": 0.035400390625,
+      "best_non_hde06_accession": "GCF_020735445.1",
+      "best_non_hde06_sketch_coverage": 0.36865234375,
+      "discordant_pair_ids": 0,
+      "fastq_bytes": [
+        68238046,
+        80037917
+      ],
+      "fastq_ftp": [
+        "ftp.sra.ebi.ac.uk/vol1/fastq/DRR253/DRR253622/DRR253622_1.fastq.gz",
+        "ftp.sra.ebi.ac.uk/vol1/fastq/DRR253/DRR253622/DRR253622_2.fastq.gz"
+      ],
+      "fastq_md5": [
+        "92efcb5b74193822f7d411a91138f645",
+        "d674a28bee6a9f0a286247d5b6d61b28"
+      ],
+      "first_pair_id": "DRR253622.1",
+      "global_best_accession": "GCF_020735445.1",
+      "global_best_sketch_coverage": 0.36865234375,
+      "hde06_margin": -0.333251953125,
+      "high_priority_hde06_candidate": false,
+      "last_pair_id": "DRR253622.50000",
+      "linked_assembly": null,
+      "run_accession": "DRR253622",
+      "sample_identifiers": [
+        "DRS260341",
+        "SAMD00253581"
+      ],
+      "sample_sha256": "1209aa9aab9777f930c0b83b511484eafe471d0c6f7af93b47f35399c7a1914f",
+      "sampled_pairs": 50000,
+      "screen_positive": false,
+      "study_accession": "PRJDB10679",
+      "top_five": [
+        {
+          "accession": "GCF_020735445.1",
+          "sketch_coverage": 0.36865234375
+        },
+        {
+          "accession": "GCF_009495405.1",
+          "sketch_coverage": 0.3681640625
+        },
+        {
+          "accession": "GCF_000157935.1",
+          "sketch_coverage": 0.367919921875
+        },
+        {
+          "accession": "GCF_026015395.1",
+          "sketch_coverage": 0.363037109375
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "sketch_coverage": 0.354736328125
+        }
+      ],
+      "unique_hashed_21mers": 3024210
+    },
+    {
+      "best_hde06_accession": "GCF_051861805.1",
+      "best_hde06_sketch_coverage": 0.048583984375,
+      "best_non_hde06_accession": "GCF_025151535.1",
+      "best_non_hde06_sketch_coverage": 0.495361328125,
+      "discordant_pair_ids": 0,
+      "fastq_bytes": [
+        139708835,
+        160498575
+      ],
+      "fastq_ftp": [
+        "ftp.sra.ebi.ac.uk/vol1/fastq/DRR253/DRR253623/DRR253623_1.fastq.gz",
+        "ftp.sra.ebi.ac.uk/vol1/fastq/DRR253/DRR253623/DRR253623_2.fastq.gz"
+      ],
+      "fastq_md5": [
+        "4d18ef734803bf84fffb57fdd7001255",
+        "de529fe098dea180f8244f11de0c99d0"
+      ],
+      "first_pair_id": "DRR253623.1",
+      "global_best_accession": "GCF_025151535.1",
+      "global_best_sketch_coverage": 0.495361328125,
+      "hde06_margin": -0.44677734375,
+      "high_priority_hde06_candidate": false,
+      "last_pair_id": "DRR253623.50000",
+      "linked_assembly": null,
+      "run_accession": "DRR253623",
+      "sample_identifiers": [
+        "DRS260342",
+        "SAMD00253582"
+      ],
+      "sample_sha256": "7d0aeb5901385d1dd516f60994a4c1a21758a68613b13e8151efb9139f2b888f",
+      "sampled_pairs": 50000,
+      "screen_positive": false,
+      "study_accession": "PRJDB10679",
+      "top_five": [
+        {
+          "accession": "GCF_025151535.1",
+          "sketch_coverage": 0.495361328125
+        },
+        {
+          "accession": "GCF_020735445.1",
+          "sketch_coverage": 0.487060546875
+        },
+        {
+          "accession": "GCF_000157935.1",
+          "sketch_coverage": 0.486328125
+        },
+        {
+          "accession": "GCF_009495405.1",
+          "sketch_coverage": 0.484375
+        },
+        {
+          "accession": "GCF_026015395.1",
+          "sketch_coverage": 0.48095703125
+        }
+      ],
+      "unique_hashed_21mers": 2871290
+    },
+    {
+      "best_hde06_accession": "GCF_016803185.1",
+      "best_hde06_sketch_coverage": 0.041748046875,
+      "best_non_hde06_accession": "GCF_026015395.1",
+      "best_non_hde06_sketch_coverage": 0.421630859375,
+      "discordant_pair_ids": 0,
+      "fastq_bytes": [
+        75057825,
+        87974719
+      ],
+      "fastq_ftp": [
+        "ftp.sra.ebi.ac.uk/vol1/fastq/DRR253/DRR253624/DRR253624_1.fastq.gz",
+        "ftp.sra.ebi.ac.uk/vol1/fastq/DRR253/DRR253624/DRR253624_2.fastq.gz"
+      ],
+      "fastq_md5": [
+        "e19ece2c6b1bb7e57557198b6c661f65",
+        "05ed72a5864e05320de0ed0c00139503"
+      ],
+      "first_pair_id": "DRR253624.1",
+      "global_best_accession": "GCF_026015395.1",
+      "global_best_sketch_coverage": 0.421630859375,
+      "hde06_margin": -0.3798828125,
+      "high_priority_hde06_candidate": false,
+      "last_pair_id": "DRR253624.50000",
+      "linked_assembly": null,
+      "run_accession": "DRR253624",
+      "sample_identifiers": [
+        "DRS260343",
+        "SAMD00253583"
+      ],
+      "sample_sha256": "9d7bb45526e093c9fcca9cc72e78e042c183aa4337349b4bc4814269a0570863",
+      "sampled_pairs": 50000,
+      "screen_positive": false,
+      "study_accession": "PRJDB10679",
+      "top_five": [
+        {
+          "accession": "GCF_026015395.1",
+          "sketch_coverage": 0.421630859375
+        },
+        {
+          "accession": "GCF_000157935.1",
+          "sketch_coverage": 0.419677734375
+        },
+        {
+          "accession": "GCF_020735445.1",
+          "sketch_coverage": 0.419677734375
+        },
+        {
+          "accession": "GCF_009495405.1",
+          "sketch_coverage": 0.41845703125
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "sketch_coverage": 0.402587890625
+        }
+      ],
+      "unique_hashed_21mers": 4268268
+    },
+    {
+      "best_hde06_accession": "GCF_019249655.2",
+      "best_hde06_sketch_coverage": 0.0478515625,
+      "best_non_hde06_accession": "GCF_026015395.1",
+      "best_non_hde06_sketch_coverage": 0.506103515625,
+      "discordant_pair_ids": 0,
+      "fastq_bytes": [
+        69477857,
+        80703105
+      ],
+      "fastq_ftp": [
+        "ftp.sra.ebi.ac.uk/vol1/fastq/DRR253/DRR253625/DRR253625_1.fastq.gz",
+        "ftp.sra.ebi.ac.uk/vol1/fastq/DRR253/DRR253625/DRR253625_2.fastq.gz"
+      ],
+      "fastq_md5": [
+        "d4411f8a52e7d7685d68b3338fd6c26f",
+        "4b3663a0c26e555aaf8321f6108be4a1"
+      ],
+      "first_pair_id": "DRR253625.1",
+      "global_best_accession": "GCF_026015395.1",
+      "global_best_sketch_coverage": 0.506103515625,
+      "hde06_margin": -0.458251953125,
+      "high_priority_hde06_candidate": false,
+      "last_pair_id": "DRR253625.50000",
+      "linked_assembly": null,
+      "run_accession": "DRR253625",
+      "sample_identifiers": [
+        "DRS260344",
+        "SAMD00253584"
+      ],
+      "sample_sha256": "28fabb73d5794cdfbaad30327dad2801facbb736e3f6569aebed22bd2b5d8513",
+      "sampled_pairs": 50000,
+      "screen_positive": false,
+      "study_accession": "PRJDB10679",
+      "top_five": [
+        {
+          "accession": "GCF_026015395.1",
+          "sketch_coverage": 0.506103515625
+        },
+        {
+          "accession": "GCF_009495405.1",
+          "sketch_coverage": 0.5048828125
+        },
+        {
+          "accession": "GCF_020735445.1",
+          "sketch_coverage": 0.50439453125
+        },
+        {
+          "accession": "GCF_000157935.1",
+          "sketch_coverage": 0.50390625
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "sketch_coverage": 0.5029296875
+        }
+      ],
+      "unique_hashed_21mers": 3592116
+    },
+    {
+      "best_hde06_accession": "GCF_019249655.2",
+      "best_hde06_sketch_coverage": 0.07080078125,
+      "best_non_hde06_accession": "GCF_020735445.1",
+      "best_non_hde06_sketch_coverage": 0.752197265625,
+      "discordant_pair_ids": 0,
+      "fastq_bytes": [
+        70838914,
+        78524365
+      ],
+      "fastq_ftp": [
+        "ftp.sra.ebi.ac.uk/vol1/fastq/DRR253/DRR253656/DRR253656_1.fastq.gz",
+        "ftp.sra.ebi.ac.uk/vol1/fastq/DRR253/DRR253656/DRR253656_2.fastq.gz"
+      ],
+      "fastq_md5": [
+        "211b408cd8b02be85a234595c8d30a46",
+        "d4dfc9a5f621389a6a5689a9622a51ce"
+      ],
+      "first_pair_id": "DRR253656.1",
+      "global_best_accession": "GCF_020735445.1",
+      "global_best_sketch_coverage": 0.752197265625,
+      "hde06_margin": -0.681396484375,
+      "high_priority_hde06_candidate": false,
+      "last_pair_id": "DRR253656.50000",
+      "linked_assembly": null,
+      "run_accession": "DRR253656",
+      "sample_identifiers": [
+        "DRS260375",
+        "SAMD00253615"
+      ],
+      "sample_sha256": "128f5b281dfb955a5c4d8882b00a7cd4e6430967db7be905dc66b45c8d40d0a3",
+      "sampled_pairs": 50000,
+      "screen_positive": false,
+      "study_accession": "PRJDB10679",
+      "top_five": [
+        {
+          "accession": "GCF_020735445.1",
+          "sketch_coverage": 0.752197265625
+        },
+        {
+          "accession": "GCF_000157935.1",
+          "sketch_coverage": 0.751708984375
+        },
+        {
+          "accession": "GCF_026015395.1",
+          "sketch_coverage": 0.75146484375
+        },
+        {
+          "accession": "GCF_009495405.1",
+          "sketch_coverage": 0.7509765625
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "sketch_coverage": 0.744873046875
+        }
+      ],
+      "unique_hashed_21mers": 6123317
+    },
+    {
+      "best_hde06_accession": "GCF_051861805.1",
+      "best_hde06_sketch_coverage": 0.085693359375,
+      "best_non_hde06_accession": "GCF_009495405.1",
+      "best_non_hde06_sketch_coverage": 0.9365234375,
+      "discordant_pair_ids": 0,
+      "fastq_bytes": [
+        269519257,
+        290916187
+      ],
+      "fastq_ftp": [
+        "ftp.sra.ebi.ac.uk/vol1/fastq/SRR151/090/SRR15171190/SRR15171190_1.fastq.gz",
+        "ftp.sra.ebi.ac.uk/vol1/fastq/SRR151/090/SRR15171190/SRR15171190_2.fastq.gz"
+      ],
+      "fastq_md5": [
+        "f2aceb944aa55030e1a8010e5ab8dc95",
+        "5c3bc7f9e412bf3d7caeeb8e5c051b15"
+      ],
+      "first_pair_id": "SRR15171190.1",
+      "global_best_accession": "GCF_009495405.1",
+      "global_best_sketch_coverage": 0.9365234375,
+      "hde06_margin": -0.850830078125,
+      "high_priority_hde06_candidate": false,
+      "last_pair_id": "SRR15171190.50000",
+      "linked_assembly": {
+        "assembly_accession": "GCF_025151535.1",
+        "assembly_level": "Complete Genome",
+        "assembly_name": "ASM2515153v1",
+        "biosample": "SAMN20222705",
+        "contig_count": 1,
+        "genome_size": 3325514,
+        "isolate": null,
+        "organism": "Segatella copri DSM 18205",
+        "paired_accession": "GCA_025151535.1",
+        "release_date": "2022-09-12",
+        "strain": "DSM 18205",
+        "submitter": "Stanford University"
+      },
+      "run_accession": "SRR15171190",
+      "sample_identifiers": [
+        "SAMN20222705",
+        "SRS9518571"
+      ],
+      "sample_sha256": "d66ba59fe439996b896788a14f214f2cd86707cecb2bb9f2f2668daa8d28e9d2",
+      "sampled_pairs": 50000,
+      "screen_positive": false,
+      "study_accession": "PRJNA746600",
+      "top_five": [
+        {
+          "accession": "GCF_009495405.1",
+          "sketch_coverage": 0.9365234375
+        },
+        {
+          "accession": "GCF_020735445.1",
+          "sketch_coverage": 0.936279296875
+        },
+        {
+          "accession": "GCF_026015395.1",
+          "sketch_coverage": 0.936279296875
+        },
+        {
+          "accession": "GCF_000157935.1",
+          "sketch_coverage": 0.935546875
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "sketch_coverage": 0.93505859375
+        }
+      ],
+      "unique_hashed_21mers": 3694273
+    },
+    {
+      "best_hde06_accession": "GCF_051861805.1",
+      "best_hde06_sketch_coverage": 0.08740234375,
+      "best_non_hde06_accession": "GCF_026015395.1",
+      "best_non_hde06_sketch_coverage": 0.9482421875,
+      "discordant_pair_ids": 0,
+      "fastq_bytes": [
+        1595872029,
+        1722481388
+      ],
+      "fastq_ftp": [
+        "ftp.sra.ebi.ac.uk/vol1/fastq/SRR171/050/SRR17126950/SRR17126950_1.fastq.gz",
+        "ftp.sra.ebi.ac.uk/vol1/fastq/SRR171/050/SRR17126950/SRR17126950_2.fastq.gz"
+      ],
+      "fastq_md5": [
+        "2b261f92633be87824362a8bed72bf76",
+        "84791e5c695c40474f832149bf0c6e22"
+      ],
+      "first_pair_id": "SRR17126950.1",
+      "global_best_accession": "GCF_020735445.1",
+      "global_best_sketch_coverage": 0.9482421875,
+      "hde06_margin": -0.86083984375,
+      "high_priority_hde06_candidate": false,
+      "last_pair_id": "SRR17126950.50000",
+      "linked_assembly": {
+        "assembly_accession": "GCF_020735445.1",
+        "assembly_level": "Complete Genome",
+        "assembly_name": "ASM2073544v1",
+        "biosample": "SAMN22091670",
+        "contig_count": 3,
+        "genome_size": 3551614,
+        "isolate": null,
+        "organism": "Segatella copri DSM 18205",
+        "paired_accession": "GCA_020735445.1",
+        "release_date": "2021-11-03",
+        "strain": "FDAARGOS_1573",
+        "submitter": "US Food and Drug Administration"
+      },
+      "run_accession": "SRR17126950",
+      "sample_identifiers": [
+        "SAMN22091670",
+        "SRS11219912"
+      ],
+      "sample_sha256": "7b4507523f69945f7ee659e9b62819580bcb601cefb901e8c351b54bc349e49a",
+      "sampled_pairs": 50000,
+      "screen_positive": false,
+      "study_accession": "PRJNA231221",
+      "top_five": [
+        {
+          "accession": "GCF_020735445.1",
+          "sketch_coverage": 0.9482421875
+        },
+        {
+          "accession": "GCF_026015395.1",
+          "sketch_coverage": 0.9482421875
+        },
+        {
+          "accession": "GCF_009495405.1",
+          "sketch_coverage": 0.947509765625
+        },
+        {
+          "accession": "GCF_000157935.1",
+          "sketch_coverage": 0.947265625
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "sketch_coverage": 0.947265625
+        }
+      ],
+      "unique_hashed_21mers": 3744450
+    }
+  ],
+  "schema_version": 1
+}

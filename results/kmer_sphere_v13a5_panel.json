@@ -1,0 +1,127 @@
+{
+  "assembly": {
+    "kmer_sizes": [
+      21,
+      33,
+      55,
+      77
+    ],
+    "maximum_retained_bp": 5000000,
+    "maximum_retained_scaffolds": 500,
+    "minimum_n50": 20000,
+    "minimum_retained_bp": 3000000,
+    "minimum_scaffold_bp": 500,
+    "mode": "isolate_only_assembler",
+    "software": "SPAdes"
+  },
+  "classification": {
+    "hde04_left_max": 0.66357421875,
+    "hde06_left_max": 0.57763671875,
+    "outside_min": 0.825927734375,
+    "sketch_k": 21,
+    "sketch_size": 4096,
+    "targets": {
+      "HDE04": "GCF_019249805.2",
+      "HDE06": "GCF_019249655.2"
+    }
+  },
+  "decision": {
+    "all_three_must_pass": true,
+    "replacement_after_failure": false,
+    "v13b_still_requires_independent_hde06_study": true
+  },
+  "experiment": "kmer_sphere_v13a5_adaptive_de_novo_hde06_recovery",
+  "frozen_at_utc": "2026-08-04T07:31:22.568963+00:00",
+  "preregistration": "docs/kmer-sphere-v13a5-de-novo-recovery-preregistration.md",
+  "schema_version": 1,
+  "selection": {
+    "adaptive_exploratory": true,
+    "count": 3,
+    "order": [
+      "best_hde06_sketch_coverage_desc",
+      "hde06_margin_desc",
+      "run_accession_asc"
+    ]
+  },
+  "source_artifacts": {
+    "results/kmer_sphere_v13a2_recovery_contract.json": "c3681a1d4ace6258a4afdad5b9161457ef94cde3c64014d108764fffc1df1cdb",
+    "results/kmer_sphere_v13a4_screen_contract.json": "b27f2b74f38b42c634f1fb07719787ad3f403a3157cda32f1ea3129eb92de885",
+    "results/kmer_sphere_v13a4_whole_genome_screen.json": "27d0ee8110462af7146a611157f9b0a1e8b9f654e54816cbbd9d8f7cc23edf6e",
+    "results/kmer_sphere_v7_neighborhood_panel.json": "08d767506757fee92e2f275e2009200f7016c0f4a1279b1b7ff8de1f030bb86a"
+  },
+  "status": "frozen_before_full_fastq_download_or_de_novo_assembly",
+  "units": [
+    {
+      "ena_read_count": 1920334,
+      "files": [
+        {
+          "bytes": 114834607,
+          "md5": "2fbf37fd8b6a126846200f511211e7bf",
+          "name": "SRR26987571_1.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR269/071/SRR26987571/SRR26987571_1.fastq.gz"
+        },
+        {
+          "bytes": 114869178,
+          "md5": "0a5f1e463ef5fc83f525bdaa2bcd60cc",
+          "name": "SRR26987571_2.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR269/071/SRR26987571/SRR26987571_2.fastq.gz"
+        }
+      ],
+      "run_accession": "SRR26987571",
+      "run_biosample": "SAMN38500408",
+      "screen_best_hde06_accession": "GCF_019249655.2",
+      "screen_best_hde06_sketch_coverage": 0.477294921875,
+      "screen_hde06_margin": 0.3291015625,
+      "strain": "F2-A12",
+      "study_accession": "PRJNA217052"
+    },
+    {
+      "ena_read_count": 1591839,
+      "files": [
+        {
+          "bytes": 96600508,
+          "md5": "5e18bfaeea53fec7e1e11878a981a501",
+          "name": "SRR26987561_1.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR269/061/SRR26987561/SRR26987561_1.fastq.gz"
+        },
+        {
+          "bytes": 96587596,
+          "md5": "2bbbb97f57d250bf8ab758e658fc8360",
+          "name": "SRR26987561_2.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR269/061/SRR26987561/SRR26987561_2.fastq.gz"
+        }
+      ],
+      "run_accession": "SRR26987561",
+      "run_biosample": "SAMN38500417",
+      "screen_best_hde06_accession": "GCF_019249655.2",
+      "screen_best_hde06_sketch_coverage": 0.46875,
+      "screen_hde06_margin": 0.326171875,
+      "strain": "F2-B5",
+      "study_accession": "PRJNA217052"
+    },
+    {
+      "ena_read_count": 2297090,
+      "files": [
+        {
+          "bytes": 135567819,
+          "md5": "ce7e58b623ea76d63262c2fd6f20f238",
+          "name": "SRR26987551_1.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR269/051/SRR26987551/SRR26987551_1.fastq.gz"
+        },
+        {
+          "bytes": 135592062,
+          "md5": "2bb509e04011991fe0891da562b75baf",
+          "name": "SRR26987551_2.fastq.gz",
+          "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR269/051/SRR26987551/SRR26987551_2.fastq.gz"
+        }
+      ],
+      "run_accession": "SRR26987551",
+      "run_biosample": "SAMN38500426",
+      "screen_best_hde06_accession": "GCF_019249655.2",
+      "screen_best_hde06_sketch_coverage": 0.46435546875,
+      "screen_hde06_margin": 0.32080078125,
+      "strain": "F2-H5",
+      "study_accession": "PRJNA217052"
+    }
+  ]
+}

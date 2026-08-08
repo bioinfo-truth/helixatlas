@@ -1,0 +1,376 @@
+{
+  "contract_sha256": "2b1cfa331db68a3897835e75b1907bec3d50b5f4e366b20e6a9982b8a4433828",
+  "decision": {
+    "advance_to_blind_validation": true,
+    "caller_changed": false,
+    "robustness_envelope_confirmed": true
+  },
+  "development_outcome": {
+    "candidate_id": "d0.5_e0.02_i250_500",
+    "eligible": true,
+    "failed_cells": [],
+    "failed_positive_genome_cells": 0,
+    "negative_calls": 0,
+    "negative_libraries": 288,
+    "positive_genome_cells": 144
+  },
+  "development_sha256": "0841a5eb27fa6b27e4567c6906bad75bc3be8107e5b44d82a6d0a132cdeaf1de",
+  "envelope_confirmed": true,
+  "experiment": "kmer_sphere_v17_robustness_summary",
+  "heldout_gates": {
+    "failed_positive_genome_cells_inside_envelope": {
+      "pass": true,
+      "threshold": 0,
+      "value": 0
+    },
+    "leakage_violations": {
+      "pass": true,
+      "threshold": 0,
+      "value": 0
+    },
+    "negative_calls_inside_envelope": {
+      "pass": true,
+      "threshold": 0,
+      "value": 0
+    },
+    "peak_rss_gb": {
+      "pass": true,
+      "threshold": 16.0,
+      "value": 0.6444854736328125
+    }
+  },
+  "heldout_outcome": {
+    "candidate_id": "d0.5_e0.02_i250_500",
+    "eligible": true,
+    "failed_cells": [],
+    "failed_positive_genome_cells": 0,
+    "negative_calls": 0,
+    "negative_libraries": 288,
+    "positive_genome_cells": 288
+  },
+  "heldout_stress_matrix": [
+    {
+      "error_rate": 0.002,
+      "genome_successes": 0,
+      "genomes": 8,
+      "insert_size": 250,
+      "success_fraction": 0.0,
+      "target_depth": 0.1
+    },
+    {
+      "error_rate": 0.002,
+      "genome_successes": 0,
+      "genomes": 8,
+      "insert_size": 350,
+      "success_fraction": 0.0,
+      "target_depth": 0.1
+    },
+    {
+      "error_rate": 0.002,
+      "genome_successes": 0,
+      "genomes": 8,
+      "insert_size": 500,
+      "success_fraction": 0.0,
+      "target_depth": 0.1
+    },
+    {
+      "error_rate": 0.01,
+      "genome_successes": 0,
+      "genomes": 8,
+      "insert_size": 250,
+      "success_fraction": 0.0,
+      "target_depth": 0.1
+    },
+    {
+      "error_rate": 0.01,
+      "genome_successes": 0,
+      "genomes": 8,
+      "insert_size": 350,
+      "success_fraction": 0.0,
+      "target_depth": 0.1
+    },
+    {
+      "error_rate": 0.01,
+      "genome_successes": 0,
+      "genomes": 8,
+      "insert_size": 500,
+      "success_fraction": 0.0,
+      "target_depth": 0.1
+    },
+    {
+      "error_rate": 0.02,
+      "genome_successes": 0,
+      "genomes": 8,
+      "insert_size": 250,
+      "success_fraction": 0.0,
+      "target_depth": 0.1
+    },
+    {
+      "error_rate": 0.02,
+      "genome_successes": 0,
+      "genomes": 8,
+      "insert_size": 350,
+      "success_fraction": 0.0,
+      "target_depth": 0.1
+    },
+    {
+      "error_rate": 0.02,
+      "genome_successes": 0,
+      "genomes": 8,
+      "insert_size": 500,
+      "success_fraction": 0.0,
+      "target_depth": 0.1
+    },
+    {
+      "error_rate": 0.002,
+      "genome_successes": 6,
+      "genomes": 8,
+      "insert_size": 250,
+      "success_fraction": 0.75,
+      "target_depth": 0.25
+    },
+    {
+      "error_rate": 0.002,
+      "genome_successes": 8,
+      "genomes": 8,
+      "insert_size": 350,
+      "success_fraction": 1.0,
+      "target_depth": 0.25
+    },
+    {
+      "error_rate": 0.002,
+      "genome_successes": 7,
+      "genomes": 8,
+      "insert_size": 500,
+      "success_fraction": 0.875,
+      "target_depth": 0.25
+    },
+    {
+      "error_rate": 0.01,
+      "genome_successes": 7,
+      "genomes": 8,
+      "insert_size": 250,
+      "success_fraction": 0.875,
+      "target_depth": 0.25
+    },
+    {
+      "error_rate": 0.01,
+      "genome_successes": 7,
+      "genomes": 8,
+      "insert_size": 350,
+      "success_fraction": 0.875,
+      "target_depth": 0.25
+    },
+    {
+      "error_rate": 0.01,
+      "genome_successes": 5,
+      "genomes": 8,
+      "insert_size": 500,
+      "success_fraction": 0.625,
+      "target_depth": 0.25
+    },
+    {
+      "error_rate": 0.02,
+      "genome_successes": 6,
+      "genomes": 8,
+      "insert_size": 250,
+      "success_fraction": 0.75,
+      "target_depth": 0.25
+    },
+    {
+      "error_rate": 0.02,
+      "genome_successes": 7,
+      "genomes": 8,
+      "insert_size": 350,
+      "success_fraction": 0.875,
+      "target_depth": 0.25
+    },
+    {
+      "error_rate": 0.02,
+      "genome_successes": 6,
+      "genomes": 8,
+      "insert_size": 500,
+      "success_fraction": 0.75,
+      "target_depth": 0.25
+    },
+    {
+      "error_rate": 0.002,
+      "genome_successes": 8,
+      "genomes": 8,
+      "insert_size": 250,
+      "success_fraction": 1.0,
+      "target_depth": 0.5
+    },
+    {
+      "error_rate": 0.002,
+      "genome_successes": 8,
+      "genomes": 8,
+      "insert_size": 350,
+      "success_fraction": 1.0,
+      "target_depth": 0.5
+    },
+    {
+      "error_rate": 0.002,
+      "genome_successes": 8,
+      "genomes": 8,
+      "insert_size": 500,
+      "success_fraction": 1.0,
+      "target_depth": 0.5
+    },
+    {
+      "error_rate": 0.01,
+      "genome_successes": 8,
+      "genomes": 8,
+      "insert_size": 250,
+      "success_fraction": 1.0,
+      "target_depth": 0.5
+    },
+    {
+      "error_rate": 0.01,
+      "genome_successes": 8,
+      "genomes": 8,
+      "insert_size": 350,
+      "success_fraction": 1.0,
+      "target_depth": 0.5
+    },
+    {
+      "error_rate": 0.01,
+      "genome_successes": 8,
+      "genomes": 8,
+      "insert_size": 500,
+      "success_fraction": 1.0,
+      "target_depth": 0.5
+    },
+    {
+      "error_rate": 0.02,
+      "genome_successes": 8,
+      "genomes": 8,
+      "insert_size": 250,
+      "success_fraction": 1.0,
+      "target_depth": 0.5
+    },
+    {
+      "error_rate": 0.02,
+      "genome_successes": 8,
+      "genomes": 8,
+      "insert_size": 350,
+      "success_fraction": 1.0,
+      "target_depth": 0.5
+    },
+    {
+      "error_rate": 0.02,
+      "genome_successes": 8,
+      "genomes": 8,
+      "insert_size": 500,
+      "success_fraction": 1.0,
+      "target_depth": 0.5
+    },
+    {
+      "error_rate": 0.002,
+      "genome_successes": 8,
+      "genomes": 8,
+      "insert_size": 250,
+      "success_fraction": 1.0,
+      "target_depth": 1.0
+    },
+    {
+      "error_rate": 0.002,
+      "genome_successes": 8,
+      "genomes": 8,
+      "insert_size": 350,
+      "success_fraction": 1.0,
+      "target_depth": 1.0
+    },
+    {
+      "error_rate": 0.002,
+      "genome_successes": 8,
+      "genomes": 8,
+      "insert_size": 500,
+      "success_fraction": 1.0,
+      "target_depth": 1.0
+    },
+    {
+      "error_rate": 0.01,
+      "genome_successes": 8,
+      "genomes": 8,
+      "insert_size": 250,
+      "success_fraction": 1.0,
+      "target_depth": 1.0
+    },
+    {
+      "error_rate": 0.01,
+      "genome_successes": 8,
+      "genomes": 8,
+      "insert_size": 350,
+      "success_fraction": 1.0,
+      "target_depth": 1.0
+    },
+    {
+      "error_rate": 0.01,
+      "genome_successes": 8,
+      "genomes": 8,
+      "insert_size": 500,
+      "success_fraction": 1.0,
+      "target_depth": 1.0
+    },
+    {
+      "error_rate": 0.02,
+      "genome_successes": 8,
+      "genomes": 8,
+      "insert_size": 250,
+      "success_fraction": 1.0,
+      "target_depth": 1.0
+    },
+    {
+      "error_rate": 0.02,
+      "genome_successes": 8,
+      "genomes": 8,
+      "insert_size": 350,
+      "success_fraction": 1.0,
+      "target_depth": 1.0
+    },
+    {
+      "error_rate": 0.02,
+      "genome_successes": 8,
+      "genomes": 8,
+      "insert_size": 500,
+      "success_fraction": 1.0,
+      "target_depth": 1.0
+    }
+  ],
+  "production_contract": {
+    "caller_id": "sparse_o8_t8_c050",
+    "maximum_substitution_error": 0.02,
+    "minimum_target_depth": 0.5,
+    "outside_envelope_action": "abstain_unsupported",
+    "read_length": 150,
+    "supported_contexts": [
+      "outside_background",
+      "opposite_neighborhood_10x"
+    ],
+    "supported_insert_sizes": [
+      250,
+      350,
+      500
+    ]
+  },
+  "schema_version": 1,
+  "selected_envelope": {
+    "candidate_id": "d0.5_e0.02_i250_500",
+    "contexts": [
+      "outside_background",
+      "opposite_neighborhood_10x"
+    ],
+    "factor_cells": 36,
+    "insert_sizes": [
+      250,
+      350,
+      500
+    ],
+    "maximum_error_rate": 0.02,
+    "minimum_depth": 0.5,
+    "read_length": 150
+  },
+  "selection_sha256": "eb01f2ff1b51badb4903f4d32ebfef30591b4670cf61d20867d52ad4585f6830",
+  "status": "complete"
+}

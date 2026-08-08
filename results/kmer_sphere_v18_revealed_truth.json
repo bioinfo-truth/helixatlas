@@ -1,0 +1,495 @@
+{
+  "blind_calls_sha256": "758f04ac17c88cd155075cc995a80b042c543d52259b9dd155d28704e7001b19",
+  "experiment": "kmer_sphere_v18_revealed_truth",
+  "schema_version": 1,
+  "status": "revealed_after_blind_calls_frozen",
+  "truth_sha256": "de9ee4f8618ad9b8ca259bf4a4c054c5504fe7c713c8030ae24602663b3091a2",
+  "units": [
+    {
+      "accession": "GCF_036938515.1",
+      "blind_id": "B001_33e24b3c2f84",
+      "call_count": 0,
+      "calls": [
+        [],
+        []
+      ],
+      "category": "independent_negative",
+      "libraries": 2,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": null
+    },
+    {
+      "accession": "GCF_036938435.1",
+      "blind_id": "B002_c0491dfc0795",
+      "call_count": 0,
+      "calls": [
+        [],
+        []
+      ],
+      "category": "independent_negative",
+      "libraries": 2,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": null
+    },
+    {
+      "accession": "GCF_026015505.1",
+      "blind_id": "B003_677a737d3eff",
+      "call_count": 0,
+      "calls": [
+        []
+      ],
+      "category": "real_negative",
+      "libraries": 1,
+      "run_accession": "SRR22121293",
+      "source_type": "real_modality_control",
+      "success": true,
+      "truth_label": null
+    },
+    {
+      "accession": "GCF_036938495.1",
+      "blind_id": "B004_0ebc9e7d08d8",
+      "call_count": 0,
+      "calls": [
+        [],
+        []
+      ],
+      "category": "independent_negative",
+      "libraries": 2,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": null
+    },
+    {
+      "accession": "GCF_003465495.1",
+      "blind_id": "B005_c6824acb50a8",
+      "call_count": 0,
+      "calls": [
+        [],
+        []
+      ],
+      "category": "independent_negative",
+      "libraries": 2,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": null
+    },
+    {
+      "accession": "GCF_949820635.1",
+      "blind_id": "B006_8434fd26b686",
+      "call_count": 4,
+      "calls": [
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ]
+      ],
+      "category": "independent_positive",
+      "libraries": 4,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": "HDE04"
+    },
+    {
+      "accession": "GCF_009495075.1",
+      "blind_id": "B007_6e64307d7927",
+      "call_count": 0,
+      "calls": [
+        [],
+        []
+      ],
+      "category": "independent_negative",
+      "libraries": 2,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": null
+    },
+    {
+      "accession": "GCF_016803255.1",
+      "blind_id": "B008_ba28fca370c1",
+      "call_count": 1,
+      "calls": [
+        [
+          "HDE06"
+        ]
+      ],
+      "category": "real_positive",
+      "libraries": 1,
+      "run_accession": "SRR9729120",
+      "source_type": "real_modality_control",
+      "success": true,
+      "truth_label": "HDE06"
+    },
+    {
+      "accession": "GCF_021347565.1",
+      "blind_id": "B009_9ec3a4b3b1d8",
+      "call_count": 4,
+      "calls": [
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ]
+      ],
+      "category": "independent_positive",
+      "libraries": 4,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": "HDE04"
+    },
+    {
+      "accession": "GCF_019249765.2",
+      "blind_id": "B010_a2e508116926",
+      "call_count": 0,
+      "calls": [
+        [],
+        []
+      ],
+      "category": "independent_negative",
+      "libraries": 2,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": null
+    },
+    {
+      "accession": "GCF_026015685.1",
+      "blind_id": "B011_c56feecccd45",
+      "call_count": 4,
+      "calls": [
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ]
+      ],
+      "category": "independent_positive",
+      "libraries": 4,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": "HDE04"
+    },
+    {
+      "accession": "GCF_003465445.1",
+      "blind_id": "B012_a58e03bac0d1",
+      "call_count": 0,
+      "calls": [
+        [],
+        []
+      ],
+      "category": "independent_negative",
+      "libraries": 2,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": null
+    },
+    {
+      "accession": "GCF_050313335.1",
+      "blind_id": "B013_0c249264351a",
+      "call_count": 4,
+      "calls": [
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ]
+      ],
+      "category": "independent_positive",
+      "libraries": 4,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": "HDE04"
+    },
+    {
+      "accession": "GCF_036938375.1",
+      "blind_id": "B014_5ac9dfa4e414",
+      "call_count": 0,
+      "calls": [
+        [],
+        []
+      ],
+      "category": "independent_negative",
+      "libraries": 2,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": null
+    },
+    {
+      "accession": "GCF_052063775.1",
+      "blind_id": "B015_a433c9d6204e",
+      "call_count": 4,
+      "calls": [
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ]
+      ],
+      "category": "independent_positive",
+      "libraries": 4,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": "HDE04"
+    },
+    {
+      "accession": "GCF_009494595.1",
+      "blind_id": "B016_6446f1254285",
+      "call_count": 0,
+      "calls": [
+        [],
+        []
+      ],
+      "category": "independent_negative",
+      "libraries": 2,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": null
+    },
+    {
+      "accession": "GCF_026015675.1",
+      "blind_id": "B017_751708295d5b",
+      "call_count": 0,
+      "calls": [
+        [],
+        []
+      ],
+      "category": "independent_negative",
+      "libraries": 2,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": null
+    },
+    {
+      "accession": "GCF_026015365.1",
+      "blind_id": "B018_c822b0406a99",
+      "call_count": 0,
+      "calls": [
+        [],
+        []
+      ],
+      "category": "independent_negative",
+      "libraries": 2,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": null
+    },
+    {
+      "accession": "GCF_026015295.1",
+      "blind_id": "B019_371eea5e4635",
+      "call_count": 0,
+      "calls": [
+        [],
+        []
+      ],
+      "category": "independent_negative",
+      "libraries": 2,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": null
+    },
+    {
+      "accession": "GCF_036938455.1",
+      "blind_id": "B020_a5b19816241d",
+      "call_count": 0,
+      "calls": [
+        [],
+        []
+      ],
+      "category": "independent_negative",
+      "libraries": 2,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": null
+    },
+    {
+      "accession": "GCF_052356565.1",
+      "blind_id": "B021_9f486331f72b",
+      "call_count": 4,
+      "calls": [
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ]
+      ],
+      "category": "independent_positive",
+      "libraries": 4,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": "HDE04"
+    },
+    {
+      "accession": "GCF_036938415.1",
+      "blind_id": "B022_12c5677ddba1",
+      "call_count": 0,
+      "calls": [
+        [],
+        []
+      ],
+      "category": "independent_negative",
+      "libraries": 2,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": null
+    },
+    {
+      "accession": "GCF_036937995.1",
+      "blind_id": "B023_632bf1e49319",
+      "call_count": 0,
+      "calls": [
+        [],
+        []
+      ],
+      "category": "independent_negative",
+      "libraries": 2,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": null
+    },
+    {
+      "accession": "GCF_009493895.1",
+      "blind_id": "B024_a0b7212db5ea",
+      "call_count": 4,
+      "calls": [
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ]
+      ],
+      "category": "independent_positive",
+      "libraries": 4,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": "HDE04"
+    },
+    {
+      "accession": "GCF_016803185.1",
+      "blind_id": "B025_34808fde1471",
+      "call_count": 1,
+      "calls": [
+        [
+          "HDE06"
+        ]
+      ],
+      "category": "real_positive",
+      "libraries": 1,
+      "run_accession": "SRR9729124",
+      "source_type": "real_modality_control",
+      "success": true,
+      "truth_label": "HDE06"
+    },
+    {
+      "accession": "GCF_019127455.1",
+      "blind_id": "B026_38f39f66bd04",
+      "call_count": 0,
+      "calls": [
+        [],
+        []
+      ],
+      "category": "independent_negative",
+      "libraries": 2,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": null
+    },
+    {
+      "accession": "GCF_024330295.1",
+      "blind_id": "B027_023e068d3c96",
+      "call_count": 4,
+      "calls": [
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ],
+        [
+          "HDE04"
+        ]
+      ],
+      "category": "independent_positive",
+      "libraries": 4,
+      "run_accession": null,
+      "source_type": "synthetic_independent",
+      "success": true,
+      "truth_label": "HDE04"
+    }
+  ]
+}

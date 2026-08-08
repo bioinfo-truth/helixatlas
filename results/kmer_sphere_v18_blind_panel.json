@@ -1,0 +1,207 @@
+{
+  "blind_signatures_sha256": "a1e6996ad49f764f5ea33194a6e2ef42607a6ef1d421507dd95bb329e23fd362",
+  "blind_units": [
+    {
+      "blind_fold_id": "blind_fold_B001_33e24b3c2f84",
+      "blind_id": "B001_33e24b3c2f84",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 2
+    },
+    {
+      "blind_fold_id": "blind_fold_B002_c0491dfc0795",
+      "blind_id": "B002_c0491dfc0795",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 2
+    },
+    {
+      "blind_fold_id": "blind_fold_B003_677a737d3eff",
+      "blind_id": "B003_677a737d3eff",
+      "source_type": "real_modality_control",
+      "technical_libraries": 1
+    },
+    {
+      "blind_fold_id": "blind_fold_B004_0ebc9e7d08d8",
+      "blind_id": "B004_0ebc9e7d08d8",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 2
+    },
+    {
+      "blind_fold_id": "blind_fold_B005_c6824acb50a8",
+      "blind_id": "B005_c6824acb50a8",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 2
+    },
+    {
+      "blind_fold_id": "blind_fold_B006_8434fd26b686",
+      "blind_id": "B006_8434fd26b686",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 4
+    },
+    {
+      "blind_fold_id": "blind_fold_B007_6e64307d7927",
+      "blind_id": "B007_6e64307d7927",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 2
+    },
+    {
+      "blind_fold_id": "blind_fold_B008_ba28fca370c1",
+      "blind_id": "B008_ba28fca370c1",
+      "source_type": "real_modality_control",
+      "technical_libraries": 1
+    },
+    {
+      "blind_fold_id": "blind_fold_B009_9ec3a4b3b1d8",
+      "blind_id": "B009_9ec3a4b3b1d8",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 4
+    },
+    {
+      "blind_fold_id": "blind_fold_B010_a2e508116926",
+      "blind_id": "B010_a2e508116926",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 2
+    },
+    {
+      "blind_fold_id": "blind_fold_B011_c56feecccd45",
+      "blind_id": "B011_c56feecccd45",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 4
+    },
+    {
+      "blind_fold_id": "blind_fold_B012_a58e03bac0d1",
+      "blind_id": "B012_a58e03bac0d1",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 2
+    },
+    {
+      "blind_fold_id": "blind_fold_B013_0c249264351a",
+      "blind_id": "B013_0c249264351a",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 4
+    },
+    {
+      "blind_fold_id": "blind_fold_B014_5ac9dfa4e414",
+      "blind_id": "B014_5ac9dfa4e414",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 2
+    },
+    {
+      "blind_fold_id": "blind_fold_B015_a433c9d6204e",
+      "blind_id": "B015_a433c9d6204e",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 4
+    },
+    {
+      "blind_fold_id": "blind_fold_B016_6446f1254285",
+      "blind_id": "B016_6446f1254285",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 2
+    },
+    {
+      "blind_fold_id": "blind_fold_B017_751708295d5b",
+      "blind_id": "B017_751708295d5b",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 2
+    },
+    {
+      "blind_fold_id": "blind_fold_B018_c822b0406a99",
+      "blind_id": "B018_c822b0406a99",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 2
+    },
+    {
+      "blind_fold_id": "blind_fold_B019_371eea5e4635",
+      "blind_id": "B019_371eea5e4635",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 2
+    },
+    {
+      "blind_fold_id": "blind_fold_B020_a5b19816241d",
+      "blind_id": "B020_a5b19816241d",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 2
+    },
+    {
+      "blind_fold_id": "blind_fold_B021_9f486331f72b",
+      "blind_id": "B021_9f486331f72b",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 4
+    },
+    {
+      "blind_fold_id": "blind_fold_B022_12c5677ddba1",
+      "blind_id": "B022_12c5677ddba1",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 2
+    },
+    {
+      "blind_fold_id": "blind_fold_B023_632bf1e49319",
+      "blind_id": "B023_632bf1e49319",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 2
+    },
+    {
+      "blind_fold_id": "blind_fold_B024_a0b7212db5ea",
+      "blind_id": "B024_a0b7212db5ea",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 4
+    },
+    {
+      "blind_fold_id": "blind_fold_B025_34808fde1471",
+      "blind_id": "B025_34808fde1471",
+      "source_type": "real_modality_control",
+      "technical_libraries": 1
+    },
+    {
+      "blind_fold_id": "blind_fold_B026_38f39f66bd04",
+      "blind_id": "B026_38f39f66bd04",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 2
+    },
+    {
+      "blind_fold_id": "blind_fold_B027_023e068d3c96",
+      "blind_id": "B027_023e068d3c96",
+      "source_type": "synthetic_independent",
+      "technical_libraries": 4
+    }
+  ],
+  "caller": {
+    "caller_id": "sparse_o8_t8_c050",
+    "maximum_substitution_error": 0.02,
+    "minimum_target_depth": 0.5,
+    "outside_envelope_action": "abstain_unsupported",
+    "read_length": 150,
+    "supported_contexts": [
+      "outside_background",
+      "opposite_neighborhood_10x"
+    ],
+    "supported_insert_sizes": [
+      250,
+      350,
+      500
+    ]
+  },
+  "experiment": "kmer_sphere_v18_blind_panel",
+  "gates": {
+    "independent_negative_successes": 16,
+    "independent_negative_wilson_lower": 0.8,
+    "independent_positive_successes": 8,
+    "independent_positive_wilson_lower": 0.65,
+    "maximum_peak_rss_gb": 16.0,
+    "real_negative_false_calls": 0,
+    "real_positive_successes": 2
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/6",
+  "preregistration": "docs/kmer-sphere-v18-blind-validation-preregistration.md",
+  "schema_version": 1,
+  "seed": 20260808,
+  "source_artifacts": {
+    "v12a3_identity_sha256": "9bb38df401222287228fb7f311961bded4c425cbc60fdf70727d5df557a058e7",
+    "v14_contract_sha256": "a9c04a8b63b65c2bb98cf1d761f9a1c1caea66e7b1d43e37e4ccf82570b29334",
+    "v14_signatures_sha256": "75c3e46bbdf2a736774a8833213a536d6186aeb029a5df109b230eff294df1a3",
+    "v17_summary_sha256": "3d36583d19f0ed923c2f5d68dea405d91f7ea96df838029ffe4092fd016a454c",
+    "v7_panel_sha256": "08d767506757fee92e2f275e2009200f7016c0f4a1279b1b7ff8de1f030bb86a",
+    "v7_tables_sha256": "2e5adc10d053946b60f8ef0d2216d1b92c520fa2a434641aeff8b3b3c8ea08f6"
+  },
+  "status": "frozen_before_blind_library_generation",
+  "truth_commitment_sha256": "22a1da6b49ca13427728341269c174a2085ac9203b649c519c8ca33d42fa7dcf"
+}

@@ -1,0 +1,10 @@
+{
+  "blind_units": 27,
+  "experiment": "kmer_sphere_v18_truth_commitment",
+  "primary_negative_units": 16,
+  "primary_positive_units": 8,
+  "real_modality_units": 3,
+  "schema_version": 1,
+  "status": "committed_before_blind_library_generation",
+  "truth_sha256": "de9ee4f8618ad9b8ca259bf4a4c054c5504fe7c713c8030ae24602663b3091a2"
+}

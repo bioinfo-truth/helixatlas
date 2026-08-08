@@ -1,0 +1,857 @@
+{
+  "all_pass": true,
+  "decision": {
+    "caller_or_envelope_changed": false,
+    "release_authorized": true
+  },
+  "experiment": "kmer_sphere_v19_production_release",
+  "fixture_audit": {
+    "deterministic": true,
+    "malformed_pair_rejected": true,
+    "negative_calls": [],
+    "positive_calls": [
+      "HDE04"
+    ],
+    "unsupported_calls": [],
+    "unsupported_raw_candidate_calls": [
+      "HDE04"
+    ],
+    "unsupported_status": "abstain_unsupported"
+  },
+  "gates": {
+    "deterministic_api_output": {
+      "pass": true
+    },
+    "installed_wheel_smoke_valid": {
+      "pass": true
+    },
+    "malformed_pair_rejected": {
+      "pass": true
+    },
+    "negative_fixture_silent": {
+      "pass": true
+    },
+    "peak_rss_below_2gb": {
+      "pass": true
+    },
+    "positive_fixture_calls": {
+      "pass": true
+    },
+    "release_integrity": {
+      "pass": true
+    },
+    "reproducible_wheel": {
+      "pass": true
+    },
+    "throughput_at_least_10000_pairs_per_second": {
+      "pass": true
+    },
+    "unsupported_suppresses_calls": {
+      "pass": true
+    },
+    "v18_calls_exact": {
+      "pass": true
+    },
+    "v18_pair_counts_exact": {
+      "pass": true
+    },
+    "wheel_contains_frozen_artifacts": {
+      "pass": true
+    }
+  },
+  "integrity": {
+    "anchors": 249,
+    "caller_id": "sparse_o8_t8_c050",
+    "labels": [
+      "HDE04",
+      "HDE06"
+    ],
+    "marker_database_sha256": "f31859d5ac5e4d586b5586a20d4cb3b516505b9907348f544f02350cfcff6907",
+    "markers": 10553,
+    "release_version": "1.0.0",
+    "valid": true
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/7",
+  "limitations": [
+    "V18 parity uses the global production marker database after truth reveal; it is an implementation audit, not a new independent validation panel.",
+    "Declared depth, error, insert, and context metadata are validated but not inferred from FASTQ.",
+    "Throughput and peak RSS are host-specific single-process measurements.",
+    "No independent HDE06 genome beyond previously evaluated real-read controls was available in V18."
+  ],
+  "release_manifest_sha256": "c88cb71b07e9f5c3262a076722fdd8fa112d06b9656d5bfa455226320b11fc3b",
+  "release_tag": "strain-caller-v1.0.0",
+  "release_version": "1.0.0",
+  "resource": {
+    "peak_rss_gb": 0.2953948974609375,
+    "total_elapsed_seconds": 333.666131667007
+  },
+  "schema_version": 1,
+  "source_artifacts": {
+    "v18_blind_calls_sha256": "758f04ac17c88cd155075cc995a80b042c543d52259b9dd155d28704e7001b19",
+    "v18_scan_contract_sha256": "b156589036aecbc7ea940874d6cb30fe4ba3cd702f4661dccb4ba63147ea604e"
+  },
+  "status": "complete",
+  "v18_equivalence": {
+    "call_disagreements": 0,
+    "elapsed_seconds": 332.2752982910024,
+    "libraries": 67,
+    "pair_count_disagreements": 0,
+    "pairs": 7887540,
+    "pairs_per_second": 23737.966802131028,
+    "rows": [
+      {
+        "calls_exact": true,
+        "expected_pairs": 137714,
+        "library_id": "B019_371eea5e4635__L1",
+        "pairs": 137714,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 6879,
+        "library_id": "B025_34808fde1471__REAL",
+        "pairs": 6879,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE06"
+        ],
+        "v18_blind_calls": [
+          "HDE06"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 111854,
+        "library_id": "B009_9ec3a4b3b1d8__L1",
+        "pairs": 111854,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 112208,
+        "library_id": "B011_c56feecccd45__L0",
+        "pairs": 112208,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 126896,
+        "library_id": "B026_38f39f66bd04__L0",
+        "pairs": 126896,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 137768,
+        "library_id": "B023_632bf1e49319__L0",
+        "pairs": 137768,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 112208,
+        "library_id": "B011_c56feecccd45__L3",
+        "pairs": 112208,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 123084,
+        "library_id": "B005_c6824acb50a8__L1",
+        "pairs": 123084,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 122590,
+        "library_id": "B001_33e24b3c2f84__L0",
+        "pairs": 122590,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 128851,
+        "library_id": "B022_12c5677ddba1__L0",
+        "pairs": 128851,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 137768,
+        "library_id": "B023_632bf1e49319__L1",
+        "pairs": 137768,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 111581,
+        "library_id": "B015_a433c9d6204e__L2",
+        "pairs": 111581,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 6870,
+        "library_id": "B008_ba28fca370c1__REAL",
+        "pairs": 6870,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE06"
+        ],
+        "v18_blind_calls": [
+          "HDE06"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 129651,
+        "library_id": "B003_677a737d3eff__REAL",
+        "pairs": 129651,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 112086,
+        "library_id": "B006_8434fd26b686__L2",
+        "pairs": 112086,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 112208,
+        "library_id": "B011_c56feecccd45__L2",
+        "pairs": 112208,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 133179,
+        "library_id": "B018_c822b0406a99__L1",
+        "pairs": 133179,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 111581,
+        "library_id": "B015_a433c9d6204e__L0",
+        "pairs": 111581,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 111828,
+        "library_id": "B024_a0b7212db5ea__L0",
+        "pairs": 111828,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 122559,
+        "library_id": "B004_0ebc9e7d08d8__L0",
+        "pairs": 122559,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 111312,
+        "library_id": "B027_023e068d3c96__L2",
+        "pairs": 111312,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 110922,
+        "library_id": "B013_0c249264351a__L3",
+        "pairs": 110922,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 135656,
+        "library_id": "B017_751708295d5b__L1",
+        "pairs": 135656,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 133494,
+        "library_id": "B010_a2e508116926__L0",
+        "pairs": 133494,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 110922,
+        "library_id": "B013_0c249264351a__L0",
+        "pairs": 110922,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 141877,
+        "library_id": "B007_6e64307d7927__L0",
+        "pairs": 141877,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 111854,
+        "library_id": "B009_9ec3a4b3b1d8__L3",
+        "pairs": 111854,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 135680,
+        "library_id": "B016_6446f1254285__L0",
+        "pairs": 135680,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 127691,
+        "library_id": "B014_5ac9dfa4e414__L0",
+        "pairs": 127691,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 110922,
+        "library_id": "B013_0c249264351a__L1",
+        "pairs": 110922,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 135680,
+        "library_id": "B016_6446f1254285__L1",
+        "pairs": 135680,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 110922,
+        "library_id": "B013_0c249264351a__L2",
+        "pairs": 110922,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 128851,
+        "library_id": "B022_12c5677ddba1__L1",
+        "pairs": 128851,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 111854,
+        "library_id": "B009_9ec3a4b3b1d8__L2",
+        "pairs": 111854,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 141877,
+        "library_id": "B007_6e64307d7927__L1",
+        "pairs": 141877,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 112208,
+        "library_id": "B011_c56feecccd45__L1",
+        "pairs": 112208,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 127868,
+        "library_id": "B012_a58e03bac0d1__L0",
+        "pairs": 127868,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 111312,
+        "library_id": "B027_023e068d3c96__L0",
+        "pairs": 111312,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 128843,
+        "library_id": "B002_c0491dfc0795__L1",
+        "pairs": 128843,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 122572,
+        "library_id": "B020_a5b19816241d__L0",
+        "pairs": 122572,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 135656,
+        "library_id": "B017_751708295d5b__L0",
+        "pairs": 135656,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 112086,
+        "library_id": "B006_8434fd26b686__L3",
+        "pairs": 112086,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 126896,
+        "library_id": "B026_38f39f66bd04__L1",
+        "pairs": 126896,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 127691,
+        "library_id": "B014_5ac9dfa4e414__L1",
+        "pairs": 127691,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 127868,
+        "library_id": "B012_a58e03bac0d1__L1",
+        "pairs": 127868,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 111581,
+        "library_id": "B015_a433c9d6204e__L3",
+        "pairs": 111581,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 111828,
+        "library_id": "B024_a0b7212db5ea__L3",
+        "pairs": 111828,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 137714,
+        "library_id": "B019_371eea5e4635__L0",
+        "pairs": 137714,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 111083,
+        "library_id": "B021_9f486331f72b__L1",
+        "pairs": 111083,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 111854,
+        "library_id": "B009_9ec3a4b3b1d8__L0",
+        "pairs": 111854,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 111083,
+        "library_id": "B021_9f486331f72b__L3",
+        "pairs": 111083,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 111828,
+        "library_id": "B024_a0b7212db5ea__L2",
+        "pairs": 111828,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 133179,
+        "library_id": "B018_c822b0406a99__L0",
+        "pairs": 133179,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 111828,
+        "library_id": "B024_a0b7212db5ea__L1",
+        "pairs": 111828,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 111083,
+        "library_id": "B021_9f486331f72b__L2",
+        "pairs": 111083,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 112086,
+        "library_id": "B006_8434fd26b686__L1",
+        "pairs": 112086,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 112086,
+        "library_id": "B006_8434fd26b686__L0",
+        "pairs": 112086,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 111083,
+        "library_id": "B021_9f486331f72b__L0",
+        "pairs": 111083,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 111581,
+        "library_id": "B015_a433c9d6204e__L1",
+        "pairs": 111581,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 111312,
+        "library_id": "B027_023e068d3c96__L3",
+        "pairs": 111312,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 128843,
+        "library_id": "B002_c0491dfc0795__L0",
+        "pairs": 128843,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 123084,
+        "library_id": "B005_c6824acb50a8__L0",
+        "pairs": 123084,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 122559,
+        "library_id": "B004_0ebc9e7d08d8__L1",
+        "pairs": 122559,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 122572,
+        "library_id": "B020_a5b19816241d__L1",
+        "pairs": 122572,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 111312,
+        "library_id": "B027_023e068d3c96__L1",
+        "pairs": 111312,
+        "pairs_exact": true,
+        "production_calls": [
+          "HDE04"
+        ],
+        "v18_blind_calls": [
+          "HDE04"
+        ]
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 122590,
+        "library_id": "B001_33e24b3c2f84__L1",
+        "pairs": 122590,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      },
+      {
+        "calls_exact": true,
+        "expected_pairs": 133494,
+        "library_id": "B010_a2e508116926__L1",
+        "pairs": 133494,
+        "pairs_exact": true,
+        "production_calls": [],
+        "v18_blind_calls": []
+      }
+    ]
+  },
+  "wheel_reproducibility": {
+    "bytes": [
+      151778,
+      151778
+    ],
+    "entry_count": 12,
+    "identical": true,
+    "installed_wheel_smoke_valid": true,
+    "required_package_data_present": true,
+    "sha256": [
+      "672a7f8846a220696ef12dfb8d6527404bde60b0e3813b2b6c754131b138c630",
+      "672a7f8846a220696ef12dfb8d6527404bde60b0e3813b2b6c754131b138c630"
+    ]
+  }
+}

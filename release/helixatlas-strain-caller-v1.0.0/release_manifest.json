@@ -1,0 +1,64 @@
+{
+  "artifacts": {
+    "helixatlas_caller/__init__.py": {
+      "bytes": 321,
+      "sha256": "95c3908abf9fb4127385f9d000267c82058b01660eac3702909e0d107170e430"
+    },
+    "helixatlas_caller/caller.py": {
+      "bytes": 17454,
+      "sha256": "6ede9d281e1a2741d49e592bf438b37d742fb999b180e7e8bb4b5366892589e1"
+    },
+    "helixatlas_caller/cli.py": {
+      "bytes": 4360,
+      "sha256": "a1d41443d91508db5e8d7759ab5e9e4d55c4a54228dce8982a6305c1d5eb5672"
+    },
+    "helixatlas_caller/data/marker_database.json.gz": {
+      "bytes": 139712,
+      "sha256": "f31859d5ac5e4d586b5586a20d4cb3b516505b9907348f544f02350cfcff6907"
+    },
+    "helixatlas_caller/data/monitoring_spec.json": {
+      "bytes": 585,
+      "sha256": "a59e334ab76bb81d31036b5eacba358629ab39b2984636e563efa42b3599d445"
+    },
+    "helixatlas_caller/data/output_schema.json": {
+      "bytes": 1235,
+      "sha256": "70ca4eb3419a8b04841eb5cde8491fd108d758b593924393a090a3de389b6379"
+    },
+    "helixatlas_caller/data/release_spec.json": {
+      "bytes": 2178,
+      "sha256": "b46ea5b261b7ed4770c6d8ae77fb53f10d10d75a34404f4f6b0872e3a2c03d9a"
+    },
+    "helixatlas_caller/monitoring.py": {
+      "bytes": 1916,
+      "sha256": "c1e979f71a8e280910fb5eb972ffcc17c16ac4fca7939c68547653a360d77a1d"
+    },
+    "pyproject.toml": {
+      "bytes": 601,
+      "sha256": "406ef559c047109783af695958aa304148414a2c6998fdd0ae89e49e4a0fc0a4"
+    },
+    "tests/fixtures/v19/negative_R1.fastq": {
+      "bytes": 2544,
+      "sha256": "31646ee77cc51bcc859210fc22ecca4e298819e74fbcb2fad015ccfc76f0bdeb"
+    },
+    "tests/fixtures/v19/negative_R2.fastq": {
+      "bytes": 2544,
+      "sha256": "37c8b2c5150febaddd7ca22d34dc8197d30f70b38d3b3ba8f86072015c1a59d7"
+    },
+    "tests/fixtures/v19/positive_HDE04_R1.fastq": {
+      "bytes": 2544,
+      "sha256": "6e10f72122776123e9d3fcfb146c34766e4ee21d4c86f1dbffe2eacb8c955fec"
+    },
+    "tests/fixtures/v19/positive_HDE04_R2.fastq": {
+      "bytes": 2544,
+      "sha256": "1e1c57d63289740be3d7f60dbea3025cda69e9a3773d429a9a190da9672f8a4c"
+    },
+    "uv.lock": {
+      "bytes": 68709,
+      "sha256": "d31c8cc09bec1e7e9dc62381cad2242b3f95552f1c6917cf8be9d23cdb9ffb19"
+    }
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/7",
+  "release_tag": "strain-caller-v1.0.0",
+  "release_version": "1.0.0",
+  "schema_version": 1
+}

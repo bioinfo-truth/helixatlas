@@ -1,0 +1,4265 @@
+{
+  "all_pass": true,
+  "contract_sha256": "d8344258bd03e649850561a125f22234cbf9844fa4163810996cc851b06cab55",
+  "development_sha256": "3eae1dd8ebfba2259f692bf983edd76feebc6c3323dd1a4e68079baf9d4b433c",
+  "experiment": "kmer_sphere_v15b_flank_continuity",
+  "gates": {
+    "added_quarter_x_calls": {
+      "baseline": 11,
+      "pass": true,
+      "selected": 14,
+      "threshold": 1,
+      "value": 3
+    },
+    "baseline_call_mismatches": {
+      "pass": true,
+      "threshold": 0,
+      "value": 0
+    },
+    "branch_count_mismatches": {
+      "pass": true,
+      "threshold": 0,
+      "value": 0
+    },
+    "completed_heldout_libraries": {
+      "pass": true,
+      "threshold": 68,
+      "value": 68
+    },
+    "half_x_target_misses": {
+      "pass": true,
+      "threshold": 0,
+      "value": 0
+    },
+    "marker_construction_violations": {
+      "pass": true,
+      "threshold": 0,
+      "value": 0
+    },
+    "peak_rss_gb": {
+      "pass": true,
+      "threshold": 16.0,
+      "value": 0.478912353515625
+    },
+    "strict_negative_false_calls": {
+      "pass": true,
+      "threshold": 0,
+      "value": 0
+    },
+    "zero_x_target_calls": {
+      "pass": true,
+      "threshold": 0,
+      "value": 0
+    }
+  },
+  "heldout_libraries": [
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "strict_negative_holdout",
+      "context": "strict_negative_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "negative_GCF_003463005.1",
+      "library_id": "negative_GCF_003463005.1__strict_negative_10x__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 136080,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_003463005.1",
+      "truth_label": null,
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "strict_negative_holdout",
+      "context": "strict_negative_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "negative_GCF_003463005.1",
+      "library_id": "negative_GCF_003463005.1__strict_negative_10x__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 136080,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_003463005.1",
+      "truth_label": null,
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "strict_negative_holdout",
+      "context": "strict_negative_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "negative_GCF_009494395.1",
+      "library_id": "negative_GCF_009494395.1__strict_negative_10x__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 131012,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_009494395.1",
+      "truth_label": null,
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "strict_negative_holdout",
+      "context": "strict_negative_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "negative_GCF_009494395.1",
+      "library_id": "negative_GCF_009494395.1__strict_negative_10x__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 131012,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_009494395.1",
+      "truth_label": null,
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0.1__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 3,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 1,
+          "effective_anchor_count": 3.0,
+          "left_linked_anchors": 7,
+          "left_linked_pairs": 7,
+          "linked_union_anchors": 9,
+          "maximum_single_anchor_fraction": 0.3333333333333333,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 3,
+          "right_linked_pairs": 3,
+          "side_balance": 0.42857142857142855,
+          "total_phased_fragments": 3
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 140,
+          "anchors_with_repeated_support": 136,
+          "bidirectionally_linked_anchors": 117,
+          "effective_anchor_count": 112.32882648639279,
+          "left_linked_anchors": 117,
+          "left_linked_pairs": 904,
+          "linked_union_anchors": 117,
+          "maximum_single_anchor_fraction": 0.01987577639751553,
+          "median_occupied_anchor_support": 5.5,
+          "occupied_anchor_bandwidth_cv": 0.4963273161462132,
+          "right_linked_anchors": 117,
+          "right_linked_pairs": 1015,
+          "side_balance": 0.8906403940886699,
+          "total_phased_fragments": 805
+        }
+      },
+      "parsed_pairs": 146435,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE06"
+      ],
+      "target_depth": 0.1,
+      "technical_replicate": 0,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0.1__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 6,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 4,
+          "effective_anchor_count": 6.0,
+          "left_linked_anchors": 7,
+          "left_linked_pairs": 7,
+          "linked_union_anchors": 10,
+          "maximum_single_anchor_fraction": 0.16666666666666666,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 7,
+          "right_linked_pairs": 7,
+          "side_balance": 1.0,
+          "total_phased_fragments": 6
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 139,
+          "anchors_with_repeated_support": 133,
+          "bidirectionally_linked_anchors": 117,
+          "effective_anchor_count": 105.17794164796409,
+          "left_linked_anchors": 117,
+          "left_linked_pairs": 934,
+          "linked_union_anchors": 117,
+          "maximum_single_anchor_fraction": 0.022222222222222223,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.5670713205936635,
+          "right_linked_anchors": 117,
+          "right_linked_pairs": 978,
+          "side_balance": 0.9550102249488752,
+          "total_phased_fragments": 810
+        }
+      },
+      "parsed_pairs": 146435,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "target_depth": 0.1,
+      "technical_replicate": 1,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0.25__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 10,
+          "anchors_with_repeated_support": 1,
+          "bidirectionally_linked_anchors": 3,
+          "effective_anchor_count": 9.307692307692308,
+          "left_linked_anchors": 9,
+          "left_linked_pairs": 9,
+          "linked_union_anchors": 18,
+          "maximum_single_anchor_fraction": 0.18181818181818182,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.2727272727272727,
+          "right_linked_anchors": 12,
+          "right_linked_pairs": 12,
+          "side_balance": 0.75,
+          "total_phased_fragments": 11
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 139,
+          "anchors_with_repeated_support": 134,
+          "bidirectionally_linked_anchors": 116,
+          "effective_anchor_count": 112.65155051683895,
+          "left_linked_anchors": 116,
+          "left_linked_pairs": 898,
+          "linked_union_anchors": 117,
+          "maximum_single_anchor_fraction": 0.0170316301703163,
+          "median_occupied_anchor_support": 6.0,
+          "occupied_anchor_bandwidth_cv": 0.4836252251835341,
+          "right_linked_anchors": 117,
+          "right_linked_pairs": 1000,
+          "side_balance": 0.898,
+          "total_phased_fragments": 822
+        }
+      },
+      "parsed_pairs": 148395,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "target_depth": 0.25,
+      "technical_replicate": 0,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE04",
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0.25__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 16,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 3,
+          "effective_anchor_count": 16.0,
+          "left_linked_anchors": 12,
+          "left_linked_pairs": 12,
+          "linked_union_anchors": 24,
+          "maximum_single_anchor_fraction": 0.0625,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 15,
+          "right_linked_pairs": 16,
+          "side_balance": 0.75,
+          "total_phased_fragments": 16
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 138,
+          "anchors_with_repeated_support": 130,
+          "bidirectionally_linked_anchors": 115,
+          "effective_anchor_count": 107.22993882691615,
+          "left_linked_anchors": 116,
+          "left_linked_pairs": 814,
+          "linked_union_anchors": 117,
+          "maximum_single_anchor_fraction": 0.02072538860103627,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.5356808865250342,
+          "right_linked_anchors": 116,
+          "right_linked_pairs": 935,
+          "side_balance": 0.8705882352941177,
+          "total_phased_fragments": 772
+        }
+      },
+      "parsed_pairs": 148395,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "target_depth": 0.25,
+      "technical_replicate": 1,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE04",
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0.5__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 26,
+          "anchors_with_repeated_support": 2,
+          "bidirectionally_linked_anchors": 19,
+          "effective_anchor_count": 22.72972972972973,
+          "left_linked_anchors": 30,
+          "left_linked_pairs": 36,
+          "linked_union_anchors": 40,
+          "maximum_single_anchor_fraction": 0.10344827586206896,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.37931034482758613,
+          "right_linked_anchors": 29,
+          "right_linked_pairs": 36,
+          "side_balance": 1.0,
+          "total_phased_fragments": 29
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 138,
+          "anchors_with_repeated_support": 133,
+          "bidirectionally_linked_anchors": 117,
+          "effective_anchor_count": 102.9574531835206,
+          "left_linked_anchors": 117,
+          "left_linked_pairs": 893,
+          "linked_union_anchors": 117,
+          "maximum_single_anchor_fraction": 0.021712907117008445,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.5834033728319828,
+          "right_linked_anchors": 117,
+          "right_linked_pairs": 967,
+          "side_balance": 0.9234746639089969,
+          "total_phased_fragments": 829
+        }
+      },
+      "parsed_pairs": 151662,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "target_depth": 0.5,
+      "technical_replicate": 0,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE04",
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0.5__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 27,
+          "anchors_with_repeated_support": 5,
+          "bidirectionally_linked_anchors": 15,
+          "effective_anchor_count": 24.38095238095238,
+          "left_linked_anchors": 19,
+          "left_linked_pairs": 26,
+          "linked_union_anchors": 33,
+          "maximum_single_anchor_fraction": 0.0625,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.3277527650531724,
+          "right_linked_anchors": 29,
+          "right_linked_pairs": 35,
+          "side_balance": 0.7428571428571429,
+          "total_phased_fragments": 32
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 136,
+          "anchors_with_repeated_support": 127,
+          "bidirectionally_linked_anchors": 117,
+          "effective_anchor_count": 103.1810147299509,
+          "left_linked_anchors": 117,
+          "left_linked_pairs": 850,
+          "linked_union_anchors": 117,
+          "maximum_single_anchor_fraction": 0.020151133501259445,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.5639786676074359,
+          "right_linked_anchors": 117,
+          "right_linked_pairs": 913,
+          "side_balance": 0.9309967141292442,
+          "total_phased_fragments": 794
+        }
+      },
+      "parsed_pairs": 151662,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "target_depth": 0.5,
+      "technical_replicate": 1,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE04",
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 140,
+          "anchors_with_repeated_support": 130,
+          "bidirectionally_linked_anchors": 117,
+          "effective_anchor_count": 108.48350737609813,
+          "left_linked_anchors": 117,
+          "left_linked_pairs": 836,
+          "linked_union_anchors": 117,
+          "maximum_single_anchor_fraction": 0.019777503090234856,
+          "median_occupied_anchor_support": 5.5,
+          "occupied_anchor_bandwidth_cv": 0.53899790993611,
+          "right_linked_anchors": 117,
+          "right_linked_pairs": 979,
+          "side_balance": 0.8539325842696629,
+          "total_phased_fragments": 809
+        }
+      },
+      "parsed_pairs": 145128,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE06"
+      ],
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "library_id": "positive_HDE04_GCF_002224675.1__opposite_neighborhood_10x__d0__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 139,
+          "anchors_with_repeated_support": 136,
+          "bidirectionally_linked_anchors": 117,
+          "effective_anchor_count": 107.31490474411655,
+          "left_linked_anchors": 117,
+          "left_linked_pairs": 895,
+          "linked_union_anchors": 117,
+          "maximum_single_anchor_fraction": 0.01978891820580475,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.5433722889059094,
+          "right_linked_anchors": 117,
+          "right_linked_pairs": 947,
+          "side_balance": 0.9450897571277719,
+          "total_phased_fragments": 758
+        }
+      },
+      "parsed_pairs": 145128,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE06"
+      ],
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0.1__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 1,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 1.0,
+          "left_linked_anchors": 1,
+          "left_linked_pairs": 1,
+          "linked_union_anchors": 7,
+          "maximum_single_anchor_fraction": 1.0,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 6,
+          "right_linked_pairs": 6,
+          "side_balance": 0.16666666666666666,
+          "total_phased_fragments": 1
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111049,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.1,
+      "technical_replicate": 0,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04",
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0.1__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 5,
+          "anchors_with_repeated_support": 1,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 4.5,
+          "left_linked_anchors": 3,
+          "left_linked_pairs": 4,
+          "linked_union_anchors": 8,
+          "maximum_single_anchor_fraction": 0.3333333333333333,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.33333333333333337,
+          "right_linked_anchors": 5,
+          "right_linked_pairs": 5,
+          "side_balance": 0.8,
+          "total_phased_fragments": 6
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111049,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.1,
+      "technical_replicate": 1,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04",
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0.25__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 7,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 3,
+          "effective_anchor_count": 7.0,
+          "left_linked_anchors": 12,
+          "left_linked_pairs": 13,
+          "linked_union_anchors": 25,
+          "maximum_single_anchor_fraction": 0.14285714285714285,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 16,
+          "right_linked_pairs": 19,
+          "side_balance": 0.6842105263157895,
+          "total_phased_fragments": 7
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111346,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04"
+      ],
+      "target_depth": 0.25,
+      "technical_replicate": 0,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04",
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [
+        "HDE04"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0.25__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 14,
+          "anchors_with_repeated_support": 4,
+          "bidirectionally_linked_anchors": 5,
+          "effective_anchor_count": 12.461538461538462,
+          "left_linked_anchors": 9,
+          "left_linked_pairs": 9,
+          "linked_union_anchors": 20,
+          "maximum_single_anchor_fraction": 0.1111111111111111,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.35136418446315326,
+          "right_linked_anchors": 16,
+          "right_linked_pairs": 16,
+          "side_balance": 0.5625,
+          "total_phased_fragments": 18
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111346,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04"
+      ],
+      "target_depth": 0.25,
+      "technical_replicate": 1,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE04"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0.5__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 18,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 9,
+          "effective_anchor_count": 18.0,
+          "left_linked_anchors": 22,
+          "left_linked_pairs": 23,
+          "linked_union_anchors": 32,
+          "maximum_single_anchor_fraction": 0.05555555555555555,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 19,
+          "right_linked_pairs": 22,
+          "side_balance": 0.9565217391304348,
+          "total_phased_fragments": 18
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111842,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04"
+      ],
+      "target_depth": 0.5,
+      "technical_replicate": 0,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE04"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0.5__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 26,
+          "anchors_with_repeated_support": 3,
+          "bidirectionally_linked_anchors": 9,
+          "effective_anchor_count": 21.355555555555554,
+          "left_linked_anchors": 22,
+          "left_linked_pairs": 27,
+          "linked_union_anchors": 44,
+          "maximum_single_anchor_fraction": 0.0967741935483871,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.4663494288645471,
+          "right_linked_anchors": 31,
+          "right_linked_pairs": 36,
+          "side_balance": 0.75,
+          "total_phased_fragments": 31
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111842,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04"
+      ],
+      "target_depth": 0.5,
+      "technical_replicate": 1,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE04"
+      ]
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 110850,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04",
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_002224675.1",
+      "library_id": "positive_HDE04_GCF_002224675.1__outside_background__d0__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 110850,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_002224675.1",
+      "truth_label": "HDE04",
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0.1__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 2,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 3,
+          "effective_anchor_count": 2.0,
+          "left_linked_anchors": 5,
+          "left_linked_pairs": 6,
+          "linked_union_anchors": 10,
+          "maximum_single_anchor_fraction": 0.5,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 8,
+          "right_linked_pairs": 8,
+          "side_balance": 0.75,
+          "total_phased_fragments": 2
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 135,
+          "anchors_with_repeated_support": 130,
+          "bidirectionally_linked_anchors": 117,
+          "effective_anchor_count": 104.47169811320755,
+          "left_linked_anchors": 117,
+          "left_linked_pairs": 876,
+          "linked_union_anchors": 117,
+          "maximum_single_anchor_fraction": 0.020227560050568902,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.5405700708001007,
+          "right_linked_anchors": 117,
+          "right_linked_pairs": 977,
+          "side_balance": 0.8966223132036848,
+          "total_phased_fragments": 791
+        }
+      },
+      "parsed_pairs": 146388,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE06"
+      ],
+      "target_depth": 0.1,
+      "technical_replicate": 0,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0.1__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 6,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 1,
+          "effective_anchor_count": 6.0,
+          "left_linked_anchors": 7,
+          "left_linked_pairs": 8,
+          "linked_union_anchors": 8,
+          "maximum_single_anchor_fraction": 0.16666666666666666,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 2,
+          "right_linked_pairs": 2,
+          "side_balance": 0.25,
+          "total_phased_fragments": 6
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 141,
+          "anchors_with_repeated_support": 138,
+          "bidirectionally_linked_anchors": 117,
+          "effective_anchor_count": 109.02902843601896,
+          "left_linked_anchors": 117,
+          "left_linked_pairs": 944,
+          "linked_union_anchors": 117,
+          "maximum_single_anchor_fraction": 0.017482517482517484,
+          "median_occupied_anchor_support": 6.0,
+          "occupied_anchor_bandwidth_cv": 0.541510455073448,
+          "right_linked_anchors": 117,
+          "right_linked_pairs": 1004,
+          "side_balance": 0.9402390438247012,
+          "total_phased_fragments": 858
+        }
+      },
+      "parsed_pairs": 146388,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "target_depth": 0.1,
+      "technical_replicate": 1,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0.25__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 3,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 5,
+          "effective_anchor_count": 3.0,
+          "left_linked_anchors": 13,
+          "left_linked_pairs": 15,
+          "linked_union_anchors": 15,
+          "maximum_single_anchor_fraction": 0.3333333333333333,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 7,
+          "right_linked_pairs": 7,
+          "side_balance": 0.4666666666666667,
+          "total_phased_fragments": 3
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 140,
+          "anchors_with_repeated_support": 130,
+          "bidirectionally_linked_anchors": 117,
+          "effective_anchor_count": 101.90787212100378,
+          "left_linked_anchors": 117,
+          "left_linked_pairs": 872,
+          "linked_union_anchors": 117,
+          "maximum_single_anchor_fraction": 0.02077922077922078,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.6113835510684918,
+          "right_linked_anchors": 117,
+          "right_linked_pairs": 966,
+          "side_balance": 0.9026915113871635,
+          "total_phased_fragments": 770
+        }
+      },
+      "parsed_pairs": 148278,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE06"
+      ],
+      "target_depth": 0.25,
+      "technical_replicate": 0,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0.25__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 10,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 6,
+          "effective_anchor_count": 10.0,
+          "left_linked_anchors": 13,
+          "left_linked_pairs": 13,
+          "linked_union_anchors": 21,
+          "maximum_single_anchor_fraction": 0.1,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 14,
+          "right_linked_pairs": 14,
+          "side_balance": 0.9285714285714286,
+          "total_phased_fragments": 10
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 137,
+          "anchors_with_repeated_support": 130,
+          "bidirectionally_linked_anchors": 116,
+          "effective_anchor_count": 106.3720073664825,
+          "left_linked_anchors": 116,
+          "left_linked_pairs": 834,
+          "linked_union_anchors": 117,
+          "maximum_single_anchor_fraction": 0.018421052631578946,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.5365937247907065,
+          "right_linked_anchors": 117,
+          "right_linked_pairs": 944,
+          "side_balance": 0.8834745762711864,
+          "total_phased_fragments": 760
+        }
+      },
+      "parsed_pairs": 148278,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "target_depth": 0.25,
+      "technical_replicate": 1,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE04",
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0.5__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 22,
+          "anchors_with_repeated_support": 1,
+          "bidirectionally_linked_anchors": 11,
+          "effective_anchor_count": 21.16,
+          "left_linked_anchors": 19,
+          "left_linked_pairs": 21,
+          "linked_union_anchors": 34,
+          "maximum_single_anchor_fraction": 0.08695652173913043,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.19924242151981916,
+          "right_linked_anchors": 26,
+          "right_linked_pairs": 32,
+          "side_balance": 0.65625,
+          "total_phased_fragments": 23
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 140,
+          "anchors_with_repeated_support": 137,
+          "bidirectionally_linked_anchors": 117,
+          "effective_anchor_count": 109.00430504305044,
+          "left_linked_anchors": 117,
+          "left_linked_pairs": 914,
+          "linked_union_anchors": 117,
+          "maximum_single_anchor_fraction": 0.020190023752969122,
+          "median_occupied_anchor_support": 5.5,
+          "occupied_anchor_bandwidth_cv": 0.533247543986634,
+          "right_linked_anchors": 117,
+          "right_linked_pairs": 970,
+          "side_balance": 0.9422680412371134,
+          "total_phased_fragments": 842
+        }
+      },
+      "parsed_pairs": 151428,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "target_depth": 0.5,
+      "technical_replicate": 0,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE04",
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0.5__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 17,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 11,
+          "effective_anchor_count": 17.0,
+          "left_linked_anchors": 19,
+          "left_linked_pairs": 24,
+          "linked_union_anchors": 33,
+          "maximum_single_anchor_fraction": 0.058823529411764705,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 25,
+          "right_linked_pairs": 28,
+          "side_balance": 0.8571428571428571,
+          "total_phased_fragments": 17
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 137,
+          "anchors_with_repeated_support": 133,
+          "bidirectionally_linked_anchors": 115,
+          "effective_anchor_count": 107.22594289742686,
+          "left_linked_anchors": 116,
+          "left_linked_pairs": 836,
+          "linked_union_anchors": 117,
+          "maximum_single_anchor_fraction": 0.023076923076923078,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.5269495906985882,
+          "right_linked_anchors": 116,
+          "right_linked_pairs": 983,
+          "side_balance": 0.8504577822990844,
+          "total_phased_fragments": 780
+        }
+      },
+      "parsed_pairs": 151428,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "target_depth": 0.5,
+      "technical_replicate": 1,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE04",
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 140,
+          "anchors_with_repeated_support": 133,
+          "bidirectionally_linked_anchors": 117,
+          "effective_anchor_count": 105.42695009908125,
+          "left_linked_anchors": 117,
+          "left_linked_pairs": 821,
+          "linked_union_anchors": 117,
+          "maximum_single_anchor_fraction": 0.026143790849673203,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.5726549578178824,
+          "right_linked_anchors": 117,
+          "right_linked_pairs": 922,
+          "side_balance": 0.8904555314533622,
+          "total_phased_fragments": 765
+        }
+      },
+      "parsed_pairs": 145128,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE06"
+      ],
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "library_id": "positive_HDE04_GCF_054890165.1__opposite_neighborhood_10x__d0__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 1,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 1,
+          "right_linked_pairs": 1,
+          "side_balance": 0.0,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 140,
+          "anchors_with_repeated_support": 132,
+          "bidirectionally_linked_anchors": 117,
+          "effective_anchor_count": 107.18927045418579,
+          "left_linked_anchors": 117,
+          "left_linked_pairs": 934,
+          "linked_union_anchors": 117,
+          "maximum_single_anchor_fraction": 0.018226002430133656,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.5532638390906872,
+          "right_linked_anchors": 117,
+          "right_linked_pairs": 997,
+          "side_balance": 0.9368104312938816,
+          "total_phased_fragments": 823
+        }
+      },
+      "parsed_pairs": 145128,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE06"
+      ],
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0.1__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 2,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 3,
+          "effective_anchor_count": 2.0,
+          "left_linked_anchors": 7,
+          "left_linked_pairs": 7,
+          "linked_union_anchors": 10,
+          "maximum_single_anchor_fraction": 0.5,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 6,
+          "right_linked_pairs": 6,
+          "side_balance": 0.8571428571428571,
+          "total_phased_fragments": 2
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111002,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.1,
+      "technical_replicate": 0,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04",
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0.1__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 5,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 1,
+          "effective_anchor_count": 5.0,
+          "left_linked_anchors": 7,
+          "left_linked_pairs": 7,
+          "linked_union_anchors": 10,
+          "maximum_single_anchor_fraction": 0.2,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 4,
+          "right_linked_pairs": 4,
+          "side_balance": 0.5714285714285714,
+          "total_phased_fragments": 5
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111002,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.1,
+      "technical_replicate": 1,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04",
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [
+        "HDE04"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0.25__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 9,
+          "anchors_with_repeated_support": 2,
+          "bidirectionally_linked_anchors": 5,
+          "effective_anchor_count": 8.066666666666666,
+          "left_linked_anchors": 11,
+          "left_linked_pairs": 11,
+          "linked_union_anchors": 18,
+          "maximum_single_anchor_fraction": 0.18181818181818182,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.34015067152490375,
+          "right_linked_anchors": 12,
+          "right_linked_pairs": 14,
+          "side_balance": 0.7857142857142857,
+          "total_phased_fragments": 11
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111229,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04"
+      ],
+      "target_depth": 0.25,
+      "technical_replicate": 0,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE04"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0.25__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 9,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 2,
+          "effective_anchor_count": 9.0,
+          "left_linked_anchors": 6,
+          "left_linked_pairs": 7,
+          "linked_union_anchors": 14,
+          "maximum_single_anchor_fraction": 0.1111111111111111,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 10,
+          "right_linked_pairs": 10,
+          "side_balance": 0.7,
+          "total_phased_fragments": 9
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111229,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04"
+      ],
+      "target_depth": 0.25,
+      "technical_replicate": 1,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE04"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0.5__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 18,
+          "anchors_with_repeated_support": 5,
+          "bidirectionally_linked_anchors": 7,
+          "effective_anchor_count": 16.03030303030303,
+          "left_linked_anchors": 17,
+          "left_linked_pairs": 19,
+          "linked_union_anchors": 27,
+          "maximum_single_anchor_fraction": 0.08695652173913043,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.3505329455781978,
+          "right_linked_anchors": 17,
+          "right_linked_pairs": 19,
+          "side_balance": 1.0,
+          "total_phased_fragments": 23
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111608,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04"
+      ],
+      "target_depth": 0.5,
+      "technical_replicate": 0,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE04"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0.5__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 13,
+          "anchors_with_repeated_support": 2,
+          "bidirectionally_linked_anchors": 8,
+          "effective_anchor_count": 10.666666666666666,
+          "left_linked_anchors": 18,
+          "left_linked_pairs": 23,
+          "linked_union_anchors": 30,
+          "maximum_single_anchor_fraction": 0.1875,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.4677071733467426,
+          "right_linked_anchors": 20,
+          "right_linked_pairs": 21,
+          "side_balance": 0.9130434782608695,
+          "total_phased_fragments": 16
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111608,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04"
+      ],
+      "target_depth": 0.5,
+      "technical_replicate": 1,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04",
+      "v15a_calls": [
+        "HDE04"
+      ]
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 1,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 1,
+          "right_linked_pairs": 1,
+          "side_balance": 0.0,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 110850,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04",
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE04_GCF_054890165.1",
+      "library_id": "positive_HDE04_GCF_054890165.1__outside_background__d0__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 110850,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_054890165.1",
+      "truth_label": "HDE04",
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [
+        "HDE04"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0.1__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 107,
+          "anchors_with_repeated_support": 101,
+          "bidirectionally_linked_anchors": 74,
+          "effective_anchor_count": 83.24560570071259,
+          "left_linked_anchors": 74,
+          "left_linked_pairs": 550,
+          "linked_union_anchors": 74,
+          "maximum_single_anchor_fraction": 0.02533783783783784,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.5341845484924328,
+          "right_linked_anchors": 74,
+          "right_linked_pairs": 610,
+          "side_balance": 0.9016393442622951,
+          "total_phased_fragments": 592
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 5,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 1,
+          "effective_anchor_count": 5.0,
+          "left_linked_anchors": 2,
+          "left_linked_pairs": 2,
+          "linked_union_anchors": 7,
+          "maximum_single_anchor_fraction": 0.2,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 6,
+          "right_linked_pairs": 6,
+          "side_balance": 0.3333333333333333,
+          "total_phased_fragments": 5
+        }
+      },
+      "parsed_pairs": 148823,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04"
+      ],
+      "target_depth": 0.1,
+      "technical_replicate": 0,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE04"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0.1__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 108,
+          "anchors_with_repeated_support": 103,
+          "bidirectionally_linked_anchors": 73,
+          "effective_anchor_count": 84.4509040333797,
+          "left_linked_anchors": 74,
+          "left_linked_pairs": 523,
+          "linked_union_anchors": 74,
+          "maximum_single_anchor_fraction": 0.032667876588021776,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.5280620632618058,
+          "right_linked_anchors": 73,
+          "right_linked_pairs": 555,
+          "side_balance": 0.9423423423423424,
+          "total_phased_fragments": 551
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 3,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 2,
+          "effective_anchor_count": 3.0,
+          "left_linked_anchors": 5,
+          "left_linked_pairs": 5,
+          "linked_union_anchors": 8,
+          "maximum_single_anchor_fraction": 0.3333333333333333,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 5,
+          "right_linked_pairs": 5,
+          "side_balance": 1.0,
+          "total_phased_fragments": 3
+        }
+      },
+      "parsed_pairs": 148823,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04"
+      ],
+      "target_depth": 0.1,
+      "technical_replicate": 1,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE04"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0.25__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 105,
+          "anchors_with_repeated_support": 101,
+          "bidirectionally_linked_anchors": 74,
+          "effective_anchor_count": 83.90249321155271,
+          "left_linked_anchors": 74,
+          "left_linked_pairs": 493,
+          "linked_union_anchors": 74,
+          "maximum_single_anchor_fraction": 0.024013722126929673,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.5014505759690507,
+          "right_linked_anchors": 74,
+          "right_linked_pairs": 588,
+          "side_balance": 0.8384353741496599,
+          "total_phased_fragments": 583
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 11,
+          "anchors_with_repeated_support": 1,
+          "bidirectionally_linked_anchors": 6,
+          "effective_anchor_count": 10.285714285714286,
+          "left_linked_anchors": 11,
+          "left_linked_pairs": 11,
+          "linked_union_anchors": 17,
+          "maximum_single_anchor_fraction": 0.16666666666666666,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.26352313834736496,
+          "right_linked_anchors": 12,
+          "right_linked_pairs": 12,
+          "side_balance": 0.9166666666666666,
+          "total_phased_fragments": 12
+        }
+      },
+      "parsed_pairs": 150884,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "target_depth": 0.25,
+      "technical_replicate": 0,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE04",
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0.25__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 105,
+          "anchors_with_repeated_support": 100,
+          "bidirectionally_linked_anchors": 74,
+          "effective_anchor_count": 84.87077892841063,
+          "left_linked_anchors": 74,
+          "left_linked_pairs": 576,
+          "linked_union_anchors": 74,
+          "maximum_single_anchor_fraction": 0.02280130293159609,
+          "median_occupied_anchor_support": 6.0,
+          "occupied_anchor_bandwidth_cv": 0.48700608850196797,
+          "right_linked_anchors": 74,
+          "right_linked_pairs": 579,
+          "side_balance": 0.9948186528497409,
+          "total_phased_fragments": 614
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 6,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 3,
+          "effective_anchor_count": 6.0,
+          "left_linked_anchors": 6,
+          "left_linked_pairs": 6,
+          "linked_union_anchors": 12,
+          "maximum_single_anchor_fraction": 0.16666666666666666,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 9,
+          "right_linked_pairs": 9,
+          "side_balance": 0.6666666666666666,
+          "total_phased_fragments": 6
+        }
+      },
+      "parsed_pairs": 150884,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "target_depth": 0.25,
+      "technical_replicate": 1,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE04"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0.5__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 108,
+          "anchors_with_repeated_support": 102,
+          "bidirectionally_linked_anchors": 74,
+          "effective_anchor_count": 82.23784176143238,
+          "left_linked_anchors": 74,
+          "left_linked_pairs": 508,
+          "linked_union_anchors": 74,
+          "maximum_single_anchor_fraction": 0.022298456260720412,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.5596999519385842,
+          "right_linked_anchors": 74,
+          "right_linked_pairs": 599,
+          "side_balance": 0.8480801335559266,
+          "total_phased_fragments": 583
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 16,
+          "anchors_with_repeated_support": 3,
+          "bidirectionally_linked_anchors": 12,
+          "effective_anchor_count": 13.333333333333334,
+          "left_linked_anchors": 21,
+          "left_linked_pairs": 27,
+          "linked_union_anchors": 27,
+          "maximum_single_anchor_fraction": 0.15,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.447213595499958,
+          "right_linked_anchors": 18,
+          "right_linked_pairs": 19,
+          "side_balance": 0.7037037037037037,
+          "total_phased_fragments": 20
+        }
+      },
+      "parsed_pairs": 154319,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "target_depth": 0.5,
+      "technical_replicate": 0,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE04",
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0.5__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 108,
+          "anchors_with_repeated_support": 102,
+          "bidirectionally_linked_anchors": 72,
+          "effective_anchor_count": 86.3266149870801,
+          "left_linked_anchors": 72,
+          "left_linked_pairs": 506,
+          "linked_union_anchors": 74,
+          "maximum_single_anchor_fraction": 0.02422145328719723,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.5010614802686549,
+          "right_linked_anchors": 74,
+          "right_linked_pairs": 550,
+          "side_balance": 0.92,
+          "total_phased_fragments": 578
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 24,
+          "anchors_with_repeated_support": 5,
+          "bidirectionally_linked_anchors": 14,
+          "effective_anchor_count": 20.454545454545453,
+          "left_linked_anchors": 22,
+          "left_linked_pairs": 26,
+          "linked_union_anchors": 30,
+          "maximum_single_anchor_fraction": 0.1,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.41633319989322654,
+          "right_linked_anchors": 22,
+          "right_linked_pairs": 31,
+          "side_balance": 0.8387096774193549,
+          "total_phased_fragments": 30
+        }
+      },
+      "parsed_pairs": 154319,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "target_depth": 0.5,
+      "technical_replicate": 1,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE04",
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 106,
+          "anchors_with_repeated_support": 104,
+          "bidirectionally_linked_anchors": 74,
+          "effective_anchor_count": 87.68290258449304,
+          "left_linked_anchors": 74,
+          "left_linked_pairs": 544,
+          "linked_union_anchors": 74,
+          "maximum_single_anchor_fraction": 0.020202020202020204,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.45705753030221824,
+          "right_linked_anchors": 74,
+          "right_linked_pairs": 580,
+          "side_balance": 0.9379310344827586,
+          "total_phased_fragments": 594
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 1,
+          "left_linked_pairs": 1,
+          "linked_union_anchors": 1,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": 0.0,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 147449,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04"
+      ],
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE04"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "library_id": "positive_HDE06_GCF_016803255.1__opposite_neighborhood_10x__d0__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 108,
+          "anchors_with_repeated_support": 100,
+          "bidirectionally_linked_anchors": 74,
+          "effective_anchor_count": 85.20770010131712,
+          "left_linked_anchors": 74,
+          "left_linked_pairs": 545,
+          "linked_union_anchors": 74,
+          "maximum_single_anchor_fraction": 0.02586206896551724,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.5171954002552461,
+          "right_linked_anchors": 74,
+          "right_linked_pairs": 579,
+          "side_balance": 0.9412780656303973,
+          "total_phased_fragments": 580
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 147449,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04"
+      ],
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE04"
+      ]
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0.1__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 4,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 2,
+          "effective_anchor_count": 4.0,
+          "left_linked_anchors": 4,
+          "left_linked_pairs": 4,
+          "linked_union_anchors": 4,
+          "maximum_single_anchor_fraction": 0.25,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 2,
+          "right_linked_pairs": 2,
+          "side_balance": 0.5,
+          "total_phased_fragments": 4
+        }
+      },
+      "parsed_pairs": 111116,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.1,
+      "technical_replicate": 0,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06",
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0.1__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 5,
+          "anchors_with_repeated_support": 1,
+          "bidirectionally_linked_anchors": 2,
+          "effective_anchor_count": 4.5,
+          "left_linked_anchors": 3,
+          "left_linked_pairs": 3,
+          "linked_union_anchors": 5,
+          "maximum_single_anchor_fraction": 0.3333333333333333,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.3333333333333334,
+          "right_linked_anchors": 4,
+          "right_linked_pairs": 5,
+          "side_balance": 0.6,
+          "total_phased_fragments": 6
+        }
+      },
+      "parsed_pairs": 111116,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.1,
+      "technical_replicate": 1,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06",
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0.25__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 12,
+          "anchors_with_repeated_support": 1,
+          "bidirectionally_linked_anchors": 2,
+          "effective_anchor_count": 11.266666666666667,
+          "left_linked_anchors": 11,
+          "left_linked_pairs": 12,
+          "linked_union_anchors": 16,
+          "maximum_single_anchor_fraction": 0.15384615384615385,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.2551249838734923,
+          "right_linked_anchors": 7,
+          "right_linked_pairs": 7,
+          "side_balance": 0.5833333333333334,
+          "total_phased_fragments": 13
+        }
+      },
+      "parsed_pairs": 111514,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE06"
+      ],
+      "target_depth": 0.25,
+      "technical_replicate": 0,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0.25__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 12,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 7,
+          "effective_anchor_count": 12.0,
+          "left_linked_anchors": 10,
+          "left_linked_pairs": 10,
+          "linked_union_anchors": 16,
+          "maximum_single_anchor_fraction": 0.08333333333333333,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 13,
+          "right_linked_pairs": 13,
+          "side_balance": 0.7692307692307693,
+          "total_phased_fragments": 12
+        }
+      },
+      "parsed_pairs": 111514,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE06"
+      ],
+      "target_depth": 0.25,
+      "technical_replicate": 1,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0.5__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 16,
+          "anchors_with_repeated_support": 2,
+          "bidirectionally_linked_anchors": 7,
+          "effective_anchor_count": 14.727272727272727,
+          "left_linked_anchors": 16,
+          "left_linked_pairs": 17,
+          "linked_union_anchors": 23,
+          "maximum_single_anchor_fraction": 0.1111111111111111,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.2939723678960656,
+          "right_linked_anchors": 14,
+          "right_linked_pairs": 14,
+          "side_balance": 0.8235294117647058,
+          "total_phased_fragments": 18
+        }
+      },
+      "parsed_pairs": 112178,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE06"
+      ],
+      "target_depth": 0.5,
+      "technical_replicate": 0,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0.5__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 15,
+          "anchors_with_repeated_support": 1,
+          "bidirectionally_linked_anchors": 7,
+          "effective_anchor_count": 14.222222222222221,
+          "left_linked_anchors": 12,
+          "left_linked_pairs": 15,
+          "linked_union_anchors": 21,
+          "maximum_single_anchor_fraction": 0.125,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.23385358667337136,
+          "right_linked_anchors": 16,
+          "right_linked_pairs": 22,
+          "side_balance": 0.6818181818181818,
+          "total_phased_fragments": 16
+        }
+      },
+      "parsed_pairs": 112178,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE06"
+      ],
+      "target_depth": 0.5,
+      "technical_replicate": 1,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 110850,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06",
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_016803255.1",
+      "library_id": "positive_HDE06_GCF_016803255.1__outside_background__d0__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 110850,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_016803255.1",
+      "truth_label": "HDE06",
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [
+        "HDE04"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "library_id": "positive_HDE06_GCF_051861805.1__opposite_neighborhood_10x__d0.1__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 106,
+          "anchors_with_repeated_support": 103,
+          "bidirectionally_linked_anchors": 73,
+          "effective_anchor_count": 82.855421686747,
+          "left_linked_anchors": 73,
+          "left_linked_pairs": 586,
+          "linked_union_anchors": 74,
+          "maximum_single_anchor_fraction": 0.026755852842809364,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.5285233392847265,
+          "right_linked_anchors": 74,
+          "right_linked_pairs": 688,
+          "side_balance": 0.8517441860465116,
+          "total_phased_fragments": 598
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 1,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 2,
+          "effective_anchor_count": 1.0,
+          "left_linked_anchors": 3,
+          "left_linked_pairs": 3,
+          "linked_union_anchors": 4,
+          "maximum_single_anchor_fraction": 1.0,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 3,
+          "right_linked_pairs": 3,
+          "side_balance": 1.0,
+          "total_phased_fragments": 1
+        }
+      },
+      "parsed_pairs": 148700,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04"
+      ],
+      "target_depth": 0.1,
+      "technical_replicate": 0,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE04"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "library_id": "positive_HDE06_GCF_051861805.1__opposite_neighborhood_10x__d0.1__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 107,
+          "anchors_with_repeated_support": 103,
+          "bidirectionally_linked_anchors": 74,
+          "effective_anchor_count": 87.45117540687161,
+          "left_linked_anchors": 74,
+          "left_linked_pairs": 567,
+          "linked_union_anchors": 74,
+          "maximum_single_anchor_fraction": 0.01929260450160772,
+          "median_occupied_anchor_support": 6.0,
+          "occupied_anchor_bandwidth_cv": 0.47280003428144785,
+          "right_linked_anchors": 74,
+          "right_linked_pairs": 617,
+          "side_balance": 0.9189627228525121,
+          "total_phased_fragments": 622
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 5,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 3,
+          "effective_anchor_count": 5.0,
+          "left_linked_anchors": 5,
+          "left_linked_pairs": 5,
+          "linked_union_anchors": 8,
+          "maximum_single_anchor_fraction": 0.2,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 6,
+          "right_linked_pairs": 6,
+          "side_balance": 0.8333333333333334,
+          "total_phased_fragments": 5
+        }
+      },
+      "parsed_pairs": 148700,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04"
+      ],
+      "target_depth": 0.1,
+      "technical_replicate": 1,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE04"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "library_id": "positive_HDE06_GCF_051861805.1__opposite_neighborhood_10x__d0.25__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 107,
+          "anchors_with_repeated_support": 104,
+          "bidirectionally_linked_anchors": 74,
+          "effective_anchor_count": 79.94749179559307,
+          "left_linked_anchors": 74,
+          "left_linked_pairs": 546,
+          "linked_union_anchors": 74,
+          "maximum_single_anchor_fraction": 0.032534246575342464,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.581703058367491,
+          "right_linked_anchors": 74,
+          "right_linked_pairs": 561,
+          "side_balance": 0.9732620320855615,
+          "total_phased_fragments": 584
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 10,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 4,
+          "effective_anchor_count": 10.0,
+          "left_linked_anchors": 13,
+          "left_linked_pairs": 16,
+          "linked_union_anchors": 22,
+          "maximum_single_anchor_fraction": 0.1,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 13,
+          "right_linked_pairs": 13,
+          "side_balance": 0.8125,
+          "total_phased_fragments": 10
+        }
+      },
+      "parsed_pairs": 150577,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "target_depth": 0.25,
+      "technical_replicate": 0,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE04",
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "library_id": "positive_HDE06_GCF_051861805.1__opposite_neighborhood_10x__d0.25__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 106,
+          "anchors_with_repeated_support": 101,
+          "bidirectionally_linked_anchors": 74,
+          "effective_anchor_count": 79.74809561334384,
+          "left_linked_anchors": 74,
+          "left_linked_pairs": 501,
+          "linked_union_anchors": 74,
+          "maximum_single_anchor_fraction": 0.02722323049001815,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.5737467605479886,
+          "right_linked_anchors": 74,
+          "right_linked_pairs": 590,
+          "side_balance": 0.8491525423728814,
+          "total_phased_fragments": 551
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 9,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 5,
+          "effective_anchor_count": 9.0,
+          "left_linked_anchors": 8,
+          "left_linked_pairs": 11,
+          "linked_union_anchors": 17,
+          "maximum_single_anchor_fraction": 0.1111111111111111,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 14,
+          "right_linked_pairs": 15,
+          "side_balance": 0.7333333333333333,
+          "total_phased_fragments": 9
+        }
+      },
+      "parsed_pairs": 150577,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "target_depth": 0.25,
+      "technical_replicate": 1,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE04",
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "library_id": "positive_HDE06_GCF_051861805.1__opposite_neighborhood_10x__d0.5__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 103,
+          "anchors_with_repeated_support": 101,
+          "bidirectionally_linked_anchors": 74,
+          "effective_anchor_count": 82.52977232924694,
+          "left_linked_anchors": 74,
+          "left_linked_pairs": 542,
+          "linked_union_anchors": 74,
+          "maximum_single_anchor_fraction": 0.026058631921824105,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.49803058330197464,
+          "right_linked_anchors": 74,
+          "right_linked_pairs": 624,
+          "side_balance": 0.8685897435897436,
+          "total_phased_fragments": 614
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 14,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 8,
+          "effective_anchor_count": 14.0,
+          "left_linked_anchors": 16,
+          "left_linked_pairs": 22,
+          "linked_union_anchors": 25,
+          "maximum_single_anchor_fraction": 0.07142857142857142,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 17,
+          "right_linked_pairs": 22,
+          "side_balance": 1.0,
+          "total_phased_fragments": 14
+        }
+      },
+      "parsed_pairs": 153704,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "target_depth": 0.5,
+      "technical_replicate": 0,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE04",
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "library_id": "positive_HDE06_GCF_051861805.1__opposite_neighborhood_10x__d0.5__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 107,
+          "anchors_with_repeated_support": 102,
+          "bidirectionally_linked_anchors": 74,
+          "effective_anchor_count": 81.3731170336037,
+          "left_linked_anchors": 74,
+          "left_linked_pairs": 518,
+          "linked_union_anchors": 74,
+          "maximum_single_anchor_fraction": 0.03207547169811321,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.5611867606044167,
+          "right_linked_anchors": 74,
+          "right_linked_pairs": 557,
+          "side_balance": 0.9299820466786356,
+          "total_phased_fragments": 530
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 20,
+          "anchors_with_repeated_support": 3,
+          "bidirectionally_linked_anchors": 12,
+          "effective_anchor_count": 18.24137931034483,
+          "left_linked_anchors": 19,
+          "left_linked_pairs": 23,
+          "linked_union_anchors": 24,
+          "maximum_single_anchor_fraction": 0.08695652173913043,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.31049688819751525,
+          "right_linked_anchors": 17,
+          "right_linked_pairs": 26,
+          "side_balance": 0.8846153846153846,
+          "total_phased_fragments": 23
+        }
+      },
+      "parsed_pairs": 153704,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04",
+        "HDE06"
+      ],
+      "target_depth": 0.5,
+      "technical_replicate": 1,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE04",
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "library_id": "positive_HDE06_GCF_051861805.1__opposite_neighborhood_10x__d0__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 108,
+          "anchors_with_repeated_support": 100,
+          "bidirectionally_linked_anchors": 74,
+          "effective_anchor_count": 81.54118194509074,
+          "left_linked_anchors": 74,
+          "left_linked_pairs": 528,
+          "linked_union_anchors": 74,
+          "maximum_single_anchor_fraction": 0.02702702702702703,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.5696350695760131,
+          "right_linked_anchors": 74,
+          "right_linked_pairs": 602,
+          "side_balance": 0.8770764119601329,
+          "total_phased_fragments": 592
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 147449,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04"
+      ],
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE04"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE04"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "opposite_neighborhood_10x",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "library_id": "positive_HDE06_GCF_051861805.1__opposite_neighborhood_10x__d0__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 107,
+          "anchors_with_repeated_support": 105,
+          "bidirectionally_linked_anchors": 73,
+          "effective_anchor_count": 86.11325057005321,
+          "left_linked_anchors": 73,
+          "left_linked_pairs": 523,
+          "linked_union_anchors": 74,
+          "maximum_single_anchor_fraction": 0.024013722126929673,
+          "median_occupied_anchor_support": 5.0,
+          "occupied_anchor_bandwidth_cv": 0.4924934249333269,
+          "right_linked_anchors": 74,
+          "right_linked_pairs": 555,
+          "side_balance": 0.9423423423423424,
+          "total_phased_fragments": 583
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 147449,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE04"
+      ],
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE04"
+      ]
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.1__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 6,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 6.0,
+          "left_linked_anchors": 1,
+          "left_linked_pairs": 1,
+          "linked_union_anchors": 8,
+          "maximum_single_anchor_fraction": 0.16666666666666666,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 7,
+          "right_linked_pairs": 7,
+          "side_balance": 0.14285714285714285,
+          "total_phased_fragments": 6
+        }
+      },
+      "parsed_pairs": 110993,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.1,
+      "technical_replicate": 0,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06",
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.1__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 2,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 2.0,
+          "left_linked_anchors": 2,
+          "left_linked_pairs": 2,
+          "linked_union_anchors": 5,
+          "maximum_single_anchor_fraction": 0.5,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 3,
+          "right_linked_pairs": 3,
+          "side_balance": 0.6666666666666666,
+          "total_phased_fragments": 2
+        }
+      },
+      "parsed_pairs": 110993,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.1,
+      "technical_replicate": 1,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06",
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.25__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 4,
+          "anchors_with_repeated_support": 1,
+          "bidirectionally_linked_anchors": 5,
+          "effective_anchor_count": 3.5714285714285716,
+          "left_linked_anchors": 8,
+          "left_linked_pairs": 9,
+          "linked_union_anchors": 13,
+          "maximum_single_anchor_fraction": 0.4,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.34641016151377546,
+          "right_linked_anchors": 10,
+          "right_linked_pairs": 10,
+          "side_balance": 0.9,
+          "total_phased_fragments": 5
+        }
+      },
+      "parsed_pairs": 111207,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.25,
+      "technical_replicate": 0,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06",
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.25__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 7,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 7,
+          "effective_anchor_count": 7.0,
+          "left_linked_anchors": 13,
+          "left_linked_pairs": 13,
+          "linked_union_anchors": 18,
+          "maximum_single_anchor_fraction": 0.14285714285714285,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "right_linked_anchors": 12,
+          "right_linked_pairs": 12,
+          "side_balance": 0.9230769230769231,
+          "total_phased_fragments": 7
+        }
+      },
+      "parsed_pairs": 111207,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE06"
+      ],
+      "target_depth": 0.25,
+      "technical_replicate": 1,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06",
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.5__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 19,
+          "anchors_with_repeated_support": 4,
+          "bidirectionally_linked_anchors": 10,
+          "effective_anchor_count": 17.06451612903226,
+          "left_linked_anchors": 22,
+          "left_linked_pairs": 26,
+          "linked_union_anchors": 31,
+          "maximum_single_anchor_fraction": 0.08695652173913043,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.33678116053977536,
+          "right_linked_anchors": 19,
+          "right_linked_pairs": 24,
+          "side_balance": 0.9230769230769231,
+          "total_phased_fragments": 23
+        }
+      },
+      "parsed_pairs": 111563,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE06"
+      ],
+      "target_depth": 0.5,
+      "technical_replicate": 0,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [
+        "HDE06"
+      ],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.5__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 16,
+          "anchors_with_repeated_support": 1,
+          "bidirectionally_linked_anchors": 10,
+          "effective_anchor_count": 15.210526315789474,
+          "left_linked_anchors": 15,
+          "left_linked_pairs": 17,
+          "linked_union_anchors": 20,
+          "maximum_single_anchor_fraction": 0.11764705882352941,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.22782254977690689,
+          "right_linked_anchors": 15,
+          "right_linked_pairs": 19,
+          "side_balance": 0.8947368421052632,
+          "total_phased_fragments": 17
+        }
+      },
+      "parsed_pairs": 111563,
+      "partition": "heldout",
+      "selected_calls": [
+        "HDE06"
+      ],
+      "target_depth": 0.5,
+      "technical_replicate": 1,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06",
+      "v15a_calls": [
+        "HDE06"
+      ]
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0__fq0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 110850,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06",
+      "v15a_calls": []
+    },
+    {
+      "baseline_calls": [],
+      "branch_counts_exact": true,
+      "category": "positive_holdout",
+      "context": "outside_background",
+      "differing_branch_counts": 0,
+      "fold_id": "positive_HDE06_GCF_051861805.1",
+      "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0__fq1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "bidirectionally_linked_anchors": 0,
+          "effective_anchor_count": 0.0,
+          "left_linked_anchors": 0,
+          "left_linked_pairs": 0,
+          "linked_union_anchors": 0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "right_linked_anchors": 0,
+          "right_linked_pairs": 0,
+          "side_balance": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 110850,
+      "partition": "heldout",
+      "selected_calls": [],
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_051861805.1",
+      "truth_label": "HDE06",
+      "v15a_calls": []
+    }
+  ],
+  "limitations": [
+    "The baseline outcomes and genome difficulty were known before V15b; only the new flank feature was held out.",
+    "Two heldout genomes per label provide a mechanism check, not a precise open-world sensitivity estimate.",
+    "Uniform PE150 simulation omits empirical insert-size and library bias.",
+    "Labels remain genomic neighborhoods rather than terminal strains."
+  ],
+  "markers_sha256": "21ae4d7b4ee443eaf300bf601d4c8a16f678cc440789e72932ba48305b7a0d37",
+  "matched_ablation": {
+    "cells": [
+      {
+        "baseline": 0,
+        "branch_relaxed": 0,
+        "flank_composite": 0,
+        "partition": "development",
+        "seeds": 16,
+        "target_depth": 0.0
+      },
+      {
+        "baseline": 0,
+        "branch_relaxed": 2,
+        "flank_composite": 2,
+        "partition": "development",
+        "seeds": 16,
+        "target_depth": 0.1
+      },
+      {
+        "baseline": 12,
+        "branch_relaxed": 15,
+        "flank_composite": 15,
+        "partition": "development",
+        "seeds": 16,
+        "target_depth": 0.25
+      },
+      {
+        "baseline": 16,
+        "branch_relaxed": 16,
+        "flank_composite": 16,
+        "partition": "development",
+        "seeds": 16,
+        "target_depth": 0.5
+      },
+      {
+        "baseline": 0,
+        "branch_relaxed": 0,
+        "flank_composite": 0,
+        "partition": "heldout",
+        "seeds": 16,
+        "target_depth": 0.0
+      },
+      {
+        "baseline": 0,
+        "branch_relaxed": 3,
+        "flank_composite": 2,
+        "partition": "heldout",
+        "seeds": 16,
+        "target_depth": 0.1
+      },
+      {
+        "baseline": 11,
+        "branch_relaxed": 14,
+        "flank_composite": 14,
+        "partition": "heldout",
+        "seeds": 16,
+        "target_depth": 0.25
+      },
+      {
+        "baseline": 16,
+        "branch_relaxed": 16,
+        "flank_composite": 16,
+        "partition": "heldout",
+        "seeds": 16,
+        "target_depth": 0.5
+      }
+    ],
+    "flank_vetoes": [
+      {
+        "context": "outside_background",
+        "label": "HDE06",
+        "left_linked_anchors": 1,
+        "library_id": "positive_HDE06_GCF_051861805.1__outside_background__d0.1__fq0",
+        "linked_union_anchors": 8,
+        "partition": "heldout",
+        "right_linked_anchors": 7,
+        "target_depth": 0.1,
+        "truth_label": "HDE06"
+      }
+    ],
+    "interpretation": "At 0.25x, equal branch-relaxed and flank-composite counts mean the observed gain cannot be attributed specifically to flank continuity.",
+    "quarter_x": {
+      "development": {
+        "baseline": 12,
+        "branch_relaxed": 15,
+        "flank_composite": 15,
+        "seeds": 16
+      },
+      "heldout": {
+        "baseline": 11,
+        "branch_relaxed": 14,
+        "flank_composite": 14,
+        "seeds": 16
+      }
+    },
+    "status": "post-selection descriptive matched-threshold ablation; not a frozen gate"
+  },
+  "resource": {
+    "elapsed_seconds": 251.28375408425927,
+    "peak_rss_gb": 0.478912353515625
+  },
+  "schema_version": 1,
+  "selected_candidate": {
+    "candidate_id": "flank_o6_t6_s2_u4",
+    "maximum_single_anchor_fraction": 0.5,
+    "minimum_left_linked_anchors": 2,
+    "minimum_linked_union_anchors": 4,
+    "minimum_occupied_anchors": 6,
+    "minimum_right_linked_anchors": 2,
+    "minimum_total_phased_fragments": 6,
+    "mode": "baseline_or_flank_rescue"
+  },
+  "selected_development_outcome": {
+    "added_quarter_x_target_calls": 3,
+    "baseline_quarter_x_target_calls": 12,
+    "candidate_id": "flank_o6_t6_s2_u4",
+    "eligible": true,
+    "half_x_baseline_call_losses": 0,
+    "quarter_x_target_calls": 15,
+    "strict_negative_false_calls": 0,
+    "zero_x_target_false_calls": 0
+  },
+  "selection_sha256": "c6933828d5a4d1780c1823823b4631740528adc748eda41d2aee1876ed1d698b",
+  "sensitivity": [
+    {
+      "baseline_calls": 0,
+      "context": "outside_background",
+      "label": "HDE04",
+      "partition": "development",
+      "seeds": 4,
+      "selected_calls": 0,
+      "target_depth": 0.0
+    },
+    {
+      "baseline_calls": 0,
+      "context": "outside_background",
+      "label": "HDE04",
+      "partition": "development",
+      "seeds": 4,
+      "selected_calls": 0,
+      "target_depth": 0.1
+    },
+    {
+      "baseline_calls": 4,
+      "context": "outside_background",
+      "label": "HDE04",
+      "partition": "development",
+      "seeds": 4,
+      "selected_calls": 4,
+      "target_depth": 0.25
+    },
+    {
+      "baseline_calls": 4,
+      "context": "outside_background",
+      "label": "HDE04",
+      "partition": "development",
+      "seeds": 4,
+      "selected_calls": 4,
+      "target_depth": 0.5
+    },
+    {
+      "baseline_calls": 0,
+      "context": "opposite_neighborhood_10x",
+      "label": "HDE04",
+      "partition": "development",
+      "seeds": 4,
+      "selected_calls": 0,
+      "target_depth": 0.0
+    },
+    {
+      "baseline_calls": 0,
+      "context": "opposite_neighborhood_10x",
+      "label": "HDE04",
+      "partition": "development",
+      "seeds": 4,
+      "selected_calls": 1,
+      "target_depth": 0.1
+    },
+    {
+      "baseline_calls": 3,
+      "context": "opposite_neighborhood_10x",
+      "label": "HDE04",
+      "partition": "development",
+      "seeds": 4,
+      "selected_calls": 4,
+      "target_depth": 0.25
+    },
+    {
+      "baseline_calls": 4,
+      "context": "opposite_neighborhood_10x",
+      "label": "HDE04",
+      "partition": "development",
+      "seeds": 4,
+      "selected_calls": 4,
+      "target_depth": 0.5
+    },
+    {
+      "baseline_calls": 0,
+      "context": "outside_background",
+      "label": "HDE06",
+      "partition": "development",
+      "seeds": 4,
+      "selected_calls": 0,
+      "target_depth": 0.0
+    },
+    {
+      "baseline_calls": 0,
+      "context": "outside_background",
+      "label": "HDE06",
+      "partition": "development",
+      "seeds": 4,
+      "selected_calls": 1,
+      "target_depth": 0.1
+    },
+    {
+      "baseline_calls": 3,
+      "context": "outside_background",
+      "label": "HDE06",
+      "partition": "development",
+      "seeds": 4,
+      "selected_calls": 3,
+      "target_depth": 0.25
+    },
+    {
+      "baseline_calls": 4,
+      "context": "outside_background",
+      "label": "HDE06",
+      "partition": "development",
+      "seeds": 4,
+      "selected_calls": 4,
+      "target_depth": 0.5
+    },
+    {
+      "baseline_calls": 0,
+      "context": "opposite_neighborhood_10x",
+      "label": "HDE06",
+      "partition": "development",
+      "seeds": 4,
+      "selected_calls": 0,
+      "target_depth": 0.0
+    },
+    {
+      "baseline_calls": 0,
+      "context": "opposite_neighborhood_10x",
+      "label": "HDE06",
+      "partition": "development",
+      "seeds": 4,
+      "selected_calls": 0,
+      "target_depth": 0.1
+    },
+    {
+      "baseline_calls": 2,
+      "context": "opposite_neighborhood_10x",
+      "label": "HDE06",
+      "partition": "development",
+      "seeds": 4,
+      "selected_calls": 4,
+      "target_depth": 0.25
+    },
+    {
+      "baseline_calls": 4,
+      "context": "opposite_neighborhood_10x",
+      "label": "HDE06",
+      "partition": "development",
+      "seeds": 4,
+      "selected_calls": 4,
+      "target_depth": 0.5
+    },
+    {
+      "baseline_calls": 0,
+      "context": "outside_background",
+      "label": "HDE04",
+      "partition": "heldout",
+      "seeds": 4,
+      "selected_calls": 0,
+      "target_depth": 0.0
+    },
+    {
+      "baseline_calls": 0,
+      "context": "outside_background",
+      "label": "HDE04",
+      "partition": "heldout",
+      "seeds": 4,
+      "selected_calls": 0,
+      "target_depth": 0.1
+    },
+    {
+      "baseline_calls": 3,
+      "context": "outside_background",
+      "label": "HDE04",
+      "partition": "heldout",
+      "seeds": 4,
+      "selected_calls": 4,
+      "target_depth": 0.25
+    },
+    {
+      "baseline_calls": 4,
+      "context": "outside_background",
+      "label": "HDE04",
+      "partition": "heldout",
+      "seeds": 4,
+      "selected_calls": 4,
+      "target_depth": 0.5
+    },
+    {
+      "baseline_calls": 0,
+      "context": "opposite_neighborhood_10x",
+      "label": "HDE04",
+      "partition": "heldout",
+      "seeds": 4,
+      "selected_calls": 0,
+      "target_depth": 0.0
+    },
+    {
+      "baseline_calls": 0,
+      "context": "opposite_neighborhood_10x",
+      "label": "HDE04",
+      "partition": "heldout",
+      "seeds": 4,
+      "selected_calls": 2,
+      "target_depth": 0.1
+    },
+    {
+      "baseline_calls": 3,
+      "context": "opposite_neighborhood_10x",
+      "label": "HDE04",
+      "partition": "heldout",
+      "seeds": 4,
+      "selected_calls": 3,
+      "target_depth": 0.25
+    },
+    {
+      "baseline_calls": 4,
+      "context": "opposite_neighborhood_10x",
+      "label": "HDE04",
+      "partition": "heldout",
+      "seeds": 4,
+      "selected_calls": 4,
+      "target_depth": 0.5
+    },
+    {
+      "baseline_calls": 0,
+      "context": "outside_background",
+      "label": "HDE06",
+      "partition": "heldout",
+      "seeds": 4,
+      "selected_calls": 0,
+      "target_depth": 0.0
+    },
+    {
+      "baseline_calls": 0,
+      "context": "outside_background",
+      "label": "HDE06",
+      "partition": "heldout",
+      "seeds": 4,
+      "selected_calls": 0,
+      "target_depth": 0.1
+    },
+    {
+      "baseline_calls": 2,
+      "context": "outside_background",
+      "label": "HDE06",
+      "partition": "heldout",
+      "seeds": 4,
+      "selected_calls": 3,
+      "target_depth": 0.25
+    },
+    {
+      "baseline_calls": 4,
+      "context": "outside_background",
+      "label": "HDE06",
+      "partition": "heldout",
+      "seeds": 4,
+      "selected_calls": 4,
+      "target_depth": 0.5
+    },
+    {
+      "baseline_calls": 0,
+      "context": "opposite_neighborhood_10x",
+      "label": "HDE06",
+      "partition": "heldout",
+      "seeds": 4,
+      "selected_calls": 0,
+      "target_depth": 0.0
+    },
+    {
+      "baseline_calls": 0,
+      "context": "opposite_neighborhood_10x",
+      "label": "HDE06",
+      "partition": "heldout",
+      "seeds": 4,
+      "selected_calls": 0,
+      "target_depth": 0.1
+    },
+    {
+      "baseline_calls": 3,
+      "context": "opposite_neighborhood_10x",
+      "label": "HDE06",
+      "partition": "heldout",
+      "seeds": 4,
+      "selected_calls": 4,
+      "target_depth": 0.25
+    },
+    {
+      "baseline_calls": 4,
+      "context": "opposite_neighborhood_10x",
+      "label": "HDE06",
+      "partition": "heldout",
+      "seeds": 4,
+      "selected_calls": 4,
+      "target_depth": 0.5
+    }
+  ],
+  "status": "complete"
+}

@@ -1,0 +1,20 @@
+{
+  "experiment": "kmer_sphere_v13a2_public_data_recovery",
+  "minimum_new_sequencing_if_public_gate_fails": {
+    "HDE06": {
+      "biological_isolates": 3,
+      "minimum_coverage": 20,
+      "paired_illumina_wgs": true,
+      "total_studies_required": 2
+    },
+    "strict_outside_both_background": {
+      "biological_isolates": 0,
+      "minimum_coverage": 20,
+      "paired_illumina_wgs": true,
+      "study_must_differ_from": "PRJNA895213"
+    }
+  },
+  "public_fastq_download_authorized": false,
+  "schema_version": 1,
+  "selected_public_units": []
+}

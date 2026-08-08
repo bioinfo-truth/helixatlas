@@ -1,0 +1,2389 @@
+{
+  "execution_gates": {
+    "branch_count_mismatches": 0,
+    "completed_libraries": 72,
+    "fastq_pair_mismatches": 0,
+    "leakage_violations": 0,
+    "maximum_peak_rss_gb": 16.0
+  },
+  "experiment": "kmer_sphere_v16_unselected_natural_genome",
+  "experimental_unit": "genome; context, depth and FASTQ seed are nested technical repeated measurements",
+  "flank_candidate": {
+    "candidate_id": "flank_o6_t6_s2_u4",
+    "maximum_single_anchor_fraction": 0.5,
+    "minimum_left_linked_anchors": 2,
+    "minimum_linked_union_anchors": 4,
+    "minimum_occupied_anchors": 6,
+    "minimum_right_linked_anchors": 2,
+    "minimum_total_phased_fragments": 6,
+    "mode": "baseline_or_flank_rescue"
+  },
+  "genome_panel": [
+    {
+      "accession": "GCF_024329925.1",
+      "category": "positive_holdout",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_024329925.1/GCF_024329925.1_ASM2432992v1_genomic.fna.gz",
+      "fasta_sha256": "5c26944a93f72f4668b76422634c07d49a69dc74f83d6e3cdf3a3b32e69a4a2b",
+      "fold_id": "positive_HDE04_GCF_024329925.1",
+      "organism": "Segatella copri",
+      "strain": "HF2130",
+      "submitter": "China CDC",
+      "truth_label": "HDE04"
+    },
+    {
+      "accession": "GCF_027664145.1",
+      "category": "positive_holdout",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_027664145.1/GCF_027664145.1_genomic.fna.gz",
+      "fasta_sha256": "9482065e3bd5872d8f1605b6dcda491beb78dc7fef1c8288afbc0be060020dd8",
+      "fold_id": "positive_HDE04_GCF_027664145.1",
+      "organism": "Segatella copri",
+      "strain": "AF98-27",
+      "submitter": "BGI-Shenzhen",
+      "truth_label": "HDE04"
+    },
+    {
+      "accession": "GCF_050314935.1",
+      "category": "positive_holdout",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_050314935.1/GCF_050314935.1_ASM5031493v1_genomic.fna.gz",
+      "fasta_sha256": "c31cacc797a1fcca34902a3d5614ff9c4f93b75733a8dfd503c290bb3e0e9298",
+      "fold_id": "positive_HDE04_GCF_050314935.1",
+      "organism": "Segatella copri",
+      "strain": "SGI.055",
+      "submitter": "University of Manitoba",
+      "truth_label": "HDE04"
+    },
+    {
+      "accession": "GCF_052117545.1",
+      "category": "positive_holdout",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052117545.1/GCF_052117545.1_genomic.fna.gz",
+      "fasta_sha256": "def1e550114813187caac92eed125f46d24886cc5e53452be06ca85167a292d4",
+      "fold_id": "positive_HDE04_GCF_052117545.1",
+      "organism": "Segatella copri",
+      "strain": "LCP21S3_H10",
+      "submitter": "Quadram Institute Bioscience",
+      "truth_label": "HDE04"
+    },
+    {
+      "accession": "GCF_019127365.1",
+      "category": "strict_negative_holdout",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019127365.1/GCF_019127365.1_genomic.fna.gz",
+      "fasta_sha256": "8c02bbdac3467ef91aaaa4bad9fea5bdb2f84f4f7256d57b7ef0a99879a033de",
+      "fold_id": "negative_GCF_019127365.1",
+      "organism": "Segatella copri",
+      "strain": "MSK.21.64",
+      "submitter": "University of Chicago",
+      "truth_label": null
+    },
+    {
+      "accession": "GCF_019249755.2",
+      "category": "strict_negative_holdout",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_019249755.2/GCF_019249755.2_HDD05_genomic.fna.gz",
+      "fasta_sha256": "de302f2814db40b64921f07b2b66e0067dbed6e094c1dcbb700d9fd82cb0e939",
+      "fold_id": "negative_GCF_019249755.2",
+      "organism": "Segatella copri",
+      "strain": "HDD05",
+      "submitter": "Helmholtz Centre for Infection Research - HZI",
+      "truth_label": null
+    },
+    {
+      "accession": "GCF_026015505.1",
+      "category": "strict_negative_holdout",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_026015505.1/GCF_026015505.1_ASM2601550v1_genomic.fna.gz",
+      "fasta_sha256": "5d9e7244abc6fd995bbdbe9df91957d99eb9acf512d0f0adc3d86f8bb96bb1f9",
+      "fold_id": "negative_GCF_026015505.1",
+      "organism": "Segatella copri",
+      "strain": "Ind63-37",
+      "submitter": "Research Institute for Microbial Diseases, Osaka University",
+      "truth_label": null
+    },
+    {
+      "accession": "GCF_036938395.1",
+      "category": "strict_negative_holdout",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036938395.1/GCF_036938395.1_genomic.fna.gz",
+      "fasta_sha256": "bb664d7d2f818144a003591a95dc3a5f34c71a94706aa61c225342ac4d9f48de",
+      "fold_id": "negative_GCF_036938395.1",
+      "organism": "Segatella copri",
+      "strain": "HDD06",
+      "submitter": "HELMHOLTZ CENTRE FOR INFECTION RESEARCH",
+      "truth_label": null
+    }
+  ],
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/4",
+  "leakage_audit": [
+    {
+      "accession": "GCF_024329925.1",
+      "excluded_from_signatures": true,
+      "fold_id": "positive_HDE04_GCF_024329925.1"
+    },
+    {
+      "accession": "GCF_027664145.1",
+      "excluded_from_signatures": true,
+      "fold_id": "positive_HDE04_GCF_027664145.1"
+    },
+    {
+      "accession": "GCF_050314935.1",
+      "excluded_from_signatures": true,
+      "fold_id": "positive_HDE04_GCF_050314935.1"
+    },
+    {
+      "accession": "GCF_052117545.1",
+      "excluded_from_signatures": true,
+      "fold_id": "positive_HDE04_GCF_052117545.1"
+    },
+    {
+      "accession": "GCF_019127365.1",
+      "excluded_from_signatures": true,
+      "fold_id": "negative_GCF_019127365.1"
+    },
+    {
+      "accession": "GCF_019249755.2",
+      "excluded_from_signatures": true,
+      "fold_id": "negative_GCF_019249755.2"
+    },
+    {
+      "accession": "GCF_026015505.1",
+      "excluded_from_signatures": true,
+      "fold_id": "negative_GCF_026015505.1"
+    },
+    {
+      "accession": "GCF_036938395.1",
+      "excluded_from_signatures": true,
+      "fold_id": "negative_GCF_036938395.1"
+    }
+  ],
+  "libraries": [
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_027664145.1",
+          "coverage": 0.25,
+          "weight": 970181.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.75,
+          "weight": 32423761.5
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_027664145.1",
+      "library_id": "positive_HDE04_GCF_027664145.1__outside_background__d0.25__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 0,
+      "seed": 4940999690645477563,
+      "target_depth": 0.25,
+      "technical_replicate": 1,
+      "test_accession": "GCF_027664145.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 111313,
+      "v14_target_reference": null
+    },
+    {
+      "category": "strict_negative_holdout",
+      "components": [
+        {
+          "accession": "GCF_019249755.2",
+          "coverage": 10.0,
+          "weight": 40835670.0
+        }
+      ],
+      "context": "strict_negative_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "fold_id": "negative_GCF_019249755.2",
+      "library_id": "negative_GCF_019249755.2__strict_negative_10x__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 1,
+      "seed": 4910194930202150773,
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_019249755.2",
+      "truth_label": null,
+      "uniform_pairs": 136119,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_052117545.1",
+          "coverage": 0.5,
+          "weight": 1919430.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5,
+          "weight": 31592383.0
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_052117545.1",
+      "library_id": "positive_HDE04_GCF_052117545.1__outside_background__d0.5__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 2,
+      "seed": 5690836706557093682,
+      "target_depth": 0.5,
+      "technical_replicate": 0,
+      "test_accession": "GCF_052117545.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 111706,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_027664145.1",
+      "library_id": "positive_HDE04_GCF_027664145.1__opposite_neighborhood_10x__d0__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 3,
+      "seed": 3675070798848345164,
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_027664145.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 145128,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_052117545.1",
+      "library_id": "positive_HDE04_GCF_052117545.1__opposite_neighborhood_10x__d0__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 4,
+      "seed": 709542599001656175,
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_052117545.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 145128,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_027664145.1",
+          "coverage": 0.5,
+          "weight": 1940362.0
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_027664145.1",
+      "library_id": "positive_HDE04_GCF_027664145.1__opposite_neighborhood_10x__d0.5__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 5,
+      "seed": 1606799155180383603,
+      "target_depth": 0.5,
+      "technical_replicate": 1,
+      "test_accession": "GCF_027664145.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 151596,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_027664145.1",
+          "coverage": 0.25,
+          "weight": 970181.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.75,
+          "weight": 32423761.5
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_027664145.1",
+      "library_id": "positive_HDE04_GCF_027664145.1__outside_background__d0.25__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 6,
+      "seed": 698245597212333457,
+      "target_depth": 0.25,
+      "technical_replicate": 0,
+      "test_accession": "GCF_027664145.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 111313,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_024329925.1",
+          "coverage": 0.5,
+          "weight": 1807588.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5,
+          "weight": 31592383.0
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_024329925.1",
+      "library_id": "positive_HDE04_GCF_024329925.1__outside_background__d0.5__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 7,
+      "seed": 4589586993595269075,
+      "target_depth": 0.5,
+      "technical_replicate": 1,
+      "test_accession": "GCF_024329925.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 111333,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_052117545.1",
+      "library_id": "positive_HDE04_GCF_052117545.1__opposite_neighborhood_10x__d0__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 8,
+      "seed": 1932470486217630197,
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_052117545.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 145128,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_024329925.1",
+          "coverage": 0.25,
+          "weight": 903794.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.75,
+          "weight": 32423761.5
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_024329925.1",
+      "library_id": "positive_HDE04_GCF_024329925.1__outside_background__d0.25__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 9,
+      "seed": 8594717916587552160,
+      "target_depth": 0.25,
+      "technical_replicate": 1,
+      "test_accession": "GCF_024329925.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 111092,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0,
+          "weight": 33255140.0
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "fold_id": "positive_HDE04_GCF_050314935.1",
+      "library_id": "positive_HDE04_GCF_050314935.1__outside_background__d0__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 10,
+      "seed": 4244602627268747726,
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_050314935.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 110850,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0,
+          "weight": 33255140.0
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "fold_id": "positive_HDE04_GCF_052117545.1",
+      "library_id": "positive_HDE04_GCF_052117545.1__outside_background__d0__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 11,
+      "seed": 6939774863349558930,
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_052117545.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 110850,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_024329925.1",
+          "coverage": 0.1,
+          "weight": 361517.60000000003
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.9,
+          "weight": 32922588.6
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_024329925.1",
+      "library_id": "positive_HDE04_GCF_024329925.1__outside_background__d0.1__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 12,
+      "seed": 5010025319235174053,
+      "target_depth": 0.1,
+      "technical_replicate": 1,
+      "test_accession": "GCF_024329925.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 110947,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0,
+          "weight": 33255140.0
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "fold_id": "positive_HDE04_GCF_027664145.1",
+      "library_id": "positive_HDE04_GCF_027664145.1__outside_background__d0__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 13,
+      "seed": 292651836334617447,
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_027664145.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 110850,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_027664145.1",
+          "coverage": 0.1,
+          "weight": 388072.4
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.9,
+          "weight": 32922588.6
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_027664145.1",
+      "library_id": "positive_HDE04_GCF_027664145.1__outside_background__d0.1__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 14,
+      "seed": 249407826481425888,
+      "target_depth": 0.1,
+      "technical_replicate": 1,
+      "test_accession": "GCF_027664145.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 111036,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_027664145.1",
+          "coverage": 0.1,
+          "weight": 388072.4
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_027664145.1",
+      "library_id": "positive_HDE04_GCF_027664145.1__opposite_neighborhood_10x__d0.1__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 15,
+      "seed": 7939140865988141693,
+      "target_depth": 0.1,
+      "technical_replicate": 1,
+      "test_accession": "GCF_027664145.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 146422,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_027664145.1",
+          "coverage": 0.1,
+          "weight": 388072.4
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.9,
+          "weight": 32922588.6
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_027664145.1",
+      "library_id": "positive_HDE04_GCF_027664145.1__outside_background__d0.1__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 16,
+      "seed": 7671720753855222463,
+      "target_depth": 0.1,
+      "technical_replicate": 0,
+      "test_accession": "GCF_027664145.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 111036,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_050314935.1",
+          "coverage": 0.5,
+          "weight": 1687655.5
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_050314935.1",
+      "library_id": "positive_HDE04_GCF_050314935.1__opposite_neighborhood_10x__d0.5__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 17,
+      "seed": 7593871074280375064,
+      "target_depth": 0.5,
+      "technical_replicate": 1,
+      "test_accession": "GCF_050314935.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 150754,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_052117545.1",
+          "coverage": 0.25,
+          "weight": 959715.25
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.75,
+          "weight": 32423761.5
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_052117545.1",
+      "library_id": "positive_HDE04_GCF_052117545.1__outside_background__d0.25__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 18,
+      "seed": 3454602135325366699,
+      "target_depth": 0.25,
+      "technical_replicate": 0,
+      "test_accession": "GCF_052117545.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 111278,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0,
+          "weight": 33255140.0
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "fold_id": "positive_HDE04_GCF_050314935.1",
+      "library_id": "positive_HDE04_GCF_050314935.1__outside_background__d0__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 19,
+      "seed": 5623669527188902725,
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_050314935.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 110850,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0,
+          "weight": 33255140.0
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "fold_id": "positive_HDE04_GCF_027664145.1",
+      "library_id": "positive_HDE04_GCF_027664145.1__outside_background__d0__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 20,
+      "seed": 6692187504957465086,
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_027664145.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 110850,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_027664145.1",
+          "coverage": 0.5,
+          "weight": 1940362.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5,
+          "weight": 31592383.0
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_027664145.1",
+      "library_id": "positive_HDE04_GCF_027664145.1__outside_background__d0.5__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 21,
+      "seed": 4622876026407699486,
+      "target_depth": 0.5,
+      "technical_replicate": 0,
+      "test_accession": "GCF_027664145.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 111776,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_024329925.1",
+          "coverage": 0.25,
+          "weight": 903794.0
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_024329925.1",
+      "library_id": "positive_HDE04_GCF_024329925.1__opposite_neighborhood_10x__d0.25__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 22,
+      "seed": 3929851516872607213,
+      "target_depth": 0.25,
+      "technical_replicate": 1,
+      "test_accession": "GCF_024329925.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 148141,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_050314935.1",
+          "coverage": 0.25,
+          "weight": 843827.75
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_050314935.1",
+      "library_id": "positive_HDE04_GCF_050314935.1__opposite_neighborhood_10x__d0.25__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 23,
+      "seed": 2982791274645779740,
+      "target_depth": 0.25,
+      "technical_replicate": 0,
+      "test_accession": "GCF_050314935.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 147941,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_052117545.1",
+          "coverage": 0.25,
+          "weight": 959715.25
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.75,
+          "weight": 32423761.5
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_052117545.1",
+      "library_id": "positive_HDE04_GCF_052117545.1__outside_background__d0.25__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 24,
+      "seed": 6171921697893366713,
+      "target_depth": 0.25,
+      "technical_replicate": 1,
+      "test_accession": "GCF_052117545.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 111278,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_027664145.1",
+          "coverage": 0.25,
+          "weight": 970181.0
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_027664145.1",
+      "library_id": "positive_HDE04_GCF_027664145.1__opposite_neighborhood_10x__d0.25__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 25,
+      "seed": 6143561627968504200,
+      "target_depth": 0.25,
+      "technical_replicate": 0,
+      "test_accession": "GCF_027664145.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 148362,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_024329925.1",
+          "coverage": 0.1,
+          "weight": 361517.60000000003
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.9,
+          "weight": 32922588.6
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_024329925.1",
+      "library_id": "positive_HDE04_GCF_024329925.1__outside_background__d0.1__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 26,
+      "seed": 3892574221687172572,
+      "target_depth": 0.1,
+      "technical_replicate": 0,
+      "test_accession": "GCF_024329925.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 110947,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_050314935.1",
+          "coverage": 0.25,
+          "weight": 843827.75
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_050314935.1",
+      "library_id": "positive_HDE04_GCF_050314935.1__opposite_neighborhood_10x__d0.25__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 27,
+      "seed": 2384637834388837627,
+      "target_depth": 0.25,
+      "technical_replicate": 1,
+      "test_accession": "GCF_050314935.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 147941,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_027664145.1",
+          "coverage": 0.5,
+          "weight": 1940362.0
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_027664145.1",
+      "library_id": "positive_HDE04_GCF_027664145.1__opposite_neighborhood_10x__d0.5__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 28,
+      "seed": 589743918665689710,
+      "target_depth": 0.5,
+      "technical_replicate": 0,
+      "test_accession": "GCF_027664145.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 151596,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_024329925.1",
+          "coverage": 0.25,
+          "weight": 903794.0
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_024329925.1",
+      "library_id": "positive_HDE04_GCF_024329925.1__opposite_neighborhood_10x__d0.25__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 29,
+      "seed": 3012472224979902836,
+      "target_depth": 0.25,
+      "technical_replicate": 0,
+      "test_accession": "GCF_024329925.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 148141,
+      "v14_target_reference": null
+    },
+    {
+      "category": "strict_negative_holdout",
+      "components": [
+        {
+          "accession": "GCF_036938395.1",
+          "coverage": 10.0,
+          "weight": 39671820.0
+        }
+      ],
+      "context": "strict_negative_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "fold_id": "negative_GCF_036938395.1",
+      "library_id": "negative_GCF_036938395.1__strict_negative_10x__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 30,
+      "seed": 6412948609792098907,
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_036938395.1",
+      "truth_label": null,
+      "uniform_pairs": 132239,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_027664145.1",
+      "library_id": "positive_HDE04_GCF_027664145.1__opposite_neighborhood_10x__d0__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 31,
+      "seed": 1412849592914396078,
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_027664145.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 145128,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_027664145.1",
+          "coverage": 0.25,
+          "weight": 970181.0
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_027664145.1",
+      "library_id": "positive_HDE04_GCF_027664145.1__opposite_neighborhood_10x__d0.25__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 32,
+      "seed": 726343413341170,
+      "target_depth": 0.25,
+      "technical_replicate": 1,
+      "test_accession": "GCF_027664145.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 148362,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0,
+          "weight": 33255140.0
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "fold_id": "positive_HDE04_GCF_024329925.1",
+      "library_id": "positive_HDE04_GCF_024329925.1__outside_background__d0__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 33,
+      "seed": 1142537778346161117,
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_024329925.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 110850,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_052117545.1",
+          "coverage": 0.1,
+          "weight": 383886.10000000003
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.9,
+          "weight": 32922588.6
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_052117545.1",
+      "library_id": "positive_HDE04_GCF_052117545.1__outside_background__d0.1__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 34,
+      "seed": 4267302290592322568,
+      "target_depth": 0.1,
+      "technical_replicate": 1,
+      "test_accession": "GCF_052117545.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 111022,
+      "v14_target_reference": null
+    },
+    {
+      "category": "strict_negative_holdout",
+      "components": [
+        {
+          "accession": "GCF_019127365.1",
+          "coverage": 10.0,
+          "weight": 40580480.0
+        }
+      ],
+      "context": "strict_negative_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "fold_id": "negative_GCF_019127365.1",
+      "library_id": "negative_GCF_019127365.1__strict_negative_10x__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 35,
+      "seed": 2283830374629819387,
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_019127365.1",
+      "truth_label": null,
+      "uniform_pairs": 135268,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0,
+          "weight": 33255140.0
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "fold_id": "positive_HDE04_GCF_052117545.1",
+      "library_id": "positive_HDE04_GCF_052117545.1__outside_background__d0__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 36,
+      "seed": 7266942979807930429,
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_052117545.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 110850,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_052117545.1",
+          "coverage": 0.1,
+          "weight": 383886.10000000003
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.9,
+          "weight": 32922588.6
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_052117545.1",
+      "library_id": "positive_HDE04_GCF_052117545.1__outside_background__d0.1__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 37,
+      "seed": 1575537047082624729,
+      "target_depth": 0.1,
+      "technical_replicate": 0,
+      "test_accession": "GCF_052117545.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 111022,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_052117545.1",
+          "coverage": 0.25,
+          "weight": 959715.25
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_052117545.1",
+      "library_id": "positive_HDE04_GCF_052117545.1__opposite_neighborhood_10x__d0.25__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 38,
+      "seed": 1897618782236667885,
+      "target_depth": 0.25,
+      "technical_replicate": 1,
+      "test_accession": "GCF_052117545.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 148327,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_024329925.1",
+          "coverage": 0.5,
+          "weight": 1807588.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5,
+          "weight": 31592383.0
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_024329925.1",
+      "library_id": "positive_HDE04_GCF_024329925.1__outside_background__d0.5__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 39,
+      "seed": 1575175552788312549,
+      "target_depth": 0.5,
+      "technical_replicate": 0,
+      "test_accession": "GCF_024329925.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 111333,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_052117545.1",
+          "coverage": 0.5,
+          "weight": 1919430.5
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_052117545.1",
+      "library_id": "positive_HDE04_GCF_052117545.1__opposite_neighborhood_10x__d0.5__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 40,
+      "seed": 3009640096863553533,
+      "target_depth": 0.5,
+      "technical_replicate": 1,
+      "test_accession": "GCF_052117545.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 151526,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_027664145.1",
+          "coverage": 0.1,
+          "weight": 388072.4
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_027664145.1",
+      "library_id": "positive_HDE04_GCF_027664145.1__opposite_neighborhood_10x__d0.1__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 41,
+      "seed": 8506001611267343233,
+      "target_depth": 0.1,
+      "technical_replicate": 0,
+      "test_accession": "GCF_027664145.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 146422,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_052117545.1",
+          "coverage": 0.1,
+          "weight": 383886.10000000003
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_052117545.1",
+      "library_id": "positive_HDE04_GCF_052117545.1__opposite_neighborhood_10x__d0.1__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 42,
+      "seed": 3384068681564848828,
+      "target_depth": 0.1,
+      "technical_replicate": 1,
+      "test_accession": "GCF_052117545.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 146408,
+      "v14_target_reference": null
+    },
+    {
+      "category": "strict_negative_holdout",
+      "components": [
+        {
+          "accession": "GCF_026015505.1",
+          "coverage": 10.0,
+          "weight": 38895380.0
+        }
+      ],
+      "context": "strict_negative_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "fold_id": "negative_GCF_026015505.1",
+      "library_id": "negative_GCF_026015505.1__strict_negative_10x__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 43,
+      "seed": 478109224325693828,
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_026015505.1",
+      "truth_label": null,
+      "uniform_pairs": 129651,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_024329925.1",
+          "coverage": 0.1,
+          "weight": 361517.60000000003
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_024329925.1",
+      "library_id": "positive_HDE04_GCF_024329925.1__opposite_neighborhood_10x__d0.1__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 44,
+      "seed": 4432236492804078872,
+      "target_depth": 0.1,
+      "technical_replicate": 0,
+      "test_accession": "GCF_024329925.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 146333,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_050314935.1",
+      "library_id": "positive_HDE04_GCF_050314935.1__opposite_neighborhood_10x__d0__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 45,
+      "seed": 7264250584984054308,
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_050314935.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 145128,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_024329925.1",
+          "coverage": 0.1,
+          "weight": 361517.60000000003
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_024329925.1",
+      "library_id": "positive_HDE04_GCF_024329925.1__opposite_neighborhood_10x__d0.1__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 46,
+      "seed": 1957734119873935770,
+      "target_depth": 0.1,
+      "technical_replicate": 1,
+      "test_accession": "GCF_024329925.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 146333,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_024329925.1",
+          "coverage": 0.5,
+          "weight": 1807588.0
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_024329925.1",
+      "library_id": "positive_HDE04_GCF_024329925.1__opposite_neighborhood_10x__d0.5__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 47,
+      "seed": 1422117127627198513,
+      "target_depth": 0.5,
+      "technical_replicate": 0,
+      "test_accession": "GCF_024329925.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 151153,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_027664145.1",
+          "coverage": 0.5,
+          "weight": 1940362.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5,
+          "weight": 31592383.0
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_027664145.1",
+      "library_id": "positive_HDE04_GCF_027664145.1__outside_background__d0.5__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 48,
+      "seed": 4339046691773257778,
+      "target_depth": 0.5,
+      "technical_replicate": 1,
+      "test_accession": "GCF_027664145.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 111776,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_050314935.1",
+          "coverage": 0.25,
+          "weight": 843827.75
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.75,
+          "weight": 32423761.5
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_050314935.1",
+      "library_id": "positive_HDE04_GCF_050314935.1__outside_background__d0.25__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 49,
+      "seed": 887254132258033622,
+      "target_depth": 0.25,
+      "technical_replicate": 0,
+      "test_accession": "GCF_050314935.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 110892,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_024329925.1",
+      "library_id": "positive_HDE04_GCF_024329925.1__opposite_neighborhood_10x__d0__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 50,
+      "seed": 1328576181491510659,
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_024329925.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 145128,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_052117545.1",
+          "coverage": 0.5,
+          "weight": 1919430.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5,
+          "weight": 31592383.0
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_052117545.1",
+      "library_id": "positive_HDE04_GCF_052117545.1__outside_background__d0.5__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 51,
+      "seed": 9069635334445299105,
+      "target_depth": 0.5,
+      "technical_replicate": 1,
+      "test_accession": "GCF_052117545.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 111706,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_050314935.1",
+          "coverage": 0.5,
+          "weight": 1687655.5
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_050314935.1",
+      "library_id": "positive_HDE04_GCF_050314935.1__opposite_neighborhood_10x__d0.5__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 52,
+      "seed": 1030204586422046289,
+      "target_depth": 0.5,
+      "technical_replicate": 0,
+      "test_accession": "GCF_050314935.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 150754,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 10.0,
+          "weight": 33255140.0
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "fold_id": "positive_HDE04_GCF_024329925.1",
+      "library_id": "positive_HDE04_GCF_024329925.1__outside_background__d0__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 53,
+      "seed": 8905257604681119693,
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_024329925.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 110850,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_050314935.1",
+          "coverage": 0.5,
+          "weight": 1687655.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5,
+          "weight": 31592383.0
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_050314935.1",
+      "library_id": "positive_HDE04_GCF_050314935.1__outside_background__d0.5__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 54,
+      "seed": 7993687925972231504,
+      "target_depth": 0.5,
+      "technical_replicate": 0,
+      "test_accession": "GCF_050314935.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 110934,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_024329925.1",
+      "library_id": "positive_HDE04_GCF_024329925.1__opposite_neighborhood_10x__d0__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 55,
+      "seed": 1828431515596369151,
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_024329925.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 145128,
+      "v14_target_reference": null
+    },
+    {
+      "category": "strict_negative_holdout",
+      "components": [
+        {
+          "accession": "GCF_019249755.2",
+          "coverage": 10.0,
+          "weight": 40835670.0
+        }
+      ],
+      "context": "strict_negative_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "fold_id": "negative_GCF_019249755.2",
+      "library_id": "negative_GCF_019249755.2__strict_negative_10x__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 56,
+      "seed": 6381677432346775602,
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_019249755.2",
+      "truth_label": null,
+      "uniform_pairs": 136119,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_050314935.1",
+      "library_id": "positive_HDE04_GCF_050314935.1__opposite_neighborhood_10x__d0__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 57,
+      "seed": 1292261743146056114,
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_050314935.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 145128,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_024329925.1",
+          "coverage": 0.5,
+          "weight": 1807588.0
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_024329925.1",
+      "library_id": "positive_HDE04_GCF_024329925.1__opposite_neighborhood_10x__d0.5__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 58,
+      "seed": 5391554653807235239,
+      "target_depth": 0.5,
+      "technical_replicate": 1,
+      "test_accession": "GCF_024329925.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 151153,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_024329925.1",
+          "coverage": 0.25,
+          "weight": 903794.0
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.75,
+          "weight": 32423761.5
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_024329925.1",
+      "library_id": "positive_HDE04_GCF_024329925.1__outside_background__d0.25__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 59,
+      "seed": 6569921780175449889,
+      "target_depth": 0.25,
+      "technical_replicate": 0,
+      "test_accession": "GCF_024329925.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 111092,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_050314935.1",
+          "coverage": 0.1,
+          "weight": 337531.10000000003
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.9,
+          "weight": 32922588.6
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_050314935.1",
+      "library_id": "positive_HDE04_GCF_050314935.1__outside_background__d0.1__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 60,
+      "seed": 9140781766431863023,
+      "target_depth": 0.1,
+      "technical_replicate": 0,
+      "test_accession": "GCF_050314935.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 110867,
+      "v14_target_reference": null
+    },
+    {
+      "category": "strict_negative_holdout",
+      "components": [
+        {
+          "accession": "GCF_019127365.1",
+          "coverage": 10.0,
+          "weight": 40580480.0
+        }
+      ],
+      "context": "strict_negative_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "fold_id": "negative_GCF_019127365.1",
+      "library_id": "negative_GCF_019127365.1__strict_negative_10x__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 61,
+      "seed": 8333236588252369344,
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_019127365.1",
+      "truth_label": null,
+      "uniform_pairs": 135268,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_050314935.1",
+          "coverage": 0.25,
+          "weight": 843827.75
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.75,
+          "weight": 32423761.5
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_050314935.1",
+      "library_id": "positive_HDE04_GCF_050314935.1__outside_background__d0.25__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 62,
+      "seed": 6799463883265677487,
+      "target_depth": 0.25,
+      "technical_replicate": 1,
+      "test_accession": "GCF_050314935.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 110892,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_050314935.1",
+          "coverage": 0.1,
+          "weight": 337531.10000000003
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_050314935.1",
+      "library_id": "positive_HDE04_GCF_050314935.1__opposite_neighborhood_10x__d0.1__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 63,
+      "seed": 2236512286079895554,
+      "target_depth": 0.1,
+      "technical_replicate": 1,
+      "test_accession": "GCF_050314935.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 146253,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_050314935.1",
+          "coverage": 0.5,
+          "weight": 1687655.5
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.5,
+          "weight": 31592383.0
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_050314935.1",
+      "library_id": "positive_HDE04_GCF_050314935.1__outside_background__d0.5__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 64,
+      "seed": 1604104333111899335,
+      "target_depth": 0.5,
+      "technical_replicate": 1,
+      "test_accession": "GCF_050314935.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 110934,
+      "v14_target_reference": null
+    },
+    {
+      "category": "strict_negative_holdout",
+      "components": [
+        {
+          "accession": "GCF_036938395.1",
+          "coverage": 10.0,
+          "weight": 39671820.0
+        }
+      ],
+      "context": "strict_negative_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "fold_id": "negative_GCF_036938395.1",
+      "library_id": "negative_GCF_036938395.1__strict_negative_10x__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 65,
+      "seed": 7336232965829083978,
+      "target_depth": 0.0,
+      "technical_replicate": 1,
+      "test_accession": "GCF_036938395.1",
+      "truth_label": null,
+      "uniform_pairs": 132239,
+      "v14_target_reference": null
+    },
+    {
+      "category": "strict_negative_holdout",
+      "components": [
+        {
+          "accession": "GCF_026015505.1",
+          "coverage": 10.0,
+          "weight": 38895380.0
+        }
+      ],
+      "context": "strict_negative_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [],
+      "fold_id": "negative_GCF_026015505.1",
+      "library_id": "negative_GCF_026015505.1__strict_negative_10x__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 66,
+      "seed": 6081499805040276455,
+      "target_depth": 0.0,
+      "technical_replicate": 0,
+      "test_accession": "GCF_026015505.1",
+      "truth_label": null,
+      "uniform_pairs": 129651,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_050314935.1",
+          "coverage": 0.1,
+          "weight": 337531.10000000003
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_050314935.1",
+      "library_id": "positive_HDE04_GCF_050314935.1__opposite_neighborhood_10x__d0.1__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 67,
+      "seed": 6746249028391823364,
+      "target_depth": 0.1,
+      "technical_replicate": 0,
+      "test_accession": "GCF_050314935.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 146253,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_052117545.1",
+          "coverage": 0.1,
+          "weight": 383886.10000000003
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_052117545.1",
+      "library_id": "positive_HDE04_GCF_052117545.1__opposite_neighborhood_10x__d0.1__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 68,
+      "seed": 6143312429442641509,
+      "target_depth": 0.1,
+      "technical_replicate": 0,
+      "test_accession": "GCF_052117545.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 146408,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_052117545.1",
+          "coverage": 0.5,
+          "weight": 1919430.5
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_052117545.1",
+      "library_id": "positive_HDE04_GCF_052117545.1__opposite_neighborhood_10x__d0.5__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 69,
+      "seed": 8154547809351690676,
+      "target_depth": 0.5,
+      "technical_replicate": 0,
+      "test_accession": "GCF_052117545.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 151526,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_052117545.1",
+          "coverage": 0.25,
+          "weight": 959715.25
+        },
+        {
+          "accession": "GCF_019249655.2",
+          "coverage": 10.0,
+          "weight": 43538310.0
+        }
+      ],
+      "context": "opposite_neighborhood_10x",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04",
+        "HDE06"
+      ],
+      "fold_id": "positive_HDE04_GCF_052117545.1",
+      "library_id": "positive_HDE04_GCF_052117545.1__opposite_neighborhood_10x__d0.25__v16q0",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 70,
+      "seed": 6449725539423826740,
+      "target_depth": 0.25,
+      "technical_replicate": 0,
+      "test_accession": "GCF_052117545.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 148327,
+      "v14_target_reference": null
+    },
+    {
+      "category": "positive_holdout",
+      "components": [
+        {
+          "accession": "GCF_050314935.1",
+          "coverage": 0.1,
+          "weight": 337531.10000000003
+        },
+        {
+          "accession": "GCF_025151535.1",
+          "coverage": 9.9,
+          "weight": 32922588.6
+        }
+      ],
+      "context": "outside_background",
+      "control": null,
+      "error_rate": 0.002,
+      "expected_labels": [
+        "HDE04"
+      ],
+      "fold_id": "positive_HDE04_GCF_050314935.1",
+      "library_id": "positive_HDE04_GCF_050314935.1__outside_background__d0.1__v16q1",
+      "partition": "confirmatory_unseen_genome",
+      "run_order": 71,
+      "seed": 9014303295825245544,
+      "target_depth": 0.1,
+      "technical_replicate": 1,
+      "test_accession": "GCF_050314935.1",
+      "truth_label": "HDE04",
+      "uniform_pairs": 110867,
+      "v14_target_reference": null
+    }
+  ],
+  "marker_contract_sha256": "dd9b1300c1cf663ab53628fe24964364adf63c07cfbaa688c4f08e1f1f9e6a80",
+  "matched_branch_relaxation": {
+    "maximum_single_anchor_fraction": 0.5,
+    "minimum_occupied_anchors": 6,
+    "minimum_total_phased_fragments": 6
+  },
+  "parameters": {
+    "contexts": [
+      "outside_background",
+      "opposite_neighborhood_10x"
+    ],
+    "depths": [
+      0.0,
+      0.1,
+      0.25,
+      0.5
+    ],
+    "error_rate": 0.002,
+    "insert_length": 350,
+    "read_length": 150,
+    "strict_negative_coverage": 10.0,
+    "technical_seeds": 2
+  },
+  "preregistration": "docs/kmer-sphere-v16-unselected-genome-preregistration.md",
+  "production_baseline": {
+    "candidate_id": "sparse_o8_t8_c050",
+    "maximum_single_anchor_fraction": 0.5,
+    "minimum_occupied_anchors": 8,
+    "minimum_total_phased_fragments": 8,
+    "mode": "sparse_cross_anchor"
+  },
+  "promotion_gates": {
+    "maximum_flank_strict_negative_false_calls": 0,
+    "maximum_flank_target_call_losses_at_0.25_0.5x": 0,
+    "minimum_branch_false_calls_rejected_by_flank": 1,
+    "minimum_flank_half_x_genome_successes": 4
+  },
+  "schema_version": 1,
+  "scope": {
+    "confirmatory_labels": [
+      "HDE04",
+      "strict_negative"
+    ],
+    "hde06_independent_genomes": 0,
+    "production_promotion_authorized_by_v16_alone": false
+  },
+  "seed": 20260808,
+  "source_artifacts": {
+    "v14_contract_sha256": "a9c04a8b63b65c2bb98cf1d761f9a1c1caea66e7b1d43e37e4ccf82570b29334",
+    "v14_result_sha256": "1bb162d840f9d06682fc25cbada4d895b1718bd3d9327dd9a3b7bcfe4c4adb9f",
+    "v14_signatures_sha256": "75c3e46bbdf2a736774a8833213a536d6186aeb029a5df109b230eff294df1a3",
+    "v15a_contract_sha256": "d46e045f9c65a2e92971d3f007cb17130f96d8172e8943d37092535191933bfc",
+    "v15a_result_sha256": "66f66976a2e608fc2ee57bffcf85c5c846ce43536ba92fd630a8ff48f416d7ad",
+    "v15b_selection_sha256": "c6933828d5a4d1780c1823823b4631740528adc748eda41d2aee1876ed1d698b",
+    "v7_panel_sha256": "08d767506757fee92e2f275e2009200f7016c0f4a1279b1b7ff8de1f030bb86a"
+  },
+  "status": "frozen_before_v16_flank_markers_or_read_outcomes"
+}

@@ -19,6 +19,32 @@ lag of 16 bases.
 Genome coordinates and strain labels are retained only for evaluation and
 plot coloring. They are not inputs to the embedding.
 
+## Versioned strain caller
+
+V19 packages the independently validated HDE04/HDE06 branch-evidence caller as
+release `1.0.0`. Verify the frozen marker database, then call a supported PE150
+sample with explicit operating metadata:
+
+```bash
+uv sync
+uv run helixatlas-strain-caller validate-release
+uv run helixatlas-strain-caller call \
+  --r1 sample_R1.fastq.gz \
+  --r2 sample_R2.fastq.gz \
+  --reporting-target-depth 0.5 \
+  --estimated-substitution-error 0.002 \
+  --estimated-insert-size 350 \
+  --context outside_background \
+  --output sample.calls.json
+```
+
+The reporting depth is the abundance floor being assayed, not a pre-call
+estimate of the unknown strain abundance. Missing or unsupported metadata
+returns `abstain_unsupported` and suppresses calls; it is never a negative.
+Malformed or mismatched FASTQ fails without a scientific result. See the
+[release specification](docs/kmer-sphere-v19-production-release-spec.md) and
+[operator runbook](docs/operations/strain-caller-v1-runbook.md).
+
 ## Run
 
 ```bash
@@ -72,6 +98,29 @@ uv run python kmer_sphere_v12a2_data_recovery.py
 uv run python kmer_sphere_v12a3_identity_audit.py --freeze-panel
 scripts/download_v12a3_identity_panel.sh
 uv run python kmer_sphere_v12a3_identity_audit.py
+uv run python kmer_sphere_v15b_flank_continuity.py --prepare-contract
+uv run python kmer_sphere_v15b_flank_continuity.py --build-markers
+uv run python kmer_sphere_v15b_flank_continuity.py --development-only
+uv run python kmer_sphere_v15b_flank_continuity.py
+uv run python kmer_sphere_v15c_continuity_decoy.py --prepare-contract
+uv run python kmer_sphere_v15c_continuity_decoy.py
+uv run python kmer_sphere_v15d_materialized_pair_challenge.py --prepare-panel
+uv run python kmer_sphere_v15d_materialized_pair_challenge.py --extract-candidates
+uv run python kmer_sphere_v15d_materialized_pair_challenge.py --prepare-contract
+uv run python kmer_sphere_v15e_scanner_matched_pair.py --prepare-panel
+uv run python kmer_sphere_v15e_scanner_matched_pair.py --extract-candidates
+uv run python kmer_sphere_v15e_scanner_matched_pair.py --prepare-contract
+uv run python kmer_sphere_v15e_scanner_matched_pair.py
+uv run python kmer_sphere_v16_unselected_genome.py --prepare-contract
+uv run python kmer_sphere_v16_unselected_genome.py --build-markers
+uv run python kmer_sphere_v16_unselected_genome.py
+uv run python kmer_sphere_v17_robustness_envelope.py --prepare-contract
+uv run python kmer_sphere_v17_robustness_envelope.py --development-only
+uv run python kmer_sphere_v17_robustness_envelope.py
+uv run python kmer_sphere_v18_blind_validation.py --prepare-panel
+uv run python kmer_sphere_v18_blind_validation.py --materialize-blind
+uv run python kmer_sphere_v18_blind_validation.py --scan-blind
+uv run python kmer_sphere_v18_blind_validation.py --reveal
 ```
 
 Run these commands from the repository root.
@@ -183,6 +232,44 @@ Outputs:
 - `results/kmer_sphere_v12a2_acquisition_spec.json`
 - `results/kmer_sphere_v12a3_panel.json`
 - `results/kmer_sphere_v12a3_identity.json`
+- `results/kmer_sphere_v15b_flank_contract.json`
+- `results/kmer_sphere_v15b_flank_markers.json.gz`
+- `results/kmer_sphere_v15b_development.json`
+- `results/kmer_sphere_v15b_selection.json`
+- `results/kmer_sphere_v15b_heldout.json`
+- `results/kmer_sphere_v15b_flank_summary.png`
+- `results/kmer_sphere_v15c_continuity_decoy_contract.json`
+- `results/kmer_sphere_v15c_continuity_decoy_validation.json`
+- `results/kmer_sphere_v15c_continuity_decoy_summary.png`
+- `results/kmer_sphere_v15d_materialized_pair_panel.json`
+- `results/kmer_sphere_v15d_materialized_pair_inventory.json.gz`
+- `results/kmer_sphere_v15d_materialized_pair_contract.json`
+- `results/kmer_sphere_v15d_materialized_pair_validation.json`
+- `results/kmer_sphere_v15d_materialized_pair_summary.png`
+- `results/kmer_sphere_v15e_scanner_matched_pair_panel.json`
+- `results/kmer_sphere_v15e_scanner_matched_pair_inventory.json.gz`
+- `results/kmer_sphere_v15e_scanner_matched_pair_contract.json`
+- `results/kmer_sphere_v15e_scanner_matched_pair_validation.json`
+- `results/kmer_sphere_v15e_scanner_matched_pair_summary.png`
+- `results/kmer_sphere_v16_unselected_genome_contract.json`
+- `results/kmer_sphere_v16_flank_marker_contract.json`
+- `results/kmer_sphere_v16_flank_markers.json.gz`
+- `results/kmer_sphere_v16_unselected_genome_validation.json`
+- `results/kmer_sphere_v16_unselected_genome_summary.png`
+- `results/kmer_sphere_v17_robustness_contract.json`
+- `results/kmer_sphere_v17_robustness_development.json.gz`
+- `results/kmer_sphere_v17_envelope_selection.json`
+- `results/kmer_sphere_v17_robustness_validation.json.gz`
+- `results/kmer_sphere_v17_robustness_summary.json`
+- `results/kmer_sphere_v17_robustness_summary.png`
+- `results/kmer_sphere_v18_blind_panel.json`
+- `results/kmer_sphere_v18_truth_commitment.json`
+- `results/kmer_sphere_v18_blind_signatures.json.gz`
+- `results/kmer_sphere_v18_blind_scan_contract.json`
+- `results/kmer_sphere_v18_blind_calls.json`
+- `results/kmer_sphere_v18_revealed_truth.json`
+- `results/kmer_sphere_v18_blind_validation.json`
+- `results/kmer_sphere_v18_blind_validation_summary.png`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -393,3 +480,150 @@ both 10x empirical controls, and the independent string oracle matched all
 9,462 library-by-anchor counts. All closed-panel gates pass, authorizing a
 broader empirical specificity/titration stage but not terminal-strain or
 open-world claims. See `docs/kmer-sphere-v12b-findings.md`.
+
+V13a then froze a 127-assembly external-panel universe before querying ENA:
+42 current HDE04 members, five HDE06 members, 40 nearest outside-both and 40
+distance-spanning backgrounds. The server count and all 159 returned paired
+Illumina WGS rows reconciled. Twenty new exact-BioSample HDE04 units across
+three studies and ten new exact near-boundary units are available. In contrast,
+there are zero new exact or provisional-alias HDE06 units, and all three new
+distance-spanning backgrounds come from one study. Three preregistered
+biological-replication/provenance gates therefore fail and V13b is not yet
+authorized. This is a public-panel availability result; no new reads were
+downloaded and the locked signatures/caller were not run or changed. The next
+step is targeted acquisition of three new HDE06 units across two studies plus
+an independent-study background, followed by the same metadata gate. See
+`docs/kmer-sphere-v13a-findings.md`.
+
+V13a2--V13a5 then performed a count-reconciled public-data recovery without
+using or tuning the locked caller. Exact BioSample and exhaustive normalized
+alias searches recovered an independent-study outside-both background but no
+HDE06. A frozen 103-run whole-genome read screen found twelve exploratory
+HDE06-directed runs in PRJNA217052; complete reads for the top three were
+downloaded and matched ENA byte, MD5, pair-ID and pair-count provenance. All
+three de novo assemblies are usable 4.32--4.52 Mb drafts and fall inside the
+frozen HDE06 edge (d06 0.4707--0.4744; d04 0.8621--0.8650). The HDE06 unit-count
+and independent-background gates now pass. V13b remains blocked only because
+all three HDE06 units are from one study; the minimum remaining acquisition is
+one HDE06 unit from a different study. See
+`docs/kmer-sphere-v13-data-recovery-findings.md`.
+
+V13a6 then exhaustively expanded the search to the taxonomic subtree, NCBI SRA
+taxonomy expansion, current/historical species names and a refreshed 1,156-row
+assembly snapshot. The reconciled repository union grew from 159 to 169 runs:
+ten new BioSamples across four independent studies. All ten were screened with
+50,000 synchronized read pairs; every global-best reference was strict
+outside-both, best-HDE06 coverage was only 0.035--0.087 and all HDE06 margins
+were negative. This included the newly public NCBI-only `SRR37351042`, whose
+371 MB SRA object matched NCBI's byte count and MD5. No new independent-study
+HDE06 was found, so V13b remains blocked and the remaining need is unchanged.
+See `docs/kmer-sphere-v13a6-independent-study-search-findings.md`.
+
+V14 replaced the unavailable cross-study HDE06 read stratum with a controlled
+multi-genome synthetic benchmark.  It froze 22 fold-specific signatures before
+opening 540 libraries and removed each test genome from both neighborhood
+support and outside-panel exclusion.  All four non-reference HDE06 members,
+eight submitter-diverse HDE04 members and eight strict outside genomes were
+independent biological holdouts; the exact HDE04/HDE06 references were only
+process controls.  The locked `sparse_o8_t8_c050` rule detected all held-out
+genomes from 0.5x in both clean and 10x opposite-neighborhood contexts, with
+descriptive minimum reliable depths of 0.25x for HDE04, 0.25x for clean HDE06
+and 0.5x for challenged HDE06.  Neither label was called in 24 strict-negative
+libraries or 72 zero-target fold libraries.  Effective band width expanded
+smoothly with depth, supporting projection onto distributed local branch
+anchors.  The complete frozen gate passed, authorizing a separately frozen
+flank-aware/materialized-read validation but not terminal-strain or open-world
+claims.  See `docs/kmer-sphere-v14-genome-holdout-findings.md`.
+
+V15a then transported selected leakage-free V14 folds through 136 explicitly
+materialized gzip PE150 libraries containing 17,722,042 read pairs.  All
+manifest and parsed pair totals, fold-specific anchor counts, band metrics and
+calls matched exactly; a complete second disk scan again reproduced every
+count with 0.444 GB peak RSS.  The materialized caller agreed with 102/106
+frozen V14 robust-call/abstain predictions.  All four disagreements were 0.25x
+abstentions with only three to seven occupied anchors, demonstrating stochastic
+movement near the locked eight-anchor boundary rather than cross-neighborhood
+confusion.  All selected genomes called in both seeds at 0.5x in clean and 10x
+opposite-neighborhood contexts; 32 zero-target and eight strict-negative
+libraries remained silent for the absent target.  Every frozen gate passed,
+authorizing a separately frozen flank-aware V15b while leaving terminal-strain
+and open-world claims unsupported.  See
+`docs/kmer-sphere-v15a-materialized-holdout-findings.md`.
+
+V15b then froze a genome-stratified 68/68 development/heldout split and built
+fold-specific shared markers in the immediate left and right flanks of each V14
+branch anchor without using the test genome.  The selected composite rule raised
+heldout 0.25x target calls from 11/16 to 14/16, retained 16/16 at 0.5x and made
+no calls in zero-depth or strict-negative controls; all 136 baseline branch
+vectors exactly reproduced V15a.  However, a matched branch-only six-anchor
+ablation also scored 14/16 at heldout 0.25x.  Flanks vetoed only one asymmetric
+true-positive 0.1x call, so their independent value is not established and the
+locked eight-anchor caller/0.5x operating point remain unchanged.  See
+`docs/kmer-sphere-v15b-flank-continuity-findings.md`.
+
+V15c then isolated pair topology in 24 independently seeded anchor-set blocks.
+Matched branch relaxation called all 120 six/seven-anchor synthetic libraries;
+the flank composite rejected all 96 anchor-only, one-sided or balanced-but-
+unlinked constructs and retained all 24 balanced same-pair controls.  The
+strongest comparison preserved both branch and flank sequence density while
+changing only whether they occupied the same read pair, proving that the feature
+uses pair-level continuity rather than library-wide flank density.  Because these
+are controlled mechanism constructs rather than natural genomes, the production
+caller remains unchanged.  See
+`docs/kmer-sphere-v15c-continuity-decoy-findings.md`.
+
+V15d then attempted to transport the V15c mate-perturbation mechanism into the
+16 heldout V15a 0.5x gzip FASTQs.  It preregistered a strict eligibility rule:
+the complete branch had to phase in one mate and the left/right side-flank link
+had to come exclusively from the opposite mate.  Scanning 2,116,608 pairs found
+137 eligible anchor/side opportunities, but only 12/16 source FASTQs supplied
+six distinct anchors balanced three per side.  The frozen 16/16 feasibility gate
+therefore failed and mate perturbation/caller comparison was not performed.  The
+result shows strict cross-mate continuity is not stable at 0.5x and must not be
+confused with V15b's broader same-pair link metric.  See
+`docs/kmer-sphere-v15d-materialized-pair-challenge-findings.md`.
+
+V15e then tested that broader deployed definition directly.  Scanning the same
+2,116,608 pairs recovered 219 exact same-pair candidates spanning at least eight
+anchors in every source; all 16/16 FASTQs and all 8/8 genome-by-context cells
+supported a frozen six-anchor mate derangement.  Across 16 paired mini-libraries,
+branch-only o6/t6 called both intact and deranged arms 8/8, whereas the flank
+composite called intact pairs 8/8 and identically composed mate-deranged pairs 0/8.
+Complete branch vectors and unordered read multisets matched in every block, with
+no absent-label calls.  This closes the V15d definition mismatch and proves the
+implemented feature is mate-association-sensitive on materialized reads, but the
+outcome-selected construction does not estimate natural accuracy and does not
+authorize caller promotion.  See
+`docs/kmer-sphere-v15e-scanner-matched-pair-findings.md`.
+
+V16 then evaluated the frozen rules on four previously unseen HDE04 genomes and
+four previously unseen strict negatives without selecting reads, pairs, anchors or
+libraries by outcome.  All 72 whole-genome libraries and 9,349,202 read pairs
+reconciled exactly.  Branch-only o6/t6 and the flank composite made identical target
+calls at every depth (6/16 at 0.1x, 15/16 at 0.25x and 16/16 at 0.5x) and both made
+zero calls in eight 10x strict-negative libraries.  Because the flank rule rejected
+no branch-only false call, its frozen independent-specificity gate failed.  The
+production `sparse_o8_t8_c050` architecture remains unchanged and V17 should
+characterize that retained caller rather than tune flank thresholds.  See
+`docs/kmer-sphere-v16-unselected-genome-findings.md`.
+
+V17 then froze an operating envelope for the retained production caller across
+7,488 factor-grid libraries.  Development selected PE150, depth >=0.5x, error <=2%
+and inserts 250/350/500 bp in both background contexts.  The locked envelope then
+passed one-time heldout validation: all 288 positive genome/factor cells met the
+6/8-seed criterion and 288 strict-negative libraries remained silent.  Every 0.5x
+and 1x heldout stress cell achieved 100% genome success, whereas 0.25x ranged from
+62.5% to 100% and 0.1x failed throughout.  Inputs outside the confirmed envelope
+must therefore abstain as unsupported.  The caller itself remains unchanged and is
+authorized to advance to blind validation, not direct production.  See
+`docs/kmer-sphere-v17-robustness-envelope-findings.md`.
+
+V18 then froze 27 opaque units and committed all 67 blind-library calls before truth
+reveal.  The independent panel passed 8/8 new HDE04 genomes and 16/16 new nearest
+outside-neighborhood genomes, with Wilson 95% lower bounds of 0.676 and 0.806.
+Public real-read controls called both HDE06 isolates and rejected the outside strain.
+All 7,887,540 read pairs, truth commitments and resource gates reconciled, with no
+caller or envelope change.  The result authorizes productionization inside the V17
+envelope, while retaining limitations from the small panel, wide intervals and lack
+of a new independent HDE06 genome.  See
+`docs/kmer-sphere-v18-blind-validation-findings.md`.
