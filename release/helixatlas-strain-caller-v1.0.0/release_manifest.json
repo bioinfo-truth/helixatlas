@@ -1,0 +1,40 @@
+{
+  "artifacts": {
+    "helixatlas_caller/data/marker_database.json.gz": {
+      "bytes": 139712,
+      "sha256": "f31859d5ac5e4d586b5586a20d4cb3b516505b9907348f544f02350cfcff6907"
+    },
+    "helixatlas_caller/data/monitoring_spec.json": {
+      "bytes": 575,
+      "sha256": "cfb0cdeae412dd5afe6a424fc4112b6e722fbc18ae11039665bf2aa894c7ff44"
+    },
+    "helixatlas_caller/data/output_schema.json": {
+      "bytes": 1235,
+      "sha256": "70ca4eb3419a8b04841eb5cde8491fd108d758b593924393a090a3de389b6379"
+    },
+    "helixatlas_caller/data/release_spec.json": {
+      "bytes": 1889,
+      "sha256": "0f63426ad4a3480962f64d3791ee5dea8a2d0b1f93182d1b764f9d2cd2c43afc"
+    },
+    "tests/fixtures/v19/negative_R1.fastq": {
+      "bytes": 2544,
+      "sha256": "31646ee77cc51bcc859210fc22ecca4e298819e74fbcb2fad015ccfc76f0bdeb"
+    },
+    "tests/fixtures/v19/negative_R2.fastq": {
+      "bytes": 2544,
+      "sha256": "37c8b2c5150febaddd7ca22d34dc8197d30f70b38d3b3ba8f86072015c1a59d7"
+    },
+    "tests/fixtures/v19/positive_HDE04_R1.fastq": {
+      "bytes": 2544,
+      "sha256": "6e10f72122776123e9d3fcfb146c34766e4ee21d4c86f1dbffe2eacb8c955fec"
+    },
+    "tests/fixtures/v19/positive_HDE04_R2.fastq": {
+      "bytes": 2544,
+      "sha256": "1e1c57d63289740be3d7f60dbea3025cda69e9a3773d429a9a190da9672f8a4c"
+    }
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/7",
+  "release_tag": "strain-caller-v1.0.0",
+  "release_version": "1.0.0",
+  "schema_version": 1
+}

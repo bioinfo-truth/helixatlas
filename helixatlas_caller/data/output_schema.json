@@ -1,0 +1,64 @@
+{
+  "$id": "https://github.com/bioinfo-truth/helixatlas/releases/strain-caller-v1.0.0/output-schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "caller_id": {
+      "const": "sparse_o8_t8_c050"
+    },
+    "calls": {
+      "items": {
+        "enum": [
+          "HDE04",
+          "HDE06"
+        ]
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "evidence": {
+      "type": "object"
+    },
+    "nonzero_anchor_counts": {
+      "type": "object"
+    },
+    "qc": {
+      "type": "object"
+    },
+    "raw_candidate_calls": {
+      "items": {
+        "enum": [
+          "HDE04",
+          "HDE06"
+        ]
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "release_version": {
+      "const": "1.0.0"
+    },
+    "schema_version": {
+      "const": "1.0"
+    },
+    "status": {
+      "enum": [
+        "complete",
+        "abstain_unsupported"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "release_version",
+    "caller_id",
+    "status",
+    "calls",
+    "raw_candidate_calls",
+    "evidence",
+    "nonzero_anchor_counts",
+    "qc"
+  ],
+  "title": "HelixAtlas strain caller result",
+  "type": "object"
+}

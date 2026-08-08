@@ -1,0 +1,19 @@
+{
+  "alert_response": "quarantine affected batch, verify metadata and checksums, then follow rollback runbook",
+  "baseline_policy": "site-specific baseline required; V18 enriched validation rates are not a deployment baseline",
+  "maximum_absolute_call_rate_shift": 0.2,
+  "maximum_unsupported_fraction": 0.1,
+  "release_version": "1.0.0",
+  "required_dimensions": [
+    "status",
+    "unsupported_reason",
+    "release_version",
+    "caller_id",
+    "context",
+    "insert_size",
+    "substitution_error",
+    "target_depth",
+    "read_length"
+  ],
+  "schema_version": 1
+}

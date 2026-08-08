@@ -1,0 +1,50 @@
+{
+  "artifacts": {
+    "marker_database_sha256": "f31859d5ac5e4d586b5586a20d4cb3b516505b9907348f544f02350cfcff6907",
+    "monitoring_spec_sha256": "cfb0cdeae412dd5afe6a424fc4112b6e722fbc18ae11039665bf2aa894c7ff44",
+    "output_schema_sha256": "70ca4eb3419a8b04841eb5cde8491fd108d758b593924393a090a3de389b6379"
+  },
+  "caller": {
+    "candidate_id": "sparse_o8_t8_c050",
+    "maximum_single_anchor_fraction": 0.5,
+    "minimum_occupied_anchors": 8,
+    "minimum_total_phased_fragments": 8,
+    "mode": "sparse_cross_anchor"
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/7",
+  "operating_envelope": {
+    "caller_id": "sparse_o8_t8_c050",
+    "maximum_substitution_error": 0.02,
+    "minimum_target_depth": 0.5,
+    "outside_envelope_action": "abstain_unsupported",
+    "read_length": 150,
+    "supported_contexts": [
+      "outside_background",
+      "opposite_neighborhood_10x"
+    ],
+    "supported_insert_sizes": [
+      250,
+      350,
+      500
+    ]
+  },
+  "output_schema_version": "1.0",
+  "outside_envelope_semantics": "calls suppressed; status abstain_unsupported; not a negative",
+  "release_tag": "strain-caller-v1.0.0",
+  "release_version": "1.0.0",
+  "schema_version": 1,
+  "source_artifacts": {
+    "v17_summary_sha256": "3d36583d19f0ed923c2f5d68dea405d91f7ea96df838029ffe4092fd016a454c",
+    "v18_result_sha256": "e60b240bd721209e893fcdde181af04e21e6a0d1698f79af0dc7c72190bfeabe",
+    "v8_panel_sha256": "d71ca0e551f2b1631bc0c7964edbf5d6316076e8ddae712d889b7d187d350393",
+    "v8b_selection_sha256": "ac523f4bd1853464f59b284abea4277847b520623e639c48268dc6e9e0b6534c"
+  },
+  "status": "frozen_before_release_regression_and_benchmark",
+  "validation_evidence": {
+    "v18_all_pass": true,
+    "v18_independent_negative_genomes": 16,
+    "v18_independent_positive_genomes": 8,
+    "v18_real_negative_controls": 1,
+    "v18_real_positive_controls": 2
+  }
+}

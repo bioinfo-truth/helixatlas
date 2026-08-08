@@ -18,6 +18,7 @@ data/v13a6/
 data/v15a/
 data/v16/
 data/v18/
+dist/
 results/kmer_sphere_v10_refseq_assembly_summary.txt
 
 # Repeated sensitivity-run artifacts; top-level summaries remain tracked
