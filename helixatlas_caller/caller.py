@@ -78,12 +78,14 @@ def _read_record(handle: TextIO, path: Path, record_number: int) -> tuple[str, s
 
 
 def _read_identity(header: str) -> tuple[str, str | None]:
-    token = header[1:].split(maxsplit=1)[0]
+    fields = header[1:].split()
+    token = fields[0]
+    whitespace_mate = fields[1][0] if len(fields) > 1 and len(fields[1]) > 1 and fields[1][0] in "12" and fields[1][1] == ":" else None
     if token.endswith("/1"):
-        return token[:-2], "1"
+        return token[:-2], "1" if whitespace_mate in (None, "1") else "invalid"
     if token.endswith("/2"):
-        return token[:-2], "2"
-    return token, None
+        return token[:-2], "2" if whitespace_mate in (None, "2") else "invalid"
+    return token, whitespace_mate
 
 
 def _iter_fastq_pairs(
@@ -286,7 +288,7 @@ def _envelope_reasons(
     contract: dict[str, Any],
     *,
     read_lengths: set[int],
-    estimated_target_depth: float | None,
+    reporting_target_depth: float | None,
     estimated_substitution_error: float | None,
     estimated_insert_size: int | None,
     context: str | None,
@@ -294,10 +296,10 @@ def _envelope_reasons(
     reasons = []
     if read_lengths != {contract["read_length"]}:
         reasons.append("read_length_outside_validated_envelope")
-    if estimated_target_depth is None:
-        reasons.append("target_depth_missing")
-    elif estimated_target_depth < contract["minimum_target_depth"]:
-        reasons.append("target_depth_below_validated_minimum")
+    if reporting_target_depth is None:
+        reasons.append("reporting_target_depth_missing")
+    elif reporting_target_depth < contract["minimum_target_depth"]:
+        reasons.append("reporting_target_depth_below_validated_minimum")
     if estimated_substitution_error is None:
         reasons.append("substitution_error_missing")
     elif estimated_substitution_error < 0 or estimated_substitution_error > contract["maximum_substitution_error"]:
@@ -317,7 +319,7 @@ def analyze_fastq(
     r1: str | Path,
     r2: str | Path,
     *,
-    estimated_target_depth: float | None = None,
+    reporting_target_depth: float | None = None,
     estimated_substitution_error: float | None = None,
     estimated_insert_size: int | None = None,
     context: str | None = None,
@@ -326,8 +328,11 @@ def analyze_fastq(
 ) -> dict[str, Any]:
     """Analyze PE150 FASTQ and suppress calls outside the frozen V17 envelope.
 
-    Depth, substitution error, insert size, and context are declared upstream
-    metadata. This caller validates their bounds but does not infer them.
+    The reporting target-depth floor, substitution error, insert size, and
+    context are declared upstream metadata. The depth field is the abundance
+    threshold at which the operator wants a report, not an estimate of the
+    unknown organism's actual abundance. This caller validates these fields'
+    bounds but does not infer them.
     """
     r1_path, r2_path = Path(r1), Path(r2)
     if not r1_path.is_file() or not r2_path.is_file():
@@ -368,7 +373,7 @@ def analyze_fastq(
     reasons = _envelope_reasons(
         spec["operating_envelope"],
         read_lengths=read_lengths,
-        estimated_target_depth=estimated_target_depth,
+        reporting_target_depth=reporting_target_depth,
         estimated_substitution_error=estimated_substitution_error,
         estimated_insert_size=estimated_insert_size,
         context=context,
@@ -392,7 +397,7 @@ def analyze_fastq(
             "scanner_eligible": scanner_eligible,
             "metadata_provenance": "operator_declared_not_inferred",
             "declared": {
-                "estimated_target_depth": estimated_target_depth,
+                "reporting_target_depth": reporting_target_depth,
                 "estimated_substitution_error": estimated_substitution_error,
                 "estimated_insert_size": estimated_insert_size,
                 "context": context,

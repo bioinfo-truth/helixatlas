@@ -13,7 +13,7 @@ V19 packages the unchanged V18-validated `sparse_o8_t8_c050` caller. It does not
 - Release: `1.0.0`; output schema: `1.0`.
 - Targets: HDE04 and HDE06.
 - Evidence: at least eight occupied branch anchors, at least eight total phased fragments, and no anchor contributing more than 50% of support.
-- Supported inputs: paired-end 150 bp; declared target depth at least 0.5x; declared substitution error from 0 through 2%; declared insert size exactly 250, 350, or 500 bp; context `outside_background` or `opposite_neighborhood_10x`.
+- Supported inputs: paired-end 150 bp; declared reporting target-depth floor at least 0.5x; declared substitution error from 0 through 2%; declared insert size exactly 250, 350, or 500 bp; context `outside_background` or `opposite_neighborhood_10x`. The reporting floor is the abundance threshold being assayed, not a circular estimate of the unknown organism's true abundance.
 - Any missing or unsupported operating metadata suppresses calls and returns `abstain_unsupported`. It must never be interpreted as a negative.
 - Declared operating metadata are validated, not inferred. Upstream provenance remains an operator responsibility.
 - Malformed, truncated, empty, count-mismatched, or identifier-mismatched paired FASTQ is an input error, not an abstention or negative.

@@ -12,7 +12,7 @@
     "context",
     "insert_size",
     "substitution_error",
-    "target_depth",
+    "reporting_target_depth",
     "read_length"
   ],
   "schema_version": 1

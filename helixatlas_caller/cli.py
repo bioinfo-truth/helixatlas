@@ -42,7 +42,11 @@ def _parser() -> argparse.ArgumentParser:
     call = subparsers.add_parser("call", help="call HDE04/HDE06 from paired FASTQ")
     call.add_argument("--r1", required=True)
     call.add_argument("--r2", required=True)
-    call.add_argument("--estimated-target-depth", type=float)
+    call.add_argument(
+        "--reporting-target-depth",
+        type=float,
+        help="abundance reporting floor, not an estimate of unknown true abundance",
+    )
     call.add_argument("--estimated-substitution-error", type=float)
     call.add_argument("--estimated-insert-size", type=int)
     call.add_argument("--context", choices=("outside_background", "opposite_neighborhood_10x"))
@@ -76,7 +80,7 @@ def main(argv: list[str] | None = None) -> int:
             result = analyze_fastq(
                 args.r1,
                 args.r2,
-                estimated_target_depth=args.estimated_target_depth,
+                reporting_target_depth=args.reporting_target_depth,
                 estimated_substitution_error=args.estimated_substitution_error,
                 estimated_insert_size=args.estimated_insert_size,
                 context=args.context,

@@ -5,8 +5,8 @@
       "sha256": "f31859d5ac5e4d586b5586a20d4cb3b516505b9907348f544f02350cfcff6907"
     },
     "helixatlas_caller/data/monitoring_spec.json": {
-      "bytes": 575,
-      "sha256": "cfb0cdeae412dd5afe6a424fc4112b6e722fbc18ae11039665bf2aa894c7ff44"
+      "bytes": 585,
+      "sha256": "a59e334ab76bb81d31036b5eacba358629ab39b2984636e563efa42b3599d445"
     },
     "helixatlas_caller/data/output_schema.json": {
       "bytes": 1235,
@@ -14,7 +14,7 @@
     },
     "helixatlas_caller/data/release_spec.json": {
       "bytes": 1889,
-      "sha256": "0f63426ad4a3480962f64d3791ee5dea8a2d0b1f93182d1b764f9d2cd2c43afc"
+      "sha256": "188ff256dd629df24d7ed2ca26999a9c7831ce7e75d3aab59bcc670e2b26e4ac"
     },
     "tests/fixtures/v19/negative_R1.fastq": {
       "bytes": 2544,
