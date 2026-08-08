@@ -1,0 +1,2092 @@
+{
+  "experiment": "kmer_sphere_v18_blind_calls",
+  "libraries": [
+    {
+      "blind_fold_id": "blind_fold_B019_371eea5e4635",
+      "blind_id": "B019_371eea5e4635",
+      "calls": [],
+      "expected_pairs": 137714,
+      "library_id": "B019_371eea5e4635__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 137714,
+      "run_order": 0,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B025_34808fde1471",
+      "blind_id": "B025_34808fde1471",
+      "calls": [
+        "HDE06"
+      ],
+      "expected_pairs": 6879,
+      "library_id": "B025_34808fde1471__REAL",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 12,
+          "anchors_with_repeated_support": 2,
+          "effective_anchor_count": 10.88888888888889,
+          "maximum_single_anchor_fraction": 0.14285714285714285,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.3194382824999699,
+          "total_phased_fragments": 14
+        }
+      },
+      "parsed_pairs": 6879,
+      "run_order": 1,
+      "source_type": "real_modality_control"
+    },
+    {
+      "blind_fold_id": "blind_fold_B009_9ec3a4b3b1d8",
+      "blind_id": "B009_9ec3a4b3b1d8",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 111854,
+      "library_id": "B009_9ec3a4b3b1d8__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 15,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 15.0,
+          "maximum_single_anchor_fraction": 0.06666666666666667,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "total_phased_fragments": 15
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111854,
+      "run_order": 2,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B011_c56feecccd45",
+      "blind_id": "B011_c56feecccd45",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 112208,
+      "library_id": "B011_c56feecccd45__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 16,
+          "anchors_with_repeated_support": 3,
+          "effective_anchor_count": 14.44,
+          "maximum_single_anchor_fraction": 0.10526315789473684,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.3286841051788631,
+          "total_phased_fragments": 19
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 112208,
+      "run_order": 3,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B026_38f39f66bd04",
+      "blind_id": "B026_38f39f66bd04",
+      "calls": [],
+      "expected_pairs": 126896,
+      "library_id": "B026_38f39f66bd04__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 126896,
+      "run_order": 4,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B023_632bf1e49319",
+      "blind_id": "B023_632bf1e49319",
+      "calls": [],
+      "expected_pairs": 137768,
+      "library_id": "B023_632bf1e49319__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 137768,
+      "run_order": 5,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B011_c56feecccd45",
+      "blind_id": "B011_c56feecccd45",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 112208,
+      "library_id": "B011_c56feecccd45__L3",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 14,
+          "anchors_with_repeated_support": 4,
+          "effective_anchor_count": 11.64516129032258,
+          "maximum_single_anchor_fraction": 0.15789473684210525,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.4496844076482911,
+          "total_phased_fragments": 19
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 112208,
+      "run_order": 6,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B005_c6824acb50a8",
+      "blind_id": "B005_c6824acb50a8",
+      "calls": [],
+      "expected_pairs": 123084,
+      "library_id": "B005_c6824acb50a8__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 123084,
+      "run_order": 7,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B001_33e24b3c2f84",
+      "blind_id": "B001_33e24b3c2f84",
+      "calls": [],
+      "expected_pairs": 122590,
+      "library_id": "B001_33e24b3c2f84__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 122590,
+      "run_order": 8,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B022_12c5677ddba1",
+      "blind_id": "B022_12c5677ddba1",
+      "calls": [],
+      "expected_pairs": 128851,
+      "library_id": "B022_12c5677ddba1__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 128851,
+      "run_order": 9,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B023_632bf1e49319",
+      "blind_id": "B023_632bf1e49319",
+      "calls": [],
+      "expected_pairs": 137768,
+      "library_id": "B023_632bf1e49319__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 137768,
+      "run_order": 10,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B015_a433c9d6204e",
+      "blind_id": "B015_a433c9d6204e",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 111581,
+      "library_id": "B015_a433c9d6204e__L2",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 25,
+          "anchors_with_repeated_support": 1,
+          "effective_anchor_count": 22.09090909090909,
+          "maximum_single_anchor_fraction": 0.1111111111111111,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.3628873693012116,
+          "total_phased_fragments": 27
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111581,
+      "run_order": 11,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B008_ba28fca370c1",
+      "blind_id": "B008_ba28fca370c1",
+      "calls": [
+        "HDE06"
+      ],
+      "expected_pairs": 6870,
+      "library_id": "B008_ba28fca370c1__REAL",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 12,
+          "anchors_with_repeated_support": 4,
+          "effective_anchor_count": 10.666666666666666,
+          "maximum_single_anchor_fraction": 0.125,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.3535533905932738,
+          "total_phased_fragments": 16
+        }
+      },
+      "parsed_pairs": 6870,
+      "run_order": 12,
+      "source_type": "real_modality_control"
+    },
+    {
+      "blind_fold_id": "blind_fold_B003_677a737d3eff",
+      "blind_id": "B003_677a737d3eff",
+      "calls": [],
+      "expected_pairs": 129651,
+      "library_id": "B003_677a737d3eff__REAL",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 129651,
+      "run_order": 13,
+      "source_type": "real_modality_control"
+    },
+    {
+      "blind_fold_id": "blind_fold_B006_8434fd26b686",
+      "blind_id": "B006_8434fd26b686",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 112086,
+      "library_id": "B006_8434fd26b686__L2",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 13,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 13.0,
+          "maximum_single_anchor_fraction": 0.07692307692307693,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "total_phased_fragments": 13
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 112086,
+      "run_order": 14,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B011_c56feecccd45",
+      "blind_id": "B011_c56feecccd45",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 112208,
+      "library_id": "B011_c56feecccd45__L2",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 19,
+          "anchors_with_repeated_support": 2,
+          "effective_anchor_count": 17.64,
+          "maximum_single_anchor_fraction": 0.09523809523809523,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.2776643759450143,
+          "total_phased_fragments": 21
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 112208,
+      "run_order": 15,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B018_c822b0406a99",
+      "blind_id": "B018_c822b0406a99",
+      "calls": [],
+      "expected_pairs": 133179,
+      "library_id": "B018_c822b0406a99__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 133179,
+      "run_order": 16,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B015_a433c9d6204e",
+      "blind_id": "B015_a433c9d6204e",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 111581,
+      "library_id": "B015_a433c9d6204e__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 26,
+          "anchors_with_repeated_support": 3,
+          "effective_anchor_count": 22.5,
+          "maximum_single_anchor_fraction": 0.1,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.3944053188733078,
+          "total_phased_fragments": 30
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111581,
+      "run_order": 17,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B024_a0b7212db5ea",
+      "blind_id": "B024_a0b7212db5ea",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 111828,
+      "library_id": "B024_a0b7212db5ea__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 18,
+          "anchors_with_repeated_support": 3,
+          "effective_anchor_count": 16.333333333333332,
+          "maximum_single_anchor_fraction": 0.09523809523809523,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.31943828249996986,
+          "total_phased_fragments": 21
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111828,
+      "run_order": 18,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B004_0ebc9e7d08d8",
+      "blind_id": "B004_0ebc9e7d08d8",
+      "calls": [],
+      "expected_pairs": 122559,
+      "library_id": "B004_0ebc9e7d08d8__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 122559,
+      "run_order": 19,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B027_023e068d3c96",
+      "blind_id": "B027_023e068d3c96",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 111312,
+      "library_id": "B027_023e068d3c96__L2",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 18,
+          "anchors_with_repeated_support": 4,
+          "effective_anchor_count": 16.133333333333333,
+          "maximum_single_anchor_fraction": 0.09090909090909091,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.34015067152490375,
+          "total_phased_fragments": 22
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111312,
+      "run_order": 20,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B013_0c249264351a",
+      "blind_id": "B013_0c249264351a",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 110922,
+      "library_id": "B013_0c249264351a__L3",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 26,
+          "anchors_with_repeated_support": 7,
+          "effective_anchor_count": 23.170212765957448,
+          "maximum_single_anchor_fraction": 0.06060606060606061,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.3494715937779029,
+          "total_phased_fragments": 33
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 110922,
+      "run_order": 21,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B017_751708295d5b",
+      "blind_id": "B017_751708295d5b",
+      "calls": [],
+      "expected_pairs": 135656,
+      "library_id": "B017_751708295d5b__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 135656,
+      "run_order": 22,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B010_a2e508116926",
+      "blind_id": "B010_a2e508116926",
+      "calls": [],
+      "expected_pairs": 133494,
+      "library_id": "B010_a2e508116926__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 133494,
+      "run_order": 23,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B013_0c249264351a",
+      "blind_id": "B013_0c249264351a",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 110922,
+      "library_id": "B013_0c249264351a__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 20,
+          "anchors_with_repeated_support": 3,
+          "effective_anchor_count": 18.24137931034483,
+          "maximum_single_anchor_fraction": 0.08695652173913043,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.31049688819751525,
+          "total_phased_fragments": 23
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 110922,
+      "run_order": 24,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B007_6e64307d7927",
+      "blind_id": "B007_6e64307d7927",
+      "calls": [],
+      "expected_pairs": 141877,
+      "library_id": "B007_6e64307d7927__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 141877,
+      "run_order": 25,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B009_9ec3a4b3b1d8",
+      "blind_id": "B009_9ec3a4b3b1d8",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 111854,
+      "library_id": "B009_9ec3a4b3b1d8__L3",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 18,
+          "anchors_with_repeated_support": 2,
+          "effective_anchor_count": 15.206896551724139,
+          "maximum_single_anchor_fraction": 0.14285714285714285,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.42857142857142855,
+          "total_phased_fragments": 21
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111854,
+      "run_order": 26,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B016_6446f1254285",
+      "blind_id": "B016_6446f1254285",
+      "calls": [],
+      "expected_pairs": 135680,
+      "library_id": "B016_6446f1254285__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 135680,
+      "run_order": 27,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B014_5ac9dfa4e414",
+      "blind_id": "B014_5ac9dfa4e414",
+      "calls": [],
+      "expected_pairs": 127691,
+      "library_id": "B014_5ac9dfa4e414__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 127691,
+      "run_order": 28,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B013_0c249264351a",
+      "blind_id": "B013_0c249264351a",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 110922,
+      "library_id": "B013_0c249264351a__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 25,
+          "anchors_with_repeated_support": 8,
+          "effective_anchor_count": 22.224489795918366,
+          "maximum_single_anchor_fraction": 0.06060606060606061,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.3533910239300182,
+          "total_phased_fragments": 33
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 110922,
+      "run_order": 29,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B016_6446f1254285",
+      "blind_id": "B016_6446f1254285",
+      "calls": [],
+      "expected_pairs": 135680,
+      "library_id": "B016_6446f1254285__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 135680,
+      "run_order": 30,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B013_0c249264351a",
+      "blind_id": "B013_0c249264351a",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 110922,
+      "library_id": "B013_0c249264351a__L2",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 28,
+          "anchors_with_repeated_support": 6,
+          "effective_anchor_count": 23.142857142857142,
+          "maximum_single_anchor_fraction": 0.08333333333333333,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.45812284729085107,
+          "total_phased_fragments": 36
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 110922,
+      "run_order": 31,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B022_12c5677ddba1",
+      "blind_id": "B022_12c5677ddba1",
+      "calls": [],
+      "expected_pairs": 128851,
+      "library_id": "B022_12c5677ddba1__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 128851,
+      "run_order": 32,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B009_9ec3a4b3b1d8",
+      "blind_id": "B009_9ec3a4b3b1d8",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 111854,
+      "library_id": "B009_9ec3a4b3b1d8__L2",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 20,
+          "anchors_with_repeated_support": 4,
+          "effective_anchor_count": 18.0,
+          "maximum_single_anchor_fraction": 0.08333333333333333,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.33333333333333337,
+          "total_phased_fragments": 24
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111854,
+      "run_order": 33,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B007_6e64307d7927",
+      "blind_id": "B007_6e64307d7927",
+      "calls": [],
+      "expected_pairs": 141877,
+      "library_id": "B007_6e64307d7927__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 141877,
+      "run_order": 34,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B011_c56feecccd45",
+      "blind_id": "B011_c56feecccd45",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 112208,
+      "library_id": "B011_c56feecccd45__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 14,
+          "anchors_with_repeated_support": 1,
+          "effective_anchor_count": 13.235294117647058,
+          "maximum_single_anchor_fraction": 0.13333333333333333,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.2403700850309326,
+          "total_phased_fragments": 15
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 112208,
+      "run_order": 35,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B012_a58e03bac0d1",
+      "blind_id": "B012_a58e03bac0d1",
+      "calls": [],
+      "expected_pairs": 127868,
+      "library_id": "B012_a58e03bac0d1__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 127868,
+      "run_order": 36,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B027_023e068d3c96",
+      "blind_id": "B027_023e068d3c96",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 111312,
+      "library_id": "B027_023e068d3c96__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 24,
+          "anchors_with_repeated_support": 5,
+          "effective_anchor_count": 21.564102564102566,
+          "maximum_single_anchor_fraction": 0.06896551724137931,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.33609635671755056,
+          "total_phased_fragments": 29
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111312,
+      "run_order": 37,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B002_c0491dfc0795",
+      "blind_id": "B002_c0491dfc0795",
+      "calls": [],
+      "expected_pairs": 128843,
+      "library_id": "B002_c0491dfc0795__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 128843,
+      "run_order": 38,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B020_a5b19816241d",
+      "blind_id": "B020_a5b19816241d",
+      "calls": [],
+      "expected_pairs": 122572,
+      "library_id": "B020_a5b19816241d__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 122572,
+      "run_order": 39,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B017_751708295d5b",
+      "blind_id": "B017_751708295d5b",
+      "calls": [],
+      "expected_pairs": 135656,
+      "library_id": "B017_751708295d5b__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 135656,
+      "run_order": 40,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B006_8434fd26b686",
+      "blind_id": "B006_8434fd26b686",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 112086,
+      "library_id": "B006_8434fd26b686__L3",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 21,
+          "anchors_with_repeated_support": 5,
+          "effective_anchor_count": 18.77777777777778,
+          "maximum_single_anchor_fraction": 0.07692307692307693,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.3440104580768907,
+          "total_phased_fragments": 26
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 112086,
+      "run_order": 41,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B026_38f39f66bd04",
+      "blind_id": "B026_38f39f66bd04",
+      "calls": [],
+      "expected_pairs": 126896,
+      "library_id": "B026_38f39f66bd04__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 126896,
+      "run_order": 42,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B014_5ac9dfa4e414",
+      "blind_id": "B014_5ac9dfa4e414",
+      "calls": [],
+      "expected_pairs": 127691,
+      "library_id": "B014_5ac9dfa4e414__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 127691,
+      "run_order": 43,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B012_a58e03bac0d1",
+      "blind_id": "B012_a58e03bac0d1",
+      "calls": [],
+      "expected_pairs": 127868,
+      "library_id": "B012_a58e03bac0d1__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 127868,
+      "run_order": 44,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B015_a433c9d6204e",
+      "blind_id": "B015_a433c9d6204e",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 111581,
+      "library_id": "B015_a433c9d6204e__L3",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 23,
+          "anchors_with_repeated_support": 6,
+          "effective_anchor_count": 19.565217391304348,
+          "maximum_single_anchor_fraction": 0.1,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.4189935029992179,
+          "total_phased_fragments": 30
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111581,
+      "run_order": 45,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B024_a0b7212db5ea",
+      "blind_id": "B024_a0b7212db5ea",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 111828,
+      "library_id": "B024_a0b7212db5ea__L3",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 18,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 18.0,
+          "maximum_single_anchor_fraction": 0.05555555555555555,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "total_phased_fragments": 18
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111828,
+      "run_order": 46,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B019_371eea5e4635",
+      "blind_id": "B019_371eea5e4635",
+      "calls": [],
+      "expected_pairs": 137714,
+      "library_id": "B019_371eea5e4635__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 137714,
+      "run_order": 47,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B021_9f486331f72b",
+      "blind_id": "B021_9f486331f72b",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 111083,
+      "library_id": "B021_9f486331f72b__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 20,
+          "anchors_with_repeated_support": 2,
+          "effective_anchor_count": 17.06451612903226,
+          "maximum_single_anchor_fraction": 0.13043478260869565,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.41475617452910685,
+          "total_phased_fragments": 23
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111083,
+      "run_order": 48,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B009_9ec3a4b3b1d8",
+      "blind_id": "B009_9ec3a4b3b1d8",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 111854,
+      "library_id": "B009_9ec3a4b3b1d8__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 21,
+          "anchors_with_repeated_support": 2,
+          "effective_anchor_count": 19.59259259259259,
+          "maximum_single_anchor_fraction": 0.08695652173913043,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.2680180001290859,
+          "total_phased_fragments": 23
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111854,
+      "run_order": 49,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B021_9f486331f72b",
+      "blind_id": "B021_9f486331f72b",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 111083,
+      "library_id": "B021_9f486331f72b__L3",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 15,
+          "anchors_with_repeated_support": 4,
+          "effective_anchor_count": 12.5,
+          "maximum_single_anchor_fraction": 0.15,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.44721359549995787,
+          "total_phased_fragments": 20
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111083,
+      "run_order": 50,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B024_a0b7212db5ea",
+      "blind_id": "B024_a0b7212db5ea",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 111828,
+      "library_id": "B024_a0b7212db5ea__L2",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 24,
+          "anchors_with_repeated_support": 5,
+          "effective_anchor_count": 20.454545454545453,
+          "maximum_single_anchor_fraction": 0.1,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.41633319989322654,
+          "total_phased_fragments": 30
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111828,
+      "run_order": 51,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B018_c822b0406a99",
+      "blind_id": "B018_c822b0406a99",
+      "calls": [],
+      "expected_pairs": 133179,
+      "library_id": "B018_c822b0406a99__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 133179,
+      "run_order": 52,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B024_a0b7212db5ea",
+      "blind_id": "B024_a0b7212db5ea",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 111828,
+      "library_id": "B024_a0b7212db5ea__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 19,
+          "anchors_with_repeated_support": 4,
+          "effective_anchor_count": 16.0,
+          "maximum_single_anchor_fraction": 0.125,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.4330127018922194,
+          "total_phased_fragments": 24
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111828,
+      "run_order": 53,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B021_9f486331f72b",
+      "blind_id": "B021_9f486331f72b",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 111083,
+      "library_id": "B021_9f486331f72b__L2",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 25,
+          "anchors_with_repeated_support": 5,
+          "effective_anchor_count": 20.48,
+          "maximum_single_anchor_fraction": 0.09375,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.4697905118241533,
+          "total_phased_fragments": 32
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111083,
+      "run_order": 54,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B006_8434fd26b686",
+      "blind_id": "B006_8434fd26b686",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 112086,
+      "library_id": "B006_8434fd26b686__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 16,
+          "anchors_with_repeated_support": 2,
+          "effective_anchor_count": 14.727272727272727,
+          "maximum_single_anchor_fraction": 0.1111111111111111,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.2939723678960656,
+          "total_phased_fragments": 18
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 112086,
+      "run_order": 55,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B006_8434fd26b686",
+      "blind_id": "B006_8434fd26b686",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 112086,
+      "library_id": "B006_8434fd26b686__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 22,
+          "anchors_with_repeated_support": 2,
+          "effective_anchor_count": 20.571428571428573,
+          "maximum_single_anchor_fraction": 0.08333333333333333,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.26352313834736496,
+          "total_phased_fragments": 24
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 112086,
+      "run_order": 56,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B021_9f486331f72b",
+      "blind_id": "B021_9f486331f72b",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 111083,
+      "library_id": "B021_9f486331f72b__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 20,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 20.0,
+          "maximum_single_anchor_fraction": 0.05,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.0,
+          "total_phased_fragments": 20
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111083,
+      "run_order": 57,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B015_a433c9d6204e",
+      "blind_id": "B015_a433c9d6204e",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 111581,
+      "library_id": "B015_a433c9d6204e__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 30,
+          "anchors_with_repeated_support": 4,
+          "effective_anchor_count": 27.523809523809526,
+          "maximum_single_anchor_fraction": 0.058823529411764705,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.2999423243289874,
+          "total_phased_fragments": 34
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111581,
+      "run_order": 58,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B027_023e068d3c96",
+      "blind_id": "B027_023e068d3c96",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 111312,
+      "library_id": "B027_023e068d3c96__L3",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 29,
+          "anchors_with_repeated_support": 4,
+          "effective_anchor_count": 26.5609756097561,
+          "maximum_single_anchor_fraction": 0.06060606060606061,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.30303030303030304,
+          "total_phased_fragments": 33
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111312,
+      "run_order": 59,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B002_c0491dfc0795",
+      "blind_id": "B002_c0491dfc0795",
+      "calls": [],
+      "expected_pairs": 128843,
+      "library_id": "B002_c0491dfc0795__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 128843,
+      "run_order": 60,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B005_c6824acb50a8",
+      "blind_id": "B005_c6824acb50a8",
+      "calls": [],
+      "expected_pairs": 123084,
+      "library_id": "B005_c6824acb50a8__L0",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 123084,
+      "run_order": 61,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B004_0ebc9e7d08d8",
+      "blind_id": "B004_0ebc9e7d08d8",
+      "calls": [],
+      "expected_pairs": 122559,
+      "library_id": "B004_0ebc9e7d08d8__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 122559,
+      "run_order": 62,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B020_a5b19816241d",
+      "blind_id": "B020_a5b19816241d",
+      "calls": [],
+      "expected_pairs": 122572,
+      "library_id": "B020_a5b19816241d__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 122572,
+      "run_order": 63,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B027_023e068d3c96",
+      "blind_id": "B027_023e068d3c96",
+      "calls": [
+        "HDE04"
+      ],
+      "expected_pairs": 111312,
+      "library_id": "B027_023e068d3c96__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 19,
+          "anchors_with_repeated_support": 3,
+          "effective_anchor_count": 16.03030303030303,
+          "maximum_single_anchor_fraction": 0.13043478260869565,
+          "median_occupied_anchor_support": 1.0,
+          "occupied_anchor_bandwidth_cv": 0.43041282333094194,
+          "total_phased_fragments": 23
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 111312,
+      "run_order": 64,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B001_33e24b3c2f84",
+      "blind_id": "B001_33e24b3c2f84",
+      "calls": [],
+      "expected_pairs": 122590,
+      "library_id": "B001_33e24b3c2f84__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 122590,
+      "run_order": 65,
+      "source_type": "synthetic_independent"
+    },
+    {
+      "blind_fold_id": "blind_fold_B010_a2e508116926",
+      "blind_id": "B010_a2e508116926",
+      "calls": [],
+      "expected_pairs": 133494,
+      "library_id": "B010_a2e508116926__L1",
+      "metrics": {
+        "HDE04": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        },
+        "HDE06": {
+          "anchors_with_any_phased_fragment": 0,
+          "anchors_with_repeated_support": 0,
+          "effective_anchor_count": 0.0,
+          "maximum_single_anchor_fraction": null,
+          "median_occupied_anchor_support": 0.0,
+          "occupied_anchor_bandwidth_cv": null,
+          "total_phased_fragments": 0
+        }
+      },
+      "parsed_pairs": 133494,
+      "run_order": 66,
+      "source_type": "synthetic_independent"
+    }
+  ],
+  "panel_sha256": "9e8574272111390a918d4fd3bbe0897a3e352bd5c4de48609773a18c89590fa2",
+  "resource": {
+    "elapsed_seconds": 147.82423900000867,
+    "peak_rss_gb": 0.458221435546875
+  },
+  "scan_contract_sha256": "b156589036aecbc7ea940874d6cb30fe4ba3cd702f4661dccb4ba63147ea604e",
+  "schema_version": 1,
+  "status": "complete_before_truth_reveal",
+  "truth_commitment_sha256": "22a1da6b49ca13427728341269c174a2085ac9203b649c519c8ca33d42fa7dcf"
+}
