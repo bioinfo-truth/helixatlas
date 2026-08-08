@@ -91,6 +91,10 @@ uv run python kmer_sphere_v16_unselected_genome.py
 uv run python kmer_sphere_v17_robustness_envelope.py --prepare-contract
 uv run python kmer_sphere_v17_robustness_envelope.py --development-only
 uv run python kmer_sphere_v17_robustness_envelope.py
+uv run python kmer_sphere_v18_blind_validation.py --prepare-panel
+uv run python kmer_sphere_v18_blind_validation.py --materialize-blind
+uv run python kmer_sphere_v18_blind_validation.py --scan-blind
+uv run python kmer_sphere_v18_blind_validation.py --reveal
 ```
 
 Run these commands from the repository root.
@@ -232,6 +236,14 @@ Outputs:
 - `results/kmer_sphere_v17_robustness_validation.json.gz`
 - `results/kmer_sphere_v17_robustness_summary.json`
 - `results/kmer_sphere_v17_robustness_summary.png`
+- `results/kmer_sphere_v18_blind_panel.json`
+- `results/kmer_sphere_v18_truth_commitment.json`
+- `results/kmer_sphere_v18_blind_signatures.json.gz`
+- `results/kmer_sphere_v18_blind_scan_contract.json`
+- `results/kmer_sphere_v18_blind_calls.json`
+- `results/kmer_sphere_v18_revealed_truth.json`
+- `results/kmer_sphere_v18_blind_validation.json`
+- `results/kmer_sphere_v18_blind_validation_summary.png`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -579,3 +591,13 @@ and 1x heldout stress cell achieved 100% genome success, whereas 0.25x ranged fr
 must therefore abstain as unsupported.  The caller itself remains unchanged and is
 authorized to advance to blind validation, not direct production.  See
 `docs/kmer-sphere-v17-robustness-envelope-findings.md`.
+
+V18 then froze 27 opaque units and committed all 67 blind-library calls before truth
+reveal.  The independent panel passed 8/8 new HDE04 genomes and 16/16 new nearest
+outside-neighborhood genomes, with Wilson 95% lower bounds of 0.676 and 0.806.
+Public real-read controls called both HDE06 isolates and rejected the outside strain.
+All 7,887,540 read pairs, truth commitments and resource gates reconciled, with no
+caller or envelope change.  The result authorizes productionization inside the V17
+envelope, while retaining limitations from the small panel, wide intervals and lack
+of a new independent HDE06 genome.  See
+`docs/kmer-sphere-v18-blind-validation-findings.md`.
