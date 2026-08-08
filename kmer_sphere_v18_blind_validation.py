@@ -62,6 +62,9 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--materialize-blind", action="store_true")
     parser.add_argument("--scan-blind", action="store_true")
     parser.add_argument("--reveal", action="store_true")
+    parser.add_argument("--shard-count", type=int, default=1)
+    parser.add_argument("--shard-index", type=int)
+    parser.add_argument("--combine-materialized", action="store_true")
     return parser.parse_args()
 
 
@@ -295,10 +298,44 @@ def _subsample_real(row: dict, library_id: str, needed: int) -> dict:
     }
 
 
-def materialize_blind() -> dict:
+def materialize_blind(shard_count: int = 1, shard_index: int | None = None, combine: bool = False) -> dict:
     started = time.perf_counter()
     panel = json.loads(PANEL_PATH.read_text())
     _verify_panel(panel)
+    if combine:
+        libraries = []
+        resources = []
+        for index in range(shard_count):
+            part_path = DATA_DIR / f"blind_materialization_part{index}.json"
+            part = json.loads(part_path.read_text())
+            if part["panel_sha256"] != file_sha256(PANEL_PATH) or part["commitment_sha256"] != file_sha256(COMMITMENT_PATH):
+                raise RuntimeError(f"V18 materialization shard {index} changed")
+            libraries.extend(part["libraries"])
+            resources.append(part["resource"])
+        if len({row["library_id"] for row in libraries}) != len(libraries):
+            raise RuntimeError("Duplicate V18 blind libraries across shards")
+        libraries.sort(key=lambda item: (_stable_seed(f"blind-run:{item['library_id']}"), item["library_id"]))
+        for order, row in enumerate(libraries):
+            row["run_order"] = order
+        payload = {
+            "schema_version": 1,
+            "experiment": "kmer_sphere_v18_blind_scan_contract",
+            "status": "frozen_before_blind_scan",
+            "panel_sha256": file_sha256(PANEL_PATH),
+            "commitment_sha256": file_sha256(COMMITMENT_PATH),
+            "signatures_sha256": file_sha256(SIGNATURES_PATH),
+            "caller": BASELINE_CALLER,
+            "libraries": libraries,
+            "resource": {
+                "parallel_materialization_seconds": max(row["elapsed_seconds"] for row in resources),
+                "shard_elapsed_seconds": [row["elapsed_seconds"] for row in resources],
+                "peak_rss_gb": max(row["peak_rss_gb"] for row in resources),
+            },
+        }
+        _write_json(SCAN_CONTRACT_PATH, payload)
+        return payload
+    if shard_index is not None and not 0 <= shard_index < shard_count:
+        raise ValueError("shard-index must be within shard-count")
     commitment = json.loads(COMMITMENT_PATH.read_text())
     if file_sha256(TRUTH_PATH) != commitment["truth_sha256"]:
         raise RuntimeError("V18 sealed truth does not match commitment")
@@ -308,7 +345,10 @@ def materialize_blind() -> dict:
     signatures = _read_json_gz(SIGNATURES_PATH)
     sizes = {accession: int(row.get("observed_genome_bp") or row["genome_size"]) for accession, row in rows_by_accession.items()}
     libraries = []
-    for number, row in enumerate(truth["rows"], start=1):
+    truth_rows = list(enumerate(truth["rows"]))
+    if shard_index is not None:
+        truth_rows = [(index, row) for index, row in truth_rows if index % shard_count == shard_index]
+    for number, (_, row) in enumerate(truth_rows, start=1):
         fold_signatures = signatures["folds"][row["blind_fold_id"]]["signatures"]
         if row["source_type"] == "synthetic_independent":
             replicates = row["technical_libraries"]
@@ -346,7 +386,21 @@ def materialize_blind() -> dict:
             library_id = f"{row['blind_id']}__REAL"
             artifact = _subsample_real(row, library_id, needed)
             libraries.append({**artifact, "blind_id": row["blind_id"], "blind_fold_id": row["blind_fold_id"], "source_type": row["source_type"]})
-        print(f"[V18 blind materialize {number:02d}/{len(truth['rows'])}] {row['blind_id']}", flush=True)
+        print(f"[V18 blind shard {shard_index if shard_index is not None else 0} materialize {number:02d}/{len(truth_rows)}] {row['blind_id']}", flush=True)
+    if shard_index is not None:
+        payload = {
+            "schema_version": 1,
+            "experiment": "kmer_sphere_v18_blind_materialization_shard",
+            "status": "complete_shard",
+            "shard_count": shard_count,
+            "shard_index": shard_index,
+            "panel_sha256": file_sha256(PANEL_PATH),
+            "commitment_sha256": file_sha256(COMMITMENT_PATH),
+            "libraries": libraries,
+            "resource": {"elapsed_seconds": time.perf_counter() - started, "peak_rss_gb": _peak_rss_gb()},
+        }
+        _write_json(DATA_DIR / f"blind_materialization_part{shard_index}.json", payload)
+        return payload
     libraries.sort(key=lambda item: (_stable_seed(f"blind-run:{item['library_id']}"), item["library_id"]))
     for order, row in enumerate(libraries):
         row["run_order"] = order
@@ -524,7 +578,7 @@ def main() -> None:
     if args.prepare_panel:
         prepare_panel(args.refresh_panel)
     elif args.materialize_blind:
-        materialize_blind()
+        materialize_blind(args.shard_count, args.shard_index, args.combine_materialized)
     elif args.scan_blind:
         scan_blind()
     elif args.reveal:
