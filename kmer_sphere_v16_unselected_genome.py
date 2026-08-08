@@ -75,6 +75,9 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--contract", type=Path, default=CONTRACT_PATH)
     parser.add_argument("--outdir", type=Path, default=Path("results"))
     parser.add_argument("--data-dir", type=Path, default=DATA_DIR)
+    parser.add_argument("--shard-count", type=int, default=1)
+    parser.add_argument("--shard-index", type=int)
+    parser.add_argument("--combine-shards", action="store_true")
     return parser.parse_args()
 
 
@@ -333,7 +336,7 @@ def _caller_calls(metrics: dict, contract: dict) -> dict[str, list[str]]:
     return {"production": baseline, "branch_relaxed": branch, "flank_composite": flank}
 
 
-def _summarize(contract: dict, libraries: list[dict]) -> dict:
+def _summarize(contract: dict, libraries: list[dict], observed_peak_rss_gb: float | None = None) -> dict:
     callers = ("production", "branch_relaxed", "flank_composite")
     positives = [row for row in libraries if row["category"] == "positive_holdout"]
     negatives = [row for row in libraries if row["category"] == "strict_negative_holdout"]
@@ -385,7 +388,7 @@ def _summarize(contract: dict, libraries: list[dict]) -> dict:
     for key, value in execution_values.items():
         threshold = contract["execution_gates"][key]
         execution_gates[key] = {"value": value, "threshold": threshold, "pass": value == threshold}
-    peak = _peak_rss_gb()
+    peak = _peak_rss_gb() if observed_peak_rss_gb is None else observed_peak_rss_gb
     execution_gates["peak_rss_gb"] = {"value": peak, "threshold": MAX_RSS_GB, "pass": peak < MAX_RSS_GB}
     promotion_gates = {
         "branch_false_calls_rejected_by_flank": {"value": branch_rejected, "threshold": 1, "pass": branch_rejected >= 1},
@@ -441,18 +444,103 @@ def _plot(payload: dict, path: Path) -> None:
     plt.close(figure)
 
 
-def run(contract_path: Path = CONTRACT_PATH, outdir: Path = Path("results"), data_dir: Path = DATA_DIR) -> dict:
+def _finalize(
+    contract_path: Path,
+    contract: dict,
+    libraries: list[dict],
+    started: float,
+    outdir: Path,
+    shard_resources: list[dict] | None = None,
+) -> dict:
+    libraries.sort(key=lambda row: row["run_order"])
+    if len(libraries) != len(contract["libraries"]) or len({row["library_id"] for row in libraries}) != len(libraries):
+        raise RuntimeError("V16 finalization requires every frozen library exactly once")
+    marker_resource = _read_json_gz(MARKERS_PATH)["resource"]
+    shard_resources = shard_resources or []
+    observed_peak = max(
+        [_peak_rss_gb(), float(marker_resource["peak_rss_gb"])]
+        + [float(row["peak_rss_gb"]) for row in shard_resources]
+    )
+    summary = _summarize(contract, libraries, observed_peak)
+    elapsed = max((float(row["elapsed_seconds"]) for row in shard_resources), default=time.perf_counter() - started)
+    payload = {
+        "schema_version": 1,
+        "experiment": "kmer_sphere_v16_unselected_natural_genome",
+        "status": "complete",
+        "issue": contract["issue"],
+        "preregistration": PREREGISTRATION,
+        "contract_sha256": file_sha256(contract_path),
+        "marker_contract_sha256": file_sha256(MARKER_CONTRACT_PATH),
+        "markers_sha256": file_sha256(MARKERS_PATH),
+        "summary": summary,
+        "libraries": libraries,
+        "resource": {
+            "parallel_elapsed_seconds": elapsed,
+            "shard_elapsed_seconds": [float(row["elapsed_seconds"]) for row in shard_resources],
+            "marker_elapsed_seconds": float(marker_resource["elapsed_seconds"]),
+            "peak_rss_gb": observed_peak,
+            "parsed_pairs": sum(row["parsed_pairs"] for row in libraries),
+        },
+        "decision": {
+            "v16_execution_complete": summary["execution_complete"],
+            "flank_incremental_value_confirmed": summary["promotion_supported"],
+            "promote_production_caller": False,
+            "retained_architecture": "sparse_o8_t8_c050",
+            "reason": (
+                "HDE04 promotion gates passed, but V16 cannot authorize production without independent HDE06 and wet-lab evidence."
+                if summary["promotion_supported"]
+                else "The flank and matched branch-only rules made identical target and negative calls, so no independent flank specificity benefit was demonstrated."
+            ),
+        },
+        "limitations": [
+            "The confirmatory catalog has four new HDE04 genomes but no new HDE06 neighborhood genome.",
+            "Reads are uniform fixed-insert simulations from natural complete assemblies, not wet-lab libraries.",
+            "Four positive and four negative genomes give limited precision for production error rates.",
+        ],
+    }
+    outdir.mkdir(parents=True, exist_ok=True)
+    _write_json(outdir / RESULT_PATH.name, payload)
+    _plot(payload, outdir / FIGURE_PATH.name)
+    print(json.dumps({"execution_complete": summary["execution_complete"], "promotion_supported": summary["promotion_supported"], "parsed_pairs": payload["resource"]["parsed_pairs"]}, indent=2))
+    return payload
+
+
+def run(
+    contract_path: Path = CONTRACT_PATH,
+    outdir: Path = Path("results"),
+    data_dir: Path = DATA_DIR,
+    shard_count: int = 1,
+    shard_index: int | None = None,
+    combine_shards: bool = False,
+) -> dict:
     started = time.perf_counter()
     contract = json.loads(contract_path.read_text())
     _verify_contract(contract)
     markers = _read_json_gz(MARKERS_PATH)
     if markers["contract_sha256"] != file_sha256(MARKER_CONTRACT_PATH):
         raise RuntimeError("V16 markers do not match frozen marker contract")
+    if combine_shards:
+        libraries = []
+        shard_resources = []
+        for index in range(shard_count):
+            part_path = outdir / f"{RESULT_PATH.stem}.part{index}.json"
+            part = json.loads(part_path.read_text())
+            if part["contract_sha256"] != file_sha256(contract_path) or part["markers_sha256"] != file_sha256(MARKERS_PATH):
+                raise RuntimeError(f"V16 shard {index} does not match frozen inputs")
+            libraries.extend(part["libraries"])
+            shard_resources.append(part["resource"])
+        return _finalize(contract_path, contract, libraries, started, outdir, shard_resources)
+
+    if shard_index is not None and not 0 <= shard_index < shard_count:
+        raise ValueError("shard-index must be within shard-count")
     panel = json.loads(V7_PANEL_PATH.read_text())
     rows_by_accession = {row["accession"]: row for row in panel["assemblies"]}
     signatures = _read_json_gz(V14_SIGNATURES_PATH)
     libraries = []
-    for number, design in enumerate(sorted(contract["libraries"], key=lambda row: row["run_order"]), start=1):
+    designs = sorted(contract["libraries"], key=lambda row: row["run_order"])
+    if shard_index is not None:
+        designs = [row for row in designs if row["run_order"] % shard_count == shard_index]
+    for number, design in enumerate(designs, start=1):
         fold_signatures = signatures["folds"][design["fold_id"]]["signatures"]
         materialized = _materialize_one(design, rows_by_accession, fold_signatures, contract["production_baseline"], data_dir)
         branch_index = _marker_index({"signatures": fold_signatures})
@@ -472,37 +560,23 @@ def run(contract_path: Path = CONTRACT_PATH, outdir: Path = Path("results"), dat
                 "artifacts": materialized["artifacts"],
             }
         )
-        print(f"[V16 library {number:02d}/{len(contract['libraries'])}] {design['library_id']}", flush=True)
-    summary = _summarize(contract, libraries)
-    payload = {
-        "schema_version": 1,
-        "experiment": "kmer_sphere_v16_unselected_natural_genome",
-        "status": "complete",
-        "issue": contract["issue"],
-        "preregistration": PREREGISTRATION,
-        "contract_sha256": file_sha256(contract_path),
-        "marker_contract_sha256": file_sha256(MARKER_CONTRACT_PATH),
-        "markers_sha256": file_sha256(MARKERS_PATH),
-        "summary": summary,
-        "libraries": libraries,
-        "resource": {"elapsed_seconds": time.perf_counter() - started, "peak_rss_gb": _peak_rss_gb(), "parsed_pairs": sum(row["parsed_pairs"] for row in libraries)},
-        "decision": {
-            "v16_execution_complete": summary["execution_complete"],
-            "flank_incremental_value_confirmed": summary["promotion_supported"],
-            "promote_production_caller": False,
-            "reason": "V16 cannot authorize production without independent HDE06 and wet-lab evidence, even if HDE04 promotion gates pass.",
-        },
-        "limitations": [
-            "The confirmatory catalog has four new HDE04 genomes but no new HDE06 neighborhood genome.",
-            "Reads are uniform fixed-insert simulations from natural complete assemblies, not wet-lab libraries.",
-            "Four positive and four negative genomes give limited precision for production error rates.",
-        ],
-    }
-    outdir.mkdir(parents=True, exist_ok=True)
-    _write_json(outdir / RESULT_PATH.name, payload)
-    _plot(payload, outdir / FIGURE_PATH.name)
-    print(json.dumps({"execution_complete": summary["execution_complete"], "promotion_supported": summary["promotion_supported"], "parsed_pairs": payload["resource"]["parsed_pairs"]}, indent=2))
-    return payload
+        print(f"[V16 shard {shard_index if shard_index is not None else 0} library {number:02d}/{len(designs)}] {design['library_id']}", flush=True)
+    if shard_index is not None:
+        payload = {
+            "schema_version": 1,
+            "experiment": "kmer_sphere_v16_unselected_natural_genome_shard",
+            "status": "complete_shard",
+            "shard_count": shard_count,
+            "shard_index": shard_index,
+            "contract_sha256": file_sha256(contract_path),
+            "markers_sha256": file_sha256(MARKERS_PATH),
+            "libraries": libraries,
+            "resource": {"elapsed_seconds": time.perf_counter() - started, "peak_rss_gb": _peak_rss_gb()},
+        }
+        outdir.mkdir(parents=True, exist_ok=True)
+        _write_json(outdir / f"{RESULT_PATH.stem}.part{shard_index}.json", payload)
+        return payload
+    return _finalize(contract_path, contract, libraries, started, outdir)
 
 
 def main() -> None:
@@ -512,7 +586,7 @@ def main() -> None:
     elif args.build_markers:
         build_markers()
     else:
-        run(args.contract, args.outdir, args.data_dir)
+        run(args.contract, args.outdir, args.data_dir, args.shard_count, args.shard_index, args.combine_shards)
 
 
 if __name__ == "__main__":

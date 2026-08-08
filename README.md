@@ -85,6 +85,9 @@ uv run python kmer_sphere_v15e_scanner_matched_pair.py --prepare-panel
 uv run python kmer_sphere_v15e_scanner_matched_pair.py --extract-candidates
 uv run python kmer_sphere_v15e_scanner_matched_pair.py --prepare-contract
 uv run python kmer_sphere_v15e_scanner_matched_pair.py
+uv run python kmer_sphere_v16_unselected_genome.py --prepare-contract
+uv run python kmer_sphere_v16_unselected_genome.py --build-markers
+uv run python kmer_sphere_v16_unselected_genome.py
 ```
 
 Run these commands from the repository root.
@@ -215,6 +218,11 @@ Outputs:
 - `results/kmer_sphere_v15e_scanner_matched_pair_contract.json`
 - `results/kmer_sphere_v15e_scanner_matched_pair_validation.json`
 - `results/kmer_sphere_v15e_scanner_matched_pair_summary.png`
+- `results/kmer_sphere_v16_unselected_genome_contract.json`
+- `results/kmer_sphere_v16_flank_marker_contract.json`
+- `results/kmer_sphere_v16_flank_markers.json.gz`
+- `results/kmer_sphere_v16_unselected_genome_validation.json`
+- `results/kmer_sphere_v16_unselected_genome_summary.png`
 
 The quantitative conclusions from the pilot are summarized in
 [`docs/pilot-findings.md`](docs/pilot-findings.md).
@@ -540,3 +548,14 @@ implemented feature is mate-association-sensitive on materialized reads, but the
 outcome-selected construction does not estimate natural accuracy and does not
 authorize caller promotion.  See
 `docs/kmer-sphere-v15e-scanner-matched-pair-findings.md`.
+
+V16 then evaluated the frozen rules on four previously unseen HDE04 genomes and
+four previously unseen strict negatives without selecting reads, pairs, anchors or
+libraries by outcome.  All 72 whole-genome libraries and 9,349,202 read pairs
+reconciled exactly.  Branch-only o6/t6 and the flank composite made identical target
+calls at every depth (6/16 at 0.1x, 15/16 at 0.25x and 16/16 at 0.5x) and both made
+zero calls in eight 10x strict-negative libraries.  Because the flank rule rejected
+no branch-only false call, its frozen independent-specificity gate failed.  The
+production `sparse_o8_t8_c050` architecture remains unchanged and V17 should
+characterize that retained caller rather than tune flank thresholds.  See
+`docs/kmer-sphere-v16-unselected-genome-findings.md`.
