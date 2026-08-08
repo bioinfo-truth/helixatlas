@@ -445,9 +445,8 @@ def scan_blind() -> dict:
         counts = np.zeros(len(branch_index[3]), dtype=np.int64)
         parsed = 0
         for batch in _iter_fastq_pairs(Path(design["r1"]), Path(design["r2"])):
-            sequence = "".join(r1 + "N" + r2 + "N" for r1, r2 in batch)
             from kmer_sphere_v9_fastq_audit import scan_pairs
-            counts += scan_pairs(batch, branch_index)
+            counts += scan_pairs(batch, branch_index[0], branch_index[1], branch_index[2], len(branch_index[3]))
             parsed += len(batch)
         indexes = {label: [i for i, key in enumerate(branch_index[3]) if key[0] == label] for label in ("HDE04", "HDE06")}
         metrics = {label: evidence_metrics(counts[value]) for label, value in indexes.items()}
