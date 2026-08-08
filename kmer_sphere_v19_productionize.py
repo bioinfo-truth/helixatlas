@@ -379,8 +379,11 @@ def _plot_audit(payload: dict) -> None:
     )
     axes[0].set(ylim=(0, 1.15), yticks=[0, 1], yticklabels=["fail", "pass"], title="Boundary regression")
     v18 = payload["v18_equivalence"]
-    axes[1].bar(["call", "pair count"], [v18["call_disagreements"], v18["pair_count_disagreements"]], color="#4c78a8")
-    axes[1].set(title="V18 production parity", ylabel="disagreeing libraries")
+    disagreements = [v18["call_disagreements"], v18["pair_count_disagreements"]]
+    axes[1].bar(["call", "pair count"], disagreements, color="#4c78a8")
+    for index, value in enumerate(disagreements):
+        axes[1].text(index, 0.08, f"{value} / {v18['libraries']}", ha="center", fontweight="bold")
+    axes[1].set(ylim=(0, 1), yticks=[0, 1], title="V18 production parity", ylabel="disagreeing libraries")
     axes[2].bar(["observed", "minimum"], [v18["pairs_per_second"], 10_000], color=["#f28e2b", "#999999"])
     axes[2].set(title="Single-process throughput", ylabel="read pairs / second")
     figure.suptitle("V19 production release audit")
