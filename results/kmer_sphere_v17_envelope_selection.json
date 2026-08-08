@@ -1,0 +1,32 @@
+{
+  "contract_sha256": "2b1cfa331db68a3897835e75b1907bec3d50b5f4e366b20e6a9982b8a4433828",
+  "development_sha256": "0841a5eb27fa6b27e4567c6906bad75bc3be8107e5b44d82a6d0a132cdeaf1de",
+  "experiment": "kmer_sphere_v17_envelope_selection",
+  "schema_version": 1,
+  "selected_development_outcome": {
+    "candidate_id": "d0.5_e0.02_i250_500",
+    "eligible": true,
+    "failed_cells": [],
+    "failed_positive_genome_cells": 0,
+    "negative_calls": 0,
+    "negative_libraries": 288,
+    "positive_genome_cells": 144
+  },
+  "selected_envelope": {
+    "candidate_id": "d0.5_e0.02_i250_500",
+    "contexts": [
+      "outside_background",
+      "opposite_neighborhood_10x"
+    ],
+    "factor_cells": 36,
+    "insert_sizes": [
+      250,
+      350,
+      500
+    ],
+    "maximum_error_rate": 0.02,
+    "minimum_depth": 0.5,
+    "read_length": 150
+  },
+  "status": "locked_before_heldout_simulation"
+}
