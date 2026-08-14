@@ -154,6 +154,37 @@ class LocalPathSolverTests(unittest.TestCase):
         self.assertEqual(result["sequence"], self.minor[260:360])
         self.assertGreater(result["quality_log_odds"], 0.0)
 
+    def test_pair_geometry_rejects_an_impossible_mate(self) -> None:
+        correct = PairObservation(
+            "alternate-fragment",
+            self.minor[220:370],
+            reverse_complement(self.minor[290:440]),
+            "I" * 150,
+            "I" * 150,
+        )
+        impossible = PairObservation(
+            "alternate-fragment",
+            self.minor[220:370],
+            reverse_complement(self.major[70:220]),
+            "I" * 150,
+            "I" * 150,
+        )
+        config = SolverConfig(
+            beam_width=128,
+            use_pair_geometry=True,
+            expected_insert_mean=220,
+            insert_sd=5,
+            pair_geometry_weight=0.2,
+            minimum_compatible_pairs=1,
+        )
+        major = tiled(self.major, "major", 3)
+        linked = reconstruct_secondary_path(major + [correct], self.entrance, self.exit, config)
+        broken = reconstruct_secondary_path(major + [impossible], self.entrance, self.exit, config)
+        self.assertEqual(linked["sequence"], self.minor[260:360])
+        self.assertEqual(linked["pair_geometry"]["compatible_pairs"], 1)
+        self.assertEqual(broken["status"], "non_identifiable")
+        self.assertEqual(broken["reason"], "insufficient_compatible_pairs")
+
 
 if __name__ == "__main__":
     unittest.main()

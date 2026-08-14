@@ -91,6 +91,12 @@ from 24/54 to 39/54 while no-target alternate reports fell from 36/54 to 0/54.
 Repeat recovery remains weak, and empirical quality shifts are not yet tested. See
 the [V21d findings](docs/kmer-sphere-v21d-quality-likelihood-findings.md).
 
+V21e models FR orientation and insert compatibility on candidate paths. Correct
+mate association recovered 40/54 observable positives versus 31/54 with the same
+R1/R2 multisets deliberately relinked. A softer non-veto form reached 42/54 with
+no non-repeat regression, motivating joint rather than standalone pair scoring.
+See the [V21e findings](docs/kmer-sphere-v21e-pair-geometry-findings.md).
+
 ## Run
 
 ```bash
