@@ -79,6 +79,12 @@ gapped PE simulation, and evaluation-only truth-edge observability. It creates
 no caller outcome and authorizes subsequent solver work on development genomes
 only. See the [V21b preregistration](docs/kmer-sphere-v21b-observable-benchmark-preregistration.md).
 
+V21c replaces the global no-revisit rule with a bounded repeat-aware state. On
+the development-only, fully observable repeat slice it improved exact recovery
+from 0/18 to 2/18 without changing non-repeat recovery or no-target reporting.
+This establishes a real but insufficient expressivity gain; quality/error
+modeling remains next. See the [V21c findings](docs/kmer-sphere-v21c-repeat-remediation-findings.md).
+
 ## Run
 
 ```bash
