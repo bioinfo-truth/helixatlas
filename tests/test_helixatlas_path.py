@@ -105,6 +105,54 @@ class LocalPathSolverTests(unittest.TestCase):
             encode_fastq(r1, r2, store, k=21)
             observed = observations_from_store(store)
             self.assertEqual([(p.pair_id, p.r1, p.r2) for p in observed], [(p.pair_id, p.r1, p.r2) for p in pairs])
+            self.assertEqual([(p.q1, p.q2) for p in observed], [("I" * 150, "I" * 150) for _ in pairs])
+
+    def test_quality_likelihood_rejects_one_low_quality_error_branch(self) -> None:
+        mutant = self.major[:300] + ("A" if self.major[300] != "A" else "C") + self.major[301:]
+        error_read = mutant[230:380]
+        pairs = tiled(self.major, "major", 3)
+        pairs.append(
+            PairObservation(
+                "single-error",
+                error_read,
+                reverse_complement(error_read),
+                "#" * 150,
+                "#" * 150,
+            )
+        )
+        entrance, exit_node = self.major[260:280], self.major[340:360]
+        raw = reconstruct_secondary_path(pairs, entrance, exit_node, SolverConfig(beam_width=128))
+        filtered = reconstruct_secondary_path(
+            pairs,
+            entrance,
+            exit_node,
+            SolverConfig(
+                beam_width=128,
+                use_base_qualities=True,
+                quality_score_weight=0.05,
+                minimum_quality_log_odds=0.0,
+            ),
+        )
+        self.assertEqual(raw["status"], "reconstructed")
+        self.assertEqual(filtered["status"], "non_identifiable")
+        self.assertEqual(filtered["reason"], "insufficient_quality_likelihood")
+
+    def test_quality_likelihood_keeps_independent_high_quality_branch(self) -> None:
+        pairs = tiled(self.major, "major", 3) + tiled(self.minor, "minor", 1)
+        result = reconstruct_secondary_path(
+            pairs,
+            self.entrance,
+            self.exit,
+            SolverConfig(
+                beam_width=128,
+                use_base_qualities=True,
+                quality_score_weight=0.05,
+                minimum_quality_log_odds=0.0,
+            ),
+        )
+        self.assertEqual(result["status"], "reconstructed")
+        self.assertEqual(result["sequence"], self.minor[260:360])
+        self.assertGreater(result["quality_log_odds"], 0.0)
 
 
 if __name__ == "__main__":

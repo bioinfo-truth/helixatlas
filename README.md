@@ -85,6 +85,12 @@ from 0/18 to 2/18 without changing non-repeat recovery or no-target reporting.
 This establishes a real but insufficient expressivity gain; quality/error
 modeling remains next. See the [V21c findings](docs/kmer-sphere-v21c-repeat-remediation-findings.md).
 
+V21d consumes V20R Phred values and aggregates candidate evidence by independent
+fragment. On the same development-only observable slice, exact recovery improved
+from 24/54 to 39/54 while no-target alternate reports fell from 36/54 to 0/54.
+Repeat recovery remains weak, and empirical quality shifts are not yet tested. See
+the [V21d findings](docs/kmer-sphere-v21d-quality-likelihood-findings.md).
+
 ## Run
 
 ```bash
