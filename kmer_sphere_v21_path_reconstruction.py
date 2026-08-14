@@ -36,6 +36,7 @@ CONTRACT_SHA256 = "b4ed080586844b29ba2a6a8e9b9c826e028a38e8772455553334fad12ff7f
 DEVELOPMENT = Path("results/kmer_sphere_v21_path_reconstruction_development.json")
 SELECTION = Path("results/kmer_sphere_v21_path_reconstruction_selection.json")
 HELDOUT = Path("results/kmer_sphere_v21_path_reconstruction_heldout.json")
+DIAGNOSTIC = Path("results/kmer_sphere_v21_path_observability_diagnostic.json")
 FIGURE = Path("results/kmer_sphere_v21_path_reconstruction_summary.png")
 
 
@@ -548,21 +549,98 @@ def _plot(payload: dict) -> None:
     plt.close(figure)
 
 
+def run_observability_diagnostic() -> dict:
+    """Post-hoc decomposition: was every true alternate edge observed at all?"""
+    primary = json.loads(HELDOUT.read_text())
+    if primary.get("all_pass"):
+        raise RuntimeError("diagnostic is reserved for the failed heldout result")
+    contract = json.loads(CONTRACT.read_text())
+    sequences = _load_sequences(contract)
+    sphere_rows = {
+        (
+            row["accession"], row["locus_id"], row["depth"], row["error_rate"],
+            row["insert_mean"], row["sample_type"], row["technical_seed"],
+        ): row
+        for row in primary["observations"]
+        if row["method"] == "sphere"
+    }
+    rows = []
+    for cell in _cells(contract, "heldout", sequences):
+        if cell["sample_type"] != "two_strain":
+            continue
+        observed = set()
+        for pair in cell["pairs"]:
+            for sequence in (pair.r1, pair.r2):
+                for oriented in (sequence, reverse_complement(sequence)):
+                    observed.update(
+                        oriented[start : start + KMER]
+                        for start in range(len(oriented) - KMER + 1)
+                        if set(oriented[start : start + KMER]) <= set("ACGT")
+                    )
+        truth = cell["alternate_truth"]
+        truth_edges = [truth[start : start + KMER] for start in range(len(truth) - KMER + 1)]
+        fraction = sum(edge in observed for edge in truth_edges) / len(truth_edges)
+        key = (
+            cell["accession"], cell["locus_id"], cell["depth"], cell["error_rate"],
+            cell["insert_mean"], cell["sample_type"], cell["technical_seed"],
+        )
+        rows.append(
+            {
+                "accession": cell["accession"],
+                "context": cell["context"],
+                "depth": cell["depth"],
+                "error_rate": cell["error_rate"],
+                "insert_mean": cell["insert_mean"],
+                "technical_seed": cell["technical_seed"],
+                "truth_edge_observable_fraction": fraction,
+                "all_truth_edges_observed": fraction == 1.0,
+                "sphere_exact": sphere_rows[key]["evaluation"]["exact"],
+            }
+        )
+    by_depth = {}
+    for depth in contract["parameters"]["alternate_depths"]:
+        group = [row for row in rows if row["depth"] == depth]
+        observable = [row for row in group if row["all_truth_edges_observed"]]
+        by_depth[str(depth)] = {
+            "cells": len(group),
+            "mean_truth_edge_observable_fraction": float(np.mean([row["truth_edge_observable_fraction"] for row in group])),
+            "complete_truth_path_observable_rate": len(observable) / len(group),
+            "sphere_exact_rate": sum(row["sphere_exact"] for row in group) / len(group),
+            "sphere_exact_given_complete_observability": sum(row["sphere_exact"] for row in observable) / max(1, len(observable)),
+        }
+    payload = {
+        "schema_version": 1,
+        "status": "post_hoc_after_failed_heldout",
+        "primary_heldout_sha256": sha256(HELDOUT),
+        "changes_primary_gates": False,
+        "question": "whether all truth path edges were present in the read multiset",
+        "by_depth": by_depth,
+        "rows": rows,
+        "interpretation_boundary": "missing truth edges are an information ceiling; observed-but-unrecovered paths are a solver/graph-ranking gap",
+    }
+    DIAGNOSTIC.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
+    print(json.dumps(payload["by_depth"], sort_keys=True))
+    return payload
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--prepare-contract", action="store_true")
     parser.add_argument("--development", action="store_true")
     parser.add_argument("--heldout", action="store_true")
+    parser.add_argument("--observability-diagnostic", action="store_true")
     args = parser.parse_args()
-    if sum((args.prepare_contract, args.development, args.heldout)) != 1:
+    if sum((args.prepare_contract, args.development, args.heldout, args.observability_diagnostic)) != 1:
         parser.error("choose exactly one stage")
     if args.prepare_contract:
         payload = prepare_contract()
         print(json.dumps({"contract": str(CONTRACT), "genomes": len(payload["panel"]), "loci": sum(len(row["loci"]) for row in payload["panel"])}, sort_keys=True))
     elif args.development:
         run_development()
-    else:
+    elif args.heldout:
         run_heldout()
+    else:
+        run_observability_diagnostic()
 
 
 if __name__ == "__main__":
