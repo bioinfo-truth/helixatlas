@@ -1,0 +1,827 @@
+{
+  "blocking": [
+    "split",
+    "source_genome",
+    "context",
+    "alternate_depth",
+    "error_rate",
+    "insert_mean",
+    "sample_type",
+    "technical_seed"
+  ],
+  "caller_input_excludes": [
+    "truth_sequence",
+    "truth_edges",
+    "truth_edge_observable_fraction",
+    "all_truth_edges_observed",
+    "source_label",
+    "fragment_start",
+    "realized_insert"
+  ],
+  "cell_metadata_schema": {
+    "all_truth_edges_observed": "boolean",
+    "maximum_realized_insert": "integer|null",
+    "mean_overlap_bases": "number|null",
+    "mean_realized_insert": "number|null",
+    "mean_unsequenced_gap_bases": "number|null",
+    "minimum_realized_insert": "integer|null",
+    "observed_truth_edges": "integer",
+    "requested_insert_mean": "number",
+    "truth_edge_observable_fraction": "number",
+    "truth_edges": "integer"
+  },
+  "endpoints": {
+    "co_primary_algorithmic": "genome-macro exact recovery conditional on all truth edges observed",
+    "co_primary_specificity": "no-target false alternate rate",
+    "secondary": [
+      "natural-sampling exact recovery",
+      "complete-path observability rate",
+      "correct-or-abstain outside observable subset",
+      "pair gain over broken links in informative cells",
+      "edit distance",
+      "runtime",
+      "peak_rss_gib"
+    ]
+  },
+  "experiment": "kmer_sphere_v21b_observability_conditioned_benchmark",
+  "experimental_unit": "source genome; loci, factor cells, and seeds are nested technical observations",
+  "future_v21g_gates": {
+    "context_reporting": "substitution, tandem_repeat, and donor_segment separately",
+    "maximum_no_target_false_alternate_rate": 0.02,
+    "minimum_complete_observability_exact": 0.8,
+    "minimum_per_genome_exact": "greater_than_zero",
+    "pairing_gain": "positive in informative observable cells"
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/19",
+  "leakage_control": {
+    "development_split": "authorized for V21c-V21f model selection",
+    "reserved_heldout_split": "sealed until locked V21g qualification",
+    "v21_panel_disjoint": true
+  },
+  "panel": [
+    {
+      "accession": "GCF_009493705.1",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_009493705.1/GCF_009493705.1_ASM949370v1_genomic.fna.gz",
+      "fasta_sha256": "7025591fe612a0c7031dc7895ae79005def75f9b06960c2bbbffadd5160be195",
+      "loci": [
+        {
+          "alternate_sha256": "fc2cd378661b5128fdec12e7ec6b16e1982d1d18af3bae47f5871c03617cdfb4",
+          "context": "substitution",
+          "contig_start": 116355,
+          "entrance_node": "ATTTGAGGCTTTTACCTTAT",
+          "exit_node": "AAGGAGAGAAGTTACGTTCA",
+          "local_length": 600,
+          "local_sha256": "efac82d219dca6b8b96cda387495c11c1d9306d58fa10f291978d3a80cfb6991",
+          "locus_id": "GCF_009493705.1_substitution",
+          "transform": {
+            "end": 315,
+            "operation": "base_cycle",
+            "start": 285
+          },
+          "truth_path_sha256": "bea0ec4dfd0c41bab35e97a4e9d1847930b66f56f3f3c3f4a1ca5eeb2d4854e9"
+        },
+        {
+          "alternate_sha256": "21e40462c1aa4adfd0a9295a7509d9009d00c2b76b6093d808af8a3b4bcf38f2",
+          "context": "tandem_repeat",
+          "contig_start": 86445,
+          "entrance_node": "TTGGGGCGCTTCTATGTTGG",
+          "exit_node": "TAAAATCTTCCATCTCATCA",
+          "local_length": 600,
+          "local_sha256": "f44eaeb7c30b931a1ff4019056e0188f01b3b614d923569491a5a0ce66b50587",
+          "locus_id": "GCF_009493705.1_tandem_repeat",
+          "transform": {
+            "end": 325,
+            "motif_sha256": "9db1047ea25b274dac6007f8aa6b5d18fade491d31e1c3d80f02f202c53d4a78",
+            "operation": "five_copy_local_motif",
+            "start": 275
+          },
+          "truth_path_sha256": "ab3a6673985410ee2394e4bcb9ea2c1a7b8be46842d498332b8e7d7009aa38a8"
+        },
+        {
+          "alternate_sha256": "1492b70aaab52ecb3db4b7197f0a0ef09f29bd183400df4fb4e887d4609828d9",
+          "context": "donor_segment",
+          "contig_start": 48559,
+          "donor_accession": "GCF_949820605.1",
+          "entrance_node": "CCATAGATGGTGAGAATAGT",
+          "exit_node": "AATCGCTCCCATGCCAAGTC",
+          "local_length": 600,
+          "local_sha256": "8792267eda8be0541038825b75d99ff31c1ffc6299560488212c084722c8a969",
+          "locus_id": "GCF_009493705.1_donor_segment",
+          "transform": {
+            "donor_segment_sha256": "98dcbc9eec1797d3d50688e3a506d58d85729d89bea4a6e031aa9a5b6affdaea",
+            "end": 325,
+            "operation": "frozen_donor_segment",
+            "start": 275
+          },
+          "truth_path_sha256": "bf7b354d6ad51fd9ee638c582989d83506e9156fe0fab2cb078a6eabe3a8253d"
+        }
+      ],
+      "longest_contig_sha256": "7fd12a27d56035e5ee6e35bac661895aeb14476ad75b2f182923b4680df0dbd3",
+      "split": "development"
+    },
+    {
+      "accession": "GCF_019249765.2",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_019249765.2/GCF_019249765.2_P4D_genomic.fna.gz",
+      "fasta_sha256": "2e566ffd1e45d55cc22ef81af8fd1c77e07dfac68bd38e502948abcb3eecf40a",
+      "loci": [
+        {
+          "alternate_sha256": "38dfc5f014048a319c5ed4085deec4d30e150e1108f44876b4dc855640197c02",
+          "context": "substitution",
+          "contig_start": 3535068,
+          "entrance_node": "TTATGTGGCAGTATATAATA",
+          "exit_node": "CGTTGAATATGCTTGCCGAT",
+          "local_length": 600,
+          "local_sha256": "42df15515b64392093631d1a3418510bbca36ecbeaf71d8e2b53140d70a69878",
+          "locus_id": "GCF_019249765.2_substitution",
+          "transform": {
+            "end": 315,
+            "operation": "base_cycle",
+            "start": 285
+          },
+          "truth_path_sha256": "90e67c05170d5b5bcd2c83d053f7eb4a961e07041c3f696dfb160e9e7281a889"
+        },
+        {
+          "alternate_sha256": "ea95a84524cd630d400f7bfbebf48d7053ee785584175b1a684a2a11e03901cb",
+          "context": "tandem_repeat",
+          "contig_start": 3735465,
+          "entrance_node": "GGCGATCCGTTCAACCCGAC",
+          "exit_node": "CCGCTCGGTGGATTTCATTT",
+          "local_length": 600,
+          "local_sha256": "6da479184f07cb72c02e23abed2aa8e94c378d2cc69e3e4be174c5e41f209315",
+          "locus_id": "GCF_019249765.2_tandem_repeat",
+          "transform": {
+            "end": 325,
+            "motif_sha256": "0ca30a2762a35dfdd115c50a7934eb737ec263164c760adf0eaa4ec2e9ed79be",
+            "operation": "five_copy_local_motif",
+            "start": 275
+          },
+          "truth_path_sha256": "e7797b175aa8822886a8242c29e85ede575dd0db69732415ca0fe87f29758e9b"
+        },
+        {
+          "alternate_sha256": "1f7c9c8d6028c02bb0552fa6faa9eff49dff3eed00adb3a297b9e7adf5c3f3cd",
+          "context": "donor_segment",
+          "contig_start": 688633,
+          "donor_accession": "GCF_009494035.1",
+          "entrance_node": "GCGTCTTGGCTGGTATCATC",
+          "exit_node": "AATGTGAATGATCCTTCATT",
+          "local_length": 600,
+          "local_sha256": "e6724718aea08c1715757f681676ed18241a95b55b47a8771636699e5e5c5efb",
+          "locus_id": "GCF_019249765.2_donor_segment",
+          "transform": {
+            "donor_segment_sha256": "e674d6b5054eeef2cbb11294e23c874264d9dcb783acd9471476ed2c461c423e",
+            "end": 325,
+            "operation": "frozen_donor_segment",
+            "start": 275
+          },
+          "truth_path_sha256": "f4e1f333eebc584148cf2b3388ff95eab71a09748da389bab30bf34d16603beb"
+        }
+      ],
+      "longest_contig_sha256": "2586abf169ea2c5aba3cff5ab5c11e6ada005f61f14433b18b3958325f91efc0",
+      "split": "development"
+    },
+    {
+      "accession": "GCF_026015265.1",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_026015265.1/GCF_026015265.1_ASM2601526v1_genomic.fna.gz",
+      "fasta_sha256": "8c283a35e3041217a998f22fbdf45f4fabb203b64e77c53690e06d184e81f867",
+      "loci": [
+        {
+          "alternate_sha256": "be74e84dc97e0db80d2ed6728c6b1386b26763d0e38e4945331eb2638fe095c3",
+          "context": "substitution",
+          "contig_start": 1015649,
+          "entrance_node": "GCAAGGAGTTGATTAATGGC",
+          "exit_node": "TGGATGAAGCGTATCGTAAC",
+          "local_length": 600,
+          "local_sha256": "c04088ec33b8db37a9e074759d7d201402090f99703c853793f857421bb21761",
+          "locus_id": "GCF_026015265.1_substitution",
+          "transform": {
+            "end": 315,
+            "operation": "base_cycle",
+            "start": 285
+          },
+          "truth_path_sha256": "cbeb504cdbeb6e7233c07947959493d38d6b796c9eed63e57b33c2b1a3aa42af"
+        },
+        {
+          "alternate_sha256": "f39fd9f1379c4d828ab41939a577fb218cda60933baa1d1ab6413de4c47c4f19",
+          "context": "tandem_repeat",
+          "contig_start": 566002,
+          "entrance_node": "CGACGTGCGTCACCATACTT",
+          "exit_node": "AATCTGGTTCAAGTAGTCGA",
+          "local_length": 600,
+          "local_sha256": "91a32c8d06a1f42e6c6667c2a5db4db5b4df5432f58058f4c319ba2379b9d483",
+          "locus_id": "GCF_026015265.1_tandem_repeat",
+          "transform": {
+            "end": 325,
+            "motif_sha256": "759e3b018606a60dcc4b613ce81d33093622f30ac3568e361366e476d7002ca8",
+            "operation": "five_copy_local_motif",
+            "start": 275
+          },
+          "truth_path_sha256": "ba3be811a264c1b7490198b535a91b27fb78ae5b9d10efe581f999e44b44c741"
+        },
+        {
+          "alternate_sha256": "5f12d5292e47d5956e12a4f51123d9783b44439e20a421885c9e5c0db95fa3e1",
+          "context": "donor_segment",
+          "contig_start": 2562993,
+          "donor_accession": "GCF_024329865.1",
+          "entrance_node": "AGGCTGTTCCTGATATGGTG",
+          "exit_node": "GATAGGATACACACCAGTCC",
+          "local_length": 600,
+          "local_sha256": "29eb950b3599921ddf413dfb7e018f4ceff0f0d629109c336d89f21002860eda",
+          "locus_id": "GCF_026015265.1_donor_segment",
+          "transform": {
+            "donor_segment_sha256": "55ee0aaf401fbaba6cfdced1dc56ab658964a24592a25a2d132d54231ba6dc05",
+            "end": 325,
+            "operation": "frozen_donor_segment",
+            "start": 275
+          },
+          "truth_path_sha256": "badf035f1db4782571580d4660c9f87071f2c1ebd5c8397dc75a7cfa7f2971d8"
+        }
+      ],
+      "longest_contig_sha256": "e2f167845566b012e9013d67b62e5b7b5b18fdd4f629ea22be67e05eb9f8e7c8",
+      "split": "development"
+    },
+    {
+      "accession": "GCF_032450655.1",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_032450655.1/GCF_032450655.1_ASM3245065v1_genomic.fna.gz",
+      "fasta_sha256": "e541ed52d62fb72fff1a1e340a6e956c59e7137dae523b940c5c9c853166b9df",
+      "loci": [
+        {
+          "alternate_sha256": "18457cecb59990efa706961c94145af89e885e81dde7d53d714721ad0bc382f5",
+          "context": "substitution",
+          "contig_start": 1823219,
+          "entrance_node": "GATTAATCCTCTACTACATA",
+          "exit_node": "GGCTGGGTCCTTGAACAACT",
+          "local_length": 600,
+          "local_sha256": "87d2439adf40bf5d00319c4e467966ca4516696c10ba09b05eb8b2f44a3360fa",
+          "locus_id": "GCF_032450655.1_substitution",
+          "transform": {
+            "end": 315,
+            "operation": "base_cycle",
+            "start": 285
+          },
+          "truth_path_sha256": "fae342ccfc1191ae61dac5be58744ae9052ef1e066f71d71b8dada03984914eb"
+        },
+        {
+          "alternate_sha256": "925edafd1325f7048501bf8405f065edf547329be5d79a182bab178757f99664",
+          "context": "tandem_repeat",
+          "contig_start": 3831177,
+          "entrance_node": "GTCGGTGGTAAACTGGTCCA",
+          "exit_node": "TACCGCCTTCTCCCTGCTTG",
+          "local_length": 600,
+          "local_sha256": "141ed5b2c3c4dc261386f266d607ac36cd33e563f39bc02d282790ce4e990c40",
+          "locus_id": "GCF_032450655.1_tandem_repeat",
+          "transform": {
+            "end": 325,
+            "motif_sha256": "43fc32b62aa97cbe24430ddda52a5ecadf256c6eb49f65e70f59c598d579afc5",
+            "operation": "five_copy_local_motif",
+            "start": 275
+          },
+          "truth_path_sha256": "53f5c145db1215beba8304c457d6689ca6afc3e1847e4865499324269339271d"
+        },
+        {
+          "alternate_sha256": "1347f2e5b44ed2ca347086835c5a4ddde658981918b136874c29c291c37a85ba",
+          "context": "donor_segment",
+          "contig_start": 254938,
+          "donor_accession": "GCF_036938015.1",
+          "entrance_node": "GATTACTTAACGGTAATCAA",
+          "exit_node": "AGTGATTACCTGGTCGAAAG",
+          "local_length": 600,
+          "local_sha256": "f734b2608edde4187f8322215b7ce1956dafe564f4e022d81150c6b261bb4ef3",
+          "locus_id": "GCF_032450655.1_donor_segment",
+          "transform": {
+            "donor_segment_sha256": "bfddf4021d3791164f10dec425fb99eef6141be10678a27e67b89202193a27ad",
+            "end": 325,
+            "operation": "frozen_donor_segment",
+            "start": 275
+          },
+          "truth_path_sha256": "8a2cb9ecfd593c8bd5e6546a020da268954f6cea30623d97952fe7139ca2fede"
+        }
+      ],
+      "longest_contig_sha256": "9ebb53d0ea3f2a9251e67a45b6ba0ff4d3bd511bccedef31c1f9d97f32209d32",
+      "split": "development"
+    },
+    {
+      "accession": "GCF_051861795.1",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_051861795.1/GCF_051861795.1_ASM5186179v1_genomic.fna.gz",
+      "fasta_sha256": "3be6d8555fbdcc7b9d06e4e550755834c1fff655b707773f142908ba63769802",
+      "loci": [
+        {
+          "alternate_sha256": "c19f4e8d23325d39b0cc80a5dddc2987ef1b26fe19a1bea51d533da7481b19f8",
+          "context": "substitution",
+          "contig_start": 2467281,
+          "entrance_node": "AGGATTACAAGGATTTCTTC",
+          "exit_node": "TCTGCTGATAACGCACAGCT",
+          "local_length": 600,
+          "local_sha256": "804d6454625c08704d1e0be8c4c122f264d48f48c1f2eed12126828cb3cb283c",
+          "locus_id": "GCF_051861795.1_substitution",
+          "transform": {
+            "end": 315,
+            "operation": "base_cycle",
+            "start": 285
+          },
+          "truth_path_sha256": "081714dcb0272187fb59ffdacfefc810c80f9210607dd2fc0cf0e7c54fdba169"
+        },
+        {
+          "alternate_sha256": "d62e14da241c08ab9af28e0a4925f8e58e5df3e49758c5e5ac240fbee7185c07",
+          "context": "tandem_repeat",
+          "contig_start": 3365578,
+          "entrance_node": "ATGCTGTGCAGACTTCCTAT",
+          "exit_node": "ATATACCTTGATCTGGAAGT",
+          "local_length": 600,
+          "local_sha256": "a462fd4ea1f466fe4ff42a0d59920831e7148e45a0113dc995b6343a655078da",
+          "locus_id": "GCF_051861795.1_tandem_repeat",
+          "transform": {
+            "end": 325,
+            "motif_sha256": "807588dfc8a8d9d52120893ac24c89cea078d760d0c43a7166028c4555d98210",
+            "operation": "five_copy_local_motif",
+            "start": 275
+          },
+          "truth_path_sha256": "40fecc6a1e466a13ad1c718b8092df1ddf6dcf08a020c481537e59530a7ac455"
+        },
+        {
+          "alternate_sha256": "946b3ab8748f057699dd816cd7a8f3912caca49f814e993b3fae23cf9fc207c4",
+          "context": "donor_segment",
+          "contig_start": 312764,
+          "donor_accession": "GCF_040097505.1",
+          "entrance_node": "CAGCTGCCAGTGCCAGTCAG",
+          "exit_node": "CAGGGCAAGGACTCCATCTG",
+          "local_length": 600,
+          "local_sha256": "bc4b39a8bd55c03410e3bd445dd262b0e5e6d5ddc4ace613f51e5e5e1035af2d",
+          "locus_id": "GCF_051861795.1_donor_segment",
+          "transform": {
+            "donor_segment_sha256": "01bfa6807f58c45c40fee22059109852cbeb0ff67dd5016eae70d8d3cc8f6658",
+            "end": 325,
+            "operation": "frozen_donor_segment",
+            "start": 275
+          },
+          "truth_path_sha256": "a0da452ef48baa64a60c1eb9c4a55e0af5180b5f26ffa2ab2c541d9e00cef19f"
+        }
+      ],
+      "longest_contig_sha256": "8a83caa04670b30b1bcc2bacc4e2774bc5bfd4d58262e15eb79de907d5f6e823",
+      "split": "development"
+    },
+    {
+      "accession": "GCF_949820605.1",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_949820605.1/GCF_949820605.1_Prevotella_copri_Bg131_genomic.fna.gz",
+      "fasta_sha256": "4acff57fc100fb603145e1fde46b9ddffecb572356ff4c716b4343523f97b806",
+      "loci": [
+        {
+          "alternate_sha256": "f8501d5991cfc795722fbafc77fddd0907cf09c9d02887e00690eb0b21fd5113",
+          "context": "substitution",
+          "contig_start": 105388,
+          "entrance_node": "CATCCACATGATATCACTAT",
+          "exit_node": "TATGCACTTATAGCGGCAAT",
+          "local_length": 600,
+          "local_sha256": "8a24a34ad19a819d1e3bd90f01eb4624cb1a6d0375f6bc0a6c8bdaae6f875a3b",
+          "locus_id": "GCF_949820605.1_substitution",
+          "transform": {
+            "end": 315,
+            "operation": "base_cycle",
+            "start": 285
+          },
+          "truth_path_sha256": "075b6ee96b940fd668c0221d5343d62f6be976572e9ebf59fcf2208f1f1110c5"
+        },
+        {
+          "alternate_sha256": "15f185c0977c0621bf7285c32f1f66fb2d1c1cef9b790257645684a19818107c",
+          "context": "tandem_repeat",
+          "contig_start": 1563999,
+          "entrance_node": "TGGCATGTGGCTGAGAGACG",
+          "exit_node": "AGATGAGCCAACTGTTCTTC",
+          "local_length": 600,
+          "local_sha256": "462e6e154f77ed453c48222356e5855daa3a721f05ecee66e10faab3e1c4e11f",
+          "locus_id": "GCF_949820605.1_tandem_repeat",
+          "transform": {
+            "end": 325,
+            "motif_sha256": "81bb71f8d13e875e30aefd877c87a5cf92c7f099e2a5d192ecf12812f0235c7a",
+            "operation": "five_copy_local_motif",
+            "start": 275
+          },
+          "truth_path_sha256": "2c55434864746bc08134c688fc501f0462f44cf8283d7aca9a96273751dcc624"
+        },
+        {
+          "alternate_sha256": "0a00907e7fa293430364822dded4999fc88f6be01806f401c109d163b08d2044",
+          "context": "donor_segment",
+          "contig_start": 3160196,
+          "donor_accession": "GCF_052064705.1",
+          "entrance_node": "TTACTATGCTTATGCATACG",
+          "exit_node": "TGACCTTCGTAGAGGCTGGT",
+          "local_length": 600,
+          "local_sha256": "384b1656c8026be44b793da2d65ff10afdb9b25105e663706a63b320df8e9bc1",
+          "locus_id": "GCF_949820605.1_donor_segment",
+          "transform": {
+            "donor_segment_sha256": "6fdc87b32de88a2630341ee953d8368ba78b9ce7abf3bab18e7f136a6ab7834c",
+            "end": 325,
+            "operation": "frozen_donor_segment",
+            "start": 275
+          },
+          "truth_path_sha256": "ac3d0995250b2270d5b2591873c0515a30489afcfd3d0399184113eaa6d1a4dd"
+        }
+      ],
+      "longest_contig_sha256": "aee1e26672289387e7d3e8823544cd166341711d646b7a7dee09b3125fdf2e0c",
+      "split": "development"
+    },
+    {
+      "accession": "GCF_009494035.1",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_009494035.1/GCF_009494035.1_ASM949403v1_genomic.fna.gz",
+      "fasta_sha256": "439a65b04821e1ba45bd91cf558aa8c9d03ff12522b7464865849162d07ae889",
+      "loci": [
+        {
+          "alternate_sha256": "5bc72967a439bae3d20335ebf634d6841a70c4dbd87b74022d8bc2ef87ef1d73",
+          "context": "substitution",
+          "contig_start": 80463,
+          "entrance_node": "ATAAAACTATTTTTTATTTT",
+          "exit_node": "CAACATAAAATTTTAATTTA",
+          "local_length": 600,
+          "local_sha256": "3d8b5db4faa4c8b4a32a8605e4732a4cfa5c3d5f28a8d9c850d981bfe2be88d1",
+          "locus_id": "GCF_009494035.1_substitution",
+          "transform": {
+            "end": 315,
+            "operation": "base_cycle",
+            "start": 285
+          },
+          "truth_path_sha256": "01402f1ee0c60d77795b4fb12b67faa49937366832c76d377ce67ebfb743a79f"
+        },
+        {
+          "alternate_sha256": "233682f03ac78993622a7a36d5bd81dd6a60bb580d5447dda535656514e2d9f2",
+          "context": "tandem_repeat",
+          "contig_start": 63514,
+          "entrance_node": "AAAGCGGTGAAGAACGCTCC",
+          "exit_node": "GTGGCTGAGGGTAAGAAGGT",
+          "local_length": 600,
+          "local_sha256": "fc30e5bac74a94135d252c9d70536581b89d5211f1721aad15ab8931e1175334",
+          "locus_id": "GCF_009494035.1_tandem_repeat",
+          "transform": {
+            "end": 325,
+            "motif_sha256": "f90a666be545df5abfce2c051fa9653c47f27639f00257a677f5d70ced7faf85",
+            "operation": "five_copy_local_motif",
+            "start": 275
+          },
+          "truth_path_sha256": "b07bfe10c1a3f9a02dfb037996139b1f75dab191bf5ee9b3ef2727aa306e221e"
+        },
+        {
+          "alternate_sha256": "5ea8da8c0eb60153b0acc8b0365560b999d1e237e5c1e5ab6f5bbdff891ba3ff",
+          "context": "donor_segment",
+          "contig_start": 426422,
+          "donor_accession": "GCF_949820615.1",
+          "entrance_node": "GATACCATCCTCCTCCTGAT",
+          "exit_node": "GGCTTTGCTCAACAAGGGCG",
+          "local_length": 600,
+          "local_sha256": "3f04eb3519620ed86610e505202a41d26ba123de7be37ca80f821c00b6571c89",
+          "locus_id": "GCF_009494035.1_donor_segment",
+          "transform": {
+            "donor_segment_sha256": "da022dc0abd5a75771ff8d28a041084fc9bc8ac1487f1e78db5b4ff63f861180",
+            "end": 325,
+            "operation": "frozen_donor_segment",
+            "start": 275
+          },
+          "truth_path_sha256": "253bbc8865ed2eb4cddb6f191400dd7871fecab4ba379aebc54559e186b0b66d"
+        }
+      ],
+      "longest_contig_sha256": "12f68f953b8b6a3b83660fff277b198e8bfc420c74bed10fdb213ea4cc7d8da2",
+      "split": "reserved_heldout"
+    },
+    {
+      "accession": "GCF_024329865.1",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_024329865.1/GCF_024329865.1_ASM2432986v1_genomic.fna.gz",
+      "fasta_sha256": "6327ffd80d8a49aab1b9c3bd88d36194f73a2d10e116dc99b2e0d4daaf111273",
+      "loci": [
+        {
+          "alternate_sha256": "08bebe99ec163738523150633de53171a8d4d647b2859a114e05b510718703cf",
+          "context": "substitution",
+          "contig_start": 239983,
+          "entrance_node": "AATCTACTGCAGCCCCTACT",
+          "exit_node": "GACGATGAGGAGATTGAGCC",
+          "local_length": 600,
+          "local_sha256": "dccc002c3d95197a24fa0cfe4834eeec47df0f415092e11a788c6028b79005ae",
+          "locus_id": "GCF_024329865.1_substitution",
+          "transform": {
+            "end": 315,
+            "operation": "base_cycle",
+            "start": 285
+          },
+          "truth_path_sha256": "5b88b5cc07ce6f78f5b19d94573a0eda0b709e208ac4e607072b7b8f177d0f97"
+        },
+        {
+          "alternate_sha256": "a4200905a625cb7320f840effd7dea18ad42c182853f479f3822cb77a63459b5",
+          "context": "tandem_repeat",
+          "contig_start": 219046,
+          "entrance_node": "ACAGGATAAAGCTGGTTGCG",
+          "exit_node": "TATCTCCAAAGCCCAACGAC",
+          "local_length": 600,
+          "local_sha256": "75f4d4c65f948fb91b788fd9a0be60e84b515d7225d3985160dbfec53b391bf0",
+          "locus_id": "GCF_024329865.1_tandem_repeat",
+          "transform": {
+            "end": 325,
+            "motif_sha256": "121d36d7578de32d49ec30e499b0c6fced3d55d41ec0ddf282d1c41e3f0a9387",
+            "operation": "five_copy_local_motif",
+            "start": 275
+          },
+          "truth_path_sha256": "7de157f3e28557edf5c45b424dd881318c05f3d13b4b46816110f06428b28a14"
+        },
+        {
+          "alternate_sha256": "f64a5989a3769200125dd0bed72a20149fc547a6386bea4a221ead9ad89df160",
+          "context": "donor_segment",
+          "contig_start": 288836,
+          "donor_accession": "GCF_009493705.1",
+          "entrance_node": "AACTCAATTTAGGCGCAAAG",
+          "exit_node": "TATTACAAAATAAAGTCGAG",
+          "local_length": 600,
+          "local_sha256": "8a86fc42f61fb58f0a68215e0dbb45df11087384e9dc61c3334def494a705eed",
+          "locus_id": "GCF_024329865.1_donor_segment",
+          "transform": {
+            "donor_segment_sha256": "d603e24b43f2fbf28541f6c79630826ddbe3eacb4c9b36be2f9c43e7e51356ea",
+            "end": 325,
+            "operation": "frozen_donor_segment",
+            "start": 275
+          },
+          "truth_path_sha256": "c7e2afce92a51f6ef434ea395252fea9d641656177f98756f6741f08cddab821"
+        }
+      ],
+      "longest_contig_sha256": "c20c840f756c37c1a319465058f87b4ae15e91da04ae5dd0871428cd7fd390fd",
+      "split": "reserved_heldout"
+    },
+    {
+      "accession": "GCF_036938015.1",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_036938015.1/GCF_036938015.1_ASM3693801v1_genomic.fna.gz",
+      "fasta_sha256": "21c786960f08d3580f142e91a78d11a8437923e367a07a5fe7dbffdc61ed3cac",
+      "loci": [
+        {
+          "alternate_sha256": "b6923db7b2f9eecf6360f64e628791f9ce3721bfc099c991991e338929805f48",
+          "context": "substitution",
+          "contig_start": 434398,
+          "entrance_node": "GGATATCACGGAACTTCTGG",
+          "exit_node": "TGGCCAGCCTCGCGCAGCTT",
+          "local_length": 600,
+          "local_sha256": "2581fb889c70806aa92f3575d5b350e58cd91f6f6efb66d65f4eab5ddc915921",
+          "locus_id": "GCF_036938015.1_substitution",
+          "transform": {
+            "end": 315,
+            "operation": "base_cycle",
+            "start": 285
+          },
+          "truth_path_sha256": "3d1b44a51efcc4eaae62f0625dd6322f773308a46bf29c14d1ed9ffd9c1e2677"
+        },
+        {
+          "alternate_sha256": "08e7a33ff0544119160be2f7838aff70e6b41ab15851a7f86c25d76250114af0",
+          "context": "tandem_repeat",
+          "contig_start": 214061,
+          "entrance_node": "TTGTTTTTCATTTTGTTGGT",
+          "exit_node": "TCAAGTAGGTAACAAATAAG",
+          "local_length": 600,
+          "local_sha256": "33ad3d3ca259f9e5fae0ce5fe0049757cfab8e40300b1f6171461451d484ff1d",
+          "locus_id": "GCF_036938015.1_tandem_repeat",
+          "transform": {
+            "end": 325,
+            "motif_sha256": "caafe5898357bb0a19dfdc556665c51d5b5338bae5471b9db23780f4d468195c",
+            "operation": "five_copy_local_motif",
+            "start": 275
+          },
+          "truth_path_sha256": "29e1e1b5a4ff7eadf3bfd1fca35962f8f08a1c2ca11584f0c9d69ee4b772950d"
+        },
+        {
+          "alternate_sha256": "9b5618f727a751eedc878c61c55f7771e80c6436c4e5d1e68ee185cbcbfc9557",
+          "context": "donor_segment",
+          "contig_start": 291827,
+          "donor_accession": "GCF_019249765.2",
+          "entrance_node": "CCAGCCTCAACCGTGAATCC",
+          "exit_node": "ATACGGCAAGCTTTCGATAA",
+          "local_length": 600,
+          "local_sha256": "ab760ff666c4173a6bc3f6797ef5f1133853c74d1f059e20fa6160cb2f24c670",
+          "locus_id": "GCF_036938015.1_donor_segment",
+          "transform": {
+            "donor_segment_sha256": "67fe812f327c95360bf7b8968653e49781c3622740e13bb896234fbb69b18e50",
+            "end": 325,
+            "operation": "frozen_donor_segment",
+            "start": 275
+          },
+          "truth_path_sha256": "8cc4e0e918828e7357e2705381bf6a73bd4ad8ddd65316d93f74980c216116d9"
+        }
+      ],
+      "longest_contig_sha256": "cb47f9f99543f2b998505f11956f7ea4bfd90d0de8c33e4196be2ad9ae69d8ce",
+      "split": "reserved_heldout"
+    },
+    {
+      "accession": "GCF_040097505.1",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_040097505.1/GCF_040097505.1_ASM4009750v1_genomic.fna.gz",
+      "fasta_sha256": "52a5379c510ff448a22622fa28d684dee62a0623aa3f8b6051801f4874d1df97",
+      "loci": [
+        {
+          "alternate_sha256": "5eae69f1dd63fd7eae0ed7c3ee9eb88241cf790c548e664103436d38e472e1e5",
+          "context": "substitution",
+          "contig_start": 6685,
+          "entrance_node": "GTCGGCCTCACTCTTGTTAA",
+          "exit_node": "TTGTTTTCATCTTTCTTCTT",
+          "local_length": 600,
+          "local_sha256": "7774748f7a35dd15a82eaa8d74d2198b08838601bfbc3605aa35b537eb3b6b37",
+          "locus_id": "GCF_040097505.1_substitution",
+          "transform": {
+            "end": 315,
+            "operation": "base_cycle",
+            "start": 285
+          },
+          "truth_path_sha256": "63f25df1137b7650ffc7114f1415184b1338342271ebdb2d0cdaeb198b982a12"
+        },
+        {
+          "alternate_sha256": "60ff03ce66f246712aa61f4f9922152454eb24ebda95a7c6382b4656b90c3e63",
+          "context": "tandem_repeat",
+          "contig_start": 54541,
+          "entrance_node": "TGTACCAATCTTCGGGTACT",
+          "exit_node": "TTTAAAATCTAAAAGAGTCT",
+          "local_length": 600,
+          "local_sha256": "f1a60095d72e4b2f6d98810a0a4a9a095b8057422c18d5131a1c65107b2aa642",
+          "locus_id": "GCF_040097505.1_tandem_repeat",
+          "transform": {
+            "end": 325,
+            "motif_sha256": "c8d2525da86727d22d1a8cf4d1ad8be7bb9cc98305e77ab728a8845970e374bf",
+            "operation": "five_copy_local_motif",
+            "start": 275
+          },
+          "truth_path_sha256": "c3f19f08376b6bb6bf59c402cf19fe441319ac9605ea11eca5a5e4513abbbd67"
+        },
+        {
+          "alternate_sha256": "45858a72f7bae282348c5b6531a4dd9bc818590ad9623cc19f09b3cb02f34e0e",
+          "context": "donor_segment",
+          "contig_start": 110373,
+          "donor_accession": "GCF_026015265.1",
+          "entrance_node": "TCTTGAATTTAAAGAGCGGG",
+          "exit_node": "ACAATTCTGAGATAAATCTA",
+          "local_length": 600,
+          "local_sha256": "0dd0f9eb963662a93fac71c0d6027143f042ec57f0a0c33daf0e71ee0fd4c549",
+          "locus_id": "GCF_040097505.1_donor_segment",
+          "transform": {
+            "donor_segment_sha256": "88f43f693d54f964c00c1ef91a67857aec896304476a029df99b4b3b70e33adb",
+            "end": 325,
+            "operation": "frozen_donor_segment",
+            "start": 275
+          },
+          "truth_path_sha256": "8edf65602585caa50cf9175d49e5f4f8d9dfd989b416287ea2f146b77b5c6236"
+        }
+      ],
+      "longest_contig_sha256": "77ff55df1699b950c2b67a47fb77bc19a6593595e0d103a16cb73594b78ed53f",
+      "split": "reserved_heldout"
+    },
+    {
+      "accession": "GCF_052064705.1",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_052064705.1/GCF_052064705.1_ASM5206470v1_genomic.fna.gz",
+      "fasta_sha256": "6eac5e89e4661a4c12221c082bc775a19a19be1233ec2fbeacf3c7c7b1a77632",
+      "loci": [
+        {
+          "alternate_sha256": "07280411a857660c92857b72ef4eaad70e253a33a714d47435c3db7bc931051d",
+          "context": "substitution",
+          "contig_start": 252944,
+          "entrance_node": "ACCAGAACCAAATTTTAATT",
+          "exit_node": "TGTTGTTTTGGGATAAGGTT",
+          "local_length": 600,
+          "local_sha256": "7db78a87a2fcd1ea7b9dbe7810bd3282ad3f92400b24431feaa51f8fe03cd914",
+          "locus_id": "GCF_052064705.1_substitution",
+          "transform": {
+            "end": 315,
+            "operation": "base_cycle",
+            "start": 285
+          },
+          "truth_path_sha256": "50cb2cc4538057f2d3ac08bbd80e49635e77384fa69524811d67a5400c24fd8e"
+        },
+        {
+          "alternate_sha256": "64444219fd9d53382acf45929391b959a20231142001e925ef025f376de507fc",
+          "context": "tandem_repeat",
+          "contig_start": 24631,
+          "entrance_node": "GAAAACGATGCTCAGCGTGT",
+          "exit_node": "AGAGTTTGACAAGATTGGTG",
+          "local_length": 600,
+          "local_sha256": "9b8d231f303ec744091464b3b618f876996087881343eb130b2b1e6621bc3f13",
+          "locus_id": "GCF_052064705.1_tandem_repeat",
+          "transform": {
+            "end": 325,
+            "motif_sha256": "b66d9ec1c9d8decbde29b35c6edc2dae4e0366e94fde11e5ec407ba786919f5d",
+            "operation": "five_copy_local_motif",
+            "start": 275
+          },
+          "truth_path_sha256": "b807ec9a0058d4c8104f2b11e467f807c227cdd67411a1e8b36d2ae6a00ebc33"
+        },
+        {
+          "alternate_sha256": "8e9fc765765ea1e661856a0fb21f05cbaf31c616b28758cc0ff03a2271b7bb04",
+          "context": "donor_segment",
+          "contig_start": 209076,
+          "donor_accession": "GCF_032450655.1",
+          "entrance_node": "TTCAGTCTCACCCTTGGCGG",
+          "exit_node": "CTTAATCGGATTTTCCATTC",
+          "local_length": 600,
+          "local_sha256": "0ec6cc50106e34341fac078ad64fb682985b77b0ae0cc7e323fc38bdb2ffacb7",
+          "locus_id": "GCF_052064705.1_donor_segment",
+          "transform": {
+            "donor_segment_sha256": "d05e0c01c8b9aa256f16b58a96cf01a225ebb30821a19d7363249b67c5288c8b",
+            "end": 325,
+            "operation": "frozen_donor_segment",
+            "start": 275
+          },
+          "truth_path_sha256": "0ed88b182aaa943fb1269acab340951ac3792d8e7c97da52c89a994ace3c8250"
+        }
+      ],
+      "longest_contig_sha256": "a50b914b315ab797ae9b6260f7ebcb3f29ef04d1a5224d1a80265adf60ecb457",
+      "split": "reserved_heldout"
+    },
+    {
+      "accession": "GCF_949820615.1",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_949820615.1/GCF_949820615.1_Prevotella_copri_Bg2C6_genomic.fna.gz",
+      "fasta_sha256": "52648a9c17999c6640fc4a96976a2d88450a7ce57a644a7ae84f67d30f4118c6",
+      "loci": [
+        {
+          "alternate_sha256": "5cc648d00aa522b6424f1b910d3a5809a34c9b795d25a2b24560888a66db3c47",
+          "context": "substitution",
+          "contig_start": 3256905,
+          "entrance_node": "CCAGATCGCTCTCTATTCCA",
+          "exit_node": "AGATCACAGAACTCCTCGTT",
+          "local_length": 600,
+          "local_sha256": "3a432b2ee9252f3068d5886ce459fdfb8054842090b6bbb2f3b19c01255aba50",
+          "locus_id": "GCF_949820615.1_substitution",
+          "transform": {
+            "end": 315,
+            "operation": "base_cycle",
+            "start": 285
+          },
+          "truth_path_sha256": "984c768e08dee44667971115dc51ed4b1c07b43d07b2a9057b078111bced768c"
+        },
+        {
+          "alternate_sha256": "ed78958f9e885459c9b8e3811b880b3b251a99159298b14e4410fd5109282a28",
+          "context": "tandem_repeat",
+          "contig_start": 86445,
+          "entrance_node": "TCAAACACGCCCTTGCTACA",
+          "exit_node": "AACATACACTACTTGATTAA",
+          "local_length": 600,
+          "local_sha256": "6259bee40d4c9cf6294143f0d5b86caee6304a2913cae82581235560acfcd902",
+          "locus_id": "GCF_949820615.1_tandem_repeat",
+          "transform": {
+            "end": 325,
+            "motif_sha256": "c9490e295f4a20e6cdebf8c2ce235f33517aac37e137f0d04cf4fd189fa8f2b7",
+            "operation": "five_copy_local_motif",
+            "start": 275
+          },
+          "truth_path_sha256": "2182a88f2db336cd75e502359d5c82f41933b08649fb48eab27c20df09a901b7"
+        },
+        {
+          "alternate_sha256": "6a501c216e5bea0ceba4674b5992d01b1f1a58c35fa47907838a04a797c42797",
+          "context": "donor_segment",
+          "contig_start": 2210055,
+          "donor_accession": "GCF_051861795.1",
+          "entrance_node": "GAAGACCTTCGTGCGCCGTT",
+          "exit_node": "GCCTCAGTCCTCGTGGCGAC",
+          "local_length": 600,
+          "local_sha256": "2556defb6f695a67d3d16734515e5e7df030e520773976c205cd0af7cf7cad12",
+          "locus_id": "GCF_949820615.1_donor_segment",
+          "transform": {
+            "donor_segment_sha256": "87319f58929e6391d71d70d93e45c975918b4f4d319910740895dbcd9bc214b4",
+            "end": 325,
+            "operation": "frozen_donor_segment",
+            "start": 275
+          },
+          "truth_path_sha256": "f41910ce1e668014a1e1db4d57c93a31d6210c48eacd8d6abf15678a051aa0ef"
+        }
+      ],
+      "longest_contig_sha256": "e81a61f1e3f3dfa6553c24445c7910839fbf01bef31817eb88cb37a47016fe7d",
+      "split": "reserved_heldout"
+    }
+  ],
+  "parameters": {
+    "alternate_depths": [
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "dominant_depth": 10.0,
+    "error_rates": [
+      0.002,
+      0.01
+    ],
+    "insert_means": [
+      220,
+      300,
+      500
+    ],
+    "insert_sd": 30,
+    "kmer": 21,
+    "local_length": 600,
+    "minimum_physical_fragment_length": 150,
+    "read_length": 150,
+    "sample_types": [
+      "two_strain",
+      "no_target"
+    ],
+    "technical_seeds": [
+      2026081505,
+      2026081506,
+      2026081507
+    ],
+    "truth_path_end": 360,
+    "truth_path_start": 260
+  },
+  "schema_version": 1,
+  "seed": 2026081504,
+  "source_artifacts": {
+    "docs/kmer-sphere-v21-path-reconstruction-findings.md": "ace6eaf88da6df5b93480ffc2689b1a03762a78677d8b0333bd3e6a9962bbbda",
+    "docs/kmer-sphere-v21b-observable-benchmark-preregistration.md": "ca1bd9129e5087ab0fc2d3dec27ba34a3ba3f71fe9c339ab35e5c67c6520ee18",
+    "release/helixatlas-strain-caller-v1.0.0/release_manifest.json": "c88cb71b07e9f5c3262a076722fdd8fa112d06b9656d5bfa455226320b11fc3b",
+    "results/kmer_sphere_v20r_sphere_flow_contract.json": "cae6b0343f99f73c376336c2120f6161ac216f8af7b303c1d5e165a83639d75e",
+    "results/kmer_sphere_v21_path_reconstruction_contract.json": "b4ed080586844b29ba2a6a8e9b9c826e028a38e8772455553334fad12ff7f619"
+  },
+  "status": "frozen_before_solver_remediation_or_outcome_generation"
+}
