@@ -41,6 +41,52 @@ class LocalPathSolverTests(unittest.TestCase):
         self.assertEqual(result["status"], "non_identifiable")
         self.assertIsNone(result["sequence"])
 
+    def test_repeat_aware_search_recovers_copy_number(self) -> None:
+        motif = self.major[245:255]
+        repeated = self.major[:275] + motif * 5 + self.major[325:]
+        entrance = self.major[250:270]
+        exit_node = self.major[330:350]
+        pairs = tiled(self.major, "major", 10) + tiled(repeated, "minor", 3)
+        simple = reconstruct_secondary_path(pairs, entrance, exit_node, SolverConfig(beam_width=128))
+        repeat_aware = reconstruct_secondary_path(
+            pairs,
+            entrance,
+            exit_node,
+            SolverConfig(
+                beam_width=128,
+                maximum_node_visits=6,
+                maximum_edge_visits=5,
+                maximum_repeat_edges=60,
+                repeat_copy_penalty_weight=3.0,
+            ),
+        )
+        self.assertNotEqual(simple.get("sequence"), repeated[250:350])
+        self.assertEqual(repeat_aware["status"], "reconstructed")
+        self.assertEqual(repeat_aware["sequence"], repeated[250:350])
+        self.assertEqual(repeat_aware["repeat_edges"], 20)
+
+    def test_repeat_budget_bounds_a_self_loop(self) -> None:
+        major = "C" * 250 + "G" * 20 + "A" * 50 + "T" * 20 + "C" * 260
+        minor = "C" * 250 + "G" * 20 + "A" * 70 + "T" * 20 + "C" * 240
+        pairs = tiled(major, "major", 4) + tiled(minor, "minor", 2)
+        result = reconstruct_secondary_path(
+            pairs,
+            "G" * 20,
+            "T" * 20,
+            SolverConfig(
+                beam_width=128,
+                maximum_path_edges=120,
+                maximum_node_visits=80,
+                maximum_edge_visits=80,
+                maximum_repeat_edges=60,
+                repeat_copy_penalty_weight=3.0,
+            ),
+        )
+        self.assertLessEqual(result["candidate_count"], 128)
+        if result["status"] == "reconstructed":
+            self.assertLessEqual(result["path_edges"], 120)
+            self.assertLessEqual(result["repeat_edges"], 60)
+
     def test_orientation_and_labels_are_deterministic(self) -> None:
         pairs = tiled(self.major, "major", 3) + tiled(self.minor, "minor", 1)
         first = reconstruct_secondary_path(pairs, self.entrance, self.exit, SolverConfig(beam_width=64))

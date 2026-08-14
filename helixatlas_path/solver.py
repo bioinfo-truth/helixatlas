@@ -31,6 +31,10 @@ class SolverConfig:
     minimum_score_margin: float = 0.0
     use_pair_identity: bool = True
     maximum_path_edges: int = 220
+    maximum_node_visits: int = 1
+    maximum_edge_visits: int = 1
+    maximum_repeat_edges: int = 0
+    repeat_copy_penalty_weight: float = 0.0
 
 
 @dataclass
@@ -79,15 +83,29 @@ def _enumerate_paths(
 ) -> list[dict]:
     if len(entrance) != config.kmer - 1 or len(exit_node) != config.kmer - 1:
         raise ValueError("entrance and exit must be (k-1)-mer nodes")
-    states = [(entrance, (entrance,), 0.0)]
+    if min(config.maximum_node_visits, config.maximum_edge_visits) < 1:
+        raise ValueError("visit limits must be positive")
+    if config.maximum_repeat_edges < 0:
+        raise ValueError("maximum_repeat_edges must be non-negative")
+    states = [(entrance, (entrance,), 0.0, Counter({entrance: 1}), Counter())]
     completed: dict[str, dict] = {}
     for _ in range(config.maximum_path_edges):
         expanded = []
-        for node, path, score in states:
+        for node, path, score, node_visits, edge_visits in states:
             for successor, edge in graph.get(node, {}).items():
-                if successor in path:
+                traversed_edge = (node, successor)
+                if node_visits[successor] >= config.maximum_node_visits:
+                    continue
+                if edge_visits[traversed_edge] >= config.maximum_edge_visits:
                     continue
                 next_path = path + (successor,)
+                next_nodes = node_visits.copy()
+                next_nodes[successor] += 1
+                next_edges = edge_visits.copy()
+                next_edges[traversed_edge] += 1
+                repeat_edges = len(next_path) - 1 - len(next_edges)
+                if repeat_edges > config.maximum_repeat_edges:
+                    continue
                 next_score = score + math.log1p(edge.count)
                 if successor == exit_node:
                     sequence = entrance + "".join(value[-1] for value in next_path[1:])
@@ -98,14 +116,33 @@ def _enumerate_paths(
                         "path": next_path,
                         "edges": edges,
                         "depth_score": mean_log,
+                        "repeat_edges": repeat_edges,
                     }
                 else:
-                    expanded.append((successor, next_path, next_score))
+                    expanded.append((successor, next_path, next_score, next_nodes, next_edges))
         if not expanded:
             break
         expanded.sort(key=lambda row: (row[2] / len(row[1]), row[0], row[1]), reverse=True)
         states = expanded[: config.beam_width]
     return sorted(completed.values(), key=lambda row: (row["depth_score"], row["sequence"]), reverse=True)
+
+
+def _repeat_copy_fit(candidate: dict, dominant_edges: set[tuple[str, str]], graph: dict[str, dict[str, _Edge]]) -> float:
+    """Return a normalized Poisson deviance penalty for repeated specific edges."""
+    multiplicity = Counter(edge for edge in candidate["edges"] if edge not in dominant_edges)
+    if not multiplicity or max(multiplicity.values()) == 1:
+        return 0.0
+    observed = {edge: graph[edge[0]][edge[1]].count for edge in multiplicity}
+    scale = sum(observed.values()) / sum(multiplicity.values())
+    deviance = 0.0
+    for edge, copies in multiplicity.items():
+        actual = observed[edge]
+        expected = max(1e-9, scale * copies)
+        if actual:
+            deviance += 2.0 * (actual * math.log(actual / expected) - (actual - expected))
+        else:
+            deviance += 2.0 * expected
+    return deviance / max(1, sum(observed.values()))
 
 
 def reconstruct_secondary_path(
@@ -135,9 +172,14 @@ def reconstruct_secondary_path(
         required = max(1, min(3, math.ceil(len(specific) * 0.10)))
         independent = sum(count >= required for count in support.values())
         pair_bonus = math.log1p(independent) if config.use_pair_identity else 0.0
-        score = candidate["depth_score"] + 0.20 * pair_bonus
-        ranked.append((score, independent, candidate))
-    ranked.sort(key=lambda row: (row[0], row[1], row[2]["sequence"]), reverse=True)
+        repeat_copy_penalty = _repeat_copy_fit(candidate, dominant_edges, graph)
+        score = (
+            candidate["depth_score"]
+            + 0.20 * pair_bonus
+            - config.repeat_copy_penalty_weight * repeat_copy_penalty
+        )
+        ranked.append((score, independent, repeat_copy_penalty, candidate))
+    ranked.sort(key=lambda row: (row[0], row[1], -row[2], row[3]["sequence"]), reverse=True)
     best = ranked[0]
     runner_score = ranked[1][0] if len(ranked) > 1 else -math.inf
     margin = math.inf if not math.isfinite(runner_score) else (best[0] - runner_score) / max(abs(best[0]), 1e-9)
@@ -154,18 +196,21 @@ def reconstruct_secondary_path(
             "sequence": None,
             "candidate_count": len(candidates),
             "independent_fragments": best[1],
+            "repeat_copy_penalty": best[2],
             "score_margin": margin,
             "observed_edges": sum(len(row) for row in graph.values()),
         }
     return {
         "status": "reconstructed",
         "reason": None,
-        "sequence": best[2]["sequence"],
+        "sequence": best[3]["sequence"],
         "candidate_count": len(candidates),
         "independent_fragments": best[1],
+        "repeat_copy_penalty": best[2],
         "score": best[0],
         "score_margin": margin,
-        "path_edges": len(best[2]["edges"]),
+        "path_edges": len(best[3]["edges"]),
+        "repeat_edges": best[3]["repeat_edges"],
         "observed_edges": sum(len(row) for row in graph.values()),
         "unsupported_edge_fraction": 0.0,
     }

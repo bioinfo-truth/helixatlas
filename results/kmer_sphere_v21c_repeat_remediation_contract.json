@@ -1,0 +1,88 @@
+{
+  "authorized_development_accessions": [
+    "GCF_009493705.1",
+    "GCF_019249765.2",
+    "GCF_026015265.1",
+    "GCF_032450655.1",
+    "GCF_051861795.1",
+    "GCF_949820605.1"
+  ],
+  "experiment": "kmer_sphere_v21c_repeat_remediation",
+  "gates": {
+    "maximum_no_target_false_alternate_delta": 0.0,
+    "maximum_peak_rss_gib": 2.0,
+    "minimum_nonrepeat_exact_delta": 0.0,
+    "strict_repeat_exact_gain": true
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/20",
+  "repeat_grid": {
+    "beam_width": [
+      64,
+      128
+    ],
+    "maximum_edge_visits": 5,
+    "maximum_node_visits": 6,
+    "maximum_path_edges": 220,
+    "maximum_repeat_edges": [
+      40,
+      60
+    ],
+    "repeat_copy_penalty_weight": [
+      3.0,
+      6.0
+    ]
+  },
+  "schema_version": 1,
+  "screening_slice": {
+    "alternate_depth": 4.0,
+    "contexts": [
+      "substitution",
+      "tandem_repeat",
+      "donor_segment"
+    ],
+    "error_rate": 0.002,
+    "insert_mean": 220,
+    "sample_types": [
+      "two_strain",
+      "no_target"
+    ],
+    "technical_seeds": [
+      2026081505,
+      2026081506,
+      2026081507
+    ]
+  },
+  "sealed_reserved_heldout_accessions": [
+    "GCF_009494035.1",
+    "GCF_024329865.1",
+    "GCF_036938015.1",
+    "GCF_040097505.1",
+    "GCF_052064705.1",
+    "GCF_949820615.1"
+  ],
+  "seed": 2026081601,
+  "selection_order": [
+    "maximize fully-observable tandem-repeat exact recovery",
+    "maximize fully-observable pooled non-repeat exact recovery",
+    "minimize no-target false alternate rate",
+    "minimize mean elapsed milliseconds"
+  ],
+  "simple_control": {
+    "beam_width": 128,
+    "kmer": 21,
+    "maximum_edge_visits": 1,
+    "maximum_node_visits": 1,
+    "maximum_path_edges": 220,
+    "maximum_repeat_edges": 0,
+    "minimum_edge_count": 1,
+    "minimum_fragments": 1,
+    "minimum_score_margin": 0.0,
+    "repeat_copy_penalty_weight": 0.0,
+    "use_pair_identity": true
+  },
+  "source_artifacts": {
+    "docs/kmer-sphere-v21c-repeat-remediation-preregistration.md": "734da7f451eafbfbaf3151fd4a06511f1d2293e53dddc5d25965fc0fa2aab58a",
+    "results/kmer_sphere_v21b_observable_benchmark_contract.json": "50cfa6f1f6c222c385ba186aaf43d6fd01ca32b5ae565ed9967467cce6937477"
+  },
+  "status": "frozen_before_development_outcomes"
+}
