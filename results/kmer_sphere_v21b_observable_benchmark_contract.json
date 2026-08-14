@@ -98,22 +98,22 @@
           "truth_path_sha256": "ae6169fe6928f0ae58bd061fa6151eccd536a93a849a795cfb1e0b10110dccc4"
         },
         {
-          "alternate_sha256": "1492b70aaab52ecb3db4b7197f0a0ef09f29bd183400df4fb4e887d4609828d9",
+          "alternate_sha256": "76a698a3578813b0fba5d0ce46870d13882b304d92f960fe866e62c6a0b68794",
           "context": "donor_segment",
           "contig_start": 48559,
-          "donor_accession": "GCF_949820605.1",
+          "donor_accession": "GCF_032450655.1",
           "entrance_node": "GAAGGCGATGCCATAGATGG",
           "exit_node": "CTGCAAACAGAATCGCTCCC",
           "local_length": 600,
           "local_sha256": "8792267eda8be0541038825b75d99ff31c1ffc6299560488212c084722c8a969",
           "locus_id": "GCF_009493705.1_donor_segment",
           "transform": {
-            "donor_segment_sha256": "98dcbc9eec1797d3d50688e3a506d58d85729d89bea4a6e031aa9a5b6affdaea",
+            "donor_segment_sha256": "1bc158125ad36f24f51f622c28d96f5e2d2db042edd1586a3392171487ca422b",
             "end": 325,
             "operation": "frozen_donor_segment",
             "start": 275
           },
-          "truth_path_sha256": "edec747a0d8fc1ba15a72dfe3cd3d2ec9fb173d908310e021d1d099485c364ad"
+          "truth_path_sha256": "7107ce1ca1909434f9a39808ff4706be426d920fb2ac9e2313dcc2196582a374"
         }
       ],
       "longest_contig_sha256": "7fd12a27d56035e5ee6e35bac661895aeb14476ad75b2f182923b4680df0dbd3",
@@ -158,22 +158,22 @@
           "truth_path_sha256": "c64114443db9f741ba55d1051c0d71a09ce57e378c22533089c0ac0de8708ffa"
         },
         {
-          "alternate_sha256": "1f7c9c8d6028c02bb0552fa6faa9eff49dff3eed00adb3a297b9e7adf5c3f3cd",
+          "alternate_sha256": "764b6d7bf80c88d24ffd7f78250e7a11702416a7de614c17339719593bd8438b",
           "context": "donor_segment",
           "contig_start": 688633,
-          "donor_accession": "GCF_009494035.1",
+          "donor_accession": "GCF_051861795.1",
           "entrance_node": "CTGTTGCATGGCGTCTTGGC",
           "exit_node": "TGATCTGGCAAATGTGAATG",
           "local_length": 600,
           "local_sha256": "e6724718aea08c1715757f681676ed18241a95b55b47a8771636699e5e5c5efb",
           "locus_id": "GCF_019249765.2_donor_segment",
           "transform": {
-            "donor_segment_sha256": "e674d6b5054eeef2cbb11294e23c874264d9dcb783acd9471476ed2c461c423e",
+            "donor_segment_sha256": "da8d70c443eb0f79bf8f7a7c12c666a69d5dc3f8020ab4b8d9f769e0eed77459",
             "end": 325,
             "operation": "frozen_donor_segment",
             "start": 275
           },
-          "truth_path_sha256": "213a03c1977dc9645c2a96ceb2f69aee0739f01aa604f24e509cd75f7501b0ca"
+          "truth_path_sha256": "ac32301a45a4cce6af1b8a389c89147159f2a4366c01385e3d24d1a9fcb93848"
         }
       ],
       "longest_contig_sha256": "2586abf169ea2c5aba3cff5ab5c11e6ada005f61f14433b18b3958325f91efc0",
@@ -218,22 +218,22 @@
           "truth_path_sha256": "5decc3e353e9546e4518a7ff86809b18c0a19e6d80bbafa62ca363ab431b9f10"
         },
         {
-          "alternate_sha256": "5f12d5292e47d5956e12a4f51123d9783b44439e20a421885c9e5c0db95fa3e1",
+          "alternate_sha256": "c9b8944e35de704f44d3c44ca91d3f77914312fe6004159be2d39305d95cdbff",
           "context": "donor_segment",
           "contig_start": 2562993,
-          "donor_accession": "GCF_024329865.1",
+          "donor_accession": "GCF_949820605.1",
           "entrance_node": "CCAAGAATGGAGGCTGTTCC",
           "exit_node": "CAAGAGGCAGGATAGGATAC",
           "local_length": 600,
           "local_sha256": "29eb950b3599921ddf413dfb7e018f4ceff0f0d629109c336d89f21002860eda",
           "locus_id": "GCF_026015265.1_donor_segment",
           "transform": {
-            "donor_segment_sha256": "55ee0aaf401fbaba6cfdced1dc56ab658964a24592a25a2d132d54231ba6dc05",
+            "donor_segment_sha256": "6602c0f4fd85f218101dc16249dea8bea496f2af3ac3bc7b9a23f113cef196c9",
             "end": 325,
             "operation": "frozen_donor_segment",
             "start": 275
           },
-          "truth_path_sha256": "b8949f94337a66ad204f9fd0a10e332458a10cd42b592e47d2ee3eeb5331ba7f"
+          "truth_path_sha256": "ce7e89d0004b0854bcacaa3dd7566b92a05d5e55b2b1c07d95dd0e2e0b4a3334"
         }
       ],
       "longest_contig_sha256": "e2f167845566b012e9013d67b62e5b7b5b18fdd4f629ea22be67e05eb9f8e7c8",
@@ -278,22 +278,22 @@
           "truth_path_sha256": "06282b8e00e4111b134f16d1a18ac705915dd0c4ddb3089985f556c85b44e5f2"
         },
         {
-          "alternate_sha256": "1347f2e5b44ed2ca347086835c5a4ddde658981918b136874c29c291c37a85ba",
+          "alternate_sha256": "69b52f9e0e97729d935540a72f61ed78feef7a8f9440377dbda6580befa42544",
           "context": "donor_segment",
           "contig_start": 254938,
-          "donor_accession": "GCF_036938015.1",
+          "donor_accession": "GCF_009493705.1",
           "entrance_node": "TACTTTTAACGATTACTTAA",
           "exit_node": "GGTCATCAGCAGTGATTACC",
           "local_length": 600,
           "local_sha256": "f734b2608edde4187f8322215b7ce1956dafe564f4e022d81150c6b261bb4ef3",
           "locus_id": "GCF_032450655.1_donor_segment",
           "transform": {
-            "donor_segment_sha256": "bfddf4021d3791164f10dec425fb99eef6141be10678a27e67b89202193a27ad",
+            "donor_segment_sha256": "bf12464d3fb9cb299b79259e566ca42cd147cde5463898a709b573e8486a9322",
             "end": 325,
             "operation": "frozen_donor_segment",
             "start": 275
           },
-          "truth_path_sha256": "e667ea984f226ba7d05b879ffc2b9344e91b34ebc2bf8670c176fda5bdf8478f"
+          "truth_path_sha256": "48ec13013aa28fecc2c9759009711dc3e776700272a46c219d2f3c1e98c7702f"
         }
       ],
       "longest_contig_sha256": "9ebb53d0ea3f2a9251e67a45b6ba0ff4d3bd511bccedef31c1f9d97f32209d32",
@@ -338,22 +338,22 @@
           "truth_path_sha256": "1e3c16bd67438a95b155540d4f33c57c1b02bcebcb1e15480e9141291f9ec3fe"
         },
         {
-          "alternate_sha256": "946b3ab8748f057699dd816cd7a8f3912caca49f814e993b3fae23cf9fc207c4",
+          "alternate_sha256": "ba3840c50645743823c2fdf90f7070604e8b11361ffef494d9f6596459544f69",
           "context": "donor_segment",
           "contig_start": 312764,
-          "donor_accession": "GCF_040097505.1",
+          "donor_accession": "GCF_019249765.2",
           "entrance_node": "TTGCTCGTGGCAGCTGCCAG",
           "exit_node": "ATACACCATACAGGGCAAGG",
           "local_length": 600,
           "local_sha256": "bc4b39a8bd55c03410e3bd445dd262b0e5e6d5ddc4ace613f51e5e5e1035af2d",
           "locus_id": "GCF_051861795.1_donor_segment",
           "transform": {
-            "donor_segment_sha256": "01bfa6807f58c45c40fee22059109852cbeb0ff67dd5016eae70d8d3cc8f6658",
+            "donor_segment_sha256": "da4b0046bb8811ae3393ad13c727624dc701e9e0ac168c91da4de7acaecfa08a",
             "end": 325,
             "operation": "frozen_donor_segment",
             "start": 275
           },
-          "truth_path_sha256": "7a18c4b0f6d1ca00747fa210632184b49d6ea7d3960244c54d881528fd0c8bdd"
+          "truth_path_sha256": "224efeb188375a1cc39be63ee34917b7d1fa71fb3d9d69232991e629e98cc07c"
         }
       ],
       "longest_contig_sha256": "8a83caa04670b30b1bcc2bacc4e2774bc5bfd4d58262e15eb79de907d5f6e823",
@@ -398,22 +398,22 @@
           "truth_path_sha256": "a37dae0caff288fb72aa1f9d86caab96c5262b2dd53dd8c1c258d1b778c804c4"
         },
         {
-          "alternate_sha256": "0a00907e7fa293430364822dded4999fc88f6be01806f401c109d163b08d2044",
+          "alternate_sha256": "38f3020522f7b5911f93cda865b4872b49ee69817030c02ecf87435d020f8b6a",
           "context": "donor_segment",
           "contig_start": 3160196,
-          "donor_accession": "GCF_052064705.1",
+          "donor_accession": "GCF_026015265.1",
           "entrance_node": "CTACAACCGGTTACTATGCT",
           "exit_node": "ATTTACGGTTTGACCTTCGT",
           "local_length": 600,
           "local_sha256": "384b1656c8026be44b793da2d65ff10afdb9b25105e663706a63b320df8e9bc1",
           "locus_id": "GCF_949820605.1_donor_segment",
           "transform": {
-            "donor_segment_sha256": "6fdc87b32de88a2630341ee953d8368ba78b9ce7abf3bab18e7f136a6ab7834c",
+            "donor_segment_sha256": "3e2308c87dcb29e28399e776a0ef4f0b0a90435810d1ff9c5844fb961882acff",
             "end": 325,
             "operation": "frozen_donor_segment",
             "start": 275
           },
-          "truth_path_sha256": "f559bca1b4eb7c29c22c471bf7026b41d3b2beb348a0d40346df841cb9def001"
+          "truth_path_sha256": "ffb7ded0006a543c716e408f152ac2a401706904b58d54dc168d316abf9abd64"
         }
       ],
       "longest_contig_sha256": "aee1e26672289387e7d3e8823544cd166341711d646b7a7dee09b3125fdf2e0c",
@@ -458,22 +458,22 @@
           "truth_path_sha256": "fb95abd6bf3d8ac3b00d63acb2ae01ada93c9cf74e7d779c1a5c1bc80efee9c0"
         },
         {
-          "alternate_sha256": "5ea8da8c0eb60153b0acc8b0365560b999d1e237e5c1e5ab6f5bbdff891ba3ff",
+          "alternate_sha256": "c3762b0e9837bfcc8d8dffbed29e08a0276c4798ee04a555e7f630d199f8c602",
           "context": "donor_segment",
           "contig_start": 426422,
-          "donor_accession": "GCF_949820615.1",
+          "donor_accession": "GCF_040097505.1",
           "entrance_node": "AACAGGGTTCGATACCATCC",
           "exit_node": "ACCGTCTCAAGGCTTTGCTC",
           "local_length": 600,
           "local_sha256": "3f04eb3519620ed86610e505202a41d26ba123de7be37ca80f821c00b6571c89",
           "locus_id": "GCF_009494035.1_donor_segment",
           "transform": {
-            "donor_segment_sha256": "da022dc0abd5a75771ff8d28a041084fc9bc8ac1487f1e78db5b4ff63f861180",
+            "donor_segment_sha256": "ed0d6ebed924efaa961dd703012c91afded693a043d7861ecd7b5f511ea8b3ab",
             "end": 325,
             "operation": "frozen_donor_segment",
             "start": 275
           },
-          "truth_path_sha256": "10e029894b93a49d96d45d42cfd0fd4ab12e383c3dcb0d9fdf07a67f8ba1486d"
+          "truth_path_sha256": "41ca3e298652410d048da195dbd3aa3143218b1d7d6260c1f98af3ed9b39dbf1"
         }
       ],
       "longest_contig_sha256": "12f68f953b8b6a3b83660fff277b198e8bfc420c74bed10fdb213ea4cc7d8da2",
@@ -518,22 +518,22 @@
           "truth_path_sha256": "1d34d1016be69dc3253479c0ec60d063b3647995c8b03ea436df6cc91961a639"
         },
         {
-          "alternate_sha256": "f64a5989a3769200125dd0bed72a20149fc547a6386bea4a221ead9ad89df160",
+          "alternate_sha256": "449bec7cc82ff6b60ef57a2c12b5f34027ca7d9ba6b7b7cdccdcf2c53098fb69",
           "context": "donor_segment",
           "contig_start": 288836,
-          "donor_accession": "GCF_009493705.1",
+          "donor_accession": "GCF_052064705.1",
           "entrance_node": "AAGTTATAAAAACTCAATTT",
           "exit_node": "AAAAGCAAAATATTACAAAA",
           "local_length": 600,
           "local_sha256": "8a86fc42f61fb58f0a68215e0dbb45df11087384e9dc61c3334def494a705eed",
           "locus_id": "GCF_024329865.1_donor_segment",
           "transform": {
-            "donor_segment_sha256": "d603e24b43f2fbf28541f6c79630826ddbe3eacb4c9b36be2f9c43e7e51356ea",
+            "donor_segment_sha256": "a06ad6af61fe3879a5e621542016f45c6ae7811acec09d4ca89027481aadf7fc",
             "end": 325,
             "operation": "frozen_donor_segment",
             "start": 275
           },
-          "truth_path_sha256": "946524c51f82c9e8bd0633d410675e17f3727672d3e74cadd9bfc32cb27eba2e"
+          "truth_path_sha256": "bd769b42364e357ab285e260111746ebaa6b09b107c9c22276e6b64d4ec7213b"
         }
       ],
       "longest_contig_sha256": "c20c840f756c37c1a319465058f87b4ae15e91da04ae5dd0871428cd7fd390fd",
@@ -578,22 +578,22 @@
           "truth_path_sha256": "f394b59c6875b3e37c973d2aa5896cc1c5c5c5dca08435bc438b56c015b6bc1f"
         },
         {
-          "alternate_sha256": "9b5618f727a751eedc878c61c55f7771e80c6436c4e5d1e68ee185cbcbfc9557",
+          "alternate_sha256": "506a7d6e77ffac89ce84ae72559be7f489a86885d70a5dc738d94c9262e410ff",
           "context": "donor_segment",
           "contig_start": 291827,
-          "donor_accession": "GCF_019249765.2",
+          "donor_accession": "GCF_949820615.1",
           "entrance_node": "CTCTTGGGTACCAGCCTCAA",
           "exit_node": "TAACAGGTGCATACGGCAAG",
           "local_length": 600,
           "local_sha256": "ab760ff666c4173a6bc3f6797ef5f1133853c74d1f059e20fa6160cb2f24c670",
           "locus_id": "GCF_036938015.1_donor_segment",
           "transform": {
-            "donor_segment_sha256": "67fe812f327c95360bf7b8968653e49781c3622740e13bb896234fbb69b18e50",
+            "donor_segment_sha256": "223984e2cccc54fe308af7cc5f200da7c1a683f690087a7819dae4b87849f1ae",
             "end": 325,
             "operation": "frozen_donor_segment",
             "start": 275
           },
-          "truth_path_sha256": "63189f0cca339d4199a45b89d320b44452b26aa728a1b5c598315afb7a64c1b4"
+          "truth_path_sha256": "fff0f49f01ca517f64664578d1f2f6c0109be68ced47c3de09550c880904cd28"
         }
       ],
       "longest_contig_sha256": "cb47f9f99543f2b998505f11956f7ea4bfd90d0de8c33e4196be2ad9ae69d8ce",
@@ -638,22 +638,22 @@
           "truth_path_sha256": "22a8a8c7e35a204835b1f84aff02f9544471e1c7978ffd63a7a3b3ad0470091e"
         },
         {
-          "alternate_sha256": "45858a72f7bae282348c5b6531a4dd9bc818590ad9623cc19f09b3cb02f34e0e",
+          "alternate_sha256": "512975263a950eb0673fea4b5280cb683aa3ab36063ee87e3a87c20baef6064e",
           "context": "donor_segment",
           "contig_start": 110373,
-          "donor_accession": "GCF_026015265.1",
+          "donor_accession": "GCF_009494035.1",
           "entrance_node": "ATGCGCAGTCTCTTGAATTT",
           "exit_node": "TCATCAGAAGACAATTCTGA",
           "local_length": 600,
           "local_sha256": "0dd0f9eb963662a93fac71c0d6027143f042ec57f0a0c33daf0e71ee0fd4c549",
           "locus_id": "GCF_040097505.1_donor_segment",
           "transform": {
-            "donor_segment_sha256": "88f43f693d54f964c00c1ef91a67857aec896304476a029df99b4b3b70e33adb",
+            "donor_segment_sha256": "69c2548cdf73194ed5b955a62d5a70f4b3c8ee34aa248d2c9226480138c42037",
             "end": 325,
             "operation": "frozen_donor_segment",
             "start": 275
           },
-          "truth_path_sha256": "73f80a541babe237e57891bdb8aae75b18345ff0d9e7776f3d2a1042431cd16e"
+          "truth_path_sha256": "27f865393472b6d4151a130d8b35419261e8f54bf728ce8e0c126d476666e6fb"
         }
       ],
       "longest_contig_sha256": "77ff55df1699b950c2b67a47fb77bc19a6593595e0d103a16cb73594b78ed53f",
@@ -698,22 +698,22 @@
           "truth_path_sha256": "f34f07b852afb25712f77387fb270c819579368fb5498a5291d261859743beda"
         },
         {
-          "alternate_sha256": "8e9fc765765ea1e661856a0fb21f05cbaf31c616b28758cc0ff03a2271b7bb04",
+          "alternate_sha256": "d38521a9941ad62c06de023d6e346eda45260d3830f67a9e51b83f724816c4b1",
           "context": "donor_segment",
           "contig_start": 209076,
-          "donor_accession": "GCF_032450655.1",
+          "donor_accession": "GCF_024329865.1",
           "entrance_node": "GAGCACGACTTTCAGTCTCA",
           "exit_node": "CTTGGATTGTCTTAATCGGA",
           "local_length": 600,
           "local_sha256": "0ec6cc50106e34341fac078ad64fb682985b77b0ae0cc7e323fc38bdb2ffacb7",
           "locus_id": "GCF_052064705.1_donor_segment",
           "transform": {
-            "donor_segment_sha256": "d05e0c01c8b9aa256f16b58a96cf01a225ebb30821a19d7363249b67c5288c8b",
+            "donor_segment_sha256": "1fcb55af6878268a274cf144ae056ec6bd301e58e6d6607d205852e40fc33217",
             "end": 325,
             "operation": "frozen_donor_segment",
             "start": 275
           },
-          "truth_path_sha256": "7499453868b68ec98de358a82382df02daea36704935d5cd6cd35106165f2d79"
+          "truth_path_sha256": "d435d23c3f5b4fa3370a7f5ccea2e4da9420553896d464979ffb84e7afc1bb2a"
         }
       ],
       "longest_contig_sha256": "a50b914b315ab797ae9b6260f7ebcb3f29ef04d1a5224d1a80265adf60ecb457",
@@ -758,22 +758,22 @@
           "truth_path_sha256": "793c5e5fa1aa079801df3f3a1feb7f0e05b994e0370a9367a97af307ff4fef14"
         },
         {
-          "alternate_sha256": "8b7fb4330d9428b5c94122a823af7226dbae717119fa7d002f143d7119ad2e6e",
+          "alternate_sha256": "8e792589fdcab8ce6f7283d8bba2085df8d04d929af2f4625f7f449114c6e3be",
           "context": "donor_segment",
           "contig_start": 86445,
-          "donor_accession": "GCF_051861795.1",
+          "donor_accession": "GCF_036938015.1",
           "entrance_node": "TTTCCGTAATTCAAACACGC",
           "exit_node": "AATCAATACAAACATACACT",
           "local_length": 600,
           "local_sha256": "6259bee40d4c9cf6294143f0d5b86caee6304a2913cae82581235560acfcd902",
           "locus_id": "GCF_949820615.1_donor_segment",
           "transform": {
-            "donor_segment_sha256": "b799f63ced74d2ef3ad129397163a53445373fa687438352df14dfc094839ed0",
+            "donor_segment_sha256": "934c82674fcf4a345f94ef788ab42b0f39da99a333bc2310417f12abb6a85ce4",
             "end": 325,
             "operation": "frozen_donor_segment",
             "start": 275
           },
-          "truth_path_sha256": "f8a713c1b50ab7e02cdc8e591423ca664868798a3b366d3e2a964913c8b73fc7"
+          "truth_path_sha256": "e755bc9ec07e9dd46fe1ac3965784306052db136b460d4df58e2539442563725"
         }
       ],
       "longest_contig_sha256": "e81a61f1e3f3dfa6553c24445c7910839fbf01bef31817eb88cb37a47016fe7d",
@@ -818,7 +818,7 @@
   "seed": 2026081504,
   "source_artifacts": {
     "docs/kmer-sphere-v21-path-reconstruction-findings.md": "ace6eaf88da6df5b93480ffc2689b1a03762a78677d8b0333bd3e6a9962bbbda",
-    "docs/kmer-sphere-v21b-observable-benchmark-preregistration.md": "5e8ce0a3ef4b96be8942b1c87eab8b4dbef5303c8b13e4e87f3be890ce63e927",
+    "docs/kmer-sphere-v21b-observable-benchmark-preregistration.md": "2d2ff355af958ad1e04bcc0d8765bce29dcb3ff8166d23bde76417233a90c35e",
     "release/helixatlas-strain-caller-v1.0.0/release_manifest.json": "c88cb71b07e9f5c3262a076722fdd8fa112d06b9656d5bfa455226320b11fc3b",
     "results/kmer_sphere_v20r_sphere_flow_contract.json": "cae6b0343f99f73c376336c2120f6161ac216f8af7b303c1d5e165a83639d75e",
     "results/kmer_sphere_v21_path_reconstruction_contract.json": "b4ed080586844b29ba2a6a8e9b9c826e028a38e8772455553334fad12ff7f619"

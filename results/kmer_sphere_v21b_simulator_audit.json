@@ -1,6 +1,6 @@
 {
   "caller_outcomes_generated": false,
-  "contract_sha256": "d80eae64c5abe700fb45281a5ec96ddf1449ab0fcddb01aacc747f000ab82ee6",
+  "contract_sha256": "50cfa6f1f6c222c385ba186aaf43d6fd01ca32b5ae565ed9967467cce6937477",
   "experiment": "kmer_sphere_v21b_simulator_audit",
   "gates": {
     "all_means_represented": true,

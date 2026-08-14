@@ -64,6 +64,13 @@ class V21bBenchmarkContractTests(unittest.TestCase):
                 self.assertEqual(alternate[end - 20 : end], locus["exit_node"])
                 self.assertEqual(text_sha256(alternate[start:end]), locus["truth_path_sha256"])
 
+    def test_donor_segments_never_cross_partitions(self) -> None:
+        split_by_accession = {row["accession"]: row["split"] for row in self.contract["panel"]}
+        for genome in self.contract["panel"]:
+            donors = [row["donor_accession"] for row in genome["loci"] if row["context"] == "donor_segment"]
+            self.assertEqual(len(donors), 1)
+            self.assertEqual(split_by_accession[donors[0]], genome["split"])
+
     def test_simulator_audit_passed_without_caller_outcomes(self) -> None:
         self.assertTrue(self.audit["passed"])
         self.assertFalse(self.audit["caller_outcomes_generated"])
