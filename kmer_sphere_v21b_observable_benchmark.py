@@ -25,7 +25,7 @@ V19_MANIFEST = Path("release/helixatlas-strain-caller-v1.0.0/release_manifest.js
 SEED = 2026081504
 LOCAL_LENGTH = 600
 KMER = 21
-CONTRACT_SHA256 = "f0d4c56a9bed66ba53be86b10d5b7f0fe8eaf4933feab87b04be4fba3a81ac2f"
+CONTRACT_SHA256 = "d80eae64c5abe700fb45281a5ec96ddf1449ab0fcddb01aacc747f000ab82ee6"
 
 PANEL = (
     ("GCF_009493705.1", "development", "data/ncbi/refseq/bacteria/GCF_009493705.1/GCF_009493705.1_ASM949370v1_genomic.fna.gz"),
@@ -111,7 +111,9 @@ def choose_loci(sequence: str, accession: str, donor_sequence: str) -> list[dict
         local = sequence[start : start + LOCAL_LENGTH]
         if len(local) != LOCAL_LENGTH or set(local) - set("ACGT"):
             continue
-        entrance, exit_node = local[260:280], local[340:360]
+        # These common nodes remain outside every transformed interval
+        # (substitution 285:315; repeat/donor 275:325).
+        entrance, exit_node = local[250:270], local[330:350]
         if sequence.count(entrance) != 1 or sequence.count(exit_node) != 1:
             continue
         if any(abs(start - row["contig_start"]) < 2000 for row in output):
@@ -132,7 +134,7 @@ def choose_loci(sequence: str, accession: str, donor_sequence: str) -> list[dict
                 "alternate_sha256": text_sha256(alternate),
                 "entrance_node": entrance,
                 "exit_node": exit_node,
-                "truth_path_sha256": text_sha256(alternate[260:360]),
+                "truth_path_sha256": text_sha256(alternate[250:350]),
                 "transform": transform,
             }
         )
@@ -185,8 +187,8 @@ def prepare_contract() -> dict:
         "parameters": {
             "kmer": KMER,
             "local_length": LOCAL_LENGTH,
-            "truth_path_start": 260,
-            "truth_path_end": 360,
+            "truth_path_start": 250,
+            "truth_path_end": 350,
             "read_length": 150,
             "dominant_depth": 10.0,
             "alternate_depths": [0.5, 1.0, 2.0, 4.0],

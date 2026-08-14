@@ -25,7 +25,9 @@ truth may be opened once by V21g after code, thresholds, and gates are frozen.
 
 Each genome contributes one substitution, one tandem-repeat, and one donor-segment
 local context.  Locus coordinates, transformations, input hashes, and split are fixed
-in the machine-readable contract.
+in the machine-readable contract.  The common 20-mer entrance and exit lie entirely
+outside every transformed interval, so both major and alternate paths are reachable
+from the same supplied boundary nodes.
 
 ## Factorial design
 
