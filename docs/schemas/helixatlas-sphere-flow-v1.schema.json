@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/bioinfo-truth/helixatlas/blob/main/docs/schemas/helixatlas-sphere-flow-v1.schema.json",
+  "title": "HelixAtlas sparse oriented sphere-flow index manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "implementation_version",
+    "status",
+    "k",
+    "pair_count",
+    "source_store",
+    "counts",
+    "files"
+  ],
+  "properties": {
+    "schema": {"const": "helixatlas.sphere-flow/1.0"},
+    "implementation_version": {"type": "string"},
+    "status": {"const": "complete"},
+    "k": {"type": "integer", "minimum": 1, "maximum": 31},
+    "pair_count": {"type": "integer", "minimum": 1},
+    "source_store": {"type": "object"},
+    "counts": {
+      "type": "object",
+      "required": ["node_observations", "edge_observations", "unique_nodes", "unique_edges", "pair_links"],
+      "properties": {
+        "node_observations": {"type": "integer", "minimum": 0},
+        "edge_observations": {"type": "integer", "minimum": 0},
+        "unique_nodes": {"type": "integer", "minimum": 0},
+        "unique_edges": {"type": "integer", "minimum": 0},
+        "pair_links": {"type": "integer", "minimum": 1}
+      }
+    },
+    "files": {"type": "object"}
+  }
+}
