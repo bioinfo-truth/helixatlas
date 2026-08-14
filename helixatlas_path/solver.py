@@ -41,6 +41,14 @@ class SolverConfig:
     minimum_quality_log_odds: float = -1_000_000_000.0
     quality_multiple_testing_penalty: float = 1.0
     missing_quality_phred: int = 20
+    use_pair_geometry: bool = False
+    expected_insert_mean: float | None = None
+    insert_sd: float = 30.0
+    read_length: int = 150
+    minimum_pair_kmers: int = 3
+    maximum_pair_z: float = 3.0
+    pair_geometry_weight: float = 0.0
+    minimum_compatible_pairs: int = 0
 
 
 @dataclass
@@ -179,6 +187,67 @@ def _repeat_copy_fit(candidate: dict, dominant_edges: set[tuple[str, str]], grap
     return deviance / max(1, sum(observed.values()))
 
 
+def _read_offset(sequence: str, positions: dict[tuple[str, str], list[int]], kmer: int, minimum: int) -> int | None:
+    offsets: Counter[int] = Counter()
+    for read_position in range(len(sequence) - kmer + 1):
+        edge = (
+            sequence[read_position : read_position + kmer - 1],
+            sequence[read_position + 1 : read_position + kmer],
+        )
+        for path_position in positions.get(edge, ()):
+            offsets[path_position - read_position] += 1
+    if not offsets:
+        return None
+    best_count = max(offsets.values())
+    if best_count < minimum:
+        return None
+    return min(offset for offset, count in offsets.items() if count == best_count)
+
+
+def _pair_geometry(
+    candidate: dict,
+    pairs: list[PairObservation],
+    dominant_edges: set[tuple[str, str]],
+    config: SolverConfig,
+) -> dict[str, int | float]:
+    if config.expected_insert_mean is None or config.insert_sd <= 0:
+        return {"informative_pairs": 0, "compatible_pairs": 0, "incompatible_pairs": 0, "geometry_score": 0.0}
+    positions: dict[tuple[str, str], list[int]] = defaultdict(list)
+    for index, edge in enumerate(candidate["edges"]):
+        positions[edge].append(index)
+    specific = set(candidate["edges"]) - dominant_edges
+    informative = compatible = incompatible = 0
+    for pair in pairs:
+        forward_r2 = reverse_complement(pair.r2)
+        r1_edges = {
+            (pair.r1[index : index + config.kmer - 1], pair.r1[index + 1 : index + config.kmer])
+            for index in range(len(pair.r1) - config.kmer + 1)
+        }
+        r2_edges = {
+            (forward_r2[index : index + config.kmer - 1], forward_r2[index + 1 : index + config.kmer])
+            for index in range(len(forward_r2) - config.kmer + 1)
+        }
+        if not ((r1_edges | r2_edges) & specific):
+            continue
+        first = _read_offset(pair.r1, positions, config.kmer, config.minimum_pair_kmers)
+        second = _read_offset(forward_r2, positions, config.kmer, config.minimum_pair_kmers)
+        if first is None or second is None:
+            continue
+        informative += 1
+        implied_insert = second - first + config.read_length
+        z_score = abs(implied_insert - config.expected_insert_mean) / config.insert_sd
+        if second >= first and z_score <= config.maximum_pair_z:
+            compatible += 1
+        else:
+            incompatible += 1
+    return {
+        "informative_pairs": informative,
+        "compatible_pairs": compatible,
+        "incompatible_pairs": incompatible,
+        "geometry_score": float(compatible - incompatible),
+    }
+
+
 def reconstruct_secondary_path(
     pairs: list[PairObservation], entrance: str, exit_node: str, config: SolverConfig
 ) -> dict:
@@ -216,14 +285,24 @@ def reconstruct_secondary_path(
             sum(len(row) for row in graph.values())
         )
         repeat_copy_penalty = _repeat_copy_fit(candidate, dominant_edges, graph)
+        geometry = _pair_geometry(candidate, pairs, dominant_edges, config) if config.use_pair_geometry else {
+            "informative_pairs": 0,
+            "compatible_pairs": 0,
+            "incompatible_pairs": 0,
+            "geometry_score": 0.0,
+        }
         score = (
             candidate["depth_score"]
             + 0.20 * pair_bonus
             - config.repeat_copy_penalty_weight * repeat_copy_penalty
             + config.quality_score_weight * quality_log_odds
+            + config.pair_geometry_weight * geometry["geometry_score"]
         )
-        ranked.append((score, independent, repeat_copy_penalty, quality_log_odds, candidate))
-    ranked.sort(key=lambda row: (row[0], row[1], row[3], -row[2], row[4]["sequence"]), reverse=True)
+        ranked.append((score, independent, repeat_copy_penalty, quality_log_odds, geometry, candidate))
+    ranked.sort(
+        key=lambda row: (row[0], row[4]["compatible_pairs"], row[1], row[3], -row[2], row[5]["sequence"]),
+        reverse=True,
+    )
     best = ranked[0]
     runner_score = ranked[1][0] if len(ranked) > 1 else -math.inf
     margin = math.inf if not math.isfinite(runner_score) else (best[0] - runner_score) / max(abs(best[0]), 1e-9)
@@ -231,6 +310,8 @@ def reconstruct_secondary_path(
         reason = "insufficient_independent_fragments"
     elif config.use_base_qualities and best[3] < config.minimum_quality_log_odds:
         reason = "insufficient_quality_likelihood"
+    elif config.use_pair_geometry and best[4]["compatible_pairs"] < config.minimum_compatible_pairs:
+        reason = "insufficient_compatible_pairs"
     elif margin < config.minimum_score_margin:
         reason = "competing_path_margin"
     else:
@@ -244,21 +325,23 @@ def reconstruct_secondary_path(
             "independent_fragments": best[1],
             "repeat_copy_penalty": best[2],
             "quality_log_odds": best[3],
+            "pair_geometry": best[4],
             "score_margin": margin,
             "observed_edges": sum(len(row) for row in graph.values()),
         }
     return {
         "status": "reconstructed",
         "reason": None,
-        "sequence": best[4]["sequence"],
+        "sequence": best[5]["sequence"],
         "candidate_count": len(candidates),
         "independent_fragments": best[1],
         "repeat_copy_penalty": best[2],
         "quality_log_odds": best[3],
+        "pair_geometry": best[4],
         "score": best[0],
         "score_margin": margin,
-        "path_edges": len(best[4]["edges"]),
-        "repeat_edges": best[4]["repeat_edges"],
+        "path_edges": len(best[5]["edges"]),
+        "repeat_edges": best[5]["repeat_edges"],
         "observed_edges": sum(len(row) for row in graph.values()),
         "unsupported_edge_fraction": 0.0,
     }
