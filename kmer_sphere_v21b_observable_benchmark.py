@@ -25,7 +25,7 @@ V19_MANIFEST = Path("release/helixatlas-strain-caller-v1.0.0/release_manifest.js
 SEED = 2026081504
 LOCAL_LENGTH = 600
 KMER = 21
-CONTRACT_SHA256 = "d80eae64c5abe700fb45281a5ec96ddf1449ab0fcddb01aacc747f000ab82ee6"
+CONTRACT_SHA256 = "50cfa6f1f6c222c385ba186aaf43d6fd01ca32b5ae565ed9967467cce6937477"
 
 PANEL = (
     ("GCF_009493705.1", "development", "data/ncbi/refseq/bacteria/GCF_009493705.1/GCF_009493705.1_ASM949370v1_genomic.fna.gz"),
@@ -155,8 +155,13 @@ def prepare_contract() -> dict:
             raise FileNotFoundError(path)
         sequences[accession] = load_longest(path)
     frozen = []
-    for index, (accession, split, raw_path) in enumerate(PANEL):
-        donor_accession = PANEL[(index + 5) % len(PANEL)][0]
+    split_accessions = {
+        split: [accession for accession, row_split, _ in PANEL if row_split == split]
+        for split in {row_split for _, row_split, _ in PANEL}
+    }
+    for accession, split, raw_path in PANEL:
+        peers = split_accessions[split]
+        donor_accession = peers[(peers.index(accession) + 3) % len(peers)]
         loci = choose_loci(sequences[accession], accession, sequences[donor_accession])
         for locus in loci:
             if locus["context"] == "donor_segment":

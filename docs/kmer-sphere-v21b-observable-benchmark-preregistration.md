@@ -27,7 +27,8 @@ Each genome contributes one substitution, one tandem-repeat, and one donor-segme
 local context.  Locus coordinates, transformations, input hashes, and split are fixed
 in the machine-readable contract.  The common 20-mer entrance and exit lie entirely
 outside every transformed interval, so both major and alternate paths are reachable
-from the same supplied boundary nodes.
+from the same supplied boundary nodes.  Donor segments are selected within split;
+development loci never consume reserved-heldout donor sequence.
 
 ## Factorial design
 
