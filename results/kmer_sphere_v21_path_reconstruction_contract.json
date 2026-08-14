@@ -1,0 +1,547 @@
+{
+  "experiment": "kmer_sphere_v21_local_path_reconstruction",
+  "experimental_unit": "source genome; loci/factor cells/seeds are nested technical observations",
+  "gates": {
+    "full_regression": true,
+    "maximum_chimera_rate": 0.02,
+    "maximum_no_target_false_alternate_rate": 0.02,
+    "minimum_0_1x_correct_or_abstain": 0.8,
+    "minimum_each_genome_exact_at_1x": 0.2,
+    "noninferiority_margin": -0.1,
+    "paired_not_worse_than_broken_link": true,
+    "peak_rss_gib_max": 2.0,
+    "v19_v20r_unchanged": true
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/10",
+  "panel": [
+    {
+      "accession": "GCF_024329925.1",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_024329925.1/GCF_024329925.1_ASM2432992v1_genomic.fna.gz",
+      "fasta_sha256": "5c26944a93f72f4668b76422634c07d49a69dc74f83d6e3cdf3a3b32e69a4a2b",
+      "loci": [
+        {
+          "alternate_sha256": "642990aa1a9c1559ee655d1702d5578900bb02a456c6c8f4ce6cb9a517108452",
+          "context": "substitution",
+          "contig_start": 126325,
+          "entry_node": "ATGAGGCCCATAAGCGTGGC",
+          "exit_node": "GAGTCTTCCGAGAAAGATCC",
+          "local_length": 600,
+          "local_sha256": "207295772d497eb291ca7a9af2d29d65eee78de56726d69af113bd34a74c4c44",
+          "locus_id": "GCF_024329925.1_substitution",
+          "transform": {
+            "end": 315,
+            "operation": "base_cycle",
+            "start": 285
+          }
+        },
+        {
+          "alternate_sha256": "5bdac99e2e6485ead56fe0523db7582973cfaa56191193d66bdc14f8c611fd7d",
+          "context": "tandem_repeat_proxy",
+          "contig_start": 292824,
+          "entry_node": "CTCACCATAGAGCTGCTTCC",
+          "exit_node": "CAGCCTGAGTATAGAGAGCC",
+          "local_length": 600,
+          "local_sha256": "62dca912f0660016752c0f6a67e06770af21069a4edb0512838ff506db6f559b",
+          "locus_id": "GCF_024329925.1_tandem_repeat_proxy",
+          "transform": {
+            "end": 325,
+            "motif_sha256": "ec113bb2627bde1154db0583149b1caa3945058631216d5db859d5ee8add42d0",
+            "operation": "five_copy_local_motif",
+            "start": 275
+          }
+        },
+        {
+          "alternate_sha256": "d3ce16b4772b3e4da7f1fc662dc9b8aaff35cd33d233833f6ddf90446197f471",
+          "context": "hgt_proxy",
+          "contig_start": 118349,
+          "donor_accession": "GCF_052117545.1",
+          "entry_node": "TCTATCTTCTGCAAAATTTC",
+          "exit_node": "TTTGTTAAAAAAGATATTGT",
+          "local_length": 600,
+          "local_sha256": "a8082d4ae8bfe6c6cfb58a3a2deb6fb0d847d948aec9c549cd44647877d23d18",
+          "locus_id": "GCF_024329925.1_hgt_proxy",
+          "transform": {
+            "donor_segment_sha256": "e14b04ba22c454666d77a6abd5bd3a559d2a37eba477fe20aec0d94df4010b31",
+            "end": 325,
+            "operation": "frozen_donor_segment",
+            "start": 275
+          }
+        }
+      ],
+      "longest_contig_sha256": "ccd0485229669ab7d534d4199aa728bea29763e72775a2b82175692022fa8706",
+      "prior_category": "positive_holdout",
+      "split": "development"
+    },
+    {
+      "accession": "GCF_027664145.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_027664145.1/GCF_027664145.1_genomic.fna.gz",
+      "fasta_sha256": "9482065e3bd5872d8f1605b6dcda491beb78dc7fef1c8288afbc0be060020dd8",
+      "loci": [
+        {
+          "alternate_sha256": "6a3177417e89d17ea06c688b64b0b4f48c5f42a9a3eea442e19bb34ca681fa65",
+          "context": "substitution",
+          "contig_start": 140283,
+          "entry_node": "TGCCTGTATCTACAGCCGAT",
+          "exit_node": "ACCACCGGACTCATCAAGAT",
+          "local_length": 600,
+          "local_sha256": "b5c284d56b1229fb2e269f9c1705e91f34ec46336914394d59da6a4f08e69e26",
+          "locus_id": "GCF_027664145.1_substitution",
+          "transform": {
+            "end": 315,
+            "operation": "base_cycle",
+            "start": 285
+          }
+        },
+        {
+          "alternate_sha256": "e3b7cec1d36750241a7af57a8654b12d966fcc4456dc660f91a8f7d1d7f52458",
+          "context": "tandem_repeat_proxy",
+          "contig_start": 29616,
+          "entry_node": "GATGGAACTCCTGTGAAGGC",
+          "exit_node": "GGGCGGTACAGAGGTACAGC",
+          "local_length": 600,
+          "local_sha256": "45c8123edce7c9824c606c2c790babe80ed6c2ad1bf04d444648572493621869",
+          "locus_id": "GCF_027664145.1_tandem_repeat_proxy",
+          "transform": {
+            "end": 325,
+            "motif_sha256": "6cd3cf3475734a70aad9d211607ac7e50227bb6f4eb5ca43839edeb2c78f7a47",
+            "operation": "five_copy_local_motif",
+            "start": 275
+          }
+        },
+        {
+          "alternate_sha256": "3b898aeeb2c34dfb92f8e2854d85f9f738a91aa46a3ba1b5b372bedd88969b48",
+          "context": "hgt_proxy",
+          "contig_start": 80463,
+          "donor_accession": "GCF_019127365.1",
+          "entry_node": "GCACTTTCATTGGTAAATGT",
+          "exit_node": "GATGCTCAATGCAGCCAGTG",
+          "local_length": 600,
+          "local_sha256": "0b653d332f166c5f52e25381e10f7faadba0b99c9492abbfd09fe812f1e20448",
+          "locus_id": "GCF_027664145.1_hgt_proxy",
+          "transform": {
+            "donor_segment_sha256": "78ca036eaa8a1cff7bc023381858dab1dfa800d53276186936800dcee498e959",
+            "end": 325,
+            "operation": "frozen_donor_segment",
+            "start": 275
+          }
+        }
+      ],
+      "longest_contig_sha256": "b3207d70e8397aa966cc5ae43e946d4006105268dcb1b765b9e1d7f4e9feb26c",
+      "prior_category": "positive_holdout",
+      "split": "heldout"
+    },
+    {
+      "accession": "GCF_050314935.1",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_050314935.1/GCF_050314935.1_ASM5031493v1_genomic.fna.gz",
+      "fasta_sha256": "c31cacc797a1fcca34902a3d5614ff9c4f93b75733a8dfd503c290bb3e0e9298",
+      "loci": [
+        {
+          "alternate_sha256": "1630383a548d5e0d205268d62898e7e550054fbf95e7759548f97039a3375f8e",
+          "context": "substitution",
+          "contig_start": 51550,
+          "entry_node": "CTCGTCATAGTTAGGAGTTG",
+          "exit_node": "TACCGTATGAAGGCATACCT",
+          "local_length": 600,
+          "local_sha256": "8b407b26b7125d1d0ce54eee4006cbee8ca25e5bf439824f5b3301c942408a6b",
+          "locus_id": "GCF_050314935.1_substitution",
+          "transform": {
+            "end": 315,
+            "operation": "base_cycle",
+            "start": 285
+          }
+        },
+        {
+          "alternate_sha256": "9fe7494f8a44f2493d3837ac16692f21cfe44777dd9a7a1a40a77916c2b40fa5",
+          "context": "tandem_repeat_proxy",
+          "contig_start": 146265,
+          "entry_node": "GATTCAGATCTGCGTCATCG",
+          "exit_node": "TCCCAGATGCCAAATGCTGC",
+          "local_length": 600,
+          "local_sha256": "09bb1baedd95ab099b2abcbf1588304d82c0b5fddbdaff78a48d6e8c772c363b",
+          "locus_id": "GCF_050314935.1_tandem_repeat_proxy",
+          "transform": {
+            "end": 325,
+            "motif_sha256": "19fca582b74a21181c55690e3084a171ca4fb5ed0f2f4af86e3f4e9b75fa6fcb",
+            "operation": "five_copy_local_motif",
+            "start": 275
+          }
+        },
+        {
+          "alternate_sha256": "7f38f925b4d23f665d24d9407479da6ca197dd7a098427a4b039c06b7f417b9b",
+          "context": "hgt_proxy",
+          "contig_start": 65508,
+          "donor_accession": "GCF_019249755.2",
+          "entry_node": "CCTTCTCCTTGCAGAATGCG",
+          "exit_node": "AGGATAGGCAGACGGCGATA",
+          "local_length": 600,
+          "local_sha256": "716c6b8a3c1edb7b7cdda46ba25fc2351ee684921a13ad6494f49f0ae0deadbd",
+          "locus_id": "GCF_050314935.1_hgt_proxy",
+          "transform": {
+            "donor_segment_sha256": "2b72f2b89234d0acf2bd1da8c9097081d070b913d05eb7f5caf9c7eb2a16da8a",
+            "end": 325,
+            "operation": "frozen_donor_segment",
+            "start": 275
+          }
+        }
+      ],
+      "longest_contig_sha256": "51dec6e401750d61a7d2eae0653853a0ceb2a3ab791512b31e5c0387e0ee47dc",
+      "prior_category": "positive_holdout",
+      "split": "development"
+    },
+    {
+      "accession": "GCF_052117545.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_052117545.1/GCF_052117545.1_genomic.fna.gz",
+      "fasta_sha256": "def1e550114813187caac92eed125f46d24886cc5e53452be06ca85167a292d4",
+      "loci": [
+        {
+          "alternate_sha256": "5b506e709641a6ca8cf7b57aaa2d427b0370973c9ee09c17502ec4079dab3aa0",
+          "context": "substitution",
+          "contig_start": 151250,
+          "entry_node": "CCATGCTCTGGCAGTGGGTA",
+          "exit_node": "AATATAAGATTGTCAACAAG",
+          "local_length": 600,
+          "local_sha256": "bf24adb18d5ed1781998af3d82faa22d630497d09e274f3fc30d52d9cb674627",
+          "locus_id": "GCF_052117545.1_substitution",
+          "transform": {
+            "end": 315,
+            "operation": "base_cycle",
+            "start": 285
+          }
+        },
+        {
+          "alternate_sha256": "c4f83e9d5ce93682014cce6b2dbcb91171ddab463462111c5805dd65b758258e",
+          "context": "tandem_repeat_proxy",
+          "contig_start": 117352,
+          "entry_node": "CTGATAGATAACTATAGTCT",
+          "exit_node": "CCTGCCTTGAAGGTAAGGAT",
+          "local_length": 600,
+          "local_sha256": "dd65e131e1682c19c5b73198d2b0bd5e8b74e9038f4d710428b9a06a869ab78a",
+          "locus_id": "GCF_052117545.1_tandem_repeat_proxy",
+          "transform": {
+            "end": 325,
+            "motif_sha256": "2b38e02e5a829331314029d65ee304ded116017c791c0a5a403ce52c697f8820",
+            "operation": "five_copy_local_motif",
+            "start": 275
+          }
+        },
+        {
+          "alternate_sha256": "5edbe9b063a8416af5f89b5b7743087b736b978ecaba08a1d3f910596999cfa0",
+          "context": "hgt_proxy",
+          "contig_start": 155238,
+          "donor_accession": "GCF_026015505.1",
+          "entry_node": "AGAAGGGTGCTTGGATTGTA",
+          "exit_node": "CTTTCCTGGTTTGGCAAGAC",
+          "local_length": 600,
+          "local_sha256": "e17b3831c117cda8f13c2f812f5e5c52cb4c6e338f26bca0eab050f29086ccf9",
+          "locus_id": "GCF_052117545.1_hgt_proxy",
+          "transform": {
+            "donor_segment_sha256": "89e0d83f64a2332c2dd29739387165620ce12702f4a66d214ebabe53117575f9",
+            "end": 325,
+            "operation": "frozen_donor_segment",
+            "start": 275
+          }
+        }
+      ],
+      "longest_contig_sha256": "7df7066f3c3fadd9e2f74337a05bd472ad7d9379313b346dcd641489c436cc44",
+      "prior_category": "positive_holdout",
+      "split": "heldout"
+    },
+    {
+      "accession": "GCF_019127365.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_019127365.1/GCF_019127365.1_genomic.fna.gz",
+      "fasta_sha256": "8c02bbdac3467ef91aaaa4bad9fea5bdb2f84f4f7256d57b7ef0a99879a033de",
+      "loci": [
+        {
+          "alternate_sha256": "550551498c755ad113b433382699f3effb6f8513ace3f05182ae4f65ec990ad5",
+          "context": "substitution",
+          "contig_start": 114361,
+          "entry_node": "AAATTGCTTCAAACAGGTTG",
+          "exit_node": "TCTTTGTGGCGGTATTAATC",
+          "local_length": 600,
+          "local_sha256": "9c109b8ba699517daa4a2802403a76a28072df946f71659316c76594cd99522b",
+          "locus_id": "GCF_019127365.1_substitution",
+          "transform": {
+            "end": 315,
+            "operation": "base_cycle",
+            "start": 285
+          }
+        },
+        {
+          "alternate_sha256": "31823029503fdd69248dd19ea4d839b7e6cc4afec9a05f80503a627eb32ddad4",
+          "context": "tandem_repeat_proxy",
+          "contig_start": 129316,
+          "entry_node": "CATGTTGAGCTACTCTAACT",
+          "exit_node": "AGGAATTCCCTGAACTTGCC",
+          "local_length": 600,
+          "local_sha256": "24a7b0f36f4aee0f0e56f58de22ed52f3c6a97731333aa8e53e279d43b01c3c0",
+          "locus_id": "GCF_019127365.1_tandem_repeat_proxy",
+          "transform": {
+            "end": 325,
+            "motif_sha256": "82bface0bb359749a0b8c0aa65bebe96295b20f2cf8c12b0e04eacb81465fbf3",
+            "operation": "five_copy_local_motif",
+            "start": 275
+          }
+        },
+        {
+          "alternate_sha256": "433e6069c85bfd5a6e78e772f840190846ded47e2e27f28c234b92a56f56fc83",
+          "context": "hgt_proxy",
+          "contig_start": 43574,
+          "donor_accession": "GCF_036938395.1",
+          "entry_node": "TTAAAAGAAAAAGTGTTCAA",
+          "exit_node": "AATCGACCGCGAGAAGGGTC",
+          "local_length": 600,
+          "local_sha256": "300545965cf687711a0a44ae78b015d8f83dfed2a67532a8e93081ed4e26ab4e",
+          "locus_id": "GCF_019127365.1_hgt_proxy",
+          "transform": {
+            "donor_segment_sha256": "35012b288a90c808eacc2e5c99e4590628231c7433b49bbbd224d5939e23a43c",
+            "end": 325,
+            "operation": "frozen_donor_segment",
+            "start": 275
+          }
+        }
+      ],
+      "longest_contig_sha256": "effed5ffff5ea355dbd5bf426420b47acfca98fb3e070cac42f4b1a0daee242c",
+      "prior_category": "strict_negative_holdout",
+      "split": "development"
+    },
+    {
+      "accession": "GCF_019249755.2",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_019249755.2/GCF_019249755.2_HDD05_genomic.fna.gz",
+      "fasta_sha256": "de302f2814db40b64921f07b2b66e0067dbed6e094c1dcbb700d9fd82cb0e939",
+      "loci": [
+        {
+          "alternate_sha256": "f04bb83da613fa524a9766ac3bbc89e5b739852de864fcded988646328c4e75c",
+          "context": "substitution",
+          "contig_start": 862111,
+          "entry_node": "TGCCTATGCAGGTAAGAATG",
+          "exit_node": "AACATAACGAAAAGAAAGGA",
+          "local_length": 600,
+          "local_sha256": "ee3e84785aee8d024782f8c3833072d9c453844c394293c3528997c3a8cf20eb",
+          "locus_id": "GCF_019249755.2_substitution",
+          "transform": {
+            "end": 315,
+            "operation": "base_cycle",
+            "start": 285
+          }
+        },
+        {
+          "alternate_sha256": "a3fd2a0f3c1f1e84170ecf9caf1e273ac510ee93f5a4dba2befc71f1af6f9f03",
+          "context": "tandem_repeat_proxy",
+          "contig_start": 1180154,
+          "entry_node": "GCAGGTGTTGCTGAGTTGAC",
+          "exit_node": "ATTCTTCGTATTCTCTGATT",
+          "local_length": 600,
+          "local_sha256": "3208d867aabd2fd8dc175e49cd9ee7939845229774a4dcb9158c21ff5dca7901",
+          "locus_id": "GCF_019249755.2_tandem_repeat_proxy",
+          "transform": {
+            "end": 325,
+            "motif_sha256": "1dbbedcd732ea6235b878f0dca8c3607edbaa9ae2a9ec2c438e550d275781c50",
+            "operation": "five_copy_local_motif",
+            "start": 275
+          }
+        },
+        {
+          "alternate_sha256": "70669339cc5a48a8fdadf6e527041a41065b197a8dfee4bdf4d5bb1157157cd9",
+          "context": "hgt_proxy",
+          "contig_start": 3939850,
+          "donor_accession": "GCF_024329925.1",
+          "entry_node": "CTCAGCAGGGATTTCCGGCT",
+          "exit_node": "CAGCAGCTTGTTGCTCTCAG",
+          "local_length": 600,
+          "local_sha256": "486f85c850ebcda942baf0d4edffbe51a253c78d595b3759cc044852a142e648",
+          "locus_id": "GCF_019249755.2_hgt_proxy",
+          "transform": {
+            "donor_segment_sha256": "9dedac427b3bb8d601b674ee753b666e435a95af5642a506f99b463a758a4f14",
+            "end": 325,
+            "operation": "frozen_donor_segment",
+            "start": 275
+          }
+        }
+      ],
+      "longest_contig_sha256": "38867470ef3d12177b6439082a258d9455a889d3613498ce93436b4bfb2d6fb4",
+      "prior_category": "strict_negative_holdout",
+      "split": "heldout"
+    },
+    {
+      "accession": "GCF_026015505.1",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_026015505.1/GCF_026015505.1_ASM2601550v1_genomic.fna.gz",
+      "fasta_sha256": "5d9e7244abc6fd995bbdbe9df91957d99eb9acf512d0f0adc3d86f8bb96bb1f9",
+      "loci": [
+        {
+          "alternate_sha256": "597a406a62eb82acac5043fa4d45294359aa99e9c767991ce6cc18be9ece5758",
+          "context": "substitution",
+          "contig_start": 3275848,
+          "entry_node": "TGGGTGCTGCCAACTCTATC",
+          "exit_node": "CATCGCCATGGTTACACCAC",
+          "local_length": 600,
+          "local_sha256": "2841c6b3fcc4cce085c202a381846b4b1c60ce9edf7aa009d322bb3b76b75429",
+          "locus_id": "GCF_026015505.1_substitution",
+          "transform": {
+            "end": 315,
+            "operation": "base_cycle",
+            "start": 285
+          }
+        },
+        {
+          "alternate_sha256": "27f91eea6537a3af7d5be1a6bf3c42d7a4993bfabf6e22fbe13c9c9e3f53a6cf",
+          "context": "tandem_repeat_proxy",
+          "contig_start": 1466293,
+          "entry_node": "GCACATACGATCTCGGAGAC",
+          "exit_node": "ACCATCATCGTGAACAATCC",
+          "local_length": 600,
+          "local_sha256": "1de1074c3e9e87b75cab71a0863f1ab41d625099d9b2f6478dec183301a16de4",
+          "locus_id": "GCF_026015505.1_tandem_repeat_proxy",
+          "transform": {
+            "end": 325,
+            "motif_sha256": "fc55c2b5580b82d4a63d474a2d2dc2ce7f1957ba99bf2c899f918063e3e91de2",
+            "operation": "five_copy_local_motif",
+            "start": 275
+          }
+        },
+        {
+          "alternate_sha256": "7855f7405416fe8ef572a85fc6bc3e92c7d3706187dfdf4c3bdf7a05a5eb0085",
+          "context": "hgt_proxy",
+          "contig_start": 2522116,
+          "donor_accession": "GCF_027664145.1",
+          "entry_node": "AGCTCGCCTACGAGCAGATG",
+          "exit_node": "GTTCTCTCTCCAGGATTGCA",
+          "local_length": 600,
+          "local_sha256": "6b94a30f4f249db16a83d0313c7c8445189250e31c2f35659d68bccec9a8133d",
+          "locus_id": "GCF_026015505.1_hgt_proxy",
+          "transform": {
+            "donor_segment_sha256": "856aab5e412f957ceaf82d7fe487d55dff38b48010795bb7e4af0af27f21045b",
+            "end": 325,
+            "operation": "frozen_donor_segment",
+            "start": 275
+          }
+        }
+      ],
+      "longest_contig_sha256": "30212f6c013ca6e2abd5a6937e0add820bf5aa4e387cf34c31d1b3d3827ab9ec",
+      "prior_category": "strict_negative_holdout",
+      "split": "development"
+    },
+    {
+      "accession": "GCF_036938395.1",
+      "fasta_path": "data/ncbi/v6b_catalog_delta/GCF_036938395.1/GCF_036938395.1_genomic.fna.gz",
+      "fasta_sha256": "bb664d7d2f818144a003591a95dc3a5f34c71a94706aa61c225342ac4d9f48de",
+      "loci": [
+        {
+          "alternate_sha256": "57e63aba00fd4a146b7a5a4af4a98338cf8c783fe3d8bb464101ccac98745dcc",
+          "context": "substitution",
+          "contig_start": 190133,
+          "entry_node": "GGTAACGGGCGATATTGTCA",
+          "exit_node": "TACTCATTGATGGTTACTGT",
+          "local_length": 600,
+          "local_sha256": "833d1e6b6bc0a7b70ee632c92f922b9b0035746010e52f3f99723a966b492759",
+          "locus_id": "GCF_036938395.1_substitution",
+          "transform": {
+            "end": 315,
+            "operation": "base_cycle",
+            "start": 285
+          }
+        },
+        {
+          "alternate_sha256": "1a3621832ccacf3ab2f2a1891245f75395480e950282c42bef51b55f90b384fc",
+          "context": "tandem_repeat_proxy",
+          "contig_start": 116355,
+          "entry_node": "TCCTTGAACGGAGTAAACGG",
+          "exit_node": "ATCGGCATGGGCTGGATCAG",
+          "local_length": 600,
+          "local_sha256": "462fb32c2564cab29ebda1c54ce9692b7b98f95b337d4a2b34fb3da93bd8e49a",
+          "locus_id": "GCF_036938395.1_tandem_repeat_proxy",
+          "transform": {
+            "end": 325,
+            "motif_sha256": "001f585f4d68858ac95cfffc7aada07788bd097ff651832ccd4c5a69d05952b5",
+            "operation": "five_copy_local_motif",
+            "start": 275
+          }
+        },
+        {
+          "alternate_sha256": "2a5fe7466820d91dfc151f55f3c47a3efc841bbe124de39a8b77655e23b8c0f8",
+          "context": "hgt_proxy",
+          "contig_start": 264908,
+          "donor_accession": "GCF_050314935.1",
+          "entry_node": "CGAAGGTCTTGACAACGCAG",
+          "exit_node": "AAACGTATCTGCACGAAATC",
+          "local_length": 600,
+          "local_sha256": "e885d623e23b684dc8c24bc4d79f7b8705d7c8ce818eceb321cd9cae8e48c034",
+          "locus_id": "GCF_036938395.1_hgt_proxy",
+          "transform": {
+            "donor_segment_sha256": "2db6d430009698084510359c86a7e0b27b64fe1110f77df5d96630e8b6e6cc20",
+            "end": 325,
+            "operation": "frozen_donor_segment",
+            "start": 275
+          }
+        }
+      ],
+      "longest_contig_sha256": "78db3fc978e8e06215bbcecb3eacb5dbe035d42de43cf50672955916592218c8",
+      "prior_category": "strict_negative_holdout",
+      "split": "heldout"
+    }
+  ],
+  "parameters": {
+    "alternate_depths": [
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "de_novo_grid": {
+      "beam_width": [
+        32,
+        64
+      ],
+      "minimum_edge_count": [
+        2,
+        3
+      ]
+    },
+    "dominant_depth": 10.0,
+    "error_rates": [
+      0.002,
+      0.01
+    ],
+    "insert_means": [
+      250,
+      500
+    ],
+    "insert_sd": 30,
+    "kmer": 21,
+    "local_length": 600,
+    "maximum_path_edges": 220,
+    "read_length": 150,
+    "sample_types": [
+      "two_strain",
+      "no_target"
+    ],
+    "sphere_grid": {
+      "beam_width": [
+        16,
+        32,
+        64
+      ],
+      "minimum_fragments": [
+        1,
+        2
+      ],
+      "minimum_score_margin": [
+        0.0,
+        0.1,
+        0.25
+      ]
+    },
+    "technical_seeds": [
+      2026081502,
+      2026081503
+    ]
+  },
+  "schema_version": 1,
+  "seed": 2026081501,
+  "source_artifacts": {
+    "docs/kmer-sphere-v21-path-reconstruction-preregistration.md": "d0fcbfa46a358a7985abe7ff153fd4957be4df1da9578a98b8e848f3968ebe08",
+    "release/helixatlas-strain-caller-v1.0.0/release_manifest.json": "c88cb71b07e9f5c3262a076722fdd8fa112d06b9656d5bfa455226320b11fc3b",
+    "results/kmer_sphere_v16_unselected_genome_contract.json": "e0a13660dba4a1e2f62c6eeea0db737efe1d905b06d376dfbea721dcc6574376",
+    "results/kmer_sphere_v20r_sphere_flow_contract.json": "cae6b0343f99f73c376336c2120f6161ac216f8af7b303c1d5e165a83639d75e"
+  },
+  "status": "frozen_before_simulation_development_or_heldout_outcomes"
+}
