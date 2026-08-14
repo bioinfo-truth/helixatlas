@@ -1,0 +1,136 @@
+{
+  "cells": 18,
+  "conclusion": "ranking_failure",
+  "diagnostic_only": true,
+  "experiment": "kmer_sphere_v21f_posthoc_truth_candidate_audit",
+  "rows": [
+    {
+      "accession": "GCF_019249765.2",
+      "candidate_count": 7,
+      "technical_seed": 2026081506,
+      "truth_candidate_present": true,
+      "truth_candidate_rank_by_depth": 3
+    },
+    {
+      "accession": "GCF_026015265.1",
+      "candidate_count": 7,
+      "technical_seed": 2026081506,
+      "truth_candidate_present": true,
+      "truth_candidate_rank_by_depth": 3
+    },
+    {
+      "accession": "GCF_009493705.1",
+      "candidate_count": 39,
+      "technical_seed": 2026081506,
+      "truth_candidate_present": true,
+      "truth_candidate_rank_by_depth": 3
+    },
+    {
+      "accession": "GCF_051861795.1",
+      "candidate_count": 8,
+      "technical_seed": 2026081507,
+      "truth_candidate_present": true,
+      "truth_candidate_rank_by_depth": 4
+    },
+    {
+      "accession": "GCF_949820605.1",
+      "candidate_count": 7,
+      "technical_seed": 2026081507,
+      "truth_candidate_present": true,
+      "truth_candidate_rank_by_depth": 4
+    },
+    {
+      "accession": "GCF_949820605.1",
+      "candidate_count": 9,
+      "technical_seed": 2026081505,
+      "truth_candidate_present": true,
+      "truth_candidate_rank_by_depth": 2
+    },
+    {
+      "accession": "GCF_019249765.2",
+      "candidate_count": 12,
+      "technical_seed": 2026081505,
+      "truth_candidate_present": true,
+      "truth_candidate_rank_by_depth": 6
+    },
+    {
+      "accession": "GCF_032450655.1",
+      "candidate_count": 7,
+      "technical_seed": 2026081507,
+      "truth_candidate_present": true,
+      "truth_candidate_rank_by_depth": 3
+    },
+    {
+      "accession": "GCF_026015265.1",
+      "candidate_count": 19,
+      "technical_seed": 2026081505,
+      "truth_candidate_present": true,
+      "truth_candidate_rank_by_depth": 1
+    },
+    {
+      "accession": "GCF_032450655.1",
+      "candidate_count": 8,
+      "technical_seed": 2026081506,
+      "truth_candidate_present": true,
+      "truth_candidate_rank_by_depth": 4
+    },
+    {
+      "accession": "GCF_009493705.1",
+      "candidate_count": 27,
+      "technical_seed": 2026081505,
+      "truth_candidate_present": true,
+      "truth_candidate_rank_by_depth": 2
+    },
+    {
+      "accession": "GCF_009493705.1",
+      "candidate_count": 34,
+      "technical_seed": 2026081507,
+      "truth_candidate_present": true,
+      "truth_candidate_rank_by_depth": 2
+    },
+    {
+      "accession": "GCF_019249765.2",
+      "candidate_count": 18,
+      "technical_seed": 2026081507,
+      "truth_candidate_present": true,
+      "truth_candidate_rank_by_depth": 3
+    },
+    {
+      "accession": "GCF_051861795.1",
+      "candidate_count": 12,
+      "technical_seed": 2026081506,
+      "truth_candidate_present": true,
+      "truth_candidate_rank_by_depth": 2
+    },
+    {
+      "accession": "GCF_032450655.1",
+      "candidate_count": 8,
+      "technical_seed": 2026081505,
+      "truth_candidate_present": true,
+      "truth_candidate_rank_by_depth": 4
+    },
+    {
+      "accession": "GCF_051861795.1",
+      "candidate_count": 7,
+      "technical_seed": 2026081505,
+      "truth_candidate_present": true,
+      "truth_candidate_rank_by_depth": 1
+    },
+    {
+      "accession": "GCF_949820605.1",
+      "candidate_count": 12,
+      "technical_seed": 2026081506,
+      "truth_candidate_present": true,
+      "truth_candidate_rank_by_depth": 3
+    },
+    {
+      "accession": "GCF_026015265.1",
+      "candidate_count": 8,
+      "technical_seed": 2026081507,
+      "truth_candidate_present": true,
+      "truth_candidate_rank_by_depth": 4
+    }
+  ],
+  "scope": "development tandem-repeat cells only",
+  "truth_candidate_present": 18
+}

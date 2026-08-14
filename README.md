@@ -97,6 +97,13 @@ R1/R2 multisets deliberately relinked. A softer non-veto form reached 42/54 with
 no non-repeat regression, motivating joint rather than standalone pair scoring.
 See the [V21e findings](docs/kmer-sphere-v21e-pair-geometry-findings.md).
 
+V21f separates candidate generation from joint hypothesis scoring. It preserved
+perfect non-repeat specificity/recovery and a positive pairing gain, but reached
+42/54 (77.8%) observable exact recovery, below the frozen 80% gate. The exact
+repeat truth was generated in all 18/18 cells, localizing the remaining failure to
+copy-number ranking. V21g remains blocked. See the
+[V21f findings](docs/kmer-sphere-v21f-joint-likelihood-findings.md).
+
 ## Run
 
 ```bash
