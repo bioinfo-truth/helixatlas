@@ -67,6 +67,12 @@ See the [representation/API guide](docs/kmer-sphere-v20r-sphere-flow.md) and
 claim is lossless representation fidelity and bounded engineering cost, not
 strain detection or assembly performance.
 
+V21 subsequently tested local entrance-to-exit reconstruction at 0.1–1x and
+failed its heldout promotion gate. The negative result separates missing-edge
+sampling limits from solver/ranking failures and pauses multi-strain
+quantification work pending a new V21b design. See the
+[V21 findings](docs/kmer-sphere-v21-path-reconstruction-findings.md).
+
 ## Run
 
 ```bash

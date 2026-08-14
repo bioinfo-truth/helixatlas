@@ -1,0 +1,88 @@
+{
+  "contract_sha256": "b4ed080586844b29ba2a6a8e9b9c826e028a38e8772455553334fad12ff7f619",
+  "development_sha256": "c463fd35ced29ba11c61811f8099f19a2cd108b1429404887bc55991f8212d00",
+  "schema_version": 1,
+  "sphere": {
+    "config": {
+      "beam_width": 16,
+      "kmer": 21,
+      "maximum_path_edges": 220,
+      "minimum_edge_count": 1,
+      "minimum_fragments": 2,
+      "minimum_score_margin": 0.0,
+      "use_pair_identity": true
+    },
+    "summary": {
+      "cells": 768,
+      "chimera_rate_among_reports": 0.0,
+      "config_id": "k21_c1_b16_f2_m0.00_p1",
+      "genome_macro_exact_depth_ge_0_5": 0.005208333333333333,
+      "low_depth_correct_or_abstain": 0.9375,
+      "mean_elapsed_ms": 12.320293664136747,
+      "method": "sphere",
+      "minimum_genome_exact_1x": 0.0,
+      "no_target_false_alternate_rate": 0.028645833333333332,
+      "per_genome": {
+        "GCF_019127365.1": {
+          "exact_rate_1x": 0.0,
+          "exact_rate_depth_ge_0_5": 0.0
+        },
+        "GCF_024329925.1": {
+          "exact_rate_1x": 0.0,
+          "exact_rate_depth_ge_0_5": 0.0
+        },
+        "GCF_026015505.1": {
+          "exact_rate_1x": 0.0,
+          "exact_rate_depth_ge_0_5": 0.0
+        },
+        "GCF_050314935.1": {
+          "exact_rate_1x": 0.041666666666666664,
+          "exact_rate_depth_ge_0_5": 0.020833333333333332
+        }
+      },
+      "report_rate": 0.036458333333333336
+    }
+  },
+  "status": "locked_before_heldout",
+  "targeted_de_novo": {
+    "config": {
+      "beam_width": 32,
+      "kmer": 21,
+      "maximum_path_edges": 220,
+      "minimum_edge_count": 2,
+      "minimum_fragments": 1,
+      "minimum_score_margin": 0.0,
+      "use_pair_identity": false
+    },
+    "summary": {
+      "cells": 768,
+      "chimera_rate_among_reports": 0.0,
+      "config_id": "k21_c2_b32_f1_m0.00_p0",
+      "genome_macro_exact_depth_ge_0_5": 0.031249999999999997,
+      "low_depth_correct_or_abstain": 0.96875,
+      "mean_elapsed_ms": 10.199410545283172,
+      "method": "targeted_de_novo",
+      "minimum_genome_exact_1x": 0.0,
+      "no_target_false_alternate_rate": 0.013020833333333334,
+      "per_genome": {
+        "GCF_019127365.1": {
+          "exact_rate_1x": 0.0,
+          "exact_rate_depth_ge_0_5": 0.0
+        },
+        "GCF_024329925.1": {
+          "exact_rate_1x": 0.08333333333333333,
+          "exact_rate_depth_ge_0_5": 0.0625
+        },
+        "GCF_026015505.1": {
+          "exact_rate_1x": 0.08333333333333333,
+          "exact_rate_depth_ge_0_5": 0.041666666666666664
+        },
+        "GCF_050314935.1": {
+          "exact_rate_1x": 0.041666666666666664,
+          "exact_rate_depth_ge_0_5": 0.020833333333333332
+        }
+      },
+      "report_rate": 0.02734375
+    }
+  }
+}
