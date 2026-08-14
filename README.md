@@ -73,6 +73,12 @@ sampling limits from solver/ranking failures and pauses multi-strain
 quantification work pending a new V21b design. See the
 [V21 findings](docs/kmer-sphere-v21-path-reconstruction-findings.md).
 
+V21b now freezes that remediation boundary: a V21-disjoint 6-genome
+development panel and sealed 6-genome heldout panel, faithful overlapping and
+gapped PE simulation, and evaluation-only truth-edge observability. It creates
+no caller outcome and authorizes subsequent solver work on development genomes
+only. See the [V21b preregistration](docs/kmer-sphere-v21b-observable-benchmark-preregistration.md).
+
 ## Run
 
 ```bash

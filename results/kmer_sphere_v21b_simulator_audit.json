@@ -1,0 +1,43 @@
+{
+  "caller_outcomes_generated": false,
+  "contract_sha256": "f0d4c56a9bed66ba53be86b10d5b7f0fe8eaf4933feab87b04be4fba3a81ac2f",
+  "experiment": "kmer_sphere_v21b_simulator_audit",
+  "gates": {
+    "all_means_represented": true,
+    "gapped_arm_above_300": true,
+    "overlap_arm_below_300": true
+  },
+  "passed": true,
+  "rows": [
+    {
+      "fragment_count": 2080,
+      "maximum_realized_insert": 333,
+      "mean_overlap_bases": 79.06634615384615,
+      "mean_realized_insert": 220.97403846153847,
+      "mean_unsequenced_gap_bases": 0.04038461538461539,
+      "mean_within_5bp": true,
+      "minimum_realized_insert": 150,
+      "requested_insert_mean": 220
+    },
+    {
+      "fragment_count": 2020,
+      "maximum_realized_insert": 415,
+      "mean_overlap_bases": 12.23069306930693,
+      "mean_realized_insert": 299.4881188118812,
+      "mean_unsequenced_gap_bases": 11.718811881188119,
+      "mean_within_5bp": true,
+      "minimum_realized_insert": 191,
+      "requested_insert_mean": 300
+    },
+    {
+      "fragment_count": 2053,
+      "maximum_realized_insert": 589,
+      "mean_overlap_bases": 0.0,
+      "mean_realized_insert": 500.46030199707747,
+      "mean_unsequenced_gap_bases": 200.46030199707744,
+      "mean_within_5bp": true,
+      "minimum_realized_insert": 406,
+      "requested_insert_mean": 500
+    }
+  ]
+}
