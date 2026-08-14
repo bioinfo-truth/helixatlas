@@ -45,6 +45,28 @@ Malformed or mismatched FASTQ fails without a scientific result. See the
 [release specification](docs/kmer-sphere-v19-production-release-spec.md) and
 [operator runbook](docs/operations/strain-caller-v1-runbook.md).
 
+## Lossless sphere-flow research layer
+
+V20R adds a separate, versioned observation layer in which every paired FASTQ
+record is an exact oriented walk on an implicit k-mer graph. It preserves the
+original sequence, qualities, order, duplicates, mate identity, ambiguity, and
+declared pair constraints; sparse node/edge flow is a rebuildable derived index.
+It does not change or replace the V19 production caller.
+
+```bash
+uv run python -m helixatlas_sphere.cli encode \
+  --r1 sample_R1.fastq.gz --r2 sample_R2.fastq.gz \
+  --output sample.sphere-store --k 31
+uv run python -m helixatlas_sphere.cli validate --store sample.sphere-store
+uv run python -m helixatlas_sphere.cli build-flow \
+  --store sample.sphere-store --output sample.sphere-flow
+```
+
+See the [representation/API guide](docs/kmer-sphere-v20r-sphere-flow.md) and
+[V20R findings](docs/kmer-sphere-v20r-sphere-flow-findings.md). The validated
+claim is lossless representation fidelity and bounded engineering cost, not
+strain detection or assembly performance.
+
 ## Run
 
 ```bash
