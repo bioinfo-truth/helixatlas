@@ -104,6 +104,12 @@ repeat truth was generated in all 18/18 cells, localizing the remaining failure 
 copy-number ranking. V21g remains blocked. See the
 [V21f findings](docs/kmer-sphere-v21f-joint-likelihood-findings.md).
 
+V21f2 adds complete ordered traversal support within one observed mate. It crosses
+the accuracy target at 45/54 (83.3%) with 0/54 no-target reports, but correct and
+broken mate associations tie because the tested 100 bp path fits inside a PE150
+mate. The frozen global pairing-gain gate therefore fails and heldout remains
+sealed. See the [V21f2 findings](docs/kmer-sphere-v21f2-ordered-traversal-findings.md).
+
 ## Run
 
 ```bash
