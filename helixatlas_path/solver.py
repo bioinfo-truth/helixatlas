@@ -50,6 +50,8 @@ class SolverConfig:
     pair_geometry_weight: float = 0.0
     minimum_compatible_pairs: int = 0
     minimum_joint_log_odds: float = -1_000_000_000.0
+    ordered_span_weight: float = 0.0
+    minimum_ordered_spanning_fragments: int = 0
 
 
 @dataclass
@@ -258,6 +260,15 @@ def _pair_geometry(
     }
 
 
+def _ordered_spanning_fragments(sequence: str, pairs: list[PairObservation]) -> int:
+    """Count fragments containing the complete candidate traversal in one mate."""
+    reverse = reverse_complement(sequence)
+    return sum(
+        sequence in pair.r1 or reverse in pair.r1 or sequence in pair.r2 or reverse in pair.r2
+        for pair in pairs
+    )
+
+
 def generate_candidate_paths(
     pairs: list[PairObservation], entrance: str, exit_node: str, config: SolverConfig
 ) -> CandidatePathSet:
@@ -314,16 +325,27 @@ def score_secondary_candidates(candidate_set: CandidatePathSet, config: SolverCo
             "incompatible_pairs": 0,
             "geometry_score": 0.0,
         }
+        ordered_spans = _ordered_spanning_fragments(candidate["sequence"], pairs)
+        geometry["ordered_spanning_fragments"] = ordered_spans
         score = (
             candidate["depth_score"]
             + 0.20 * pair_bonus
             - config.repeat_copy_penalty_weight * repeat_copy_penalty
             + config.quality_score_weight * quality_log_odds
             + config.pair_geometry_weight * geometry["geometry_score"]
+            + config.ordered_span_weight * math.log1p(ordered_spans)
         )
         ranked.append((score, independent, repeat_copy_penalty, quality_log_odds, geometry, candidate))
     ranked.sort(
-        key=lambda row: (row[0], row[4]["compatible_pairs"], row[1], row[3], -row[2], row[5]["sequence"]),
+        key=lambda row: (
+            row[0],
+            row[4]["ordered_spanning_fragments"],
+            row[4]["compatible_pairs"],
+            row[1],
+            row[3],
+            -row[2],
+            row[5]["sequence"],
+        ),
         reverse=True,
     )
     best = ranked[0]
@@ -333,6 +355,7 @@ def score_secondary_candidates(candidate_set: CandidatePathSet, config: SolverCo
         best[3]
         + config.pair_geometry_weight * best[4]["geometry_score"]
         - config.repeat_copy_penalty_weight * best[2]
+        + config.ordered_span_weight * math.log1p(best[4]["ordered_spanning_fragments"])
     )
     if best[1] < config.minimum_fragments:
         reason = "insufficient_independent_fragments"
@@ -342,6 +365,8 @@ def score_secondary_candidates(candidate_set: CandidatePathSet, config: SolverCo
         reason = "insufficient_compatible_pairs"
     elif joint_log_odds < config.minimum_joint_log_odds:
         reason = "insufficient_joint_likelihood"
+    elif best[4]["ordered_spanning_fragments"] < config.minimum_ordered_spanning_fragments:
+        reason = "insufficient_ordered_spanning_fragments"
     elif margin < config.minimum_score_margin:
         reason = "competing_path_margin"
     else:
@@ -356,6 +381,7 @@ def score_secondary_candidates(candidate_set: CandidatePathSet, config: SolverCo
             "repeat_copy_penalty": best[2],
             "quality_log_odds": best[3],
             "pair_geometry": best[4],
+            "ordered_spanning_fragments": best[4]["ordered_spanning_fragments"],
             "joint_log_odds": joint_log_odds,
             "score_margin": margin,
             "observed_edges": sum(len(row) for row in graph.values()),
@@ -374,6 +400,7 @@ def score_secondary_candidates(candidate_set: CandidatePathSet, config: SolverCo
         "repeat_copy_penalty": best[2],
         "quality_log_odds": best[3],
         "pair_geometry": best[4],
+        "ordered_spanning_fragments": best[4]["ordered_spanning_fragments"],
         "joint_log_odds": joint_log_odds,
         "score": best[0],
         "score_margin": margin,
