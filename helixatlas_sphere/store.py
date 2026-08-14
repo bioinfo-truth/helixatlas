@@ -197,6 +197,24 @@ def iter_observations(store: str | Path) -> Iterator[dict[str, Any]]:
         raise IntegrityError(f"cannot read observation payload: {error}") from error
 
 
+def _validated_observation(
+    row: dict[str, Any], expected: int, k: int
+) -> tuple[str, FastqRecord, FastqRecord]:
+    try:
+        if row["ordinal"] != expected or row["multiplicity"] != 1 or not isinstance(row["pair_id"], str):
+            raise IntegrityError(f"invalid observation identity at ordinal {expected}")
+        first, second = _decode_mate(row["r1"], k), _decode_mate(row["r2"], k)
+        first_id, first_mate = read_identity(first.header)
+        second_id, second_mate = read_identity(second.header)
+        if first_id != row["pair_id"] or second_id != row["pair_id"]:
+            raise IntegrityError(f"pair identity mismatch at ordinal {expected}")
+        if first_mate not in (None, "1") or second_mate not in (None, "2"):
+            raise IntegrityError(f"mate identity mismatch at ordinal {expected}")
+    except (KeyError, TypeError) as error:
+        raise IntegrityError(f"invalid observation at ordinal {expected}") from error
+    return row["pair_id"], first, second
+
+
 def validate_store(store: str | Path) -> dict[str, Any]:
     root = Path(store)
     manifest = _load_manifest(root)
@@ -204,19 +222,8 @@ def validate_store(store: str | Path) -> dict[str, Any]:
     semantic = hashlib.sha256()
     count = 0
     for expected, row in enumerate(iter_observations(root)):
-        try:
-            if row["ordinal"] != expected or row["multiplicity"] != 1 or not isinstance(row["pair_id"], str):
-                raise IntegrityError(f"invalid observation identity at ordinal {expected}")
-            first, second = _decode_mate(row["r1"], k), _decode_mate(row["r2"], k)
-            first_id, first_mate = read_identity(first.header)
-            second_id, second_mate = read_identity(second.header)
-            if first_id != row["pair_id"] or second_id != row["pair_id"]:
-                raise IntegrityError(f"pair identity mismatch at ordinal {expected}")
-            if first_mate not in (None, "1") or second_mate not in (None, "2"):
-                raise IntegrityError(f"mate identity mismatch at ordinal {expected}")
-        except (KeyError, TypeError) as error:
-            raise IntegrityError(f"invalid observation at ordinal {expected}") from error
-        _update_semantic_digest(semantic, expected, row["pair_id"], (first, second))
+        pair_id, first, second = _validated_observation(row, expected, k)
+        _update_semantic_digest(semantic, expected, pair_id, (first, second))
         count += 1
     if count != manifest.get("pair_count") or semantic.hexdigest() != manifest.get("semantic_sha256"):
         raise IntegrityError("store record count or semantic digest mismatch")
@@ -247,21 +254,21 @@ def decode_store(store: str | Path, r1: str | Path, r2: str | Path) -> dict[str,
         path.parent.mkdir(parents=True, exist_ok=True)
     temp1 = out1.parent / f".{out1.name}.tmp-{uuid.uuid4().hex}"
     temp2 = out2.parent / f".{out2.name}.tmp-{uuid.uuid4().hex}"
-    validated = validate_store(root)
     manifest = _load_manifest(root)
     count = 0
+    semantic = hashlib.sha256()
     try:
         raw1, writer1 = _output_handle(temp1, out1.suffix == ".gz")
         raw2, writer2 = _output_handle(temp2, out2.suffix == ".gz")
         with raw1, raw2, writer1, writer2:
-            for row in iter_observations(root):
-                first = _decode_mate(row["r1"], manifest["k"])
-                second = _decode_mate(row["r2"], manifest["k"])
+            for expected, row in enumerate(iter_observations(root)):
+                pair_id, first, second = _validated_observation(row, expected, manifest["k"])
                 writer1.write((f"{first.header}\n{first.sequence}\n{first.plus}\n{first.quality}\n").encode("ascii"))
                 writer2.write((f"{second.header}\n{second.sequence}\n{second.plus}\n{second.quality}\n").encode("ascii"))
+                _update_semantic_digest(semantic, expected, pair_id, (first, second))
                 count += 1
-        if count != validated["pair_count"]:
-            raise IntegrityError("decoded pair count mismatch")
+        if count != manifest.get("pair_count") or semantic.hexdigest() != manifest.get("semantic_sha256"):
+            raise IntegrityError("decoded record count or semantic digest mismatch")
         os.replace(temp1, out1)
         os.replace(temp2, out2)
         return {"pair_count": count, "r1": str(out1), "r2": str(out2)}

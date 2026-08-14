@@ -183,6 +183,29 @@ class SphereFlowTest(unittest.TestCase):
         with self.assertRaises(IntegrityError):
             validate_flow(flow, store)
 
+    def test_validating_decode_is_deterministic_and_never_publishes_semantic_failure(self) -> None:
+        r1, r2, _, _ = self.paired_fixture()
+        store = self.root / "store"
+        encode_fastq(r1, r2, store, k=3)
+        first1, first2 = self.root / "first_R1.fastq.gz", self.root / "first_R2.fastq.gz"
+        second1, second2 = self.root / "second_R1.fastq.gz", self.root / "second_R2.fastq.gz"
+        decode_store(store, first1, first2)
+        decode_store(store, second1, second2)
+        self.assertEqual(sha256(first1), sha256(second1))
+        self.assertEqual(sha256(first2), sha256(second2))
+
+        corrupt = self.root / "semantic-corrupt"
+        shutil.copytree(store, corrupt)
+        manifest_path = corrupt / "manifest.json"
+        manifest = json.loads(manifest_path.read_text())
+        manifest["semantic_sha256"] = "0" * 64
+        manifest_path.write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\n")
+        failed1, failed2 = self.root / "failed_R1.fastq.gz", self.root / "failed_R2.fastq.gz"
+        with self.assertRaises(IntegrityError):
+            decode_store(corrupt, failed1, failed2)
+        self.assertFalse(failed1.exists())
+        self.assertFalse(failed2.exists())
+
     def test_prefix_selection_and_same_file_rejection(self) -> None:
         r1, r2, _, _ = self.paired_fixture()
         store = self.root / "prefix"

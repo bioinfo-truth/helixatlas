@@ -12,6 +12,7 @@ import time
 from pathlib import Path
 
 import matplotlib.pyplot as plt
+import numpy as np
 
 from helixatlas_sphere.fastq import iter_pairs
 from helixatlas_sphere.flow import build_flow, validate_flow
@@ -31,8 +32,12 @@ V12A3_IDENTITY = Path("results/kmer_sphere_v12a3_identity.json")
 V19_MANIFEST = Path("release/helixatlas-strain-caller-v1.0.0/release_manifest.json")
 AUDIT = Path("results/kmer_sphere_v20r_sphere_flow_audit.json")
 FIGURE = Path("results/kmer_sphere_v20r_sphere_flow_audit.png")
+REMEDIATION_CONTRACT = Path("results/kmer_sphere_v20r_decode_remediation_contract.json")
+REMEDIATION = Path("results/kmer_sphere_v20r_decode_remediation.json")
+REMEDIATION_FIGURE = Path("results/kmer_sphere_v20r_decode_remediation.png")
 WORK = Path("data/v20r")
 FROZEN_CONTRACT_SHA256 = "cae6b0343f99f73c376336c2120f6161ac216f8af7b303c1d5e165a83639d75e"
+FROZEN_REMEDIATION_CONTRACT_SHA256 = "4ab78506ca59fa12e5cd038452140a4bdf48bd15a37f90e23480054e047c235f"
 
 REAL_BLOCKS = (
     ("SRR9729124", "strain_alias", 400_000),
@@ -330,18 +335,114 @@ def audit_real() -> dict:
     return payload
 
 
+def confirm_decode_remediation() -> dict:
+    if sha256(REMEDIATION_CONTRACT) != FROZEN_REMEDIATION_CONTRACT_SHA256:
+        raise RuntimeError("V20R-D1 frozen remediation contract changed")
+    contract = json.loads(REMEDIATION_CONTRACT.read_text())
+    if sha256(AUDIT) != contract["initial_audit"]["sha256"]:
+        raise RuntimeError("initial failed V20R audit changed")
+    initial = json.loads(AUDIT.read_text())
+    initial_by_run = {row["run_accession"]: row for row in initial["blocks"]}
+    blocks = []
+    for specification in contract["stores"]:
+        accession = specification["run_accession"]
+        store = WORK / accession / "observations.store"
+        if sha256(store / "manifest.json") != specification["manifest_sha256"] or sha256(
+            store / "observations.jsonl.gz"
+        ) != specification["observations_sha256"]:
+            raise RuntimeError(f"frozen remediation store changed for {accession}")
+        out1 = WORK / accession / "remediated_R1.fastq.gz"
+        out2 = WORK / accession / "remediated_R2.fastq.gz"
+        started = time.perf_counter()
+        decoded = decode_store(store, out1, out2)
+        elapsed = time.perf_counter() - started
+        count, digest = _decoded_semantic_digest(out1, out2)
+        store_manifest = json.loads((store / "manifest.json").read_text())
+        throughput = count / elapsed
+        rss = peak_rss_gib()
+        gates = {
+            "pair_count_exact": count == decoded["pair_count"] == specification["pairs"],
+            "semantic_roundtrip_exact": digest == store_manifest["semantic_sha256"],
+            "decode_throughput": throughput >= contract["gates"]["decode_pairs_per_second_min"],
+            "peak_rss": rss < contract["gates"]["peak_rss_gib_max"],
+        }
+        blocks.append(
+            {
+                "run_accession": accession,
+                "pairs": count,
+                "semantic_sha256": digest,
+                "elapsed_seconds": elapsed,
+                "decode_pairs_per_second": throughput,
+                "initial_decode_pairs_per_second": initial_by_run[accession]["resource"]["decode_pairs_per_second"],
+                "speedup": throughput / initial_by_run[accession]["resource"]["decode_pairs_per_second"],
+                "peak_rss_gib_after_block": rss,
+                "decoded_gzip_bytes": out1.stat().st_size + out2.stat().st_size,
+                "gates": {key: {"pass": bool(value)} for key, value in gates.items()},
+                "all_pass": all(gates.values()),
+            }
+        )
+        print(json.dumps({"run": accession, "pairs_per_second": throughput, "all_pass": blocks[-1]["all_pass"]}, sort_keys=True), flush=True)
+    regression = _run_checked([sys.executable, "-m", "unittest", "discover", "-v"])
+    v19 = _run_checked([sys.executable, "kmer_sphere_v19_productionize.py", "--verify"])
+    gates = {
+        "contract_exact": sha256(REMEDIATION_CONTRACT) == FROZEN_REMEDIATION_CONTRACT_SHA256,
+        "initial_failure_preserved": not initial["all_pass"] and sha256(AUDIT) == contract["initial_audit"]["sha256"],
+        "all_block_gates": all(row["all_pass"] for row in blocks),
+        "full_regression_pass": regression["returncode"] == 0,
+        "v19_release_unchanged": v19["returncode"] == 0,
+    }
+    payload = {
+        "schema_version": 1,
+        "experiment": "kmer_sphere_v20r_d1_single_pass_verified_decode",
+        "status": "complete",
+        "issue": ISSUE,
+        "contract_sha256": sha256(REMEDIATION_CONTRACT),
+        "initial_audit_sha256": sha256(AUDIT),
+        "initial_audit_pass": False,
+        "confirmation_is_independent": False,
+        "blocks": blocks,
+        "regression": regression,
+        "v19_release_verification": v19,
+        "gates": {key: {"pass": bool(value)} for key, value in gates.items()},
+        "all_pass": all(gates.values()),
+        "decision": {
+            "corrected_observation_layer_qualified": all(gates.values()),
+            "initial_failure_overwritten": False,
+            "biological_claim_added": False,
+        },
+    }
+    write_json(REMEDIATION, payload)
+    labels = [row["run_accession"] for row in blocks]
+    x = np.arange(len(blocks))
+    width = 0.36
+    figure, axis = plt.subplots(figsize=(8, 4.5))
+    axis.bar(x - width / 2, [row["initial_decode_pairs_per_second"] for row in blocks], width, label="initial double pass", color="#9c755f")
+    axis.bar(x + width / 2, [row["decode_pairs_per_second"] for row in blocks], width, label="D1 validating single pass", color="#59a14f")
+    axis.axhline(contract["gates"]["decode_pairs_per_second_min"], color="black", linestyle="--", label="frozen minimum")
+    axis.set(xticks=x, xticklabels=labels, ylabel="read pairs / second", title="V20R-D1 decoder remediation")
+    axis.legend()
+    figure.tight_layout()
+    figure.savefig(REMEDIATION_FIGURE, dpi=180)
+    plt.close(figure)
+    print(json.dumps({"all_pass": payload["all_pass"], "blocks": len(blocks)}, sort_keys=True))
+    return payload
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--prepare-contract", action="store_true")
     parser.add_argument("--audit-real", action="store_true")
+    parser.add_argument("--confirm-decode-remediation", action="store_true")
     args = parser.parse_args()
-    if sum((args.prepare_contract, args.audit_real)) != 1:
-        parser.error("choose exactly one of --prepare-contract or --audit-real")
+    if sum((args.prepare_contract, args.audit_real, args.confirm_decode_remediation)) != 1:
+        parser.error("choose exactly one audit action")
     if args.prepare_contract:
         payload = prepare_contract()
         print(json.dumps({"contract": str(CONTRACT), "status": payload["status"]}, sort_keys=True))
-    else:
+    elif args.audit_real:
         audit_real()
+    else:
+        confirm_decode_remediation()
 
 
 if __name__ == "__main__":
