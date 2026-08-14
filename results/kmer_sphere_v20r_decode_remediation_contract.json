@@ -1,0 +1,50 @@
+{
+  "authorized_change": "replace decoder pre-validation plus decode double traversal with one validating decode traversal before atomic publication",
+  "claim_boundary": "targeted engineering confirmation on reused stores; no new biological or independent-validation claim",
+  "forbidden_changes": [
+    "schema semantics",
+    "sequence codec",
+    "gzip compression level",
+    "source selection",
+    "decode threshold",
+    "memory threshold",
+    "initial audit result"
+  ],
+  "gates": {
+    "decode_pairs_per_second_min": 4000.0,
+    "full_regression_pass": true,
+    "peak_rss_gib_max": 4.0,
+    "semantic_roundtrip_exact": true,
+    "v19_release_unchanged": true
+  },
+  "initial_audit": {
+    "all_pass": false,
+    "failed_block": "SRR22121293",
+    "failed_gate": "decode_throughput",
+    "observed_pairs_per_second": 3879.6929226059137,
+    "sha256": "2a7dd769b55e589a43260d33cc2d38ca1f286c0fbe7bcc4db673967da22193c3"
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/9",
+  "schema_version": 1,
+  "status": "frozen_before_decoder_modification_and_confirmation_timing",
+  "stores": [
+    {
+      "manifest_sha256": "9ded8fae1ba6e5b23d4839a7c8ad7a64ba3d12cc2ac7cfb73a9cf8fe87d229ed",
+      "observations_sha256": "03b9409dbf04ce88a1a17ee8303a552dd1ab24a3d80f96f4b5216e8864609f06",
+      "pairs": 400000,
+      "run_accession": "SRR9729124"
+    },
+    {
+      "manifest_sha256": "0da4122754911fe2fc73b56c74a96ec4801ee835d352bd92509d378865ac0af4",
+      "observations_sha256": "965634cf6075d21abf4a652cc64ca51c0edda671d20d834450b727d856d1dc64",
+      "pairs": 400000,
+      "run_accession": "SRR9729120"
+    },
+    {
+      "manifest_sha256": "b078b9fb799640d26ed9770a385c760f767209a80ff17a02c6e9f001173f326c",
+      "observations_sha256": "cc8db642894ada1b03edf14cd29b64d5b1c37c922d873cefc563ee94039cfe85",
+      "pairs": 400000,
+      "run_accession": "SRR22121293"
+    }
+  ]
+}

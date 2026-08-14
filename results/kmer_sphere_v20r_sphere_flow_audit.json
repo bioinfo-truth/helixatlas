@@ -1,0 +1,552 @@
+{
+  "all_pass": false,
+  "blocks": [
+    {
+      "all_pass": true,
+      "decode": {
+        "pair_count": 400000,
+        "r1": "data/v20r/SRR9729124/decoded_R1.fastq.gz",
+        "r2": "data/v20r/SRR9729124/decoded_R2.fastq.gz",
+        "semantic_sha256": "e249ff025b4d00d6b0e563635c9e0f5f13b4f501f7b511f51061240e300a443e"
+      },
+      "flow": {
+        "counts": {
+          "edge_observations": 95168541,
+          "node_observations": 95968845,
+          "pair_links": 400000,
+          "unique_edges": 18795469,
+          "unique_nodes": 18731443
+        },
+        "files": {
+          "edge_counts.npy": {
+            "bytes": 150363880,
+            "sha256": "5c2870129171f54419f731c072f7e80abbe9cfd0924bc38a7661a5d90b8460d3"
+          },
+          "edge_ids.npy": {
+            "bytes": 150363880,
+            "sha256": "04b8584a369545e05484ca63a2905257f1f3b9a97dd2cd5bed942a2597ff0719"
+          },
+          "node_counts.npy": {
+            "bytes": 149851672,
+            "sha256": "a518decad9afa4910db5b43a48f5d7bdae9f9c842210da1a2eef710983eb65be"
+          },
+          "node_ids.npy": {
+            "bytes": 149851672,
+            "sha256": "8e7feadff33fb098e2cf58c114e52db8029495d0fd5b75b71c139e28dae3b037"
+          },
+          "pair_links.npy": {
+            "bytes": 12800128,
+            "sha256": "2b51d31ca9f73d4f49e45f9cf9f1193eb6711a9c089e4ec5c3aac5bdaf71d2a9"
+          }
+        },
+        "implementation_version": "0.1.0",
+        "k": 31,
+        "pair_count": 400000,
+        "schema": "helixatlas.sphere-flow/1.0",
+        "source_store": {
+          "manifest_sha256": "9ded8fae1ba6e5b23d4839a7c8ad7a64ba3d12cc2ac7cfb73a9cf8fe87d229ed",
+          "semantic_sha256": "e249ff025b4d00d6b0e563635c9e0f5f13b4f501f7b511f51061240e300a443e"
+        },
+        "status": "complete"
+      },
+      "flow_validation": {
+        "edge_observations": 95168541,
+        "k": 31,
+        "node_observations": 95968845,
+        "pair_links": 400000,
+        "schema": "helixatlas.sphere-flow/1.0",
+        "unique_edges": 18795469,
+        "unique_nodes": 18731443,
+        "valid": true
+      },
+      "gates": {
+        "decode_throughput": {
+          "pass": true
+        },
+        "encode_throughput": {
+          "pass": true
+        },
+        "flow_throughput": {
+          "pass": true
+        },
+        "flow_valid": {
+          "pass": true
+        },
+        "pair_count_exact": {
+          "pass": true
+        },
+        "peak_rss": {
+          "pass": true
+        },
+        "semantic_roundtrip_exact": {
+          "pass": true
+        },
+        "storage_amplification": {
+          "pass": true
+        },
+        "store_valid": {
+          "pass": true
+        }
+      },
+      "provenance": "strain_alias",
+      "resource": {
+        "decode_pairs_per_second": 4055.37628141706,
+        "decode_seconds": 98.63449708302505,
+        "decoded_gzip_bytes": 72565888,
+        "encode_pairs_per_second": 7426.933606699732,
+        "encode_seconds": 53.85802824993152,
+        "flow_bytes": 613232467,
+        "flow_pairs_per_second": 5607.893270589516,
+        "flow_seconds": 71.32803366601001,
+        "peak_rss_gib_after_block": 1.656402587890625,
+        "store_bytes": 101423817,
+        "store_to_decoded_gzip_ratio": 1.3976789893344927,
+        "validate_seconds": 36.596585124963894
+      },
+      "run_accession": "SRR9729124",
+      "sources": [
+        {
+          "bytes": 935523175,
+          "md5": "7d2cd24ef81cc8d3df1337af9338d58a",
+          "pass": true,
+          "path": "data/v12a3/reads/SRR9729124_1.fastq.gz"
+        },
+        {
+          "bytes": 1175961910,
+          "md5": "decc3e5591be1ed3788150a578eebcec",
+          "pass": true,
+          "path": "data/v12a3/reads/SRR9729124_2.fastq.gz"
+        }
+      ],
+      "store": {
+        "implementation_version": "0.1.0",
+        "k": 31,
+        "pair_constraint": {
+          "insert_max": null,
+          "insert_mean": null,
+          "insert_min": null,
+          "library_orientation": "unknown",
+          "provenance": "unknown"
+        },
+        "pair_count": 400000,
+        "payload": {
+          "bytes": 101422792,
+          "path": "observations.jsonl.gz",
+          "sha256": "03b9409dbf04ce88a1a17ee8303a552dd1ab24a3d80f96f4b5216e8864609f06"
+        },
+        "schema": "helixatlas.sphere-observations/1.0",
+        "selection": {
+          "max_pairs": 400000,
+          "method": "prefix"
+        },
+        "semantic_sha256": "e249ff025b4d00d6b0e563635c9e0f5f13b4f501f7b511f51061240e300a443e",
+        "sources": {
+          "r1": {
+            "bytes": 935523175,
+            "path": "data/v12a3/reads/SRR9729124_1.fastq.gz",
+            "sha256": "6dd931614d9ca338aeb05931916502025dfd8571ed9a45fa86623044885c9b87"
+          },
+          "r2": {
+            "bytes": 1175961910,
+            "path": "data/v12a3/reads/SRR9729124_2.fastq.gz",
+            "sha256": "dc9639b7a1e5ec886462841e4b703570f9aa47a85be2706cceb1575aa228087e"
+          }
+        },
+        "status": "complete"
+      },
+      "store_validation": {
+        "k": 31,
+        "pair_count": 400000,
+        "schema": "helixatlas.sphere-observations/1.0",
+        "semantic_sha256": "e249ff025b4d00d6b0e563635c9e0f5f13b4f501f7b511f51061240e300a443e",
+        "valid": true
+      }
+    },
+    {
+      "all_pass": true,
+      "decode": {
+        "pair_count": 400000,
+        "r1": "data/v20r/SRR9729120/decoded_R1.fastq.gz",
+        "r2": "data/v20r/SRR9729120/decoded_R2.fastq.gz",
+        "semantic_sha256": "730056277f6fef74cb6d406ff6d5f2ed556ee4aca9dbe12c9382fd798710eedc"
+      },
+      "flow": {
+        "counts": {
+          "edge_observations": 95165662,
+          "node_observations": 95966016,
+          "pair_links": 400000,
+          "unique_edges": 17894821,
+          "unique_nodes": 17836766
+        },
+        "files": {
+          "edge_counts.npy": {
+            "bytes": 143158696,
+            "sha256": "7e452a751e91d8b64328d77ca047d9237cf703100bb50a238c7762494274a701"
+          },
+          "edge_ids.npy": {
+            "bytes": 143158696,
+            "sha256": "ee40ea53154fb5d87c4000e60c929b2499b96832f3708970a2de540f3f44f5cd"
+          },
+          "node_counts.npy": {
+            "bytes": 142694256,
+            "sha256": "02aa3e4ea0e04f9b4e2c798f453ce54e0e739911f7fb8089661f35f9f476aaa0"
+          },
+          "node_ids.npy": {
+            "bytes": 142694256,
+            "sha256": "1095e693f8bf8bfb482087068c286567a386516f37a9f9e1db56ea26fdf42818"
+          },
+          "pair_links.npy": {
+            "bytes": 12800128,
+            "sha256": "f42f5d8d2269b2c4b30df939a373d5a5de6fa2d3fe7f2746cbb167c22c3f6830"
+          }
+        },
+        "implementation_version": "0.1.0",
+        "k": 31,
+        "pair_count": 400000,
+        "schema": "helixatlas.sphere-flow/1.0",
+        "source_store": {
+          "manifest_sha256": "0da4122754911fe2fc73b56c74a96ec4801ee835d352bd92509d378865ac0af4",
+          "semantic_sha256": "730056277f6fef74cb6d406ff6d5f2ed556ee4aca9dbe12c9382fd798710eedc"
+        },
+        "status": "complete"
+      },
+      "flow_validation": {
+        "edge_observations": 95165662,
+        "k": 31,
+        "node_observations": 95966016,
+        "pair_links": 400000,
+        "schema": "helixatlas.sphere-flow/1.0",
+        "unique_edges": 17894821,
+        "unique_nodes": 17836766,
+        "valid": true
+      },
+      "gates": {
+        "decode_throughput": {
+          "pass": true
+        },
+        "encode_throughput": {
+          "pass": true
+        },
+        "flow_throughput": {
+          "pass": true
+        },
+        "flow_valid": {
+          "pass": true
+        },
+        "pair_count_exact": {
+          "pass": true
+        },
+        "peak_rss": {
+          "pass": true
+        },
+        "semantic_roundtrip_exact": {
+          "pass": true
+        },
+        "storage_amplification": {
+          "pass": true
+        },
+        "store_valid": {
+          "pass": true
+        }
+      },
+      "provenance": "strain_alias",
+      "resource": {
+        "decode_pairs_per_second": 4051.592107875759,
+        "decode_seconds": 98.72662137495354,
+        "decoded_gzip_bytes": 70710994,
+        "encode_pairs_per_second": 7423.835788907564,
+        "encode_seconds": 53.88050212501548,
+        "flow_bytes": 584507267,
+        "flow_pairs_per_second": 5617.100891529905,
+        "flow_seconds": 71.2111118750181,
+        "peak_rss_gib_after_block": 1.656402587890625,
+        "store_bytes": 98681224,
+        "store_to_decoded_gzip_ratio": 1.3955570190400661,
+        "validate_seconds": 36.986057417001575
+      },
+      "run_accession": "SRR9729120",
+      "sources": [
+        {
+          "bytes": 954591470,
+          "md5": "5c592fde673b4508a8558e96d201e4ea",
+          "pass": true,
+          "path": "data/v12a3/reads/SRR9729120_1.fastq.gz"
+        },
+        {
+          "bytes": 1170404782,
+          "md5": "120dbf1e73339c15775ad41aefb4c5a4",
+          "pass": true,
+          "path": "data/v12a3/reads/SRR9729120_2.fastq.gz"
+        }
+      ],
+      "store": {
+        "implementation_version": "0.1.0",
+        "k": 31,
+        "pair_constraint": {
+          "insert_max": null,
+          "insert_mean": null,
+          "insert_min": null,
+          "library_orientation": "unknown",
+          "provenance": "unknown"
+        },
+        "pair_count": 400000,
+        "payload": {
+          "bytes": 98680200,
+          "path": "observations.jsonl.gz",
+          "sha256": "965634cf6075d21abf4a652cc64ca51c0edda671d20d834450b727d856d1dc64"
+        },
+        "schema": "helixatlas.sphere-observations/1.0",
+        "selection": {
+          "max_pairs": 400000,
+          "method": "prefix"
+        },
+        "semantic_sha256": "730056277f6fef74cb6d406ff6d5f2ed556ee4aca9dbe12c9382fd798710eedc",
+        "sources": {
+          "r1": {
+            "bytes": 954591470,
+            "path": "data/v12a3/reads/SRR9729120_1.fastq.gz",
+            "sha256": "3f39d8ebf85a79cee866d512f07b912a324d2cc89afbcef341d81f565de81ca5"
+          },
+          "r2": {
+            "bytes": 1170404782,
+            "path": "data/v12a3/reads/SRR9729120_2.fastq.gz",
+            "sha256": "6d847dce53ee2d774fbd0b03566a8f5b28189f76d9449d100a3217f6d1fe1a8d"
+          }
+        },
+        "status": "complete"
+      },
+      "store_validation": {
+        "k": 31,
+        "pair_count": 400000,
+        "schema": "helixatlas.sphere-observations/1.0",
+        "semantic_sha256": "730056277f6fef74cb6d406ff6d5f2ed556ee4aca9dbe12c9382fd798710eedc",
+        "valid": true
+      }
+    },
+    {
+      "all_pass": false,
+      "decode": {
+        "pair_count": 400000,
+        "r1": "data/v20r/SRR22121293/decoded_R1.fastq.gz",
+        "r2": "data/v20r/SRR22121293/decoded_R2.fastq.gz",
+        "semantic_sha256": "3c82bcd94cd639785b994ad936f93733bf9740eb7896a171d6c0d744f7be513c"
+      },
+      "flow": {
+        "counts": {
+          "edge_observations": 96000000,
+          "node_observations": 96800000,
+          "pair_links": 400000,
+          "unique_edges": 23918864,
+          "unique_nodes": 23807808
+        },
+        "files": {
+          "edge_counts.npy": {
+            "bytes": 191351040,
+            "sha256": "b9f4376416e4974165bac01af4d050dd3eceb8b45c2384ef05d42a2ab22d5c9e"
+          },
+          "edge_ids.npy": {
+            "bytes": 191351040,
+            "sha256": "516f8e516c61e3b39f41483a5e24efed478dd16fd06008f187391af7332091db"
+          },
+          "node_counts.npy": {
+            "bytes": 190462592,
+            "sha256": "ce9be259ddd41cc1fcfbebf708fe048a7d9267def0ced97d416a35e53f3094fe"
+          },
+          "node_ids.npy": {
+            "bytes": 190462592,
+            "sha256": "6a8f22c0799262480c9b7acf63eb2dcf0e1119ed53aac8e3b944df9b12950006"
+          },
+          "pair_links.npy": {
+            "bytes": 12800128,
+            "sha256": "83714bd561da1681b1854025161eb3df75507d4ab6fd7890a6ba367cc112a183"
+          }
+        },
+        "implementation_version": "0.1.0",
+        "k": 31,
+        "pair_count": 400000,
+        "schema": "helixatlas.sphere-flow/1.0",
+        "source_store": {
+          "manifest_sha256": "b078b9fb799640d26ed9770a385c760f767209a80ff17a02c6e9f001173f326c",
+          "semantic_sha256": "3c82bcd94cd639785b994ad936f93733bf9740eb7896a171d6c0d744f7be513c"
+        },
+        "status": "complete"
+      },
+      "flow_validation": {
+        "edge_observations": 96000000,
+        "k": 31,
+        "node_observations": 96800000,
+        "pair_links": 400000,
+        "schema": "helixatlas.sphere-flow/1.0",
+        "unique_edges": 23918864,
+        "unique_nodes": 23807808,
+        "valid": true
+      },
+      "gates": {
+        "decode_throughput": {
+          "pass": false
+        },
+        "encode_throughput": {
+          "pass": true
+        },
+        "flow_throughput": {
+          "pass": true
+        },
+        "flow_valid": {
+          "pass": true
+        },
+        "pair_count_exact": {
+          "pass": true
+        },
+        "peak_rss": {
+          "pass": true
+        },
+        "semantic_roundtrip_exact": {
+          "pass": true
+        },
+        "storage_amplification": {
+          "pass": true
+        },
+        "store_valid": {
+          "pass": true
+        }
+      },
+      "provenance": "exact_biosample_outside_both",
+      "resource": {
+        "decode_pairs_per_second": 3879.6929226059137,
+        "decode_seconds": 103.10094329097774,
+        "decoded_gzip_bytes": 99805769,
+        "encode_pairs_per_second": 6926.305260600309,
+        "encode_seconds": 57.75084766699001,
+        "flow_bytes": 776428627,
+        "flow_pairs_per_second": 5417.5130437473,
+        "flow_seconds": 73.83461687492672,
+        "peak_rss_gib_after_block": 2.0378265380859375,
+        "store_bytes": 134417241,
+        "store_to_decoded_gzip_ratio": 1.3467882903642574,
+        "validate_seconds": 37.452862832928076
+      },
+      "run_accession": "SRR22121293",
+      "sources": [
+        {
+          "bytes": 80667885,
+          "md5": "9fc96baa523b7d358d915f7671fc19b0",
+          "pass": true,
+          "path": "data/v12a3/reads/SRR22121293_1.fastq.gz"
+        },
+        {
+          "bytes": 96582849,
+          "md5": "b901f60d73e400e2a96e2d3cc64e3ed9",
+          "pass": true,
+          "path": "data/v12a3/reads/SRR22121293_2.fastq.gz"
+        }
+      ],
+      "store": {
+        "implementation_version": "0.1.0",
+        "k": 31,
+        "pair_constraint": {
+          "insert_max": null,
+          "insert_mean": null,
+          "insert_min": null,
+          "library_orientation": "unknown",
+          "provenance": "unknown"
+        },
+        "pair_count": 400000,
+        "payload": {
+          "bytes": 134416217,
+          "path": "observations.jsonl.gz",
+          "sha256": "cc8db642894ada1b03edf14cd29b64d5b1c37c922d873cefc563ee94039cfe85"
+        },
+        "schema": "helixatlas.sphere-observations/1.0",
+        "selection": {
+          "max_pairs": 400000,
+          "method": "prefix"
+        },
+        "semantic_sha256": "3c82bcd94cd639785b994ad936f93733bf9740eb7896a171d6c0d744f7be513c",
+        "sources": {
+          "r1": {
+            "bytes": 80667885,
+            "path": "data/v12a3/reads/SRR22121293_1.fastq.gz",
+            "sha256": "b24e4e9b145e44f9d44b736ea23fba1b7a4987fd1691f550c570ceb86df4ae1d"
+          },
+          "r2": {
+            "bytes": 96582849,
+            "path": "data/v12a3/reads/SRR22121293_2.fastq.gz",
+            "sha256": "c77aff36c5e0ccc47e4047c864083e6dc7722be33afb2d2700596b9aa0fd59c0"
+          }
+        },
+        "status": "complete"
+      },
+      "store_validation": {
+        "k": 31,
+        "pair_count": 400000,
+        "schema": "helixatlas.sphere-observations/1.0",
+        "semantic_sha256": "3c82bcd94cd639785b994ad936f93733bf9740eb7896a171d6c0d744f7be513c",
+        "valid": true
+      }
+    }
+  ],
+  "contract_sha256": "cae6b0343f99f73c376336c2120f6161ac216f8af7b303c1d5e165a83639d75e",
+  "decision": {
+    "observation_layer_qualified": false,
+    "strain_performance_claimed": false,
+    "v19_changed": false
+  },
+  "experiment": "kmer_sphere_v20r_lossless_oriented_sphere_flow",
+  "gates": {
+    "all_block_gates": {
+      "pass": false
+    },
+    "frozen_contract_exact": {
+      "pass": true
+    },
+    "full_regression_pass": {
+      "pass": true
+    },
+    "real_pairs_exact": {
+      "pass": true
+    },
+    "source_integrity": {
+      "pass": true
+    },
+    "v19_release_unchanged": {
+      "pass": true
+    }
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/9",
+  "limitations": [
+    "The three run blocks are engineering validation sources, not independent biological performance replicates.",
+    "Prefix sampling validates streaming scale but does not exhaust each complete run.",
+    "Resource measurements are host-specific and single-process.",
+    "Sparse flow counts do not by themselves distinguish shared from strain-specific branches."
+  ],
+  "peak_rss_gib": 2.0378265380859375,
+  "real_pairs": 1200000,
+  "regression": {
+    "command": [
+      "/Users/fmtagent/workspace/drwho1985/bioinfo-truth/helixatlas/.venv/bin/python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-v"
+    ],
+    "elapsed_seconds": 10.562282708939165,
+    "returncode": 0,
+    "stderr_tail": "ozen_before_manifest_generation (test_kmer_sphere_v9_fastq_audit.MaterializedFastqAuditTests.test_panel_is_frozen_before_manifest_generation) ... ok\ntest_reverse_complement (test_kmer_sphere_v9_fastq_audit.MaterializedFastqAuditTests.test_reverse_complement) ... ok\ntest_synthetic_bandwidth_controls_cross_only_the_intended_gate (test_kmer_sphere_v9_fastq_audit.MaterializedFastqAuditTests.test_synthetic_bandwidth_controls_cross_only_the_intended_gate) ... ok\ntest_adaptive_edges_are_symmetric_pairs (test_linkage_diffusion.LinkageDiffusionTests.test_adaptive_edges_are_symmetric_pairs) ... ok\ntest_embedding_is_finite_deterministic_and_label_blind (test_linkage_diffusion.LinkageDiffusionTests.test_embedding_is_finite_deterministic_and_label_blind) ... ok\ntest_fragment_nodes_connect_mates (test_linkage_diffusion.LinkageDiffusionTests.test_fragment_nodes_connect_mates) ... ok\ntest_linkage_diffusion_pulls_mates_closer (test_linkage_diffusion.LinkageDiffusionTests.test_linkage_diffusion_pulls_mates_closer) ... ok\ntest_minimizers_are_reverse_complement_invariant (test_linkage_diffusion.LinkageDiffusionTests.test_minimizers_are_reverse_complement_invariant) ... ok\ntest_overlap_graph_prefers_overlapping_reads (test_linkage_diffusion.LinkageDiffusionTests.test_overlap_graph_prefers_overlapping_reads) ... ok\ntest_all_vectorizers_are_reverse_complement_invariant (test_pilot.PilotTests.test_all_vectorizers_are_reverse_complement_invariant) ... ok\ntest_mutations_are_confined_to_tract (test_pilot.PilotTests.test_mutations_are_confined_to_tract) ... ok\ntest_paired_end_mixture_shape (test_pilot.PilotTests.test_paired_end_mixture_shape) ... ok\ntest_reverse_complement_invariant_sketch (test_pilot.PilotTests.test_reverse_complement_invariant_sketch) ... ok\ntest_summary_can_attach_evaluation_only_paralog_diagnostic (test_summarize_kmer_sphere_v4.SummarizeKmerSphereV4Tests.test_summary_can_attach_evaluation_only_paralog_diagnostic) ... ok\ntest_summary_uses_library_as_independent_unit (test_summarize_kmer_sphere_v4.SummarizeKmerSphereV4Tests.test_summary_uses_library_as_independent_unit) ... ok\ntest_summary_preserves_library_level_replication_and_controls (test_summarize_kmer_sphere_v5.SummarizeKmerSphereV5Tests.test_summary_preserves_library_level_replication_and_controls) ... ok\ntest_debruijn_graph_contains_supported_rejoining_bubble (test_unitig_bubble.UnitigBubbleTests.test_debruijn_graph_contains_supported_rejoining_bubble) ... ok\ntest_graph_and_evidence_are_strain_label_blind (test_unitig_bubble.UnitigBubbleTests.test_graph_and_evidence_are_strain_label_blind) ... ok\ntest_library_call_requires_three_consistent_local_bubbles (test_unitig_bubble.UnitigBubbleTests.test_library_call_requires_three_consistent_local_bubbles) ... ok\ntest_oracle_contains_self_unitig_evidence_channel (test_unitig_bubble.UnitigBubbleTests.test_oracle_contains_self_unitig_evidence_channel) ... ok\ntest_oracle_pileup_detects_local_second_path (test_unitig_bubble.UnitigBubbleTests.test_oracle_pileup_detects_local_second_path) ... ok\ntest_reference_mapping_handles_reverse_complement (test_unitig_bubble.UnitigBubbleTests.test_reference_mapping_handles_reverse_complement) ... ok\ntest_single_sequence_has_no_bubble (test_unitig_bubble.UnitigBubbleTests.test_single_sequence_has_no_bubble) ... ok\ntest_wilson_interval_is_bounded_and_non_degenerate (test_unitig_bubble.UnitigBubbleTests.test_wilson_interval_is_bounded_and_non_degenerate) ... ok\ntest_oriented_read_is_reverse_complement_invariant (test_whole_genome.WholeGenomeBenchmarkTests.test_oriented_read_is_reverse_complement_invariant) ... ok\ntest_pair_simulation_stays_within_contigs (test_whole_genome.WholeGenomeBenchmarkTests.test_pair_simulation_stays_within_contigs) ... ok\ntest_shared_unique_anchors_handle_reverse_orientation (test_whole_genome.WholeGenomeBenchmarkTests.test_shared_unique_anchors_handle_reverse_orientation) ... ok\n\n----------------------------------------------------------------------\nRan 215 tests in 6.476s\n\nOK\n",
+    "stdout_tail": "materialized source 1/6 RUN1: 10 pairs, 5 selected events\n"
+  },
+  "representation_claim_only": true,
+  "schema_version": 1,
+  "source_blocks": 3,
+  "status": "complete",
+  "v19_release_verification": {
+    "command": [
+      "/Users/fmtagent/workspace/drwho1985/bioinfo-truth/helixatlas/.venv/bin/python3",
+      "kmer_sphere_v19_productionize.py",
+      "--verify"
+    ],
+    "elapsed_seconds": 0.5617779589956626,
+    "returncode": 0,
+    "stderr_tail": "",
+    "stdout_tail": "{\n  \"artifacts\": 14,\n  \"manifest_sha256\": \"c88cb71b07e9f5c3262a076722fdd8fa112d06b9656d5bfa455226320b11fc3b\",\n  \"valid\": true\n}\n"
+  }
+}

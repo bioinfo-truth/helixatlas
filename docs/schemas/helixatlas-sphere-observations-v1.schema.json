@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/bioinfo-truth/helixatlas/blob/main/docs/schemas/helixatlas-sphere-observations-v1.schema.json",
+  "title": "HelixAtlas lossless oriented sphere observation store manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "implementation_version",
+    "status",
+    "k",
+    "pair_count",
+    "selection",
+    "pair_constraint",
+    "sources",
+    "payload",
+    "semantic_sha256"
+  ],
+  "properties": {
+    "schema": {"const": "helixatlas.sphere-observations/1.0"},
+    "implementation_version": {"type": "string"},
+    "status": {"const": "complete"},
+    "k": {"type": "integer", "minimum": 1, "maximum": 31},
+    "pair_count": {"type": "integer", "minimum": 1},
+    "selection": {
+      "type": "object",
+      "required": ["method", "max_pairs"],
+      "properties": {
+        "method": {"enum": ["all", "prefix"]},
+        "max_pairs": {"type": ["integer", "null"], "minimum": 1}
+      }
+    },
+    "pair_constraint": {
+      "type": "object",
+      "required": ["library_orientation", "insert_min", "insert_max", "insert_mean", "provenance"],
+      "properties": {
+        "library_orientation": {"enum": ["FR", "RF", "FF", "RR", "unknown"]},
+        "insert_min": {"type": ["integer", "null"], "minimum": 0},
+        "insert_max": {"type": ["integer", "null"], "minimum": 0},
+        "insert_mean": {"type": ["number", "null"], "minimum": 0},
+        "provenance": {"enum": ["declared", "unknown"]}
+      }
+    },
+    "sources": {"type": "object"},
+    "payload": {"type": "object"},
+    "semantic_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

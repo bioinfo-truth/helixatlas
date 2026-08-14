@@ -1,0 +1,134 @@
+{
+  "claim_boundary": {
+    "excluded": [
+      "strain detection",
+      "abundance estimation",
+      "assembly accuracy",
+      "error correction",
+      "superiority to published tools"
+    ],
+    "supported": "representation fidelity and bounded engineering cost"
+  },
+  "experiment": "kmer_sphere_v20r_lossless_oriented_sphere_flow",
+  "gates": {
+    "batch_invariant_flow": true,
+    "decode_pairs_per_second_min": 4000.0,
+    "direct_oracles_exact": true,
+    "encode_pairs_per_second_min": 1500.0,
+    "fixture_byte_determinism": true,
+    "flow_pairs_per_second_min": 1000.0,
+    "full_regression_pass": true,
+    "invalid_inputs_fail_closed": true,
+    "peak_rss_gib_max": 4.0,
+    "real_pairs_exact": 1200000,
+    "semantic_roundtrip_exact": true,
+    "store_to_decoded_gzip_ratio_max": 4.0,
+    "v19_release_unchanged": true
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/9",
+  "preregistration": "docs/kmer-sphere-v20r-sphere-flow-preregistration.md",
+  "random_seeds": [
+    2026081401,
+    2026081402,
+    2026081403,
+    2026081404
+  ],
+  "real_pair_total": 1200000,
+  "real_read_blocks": [
+    {
+      "files": [
+        {
+          "bytes": 935523175,
+          "md5": "7d2cd24ef81cc8d3df1337af9338d58a",
+          "path": "data/v12a3/reads/SRR9729124_1.fastq.gz"
+        },
+        {
+          "bytes": 1175961910,
+          "md5": "decc3e5591be1ed3788150a578eebcec",
+          "path": "data/v12a3/reads/SRR9729124_2.fastq.gz"
+        }
+      ],
+      "provenance": "strain_alias",
+      "run_accession": "SRR9729124",
+      "selection": {
+        "method": "prefix",
+        "pairs": 400000
+      },
+      "source_total_pairs": 11590873
+    },
+    {
+      "files": [
+        {
+          "bytes": 954591470,
+          "md5": "5c592fde673b4508a8558e96d201e4ea",
+          "path": "data/v12a3/reads/SRR9729120_1.fastq.gz"
+        },
+        {
+          "bytes": 1170404782,
+          "md5": "120dbf1e73339c15775ad41aefb4c5a4",
+          "path": "data/v12a3/reads/SRR9729120_2.fastq.gz"
+        }
+      ],
+      "provenance": "strain_alias",
+      "run_accession": "SRR9729120",
+      "selection": {
+        "method": "prefix",
+        "pairs": 400000
+      },
+      "source_total_pairs": 11973188
+    },
+    {
+      "files": [
+        {
+          "bytes": 80667885,
+          "md5": "9fc96baa523b7d358d915f7671fc19b0",
+          "path": "data/v12a3/reads/SRR22121293_1.fastq.gz"
+        },
+        {
+          "bytes": 96582849,
+          "md5": "b901f60d73e400e2a96e2d3cc64e3ed9",
+          "path": "data/v12a3/reads/SRR22121293_2.fastq.gz"
+        }
+      ],
+      "provenance": "exact_biosample_outside_both",
+      "run_accession": "SRR22121293",
+      "selection": {
+        "method": "prefix",
+        "pairs": 400000
+      },
+      "source_total_pairs": 717294
+    }
+  ],
+  "representation": {
+    "allowed_k": {
+      "maximum": 31,
+      "minimum": 1
+    },
+    "alphabet_code": {
+      "A": 0,
+      "C": 1,
+      "G": 2,
+      "T": 3
+    },
+    "ambiguity_policy": "exact exception retained; graph walk split",
+    "baseline_k": 31,
+    "canonical_observation": "ordered lossless paired record",
+    "derived_indexes": [
+      "oriented_node_flow",
+      "directed_edge_flow",
+      "ordered_pair_links"
+    ],
+    "edge": "oriented unsigned two-bit (k+1)-mer code",
+    "node": "oriented unsigned two-bit k-mer code",
+    "reverse_complement_canonicalization": false,
+    "universal_graph_materialized": false
+  },
+  "schema_version": 1,
+  "source_artifacts": {
+    "docs/kmer-sphere-v20r-sphere-flow-preregistration.md": "434c1bbdcf84628e2696c0641c6d72b418654ca59a6af97331da51a3ccb6e769",
+    "release/helixatlas-strain-caller-v1.0.0/release_manifest.json": "c88cb71b07e9f5c3262a076722fdd8fa112d06b9656d5bfa455226320b11fc3b",
+    "results/kmer_sphere_v12a3_identity.json": "9bb38df401222287228fb7f311961bded4c425cbc60fdf70727d5df557a058e7",
+    "results/kmer_sphere_v12a3_panel.json": "3d43fcad0e4a4cef5ebdbb87d4d731ef5eec4d9390d33489bbdb9fceed45797a"
+  },
+  "status": "frozen_before_implementation_benchmark_and_real_read_outcomes"
+}

@@ -1,0 +1,137 @@
+{
+  "all_pass": true,
+  "blocks": [
+    {
+      "all_pass": true,
+      "decode_pairs_per_second": 6194.764283400041,
+      "decoded_gzip_bytes": 72565888,
+      "elapsed_seconds": 64.57065704208799,
+      "gates": {
+        "decode_throughput": {
+          "pass": true
+        },
+        "pair_count_exact": {
+          "pass": true
+        },
+        "peak_rss": {
+          "pass": true
+        },
+        "semantic_roundtrip_exact": {
+          "pass": true
+        }
+      },
+      "initial_decode_pairs_per_second": 4055.37628141706,
+      "pairs": 400000,
+      "peak_rss_gib_after_block": 0.112030029296875,
+      "run_accession": "SRR9729124",
+      "semantic_sha256": "e249ff025b4d00d6b0e563635c9e0f5f13b4f501f7b511f51061240e300a443e",
+      "speedup": 1.5275436491026229
+    },
+    {
+      "all_pass": true,
+      "decode_pairs_per_second": 6266.37138893491,
+      "decoded_gzip_bytes": 70710994,
+      "elapsed_seconds": 63.832794957910664,
+      "gates": {
+        "decode_throughput": {
+          "pass": true
+        },
+        "pair_count_exact": {
+          "pass": true
+        },
+        "peak_rss": {
+          "pass": true
+        },
+        "semantic_roundtrip_exact": {
+          "pass": true
+        }
+      },
+      "initial_decode_pairs_per_second": 4051.592107875759,
+      "pairs": 400000,
+      "peak_rss_gib_after_block": 0.1171417236328125,
+      "run_accession": "SRR9729120",
+      "semantic_sha256": "730056277f6fef74cb6d406ff6d5f2ed556ee4aca9dbe12c9382fd798710eedc",
+      "speedup": 1.5466441887755464
+    },
+    {
+      "all_pass": true,
+      "decode_pairs_per_second": 5907.148206629123,
+      "decoded_gzip_bytes": 99805769,
+      "elapsed_seconds": 67.71456987503916,
+      "gates": {
+        "decode_throughput": {
+          "pass": true
+        },
+        "pair_count_exact": {
+          "pass": true
+        },
+        "peak_rss": {
+          "pass": true
+        },
+        "semantic_roundtrip_exact": {
+          "pass": true
+        }
+      },
+      "initial_decode_pairs_per_second": 3879.6929226059137,
+      "pairs": 400000,
+      "peak_rss_gib_after_block": 0.1183013916015625,
+      "run_accession": "SRR22121293",
+      "semantic_sha256": "3c82bcd94cd639785b994ad936f93733bf9740eb7896a171d6c0d744f7be513c",
+      "speedup": 1.5225813806576751
+    }
+  ],
+  "confirmation_is_independent": false,
+  "contract_sha256": "4ab78506ca59fa12e5cd038452140a4bdf48bd15a37f90e23480054e047c235f",
+  "decision": {
+    "biological_claim_added": false,
+    "corrected_observation_layer_qualified": true,
+    "initial_failure_overwritten": false
+  },
+  "experiment": "kmer_sphere_v20r_d1_single_pass_verified_decode",
+  "gates": {
+    "all_block_gates": {
+      "pass": true
+    },
+    "contract_exact": {
+      "pass": true
+    },
+    "full_regression_pass": {
+      "pass": true
+    },
+    "initial_failure_preserved": {
+      "pass": true
+    },
+    "v19_release_unchanged": {
+      "pass": true
+    }
+  },
+  "initial_audit_pass": false,
+  "initial_audit_sha256": "2a7dd769b55e589a43260d33cc2d38ca1f286c0fbe7bcc4db673967da22193c3",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/9",
+  "regression": {
+    "command": [
+      "/Users/fmtagent/workspace/drwho1985/bioinfo-truth/helixatlas/.venv/bin/python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-v"
+    ],
+    "elapsed_seconds": 9.977731207967736,
+    "returncode": 0,
+    "stderr_tail": "ozen_before_manifest_generation (test_kmer_sphere_v9_fastq_audit.MaterializedFastqAuditTests.test_panel_is_frozen_before_manifest_generation) ... ok\ntest_reverse_complement (test_kmer_sphere_v9_fastq_audit.MaterializedFastqAuditTests.test_reverse_complement) ... ok\ntest_synthetic_bandwidth_controls_cross_only_the_intended_gate (test_kmer_sphere_v9_fastq_audit.MaterializedFastqAuditTests.test_synthetic_bandwidth_controls_cross_only_the_intended_gate) ... ok\ntest_adaptive_edges_are_symmetric_pairs (test_linkage_diffusion.LinkageDiffusionTests.test_adaptive_edges_are_symmetric_pairs) ... ok\ntest_embedding_is_finite_deterministic_and_label_blind (test_linkage_diffusion.LinkageDiffusionTests.test_embedding_is_finite_deterministic_and_label_blind) ... ok\ntest_fragment_nodes_connect_mates (test_linkage_diffusion.LinkageDiffusionTests.test_fragment_nodes_connect_mates) ... ok\ntest_linkage_diffusion_pulls_mates_closer (test_linkage_diffusion.LinkageDiffusionTests.test_linkage_diffusion_pulls_mates_closer) ... ok\ntest_minimizers_are_reverse_complement_invariant (test_linkage_diffusion.LinkageDiffusionTests.test_minimizers_are_reverse_complement_invariant) ... ok\ntest_overlap_graph_prefers_overlapping_reads (test_linkage_diffusion.LinkageDiffusionTests.test_overlap_graph_prefers_overlapping_reads) ... ok\ntest_all_vectorizers_are_reverse_complement_invariant (test_pilot.PilotTests.test_all_vectorizers_are_reverse_complement_invariant) ... ok\ntest_mutations_are_confined_to_tract (test_pilot.PilotTests.test_mutations_are_confined_to_tract) ... ok\ntest_paired_end_mixture_shape (test_pilot.PilotTests.test_paired_end_mixture_shape) ... ok\ntest_reverse_complement_invariant_sketch (test_pilot.PilotTests.test_reverse_complement_invariant_sketch) ... ok\ntest_summary_can_attach_evaluation_only_paralog_diagnostic (test_summarize_kmer_sphere_v4.SummarizeKmerSphereV4Tests.test_summary_can_attach_evaluation_only_paralog_diagnostic) ... ok\ntest_summary_uses_library_as_independent_unit (test_summarize_kmer_sphere_v4.SummarizeKmerSphereV4Tests.test_summary_uses_library_as_independent_unit) ... ok\ntest_summary_preserves_library_level_replication_and_controls (test_summarize_kmer_sphere_v5.SummarizeKmerSphereV5Tests.test_summary_preserves_library_level_replication_and_controls) ... ok\ntest_debruijn_graph_contains_supported_rejoining_bubble (test_unitig_bubble.UnitigBubbleTests.test_debruijn_graph_contains_supported_rejoining_bubble) ... ok\ntest_graph_and_evidence_are_strain_label_blind (test_unitig_bubble.UnitigBubbleTests.test_graph_and_evidence_are_strain_label_blind) ... ok\ntest_library_call_requires_three_consistent_local_bubbles (test_unitig_bubble.UnitigBubbleTests.test_library_call_requires_three_consistent_local_bubbles) ... ok\ntest_oracle_contains_self_unitig_evidence_channel (test_unitig_bubble.UnitigBubbleTests.test_oracle_contains_self_unitig_evidence_channel) ... ok\ntest_oracle_pileup_detects_local_second_path (test_unitig_bubble.UnitigBubbleTests.test_oracle_pileup_detects_local_second_path) ... ok\ntest_reference_mapping_handles_reverse_complement (test_unitig_bubble.UnitigBubbleTests.test_reference_mapping_handles_reverse_complement) ... ok\ntest_single_sequence_has_no_bubble (test_unitig_bubble.UnitigBubbleTests.test_single_sequence_has_no_bubble) ... ok\ntest_wilson_interval_is_bounded_and_non_degenerate (test_unitig_bubble.UnitigBubbleTests.test_wilson_interval_is_bounded_and_non_degenerate) ... ok\ntest_oriented_read_is_reverse_complement_invariant (test_whole_genome.WholeGenomeBenchmarkTests.test_oriented_read_is_reverse_complement_invariant) ... ok\ntest_pair_simulation_stays_within_contigs (test_whole_genome.WholeGenomeBenchmarkTests.test_pair_simulation_stays_within_contigs) ... ok\ntest_shared_unique_anchors_handle_reverse_orientation (test_whole_genome.WholeGenomeBenchmarkTests.test_shared_unique_anchors_handle_reverse_orientation) ... ok\n\n----------------------------------------------------------------------\nRan 215 tests in 6.399s\n\nOK\n",
+    "stdout_tail": "materialized source 1/6 RUN1: 10 pairs, 5 selected events\n"
+  },
+  "schema_version": 1,
+  "status": "complete",
+  "v19_release_verification": {
+    "command": [
+      "/Users/fmtagent/workspace/drwho1985/bioinfo-truth/helixatlas/.venv/bin/python3",
+      "kmer_sphere_v19_productionize.py",
+      "--verify"
+    ],
+    "elapsed_seconds": 0.45223108399659395,
+    "returncode": 0,
+    "stderr_tail": "",
+    "stdout_tail": "{\n  \"artifacts\": 14,\n  \"manifest_sha256\": \"c88cb71b07e9f5c3262a076722fdd8fa112d06b9656d5bfa455226320b11fc3b\",\n  \"valid\": true\n}\n"
+  }
+}
