@@ -95,11 +95,6 @@ def _load_panel(source: dict) -> tuple[list[dict], dict[str, str]]:
         if text_sha256(sequence) != row["longest_contig_sha256"]:
             raise RuntimeError(f"contig drift: {row['accession']}")
         sequences[row["accession"]] = sequence
-    # Donors may reside in the sealed split; loading sequence to reproduce frozen
-    # synthetic truth does not run or inspect any heldout caller outcome.
-    for row in source["panel"]:
-        if row["accession"] not in sequences:
-            sequences[row["accession"]] = load_longest(Path(row["fasta_path"]))
     return panel, sequences
 
 

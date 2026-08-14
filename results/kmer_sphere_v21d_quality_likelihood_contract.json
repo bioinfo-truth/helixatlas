@@ -1,0 +1,93 @@
+{
+  "authorized_development_accessions": [
+    "GCF_009493705.1",
+    "GCF_019249765.2",
+    "GCF_026015265.1",
+    "GCF_032450655.1",
+    "GCF_051861795.1",
+    "GCF_949820605.1"
+  ],
+  "experiment": "kmer_sphere_v21d_quality_likelihood",
+  "gates": {
+    "maximum_no_target_false_alternate_rate": 0.02,
+    "maximum_peak_rss_gib": 2.0,
+    "minimum_complete_exact_delta": 0.0,
+    "minimum_repeat_exact_delta": 0.0
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/21",
+  "quality_grid": {
+    "minimum_fragments": [
+      2,
+      3
+    ],
+    "minimum_quality_log_odds": [
+      0.0,
+      2.0
+    ],
+    "missing_quality_phred": 20,
+    "quality_multiple_testing_penalty": 1.0,
+    "quality_score_weight": [
+      0.02,
+      0.05
+    ]
+  },
+  "schema_version": 1,
+  "screening_slice": {
+    "alternate_depth": 4.0,
+    "contexts": [
+      "substitution",
+      "tandem_repeat",
+      "donor_segment"
+    ],
+    "error_rate": 0.002,
+    "insert_mean": 220,
+    "sample_types": [
+      "two_strain",
+      "no_target"
+    ],
+    "technical_seeds": [
+      2026081505,
+      2026081506,
+      2026081507
+    ]
+  },
+  "sealed_reserved_heldout_accessions": [
+    "GCF_009494035.1",
+    "GCF_024329865.1",
+    "GCF_036938015.1",
+    "GCF_040097505.1",
+    "GCF_052064705.1",
+    "GCF_949820615.1"
+  ],
+  "selection_order": [
+    "minimize no-target false alternate rate",
+    "maximize fully-observable exact recovery",
+    "maximize fully-observable repeat exact recovery",
+    "prefer more independent fragments, higher log-odds threshold, and lower score weight"
+  ],
+  "source_artifacts": {
+    "docs/kmer-sphere-v21d-quality-likelihood-preregistration.md": "741c038f1e7f30619cba7b0b1e6657f0f381ed68013504c0495e6a74d1e6864d",
+    "results/kmer_sphere_v21b_observable_benchmark_contract.json": "50cfa6f1f6c222c385ba186aaf43d6fd01ca32b5ae565ed9967467cce6937477",
+    "results/kmer_sphere_v21c_repeat_remediation_contract.json": "923e1c2d8d593a916043994f44bf8755a3cfa564b9e0389c2daaa8b98b97c949",
+    "results/kmer_sphere_v21c_repeat_remediation_development.json": "bfcd2589d88e9e2dae094aee30a991f50c56390d11b413488b4cd0189ee82990"
+  },
+  "status": "frozen_before_development_outcomes",
+  "v21c_control": {
+    "beam_width": 64,
+    "kmer": 21,
+    "maximum_edge_visits": 5,
+    "maximum_node_visits": 6,
+    "maximum_path_edges": 220,
+    "maximum_repeat_edges": 40,
+    "minimum_edge_count": 1,
+    "minimum_fragments": 1,
+    "minimum_quality_log_odds": -1000000000.0,
+    "minimum_score_margin": 0.0,
+    "missing_quality_phred": 20,
+    "quality_multiple_testing_penalty": 1.0,
+    "quality_score_weight": 0.0,
+    "repeat_copy_penalty_weight": 3.0,
+    "use_base_qualities": false,
+    "use_pair_identity": true
+  }
+}
