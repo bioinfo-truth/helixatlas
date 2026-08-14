@@ -5,7 +5,14 @@ import unittest
 import random
 from pathlib import Path
 
-from helixatlas_path import PairObservation, SolverConfig, observations_from_store, reconstruct_secondary_path
+from helixatlas_path import (
+    PairObservation,
+    SolverConfig,
+    generate_candidate_paths,
+    observations_from_store,
+    reconstruct_secondary_path,
+    score_secondary_candidates,
+)
 from helixatlas_sphere.store import encode_fastq
 from pilot import reverse_complement
 
@@ -40,6 +47,17 @@ class LocalPathSolverTests(unittest.TestCase):
         result = reconstruct_secondary_path(tiled(self.major, "major", 3), self.entrance, self.exit, SolverConfig())
         self.assertEqual(result["status"], "non_identifiable")
         self.assertIsNone(result["sequence"])
+
+    def test_candidate_generation_and_scoring_are_separate_and_equivalent(self) -> None:
+        pairs = tiled(self.major, "major", 3) + tiled(self.minor, "minor", 1)
+        config = SolverConfig(beam_width=64)
+        candidates = generate_candidate_paths(pairs, self.entrance, self.exit, config)
+        scored = score_secondary_candidates(candidates, config)
+        wrapped = reconstruct_secondary_path(pairs, self.entrance, self.exit, config)
+        self.assertGreaterEqual(len(candidates.candidates), 2)
+        self.assertEqual(scored, wrapped)
+        self.assertEqual(scored["hypotheses"]["major_only_or_error"], 0.0)
+        self.assertIn("alternate", scored["hypotheses"])
 
     def test_repeat_aware_search_recovers_copy_number(self) -> None:
         motif = self.major[245:255]

@@ -49,6 +49,7 @@ class SolverConfig:
     maximum_pair_z: float = 3.0
     pair_geometry_weight: float = 0.0
     minimum_compatible_pairs: int = 0
+    minimum_joint_log_odds: float = -1_000_000_000.0
 
 
 @dataclass
@@ -56,6 +57,15 @@ class _Edge:
     count: int
     fragments: set[str]
     fragment_quality_log_odds: dict[str, float]
+
+
+@dataclass
+class CandidatePathSet:
+    """Opaque candidate-generation result consumed by statistical scoring."""
+
+    pairs: list[PairObservation]
+    graph: dict[str, dict[str, _Edge]]
+    candidates: list[dict]
 
 
 def observations_from_store(store: str | Path) -> list[PairObservation]:
@@ -248,14 +258,26 @@ def _pair_geometry(
     }
 
 
-def reconstruct_secondary_path(
+def generate_candidate_paths(
     pairs: list[PairObservation], entrance: str, exit_node: str, config: SolverConfig
-) -> dict:
-    """Return a secondary path or an explicit non-identifiable result."""
-    if not pairs:
-        return {"status": "non_identifiable", "reason": "no_reads", "sequence": None, "candidate_count": 0}
+) -> CandidatePathSet:
+    """Generate bounded paths without applying a biological call threshold."""
     graph = _graph(pairs, config)
     candidates = _enumerate_paths(graph, entrance, exit_node, config)
+    return CandidatePathSet(pairs=pairs, graph=graph, candidates=candidates)
+
+
+def score_secondary_candidates(candidate_set: CandidatePathSet, config: SolverConfig) -> dict:
+    """Compare major/error, alternate, and non-identifiable path hypotheses."""
+    pairs, graph, candidates = candidate_set.pairs, candidate_set.graph, candidate_set.candidates
+    if not pairs:
+        return {
+            "status": "non_identifiable",
+            "reason": "no_reads",
+            "sequence": None,
+            "candidate_count": 0,
+            "hypotheses": {"major_only_or_error": 0.0, "alternate": None, "non_identifiable": True},
+        }
     if len(candidates) < 2:
         return {
             "status": "non_identifiable",
@@ -263,6 +285,7 @@ def reconstruct_secondary_path(
             "sequence": None,
             "candidate_count": len(candidates),
             "observed_edges": sum(len(row) for row in graph.values()),
+            "hypotheses": {"major_only_or_error": 0.0, "alternate": None, "non_identifiable": True},
         }
     dominant = candidates[0]
     dominant_edges = set(dominant["edges"])
@@ -306,12 +329,19 @@ def reconstruct_secondary_path(
     best = ranked[0]
     runner_score = ranked[1][0] if len(ranked) > 1 else -math.inf
     margin = math.inf if not math.isfinite(runner_score) else (best[0] - runner_score) / max(abs(best[0]), 1e-9)
+    joint_log_odds = (
+        best[3]
+        + config.pair_geometry_weight * best[4]["geometry_score"]
+        - config.repeat_copy_penalty_weight * best[2]
+    )
     if best[1] < config.minimum_fragments:
         reason = "insufficient_independent_fragments"
     elif config.use_base_qualities and best[3] < config.minimum_quality_log_odds:
         reason = "insufficient_quality_likelihood"
     elif config.use_pair_geometry and best[4]["compatible_pairs"] < config.minimum_compatible_pairs:
         reason = "insufficient_compatible_pairs"
+    elif joint_log_odds < config.minimum_joint_log_odds:
+        reason = "insufficient_joint_likelihood"
     elif margin < config.minimum_score_margin:
         reason = "competing_path_margin"
     else:
@@ -326,8 +356,14 @@ def reconstruct_secondary_path(
             "repeat_copy_penalty": best[2],
             "quality_log_odds": best[3],
             "pair_geometry": best[4],
+            "joint_log_odds": joint_log_odds,
             "score_margin": margin,
             "observed_edges": sum(len(row) for row in graph.values()),
+            "hypotheses": {
+                "major_only_or_error": 0.0,
+                "alternate": joint_log_odds,
+                "non_identifiable": True,
+            },
         }
     return {
         "status": "reconstructed",
@@ -338,10 +374,23 @@ def reconstruct_secondary_path(
         "repeat_copy_penalty": best[2],
         "quality_log_odds": best[3],
         "pair_geometry": best[4],
+        "joint_log_odds": joint_log_odds,
         "score": best[0],
         "score_margin": margin,
         "path_edges": len(best[5]["edges"]),
         "repeat_edges": best[5]["repeat_edges"],
         "observed_edges": sum(len(row) for row in graph.values()),
         "unsupported_edge_fraction": 0.0,
+        "hypotheses": {
+            "major_only_or_error": 0.0,
+            "alternate": joint_log_odds,
+            "non_identifiable": False,
+        },
     }
+
+
+def reconstruct_secondary_path(
+    pairs: list[PairObservation], entrance: str, exit_node: str, config: SolverConfig
+) -> dict:
+    """Generate, score, and return a secondary path or explicit abstention."""
+    return score_secondary_candidates(generate_candidate_paths(pairs, entrance, exit_node, config), config)
