@@ -7,7 +7,7 @@ import hashlib
 import json
 import resource
 import time
-from collections import defaultdict
+from collections import Counter, defaultdict
 from dataclasses import asdict
 from itertools import product
 from pathlib import Path
@@ -37,6 +37,7 @@ V21F2_CONTRACT = Path("results/kmer_sphere_v21f2_ordered_traversal_contract.json
 V21F2_DEVELOPMENT = Path("results/kmer_sphere_v21f2_ordered_traversal_development.json")
 CONTRACT = Path("results/kmer_sphere_v21f3_pair_constraint_contract.json")
 DEVELOPMENT = Path("results/kmer_sphere_v21f3_pair_constraint_development.json")
+DIAGNOSTIC = Path("results/kmer_sphere_v21f3_pair_constraint_diagnostic.json")
 CONTRACT_SHA256 = "5e8bf4701475a56aad89b3e999a040a5918272061d468d7b0f9e9fcc918439df"
 SEED = 2026081604
 LONG_START = 120
@@ -593,14 +594,166 @@ def run_development() -> dict:
     return payload
 
 
+def run_diagnostic() -> dict:
+    """Write a descriptive post-outcome audit without changing frozen gates."""
+    result = json.loads(DEVELOPMENT.read_text())
+    if result["contract_sha256"] != CONTRACT_SHA256:
+        raise RuntimeError("V21f3 development result drift")
+    selected_id = result["selected"]["config_id"]
+    rows = [row for row in result["rows"] if row["config_id"] == selected_id]
+    correct_positive = [
+        row for row in rows
+        if row["stratum"] == "long"
+        and row["arm"] == "correct"
+        and row["sample_type"] == "two_strain"
+    ]
+    eligible = [row for row in correct_positive if row["eligible"]]
+    no_target = [
+        row for row in rows
+        if row["stratum"] == "long"
+        and row["arm"] == "correct"
+        and row["sample_type"] == "no_target"
+    ]
+
+    def exact_summary(subset: list[dict]) -> dict:
+        return {
+            "cells": len(subset),
+            "exact_cells": sum(row["exact"] for row in subset),
+            "pooled_exact_rate": sum(row["exact"] for row in subset) / max(1, len(subset)),
+            "genome_macro_exact_rate": _macro_rate(subset, "exact"),
+        }
+
+    by_geometry = {
+        geometry: exact_summary([row for row in eligible if row["geometry"] == geometry])
+        for geometry in ("abutting", "gapped_narrow", "gapped_wide")
+    }
+    by_context_geometry = {
+        context: {
+            geometry: exact_summary(
+                [row for row in eligible if row["context"] == context and row["geometry"] == geometry]
+            )
+            for geometry in ("abutting", "gapped_narrow", "gapped_wide")
+        }
+        for context in ("substitution", "tandem_repeat", "donor_segment")
+    }
+    eligibility_failures = Counter()
+    for row in correct_positive:
+        checks = row["eligibility"]
+        if not checks.get("truth_candidate_present", False):
+            eligibility_failures["truth_candidate_absent"] += 1
+        if checks.get("alternate_candidate_count", 0) < 2:
+            eligibility_failures["fewer_than_two_alternate_candidates"] += 1
+        if checks.get("single_mate_truth_spans", 0) > 0:
+            eligibility_failures["single_mate_truth_span"] += 1
+        if checks.get("truth_geometry_informative_pairs", 0) < 2:
+            eligibility_failures["fewer_than_two_truth_geometry_pairs"] += 1
+    no_target_reasons = Counter(row["result"]["reason"] or "reconstructed" for row in no_target)
+    candidate_counts = {
+        sample_type: {
+            "cells": len(subset),
+            "mean": sum(row["result"]["candidate_count"] for row in subset) / max(1, len(subset)),
+            "minimum": min((row["result"]["candidate_count"] for row in subset), default=0),
+            "maximum": max((row["result"]["candidate_count"] for row in subset), default=0),
+        }
+        for sample_type, subset in (
+            ("two_strain", correct_positive),
+            ("no_target", no_target),
+        )
+    }
+    curves = result["constraint_curves"]
+    curve_summary = []
+    for arm in ("correct", "broken"):
+        for budget in (*PAIR_PREFIXES, "all"):
+            subset = [row for row in curves if row["arm"] == arm and row["pair_budget"] == budget]
+            normalized = [
+                row["effective_candidate_count"] / row["candidate_count"]
+                for row in subset
+                if row["candidate_count"]
+            ]
+            curve_summary.append(
+                {
+                    "arm": arm,
+                    "pair_budget": budget,
+                    "cells": len(subset),
+                    "mean_effective_candidate_fraction": sum(normalized) / max(1, len(normalized)),
+                    "genome_macro_truth_top_rate": _macro_rate(subset, "truth_top"),
+                }
+            )
+    per_genome = []
+    for accession in sorted({row["accession"] for row in eligible}):
+        correct = [
+            row for row in rows
+            if row["stratum"] == "long"
+            and row["arm"] == "correct"
+            and row["sample_type"] == "two_strain"
+            and row["eligible"]
+            and row["accession"] == accession
+        ]
+        broken = [
+            row for row in rows
+            if row["stratum"] == "long"
+            and row["arm"] == "broken"
+            and row["sample_type"] == "two_strain"
+            and row["eligible"]
+            and row["accession"] == accession
+        ]
+        correct_rate = sum(row["exact"] for row in correct) / len(correct)
+        broken_rate = sum(row["exact"] for row in broken) / len(broken)
+        per_genome.append(
+            {
+                "accession": accession,
+                "eligible_cells": len(correct),
+                "correct_exact_rate": correct_rate,
+                "broken_exact_rate": broken_rate,
+                "paired_difference": correct_rate - broken_rate,
+            }
+        )
+    payload = {
+        "experiment": "kmer_sphere_v21f3_posthoc_failure_audit",
+        "development_result_sha256": sha256(DEVELOPMENT),
+        "diagnostic_only": True,
+        "confirmatory_gates_changed": False,
+        "selected_config_id": selected_id,
+        "eligibility": {
+            "positive_cells": len(correct_positive),
+            "eligible_cells": len(eligible),
+            "overlapping_failure_counts": dict(sorted(eligibility_failures.items())),
+        },
+        "exact_by_geometry": by_geometry,
+        "exact_by_context_and_geometry": by_context_geometry,
+        "no_target": {
+            "cells": len(no_target),
+            "false_alternates": sum(row["reported"] for row in no_target),
+            "reason_counts": dict(sorted(no_target_reasons.items())),
+        },
+        "candidate_counts": candidate_counts,
+        "constraint_curve": curve_summary,
+        "per_genome_pairing_effect": per_genome,
+        "interpretation": [
+            "joint geometry modestly improves truth rank but does not materially reduce candidate entropy",
+            "broken associations compress candidates more strongly but toward incorrect paths",
+            "long-path no-target false branches expose path-length-dependent specificity failure",
+            "the next remediation must calibrate candidate multiplicity and preserve truth under joint fragment constraints",
+        ],
+    }
+    DIAGNOSTIC.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
+    return payload
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--prepare-contract", action="store_true")
     parser.add_argument("--development", action="store_true")
+    parser.add_argument("--diagnostic", action="store_true")
     arguments = parser.parse_args()
-    if arguments.prepare_contract == arguments.development:
+    if sum((arguments.prepare_contract, arguments.development, arguments.diagnostic)) != 1:
         parser.error("choose exactly one action")
-    prepare_contract() if arguments.prepare_contract else run_development()
+    if arguments.prepare_contract:
+        prepare_contract()
+    elif arguments.development:
+        run_development()
+    else:
+        run_diagnostic()
 
 
 if __name__ == "__main__":

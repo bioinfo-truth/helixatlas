@@ -110,6 +110,15 @@ broken mate associations tie because the tested 100 bp path fits inside a PE150
 mate. The frozen global pairing-gain gate therefore fails and heldout remains
 sealed. See the [V21f2 findings](docs/kmer-sphere-v21f2-ordered-traversal-findings.md).
 
+V21f3 separates those short paths from 360 bp pair-informative paths and sums a
+continuous insert-length likelihood across unique fragments. The short result stays
+at 83.3%, and correct links improve truth-top rank over broken links by 6.2 points,
+but long exact recovery is only 9.7%, correct links trail broken links by 1.3 points,
+and long no-target false alternates reach 70.4%. Candidate entropy falls only 2.2%.
+The frozen contract therefore fails: long-path null calibration and
+truth-preserving fragment likelihood must be remediated before heldout. See the
+[V21f3 findings](docs/kmer-sphere-v21f3-pair-constraint-findings.md).
+
 ## Run
 
 ```bash
