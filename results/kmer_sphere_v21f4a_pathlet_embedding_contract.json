@@ -1,0 +1,107 @@
+{
+  "authorized_development_accessions": [
+    "GCF_009493705.1",
+    "GCF_019249765.2",
+    "GCF_026015265.1",
+    "GCF_032450655.1",
+    "GCF_051861795.1",
+    "GCF_949820605.1"
+  ],
+  "cells": {
+    "contexts": [
+      "substitution",
+      "tandem_repeat",
+      "donor_segment"
+    ],
+    "geometries": [
+      "abutting",
+      "gapped_narrow",
+      "gapped_wide"
+    ],
+    "no_target_cells": 54,
+    "positive_cells": 54,
+    "sample_types": [
+      "two_strain",
+      "no_target"
+    ],
+    "source": "V21f3 long-path simulator"
+  },
+  "eligibility": {
+    "correct_and_broken_must_both_be_eligible": true,
+    "minimum_informative_fragments_per_source": 4,
+    "source_informative_definition": "row contains an embedded pathlet occurring in exactly one known local source path; evaluation only"
+  },
+  "embedding": {
+    "factorization": "deterministic two-component non-negative matrix factorization",
+    "features": "union of R1 and forward-oriented reverse-complemented R2 pathlets",
+    "fit_excludes": [
+      "source_label",
+      "truth_sequence",
+      "fragment_start",
+      "realized_insert",
+      "candidate_path"
+    ],
+    "row": "one unique paired fragment",
+    "singleton_features_retained_in_diagnostics_only": true,
+    "weight": "binary TF-IDF followed by row L2 normalization"
+  },
+  "experiment": "kmer_sphere_v21f4a_pathlet_embedding",
+  "experimental_unit": "source genome; loci and fragment geometries are nested",
+  "gates": {
+    "deterministic": true,
+    "maximum_peak_rss_gib": 2.0,
+    "minimum_context_correct_minus_broken": 0.0,
+    "minimum_correct_balanced_accuracy": 0.75,
+    "minimum_correct_minus_broken_balanced_accuracy": 0.05,
+    "minimum_distinct_factor_decoding_rate": 0.75,
+    "minimum_eligible_genomes": 6,
+    "minimum_eligible_positive_cells": 18
+  },
+  "grid": {
+    "components": 2,
+    "maximum_fragment_fraction": [
+      0.5,
+      0.75,
+      0.9
+    ],
+    "maximum_iterations": 500,
+    "minimum_fragment_support": [
+      2,
+      3
+    ],
+    "pathlet_bases": [
+      31,
+      41,
+      61
+    ],
+    "stride": 1
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/35",
+  "no_target_interpretation": "descriptive factor balance only; a forced second factor is not a strain call",
+  "schema_version": 1,
+  "sealed_reserved_heldout_accessions": [
+    "GCF_009494035.1",
+    "GCF_024329865.1",
+    "GCF_036938015.1",
+    "GCF_040097505.1",
+    "GCF_052064705.1",
+    "GCF_949820615.1"
+  ],
+  "seed": 2026081605,
+  "selection_order": [
+    "require all six genomes and at least 18 matched eligible positive cells",
+    "maximize genome-macro correct-minus-broken balanced source accuracy",
+    "maximize correct-link genome-macro balanced source accuracy",
+    "maximize genome-macro distinct-factor decoding rate",
+    "prefer shorter pathlets, lower support, and higher maximum fragment fraction"
+  ],
+  "source_artifacts": {
+    "docs/kmer-sphere-v21f3-positive-attribution-audit.md": "39f2d600e23abd1d50774b8852f33fc7ebef239ae6290f61c778f70f4f110de0",
+    "docs/kmer-sphere-v21f4a-pathlet-embedding-preregistration.md": "5c9eba78758ef457ca271f3e67cd4cd0f8bb9b7e680540e14113279610d7ed93",
+    "results/kmer_sphere_v21b_observable_benchmark_contract.json": "50cfa6f1f6c222c385ba186aaf43d6fd01ca32b5ae565ed9967467cce6937477",
+    "results/kmer_sphere_v21f3_pair_constraint_contract.json": "5e8bf4701475a56aad89b3e999a040a5918272061d468d7b0f9e9fcc918439df",
+    "results/kmer_sphere_v21f3_pair_constraint_development.json": "72ed056ad25684aae665c665d5bd2b41c309c345cacbb5b9119dcc983e98864c"
+  },
+  "status": "frozen_before_development_outcomes",
+  "technical_seed": 2026081505
+}

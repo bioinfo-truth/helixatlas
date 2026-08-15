@@ -11,12 +11,28 @@ from .solver import (
     score_secondary_candidates,
 )
 from .benchmark import SimulatedFragment, geometry_summary, observability, simulate_pairs
+from .embedding import (
+    FragmentPathletEmbedding,
+    PathletFactors,
+    build_fragment_pathlet_embedding,
+    candidate_fragment_similarity,
+    candidate_pathlet_diagnostics,
+    factor_candidate_similarity,
+    factorize_fragment_pathlets,
+)
 
 __all__ = [
     "PairObservation",
     "CandidatePathSet",
     "SimulatedFragment",
     "SolverConfig",
+    "FragmentPathletEmbedding",
+    "PathletFactors",
+    "build_fragment_pathlet_embedding",
+    "candidate_fragment_similarity",
+    "candidate_pathlet_diagnostics",
+    "factor_candidate_similarity",
+    "factorize_fragment_pathlets",
     "geometry_summary",
     "generate_candidate_paths",
     "observability",
