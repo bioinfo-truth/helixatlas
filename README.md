@@ -119,6 +119,15 @@ The frozen contract therefore fails: long-path null calibration and
 truth-preserving fragment likelihood must be remediated before heldout. See the
 [V21f3 findings](docs/kmer-sphere-v21f3-pair-constraint-findings.md).
 
+V21f4a tests a decodable fragment-by-pathlet embedding on the development-only
+long-path panel. Correct pairing improves unsupervised source separation by 6.4
+points, but global NMF reaches only 65.2% balanced accuracy and fails the frozen
+factor-decoding gate. In contrast, direct candidate-to-fragment pathlet matching
+reaches 98.2% versus 74.5% after mate links are broken. The representation is
+therefore retained, while factor count is rejected as strain evidence; the next
+step is a candidate-fair fragment/background likelihood. See the
+[V21f4a findings](docs/kmer-sphere-v21f4a-pathlet-embedding-findings.md).
+
 ## Run
 
 ```bash

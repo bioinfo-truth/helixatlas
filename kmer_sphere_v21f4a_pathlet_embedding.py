@@ -302,18 +302,30 @@ def _summarize(rows: list[dict], config: dict) -> dict:
     broken = [indexed[(cell_id, "broken")] for cell_id in matched_ids]
     correct_accuracy = _macro(correct, "balanced_source_accuracy")
     broken_accuracy = _macro(broken, "balanced_source_accuracy")
-    contexts = {}
-    for context in sorted({row["context"] for row in correct}):
-        correct_context = [row for row in correct if row["context"] == context]
-        broken_context = [row for row in broken if row["context"] == context]
-        contexts[context] = {
-            "cells": len(correct_context),
-            "correct_balanced_accuracy": _macro(correct_context, "balanced_source_accuracy"),
-            "broken_balanced_accuracy": _macro(broken_context, "balanced_source_accuracy"),
-        }
-        contexts[context]["paired_difference"] = (
-            contexts[context]["correct_balanced_accuracy"] - contexts[context]["broken_balanced_accuracy"]
-        )
+
+    def grouped(field: str) -> dict:
+        output = {}
+        for value in sorted({row[field] for row in correct}):
+            correct_group = [row for row in correct if row[field] == value]
+            broken_group = [row for row in broken if row[field] == value]
+            correct_group_accuracy = _macro(correct_group, "balanced_source_accuracy")
+            broken_group_accuracy = _macro(broken_group, "balanced_source_accuracy")
+            correct_direct = _macro(correct_group, "direct_candidate_balanced_accuracy")
+            broken_direct = _macro(broken_group, "direct_candidate_balanced_accuracy")
+            output[value] = {
+                "cells": len(correct_group),
+                "correct_balanced_accuracy": correct_group_accuracy,
+                "broken_balanced_accuracy": broken_group_accuracy,
+                "paired_difference": correct_group_accuracy - broken_group_accuracy,
+                "correct_direct_candidate_balanced_accuracy": correct_direct,
+                "broken_direct_candidate_balanced_accuracy": broken_direct,
+                "direct_candidate_paired_difference": correct_direct - broken_direct,
+                "distinct_factor_decoding_rate": _macro(correct_group, "distinct_factor_decoding"),
+            }
+        return output
+
+    correct_direct = _macro(correct, "direct_candidate_balanced_accuracy")
+    broken_direct = _macro(broken, "direct_candidate_balanced_accuracy")
     no_target = [row for row in rows if row["sample_type"] == "no_target"]
     no_target_valid = [row for row in no_target if "minor_factor_mass_fraction" in row]
     return {
@@ -324,8 +336,11 @@ def _summarize(rows: list[dict], config: dict) -> dict:
         "broken_balanced_accuracy": broken_accuracy,
         "paired_difference": correct_accuracy - broken_accuracy,
         "distinct_factor_decoding_rate": _macro(correct, "distinct_factor_decoding"),
-        "direct_candidate_balanced_accuracy": _macro(correct, "direct_candidate_balanced_accuracy"),
-        "contexts": contexts,
+        "direct_candidate_balanced_accuracy": correct_direct,
+        "broken_direct_candidate_balanced_accuracy": broken_direct,
+        "direct_candidate_paired_difference": correct_direct - broken_direct,
+        "contexts": grouped("context"),
+        "geometries": grouped("geometry"),
         "no_target_valid_arms": len(no_target_valid),
         "no_target_mean_minor_factor_mass_fraction": (
             float(np.mean([row["minor_factor_mass_fraction"] for row in no_target_valid]))
