@@ -6,6 +6,7 @@ from .solver import (
     SolverConfig,
     generate_candidate_paths,
     observations_from_store,
+    paired_path_constraints,
     reconstruct_secondary_path,
     score_secondary_candidates,
 )
@@ -20,6 +21,7 @@ __all__ = [
     "generate_candidate_paths",
     "observability",
     "observations_from_store",
+    "paired_path_constraints",
     "reconstruct_secondary_path",
     "score_secondary_candidates",
     "simulate_pairs",

@@ -1,0 +1,272 @@
+{
+  "candidate_counts": {
+    "no_target": {
+      "cells": 162,
+      "maximum": 64,
+      "mean": 26.14814814814815,
+      "minimum": 0
+    },
+    "two_strain": {
+      "cells": 162,
+      "maximum": 85,
+      "mean": 42.78395061728395,
+      "minimum": 0
+    }
+  },
+  "confirmatory_gates_changed": false,
+  "constraint_curve": [
+    {
+      "arm": "correct",
+      "cells": 108,
+      "genome_macro_truth_top_rate": 0.045321637426900575,
+      "mean_effective_candidate_fraction": 0.9999999999999999,
+      "pair_budget": 0
+    },
+    {
+      "arm": "correct",
+      "cells": 108,
+      "genome_macro_truth_top_rate": 0.05458089668615984,
+      "mean_effective_candidate_fraction": 0.9997158806714415,
+      "pair_budget": 1
+    },
+    {
+      "arm": "correct",
+      "cells": 108,
+      "genome_macro_truth_top_rate": 0.0726120857699805,
+      "mean_effective_candidate_fraction": 0.9993490455739269,
+      "pair_budget": 2
+    },
+    {
+      "arm": "correct",
+      "cells": 108,
+      "genome_macro_truth_top_rate": 0.05365497076023392,
+      "mean_effective_candidate_fraction": 0.9987443639992157,
+      "pair_budget": 4
+    },
+    {
+      "arm": "correct",
+      "cells": 108,
+      "genome_macro_truth_top_rate": 0.06291423001949317,
+      "mean_effective_candidate_fraction": 0.9969845605205891,
+      "pair_budget": 8
+    },
+    {
+      "arm": "correct",
+      "cells": 108,
+      "genome_macro_truth_top_rate": 0.05409356725146199,
+      "mean_effective_candidate_fraction": 0.9919625222535275,
+      "pair_budget": 16
+    },
+    {
+      "arm": "correct",
+      "cells": 108,
+      "genome_macro_truth_top_rate": 0.08001949317738792,
+      "mean_effective_candidate_fraction": 0.9782049126494463,
+      "pair_budget": "all"
+    },
+    {
+      "arm": "broken",
+      "cells": 108,
+      "genome_macro_truth_top_rate": 0.045321637426900575,
+      "mean_effective_candidate_fraction": 0.9999999999999999,
+      "pair_budget": 0
+    },
+    {
+      "arm": "broken",
+      "cells": 108,
+      "genome_macro_truth_top_rate": 0.045321637426900575,
+      "mean_effective_candidate_fraction": 0.9989217995142402,
+      "pair_budget": 1
+    },
+    {
+      "arm": "broken",
+      "cells": 108,
+      "genome_macro_truth_top_rate": 0.04580896686159844,
+      "mean_effective_candidate_fraction": 0.9977320025229898,
+      "pair_budget": 2
+    },
+    {
+      "arm": "broken",
+      "cells": 108,
+      "genome_macro_truth_top_rate": 0.027777777777777776,
+      "mean_effective_candidate_fraction": 0.9941192466931569,
+      "pair_budget": 4
+    },
+    {
+      "arm": "broken",
+      "cells": 108,
+      "genome_macro_truth_top_rate": 0.02729044834307992,
+      "mean_effective_candidate_fraction": 0.9900809484708909,
+      "pair_budget": 8
+    },
+    {
+      "arm": "broken",
+      "cells": 108,
+      "genome_macro_truth_top_rate": 0.018031189083820662,
+      "mean_effective_candidate_fraction": 0.9757331289581828,
+      "pair_budget": 16
+    },
+    {
+      "arm": "broken",
+      "cells": 108,
+      "genome_macro_truth_top_rate": 0.018031189083820662,
+      "mean_effective_candidate_fraction": 0.9545798874459918,
+      "pair_budget": "all"
+    }
+  ],
+  "development_result_sha256": "72ed056ad25684aae665c665d5bd2b41c309c345cacbb5b9119dcc983e98864c",
+  "diagnostic_only": true,
+  "eligibility": {
+    "eligible_cells": 108,
+    "overlapping_failure_counts": {
+      "fewer_than_two_alternate_candidates": 4,
+      "fewer_than_two_truth_geometry_pairs": 53,
+      "truth_candidate_absent": 40
+    },
+    "positive_cells": 162
+  },
+  "exact_by_context_and_geometry": {
+    "donor_segment": {
+      "abutting": {
+        "cells": 18,
+        "exact_cells": 3,
+        "genome_macro_exact_rate": 0.16666666666666666,
+        "pooled_exact_rate": 0.16666666666666666
+      },
+      "gapped_narrow": {
+        "cells": 11,
+        "exact_cells": 1,
+        "genome_macro_exact_rate": 0.08333333333333333,
+        "pooled_exact_rate": 0.09090909090909091
+      },
+      "gapped_wide": {
+        "cells": 9,
+        "exact_cells": 2,
+        "genome_macro_exact_rate": 0.25,
+        "pooled_exact_rate": 0.2222222222222222
+      }
+    },
+    "substitution": {
+      "abutting": {
+        "cells": 17,
+        "exact_cells": 0,
+        "genome_macro_exact_rate": 0.0,
+        "pooled_exact_rate": 0.0
+      },
+      "gapped_narrow": {
+        "cells": 8,
+        "exact_cells": 1,
+        "genome_macro_exact_rate": 0.16666666666666666,
+        "pooled_exact_rate": 0.125
+      },
+      "gapped_wide": {
+        "cells": 13,
+        "exact_cells": 0,
+        "genome_macro_exact_rate": 0.0,
+        "pooled_exact_rate": 0.0
+      }
+    },
+    "tandem_repeat": {
+      "abutting": {
+        "cells": 10,
+        "exact_cells": 4,
+        "genome_macro_exact_rate": 0.41666666666666663,
+        "pooled_exact_rate": 0.4
+      },
+      "gapped_narrow": {
+        "cells": 11,
+        "exact_cells": 0,
+        "genome_macro_exact_rate": 0.0,
+        "pooled_exact_rate": 0.0
+      },
+      "gapped_wide": {
+        "cells": 11,
+        "exact_cells": 0,
+        "genome_macro_exact_rate": 0.0,
+        "pooled_exact_rate": 0.0
+      }
+    }
+  },
+  "exact_by_geometry": {
+    "abutting": {
+      "cells": 45,
+      "exact_cells": 7,
+      "genome_macro_exact_rate": 0.14583333333333334,
+      "pooled_exact_rate": 0.15555555555555556
+    },
+    "gapped_narrow": {
+      "cells": 30,
+      "exact_cells": 2,
+      "genome_macro_exact_rate": 0.061111111111111116,
+      "pooled_exact_rate": 0.06666666666666667
+    },
+    "gapped_wide": {
+      "cells": 33,
+      "exact_cells": 2,
+      "genome_macro_exact_rate": 0.05714285714285714,
+      "pooled_exact_rate": 0.06060606060606061
+    }
+  },
+  "experiment": "kmer_sphere_v21f3_posthoc_failure_audit",
+  "interpretation": [
+    "joint geometry modestly improves truth rank but does not materially reduce candidate entropy",
+    "broken associations compress candidates more strongly but toward incorrect paths",
+    "long-path no-target false branches expose path-length-dependent specificity failure",
+    "the next remediation must calibrate candidate multiplicity and preserve truth under joint fragment constraints"
+  ],
+  "no_target": {
+    "cells": 162,
+    "false_alternates": 114,
+    "reason_counts": {
+      "fewer_than_two_complete_paths": 7,
+      "insufficient_independent_fragments": 6,
+      "insufficient_quality_likelihood": 35,
+      "reconstructed": 114
+    }
+  },
+  "per_genome_pairing_effect": [
+    {
+      "accession": "GCF_009493705.1",
+      "broken_exact_rate": 0.0,
+      "correct_exact_rate": 0.0,
+      "eligible_cells": 19,
+      "paired_difference": 0.0
+    },
+    {
+      "accession": "GCF_019249765.2",
+      "broken_exact_rate": 0.2222222222222222,
+      "correct_exact_rate": 0.1111111111111111,
+      "eligible_cells": 18,
+      "paired_difference": -0.1111111111111111
+    },
+    {
+      "accession": "GCF_026015265.1",
+      "broken_exact_rate": 0.1,
+      "correct_exact_rate": 0.15,
+      "eligible_cells": 20,
+      "paired_difference": 0.04999999999999999
+    },
+    {
+      "accession": "GCF_032450655.1",
+      "broken_exact_rate": 0.07142857142857142,
+      "correct_exact_rate": 0.0,
+      "eligible_cells": 14,
+      "paired_difference": -0.07142857142857142
+    },
+    {
+      "accession": "GCF_051861795.1",
+      "broken_exact_rate": 0.21052631578947367,
+      "correct_exact_rate": 0.21052631578947367,
+      "eligible_cells": 19,
+      "paired_difference": 0.0
+    },
+    {
+      "accession": "GCF_949820605.1",
+      "broken_exact_rate": 0.05555555555555555,
+      "correct_exact_rate": 0.1111111111111111,
+      "eligible_cells": 18,
+      "paired_difference": 0.05555555555555555
+    }
+  ],
+  "selected_config_id": "joint_pair_w0.050"
+}

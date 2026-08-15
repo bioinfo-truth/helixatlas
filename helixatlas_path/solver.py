@@ -199,7 +199,17 @@ def _repeat_copy_fit(candidate: dict, dominant_edges: set[tuple[str, str]], grap
     return deviance / max(1, sum(observed.values()))
 
 
-def _read_offset(sequence: str, positions: dict[tuple[str, str], list[int]], kmer: int, minimum: int) -> int | None:
+def _read_offsets(
+    sequence: str,
+    positions: dict[tuple[str, str], list[int]],
+    kmer: int,
+    minimum: int,
+) -> list[int]:
+    """Return every equally best path offset supported by enough read k-mers.
+
+    Keeping tied offsets matters in repeats: choosing the left-most occurrence can
+    manufacture an impossible insert even when another copy has valid geometry.
+    """
     offsets: Counter[int] = Counter()
     for read_position in range(len(sequence) - kmer + 1):
         edge = (
@@ -209,11 +219,11 @@ def _read_offset(sequence: str, positions: dict[tuple[str, str], list[int]], kme
         for path_position in positions.get(edge, ()):
             offsets[path_position - read_position] += 1
     if not offsets:
-        return None
+        return []
     best_count = max(offsets.values())
     if best_count < minimum:
-        return None
-    return min(offset for offset, count in offsets.items() if count == best_count)
+        return []
+    return sorted(offset for offset, count in offsets.items() if count == best_count)
 
 
 def _pair_geometry(
@@ -223,13 +233,28 @@ def _pair_geometry(
     config: SolverConfig,
 ) -> dict[str, int | float]:
     if config.expected_insert_mean is None or config.insert_sd <= 0:
-        return {"informative_pairs": 0, "compatible_pairs": 0, "incompatible_pairs": 0, "geometry_score": 0.0}
+        return {
+            "informative_pairs": 0,
+            "compatible_pairs": 0,
+            "incompatible_pairs": 0,
+            "duplicate_pairs": 0,
+            "geometry_score": 0.0,
+            "mean_best_insert_z": 0.0,
+        }
     positions: dict[tuple[str, str], list[int]] = defaultdict(list)
     for index, edge in enumerate(candidate["edges"]):
         positions[edge].append(index)
     specific = set(candidate["edges"]) - dominant_edges
-    informative = compatible = incompatible = 0
+    informative = compatible = incompatible = duplicate_pairs = 0
+    geometry_score = 0.0
+    best_z_scores = []
+    seen_observations: set[tuple[str, str]] = set()
     for pair in pairs:
+        observation_key = (pair.r1, pair.r2)
+        if observation_key in seen_observations:
+            duplicate_pairs += 1
+            continue
+        seen_observations.add(observation_key)
         forward_r2 = reverse_complement(pair.r2)
         r1_edges = {
             (pair.r1[index : index + config.kmer - 1], pair.r1[index + 1 : index + config.kmer])
@@ -241,14 +266,29 @@ def _pair_geometry(
         }
         if not ((r1_edges | r2_edges) & specific):
             continue
-        first = _read_offset(pair.r1, positions, config.kmer, config.minimum_pair_kmers)
-        second = _read_offset(forward_r2, positions, config.kmer, config.minimum_pair_kmers)
-        if first is None or second is None:
+        first_offsets = _read_offsets(pair.r1, positions, config.kmer, config.minimum_pair_kmers)
+        second_offsets = _read_offsets(forward_r2, positions, config.kmer, config.minimum_pair_kmers)
+        if not first_offsets or not second_offsets:
             continue
         informative += 1
-        implied_insert = second - first + config.read_length
-        z_score = abs(implied_insert - config.expected_insert_mean) / config.insert_sd
-        if second >= first and z_score <= config.maximum_pair_z:
+        implied = [
+            second - first + config.read_length
+            for first in first_offsets
+            for second in second_offsets
+            if second >= first
+        ]
+        if implied:
+            z_score = min(abs(value - config.expected_insert_mean) / config.insert_sd for value in implied)
+        else:
+            z_score = config.maximum_pair_z + 2.0
+        best_z_scores.append(z_score)
+        # A bounded normal log-likelihood ratio replaces the former +/-1 vote.
+        # A fragment at the library mean receives positive evidence, a fragment
+        # at the compatibility boundary is neutral, and implausible geometry is
+        # increasingly (but boundedly) negative.
+        bounded_z = min(z_score, config.maximum_pair_z + 2.0)
+        geometry_score += 0.5 * (config.maximum_pair_z**2 - bounded_z**2)
+        if implied and z_score <= config.maximum_pair_z:
             compatible += 1
         else:
             incompatible += 1
@@ -256,7 +296,77 @@ def _pair_geometry(
         "informative_pairs": informative,
         "compatible_pairs": compatible,
         "incompatible_pairs": incompatible,
-        "geometry_score": float(compatible - incompatible),
+        "duplicate_pairs": duplicate_pairs,
+        "geometry_score": geometry_score,
+        "mean_best_insert_z": sum(best_z_scores) / max(1, len(best_z_scores)),
+    }
+
+
+def paired_path_constraints(
+    candidate_set: CandidatePathSet,
+    config: SolverConfig,
+    pairs: list[PairObservation] | None = None,
+) -> dict:
+    """Summarize how joint paired-fragment geometry compresses path candidates.
+
+    Candidate generation remains fixed.  Callers may supply a deterministic prefix
+    of observations to obtain a constraint curve without rebuilding the graph.  The
+    effective candidate count is ``exp(entropy)`` after a softmax over the same
+    weighted geometry likelihood used by the caller.
+    """
+    observations = candidate_set.pairs if pairs is None else pairs
+    candidates = candidate_set.candidates
+    if len(candidates) < 2:
+        return {
+            "candidate_count": max(0, len(candidates) - 1),
+            "pair_count": len(observations),
+            "unique_pair_observations": len({(row.r1, row.r2) for row in observations}),
+            "informative_candidate_count": 0,
+            "effective_candidate_count": 0.0,
+            "surviving_candidate_count": 0,
+            "top_sequence": None,
+            "rows": [],
+        }
+    dominant_edges = set(candidates[0]["edges"])
+    rows = []
+    for candidate in candidates[1:]:
+        geometry = _pair_geometry(candidate, observations, dominant_edges, config)
+        rows.append(
+            {
+                "sequence": candidate["sequence"],
+                "path_edges": len(candidate["edges"]),
+                **geometry,
+                "weighted_geometry_log_likelihood": config.pair_geometry_weight * geometry["geometry_score"],
+            }
+        )
+    maximum = max(row["weighted_geometry_log_likelihood"] for row in rows)
+    unnormalized = [math.exp(row["weighted_geometry_log_likelihood"] - maximum) for row in rows]
+    total = sum(unnormalized)
+    probabilities = [value / total for value in unnormalized]
+    for row, probability in zip(rows, probabilities, strict=True):
+        row["geometry_posterior"] = probability
+    entropy = -sum(value * math.log(value) for value in probabilities if value > 0)
+    rows.sort(
+        key=lambda row: (
+            row["weighted_geometry_log_likelihood"],
+            row["compatible_pairs"],
+            -row["incompatible_pairs"],
+            row["sequence"],
+        ),
+        reverse=True,
+    )
+    return {
+        "candidate_count": len(rows),
+        "pair_count": len(observations),
+        "unique_pair_observations": len({(row.r1, row.r2) for row in observations}),
+        "informative_candidate_count": sum(row["informative_pairs"] > 0 for row in rows),
+        "effective_candidate_count": math.exp(entropy),
+        "surviving_candidate_count": sum(
+            maximum - row["weighted_geometry_log_likelihood"] <= 2.0 for row in rows
+        ),
+        "top_sequence": rows[0]["sequence"],
+        "top_geometry_posterior": rows[0]["geometry_posterior"],
+        "rows": rows,
     }
 
 
@@ -323,7 +433,9 @@ def score_secondary_candidates(candidate_set: CandidatePathSet, config: SolverCo
             "informative_pairs": 0,
             "compatible_pairs": 0,
             "incompatible_pairs": 0,
+            "duplicate_pairs": 0,
             "geometry_score": 0.0,
+            "mean_best_insert_z": 0.0,
         }
         ordered_spans = _ordered_spanning_fragments(candidate["sequence"], pairs)
         geometry["ordered_spanning_fragments"] = ordered_spans
