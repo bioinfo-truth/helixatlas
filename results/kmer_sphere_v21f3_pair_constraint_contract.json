@@ -1,0 +1,171 @@
+{
+  "authorized_development_accessions": [
+    "GCF_009493705.1",
+    "GCF_019249765.2",
+    "GCF_026015265.1",
+    "GCF_032450655.1",
+    "GCF_051861795.1",
+    "GCF_949820605.1"
+  ],
+  "caller_input_excludes": [
+    "truth_sequence",
+    "truth_candidate_rank",
+    "observability",
+    "fragment_start",
+    "realized_insert",
+    "source_label"
+  ],
+  "candidate_constraint_prefixes": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    "all"
+  ],
+  "controls": {
+    "broken_links": "rotate complete R2 sequence and quality by half the cell pair count",
+    "equal_length_contexts": [
+      "substitution",
+      "donor_segment"
+    ],
+    "no_target": true,
+    "wrong_orientation": "reverse each stored R2 sequence and quality before caller input"
+  },
+  "experiment": "kmer_sphere_v21f3_joint_pair_constraints",
+  "experimental_unit": "source genome; loci, library geometry, and technical seeds are nested",
+  "gates": {
+    "deterministic": true,
+    "maximum_joint_to_one_pair_effective_candidate_ratio": 0.8,
+    "maximum_no_target_false_alternate": 0.02,
+    "maximum_peak_rss_gib": 2.0,
+    "minimum_context_pairing_delta": 0.0,
+    "minimum_long_genome_macro_pairing_gain": 0.05,
+    "minimum_pair_informative_cells": 18,
+    "minimum_pair_informative_genomes": 6,
+    "minimum_short_genome_macro_exact": 0.8,
+    "minimum_short_nonrepeat_exact": 1.0,
+    "minimum_truth_top_rate_gain": 0.05,
+    "wrong_orientation_may_not_outperform_correct": true
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/34",
+  "pair_geometry_weight_grid": [
+    0.025,
+    0.05,
+    0.1
+  ],
+  "pair_informative_eligibility": {
+    "maximum_single_mate_truth_spans": 0,
+    "minimum_alternate_candidates": 2,
+    "minimum_truth_geometry_informative_pairs": 2,
+    "truth_candidate_present": true
+  },
+  "schema_version": 1,
+  "sealed_reserved_heldout_accessions": [
+    "GCF_009494035.1",
+    "GCF_024329865.1",
+    "GCF_036938015.1",
+    "GCF_040097505.1",
+    "GCF_052064705.1",
+    "GCF_949820615.1"
+  ],
+  "seed": 2026081604,
+  "selection_order": [
+    "require short genome-macro exact >= 0.80, pooled non-repeat exact == 1.0, and no-target <= 0.02",
+    "maximize long pair-informative genome-macro correct-minus-broken exact recovery",
+    "maximize long pair-informative correct exact recovery",
+    "prefer lower pair geometry weight"
+  ],
+  "source_artifacts": {
+    "docs/kmer-sphere-v21f3-pair-constraint-preregistration.md": "5727c905a573c87eba901fac9d3288260ec4af73c4a2a6b68543baceddac103d",
+    "results/kmer_sphere_v21b_observable_benchmark_contract.json": "50cfa6f1f6c222c385ba186aaf43d6fd01ca32b5ae565ed9967467cce6937477",
+    "results/kmer_sphere_v21c_repeat_remediation_contract.json": "923e1c2d8d593a916043994f44bf8755a3cfa564b9e0389c2daaa8b98b97c949",
+    "results/kmer_sphere_v21f2_ordered_traversal_contract.json": "68668731a097601a8276f2040c1762fac9d699022a328a4628342f0966505856",
+    "results/kmer_sphere_v21f2_ordered_traversal_development.json": "8e43744164d35c14b05bc91e1e73770045d49e938aee33fe752ad4e32512a1c7"
+  },
+  "status": "frozen_before_development_outcomes",
+  "strata": {
+    "long_pair_geometry_identifiable": {
+      "alternate_depth": 4.0,
+      "contexts": [
+        "substitution",
+        "tandem_repeat",
+        "donor_segment"
+      ],
+      "dominant_depth": 10.0,
+      "entrance_end": 140,
+      "entrance_start": 120,
+      "error_rate": 0.002,
+      "exit_end": 480,
+      "exit_start": 460,
+      "library_geometries": [
+        {
+          "geometry": "abutting",
+          "insert_mean": 300,
+          "insert_sd": 30
+        },
+        {
+          "geometry": "gapped_narrow",
+          "insert_mean": 420,
+          "insert_sd": 15
+        },
+        {
+          "geometry": "gapped_wide",
+          "insert_mean": 420,
+          "insert_sd": 60
+        }
+      ],
+      "path_end": 480,
+      "path_length": 360,
+      "path_start": 120,
+      "read_length": 150,
+      "sample_types": [
+        "two_strain",
+        "no_target"
+      ],
+      "technical_seeds": [
+        2026081505,
+        2026081506,
+        2026081507
+      ]
+    },
+    "short_single_read_identifiable": {
+      "insert_mean": 220,
+      "insert_sd": 30,
+      "path_end": 350,
+      "path_length": 100,
+      "path_start": 250,
+      "source": "frozen V21f2 development cells"
+    }
+  },
+  "v21f2_locked_config": {
+    "beam_width": 64,
+    "expected_insert_mean": 220,
+    "insert_sd": 30,
+    "kmer": 21,
+    "maximum_edge_visits": 5,
+    "maximum_node_visits": 6,
+    "maximum_pair_z": 2.0,
+    "maximum_path_edges": 220,
+    "maximum_repeat_edges": 40,
+    "minimum_compatible_pairs": 0,
+    "minimum_edge_count": 1,
+    "minimum_fragments": 2,
+    "minimum_joint_log_odds": 2.0,
+    "minimum_ordered_spanning_fragments": 0,
+    "minimum_pair_kmers": 3,
+    "minimum_quality_log_odds": 2.0,
+    "minimum_score_margin": 0.0,
+    "missing_quality_phred": 20,
+    "ordered_span_weight": 0.25,
+    "pair_geometry_weight": 0.05,
+    "quality_multiple_testing_penalty": 1.0,
+    "quality_score_weight": 0.05,
+    "read_length": 150,
+    "repeat_copy_penalty_weight": 3.0,
+    "use_base_qualities": true,
+    "use_pair_geometry": true,
+    "use_pair_identity": true
+  }
+}

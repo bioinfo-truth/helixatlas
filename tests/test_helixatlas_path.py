@@ -6,10 +6,12 @@ import random
 from pathlib import Path
 
 from helixatlas_path import (
+    CandidatePathSet,
     PairObservation,
     SolverConfig,
     generate_candidate_paths,
     observations_from_store,
+    paired_path_constraints,
     reconstruct_secondary_path,
     score_secondary_candidates,
 )
@@ -202,6 +204,88 @@ class LocalPathSolverTests(unittest.TestCase):
         self.assertEqual(linked["pair_geometry"]["compatible_pairs"], 1)
         self.assertEqual(broken["status"], "non_identifiable")
         self.assertEqual(broken["reason"], "insufficient_compatible_pairs")
+
+    def test_multiple_pairs_compress_length_distinct_candidates(self) -> None:
+        truth = self.major[100:460]
+        dominant = truth[:170] + truth[170:190].translate(str.maketrans("ACGT", "CGTA")) + truth[190:]
+        decoy = truth[:170] + "ACGT" * 5 + truth[170:]
+
+        def candidate(sequence: str) -> dict:
+            nodes = tuple(sequence[index : index + 20] for index in range(len(sequence) - 19))
+            return {
+                "sequence": sequence,
+                "path": nodes,
+                "edges": list(zip(nodes[:-1], nodes[1:], strict=True)),
+                "depth_score": 1.0,
+                "repeat_edges": 0,
+            }
+
+        pairs = []
+        for index in range(8):
+            second = index + 180
+            pairs.append(
+                PairObservation(
+                    f"fragment:{index}",
+                    truth[index : index + 150],
+                    reverse_complement(truth[second : second + 150]),
+                )
+            )
+        candidate_set = CandidatePathSet(
+            pairs=pairs,
+            graph={},
+            candidates=[candidate(dominant), candidate(truth), candidate(decoy)],
+        )
+        config = SolverConfig(
+            use_pair_geometry=True,
+            expected_insert_mean=330,
+            insert_sd=5,
+            maximum_pair_z=2,
+            pair_geometry_weight=0.2,
+        )
+        one = paired_path_constraints(candidate_set, config, pairs[:1])
+        joint = paired_path_constraints(candidate_set, config, pairs)
+        self.assertEqual(joint["top_sequence"], truth)
+        self.assertLess(joint["effective_candidate_count"], one["effective_candidate_count"])
+        self.assertLess(joint["effective_candidate_count"], 1.01)
+
+    def test_duplicate_pairs_do_not_create_independent_geometry(self) -> None:
+        truth = self.major[100:460]
+        dominant = truth[:170] + truth[170:190].translate(str.maketrans("ACGT", "CGTA")) + truth[190:]
+        decoy = truth[:170] + "ACGT" * 5 + truth[170:]
+
+        def candidate(sequence: str) -> dict:
+            nodes = tuple(sequence[index : index + 20] for index in range(len(sequence) - 19))
+            return {
+                "sequence": sequence,
+                "path": nodes,
+                "edges": list(zip(nodes[:-1], nodes[1:], strict=True)),
+                "depth_score": 1.0,
+                "repeat_edges": 0,
+            }
+
+        observation = PairObservation(
+            "fragment:0",
+            truth[:150],
+            reverse_complement(truth[180:330]),
+        )
+        duplicates = [PairObservation(f"duplicate:{index}", observation.r1, observation.r2) for index in range(8)]
+        candidate_set = CandidatePathSet(
+            pairs=duplicates,
+            graph={},
+            candidates=[candidate(dominant), candidate(truth), candidate(decoy)],
+        )
+        config = SolverConfig(
+            use_pair_geometry=True,
+            expected_insert_mean=330,
+            insert_sd=5,
+            maximum_pair_z=2,
+            pair_geometry_weight=0.2,
+        )
+        one = paired_path_constraints(candidate_set, config, duplicates[:1])
+        repeated = paired_path_constraints(candidate_set, config, duplicates)
+        self.assertEqual(repeated["unique_pair_observations"], 1)
+        self.assertAlmostEqual(repeated["effective_candidate_count"], one["effective_candidate_count"])
+        self.assertEqual(repeated["rows"][0]["duplicate_pairs"], 7)
 
 
 if __name__ == "__main__":
