@@ -89,6 +89,28 @@ class CandidateFairLikelihoodTests(unittest.TestCase):
         )
         self.assertEqual(first, second)
 
+    def test_soft_factor_mode_scores_every_non_dominant_candidate(self) -> None:
+        pairs = self.fragments(self.major, "major", [0, 5, 10, 15, 20, 25, 30, 35])
+        pairs += self.fragments(self.alternate, "alternate", [0, 10, 20, 30])
+        config = FragmentLikelihoodConfig(
+            **{
+                **self.config().__dict__,
+                "hard_factor_filter": False,
+                "factor_prior_weight": 1.0,
+                "ordered_specific_run_weight": 1.0,
+                "shared_transition_vote_weight": 0.5,
+            }
+        )
+        candidates = [self.major, self.alternate, self.decoy]
+        result = score_candidate_fair_paths(pairs, candidates, config)
+        self.assertEqual(result["alternate_candidate_count"], len(candidates) - 1)
+        self.assertEqual({row["sequence"] for row in result["rows"]}, set(candidates[1:]))
+        alternate = next(row for row in result["rows"] if row["sequence"] == self.alternate)
+        self.assertGreater(alternate["longest_shared_specific_run"], 0)
+        self.assertGreaterEqual(alternate["specific_supporting_fragments"], 2)
+        self.assertGreater(alternate["shared_transition_vote_bonus"], 0)
+        self.assertEqual(alternate["fragment_contributions"], result["eligible_fragments"])
+
 
 if __name__ == "__main__":
     unittest.main()
