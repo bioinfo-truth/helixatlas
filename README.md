@@ -147,6 +147,16 @@ fragment cosine ranks only 6/28 remaining truths first. The next version must us
 soft factor priors and ordered specific-edge/multi-pair voting. See the
 [V21f4b findings](docs/kmer-sphere-v21f4b-fragment-background-likelihood-findings.md).
 
+V21f4c replaces the hard factor filter with a soft prior and adds ordered
+candidate-specific pathlet runs plus repeated-fragment voting. It preserves
+candidate fairness and 0/54 no-target calls, but exact recovery remains 9.4% and
+correct-minus-broken pairing gain falls to zero. Soft admission expands the
+scored truth set from 28 to 35, yet only 4/35 rank first. Replicated runs occur in
+28/35 truths and 30/35 winning candidates, showing that local path coherence is
+not sufficient for strain-level phase. The next experiment must score joint mate
+placements and the directed sphere interval between them. See the
+[V21f4c findings](docs/kmer-sphere-v21f4c-soft-pathlet-voting-findings.md).
+
 ## Run
 
 ```bash

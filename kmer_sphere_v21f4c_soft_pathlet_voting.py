@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import resource
+from collections import Counter
 from itertools import product
 from pathlib import Path
 
@@ -30,6 +31,7 @@ V21F4B_CONTRACT = Path("results/kmer_sphere_v21f4b_fragment_background_likelihoo
 V21F4B_DEVELOPMENT = Path("results/kmer_sphere_v21f4b_fragment_background_likelihood_development.json")
 CONTRACT = Path("results/kmer_sphere_v21f4c_soft_pathlet_voting_contract.json")
 DEVELOPMENT = Path("results/kmer_sphere_v21f4c_soft_pathlet_voting_development.json")
+DIAGNOSTIC = Path("results/kmer_sphere_v21f4c_soft_pathlet_voting_diagnostic.json")
 CONTRACT_SHA256 = "d6ff6772ebfe34dcb7e76baebcc276f02d2082ac31ede1a0c0e8493be8e430e2"
 SEED = 2026081608
 FACTOR_PRIORS = (0.0, 1.0)
@@ -317,17 +319,136 @@ def run_development() -> dict:
     return payload
 
 
+def _ranked_truth(result: dict, truth: str) -> tuple[int | None, dict | None]:
+    for rank, row in enumerate(result.get("rows", []), start=1):
+        if row["sequence"] == truth:
+            return rank, row
+    return None, None
+
+
+def run_diagnostic() -> dict:
+    """Attribute the frozen failure without changing selection or gates."""
+    development = json.loads(DEVELOPMENT.read_text())
+    if development["contract_sha256"] != CONTRACT_SHA256:
+        raise RuntimeError("V21f4c development result drift")
+    v21b = json.loads(V21B_CONTRACT.read_text())
+    v21f3 = json.loads(V21F3_CONTRACT.read_text())
+    cells = [
+        cell
+        for cell in _long_cells(v21f3, v21b)
+        if cell["technical_seed"] == TECHNICAL_SEED
+    ]
+    cache = _generation_cache(cells, v21f3)
+    core = development["selected"]["core"]
+    categories: Counter[str] = Counter()
+    correct_ranks: list[int] = []
+    broken_ranks: list[int] = []
+    truth_shared_runs: list[int] = []
+    truth_supporting_fragments: list[int] = []
+    top_shared_runs: list[int] = []
+    best_sequence_same = 0
+    truth_rank_improved = truth_rank_worsened = truth_rank_unchanged = 0
+    eligible_cells = 0
+    for cell in cells:
+        generated = cache[cell["cell_id"]]
+        if not generated["eligible"]:
+            continue
+        eligible_cells += 1
+        truth = cell["truth_path"]
+        correct = score_candidate_fair_paths(
+            cell["pairs"], generated["sequences"], _config(core, cell)
+        )
+        broken = score_candidate_fair_paths(
+            _broken_links(cell["pairs"]), generated["sequences"], _config(core, cell)
+        )
+        if correct.get("sequence") == broken.get("sequence"):
+            best_sequence_same += 1
+        correct_rank, truth_row = _ranked_truth(correct, truth)
+        broken_rank, _ = _ranked_truth(broken, truth)
+        if correct_rank is None:
+            if correct.get("reason") == "insufficient_candidate_independent_branch_fragments":
+                categories["no_projection"] += 1
+            elif generated["sequences"][0] == truth:
+                categories["truth_is_depth_leading_h0_anchor"] += 1
+            else:
+                categories["truth_not_scored"] += 1
+            continue
+        correct_ranks.append(correct_rank)
+        if broken_rank is not None:
+            broken_ranks.append(broken_rank)
+            if correct_rank < broken_rank:
+                truth_rank_improved += 1
+            elif correct_rank > broken_rank:
+                truth_rank_worsened += 1
+            else:
+                truth_rank_unchanged += 1
+        if correct_rank == 1:
+            categories["truth_rank1"] += 1
+        elif correct_rank <= 5:
+            categories["truth_rank2_to_5"] += 1
+        else:
+            categories["truth_rank_gt5"] += 1
+        truth_shared_runs.append(truth_row["longest_shared_specific_run"])
+        truth_supporting_fragments.append(truth_row["specific_supporting_fragments"])
+        if correct.get("rows"):
+            top_shared_runs.append(correct["rows"][0]["longest_shared_specific_run"])
+    payload = {
+        "experiment": "kmer_sphere_v21f4c_posthoc_failure_attribution",
+        "development_sha256": sha256(DEVELOPMENT),
+        "diagnostic_only": True,
+        "confirmatory_gates_changed": False,
+        "eligible_positive_cells": eligible_cells,
+        "selected_core": core,
+        "truth_categories": dict(sorted(categories.items())),
+        "truth_rank_counts": {
+            str(rank): correct_ranks.count(rank) for rank in sorted(set(correct_ranks))
+        },
+        "pairing_rank_comparison": {
+            "correct_better": truth_rank_improved,
+            "correct_worse": truth_rank_worsened,
+            "unchanged": truth_rank_unchanged,
+            "same_top_candidate": best_sequence_same,
+        },
+        "specific_pathlet_signal": {
+            "truth_zero_shared_run": truth_shared_runs.count(0),
+            "truth_positive_shared_run": sum(value > 0 for value in truth_shared_runs),
+            "top_zero_shared_run": top_shared_runs.count(0),
+            "top_positive_shared_run": sum(value > 0 for value in top_shared_runs),
+            "truth_shared_run_counts": {
+                str(value): truth_shared_runs.count(value)
+                for value in sorted(set(truth_shared_runs))
+            },
+            "truth_supporting_fragment_median": (
+                sorted(truth_supporting_fragments)[len(truth_supporting_fragments) // 2]
+                if truth_supporting_fragments
+                else 0
+            ),
+        },
+        "interpretation": [
+            "soft factor admission removes the previous hard-factor exclusion but does not improve truth ranking",
+            "the current repeated exact-41-mer run vote is sparse and is not truth-specific enough",
+            "pair relinking changes some winning false candidates without changing any exact-recovery outcome",
+            "the next design must score joint mate-to-path placements and the intervening path interval rather than only mate token union",
+        ],
+    }
+    DIAGNOSTIC.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
+    return payload
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--prepare-contract", action="store_true")
     parser.add_argument("--development", action="store_true")
+    parser.add_argument("--diagnostic", action="store_true")
     arguments = parser.parse_args()
-    if arguments.prepare_contract == arguments.development:
+    if sum((arguments.prepare_contract, arguments.development, arguments.diagnostic)) != 1:
         parser.error("choose exactly one action")
     if arguments.prepare_contract:
         prepare_contract()
-    else:
+    elif arguments.development:
         run_development()
+    else:
+        run_diagnostic()
 
 
 if __name__ == "__main__":
