@@ -1,0 +1,85 @@
+{
+  "authorized_development_accessions": [
+    "GCF_009493705.1",
+    "GCF_019249765.2",
+    "GCF_026015265.1",
+    "GCF_032450655.1",
+    "GCF_051861795.1",
+    "GCF_949820605.1"
+  ],
+  "branch_seed": "directed in-degree >1 or out-degree >1",
+  "eligibility": {
+    "correct_and_broken_must_both_be_eligible": true,
+    "minimum_informative_fragments_per_source": 4
+  },
+  "experiment": "kmer_sphere_v21f4a2_sphere_path_decomposition",
+  "experimental_unit": "source genome; loci and fragment geometries are nested",
+  "fit_excludes": [
+    "source_label",
+    "candidate_path",
+    "truth_sequence",
+    "genome_coordinate",
+    "fragment_start",
+    "realized_insert"
+  ],
+  "fixed_embedding": {
+    "components": 2,
+    "maximum_fragment_fraction": 1.0,
+    "maximum_iterations": 300,
+    "minimum_fragment_support": 2,
+    "pathlet_bases": 41,
+    "stride": 1
+  },
+  "gates": {
+    "deterministic": true,
+    "maximum_peak_rss_gib": 2.0,
+    "minimum_accuracy_gain_over_v21f4a": 0.05,
+    "minimum_correct_accuracy": 0.75,
+    "minimum_distinct_factor_decoding": 0.75,
+    "minimum_eligible_cells": 18,
+    "minimum_eligible_genomes": 6,
+    "minimum_pairing_gain": 0.05,
+    "v21f4a_locked_accuracy": 0.6517382454051988
+  },
+  "grid": {
+    "branch_radius": [
+      5,
+      10,
+      20,
+      40
+    ],
+    "graph_weight": [
+      0.0,
+      0.1,
+      1.0
+    ]
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/35",
+  "no_target_interpretation": "branch incidence and factor balance are descriptive, never a strain call",
+  "schema_version": 1,
+  "sealed_reserved_heldout_accessions": [
+    "GCF_009494035.1",
+    "GCF_024329865.1",
+    "GCF_036938015.1",
+    "GCF_040097505.1",
+    "GCF_052064705.1",
+    "GCF_949820615.1"
+  ],
+  "seed": 2026081605,
+  "selection_order": [
+    "require all six genomes and at least 18 matched eligible cells",
+    "maximize genome-macro correct-minus-broken balanced accuracy",
+    "maximize correct-link genome-macro balanced accuracy",
+    "maximize distinct-factor decoding",
+    "prefer smaller radius and lower graph weight"
+  ],
+  "source_artifacts": {
+    "docs/kmer-sphere-v21f4a2-sphere-path-decomposition-preregistration.md": "601456869fa4b9005952b4b2eec1ba851377cd3263980b2af977dff73926100a",
+    "results/kmer_sphere_v21b_observable_benchmark_contract.json": "50cfa6f1f6c222c385ba186aaf43d6fd01ca32b5ae565ed9967467cce6937477",
+    "results/kmer_sphere_v21f3_pair_constraint_contract.json": "5e8bf4701475a56aad89b3e999a040a5918272061d468d7b0f9e9fcc918439df",
+    "results/kmer_sphere_v21f4a_pathlet_embedding_contract.json": "964d056a21b75702f27699ba5c7bee9c7850cbe308e5dc6b5e61503b4bbbfafd",
+    "results/kmer_sphere_v21f4a_pathlet_embedding_development.json": "d86436de44e72ff3e4f428550dd4ea6aa230732c32ba5ed75241f4af40bb4bcb"
+  },
+  "status": "frozen_before_development_outcomes",
+  "technical_seed": 2026081505
+}
