@@ -157,6 +157,16 @@ not sufficient for strain-level phase. The next experiment must score joint mate
 placements and the directed sphere interval between them. See the
 [V21f4c findings](docs/kmer-sphere-v21f4c-soft-pathlet-voting-findings.md).
 
+V21f4d explicitly enumerates paired placements with quality-aware sequence and
+fragment-length likelihood. Exact recovery more than doubles from 9.4% to 21.3%
+while retaining 0/54 no-target calls, but broken links reach 23.7%. The gain is
+therefore marginal read-to-candidate alignment rather than linkage. The frozen
+interval vote is rejected, and 360 bp candidates cannot physically represent the
+420+/-15 bp narrow-gap fragments. The next version must extend every candidate
+with common observed sphere flanks and score a conditional joint-versus-independent
+mate likelihood ratio. See the
+[V21f4d findings](docs/kmer-sphere-v21f4d-joint-mate-interval-findings.md).
+
 ## Run
 
 ```bash

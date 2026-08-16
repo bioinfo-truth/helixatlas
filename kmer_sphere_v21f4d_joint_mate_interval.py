@@ -31,6 +31,7 @@ V21F4C_CONTRACT = Path("results/kmer_sphere_v21f4c_soft_pathlet_voting_contract.
 V21F4C_DEVELOPMENT = Path("results/kmer_sphere_v21f4c_soft_pathlet_voting_development.json")
 CONTRACT = Path("results/kmer_sphere_v21f4d_joint_mate_interval_contract.json")
 DEVELOPMENT = Path("results/kmer_sphere_v21f4d_joint_mate_interval_development.json")
+DIAGNOSTIC = Path("results/kmer_sphere_v21f4d_joint_mate_interval_diagnostic.json")
 CONTRACT_SHA256 = "ebfb1393708849b12e53b00b89fefb9a4e0c3fd8f3e60e261a3b8e633657e459"
 SEED = 2026081611
 JOINT_PAIR_WEIGHTS = (0.0, 2.0)
@@ -414,17 +415,121 @@ def run_development() -> dict:
     return payload
 
 
+def run_diagnostic() -> dict:
+    """Attribute the frozen result without changing its selection or gates."""
+    development = json.loads(DEVELOPMENT.read_text())
+    if development["contract_sha256"] != CONTRACT_SHA256:
+        raise RuntimeError("V21f4d development result drift")
+    core_id = development["selected"]["core"]["core_id"]
+    rows = [row for row in development["rows"] if row["core_id"] == core_id]
+    by_cell: dict[str, dict[str, dict]] = defaultdict(dict)
+    for row in rows:
+        by_cell[row["cell_id"]][row["arm"]] = row
+    positives = [
+        arms
+        for arms in by_cell.values()
+        if arms["correct"]["sample_type"] == "two_strain" and arms["correct"]["eligible"]
+    ]
+    correct_only = sum(
+        arms["correct"]["best_sequence"] == arms["correct"]["truth_path"]
+        and arms["broken"]["best_sequence"] != arms["broken"]["truth_path"]
+        for arms in positives
+    )
+    broken_only = sum(
+        arms["broken"]["best_sequence"] == arms["broken"]["truth_path"]
+        and arms["correct"]["best_sequence"] != arms["correct"]["truth_path"]
+        for arms in positives
+    )
+    arm_metrics = {}
+    for arm in ("correct", "broken", "wrong_orientation"):
+        arm_rows = [arms[arm] for arms in positives]
+        arm_metrics[arm] = {
+            "raw_truth_top_cells": sum(
+                row["best_sequence"] == row["truth_path"] for row in arm_rows
+            ),
+            "mean_best_joint_compatible_fraction": sum(
+                row["best_joint_compatible_fraction"] for row in arm_rows
+            )
+            / len(arm_rows),
+            "positive_joint_compatible_cells": sum(
+                row["best_joint_compatible_fraction"] > 0 for row in arm_rows
+            ),
+            "positive_two_sided_interval_cells": sum(
+                row["best_joint_interval_two_sided_fragments"] > 0 for row in arm_rows
+            ),
+            "positive_shared_transition_cells": sum(
+                row["best_shared_block_transitions"] > 0 for row in arm_rows
+            ),
+        }
+    geometry_parameters = {
+        "abutting": (300.0, 30.0),
+        "gapped_narrow": (420.0, 15.0),
+        "gapped_wide": (420.0, 60.0),
+    }
+    geometry_bounds = {}
+    for geometry, (mean, sd) in geometry_parameters.items():
+        geometry_rows = [
+            arms["correct"]
+            for arms in positives
+            if arms["correct"]["geometry"] == geometry
+            and arms["correct"]["best_sequence"] is not None
+        ]
+        spans = [len(row["best_sequence"]) for row in geometry_rows]
+        maximum_span = max(spans, default=0)
+        geometry_bounds[geometry] = {
+            "cells": len(geometry_rows),
+            "minimum_winner_span": min(spans, default=0),
+            "maximum_winner_span": maximum_span,
+            "insert_mean": mean,
+            "insert_sd": sd,
+            "best_possible_mean_z_within_winner_span": max(0.0, mean - maximum_span) / sd,
+        }
+    payload = {
+        "experiment": "kmer_sphere_v21f4d_posthoc_failure_attribution",
+        "development_sha256": sha256(DEVELOPMENT),
+        "diagnostic_only": True,
+        "confirmatory_gates_changed": False,
+        "selected_core": development["selected"]["core"],
+        "eligible_positive_cells": len(positives),
+        "same_top_candidate_correct_vs_broken": sum(
+            arms["correct"]["best_sequence"] == arms["broken"]["best_sequence"]
+            for arms in positives
+        ),
+        "same_exact_status_correct_vs_broken": sum(
+            (arms["correct"]["best_sequence"] == arms["correct"]["truth_path"])
+            == (arms["broken"]["best_sequence"] == arms["broken"]["truth_path"])
+            for arms in positives
+        ),
+        "correct_only_truth_top": correct_only,
+        "broken_only_truth_top": broken_only,
+        "arm_metrics": arm_metrics,
+        "geometry_span_bounds": geometry_bounds,
+        "interpretation": [
+            "quality-aware read-to-candidate alignment improves exact ranking over V21f4c",
+            "broken links improve at least as much, so the gain is predominantly additive single-mate evidence rather than linkage",
+            "no winning candidate has a transition between two replicated candidate-specific blocks",
+            "the 360-base candidate boundary cannot represent a mean 420-base narrow-gap fragment under the three-sigma rule",
+            "the next version must separate marginal mate alignment from a conditional linkage likelihood ratio and extend candidates with observed common flanks",
+        ],
+    }
+    DIAGNOSTIC.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
+    return payload
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--prepare-contract", action="store_true")
     parser.add_argument("--development", action="store_true")
+    parser.add_argument("--diagnostic", action="store_true")
     arguments = parser.parse_args()
-    if arguments.prepare_contract == arguments.development:
+    if sum((arguments.prepare_contract, arguments.development, arguments.diagnostic)) != 1:
         parser.error("choose exactly one action")
     if arguments.prepare_contract:
         prepare_contract()
-    else:
+    elif arguments.development:
         run_development()
+    else:
+        run_diagnostic()
 
 
 if __name__ == "__main__":

@@ -1,0 +1,72 @@
+{
+  "arm_metrics": {
+    "broken": {
+      "mean_best_joint_compatible_fraction": 0.08723642017887061,
+      "positive_joint_compatible_cells": 27,
+      "positive_shared_transition_cells": 0,
+      "positive_two_sided_interval_cells": 6,
+      "raw_truth_top_cells": 11
+    },
+    "correct": {
+      "mean_best_joint_compatible_fraction": 0.08923177507979327,
+      "positive_joint_compatible_cells": 23,
+      "positive_shared_transition_cells": 0,
+      "positive_two_sided_interval_cells": 11,
+      "raw_truth_top_cells": 9
+    },
+    "wrong_orientation": {
+      "mean_best_joint_compatible_fraction": 0.0,
+      "positive_joint_compatible_cells": 0,
+      "positive_shared_transition_cells": 0,
+      "positive_two_sided_interval_cells": 0,
+      "raw_truth_top_cells": 4
+    }
+  },
+  "broken_only_truth_top": 4,
+  "confirmatory_gates_changed": false,
+  "correct_only_truth_top": 2,
+  "development_sha256": "7ed353bfe439c1c6492c4e5d5682461e395acae4db39e5ff99feda33eedf0e83",
+  "diagnostic_only": true,
+  "eligible_positive_cells": 42,
+  "experiment": "kmer_sphere_v21f4d_posthoc_failure_attribution",
+  "geometry_span_bounds": {
+    "abutting": {
+      "best_possible_mean_z_within_winner_span": 0.0,
+      "cells": 18,
+      "insert_mean": 300.0,
+      "insert_sd": 30.0,
+      "maximum_winner_span": 380,
+      "minimum_winner_span": 350
+    },
+    "gapped_narrow": {
+      "best_possible_mean_z_within_winner_span": 3.3333333333333335,
+      "cells": 9,
+      "insert_mean": 420.0,
+      "insert_sd": 15.0,
+      "maximum_winner_span": 370,
+      "minimum_winner_span": 360
+    },
+    "gapped_wide": {
+      "best_possible_mean_z_within_winner_span": 0.6666666666666666,
+      "cells": 11,
+      "insert_mean": 420.0,
+      "insert_sd": 60.0,
+      "maximum_winner_span": 380,
+      "minimum_winner_span": 360
+    }
+  },
+  "interpretation": [
+    "quality-aware read-to-candidate alignment improves exact ranking over V21f4c",
+    "broken links improve at least as much, so the gain is predominantly additive single-mate evidence rather than linkage",
+    "no winning candidate has a transition between two replicated candidate-specific blocks",
+    "the 360-base candidate boundary cannot represent a mean 420-base narrow-gap fragment under the three-sigma rule",
+    "the next version must separate marginal mate alignment from a conditional linkage likelihood ratio and extend candidates with observed common flanks"
+  ],
+  "same_exact_status_correct_vs_broken": 36,
+  "same_top_candidate_correct_vs_broken": 20,
+  "selected_core": {
+    "core_id": "j2.0_i0.0",
+    "joint_interval_vote_weight": 0.0,
+    "joint_pair_likelihood_weight": 2.0
+  }
+}
