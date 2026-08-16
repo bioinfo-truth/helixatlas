@@ -30,10 +30,11 @@ PREREG = Path("docs/kmer-sphere-v21f4g-shared-path-pilot-preregistration.md")
 SHARED_PATH_SOURCE = Path("helixatlas_path/shared_path.py")
 V21F4F_CONTRACT = Path("results/kmer_sphere_v21f4f_relative_linkage_contract.json")
 V21F4F_DEVELOPMENT = Path("results/kmer_sphere_v21f4f_relative_linkage_development.json")
-SUPERSEDED_CONTRACT = Path("results/kmer_sphere_v21f4g_shared_path_pilot_contract.json")
-CONTRACT = Path("results/kmer_sphere_v21f4g_shared_path_pilot_contract_v2.json")
+ORIGINAL_CONTRACT = Path("results/kmer_sphere_v21f4g_shared_path_pilot_contract.json")
+SUPERSEDED_CONTRACT = Path("results/kmer_sphere_v21f4g_shared_path_pilot_contract_v2.json")
+CONTRACT = Path("results/kmer_sphere_v21f4g_shared_path_pilot_contract_v3.json")
 PILOT = Path("results/kmer_sphere_v21f4g_shared_path_pilot.json")
-CONTRACT_SHA256 = "ac841a717a0877d7527d208080d03e9d200b59ddec9856b0f36aa068d9446d23"
+CONTRACT_SHA256 = "85440b9a1f6e8953f3ea72d96ecdebed103847de2b264575a4a057624dffa3e4"
 SEED = 2026081702
 
 POSITIVE_CELL_IDS = (
@@ -54,7 +55,8 @@ def prepare_contract() -> dict:
         V21F4F_CONTRACT: "617319e6ecc0c3e8a5307243be1ed1456364a0c9eba23c5025248e1ff2252c38",
         V21F4F_DEVELOPMENT: "069433cbf57af5e5a62fad31661ae414eb64acdc41b05d9c64ed999c52130dc9",
         SHARED_PATH_SOURCE: "0ae68fbf3655663397d5a26a44abd0843ab767ba7ed081525cac94326d9dc22b",
-        SUPERSEDED_CONTRACT: "8c04eeb8d36ffbefe408f2526c7115f475e73d48e851b9e40c5a9bcab9e2ace2",
+        ORIGINAL_CONTRACT: "8c04eeb8d36ffbefe408f2526c7115f475e73d48e851b9e40c5a9bcab9e2ace2",
+        SUPERSEDED_CONTRACT: "ac841a717a0877d7527d208080d03e9d200b59ddec9856b0f36aa068d9446d23",
     }
     for path, digest in expected.items():
         if sha256(path) != digest:
@@ -65,9 +67,9 @@ def prepare_contract() -> dict:
         "status": "frozen_before_stage_a_outcomes",
         "amendment": {
             "supersedes": str(SUPERSEDED_CONTRACT),
-            "reason": "candidate-zero truth cannot evaluate an alternate shared path",
+            "reason": "define missing V21f4f comparison rank after structural abstention",
             "prior_execution": "stopped before outcome artifact was written",
-            "added_eligibility": "truth candidate index must be greater than zero",
+            "analysis_clarification": "unranked baseline truth equals scored alternate count plus one",
         },
         "issue": ISSUE,
         "seed": SEED,
@@ -114,6 +116,7 @@ def prepare_contract() -> dict:
             str(V21F4F_CONTRACT): sha256(V21F4F_CONTRACT),
             str(V21F4F_DEVELOPMENT): sha256(V21F4F_DEVELOPMENT),
             str(SUPERSEDED_CONTRACT): sha256(SUPERSEDED_CONTRACT),
+            str(ORIGINAL_CONTRACT): sha256(ORIGINAL_CONTRACT),
         },
     }
     CONTRACT.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
@@ -186,7 +189,10 @@ def _run_cell(cell: dict, sequences: list[str], flanks: tuple[str, str], arm: st
                 "truth_observed_specific_blocks": truth["observed_specific_blocks"],
                 "truth_replicated_specific_blocks": truth["replicated_specific_blocks"],
                 "truth_two_sided_fragments": truth["two_sided_fragments"],
-                "v21f4f_truth_rank": _rank(baseline.get("rows", []), cell["truth_path"]),
+                "v21f4f_truth_rank": (
+                    _rank(baseline.get("rows", []), cell["truth_path"])
+                    or len(baseline.get("rows", [])) + 1
+                ),
             }
         )
     return output

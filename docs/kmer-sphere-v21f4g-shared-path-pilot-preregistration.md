@@ -2,7 +2,7 @@
 
 Issue: https://github.com/bioinfo-truth/helixatlas/issues/35
 
-Contract: `results/kmer_sphere_v21f4g_shared_path_pilot_contract_v2.json`
+Contract: `results/kmer_sphere_v21f4g_shared_path_pilot_contract_v3.json`
 
 Amendment (2026-08-17): the first frozen contract omitted the structural
 requirement that the truth must be an alternate candidate rather than candidate
@@ -12,6 +12,13 @@ could not test the stated mechanism. Contract v2 adds `truth candidate index > 0
 and applies the same lexicographic-unused-genome rule, selecting
 `GCF_051861795.1` (truth index 10). The original contract is retained unchanged as
 an audit record; no V21f4g scientific outcome was observed before this amendment.
+
+Analysis clarification (2026-08-17): contract v2 execution also stopped before
+writing an outcome because a structurally abstaining V21f4f comparison returned
+no truth rank. Contract v3 defines an unranked baseline truth as `number of scored
+alternates + 1`, the conventional rank immediately after the candidate list. The
+V21f4g shared-path ranks, cases, gates and score formula are unchanged; v2 is
+retained as a second audit record.
 
 V21f4f showed that replicated candidate-relative linkage distinguishes correct
 from broken pair association, but does not identify the correct sequence. V21f4g
@@ -60,7 +67,9 @@ the same 120-base common flanks and insert parameters as V21f4f. There is no gri
 and no threshold fitting.
 
 For comparison only, recompute each truth's V21f4f selected rank (relative weight
-0.5, support 2, log-Bayes threshold-independent ranking) on the same cases.
+0.5, support 2, log-Bayes threshold-independent ranking) on the same cases. If
+V21f4f structurally abstains before ranking the truth, assign rank `number of
+scored alternates + 1`.
 
 ## Positive-signal and stopping rule
 
