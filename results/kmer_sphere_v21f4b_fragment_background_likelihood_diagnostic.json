@@ -1,0 +1,92 @@
+{
+  "by_context": {
+    "donor_segment": {
+      "truth_alternate_rank1": 3,
+      "truth_alternate_rank2_to_5": 5,
+      "truth_alternate_rank_gt5": 3,
+      "truth_assigned_major_outside_basin": 2,
+      "truth_in_major_basin": 2
+    },
+    "substitution": {
+      "no_projection": 1,
+      "truth_alternate_rank1": 2,
+      "truth_alternate_rank2_to_5": 4,
+      "truth_alternate_rank_gt5": 3,
+      "truth_assigned_major_outside_basin": 2,
+      "truth_in_major_basin": 2
+    },
+    "tandem_repeat": {
+      "no_projection": 3,
+      "truth_alternate_rank1": 1,
+      "truth_alternate_rank2_to_5": 2,
+      "truth_alternate_rank_gt5": 5,
+      "truth_assigned_major_outside_basin": 2
+    }
+  },
+  "by_geometry": {
+    "abutting": {
+      "truth_alternate_rank1": 4,
+      "truth_alternate_rank2_to_5": 8,
+      "truth_alternate_rank_gt5": 5,
+      "truth_assigned_major_outside_basin": 1
+    },
+    "gapped_narrow": {
+      "no_projection": 1,
+      "truth_alternate_rank1": 1,
+      "truth_alternate_rank2_to_5": 2,
+      "truth_alternate_rank_gt5": 3,
+      "truth_assigned_major_outside_basin": 2,
+      "truth_in_major_basin": 1
+    },
+    "gapped_wide": {
+      "no_projection": 3,
+      "truth_alternate_rank1": 1,
+      "truth_alternate_rank2_to_5": 1,
+      "truth_alternate_rank_gt5": 3,
+      "truth_assigned_major_outside_basin": 3,
+      "truth_in_major_basin": 3
+    }
+  },
+  "confirmatory_gates_changed": false,
+  "development_sha256": "f5af093d5940bf01df45efc9c30a33c6cd53a55207524faa19cb3f56ac8dcee4",
+  "diagnostic_only": true,
+  "eligible_positive_cells": 42,
+  "experiment": "kmer_sphere_v21f4b_posthoc_failure_attribution",
+  "failure_categories": {
+    "no_projection": 4,
+    "truth_alternate_rank1": 6,
+    "truth_alternate_rank2_to_5": 11,
+    "truth_alternate_rank_gt5": 11,
+    "truth_assigned_major_outside_basin": 6,
+    "truth_in_major_basin": 4
+  },
+  "interpretation": [
+    "hard factor assignment removes some truth candidates before likelihood comparison",
+    "among retained alternate candidates, fragment likelihood still ranks truth first in only six cells",
+    "threshold tuning cannot repair candidate exclusion or poor within-factor ranking",
+    "the next version should use soft factor responsibility plus pathlet-edge and multi-pair voting"
+  ],
+  "selected_core": {
+    "core_id": "s8_g0.25_x0.5",
+    "geometry_score_weight": 0.25,
+    "missing_geometry_penalty": 0.5,
+    "sequence_score_scale": 8.0
+  },
+  "truth_compared_as_alternate": 28,
+  "truth_rank_counts": {
+    "1": 6,
+    "10": 1,
+    "12": 1,
+    "14": 1,
+    "15": 1,
+    "16": 1,
+    "2": 7,
+    "22": 1,
+    "3": 1,
+    "4": 1,
+    "5": 2,
+    "6": 2,
+    "7": 1,
+    "8": 2
+  }
+}
