@@ -30,15 +30,16 @@ PREREG = Path("docs/kmer-sphere-v21f4g-shared-path-pilot-preregistration.md")
 SHARED_PATH_SOURCE = Path("helixatlas_path/shared_path.py")
 V21F4F_CONTRACT = Path("results/kmer_sphere_v21f4f_relative_linkage_contract.json")
 V21F4F_DEVELOPMENT = Path("results/kmer_sphere_v21f4f_relative_linkage_development.json")
-CONTRACT = Path("results/kmer_sphere_v21f4g_shared_path_pilot_contract.json")
+SUPERSEDED_CONTRACT = Path("results/kmer_sphere_v21f4g_shared_path_pilot_contract.json")
+CONTRACT = Path("results/kmer_sphere_v21f4g_shared_path_pilot_contract_v2.json")
 PILOT = Path("results/kmer_sphere_v21f4g_shared_path_pilot.json")
-CONTRACT_SHA256 = "8c04eeb8d36ffbefe408f2526c7115f475e73d48e851b9e40c5a9bcab9e2ace2"
+CONTRACT_SHA256 = "ac841a717a0877d7527d208080d03e9d200b59ddec9856b0f36aa068d9446d23"
 SEED = 2026081702
 
 POSITIVE_CELL_IDS = (
     "GCF_009493705.1:GCF_009493705.1_substitution:abutting:two_strain:2026081505",
     "GCF_026015265.1:GCF_026015265.1_tandem_repeat:gapped_narrow:two_strain:2026081505",
-    "GCF_019249765.2:GCF_019249765.2_donor_segment:gapped_wide:two_strain:2026081505",
+    "GCF_051861795.1:GCF_051861795.1_donor_segment:gapped_wide:two_strain:2026081505",
 )
 NO_TARGET_CELL_IDS = tuple(
     cell_id.replace(":two_strain:", ":no_target:") for cell_id in POSITIVE_CELL_IDS
@@ -53,6 +54,7 @@ def prepare_contract() -> dict:
         V21F4F_CONTRACT: "617319e6ecc0c3e8a5307243be1ed1456364a0c9eba23c5025248e1ff2252c38",
         V21F4F_DEVELOPMENT: "069433cbf57af5e5a62fad31661ae414eb64acdc41b05d9c64ed999c52130dc9",
         SHARED_PATH_SOURCE: "0ae68fbf3655663397d5a26a44abd0843ab767ba7ed081525cac94326d9dc22b",
+        SUPERSEDED_CONTRACT: "8c04eeb8d36ffbefe408f2526c7115f475e73d48e851b9e40c5a9bcab9e2ace2",
     }
     for path, digest in expected.items():
         if sha256(path) != digest:
@@ -61,6 +63,12 @@ def prepare_contract() -> dict:
         "schema_version": 1,
         "experiment": "kmer_sphere_v21f4g_shared_path_pilot",
         "status": "frozen_before_stage_a_outcomes",
+        "amendment": {
+            "supersedes": str(SUPERSEDED_CONTRACT),
+            "reason": "candidate-zero truth cannot evaluate an alternate shared path",
+            "prior_execution": "stopped before outcome artifact was written",
+            "added_eligibility": "truth candidate index must be greater than zero",
+        },
         "issue": ISSUE,
         "seed": SEED,
         "technical_seed": TECHNICAL_SEED,
@@ -105,6 +113,7 @@ def prepare_contract() -> dict:
             str(V21F3_CONTRACT): sha256(V21F3_CONTRACT),
             str(V21F4F_CONTRACT): sha256(V21F4F_CONTRACT),
             str(V21F4F_DEVELOPMENT): sha256(V21F4F_DEVELOPMENT),
+            str(SUPERSEDED_CONTRACT): sha256(SUPERSEDED_CONTRACT),
         },
     }
     CONTRACT.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
@@ -154,7 +163,12 @@ def _run_cell(cell: dict, sequences: list[str], flanks: tuple[str, str], arm: st
         "rows": shared.get("rows", []),
     }
     if cell["sample_type"] == "two_strain":
-        truth = next(row for row in shared["rows"] if row["sequence"] == cell["truth_path"])
+        truth = next(
+            (row for row in shared["rows"] if row["sequence"] == cell["truth_path"]),
+            None,
+        )
+        if truth is None:
+            raise RuntimeError("frozen truth is not an alternate candidate")
         baseline = score_candidate_fair_paths(
             pairs,
             sequences,

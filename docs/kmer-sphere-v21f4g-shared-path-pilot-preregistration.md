@@ -2,7 +2,16 @@
 
 Issue: https://github.com/bioinfo-truth/helixatlas/issues/35
 
-Contract: `results/kmer_sphere_v21f4g_shared_path_pilot_contract.json`
+Contract: `results/kmer_sphere_v21f4g_shared_path_pilot_contract_v2.json`
+
+Amendment (2026-08-17): the first frozen contract omitted the structural
+requirement that the truth must be an alternate candidate rather than candidate
+zero. Its first execution stopped with `StopIteration` before writing an outcome
+file. The donor/gapped-wide `GCF_019249765.2` truth occupied candidate zero and
+could not test the stated mechanism. Contract v2 adds `truth candidate index > 0`
+and applies the same lexicographic-unused-genome rule, selecting
+`GCF_051861795.1` (truth index 10). The original contract is retained unchanged as
+an audit record; no V21f4g scientific outcome was observed before this amendment.
 
 V21f4f showed that replicated candidate-relative linkage distinguishes correct
 from broken pair association, but does not identify the correct sequence. V21f4g
@@ -24,10 +33,11 @@ genome, then add the matched no-target cell:
 |---|---|---|
 | substitution | abutting | GCF_009493705.1 |
 | tandem_repeat | gapped_narrow | GCF_026015265.1 |
-| donor_segment | gapped_wide | GCF_019249765.2 |
+| donor_segment | gapped_wide | GCF_051861795.1 |
 
 The exact six cell IDs are stored in the frozen contract. Selection uses V21f4f
-eligibility and structural strata, not V21f4g scores or ranks. Candidate sequences
+eligibility, truth candidate index greater than zero and structural strata, not
+V21f4g scores or ranks. Candidate sequences
 and the common observed flanks are generated once from each cell's original pairs
 and reused across correct and broken arms. Reserved heldout remains sealed.
 
