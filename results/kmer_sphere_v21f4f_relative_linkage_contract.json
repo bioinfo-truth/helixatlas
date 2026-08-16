@@ -1,0 +1,97 @@
+{
+  "authorized_development_accessions": [
+    "GCF_009493705.1",
+    "GCF_019249765.2",
+    "GCF_026015265.1",
+    "GCF_032450655.1",
+    "GCF_051861795.1",
+    "GCF_949820605.1"
+  ],
+  "caller_input_excludes": [
+    "truth_sequence",
+    "source_label",
+    "fragment_start",
+    "realized_insert",
+    "observability",
+    "candidate_rank"
+  ],
+  "cells": {
+    "no_target": 54,
+    "positive": 54,
+    "same_candidates_and_flanks_across_arms": true
+  },
+  "experiment": "kmer_sphere_v21f4f_relative_linkage",
+  "experimental_unit": "source genome; loci and geometries are nested",
+  "factorial_grid": {
+    "minimum_positive_relative_linkage_fragments": [
+      0,
+      2
+    ],
+    "relative_linkage_weight": [
+      0.5,
+      1.0,
+      2.0
+    ]
+  },
+  "gates": {
+    "baseline_broken_exact": 0.30846560846560844,
+    "baseline_exact": 0.35608465608465606,
+    "baseline_gapped_exact": 0.16666666666666666,
+    "candidate_fragment_fairness": true,
+    "deterministic": true,
+    "maximum_no_target_false_alternate": 0.02,
+    "maximum_peak_rss_gib": 2.0,
+    "minimum_context_pairing_delta": 0.0,
+    "minimum_correct_exact": 0.35,
+    "minimum_eligible_genomes": 6,
+    "minimum_eligible_positive_cells": 18,
+    "minimum_gapped_correct_exact": 0.15,
+    "minimum_gapped_pairing_delta": 0.0,
+    "minimum_pairing_gain": 0.05,
+    "minimum_relative_linkage_gain": 0.05,
+    "wrong_orientation_may_not_outperform": true
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/35",
+  "locked_base": {
+    "marginal_mate_alignment_weight": 2.0,
+    "raw_conditional_linkage_weight": 0.0,
+    "relative_linkage_clip": 2.0,
+    "scoring_flank_bases_per_side": 120
+  },
+  "operating_grid": {
+    "minimum_log_bayes_factor": [
+      2.0,
+      4.0
+    ],
+    "minimum_margin": [
+      0.0,
+      1.0
+    ]
+  },
+  "relative_null": "candidate conditional LLR minus maximum leave-one-out major-basin conditional LLR per fragment",
+  "schema_version": 1,
+  "sealed_reserved_heldout_accessions": [
+    "GCF_009494035.1",
+    "GCF_024329865.1",
+    "GCF_036938015.1",
+    "GCF_040097505.1",
+    "GCF_052064705.1",
+    "GCF_949820615.1"
+  ],
+  "seed": 2026081615,
+  "selection_order": [
+    "require six genomes, >=18 positives, fairness, no-target <=0.02",
+    "maximize correct exact, pairing gain, gapped exact, truth-top",
+    "prefer lower weight, replicated-support gating, stricter thresholds"
+  ],
+  "source_artifacts": {
+    "docs/kmer-sphere-v21f4f-relative-linkage-preregistration.md": "0a7c2d34dc876884a76f714032ee685fe7d54bdad1d60036a5d62b92c4a74071",
+    "helixatlas_path/likelihood.py": "2cf0622c340327c2079638173c9014e0c70c976e5315d001eafbf3939e971762",
+    "results/kmer_sphere_v21b_observable_benchmark_contract.json": "50cfa6f1f6c222c385ba186aaf43d6fd01ca32b5ae565ed9967467cce6937477",
+    "results/kmer_sphere_v21f3_pair_constraint_contract.json": "5e8bf4701475a56aad89b3e999a040a5918272061d468d7b0f9e9fcc918439df",
+    "results/kmer_sphere_v21f4e_flank_conditional_linkage_contract.json": "9061a1d66b1f529deda6e141830f996a02f7d046b2e592ca53a6e39088d99906",
+    "results/kmer_sphere_v21f4e_flank_conditional_linkage_development.json": "5245eafb16ff03b15c710258c975d393ca11cdc7a0d405f006235f578088a21a"
+  },
+  "status": "frozen_before_development_outcomes",
+  "technical_seed": 2026081505
+}
