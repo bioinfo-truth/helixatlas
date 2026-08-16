@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import math
+from collections import defaultdict
 from dataclasses import dataclass
 
 import numpy as np
@@ -56,6 +57,11 @@ class FragmentLikelihoodConfig:
     joint_interval_vote_weight: float = 0.0
     maximum_joint_placements: int = 16
     joint_placement_ambiguity_penalty: float = 0.25
+    marginal_mate_alignment_weight: float = 0.0
+    conditional_linkage_weight: float = 0.0
+    scoring_flank_bases: int = 0
+    scoring_left_flank: str = ""
+    scoring_right_flank: str = ""
 
 
 def _validate_config(config: FragmentLikelihoodConfig) -> None:
@@ -86,12 +92,23 @@ def _validate_config(config: FragmentLikelihoodConfig) -> None:
         config.joint_pair_likelihood_weight,
         config.joint_interval_vote_weight,
         config.joint_placement_ambiguity_penalty,
+        config.marginal_mate_alignment_weight,
+        config.conditional_linkage_weight,
     ) < 0:
         raise ValueError("soft prior and ordered vote weights must be non-negative")
     if config.minimum_shared_fragment_support < 2:
         raise ValueError("shared transition support must be at least two fragments")
     if config.maximum_joint_placements < 1:
         raise ValueError("maximum_joint_placements must be positive")
+    if config.scoring_flank_bases < 0:
+        raise ValueError("scoring_flank_bases must be non-negative")
+    if bool(config.scoring_left_flank) != bool(config.scoring_right_flank):
+        raise ValueError("fixed scoring flanks must be supplied together")
+    if any(
+        set(sequence) - {"A", "C", "G", "T"}
+        for sequence in (config.scoring_left_flank, config.scoring_right_flank)
+    ):
+        raise ValueError("fixed scoring flanks must contain only A/C/G/T")
 
 
 def _read_offsets(sequence: str, candidate: str, kmer: int, minimum: int) -> list[int]:
@@ -148,6 +165,7 @@ def _log_mixture(weights: tuple[float, ...], scores: tuple[np.ndarray, ...]) -> 
 
 def _candidate_scores(
     candidate: str,
+    scoring_candidate: str,
     pairs_by_id: dict[str, PairObservation],
     fragment_ids: tuple[str, ...],
     embedding,
@@ -157,6 +175,9 @@ def _candidate_scores(
     dict[str, int],
     dict[str, int],
     dict[str, "_JointPlacement"],
+    dict[str, int],
+    float,
+    float,
 ]:
     sequence_similarity = candidate_fragment_similarity(candidate, embedding)
     scores = config.sequence_score_scale * (2.0 * sequence_similarity - 1.0)
@@ -182,7 +203,34 @@ def _candidate_scores(
             if profile is not None:
                 joint_profiles[fragment_id] = profile
         scores = scores + config.joint_pair_likelihood_weight * np.asarray(joint)
-    return scores, geometry_reasons, joint_reasons, joint_profiles
+    conditional_reasons: dict[str, int] = {}
+    marginal_values = []
+    linkage_values = []
+    if config.marginal_mate_alignment_weight or config.conditional_linkage_weight:
+        scoring_positions = _candidate_kmer_positions(scoring_candidate, config.mapping_kmer)
+        for fragment_id in fragment_ids:
+            marginal, linkage, reason, profile = _conditional_fragment_scores(
+                scoring_candidate,
+                scoring_positions,
+                pairs_by_id[fragment_id],
+                config,
+            )
+            marginal_values.append(marginal)
+            linkage_values.append(linkage)
+            conditional_reasons[reason] = conditional_reasons.get(reason, 0) + 1
+            if profile is not None:
+                joint_profiles[fragment_id] = profile
+        scores = scores + config.marginal_mate_alignment_weight * np.asarray(marginal_values)
+        scores = scores + config.conditional_linkage_weight * np.asarray(linkage_values)
+    return (
+        scores,
+        geometry_reasons,
+        joint_reasons,
+        joint_profiles,
+        conditional_reasons,
+        float(np.mean(marginal_values)) if marginal_values else 0.0,
+        float(np.mean(linkage_values)) if linkage_values else 0.0,
+    )
 
 
 @dataclass(frozen=True)
@@ -305,6 +353,139 @@ def _joint_fragment_score(
     )
     reason = "compatible" if z_score <= config.maximum_insert_z else "insert_outlier"
     return marginalized, reason, profile
+
+
+def _conditional_fragment_scores(
+    candidate: str,
+    positions: dict[str, tuple[int, ...]],
+    pair: PairObservation,
+    config: FragmentLikelihoodConfig,
+) -> tuple[float, float, str, _JointPlacement | None]:
+    """Separate marginal mate alignment from conditional physical linkage."""
+    first = _read_placements(pair.r1, pair.q1, candidate, positions, config)
+    forward_r2 = reverse_complement(pair.r2)
+    second = _read_placements(forward_r2, pair.q2[::-1], candidate, positions, config)
+    if not first or not second:
+        present = first or second
+        if present:
+            aligned = np.asarray(
+                [row.alignment_log_odds_per_base / math.log(4.0) for row in present],
+                dtype=np.float64,
+            )
+            marginal = 0.5 * (
+                float(logsumexp(aligned) - math.log(len(aligned)))
+                - config.missing_geometry_penalty
+            )
+        else:
+            marginal = -config.missing_geometry_penalty
+        return marginal, -config.missing_geometry_penalty, "mate_non_mapping", None
+    first_values = np.asarray(
+        [row.alignment_log_odds_per_base / math.log(4.0) for row in first],
+        dtype=np.float64,
+    )
+    second_values = np.asarray(
+        [row.alignment_log_odds_per_base / math.log(4.0) for row in second],
+        dtype=np.float64,
+    )
+    marginal = 0.5 * (
+        float(logsumexp(first_values) - math.log(len(first_values)))
+        + float(logsumexp(second_values) - math.log(len(second_values)))
+    )
+    marginal -= 0.5 * config.joint_placement_ambiguity_penalty * (
+        math.log1p(len(first_values) - 1) + math.log1p(len(second_values) - 1)
+    )
+    base_scores = []
+    linked_scores = []
+    profiles = []
+    for left, left_value in zip(first, first_values, strict=True):
+        for right, right_value in zip(second, second_values, strict=True):
+            base = 0.5 * (float(left_value) + float(right_value))
+            if right.start >= left.start:
+                insert = right.start - left.start + len(forward_r2)
+                z_score = abs(insert - config.expected_insert_mean) / config.insert_sd
+            else:
+                insert = right.start - left.start + len(forward_r2)
+                z_score = config.maximum_insert_z + 2.0
+            bounded = min(z_score, config.maximum_insert_z + 2.0)
+            geometry = (
+                config.maximum_insert_z**2 - bounded**2
+            ) / config.maximum_insert_z**2
+            base_scores.append(base)
+            linked_scores.append(base + geometry)
+            profiles.append((base + geometry, left, right, insert, z_score))
+    base_array = np.asarray(base_scores, dtype=np.float64)
+    linked_array = np.asarray(linked_scores, dtype=np.float64)
+    linkage = float(logsumexp(linked_array) - logsumexp(base_array))
+    profiles.sort(
+        key=lambda row: (row[0], -row[4], -row[1].start, -row[2].start), reverse=True
+    )
+    _, left, right, insert, z_score = profiles[0]
+    profile = _JointPlacement(
+        r1_start=left.start,
+        r2_start=right.start,
+        insert=insert,
+        insert_z=z_score,
+        score=linkage,
+        placement_pairs=len(profiles),
+    )
+    if right.start < left.start:
+        reason = "wrong_order"
+    else:
+        reason = "compatible" if z_score <= config.maximum_insert_z else "insert_outlier"
+    return marginal, linkage, reason, profile
+
+
+def _common_scoring_flanks(
+    pairs: list[PairObservation],
+    candidate_sequences: list[str],
+    config: FragmentLikelihoodConfig,
+) -> tuple[str, str]:
+    """Infer identical depth-leading oriented sphere flanks for every candidate."""
+    if config.scoring_left_flank and config.scoring_right_flank:
+        return config.scoring_left_flank, config.scoring_right_flank
+    if not candidate_sequences or config.scoring_flank_bases == 0:
+        return "", ""
+    kmer = config.mapping_kmer
+    fragment_support: dict[str, set[str]] = defaultdict(set)
+    for pair in pairs:
+        for sequence in (pair.r1, reverse_complement(pair.r2)):
+            for start in range(len(sequence) - kmer + 1):
+                word = sequence[start : start + kmer]
+                if set(word) <= {"A", "C", "G", "T"}:
+                    fragment_support[word].add(pair.pair_id)
+    predecessors: dict[str, list[tuple[int, str]]] = defaultdict(list)
+    successors: dict[str, list[tuple[int, str]]] = defaultdict(list)
+    for word, fragments in fragment_support.items():
+        support = len(fragments)
+        if support < config.minimum_fragment_support:
+            continue
+        predecessors[word[1:]].append((support, word))
+        successors[word[:-1]].append((support, word))
+
+    left_bases = []
+    current = candidate_sequences[0][: kmer - 1]
+    used: set[str] = set()
+    for _ in range(config.scoring_flank_bases):
+        choices = [row for row in predecessors.get(current, ()) if row[1] not in used]
+        if not choices:
+            break
+        _, word = max(choices, key=lambda row: (row[0], row[1]))
+        used.add(word)
+        left_bases.append(word[0])
+        current = word[:-1]
+
+    right_bases = []
+    current = candidate_sequences[0][-kmer + 1 :]
+    used.clear()
+    for _ in range(config.scoring_flank_bases):
+        choices = [row for row in successors.get(current, ()) if row[1] not in used]
+        if not choices:
+            break
+        _, word = max(choices, key=lambda row: (row[0], row[1]))
+        used.add(word)
+        right_bases.append(word[-1])
+        current = word[1:]
+    return "".join(reversed(left_bases)), "".join(right_bases)
 
 
 def _ordered_pathlets(sequence: str, bases: int) -> list[str]:
@@ -578,18 +759,30 @@ def score_candidate_fair_paths(
         stride=eligible_embedding.stride,
     )
     pairs_by_id = {pair.pair_id: pair for pair in pairs}
+    left_flank, right_flank = _common_scoring_flanks(pairs, unique_candidates, config)
     all_scores: dict[int, np.ndarray] = {}
     geometry_diagnostics: dict[int, dict[str, int]] = {}
     joint_diagnostics: dict[int, dict[str, int]] = {}
     joint_profiles: dict[int, dict[str, _JointPlacement]] = {}
+    conditional_diagnostics: dict[int, dict[str, int]] = {}
+    marginal_alignment_means: dict[int, float] = {}
+    conditional_linkage_means: dict[int, float] = {}
     for index in sorted(set(major_indices + alternate_indices)):
         (
             all_scores[index],
             geometry_diagnostics[index],
             joint_diagnostics[index],
             joint_profiles[index],
+            conditional_diagnostics[index],
+            marginal_alignment_means[index],
+            conditional_linkage_means[index],
         ) = _candidate_scores(
-            unique_candidates[index], pairs_by_id, fragment_ids, eligible_embedding, config
+            unique_candidates[index],
+            left_flank + unique_candidates[index] + right_flank,
+            pairs_by_id,
+            fragment_ids,
+            eligible_embedding,
+            config,
         )
     background_scores = np.zeros(len(fragment_ids), dtype=np.float64)
     multiplicity_correction = config.multiplicity_penalty * math.log1p(len(alternate_indices))
@@ -614,14 +807,25 @@ def score_candidate_fair_paths(
         alternate_scores = (
             all_scores[index] + config.ordered_specific_run_weight * ordered_runs
         )
-        interval_scores, shared_interval_bonus, interval_diagnostics = _joint_interval_votes(
-            unique_candidates[index],
-            [unique_candidates[value] for value in candidate_major_indices],
-            pairs_by_id,
-            fragment_ids,
-            joint_profiles[index],
-            config,
-        )
+        if config.joint_interval_vote_weight:
+            interval_scores, shared_interval_bonus, interval_diagnostics = _joint_interval_votes(
+                unique_candidates[index],
+                [unique_candidates[value] for value in candidate_major_indices],
+                pairs_by_id,
+                fragment_ids,
+                joint_profiles[index],
+                config,
+            )
+        else:
+            interval_scores = np.zeros(len(fragment_ids), dtype=np.float64)
+            shared_interval_bonus = 0.0
+            interval_diagnostics = {
+                "candidate_specific_blocks": 0,
+                "joint_interval_supporting_fragments": 0,
+                "joint_interval_two_sided_fragments": 0,
+                "shared_specific_blocks": 0,
+                "shared_block_transitions": 0,
+            }
         alternate_scores = (
             alternate_scores + config.joint_interval_vote_weight * interval_scores
         )
@@ -672,6 +876,9 @@ def score_candidate_fair_paths(
                 "fragment_contributions": len(fragment_ids),
                 "geometry_reasons": geometry_diagnostics[index],
                 "joint_pair_reasons": joint_diagnostics[index],
+                "conditional_linkage_reasons": conditional_diagnostics[index],
+                "mean_marginal_mate_alignment": marginal_alignment_means[index],
+                "mean_conditional_linkage_llr": conditional_linkage_means[index],
                 "factor_log_prior": factor_log_prior,
                 "longest_shared_specific_run": shared_run,
                 "specific_supporting_fragments": supporting_fragments,
@@ -703,6 +910,8 @@ def score_candidate_fair_paths(
         "fragment_set_digest": _fragment_set_digest(fragment_ids),
         "major_factor": major_factor,
         "factor_mass": [float(value) for value in factor_mass],
+        "scoring_left_flank_bases": len(left_flank),
+        "scoring_right_flank_bases": len(right_flank),
         "major_basin_sequences": [unique_candidates[index] for index in major_indices],
         "best_log_bayes_factor": best["log_bayes_factor"],
         "log_bayes_factor_margin": margin,
