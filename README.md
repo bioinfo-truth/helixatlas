@@ -176,6 +176,16 @@ gain is only +2.4 points; the strict 120-base flank arm reaches +4.76 points and
 candidate-relative linkage contrast. See the
 [V21f4e findings](docs/kmer-sphere-v21f4e-flank-conditional-linkage-findings.md).
 
+V21f4f subtracts the strongest leave-one-out major-basin linkage from each
+candidate/fragment score and requires replicated positive fragments. The
+replicated-support rate separates correct from broken pair association (63.4%
+versus 44.5%), but it does not identify the sequence: exact recovery remains
+35.6%, pairing gain remains +4.76 points, and the frozen linkage-separation gate
+fails at +0.0021. Candidate-relative addition is rejected; the next experiment
+must infer one connected alternate sphere path jointly across multiple paired
+fragments. See the
+[V21f4f findings](docs/kmer-sphere-v21f4f-relative-linkage-findings.md).
+
 ## Run
 
 ```bash
