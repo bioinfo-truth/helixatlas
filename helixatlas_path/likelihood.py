@@ -62,6 +62,9 @@ class FragmentLikelihoodConfig:
     scoring_flank_bases: int = 0
     scoring_left_flank: str = ""
     scoring_right_flank: str = ""
+    relative_linkage_weight: float = 0.0
+    minimum_positive_relative_linkage_fragments: int = 0
+    relative_linkage_clip: float = 2.0
 
 
 def _validate_config(config: FragmentLikelihoodConfig) -> None:
@@ -94,6 +97,7 @@ def _validate_config(config: FragmentLikelihoodConfig) -> None:
         config.joint_placement_ambiguity_penalty,
         config.marginal_mate_alignment_weight,
         config.conditional_linkage_weight,
+        config.relative_linkage_weight,
     ) < 0:
         raise ValueError("soft prior and ordered vote weights must be non-negative")
     if config.minimum_shared_fragment_support < 2:
@@ -102,6 +106,10 @@ def _validate_config(config: FragmentLikelihoodConfig) -> None:
         raise ValueError("maximum_joint_placements must be positive")
     if config.scoring_flank_bases < 0:
         raise ValueError("scoring_flank_bases must be non-negative")
+    if config.minimum_positive_relative_linkage_fragments < 0:
+        raise ValueError("relative linkage fragment support must be non-negative")
+    if config.relative_linkage_clip <= 0:
+        raise ValueError("relative_linkage_clip must be positive")
     if bool(config.scoring_left_flank) != bool(config.scoring_right_flank):
         raise ValueError("fixed scoring flanks must be supplied together")
     if any(
@@ -178,6 +186,7 @@ def _candidate_scores(
     dict[str, int],
     float,
     float,
+    np.ndarray,
 ]:
     sequence_similarity = candidate_fragment_similarity(candidate, embedding)
     scores = config.sequence_score_scale * (2.0 * sequence_similarity - 1.0)
@@ -206,7 +215,11 @@ def _candidate_scores(
     conditional_reasons: dict[str, int] = {}
     marginal_values = []
     linkage_values = []
-    if config.marginal_mate_alignment_weight or config.conditional_linkage_weight:
+    if (
+        config.marginal_mate_alignment_weight
+        or config.conditional_linkage_weight
+        or config.relative_linkage_weight
+    ):
         scoring_positions = _candidate_kmer_positions(scoring_candidate, config.mapping_kmer)
         for fragment_id in fragment_ids:
             marginal, linkage, reason, profile = _conditional_fragment_scores(
@@ -230,6 +243,7 @@ def _candidate_scores(
         conditional_reasons,
         float(np.mean(marginal_values)) if marginal_values else 0.0,
         float(np.mean(linkage_values)) if linkage_values else 0.0,
+        np.asarray(linkage_values, dtype=np.float64),
     )
 
 
@@ -657,6 +671,23 @@ def _joint_interval_votes(
     }
 
 
+def _relative_linkage_scores(
+    candidate_linkage: np.ndarray,
+    major_linkage: np.ndarray,
+    config: FragmentLikelihoodConfig,
+) -> tuple[np.ndarray, int, bool, float]:
+    """Contrast one candidate with the strongest leave-one-out major explanation."""
+    if candidate_linkage.shape != major_linkage.shape:
+        raise ValueError("candidate and major linkage vectors must have equal shape")
+    delta = candidate_linkage - major_linkage
+    clipped = np.clip(delta, -config.relative_linkage_clip, config.relative_linkage_clip)
+    positive = int(np.sum(delta > 0.0))
+    gate_pass = positive >= config.minimum_positive_relative_linkage_fragments
+    if not gate_pass:
+        clipped = np.minimum(clipped, 0.0)
+    return clipped, positive, gate_pass, float(np.mean(delta)) if len(delta) else 0.0
+
+
 def score_candidate_fair_paths(
     pairs: list[PairObservation],
     candidate_sequences: list[str],
@@ -767,6 +798,7 @@ def score_candidate_fair_paths(
     conditional_diagnostics: dict[int, dict[str, int]] = {}
     marginal_alignment_means: dict[int, float] = {}
     conditional_linkage_means: dict[int, float] = {}
+    conditional_linkage_values: dict[int, np.ndarray] = {}
     for index in sorted(set(major_indices + alternate_indices)):
         (
             all_scores[index],
@@ -776,6 +808,7 @@ def score_candidate_fair_paths(
             conditional_diagnostics[index],
             marginal_alignment_means[index],
             conditional_linkage_means[index],
+            conditional_linkage_values[index],
         ) = _candidate_scores(
             unique_candidates[index],
             left_flank + unique_candidates[index] + right_flank,
@@ -829,6 +862,28 @@ def score_candidate_fair_paths(
         alternate_scores = (
             alternate_scores + config.joint_interval_vote_weight * interval_scores
         )
+        if config.relative_linkage_weight:
+            major_linkage = np.max(
+                np.vstack(
+                    [conditional_linkage_values[value] for value in candidate_major_indices]
+                ),
+                axis=0,
+            )
+            (
+                relative_linkage,
+                positive_relative_fragments,
+                relative_linkage_gate_pass,
+                mean_relative_linkage,
+            ) = _relative_linkage_scores(
+                conditional_linkage_values[index], major_linkage, config
+            )
+            alternate_scores = (
+                alternate_scores + config.relative_linkage_weight * relative_linkage
+            )
+        else:
+            positive_relative_fragments = 0
+            relative_linkage_gate_pass = True
+            mean_relative_linkage = 0.0
         minor_factor = 1 - major_factor
         factor_log_prior = config.factor_prior_weight * float(
             factor_similarities[index][minor_factor] - factor_similarities[index][major_factor]
@@ -879,6 +934,9 @@ def score_candidate_fair_paths(
                 "conditional_linkage_reasons": conditional_diagnostics[index],
                 "mean_marginal_mate_alignment": marginal_alignment_means[index],
                 "mean_conditional_linkage_llr": conditional_linkage_means[index],
+                "positive_relative_linkage_fragments": positive_relative_fragments,
+                "relative_linkage_gate_pass": relative_linkage_gate_pass,
+                "mean_relative_linkage_delta": mean_relative_linkage,
                 "factor_log_prior": factor_log_prior,
                 "longest_shared_specific_run": shared_run,
                 "specific_supporting_fragments": supporting_fragments,

@@ -3,6 +3,8 @@ from __future__ import annotations
 import random
 import unittest
 
+import numpy as np
+
 from helixatlas_path import (
     FragmentLikelihoodConfig,
     PairObservation,
@@ -14,6 +16,7 @@ from helixatlas_path.likelihood import (
     _conditional_fragment_scores,
     _joint_fragment_score,
     _joint_interval_votes,
+    _relative_linkage_scores,
 )
 from pilot import reverse_complement
 
@@ -249,6 +252,26 @@ class CandidateFairLikelihoodTests(unittest.TestCase):
         self.assertEqual(correct_reason, "compatible")
         self.assertEqual(broken_reason, "insert_outlier")
         self.assertGreater(correct_linkage, broken_linkage)
+
+    def test_relative_linkage_requires_replicated_candidate_advantage(self) -> None:
+        config = FragmentLikelihoodConfig(
+            relative_linkage_weight=1.0,
+            minimum_positive_relative_linkage_fragments=2,
+            relative_linkage_clip=1.0,
+        )
+        major = np.asarray([0.0, 0.1, 0.2, 0.3])
+        coherent = np.asarray([0.8, 0.7, 0.0, 0.1])
+        scores, support, passed, mean = _relative_linkage_scores(coherent, major, config)
+        self.assertEqual(support, 2)
+        self.assertTrue(passed)
+        self.assertGreater(scores[0], 0)
+        self.assertGreater(mean, 0)
+
+        singleton = np.asarray([0.8, 0.0, 0.0, 0.0])
+        scores, support, passed, _ = _relative_linkage_scores(singleton, major, config)
+        self.assertEqual(support, 1)
+        self.assertFalse(passed)
+        self.assertTrue(np.all(scores <= 0))
 
 
 if __name__ == "__main__":
