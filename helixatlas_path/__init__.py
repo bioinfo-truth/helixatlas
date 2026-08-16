@@ -27,6 +27,11 @@ from .embedding import (
     factorize_sphere_paths,
     project_sphere_branch_neighborhood,
 )
+from .likelihood import (
+    FragmentLikelihoodConfig,
+    score_candidate_fair_paths,
+    score_candidate_fair_set,
+)
 
 __all__ = [
     "PairObservation",
@@ -34,6 +39,7 @@ __all__ = [
     "SimulatedFragment",
     "SolverConfig",
     "FragmentPathletEmbedding",
+    "FragmentLikelihoodConfig",
     "PathletFactors",
     "SpherePathFactors",
     "SphereBranchProjection",
@@ -54,6 +60,8 @@ __all__ = [
     "paired_path_constraints",
     "reconstruct_secondary_path",
     "score_secondary_candidates",
+    "score_candidate_fair_paths",
+    "score_candidate_fair_set",
     "simulate_pairs",
 ]
 __version__ = "0.1.0"
