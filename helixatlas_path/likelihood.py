@@ -47,6 +47,11 @@ class FragmentLikelihoodConfig:
     minimum_eligible_fragments: int = 4
     factor_seed: int = 2026081605
     factor_iterations: int = 300
+    hard_factor_filter: bool = True
+    factor_prior_weight: float = 0.0
+    ordered_specific_run_weight: float = 0.0
+    shared_transition_vote_weight: float = 0.0
+    minimum_shared_fragment_support: int = 2
 
 
 def _validate_config(config: FragmentLikelihoodConfig) -> None:
@@ -70,6 +75,14 @@ def _validate_config(config: FragmentLikelihoodConfig) -> None:
         raise ValueError("alternate fractions must leave positive major mixture mass")
     if config.maximum_major_basin_paths < 1:
         raise ValueError("maximum_major_basin_paths must be positive")
+    if min(
+        config.factor_prior_weight,
+        config.ordered_specific_run_weight,
+        config.shared_transition_vote_weight,
+    ) < 0:
+        raise ValueError("soft prior and ordered vote weights must be non-negative")
+    if config.minimum_shared_fragment_support < 2:
+        raise ValueError("shared transition support must be at least two fragments")
 
 
 def _read_offsets(sequence: str, candidate: str, kmer: int, minimum: int) -> list[int]:
@@ -144,6 +157,62 @@ def _candidate_scores(
     return scores, geometry_reasons
 
 
+def _ordered_pathlets(sequence: str, bases: int) -> list[str]:
+    return [
+        sequence[start : start + bases]
+        for start in range(len(sequence) - bases + 1)
+        if set(sequence[start : start + bases]) <= {"A", "C", "G", "T"}
+    ]
+
+
+def _longest_true_run(values: list[bool]) -> int:
+    longest = current = 0
+    for value in values:
+        current = current + 1 if value else 0
+        longest = max(longest, current)
+    return longest
+
+
+def _specific_path_votes(
+    candidate: str,
+    major_sequences: list[str],
+    pairs_by_id: dict[str, PairObservation],
+    fragment_ids: tuple[str, ...],
+    config: FragmentLikelihoodConfig,
+) -> tuple[np.ndarray, int, int]:
+    """Return per-fragment ordered runs and replicated candidate-path support."""
+    major_tokens = {
+        token
+        for sequence in major_sequences
+        for token in _ordered_pathlets(sequence, config.pathlet_bases)
+    }
+    candidate_tokens = _ordered_pathlets(candidate, config.pathlet_bases)
+    is_specific = [token not in major_tokens for token in candidate_tokens]
+    observed_by_fragment = []
+    runs = []
+    for fragment_id in fragment_ids:
+        pair = pairs_by_id[fragment_id]
+        observed = set(_ordered_pathlets(pair.r1, config.pathlet_bases))
+        observed.update(
+            _ordered_pathlets(reverse_complement(pair.r2), config.pathlet_bases)
+        )
+        observed_by_fragment.append(observed)
+        runs.append(
+            _longest_true_run(
+                [specific and token in observed for specific, token in zip(is_specific, candidate_tokens)]
+            )
+        )
+    support = [
+        sum(token in observed for observed in observed_by_fragment) if specific else 0
+        for specific, token in zip(is_specific, candidate_tokens)
+    ]
+    shared_run = _longest_true_run(
+        [value >= config.minimum_shared_fragment_support for value in support]
+    )
+    supporting_fragments = sum(value > 0 for value in runs)
+    return np.log1p(np.asarray(runs, dtype=np.float64)), shared_run, supporting_fragments
+
+
 def score_candidate_fair_paths(
     pairs: list[PairObservation],
     candidate_sequences: list[str],
@@ -213,11 +282,14 @@ def score_candidate_fair_paths(
     if 0 not in major_indices:
         major_indices = [0, *major_indices[: config.maximum_major_basin_paths - 1]]
     major_indices = list(dict.fromkeys(major_indices))
-    alternate_indices = [
-        index
-        for index in range(1, len(unique_candidates))
-        if index not in major_indices and candidate_factor[index] != major_factor
-    ]
+    if config.hard_factor_filter:
+        alternate_indices = [
+            index
+            for index in range(1, len(unique_candidates))
+            if index not in major_indices and candidate_factor[index] != major_factor
+        ]
+    else:
+        alternate_indices = list(range(1, len(unique_candidates)))
     if not alternate_indices:
         return {
             "status": "non_identifiable",
@@ -249,16 +321,38 @@ def score_candidate_fair_paths(
         all_scores[index], geometry_diagnostics[index] = _candidate_scores(
             unique_candidates[index], pairs_by_id, fragment_ids, eligible_embedding, config
         )
-    major_stack = np.vstack([all_scores[index] for index in major_indices])
-    major_scores = logsumexp(major_stack, axis=0) - math.log(len(major_indices))
     background_scores = np.zeros(len(fragment_ids), dtype=np.float64)
-    null_scores = _log_mixture(
-        (1.0 - config.background_fraction, config.background_fraction),
-        (major_scores, background_scores),
-    )
     multiplicity_correction = config.multiplicity_penalty * math.log1p(len(alternate_indices))
     rows = []
     for index in alternate_indices:
+        candidate_major_indices = [value for value in major_indices if value != index]
+        if not candidate_major_indices:
+            candidate_major_indices = [0]
+        major_stack = np.vstack([all_scores[value] for value in candidate_major_indices])
+        major_scores = logsumexp(major_stack, axis=0) - math.log(len(candidate_major_indices))
+        null_scores = _log_mixture(
+            (1.0 - config.background_fraction, config.background_fraction),
+            (major_scores, background_scores),
+        )
+        ordered_runs, shared_run, supporting_fragments = _specific_path_votes(
+            unique_candidates[index],
+            [unique_candidates[value] for value in candidate_major_indices],
+            pairs_by_id,
+            fragment_ids,
+            config,
+        )
+        alternate_scores = (
+            all_scores[index] + config.ordered_specific_run_weight * ordered_runs
+        )
+        minor_factor = 1 - major_factor
+        factor_log_prior = config.factor_prior_weight * float(
+            factor_similarities[index][minor_factor] - factor_similarities[index][major_factor]
+        )
+        shared_vote_bonus = (
+            config.shared_transition_vote_weight
+            * math.log1p(shared_run)
+            * math.log1p(supporting_fragments)
+        )
         best_fraction = None
         best_log_bayes = -math.inf
         best_raw = -math.inf
@@ -269,10 +363,15 @@ def score_candidate_fair_paths(
                     alternate_fraction,
                     config.background_fraction,
                 ),
-                (major_scores, all_scores[index], background_scores),
+                (major_scores, alternate_scores, background_scores),
             )
             raw = float(np.sum(alternative_scores - null_scores))
-            adjusted = raw - multiplicity_correction
+            adjusted = (
+                raw
+                - multiplicity_correction
+                + factor_log_prior
+                + shared_vote_bonus
+            )
             if adjusted > best_log_bayes:
                 best_log_bayes = adjusted
                 best_raw = raw
@@ -287,6 +386,11 @@ def score_candidate_fair_paths(
                 "selected_alternate_fraction": best_fraction,
                 "fragment_contributions": len(fragment_ids),
                 "geometry_reasons": geometry_diagnostics[index],
+                "factor_log_prior": factor_log_prior,
+                "longest_shared_specific_run": shared_run,
+                "specific_supporting_fragments": supporting_fragments,
+                "shared_transition_vote_bonus": shared_vote_bonus,
+                "major_basin_paths_for_candidate": len(candidate_major_indices),
             }
         )
     rows.sort(key=lambda row: (row["log_bayes_factor"], row["sequence"]), reverse=True)
@@ -335,4 +439,3 @@ def score_candidate_fair_set(
         [candidate["sequence"] for candidate in candidate_set.candidates],
         config,
     )
-
