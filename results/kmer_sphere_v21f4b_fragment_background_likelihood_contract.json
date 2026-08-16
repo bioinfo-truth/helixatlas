@@ -1,0 +1,142 @@
+{
+  "authorized_development_accessions": [
+    "GCF_009493705.1",
+    "GCF_019249765.2",
+    "GCF_026015265.1",
+    "GCF_032450655.1",
+    "GCF_051861795.1",
+    "GCF_949820605.1"
+  ],
+  "caller_input_excludes": [
+    "truth_sequence",
+    "source_label",
+    "fragment_start",
+    "realized_insert",
+    "observability"
+  ],
+  "candidate_generation": {
+    "generated_once_from_correct_links": true,
+    "same_candidates_for_all_arms": true,
+    "source": "locked V21f3 generator and selected weight 0.05"
+  },
+  "cells": {
+    "arms": [
+      "correct",
+      "broken",
+      "wrong_orientation"
+    ],
+    "contexts": [
+      "substitution",
+      "tandem_repeat",
+      "donor_segment"
+    ],
+    "geometries": [
+      "abutting",
+      "gapped_narrow",
+      "gapped_wide"
+    ],
+    "no_target": 54,
+    "positive": 54
+  },
+  "core_grid": {
+    "geometry_score_weight": [
+      0.0,
+      0.25
+    ],
+    "missing_geometry_penalty": [
+      0.5,
+      1.0
+    ],
+    "sequence_score_scale": [
+      4.0,
+      8.0
+    ]
+  },
+  "eligibility": {
+    "evaluation_only": true,
+    "maximum_single_mate_truth_spans": 0,
+    "minimum_generated_paths": 2,
+    "truth_candidate_present": true
+  },
+  "experiment": "kmer_sphere_v21f4b_fragment_background_likelihood",
+  "experimental_unit": "source genome; loci and fragment geometries are nested",
+  "fixed_likelihood": {
+    "alternate_fractions": [
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.4
+    ],
+    "background_fraction": 0.1,
+    "branch_radius": 20,
+    "factor_iterations": 300,
+    "factor_seed": 2026081605,
+    "graph_weight": 1.0,
+    "mapping_kmer": 21,
+    "maximum_insert_z": 3.0,
+    "maximum_major_basin_paths": 3,
+    "minimum_eligible_fragments": 4,
+    "minimum_fragment_support": 2,
+    "minimum_mapping_kmers": 3,
+    "multiplicity_penalty": 1.0,
+    "pathlet_bases": 41
+  },
+  "gates": {
+    "candidate_fragment_fairness": true,
+    "deterministic": true,
+    "maximum_no_target_false_alternate": 0.02,
+    "maximum_peak_rss_gib": 2.0,
+    "minimum_context_pairing_delta": 0.0,
+    "minimum_correct_exact": 0.3,
+    "minimum_eligible_genomes": 6,
+    "minimum_eligible_positive_cells": 18,
+    "minimum_gain_over_v21f3": 0.1,
+    "minimum_gapped_correct_exact": 0.2,
+    "minimum_gapped_pairing_delta": 0.0,
+    "minimum_pairing_gain": 0.05,
+    "v21f3_locked_exact": 0.09712475633528266,
+    "wrong_orientation_may_not_outperform": true
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/35",
+  "operating_grid": {
+    "minimum_log_bayes_factor": [
+      0.0,
+      2.0,
+      4.0
+    ],
+    "minimum_log_bayes_factor_margin": [
+      0.0,
+      1.0
+    ]
+  },
+  "schema_version": 1,
+  "sealed_reserved_heldout_accessions": [
+    "GCF_009494035.1",
+    "GCF_024329865.1",
+    "GCF_036938015.1",
+    "GCF_040097505.1",
+    "GCF_052064705.1",
+    "GCF_949820615.1"
+  ],
+  "seed": 2026081607,
+  "selection_order": [
+    "require all six genomes, at least 18 eligible positives, and no-target <= 0.02",
+    "maximize correct-link genome-macro exact recovery",
+    "maximize correct-minus-broken exact recovery",
+    "maximize gapped correct-link exact recovery",
+    "maximize truth-top rate",
+    "prefer lower core weights and stricter operating thresholds"
+  ],
+  "source_artifacts": {
+    "docs/kmer-sphere-v21f4b-fragment-background-likelihood-preregistration.md": "ae1ed3ed7c5a2e44307f0a86b7530c039dcd11cfa7766700ab2b6b57771ff823",
+    "helixatlas_path/likelihood.py": "2d99574d0783b1bf2bffb3015c05e88ef61ce09ec567303717210a57db56947a",
+    "results/kmer_sphere_v21b_observable_benchmark_contract.json": "50cfa6f1f6c222c385ba186aaf43d6fd01ca32b5ae565ed9967467cce6937477",
+    "results/kmer_sphere_v21f3_pair_constraint_contract.json": "5e8bf4701475a56aad89b3e999a040a5918272061d468d7b0f9e9fcc918439df",
+    "results/kmer_sphere_v21f3_pair_constraint_development.json": "72ed056ad25684aae665c665d5bd2b41c309c345cacbb5b9119dcc983e98864c",
+    "results/kmer_sphere_v21f4a2_sphere_path_decomposition_contract.json": "46b876e6152a06997352d540f05578951965149ebacb1574da380229a796abc3",
+    "results/kmer_sphere_v21f4a2_sphere_path_decomposition_development.json": "eb47c3bac5c42672a2859db131ac81cf4215de05d69016690713012c11037ab3"
+  },
+  "status": "frozen_before_development_outcomes",
+  "technical_seed": 2026081505
+}
