@@ -128,6 +128,15 @@ therefore retained, while factor count is rejected as strain evidence; the next
 step is a candidate-fair fragment/background likelihood. See the
 [V21f4a findings](docs/kmer-sphere-v21f4a-pathlet-embedding-findings.md).
 
+V21f4a2 replaces global factorization with a candidate-free sphere-branch
+projection followed by graph-constrained path factors. It passes all frozen
+development gates: 84.3% correct-link source accuracy versus 69.5% with broken
+links, 84.0% distinct-path decoding, and a 19.1-point gain over global NMF. The
+gain comes primarily from focusing on local bifurcation neighborhoods; graph
+smoothing alone is insufficient. Gapped paths and 2/54 no-target branch cases
+still require explicit fragment/background likelihood calibration. See the
+[V21f4a2 findings](docs/kmer-sphere-v21f4a2-sphere-path-decomposition-findings.md).
+
 ## Run
 
 ```bash

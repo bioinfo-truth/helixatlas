@@ -417,6 +417,7 @@ def factorize_sphere_paths(
     )
     with warnings.catch_warnings():
         warnings.simplefilter("ignore", ConvergenceWarning)
+        warnings.simplefilter("ignore", RuntimeWarning)
         membership = np.maximum(initialization.fit_transform(embedding.matrix), 1e-12)
     weights = np.maximum(initialization.components_.copy(), 1e-12)
     _fix_factor_scale(membership, weights)

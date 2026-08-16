@@ -4,7 +4,11 @@ import json
 import unittest
 
 from kmer_sphere_v21b_observable_benchmark import sha256
-from kmer_sphere_v21f4a2_sphere_path_decomposition import CONTRACT, CONTRACT_SHA256
+from kmer_sphere_v21f4a2_sphere_path_decomposition import (
+    CONTRACT,
+    CONTRACT_SHA256,
+    DEVELOPMENT,
+)
 
 
 class V21f4a2SpherePathDecompositionTests(unittest.TestCase):
@@ -18,6 +22,12 @@ class V21f4a2SpherePathDecompositionTests(unittest.TestCase):
                 contract["sealed_reserved_heldout_accessions"]
             )
         )
+
+    def test_development_result_retains_heldout_seal(self) -> None:
+        result = json.loads(DEVELOPMENT.read_text())
+        self.assertTrue(result["passed"])
+        self.assertFalse(result["reserved_heldout_opened"])
+        self.assertTrue(all(result["gates"].values()))
 
 
 if __name__ == "__main__":
