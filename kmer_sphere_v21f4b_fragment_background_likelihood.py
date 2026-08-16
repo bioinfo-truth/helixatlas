@@ -35,6 +35,7 @@ V21F4A2_CONTRACT = Path("results/kmer_sphere_v21f4a2_sphere_path_decomposition_c
 V21F4A2_DEVELOPMENT = Path("results/kmer_sphere_v21f4a2_sphere_path_decomposition_development.json")
 CONTRACT = Path("results/kmer_sphere_v21f4b_fragment_background_likelihood_contract.json")
 DEVELOPMENT = Path("results/kmer_sphere_v21f4b_fragment_background_likelihood_development.json")
+DIAGNOSTIC = Path("results/kmer_sphere_v21f4b_fragment_background_likelihood_diagnostic.json")
 CONTRACT_SHA256 = "1836cd063b09b2efb95be3909fb9af4ff96c70b669ab40d7744356eea29bc9c7"
 SEED = 2026081607
 TECHNICAL_SEED = 2026081505
@@ -421,17 +422,87 @@ def run_development() -> dict:
     return payload
 
 
+def run_diagnostic() -> dict:
+    """Attribute the frozen failure without changing selection or gates."""
+    development = json.loads(DEVELOPMENT.read_text())
+    if development["contract_sha256"] != CONTRACT_SHA256:
+        raise RuntimeError("V21f4b development result drift")
+    v21b = json.loads(V21B_CONTRACT.read_text())
+    v21f3 = json.loads(V21F3_CONTRACT.read_text())
+    cells = [cell for cell in _long_cells(v21f3, v21b) if cell["technical_seed"] == TECHNICAL_SEED]
+    cache = _generation_cache(cells, v21f3)
+    core = development["selected"]["core"]
+    counts: dict[str, int] = defaultdict(int)
+    by_geometry: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
+    by_context: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
+    truth_ranks: list[int] = []
+    for cell in cells:
+        generated = cache[cell["cell_id"]]
+        if not generated["eligible"]:
+            continue
+        result = score_candidate_fair_paths(
+            cell["pairs"], generated["sequences"], _core_config(core, cell)
+        )
+        truth = cell["truth_path"]
+        if result.get("reason") == "insufficient_candidate_independent_branch_fragments":
+            category = "no_projection"
+        elif truth in result.get("major_basin_sequences", []):
+            category = "truth_in_major_basin"
+        else:
+            sequences = [row["sequence"] for row in result.get("rows", [])]
+            if truth not in sequences:
+                category = "truth_assigned_major_outside_basin"
+            else:
+                rank = sequences.index(truth) + 1
+                truth_ranks.append(rank)
+                if rank == 1:
+                    category = "truth_alternate_rank1"
+                elif rank <= 5:
+                    category = "truth_alternate_rank2_to_5"
+                else:
+                    category = "truth_alternate_rank_gt5"
+        counts[category] += 1
+        by_geometry[cell["geometry"]][category] += 1
+        by_context[cell["context"]][category] += 1
+    payload = {
+        "experiment": "kmer_sphere_v21f4b_posthoc_failure_attribution",
+        "development_sha256": sha256(DEVELOPMENT),
+        "diagnostic_only": True,
+        "confirmatory_gates_changed": False,
+        "selected_core": core,
+        "eligible_positive_cells": sum(counts.values()),
+        "failure_categories": dict(sorted(counts.items())),
+        "by_geometry": {key: dict(sorted(value.items())) for key, value in sorted(by_geometry.items())},
+        "by_context": {key: dict(sorted(value.items())) for key, value in sorted(by_context.items())},
+        "truth_compared_as_alternate": len(truth_ranks),
+        "truth_rank_counts": {
+            str(rank): truth_ranks.count(rank) for rank in sorted(set(truth_ranks))
+        },
+        "interpretation": [
+            "hard factor assignment removes some truth candidates before likelihood comparison",
+            "among retained alternate candidates, fragment likelihood still ranks truth first in only six cells",
+            "threshold tuning cannot repair candidate exclusion or poor within-factor ranking",
+            "the next version should use soft factor responsibility plus pathlet-edge and multi-pair voting",
+        ],
+    }
+    DIAGNOSTIC.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
+    return payload
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--prepare-contract", action="store_true")
     parser.add_argument("--development", action="store_true")
+    parser.add_argument("--diagnostic", action="store_true")
     arguments = parser.parse_args()
-    if arguments.prepare_contract == arguments.development:
+    if sum((arguments.prepare_contract, arguments.development, arguments.diagnostic)) != 1:
         parser.error("choose exactly one action")
     if arguments.prepare_contract:
         prepare_contract()
-    else:
+    elif arguments.development:
         run_development()
+    else:
+        run_diagnostic()
 
 
 if __name__ == "__main__":

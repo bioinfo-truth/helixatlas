@@ -137,6 +137,16 @@ smoothing alone is insufficient. Gapped paths and 2/54 no-target branch cases
 still require explicit fragment/background likelihood calibration. See the
 [V21f4a2 findings](docs/kmer-sphere-v21f4a2-sphere-path-decomposition-findings.md).
 
+V21f4b gives every candidate the same sphere-projected fragments and compares a
+major-path basin plus background against major plus alternate plus background.
+It eliminates the V21f3 long no-target failure (70.4% to 0%) and enforces complete
+candidate-fragment accounting, but exact recovery remains 9.4%, pairing gain is
+only 1.9 points, and gapped exact recovery is zero. Post-hoc attribution shows
+that hard major/minor factor assignment excludes 10/42 truths and the retained
+fragment cosine ranks only 6/28 remaining truths first. The next version must use
+soft factor priors and ordered specific-edge/multi-pair voting. See the
+[V21f4b findings](docs/kmer-sphere-v21f4b-fragment-background-likelihood-findings.md).
+
 ## Run
 
 ```bash
