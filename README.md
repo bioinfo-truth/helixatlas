@@ -167,6 +167,15 @@ with common observed sphere flanks and score a conditional joint-versus-independ
 mate likelihood ratio. See the
 [V21f4d findings](docs/kmer-sphere-v21f4d-joint-mate-interval-findings.md).
 
+V21f4e separates marginal mate alignment from conditional linkage and can append
+the same observed sphere flanks to every candidate and arm. Correct exact rises to
+36.6%, gapped exact to 12.5%, and no-target remains 0/54. Conditional LLR shows a
+real +0.168 correct-minus-broken mechanism difference, but total exact pairing
+gain is only +2.4 points; the strict 120-base flank arm reaches +4.76 points and
+16.7% gapped exact. Raw LLR addition is rejected in favor of a future
+candidate-relative linkage contrast. See the
+[V21f4e findings](docs/kmer-sphere-v21f4e-flank-conditional-linkage-findings.md).
+
 ## Run
 
 ```bash
