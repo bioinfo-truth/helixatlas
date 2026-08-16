@@ -10,6 +10,8 @@ from helixatlas_path import (
 )
 from helixatlas_path.likelihood import (
     _candidate_kmer_positions,
+    _common_scoring_flanks,
+    _conditional_fragment_scores,
     _joint_fragment_score,
     _joint_interval_votes,
 )
@@ -191,6 +193,62 @@ class CandidateFairLikelihoodTests(unittest.TestCase):
         self.assertEqual(diagnostics["joint_interval_two_sided_fragments"], 4)
         self.assertGreaterEqual(diagnostics["shared_block_transitions"], 1)
         self.assertGreater(bonus, 0)
+
+    def test_common_scoring_flanks_are_candidate_independent(self) -> None:
+        rng = random.Random(2026081612)
+        full = "".join(rng.choice("ACGT") for _ in range(600))
+        candidate = full[120:480]
+        mutated = candidate[:180] + candidate[180:220].translate(
+            str.maketrans("ACGT", "CGTA")
+        ) + candidate[220:]
+        pairs = []
+        for start in range(0, 451, 25):
+            read = full[start : start + 150]
+            for replicate in range(2):
+                pairs.append(
+                    PairObservation(
+                        f"tile:{start}:{replicate}", read, reverse_complement(read)
+                    )
+                )
+        config = FragmentLikelihoodConfig(scoring_flank_bases=120)
+        left, right = _common_scoring_flanks(pairs, [candidate, mutated], config)
+        self.assertEqual(left, full[:120])
+        self.assertEqual(right, full[480:])
+
+    def test_conditional_linkage_removes_additive_mate_alignment(self) -> None:
+        rng = random.Random(2026081613)
+        candidate = "".join(rng.choice("ACGT") for _ in range(600))
+        correct = PairObservation(
+            "correct",
+            candidate[20:170],
+            reverse_complement(candidate[350:500]),
+            "I" * 150,
+            "I" * 150,
+        )
+        broken = PairObservation(
+            "broken",
+            candidate[20:170],
+            reverse_complement(candidate[250:400]),
+            "I" * 150,
+            "I" * 150,
+        )
+        config = FragmentLikelihoodConfig(
+            expected_insert_mean=480,
+            insert_sd=15,
+            marginal_mate_alignment_weight=2.0,
+            conditional_linkage_weight=2.0,
+        )
+        positions = _candidate_kmer_positions(candidate, config.mapping_kmer)
+        correct_marginal, correct_linkage, correct_reason, _ = _conditional_fragment_scores(
+            candidate, positions, correct, config
+        )
+        broken_marginal, broken_linkage, broken_reason, _ = _conditional_fragment_scores(
+            candidate, positions, broken, config
+        )
+        self.assertAlmostEqual(correct_marginal, broken_marginal)
+        self.assertEqual(correct_reason, "compatible")
+        self.assertEqual(broken_reason, "insert_outlier")
+        self.assertGreater(correct_linkage, broken_linkage)
 
 
 if __name__ == "__main__":
