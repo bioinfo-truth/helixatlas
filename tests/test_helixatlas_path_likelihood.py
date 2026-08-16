@@ -8,6 +8,11 @@ from helixatlas_path import (
     PairObservation,
     score_candidate_fair_paths,
 )
+from helixatlas_path.likelihood import (
+    _candidate_kmer_positions,
+    _joint_fragment_score,
+    _joint_interval_votes,
+)
 from pilot import reverse_complement
 
 
@@ -110,6 +115,82 @@ class CandidateFairLikelihoodTests(unittest.TestCase):
         self.assertGreaterEqual(alternate["specific_supporting_fragments"], 2)
         self.assertGreater(alternate["shared_transition_vote_bonus"], 0)
         self.assertEqual(alternate["fragment_contributions"], result["eligible_fragments"])
+
+    def test_joint_mate_placement_prefers_the_physical_insert(self) -> None:
+        rng = random.Random(2026081609)
+        left = "".join(rng.choice("ACGT") for _ in range(150))
+        middle = "".join(rng.choice("ACGT") for _ in range(180))
+        right = "".join(rng.choice("ACGT") for _ in range(150))
+        candidate = left + middle + right
+        pair = PairObservation("joint", left, reverse_complement(right), "I" * 150, "I" * 150)
+        config = FragmentLikelihoodConfig(
+            expected_insert_mean=480,
+            insert_sd=15,
+            joint_pair_likelihood_weight=1.0,
+        )
+        score, reason, profile = _joint_fragment_score(
+            candidate,
+            _candidate_kmer_positions(candidate, config.mapping_kmer),
+            pair,
+            config,
+        )
+        self.assertEqual(reason, "compatible")
+        self.assertIsNotNone(profile)
+        self.assertEqual(profile.insert, 480)
+        self.assertAlmostEqual(profile.insert_z, 0.0)
+
+        shorter = left + middle[:100] + right
+        wrong_score, wrong_reason, wrong_profile = _joint_fragment_score(
+            shorter,
+            _candidate_kmer_positions(shorter, config.mapping_kmer),
+            pair,
+            config,
+        )
+        self.assertEqual(wrong_reason, "insert_outlier")
+        self.assertIsNotNone(wrong_profile)
+        self.assertGreater(score, wrong_score)
+
+    def test_joint_interval_vote_links_two_specific_branch_blocks(self) -> None:
+        rng = random.Random(2026081610)
+        major = "".join(rng.choice("ACGT") for _ in range(600))
+        first = major[125:170].translate(str.maketrans("ACGT", "CGTA"))
+        second = major[405:450].translate(str.maketrans("ACGT", "GTAC"))
+        alternate = major[:125] + first + major[170:405] + second + major[450:]
+        config = FragmentLikelihoodConfig(
+            expected_insert_mean=430,
+            insert_sd=15,
+            joint_pair_likelihood_weight=1.0,
+            joint_interval_vote_weight=1.0,
+        )
+        pairs = []
+        profiles = {}
+        positions = _candidate_kmer_positions(alternate, config.mapping_kmer)
+        for index, start in enumerate((80, 85, 90, 95)):
+            right_start = start + 280
+            pair = PairObservation(
+                f"phase:{index}",
+                alternate[start : start + 150],
+                reverse_complement(alternate[right_start : right_start + 150]),
+                "I" * 150,
+                "I" * 150,
+            )
+            pairs.append(pair)
+            _, reason, profile = _joint_fragment_score(alternate, positions, pair, config)
+            self.assertEqual(reason, "compatible")
+            self.assertIsNotNone(profile)
+            profiles[pair.pair_id] = profile
+        scores, bonus, diagnostics = _joint_interval_votes(
+            alternate,
+            [major],
+            {pair.pair_id: pair for pair in pairs},
+            tuple(pair.pair_id for pair in pairs),
+            profiles,
+            config,
+        )
+        self.assertTrue(all(value > 0 for value in scores))
+        self.assertEqual(diagnostics["joint_interval_two_sided_fragments"], 4)
+        self.assertGreaterEqual(diagnostics["shared_block_transitions"], 1)
+        self.assertGreater(bonus, 0)
 
 
 if __name__ == "__main__":

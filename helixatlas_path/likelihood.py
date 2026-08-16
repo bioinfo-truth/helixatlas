@@ -52,6 +52,10 @@ class FragmentLikelihoodConfig:
     ordered_specific_run_weight: float = 0.0
     shared_transition_vote_weight: float = 0.0
     minimum_shared_fragment_support: int = 2
+    joint_pair_likelihood_weight: float = 0.0
+    joint_interval_vote_weight: float = 0.0
+    maximum_joint_placements: int = 16
+    joint_placement_ambiguity_penalty: float = 0.25
 
 
 def _validate_config(config: FragmentLikelihoodConfig) -> None:
@@ -79,10 +83,15 @@ def _validate_config(config: FragmentLikelihoodConfig) -> None:
         config.factor_prior_weight,
         config.ordered_specific_run_weight,
         config.shared_transition_vote_weight,
+        config.joint_pair_likelihood_weight,
+        config.joint_interval_vote_weight,
+        config.joint_placement_ambiguity_penalty,
     ) < 0:
         raise ValueError("soft prior and ordered vote weights must be non-negative")
     if config.minimum_shared_fragment_support < 2:
         raise ValueError("shared transition support must be at least two fragments")
+    if config.maximum_joint_placements < 1:
+        raise ValueError("maximum_joint_placements must be positive")
 
 
 def _read_offsets(sequence: str, candidate: str, kmer: int, minimum: int) -> list[int]:
@@ -143,7 +152,12 @@ def _candidate_scores(
     fragment_ids: tuple[str, ...],
     embedding,
     config: FragmentLikelihoodConfig,
-) -> tuple[np.ndarray, dict[str, int]]:
+) -> tuple[
+    np.ndarray,
+    dict[str, int],
+    dict[str, int],
+    dict[str, "_JointPlacement"],
+]:
     sequence_similarity = candidate_fragment_similarity(candidate, embedding)
     scores = config.sequence_score_scale * (2.0 * sequence_similarity - 1.0)
     geometry_reasons: dict[str, int] = {}
@@ -154,7 +168,143 @@ def _candidate_scores(
             geometry.append(value)
             geometry_reasons[reason] = geometry_reasons.get(reason, 0) + 1
         scores = scores + config.geometry_score_weight * np.asarray(geometry)
-    return scores, geometry_reasons
+    joint_reasons: dict[str, int] = {}
+    joint_profiles: dict[str, _JointPlacement] = {}
+    if config.joint_pair_likelihood_weight or config.joint_interval_vote_weight:
+        positions = _candidate_kmer_positions(candidate, config.mapping_kmer)
+        joint = []
+        for fragment_id in fragment_ids:
+            value, reason, profile = _joint_fragment_score(
+                candidate, positions, pairs_by_id[fragment_id], config
+            )
+            joint.append(value)
+            joint_reasons[reason] = joint_reasons.get(reason, 0) + 1
+            if profile is not None:
+                joint_profiles[fragment_id] = profile
+        scores = scores + config.joint_pair_likelihood_weight * np.asarray(joint)
+    return scores, geometry_reasons, joint_reasons, joint_profiles
+
+
+@dataclass(frozen=True)
+class _ReadPlacement:
+    start: int
+    seed_hits: int
+    alignment_log_odds_per_base: float
+
+
+@dataclass(frozen=True)
+class _JointPlacement:
+    r1_start: int
+    r2_start: int
+    insert: int
+    insert_z: float
+    score: float
+    placement_pairs: int
+
+
+def _candidate_kmer_positions(candidate: str, kmer: int) -> dict[str, tuple[int, ...]]:
+    positions: dict[str, list[int]] = {}
+    for start in range(len(candidate) - kmer + 1):
+        word = candidate[start : start + kmer]
+        positions.setdefault(word, []).append(start)
+    return {word: tuple(values) for word, values in positions.items()}
+
+
+def _alignment_log_odds_per_base(
+    sequence: str,
+    quality: str,
+    candidate: str,
+    start: int,
+    fallback_phred: int = 20,
+) -> float:
+    if len(quality) != len(sequence) or any(ord(value) < 33 or ord(value) > 126 for value in quality):
+        phreds = [fallback_phred] * len(sequence)
+    else:
+        phreds = [ord(value) - 33 for value in quality]
+    total = 0.0
+    reference = candidate[start : start + len(sequence)]
+    for observed, expected, phred in zip(sequence, reference, phreds, strict=True):
+        error = min(0.75, max(1e-6, 10 ** (-phred / 10)))
+        probability = 1.0 - error if observed == expected else error / 3.0
+        total += math.log(max(1e-12, probability) / 0.25)
+    return total / max(1, len(sequence))
+
+
+def _read_placements(
+    sequence: str,
+    quality: str,
+    candidate: str,
+    positions: dict[str, tuple[int, ...]],
+    config: FragmentLikelihoodConfig,
+) -> list[_ReadPlacement]:
+    counts: dict[int, int] = {}
+    for read_start in range(len(sequence) - config.mapping_kmer + 1):
+        word = sequence[read_start : read_start + config.mapping_kmer]
+        for candidate_start in positions.get(word, ()):
+            offset = candidate_start - read_start
+            if 0 <= offset and offset + len(sequence) <= len(candidate):
+                counts[offset] = counts.get(offset, 0) + 1
+    ranked = sorted(
+        (
+            _ReadPlacement(
+                start=offset,
+                seed_hits=hits,
+                alignment_log_odds_per_base=_alignment_log_odds_per_base(
+                    sequence, quality, candidate, offset
+                ),
+            )
+            for offset, hits in counts.items()
+            if hits >= config.minimum_mapping_kmers
+        ),
+        key=lambda row: (row.seed_hits, row.alignment_log_odds_per_base, -row.start),
+        reverse=True,
+    )
+    return ranked[: config.maximum_joint_placements]
+
+
+def _joint_fragment_score(
+    candidate: str,
+    positions: dict[str, tuple[int, ...]],
+    pair: PairObservation,
+    config: FragmentLikelihoodConfig,
+) -> tuple[float, str, _JointPlacement | None]:
+    first = _read_placements(pair.r1, pair.q1, candidate, positions, config)
+    forward_r2 = reverse_complement(pair.r2)
+    second = _read_placements(forward_r2, pair.q2[::-1], candidate, positions, config)
+    if not first or not second:
+        return -config.missing_geometry_penalty, "mate_non_mapping", None
+    raw: list[tuple[float, _ReadPlacement, _ReadPlacement, int, float]] = []
+    for left in first:
+        for right in second:
+            if right.start < left.start:
+                continue
+            insert = right.start - left.start + len(forward_r2)
+            z_score = abs(insert - config.expected_insert_mean) / config.insert_sd
+            bounded = min(z_score, config.maximum_insert_z + 2.0)
+            geometry = (
+                config.maximum_insert_z**2 - bounded**2
+            ) / config.maximum_insert_z**2
+            alignment = (
+                left.alignment_log_odds_per_base + right.alignment_log_odds_per_base
+            ) / (2.0 * math.log(4.0))
+            raw.append((alignment + geometry, left, right, insert, z_score))
+    if not raw:
+        return -config.missing_geometry_penalty, "wrong_order", None
+    raw.sort(key=lambda row: (row[0], -row[4], -row[1].start, -row[2].start), reverse=True)
+    values = np.asarray([row[0] for row in raw], dtype=np.float64)
+    marginalized = float(logsumexp(values) - math.log(len(values)))
+    marginalized -= config.joint_placement_ambiguity_penalty * math.log1p(len(values) - 1)
+    _, left, right, insert, z_score = raw[0]
+    profile = _JointPlacement(
+        r1_start=left.start,
+        r2_start=right.start,
+        insert=insert,
+        insert_z=z_score,
+        score=marginalized,
+        placement_pairs=len(raw),
+    )
+    reason = "compatible" if z_score <= config.maximum_insert_z else "insert_outlier"
+    return marginalized, reason, profile
 
 
 def _ordered_pathlets(sequence: str, bases: int) -> list[str]:
@@ -211,6 +361,119 @@ def _specific_path_votes(
     )
     supporting_fragments = sum(value > 0 for value in runs)
     return np.log1p(np.asarray(runs, dtype=np.float64)), shared_run, supporting_fragments
+
+
+def _candidate_specific_blocks(
+    candidate: str,
+    major_sequences: list[str],
+    kmer: int,
+) -> tuple[list[int | None], int]:
+    major_tokens = {
+        major[start : start + kmer]
+        for major in major_sequences
+        for start in range(len(major) - kmer + 1)
+    }
+    block_ids: list[int | None] = []
+    block = -1
+    previous_specific = False
+    for start in range(len(candidate) - kmer + 1):
+        specific = candidate[start : start + kmer] not in major_tokens
+        if specific and not previous_specific:
+            block += 1
+        block_ids.append(block if specific else None)
+        previous_specific = specific
+    return block_ids, block + 1
+
+
+def _observed_specific_blocks(
+    read: str,
+    candidate: str,
+    placement_start: int,
+    block_ids: list[int | None],
+    kmer: int,
+) -> set[int]:
+    observed: set[int] = set()
+    for read_start in range(len(read) - kmer + 1):
+        candidate_start = placement_start + read_start
+        block = block_ids[candidate_start]
+        if block is None:
+            continue
+        if read[read_start : read_start + kmer] == candidate[candidate_start : candidate_start + kmer]:
+            observed.add(block)
+    return observed
+
+
+def _joint_interval_votes(
+    candidate: str,
+    major_sequences: list[str],
+    pairs_by_id: dict[str, PairObservation],
+    fragment_ids: tuple[str, ...],
+    profiles: dict[str, _JointPlacement],
+    config: FragmentLikelihoodConfig,
+) -> tuple[np.ndarray, float, dict[str, int]]:
+    """Score jointly placed mate anchors and replicated ordered branch blocks."""
+    block_ids, block_count = _candidate_specific_blocks(
+        candidate, major_sequences, config.mapping_kmer
+    )
+    block_support: dict[int, set[str]] = {}
+    transition_support: dict[tuple[int, int], set[str]] = {}
+    fragment_scores = []
+    supporting_fragments = two_sided_fragments = 0
+    for fragment_id in fragment_ids:
+        profile = profiles.get(fragment_id)
+        if profile is None or profile.insert_z > config.maximum_insert_z:
+            fragment_scores.append(0.0)
+            continue
+        pair = pairs_by_id[fragment_id]
+        left = _observed_specific_blocks(
+            pair.r1,
+            candidate,
+            profile.r1_start,
+            block_ids,
+            config.mapping_kmer,
+        )
+        forward_r2 = reverse_complement(pair.r2)
+        right = _observed_specific_blocks(
+            forward_r2,
+            candidate,
+            profile.r2_start,
+            block_ids,
+            config.mapping_kmer,
+        )
+        observed = left | right
+        if not observed:
+            fragment_scores.append(0.0)
+            continue
+        supporting_fragments += 1
+        for block in observed:
+            block_support.setdefault(block, set()).add(fragment_id)
+        transitions = {(first, second) for first in left for second in right if first < second}
+        for transition in transitions:
+            transition_support.setdefault(transition, set()).add(fragment_id)
+        if left and right:
+            two_sided_fragments += 1
+            fragment_scores.append(math.log1p(len(observed)) + 0.5 * math.log1p(len(transitions)))
+        else:
+            fragment_scores.append(0.25 * math.log1p(len(observed)))
+    shared_blocks = {
+        block: len(support)
+        for block, support in block_support.items()
+        if len(support) >= config.minimum_shared_fragment_support
+    }
+    shared_transitions = {
+        transition: len(support)
+        for transition, support in transition_support.items()
+        if len(support) >= config.minimum_shared_fragment_support
+    }
+    shared_bonus = 0.25 * sum(math.log1p(value) for value in shared_blocks.values())
+    shared_bonus += sum(math.log1p(value) for value in shared_transitions.values())
+    return np.asarray(fragment_scores, dtype=np.float64), shared_bonus, {
+        "candidate_specific_blocks": block_count,
+        "joint_interval_supporting_fragments": supporting_fragments,
+        "joint_interval_two_sided_fragments": two_sided_fragments,
+        "shared_specific_blocks": len(shared_blocks),
+        "shared_block_transitions": len(shared_transitions),
+    }
 
 
 def score_candidate_fair_paths(
@@ -317,8 +580,15 @@ def score_candidate_fair_paths(
     pairs_by_id = {pair.pair_id: pair for pair in pairs}
     all_scores: dict[int, np.ndarray] = {}
     geometry_diagnostics: dict[int, dict[str, int]] = {}
+    joint_diagnostics: dict[int, dict[str, int]] = {}
+    joint_profiles: dict[int, dict[str, _JointPlacement]] = {}
     for index in sorted(set(major_indices + alternate_indices)):
-        all_scores[index], geometry_diagnostics[index] = _candidate_scores(
+        (
+            all_scores[index],
+            geometry_diagnostics[index],
+            joint_diagnostics[index],
+            joint_profiles[index],
+        ) = _candidate_scores(
             unique_candidates[index], pairs_by_id, fragment_ids, eligible_embedding, config
         )
     background_scores = np.zeros(len(fragment_ids), dtype=np.float64)
@@ -344,6 +614,17 @@ def score_candidate_fair_paths(
         alternate_scores = (
             all_scores[index] + config.ordered_specific_run_weight * ordered_runs
         )
+        interval_scores, shared_interval_bonus, interval_diagnostics = _joint_interval_votes(
+            unique_candidates[index],
+            [unique_candidates[value] for value in candidate_major_indices],
+            pairs_by_id,
+            fragment_ids,
+            joint_profiles[index],
+            config,
+        )
+        alternate_scores = (
+            alternate_scores + config.joint_interval_vote_weight * interval_scores
+        )
         minor_factor = 1 - major_factor
         factor_log_prior = config.factor_prior_weight * float(
             factor_similarities[index][minor_factor] - factor_similarities[index][major_factor]
@@ -352,6 +633,9 @@ def score_candidate_fair_paths(
             config.shared_transition_vote_weight
             * math.log1p(shared_run)
             * math.log1p(supporting_fragments)
+        )
+        joint_interval_vote_bonus = (
+            config.joint_interval_vote_weight * shared_interval_bonus
         )
         best_fraction = None
         best_log_bayes = -math.inf
@@ -371,6 +655,7 @@ def score_candidate_fair_paths(
                 - multiplicity_correction
                 + factor_log_prior
                 + shared_vote_bonus
+                + joint_interval_vote_bonus
             )
             if adjusted > best_log_bayes:
                 best_log_bayes = adjusted
@@ -386,10 +671,13 @@ def score_candidate_fair_paths(
                 "selected_alternate_fraction": best_fraction,
                 "fragment_contributions": len(fragment_ids),
                 "geometry_reasons": geometry_diagnostics[index],
+                "joint_pair_reasons": joint_diagnostics[index],
                 "factor_log_prior": factor_log_prior,
                 "longest_shared_specific_run": shared_run,
                 "specific_supporting_fragments": supporting_fragments,
                 "shared_transition_vote_bonus": shared_vote_bonus,
+                "joint_interval_vote_bonus": joint_interval_vote_bonus,
+                **interval_diagnostics,
                 "major_basin_paths_for_candidate": len(candidate_major_indices),
             }
         )
