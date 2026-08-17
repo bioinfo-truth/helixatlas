@@ -23,6 +23,7 @@ class FragmentFrontierConfig:
     edge_quota_fraction: float = 0.25
     coherence_quota_fraction: float = 0.50
     fragment_coherence_weight: float = 1.0
+    minimum_histories_per_node: int = 0
 
 
 @dataclass
@@ -52,6 +53,8 @@ def _take_unique(
     candidates: list[_FragmentState],
     target_count: int,
 ) -> None:
+    if len(selected) >= target_count:
+        return
     existing = {_state_key(row) for row in selected}
     for row in candidates:
         key = _state_key(row)
@@ -80,7 +83,32 @@ def _portfolio_select(
         reverse=True,
     )
     selected: list[_FragmentState] = []
-    _take_unique(selected, edge_order, min(width, edge_quota))
+
+    # A de Bruijn/sphere node is not a sufficient state once physical-fragment
+    # history matters: several walks can reconverge on the same k-mer and diverge
+    # again later.  Preserve a small number of distinct histories per active node
+    # before global score quotas are applied.
+    if config.minimum_histories_per_node:
+        by_node: dict[str, list[_FragmentState]] = {}
+        for row in coherence_order:
+            by_node.setdefault(row.node, []).append(row)
+        node_history_order = []
+        for history_rank in range(config.minimum_histories_per_node):
+            layer = [
+                values[history_rank]
+                for values in by_node.values()
+                if len(values) > history_rank
+            ]
+            layer.sort(
+                key=lambda row: (
+                    row.portfolio_score, row.coherence_score, row.edge_score, row.path
+                ),
+                reverse=True,
+            )
+            node_history_order.extend(layer)
+        _take_unique(selected, node_history_order, width)
+
+    _take_unique(selected, edge_order, min(width, len(selected) + edge_quota))
     _take_unique(selected, coherence_order, min(width, len(selected) + coherence_quota))
 
     # Reserve one route per observed fragment signature. This keeps a coherent
@@ -218,6 +246,8 @@ def propose_fragment_aware_frontier(
         raise ValueError("portfolio beam width must be at least four")
     if frontier_config.maximum_paths < 1:
         raise ValueError("maximum_paths must be positive")
+    if frontier_config.minimum_histories_per_node < 0:
+        raise ValueError("minimum histories per node must be non-negative")
     graph = _observed_graph(pairs, residual_config)
     major, major_states = _best_path(
         graph,

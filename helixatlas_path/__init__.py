@@ -64,6 +64,7 @@ from .artifact_presence import (
     assemble_component_path_set,
     score_artifact_aware_presence,
 )
+from .evidence_observability import score_truth_evidence_observability
 
 __all__ = [
     "PairObservation",
@@ -119,6 +120,7 @@ __all__ = [
     "propose_adaptive_fragment_frontier",
     "score_artifact_aware_presence",
     "assemble_component_path_set",
+    "score_truth_evidence_observability",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
     "score_shared_path_chains",
