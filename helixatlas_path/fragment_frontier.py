@@ -141,7 +141,7 @@ def _fragment_path_frontier(
     major_edges: set[EdgeKey],
     residual_config: ResidualPathConfig,
     frontier_config: FragmentFrontierConfig,
-) -> tuple[list[dict], int, int]:
+) -> tuple[list[dict], int, int, dict]:
     states = [
         _FragmentState(
             entrance,
@@ -158,6 +158,8 @@ def _fragment_path_frontier(
     ]
     expanded_states = 0
     peak_states = 1
+    maximum_reconverged_nodes = 0
+    maximum_node_history_count = 1
     for step in range(residual_config.path_edges):
         expanded: list[_FragmentState] = []
         for state in states:
@@ -206,6 +208,15 @@ def _fragment_path_frontier(
         if not expanded:
             states = []
             break
+        histories_by_node = Counter(row.node for row in expanded)
+        maximum_reconverged_nodes = max(
+            maximum_reconverged_nodes,
+            sum(count > 1 for count in histories_by_node.values()),
+        )
+        maximum_node_history_count = max(
+            maximum_node_history_count,
+            max(histories_by_node.values(), default=0),
+        )
         states = _portfolio_select(expanded, frontier_config)
         peak_states = max(peak_states, len(states))
     completed = [row for row in states if row.node == exit_node]
@@ -230,7 +241,18 @@ def _fragment_path_frontier(
         ),
         reverse=True,
     )
-    return rows[: frontier_config.maximum_paths], expanded_states, peak_states
+    diagnostics = {
+        "completed_path_count_before_limit": len(rows),
+        "path_output_truncated": len(rows) > frontier_config.maximum_paths,
+        "maximum_reconverged_nodes": maximum_reconverged_nodes,
+        "maximum_node_history_count": maximum_node_history_count,
+    }
+    return (
+        rows[: frontier_config.maximum_paths],
+        expanded_states,
+        peak_states,
+        diagnostics,
+    )
 
 
 def propose_fragment_aware_frontier(
@@ -266,7 +288,7 @@ def propose_fragment_aware_frontier(
             "portfolio_peak_states": 0,
             "reference_candidate_count": 0,
         }
-    rows, frontier_states, peak_states = _fragment_path_frontier(
+    rows, frontier_states, peak_states, diagnostics = _fragment_path_frontier(
         graph,
         entrance,
         exit_node,
@@ -285,6 +307,7 @@ def propose_fragment_aware_frontier(
         "path_count": len(rows),
         "expanded_states": major_states + frontier_states,
         "portfolio_peak_states": peak_states,
+        **diagnostics,
         "reference_candidate_count": 0,
     }
 
@@ -340,6 +363,14 @@ def propose_adaptive_fragment_frontier(
             expanded_config.portfolio_beam_width
             if saturated
             else initial_config.portfolio_beam_width
+        ),
+        "final_frontier_saturated": (
+            selected["portfolio_peak_states"]
+            >= (
+                expanded_config.portfolio_beam_width
+                if saturated
+                else initial_config.portfolio_beam_width
+            )
         ),
         "reference_candidate_count": 0,
     }
