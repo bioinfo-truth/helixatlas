@@ -1,0 +1,138 @@
+{
+  "controls": {
+    "chimera": {
+      "cells": 16,
+      "status_counts": {
+        "h0_sufficient": 13,
+        "non_identifiable": 3
+      }
+    },
+    "no_target": {
+      "cells": 32,
+      "status_counts": {
+        "h0_sufficient": 28,
+        "molecule_or_cycle_ambiguous": 2,
+        "non_identifiable": 2
+      }
+    },
+    "systematic_error": {
+      "cells": 16,
+      "status_counts": {
+        "h0_sufficient": 2,
+        "molecule_or_cycle_ambiguous": 14
+      }
+    }
+  },
+  "decision_boundary": "posthoc attribution cannot convert the frozen V21f4t failure into a pass",
+  "experiment": "kmer_sphere_v21f4t_fresh_locus_validation_attribution",
+  "failed_frozen_gates": [
+    "unit_macro_h1_truth_in_component_set"
+  ],
+  "frozen_validation_passed": false,
+  "identity_estimand": {
+    "all_units": 8,
+    "complete_h1_calls": 18,
+    "complete_h1_truth_in_component_set": 18,
+    "frozen_unit_macro_identity": 0.875,
+    "frozen_zero_h1_unit_contribution": 0.0,
+    "h1_bearing_unit_identity_rates": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "h1_bearing_units": 7,
+    "interpretation": "the frozen implementation assigned zero to a unit with no H1 calls, conflating conditional identity with selective coverage",
+    "pooled_conditional_identity": 1.0,
+    "zero_h1_units": [
+      {
+        "accession": "GCF_009695805.1",
+        "ambiguous_rate": 1.0,
+        "complete_cells": 2,
+        "h1_alternate_exact_representative": 0.0,
+        "h1_cells": 0,
+        "h1_coverage": 0.0,
+        "h1_truth_in_component_set": 0.0,
+        "locus_id": "GCF_009695805.1_v21f4t_1",
+        "proposal_recall": 1.0
+      }
+    ]
+  },
+  "presence": {
+    "complete_cells": 31,
+    "complete_status_counts": {
+      "h0_sufficient": 1,
+      "h1_added": 18,
+      "molecule_or_cycle_ambiguous": 11,
+      "non_identifiable": 1
+    },
+    "zero_h1_unit_complete_rows": [
+      {
+        "artifact_presence_reason": "coherent_path_lacks_diverse_coordinate_replication",
+        "artifact_presence_status": "molecule_or_cycle_ambiguous",
+        "cell_id": "GCF_009695805.1:GCF_009695805.1_v21f4t_1:two_strain:3:perfect:0.5:220:cycle:2026082102:v21f4t",
+        "truth_in_proposal": true
+      },
+      {
+        "artifact_presence_reason": "coherent_path_lacks_diverse_coordinate_replication",
+        "artifact_presence_status": "molecule_or_cycle_ambiguous",
+        "cell_id": "GCF_009695805.1:GCF_009695805.1_v21f4t_1:two_strain:3:interrupted:2.0:420:constant:2026082102:v21f4t",
+        "truth_in_proposal": true
+      }
+    ]
+  },
+  "proposal": {
+    "complete_cells": 31,
+    "complete_truth_recovered": 30,
+    "frozen_miss": {
+      "accession": "GCF_026015565.1",
+      "adaptive_expanded": true,
+      "alternate_depth": 0.5,
+      "cell_id": "GCF_026015565.1:GCF_026015565.1_v21f4t_1:two_strain:8:interrupted:0.5:220:constant:2026082102:v21f4t",
+      "copies": 8,
+      "initial_portfolio_peak_states": 512,
+      "insert_mean": 220,
+      "locus_id": "GCF_026015565.1_v21f4t_1",
+      "portfolio_peak_states": 768,
+      "quality_profile": "constant",
+      "technical_seed": 2026082102,
+      "topology": "interrupted"
+    },
+    "interpretation": "naive beam widening through 4096 states did not recover the one complete-edge proposal miss",
+    "posthoc_wider_frontiers": [
+      {
+        "beam_width": 1024,
+        "expanded_states": 53460,
+        "frontier_paths": 3,
+        "portfolio_peak_states": 1024,
+        "truth_in_proposal": false
+      },
+      {
+        "beam_width": 1536,
+        "expanded_states": 66182,
+        "frontier_paths": 3,
+        "portfolio_peak_states": 1536,
+        "truth_in_proposal": false
+      },
+      {
+        "beam_width": 2048,
+        "expanded_states": 76208,
+        "frontier_paths": 3,
+        "portfolio_peak_states": 2048,
+        "truth_in_proposal": false
+      },
+      {
+        "beam_width": 4096,
+        "expanded_states": 99378,
+        "frontier_paths": 3,
+        "portfolio_peak_states": 4096,
+        "truth_in_proposal": false
+      }
+    ]
+  },
+  "reserved_heldout_opened": false,
+  "v21g_design_authorized": false
+}
