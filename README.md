@@ -792,3 +792,16 @@ caller or envelope change.  The result authorizes productionization inside the V
 envelope, while retaining limitations from the small panel, wide intervals and lack
 of a new independent HDE06 genome.  See
 `docs/kmer-sphere-v18-blind-validation-findings.md`.
+
+V21f4j then replaced fixed candidate-versus-candidate scoring with a candidate-free
+residual sphere-path pursuit.  It first fit one depth-leading local path as H0 and
+added a second path only when independently replicated residual edges formed a
+complete entrance-to-exit traversal whose likelihood gain paid a search-complexity
+penalty.  On three fixed development examples it recovered the exact alternate
+path 3/3, called H1 3/3, and called H1 in 0/3 matched no-targets, while expanding at
+most 35,934 graph states and using zero reference candidates.  The frozen pilot did
+not pass in full: only 1/3 correct-link gains exceeded broken-link controls because
+the prototype deduplicates by fragment but does not yet score joint mate order and
+insert geometry.  Two no-targets also abstained before a complete H0 path, so a
+broader specificity claim is not authorized.  See
+`docs/kmer-sphere-v21f4j-residual-path-pursuit-findings.md`.
