@@ -1,0 +1,141 @@
+{
+  "controls": {
+    "chimera": {
+      "h0_sufficient": 8
+    },
+    "no_target": {
+      "h0_sufficient": 8
+    },
+    "systematic_error": {
+      "molecule_or_cycle_ambiguous": 8
+    }
+  },
+  "decision_boundary": "posthoc quota results cannot convert the frozen V21f4u failure into a pass",
+  "development": {
+    "known_v21f4t_miss_recovered": true,
+    "lost_baseline_path_hits": 0,
+    "new_false_h1_identity": 0
+  },
+  "experiment": "kmer_sphere_v21f4u_evidence_observability_attribution",
+  "failed_frozen_gates": [
+    "path_observable_proposal_recall"
+  ],
+  "fresh_confirmation_layers": {
+    "h1_bearing_units": 4,
+    "path_observable_cells": 9,
+    "path_observable_truth_proposed": 8,
+    "positive_cells": 24,
+    "presence_observable_cells": 5,
+    "presence_observable_h1_calls": 4,
+    "presence_observable_h1_truth_retained": 4,
+    "presence_unobservable_h1": 0
+  },
+  "fresh_miss": {
+    "accession": "GCF_009494105.1",
+    "adaptive_expanded": true,
+    "alternate_depth": 0.5,
+    "cell_id": "GCF_009494105.1:GCF_009494105.1_v21f4t_1:two_strain:8:interrupted:0.5:220:constant:2026082201:v21f4u",
+    "copies": 8,
+    "initial_portfolio_peak_states": 512,
+    "insert_mean": 220,
+    "locus_id": "GCF_009494105.1_v21f4t_1",
+    "portfolio_peak_states": 768,
+    "presence_observable": true,
+    "quality_profile": "constant",
+    "topology": "interrupted",
+    "truth_maximum_coordinate_fragments": 2,
+    "truth_supporting_fragments": 2
+  },
+  "frozen_confirmation_passed": false,
+  "interpretation": "a fixed three-history quota was sufficient for the revealed miss but not the fresh reconvergence; six histories recovered the fresh truth, while intermediate quotas four and five exposed a wrong H1 component",
+  "posthoc_false_h1_history_quotas": [
+    4,
+    5
+  ],
+  "posthoc_history_quota": [
+    {
+      "adaptive_expanded": true,
+      "artifact_presence_status": "h0_sufficient",
+      "histories_per_node": 0,
+      "portfolio_peak_states": 768,
+      "truth_in_component_set": false,
+      "truth_in_proposal": false
+    },
+    {
+      "adaptive_expanded": true,
+      "artifact_presence_status": "h0_sufficient",
+      "histories_per_node": 1,
+      "portfolio_peak_states": 768,
+      "truth_in_component_set": false,
+      "truth_in_proposal": false
+    },
+    {
+      "adaptive_expanded": true,
+      "artifact_presence_status": "h0_sufficient",
+      "histories_per_node": 2,
+      "portfolio_peak_states": 768,
+      "truth_in_component_set": false,
+      "truth_in_proposal": false
+    },
+    {
+      "adaptive_expanded": true,
+      "artifact_presence_status": "h0_sufficient",
+      "histories_per_node": 3,
+      "portfolio_peak_states": 768,
+      "truth_in_component_set": false,
+      "truth_in_proposal": false
+    },
+    {
+      "adaptive_expanded": true,
+      "artifact_presence_status": "h1_added",
+      "histories_per_node": 4,
+      "portfolio_peak_states": 768,
+      "truth_in_component_set": false,
+      "truth_in_proposal": false
+    },
+    {
+      "adaptive_expanded": true,
+      "artifact_presence_status": "h1_added",
+      "histories_per_node": 5,
+      "portfolio_peak_states": 768,
+      "truth_in_component_set": false,
+      "truth_in_proposal": false
+    },
+    {
+      "adaptive_expanded": true,
+      "artifact_presence_status": "h1_added",
+      "histories_per_node": 6,
+      "portfolio_peak_states": 768,
+      "truth_in_component_set": true,
+      "truth_in_proposal": true
+    },
+    {
+      "adaptive_expanded": true,
+      "artifact_presence_status": "h1_added",
+      "histories_per_node": 8,
+      "portfolio_peak_states": 768,
+      "truth_in_component_set": true,
+      "truth_in_proposal": true
+    },
+    {
+      "adaptive_expanded": true,
+      "artifact_presence_status": "h1_added",
+      "histories_per_node": 12,
+      "portfolio_peak_states": 768,
+      "truth_in_component_set": true,
+      "truth_in_proposal": true
+    },
+    {
+      "adaptive_expanded": true,
+      "artifact_presence_status": "h1_added",
+      "histories_per_node": 16,
+      "portfolio_peak_states": 768,
+      "truth_in_component_set": true,
+      "truth_in_proposal": true
+    }
+  ],
+  "posthoc_minimum_truth_recovery_histories": 6,
+  "reserved_heldout_opened": false,
+  "v21f4t_reclassified": false,
+  "v21g_authorized": false
+}
