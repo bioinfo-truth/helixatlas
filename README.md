@@ -914,3 +914,13 @@ and fresh no-target, systematic-error and heterogeneous-chimera H1 counts were
 realized peaks of 597--757, motivating a separately frozen saturation-triggered
 adaptive confirmation. V21g remains blocked. See
 `docs/kmer-sphere-v21f4r-fragment-aware-frontier-findings.md`.
+
+V21f4s prospectively froze that saturation trigger within the revealed
+development stage: run the fragment-aware frontier at 512 states and rerun once
+at 768 only when the initial frontier reaches its cap. Only 3/91 instances
+triggered expansion; they recovered all three remaining misses, lifting the six
+known beam-pruned cases to 6/6 while retaining all 36 prior truth frontiers and
+the H0-inclusive component repair. Fresh no-target, systematic-error and chimera
+controls remained at 0/16 H1 each, with zero false unique calls. All frozen gates
+passed, authorizing a separately frozen fresh-locus validation but not V21g.
+See `docs/kmer-sphere-v21f4s-adaptive-frontier-findings.md`.

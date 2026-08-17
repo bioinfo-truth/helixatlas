@@ -257,3 +257,59 @@ def propose_fragment_aware_frontier(
         "portfolio_peak_states": peak_states,
         "reference_candidate_count": 0,
     }
+
+
+def propose_adaptive_fragment_frontier(
+    pairs: list[PairObservation],
+    entrance: str,
+    exit_node: str,
+    residual_config: ResidualPathConfig,
+    initial_config: FragmentFrontierConfig | None = None,
+    expanded_config: FragmentFrontierConfig | None = None,
+) -> dict:
+    """Expand a saturated fragment frontier once, without consulting truth.
+
+    Saturation is defined operationally: the retained state count reaches the
+    configured initial beam width at any step.  Candidate identity, rank, and
+    downstream presence calls are deliberately absent from the trigger.
+    """
+    initial_config = initial_config or FragmentFrontierConfig()
+    expanded_config = expanded_config or FragmentFrontierConfig(
+        portfolio_beam_width=768,
+        maximum_paths=initial_config.maximum_paths,
+        edge_quota_fraction=initial_config.edge_quota_fraction,
+        coherence_quota_fraction=initial_config.coherence_quota_fraction,
+        fragment_coherence_weight=initial_config.fragment_coherence_weight,
+    )
+    if expanded_config.portfolio_beam_width <= initial_config.portfolio_beam_width:
+        raise ValueError("expanded beam width must exceed the initial beam width")
+
+    initial = propose_fragment_aware_frontier(
+        pairs, entrance, exit_node, residual_config, initial_config
+    )
+    saturated = (
+        initial["portfolio_peak_states"] >= initial_config.portfolio_beam_width
+    )
+    selected = initial
+    total_expanded_states = initial["expanded_states"]
+    if saturated:
+        selected = propose_fragment_aware_frontier(
+            pairs, entrance, exit_node, residual_config, expanded_config
+        )
+        total_expanded_states += selected["expanded_states"]
+
+    return {
+        **selected,
+        "expanded_states": total_expanded_states,
+        "selected_run_expanded_states": selected["expanded_states"],
+        "initial_portfolio_peak_states": initial["portfolio_peak_states"],
+        "adaptive_expanded": saturated,
+        "adaptive_trigger": "initial_frontier_saturated" if saturated else None,
+        "adaptive_run_count": 2 if saturated else 1,
+        "selected_beam_width": (
+            expanded_config.portfolio_beam_width
+            if saturated
+            else initial_config.portfolio_beam_width
+        ),
+        "reference_candidate_count": 0,
+    }
