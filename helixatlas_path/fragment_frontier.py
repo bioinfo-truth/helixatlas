@@ -1,0 +1,259 @@
+"""Fragment-coherent, diversity-preserving path proposals on the k-mer sphere."""
+
+from __future__ import annotations
+
+import math
+from collections import Counter
+from dataclasses import dataclass
+
+from .residual_path import (
+    EdgeKey,
+    ResidualPathConfig,
+    _SphereEdge,
+    _best_path,
+    _observed_graph,
+)
+from .solver import PairObservation
+
+
+@dataclass(frozen=True)
+class FragmentFrontierConfig:
+    portfolio_beam_width: int = 512
+    maximum_paths: int = 256
+    edge_quota_fraction: float = 0.25
+    coherence_quota_fraction: float = 0.50
+    fragment_coherence_weight: float = 1.0
+
+
+@dataclass
+class _FragmentState:
+    node: str
+    path: tuple[str, ...]
+    edge_score: float
+    coherence_score: float
+    node_visits: Counter[str]
+    edge_visits: Counter[EdgeKey]
+    recent_fragments: frozenset[str]
+    route_fragments: frozenset[str]
+    last_specific: bool
+    specific_edges: int
+
+    @property
+    def portfolio_score(self) -> float:
+        return self.edge_score + self.coherence_score
+
+
+def _state_key(state: _FragmentState) -> tuple:
+    return state.node, state.path
+
+
+def _take_unique(
+    selected: list[_FragmentState],
+    candidates: list[_FragmentState],
+    target_count: int,
+) -> None:
+    existing = {_state_key(row) for row in selected}
+    for row in candidates:
+        key = _state_key(row)
+        if key in existing:
+            continue
+        selected.append(row)
+        existing.add(key)
+        if len(selected) >= target_count:
+            break
+
+
+def _portfolio_select(
+    expanded: list[_FragmentState], config: FragmentFrontierConfig
+) -> list[_FragmentState]:
+    width = config.portfolio_beam_width
+    edge_quota = max(1, round(width * config.edge_quota_fraction))
+    coherence_quota = max(1, round(width * config.coherence_quota_fraction))
+    edge_order = sorted(
+        expanded,
+        key=lambda row: (row.edge_score, row.coherence_score, row.node, row.path),
+        reverse=True,
+    )
+    coherence_order = sorted(
+        expanded,
+        key=lambda row: (row.portfolio_score, row.coherence_score, row.edge_score, row.path),
+        reverse=True,
+    )
+    selected: list[_FragmentState] = []
+    _take_unique(selected, edge_order, min(width, edge_quota))
+    _take_unique(selected, coherence_order, min(width, len(selected) + coherence_quota))
+
+    # Reserve one route per observed fragment signature. This keeps a coherent
+    # low-depth walk alive when high-depth/error recombinants dominate one scalar
+    # edge objective.
+    best_by_route: dict[tuple[str, ...], _FragmentState] = {}
+    for row in coherence_order:
+        signature = tuple(sorted(row.route_fragments))
+        previous = best_by_route.get(signature)
+        if previous is None or (
+            row.portfolio_score, row.edge_score, row.path
+        ) > (
+            previous.portfolio_score, previous.edge_score, previous.path
+        ):
+            best_by_route[signature] = row
+    route_order = sorted(
+        best_by_route.values(),
+        key=lambda row: (row.portfolio_score, row.edge_score, row.path),
+        reverse=True,
+    )
+    _take_unique(selected, route_order, width)
+    _take_unique(selected, coherence_order, width)
+    return selected[:width]
+
+
+def _fragment_path_frontier(
+    graph: dict[str, dict[str, _SphereEdge]],
+    entrance: str,
+    exit_node: str,
+    major_edges: set[EdgeKey],
+    residual_config: ResidualPathConfig,
+    frontier_config: FragmentFrontierConfig,
+) -> tuple[list[dict], int, int]:
+    states = [
+        _FragmentState(
+            entrance,
+            (entrance,),
+            0.0,
+            0.0,
+            Counter({entrance: 1}),
+            Counter(),
+            frozenset(),
+            frozenset(),
+            False,
+            0,
+        )
+    ]
+    expanded_states = 0
+    peak_states = 1
+    for step in range(residual_config.path_edges):
+        expanded: list[_FragmentState] = []
+        for state in states:
+            for successor, observed in graph.get(state.node, {}).items():
+                edge = (state.node, successor)
+                if state.node_visits[successor] >= residual_config.maximum_node_visits:
+                    continue
+                if state.edge_visits[edge] >= residual_config.maximum_edge_visits:
+                    continue
+                node_visits = state.node_visits.copy()
+                node_visits[successor] += 1
+                edge_visits = state.edge_visits.copy()
+                edge_visits[edge] += 1
+                if step + 1 - len(edge_visits) > residual_config.maximum_repeat_edges:
+                    continue
+                support = frozenset(observed.fragments)
+                specific = edge not in major_edges
+                if specific:
+                    reward = (
+                        math.log1p(len(support))
+                        if len(support) >= residual_config.minimum_replicated_edge_fragments
+                        else -residual_config.singleton_edge_penalty
+                    )
+                else:
+                    reward = 1e-6 * math.log1p(len(support))
+                overlap = support & state.recent_fragments
+                coherence_gain = (
+                    frontier_config.fragment_coherence_weight * math.log1p(len(overlap))
+                    if specific or state.last_specific
+                    else 0.0
+                )
+                route = state.route_fragments | support if specific else state.route_fragments
+                expanded.append(_FragmentState(
+                    successor,
+                    state.path + (successor,),
+                    state.edge_score + reward,
+                    state.coherence_score + coherence_gain,
+                    node_visits,
+                    edge_visits,
+                    support,
+                    route,
+                    specific,
+                    state.specific_edges + int(specific),
+                ))
+        expanded_states += len(expanded)
+        if not expanded:
+            states = []
+            break
+        states = _portfolio_select(expanded, frontier_config)
+        peak_states = max(peak_states, len(states))
+    completed = [row for row in states if row.node == exit_node]
+    by_sequence = {}
+    for state in completed:
+        sequence = entrance + "".join(node[-1] for node in state.path[1:])
+        by_sequence[sequence] = {
+            "sequence": sequence,
+            "edges": list(zip(state.path[:-1], state.path[1:], strict=True)),
+            "edge_score": state.edge_score,
+            "fragment_coherence_score": state.coherence_score,
+            "proposal_score": state.portfolio_score,
+            "specific_edges": state.specific_edges,
+            "route_fragment_count": len(state.route_fragments),
+            "paired_score_posterior": 0.0,
+        }
+    rows = sorted(
+        by_sequence.values(),
+        key=lambda row: (
+            row["proposal_score"], row["fragment_coherence_score"], row["edge_score"],
+            row["sequence"],
+        ),
+        reverse=True,
+    )
+    return rows[: frontier_config.maximum_paths], expanded_states, peak_states
+
+
+def propose_fragment_aware_frontier(
+    pairs: list[PairObservation],
+    entrance: str,
+    exit_node: str,
+    residual_config: ResidualPathConfig,
+    frontier_config: FragmentFrontierConfig | None = None,
+) -> dict:
+    """Return a bounded observed path frontier plus the H0 path component."""
+    frontier_config = frontier_config or FragmentFrontierConfig()
+    if frontier_config.portfolio_beam_width < 4:
+        raise ValueError("portfolio beam width must be at least four")
+    if frontier_config.maximum_paths < 1:
+        raise ValueError("maximum_paths must be positive")
+    graph = _observed_graph(pairs, residual_config)
+    major, major_states = _best_path(
+        graph,
+        entrance,
+        exit_node,
+        residual_config,
+        lambda _edge, observed: math.log1p(len(observed.fragments)),
+    )
+    if major is None:
+        return {
+            "status": "non_identifiable",
+            "reason": "no_complete_major_path",
+            "major_path": None,
+            "rows": [],
+            "expanded_states": major_states,
+            "portfolio_peak_states": 0,
+            "reference_candidate_count": 0,
+        }
+    rows, frontier_states, peak_states = _fragment_path_frontier(
+        graph,
+        entrance,
+        exit_node,
+        set(major["edges"]),
+        residual_config,
+        frontier_config,
+    )
+    rows = [row for row in rows if row["sequence"] != major["sequence"]]
+    for rank, row in enumerate(rows, 1):
+        row["proposal_rank"] = rank
+    return {
+        "status": "proposed" if rows else "non_identifiable",
+        "reason": None if rows else "no_distinct_fragment_coherent_paths",
+        "major_path": major["sequence"],
+        "rows": rows,
+        "path_count": len(rows),
+        "expanded_states": major_states + frontier_states,
+        "portfolio_peak_states": peak_states,
+        "reference_candidate_count": 0,
+    }
