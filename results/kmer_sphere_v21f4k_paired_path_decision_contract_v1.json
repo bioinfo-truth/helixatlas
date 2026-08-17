@@ -1,0 +1,99 @@
+{
+  "authorized_development_accessions": [
+    "GCF_009493705.1",
+    "GCF_019249765.2",
+    "GCF_026015265.1",
+    "GCF_032450655.1",
+    "GCF_051861795.1",
+    "GCF_949820605.1"
+  ],
+  "caller_input_excludes": [
+    "truth_sequence",
+    "reference_candidate_sequences",
+    "source_label",
+    "fragment_start",
+    "realized_insert",
+    "observability",
+    "sample_type"
+  ],
+  "controls": {
+    "broken_links": "rotate complete R2 sequence and quality by half the cell pair count",
+    "matched_no_target": true,
+    "proposal": "sorted unlinked mate multiset; invariant to R1/R2 permutation"
+  },
+  "experiment": "kmer_sphere_v21f4k_paired_path_decision",
+  "experimental_unit": "source genome; three-block mechanistic pilot",
+  "fixed_pair_model": {
+    "insert_mean_and_sd": "frozen per library geometry",
+    "mapping_kmer": 21,
+    "maximum_insert_z": 3.0,
+    "maximum_joint_placements": 32,
+    "minimum_compatible_specific_fragments": 2,
+    "minimum_mapping_kmers": 3,
+    "missing_geometry_penalty": 1.0,
+    "pair_linkage_weight": 1.0,
+    "parameter_grid": null,
+    "placement_ambiguity_penalty": 0.25,
+    "read_length": 150,
+    "scoring_flank_bases": 120
+  },
+  "fixed_residual_model": {
+    "beam_width": 128,
+    "fallback_base_error_rate": 0.01,
+    "kmer": 21,
+    "maximum_edge_visits": 5,
+    "maximum_node_visits": 6,
+    "maximum_repeat_edges": 40,
+    "minimum_net_gain": 0.0,
+    "minimum_replicated_edge_fragments": 2,
+    "minimum_residual_fragments": 2,
+    "path_edges": 340,
+    "singleton_edge_penalty": 0.25
+  },
+  "gates": {
+    "deterministic": true,
+    "maximum_expanded_states": 250000,
+    "maximum_no_target_h1_calls": 0,
+    "maximum_peak_rss_gib": 2.0,
+    "minimum_correct_compatible_over_broken": 2,
+    "minimum_correct_h1_calls": 2,
+    "minimum_correct_linkage_over_broken": 3,
+    "minimum_exact_truth_proposals": 2,
+    "pairing_invariant_proposals": 3,
+    "positive_distinct_proposals": 3,
+    "zero_reference_candidates": true
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/35",
+  "matched_no_target_cell_ids": [
+    "GCF_009493705.1:GCF_009493705.1_substitution:abutting:no_target:2026081505",
+    "GCF_026015265.1:GCF_026015265.1_tandem_repeat:gapped_narrow:no_target:2026081505",
+    "GCF_051861795.1:GCF_051861795.1_donor_segment:gapped_wide:no_target:2026081505"
+  ],
+  "positive_cell_ids": [
+    "GCF_009493705.1:GCF_009493705.1_substitution:abutting:two_strain:2026081505",
+    "GCF_026015265.1:GCF_026015265.1_tandem_repeat:gapped_narrow:two_strain:2026081505",
+    "GCF_051861795.1:GCF_051861795.1_donor_segment:gapped_wide:two_strain:2026081505"
+  ],
+  "schema_version": 1,
+  "scope": "same three positive mechanism blocks and matched no-target controls as V21f4j",
+  "sealed_reserved_heldout_accessions": [
+    "GCF_009494035.1",
+    "GCF_024329865.1",
+    "GCF_036938015.1",
+    "GCF_040097505.1",
+    "GCF_052064705.1",
+    "GCF_949820615.1"
+  ],
+  "seed": 2026081801,
+  "source_artifacts": {
+    "docs/kmer-sphere-v21f4k-paired-path-decision-preregistration.md": "89ac616ae68913fc32eff465c798e522aad1da779cf377c559ec2a15d5827a46",
+    "helixatlas_path/paired_residual.py": "e593d1e70042cc79c3ef3d256d3496b1cf41710f624eab990959d027db3f19b6",
+    "results/kmer_sphere_v21b_observable_benchmark_contract.json": "50cfa6f1f6c222c385ba186aaf43d6fd01ca32b5ae565ed9967467cce6937477",
+    "results/kmer_sphere_v21f3_pair_constraint_contract.json": "5e8bf4701475a56aad89b3e999a040a5918272061d468d7b0f9e9fcc918439df",
+    "results/kmer_sphere_v21f4j_residual_path_pursuit.json": "20c1c34c8d189cab3c60fe7e85b6dcf94e023fb4d958d181adbba4446b190d61",
+    "results/kmer_sphere_v21f4j_residual_path_pursuit_contract.json": "de447d76d1dccef8dec96d561003eefc22a1df28c8e070323ab2e04501b6499e"
+  },
+  "status": "frozen_before_development_outcomes",
+  "stopping_rule": "full pass authorizes only a separately frozen H0-identifiable-null expansion",
+  "technical_seed": 2026081505
+}
