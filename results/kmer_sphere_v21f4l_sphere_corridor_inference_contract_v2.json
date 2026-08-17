@@ -1,0 +1,126 @@
+{
+  "amendment": {
+    "parameters_or_gates_changed": false,
+    "prior_result_retained": "results/kmer_sphere_v21f4l_sphere_corridor_inference_v1.json",
+    "reason": "zero-mass entropy continuity and enforce frozen presence-before-identity boundary",
+    "supersedes": "results/kmer_sphere_v21f4l_sphere_corridor_inference_contract_v1.json"
+  },
+  "authorized_development_accessions": [
+    "GCF_009493705.1",
+    "GCF_019249765.2",
+    "GCF_026015265.1",
+    "GCF_032450655.1",
+    "GCF_051861795.1",
+    "GCF_949820605.1"
+  ],
+  "caller_input_excludes": [
+    "truth_sequence",
+    "reference_candidate_sequences",
+    "source_label",
+    "fragment_start",
+    "realized_insert",
+    "observability",
+    "sample_type",
+    "permutation_or_broken_link_control"
+  ],
+  "experiment": "kmer_sphere_v21f4l_sphere_corridor_inference",
+  "experimental_unit": "source genome; three-block mechanism pilot",
+  "fixed_corridor_model": {
+    "alternate_fractions": [
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.4
+    ],
+    "insert_mean_and_sd": "fixed per geometry",
+    "mapping_kmer": 21,
+    "maximum_joint_placements": 32,
+    "maximum_paths": 64,
+    "minimum_mapping_kmers": 3,
+    "missing_log_likelihood": -6.0,
+    "pair_score_weight": 1.0,
+    "parameter_grid": null,
+    "read_length": 150,
+    "scoring_flank_bases": 120
+  },
+  "fixed_residual_model": {
+    "beam_width": 128,
+    "fallback_base_error_rate": 0.01,
+    "kmer": 21,
+    "maximum_edge_visits": 5,
+    "maximum_node_visits": 6,
+    "maximum_repeat_edges": 40,
+    "minimum_net_gain": 0.0,
+    "minimum_replicated_edge_fragments": 2,
+    "minimum_residual_fragments": 2,
+    "path_edges": 340,
+    "singleton_edge_penalty": 0.25
+  },
+  "gates": {
+    "deterministic": true,
+    "donor_effective_path_compression": true,
+    "maximum_active_paths": 64,
+    "maximum_expanded_states": 250000,
+    "maximum_no_target_pair_reports": 0,
+    "maximum_peak_rss_gib": 2.0,
+    "minimum_all_over_one_pair_evidence": 2,
+    "minimum_effective_path_compressions": 2,
+    "minimum_truth_posterior_increases": 2,
+    "minimum_truth_top_paths": 2,
+    "truth_in_frontier": 3,
+    "truth_rank_nonworsening": 3,
+    "zero_reference_candidates": true
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/35",
+  "matched_no_target_cell_ids": [
+    "GCF_009493705.1:GCF_009493705.1_substitution:abutting:no_target:2026081505",
+    "GCF_026015265.1:GCF_026015265.1_tandem_repeat:gapped_narrow:no_target:2026081505",
+    "GCF_051861795.1:GCF_051861795.1_donor_segment:gapped_wide:no_target:2026081505"
+  ],
+  "pair_order": "SHA256(seed:R1:R2); caller-visible and source-label independent",
+  "pair_prefixes": [
+    1,
+    2,
+    4,
+    8,
+    "all"
+  ],
+  "positive_cell_ids": [
+    "GCF_009493705.1:GCF_009493705.1_substitution:abutting:two_strain:2026081505",
+    "GCF_026015265.1:GCF_026015265.1_tandem_repeat:gapped_narrow:two_strain:2026081505",
+    "GCF_051861795.1:GCF_051861795.1_donor_segment:gapped_wide:two_strain:2026081505"
+  ],
+  "process_control": {
+    "all_pairs_truth_evidence_exceeds_one_pair": true,
+    "maximum_paired_effective_paths": 1.5,
+    "minimum_edge_effective_paths": 2.5,
+    "truth_paired_rank": 1,
+    "two_bubble_active_paths": 3
+  },
+  "schema_version": 1,
+  "scope": "three fixed positive mechanism cells and matched no-target controls",
+  "sealed_reserved_heldout_accessions": [
+    "GCF_009494035.1",
+    "GCF_024329865.1",
+    "GCF_036938015.1",
+    "GCF_040097505.1",
+    "GCF_052064705.1",
+    "GCF_949820615.1"
+  ],
+  "seed": 2026081803,
+  "source_artifacts": {
+    "docs/kmer-sphere-v21f4l-sphere-corridor-inference-amendment-v2.md": "b01192ce15b0f5a07f7c58fa948c97f766a2850e7bc4e0d9097ebbffac8a600c",
+    "docs/kmer-sphere-v21f4l-sphere-corridor-inference-preregistration.md": "c569eba87ede74e71fa06a7a71bd9021911f413d3db34c68159e0bbd8c483262",
+    "helixatlas_path/corridor.py": "e209ea7241c29919c4ca5ecf153613fe88be64bdd4e56d8a68d408057e4c8c6a",
+    "results/kmer_sphere_v21b_observable_benchmark_contract.json": "50cfa6f1f6c222c385ba186aaf43d6fd01ca32b5ae565ed9967467cce6937477",
+    "results/kmer_sphere_v21f3_pair_constraint_contract.json": "5e8bf4701475a56aad89b3e999a040a5918272061d468d7b0f9e9fcc918439df",
+    "results/kmer_sphere_v21f4k_paired_path_decision_contract_v2.json": "3c6448606846d6e61be8a38deadcb09efe8f256f41d9a04db9d8ad6e3c8ed8da",
+    "results/kmer_sphere_v21f4k_paired_path_decision_v2.json": "a0e8d517e7bcbcefdcaff5f9fd5770addec6d00c94d07b049c0fe53dd15d7420",
+    "results/kmer_sphere_v21f4l_sphere_corridor_inference_contract_v1.json": "ace6b27d0e2a05a2023b1a744acad4b11de1329b93920016f446cd2a05e02152",
+    "results/kmer_sphere_v21f4l_sphere_corridor_inference_v1.json": "8c0430b80ed7aa4fa1f855382d2889e00b21b9a97057d2b906b7162825fcb598"
+  },
+  "status": "frozen_before_development_outcomes",
+  "stopping_rule": "pass authorizes only a separately frozen H0-identifiable expansion and incremental corridor beam",
+  "technical_seed": 2026081505
+}

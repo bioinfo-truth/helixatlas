@@ -818,3 +818,16 @@ than the four correct informative fragments.  This establishes paired reads as
 probabilistic sphere-path evidence but not a guarantee against every permutation;
 the next test must calibrate correct linkage against a conditional permutation-null
 distribution.  See `docs/kmer-sphere-v21f4k-paired-path-decision-findings.md`.
+
+V21f4l then removed the broken/permutation comparison and directly measured how
+joint physical-pair likelihood contracts a candidate-free observed sphere-path
+frontier. A two-bubble process control fell from 3.00 effective paths to 1.00. The
+substitution block fell from 61.05 to 1.00 and donor / gapped-wide from 57.29 to
+1.00; in both, truth posterior exceeded 0.9999998 and truth remained rank 1.
+Tandem repeat also compressed from 31.10 to 2.21, but probability concentrated on
+two paths differing from truth by two bases, moving truth from rank 1 to 12. The
+complete gate therefore failed while directly confirming the multi-pair compression
+mechanism in 2/3 cases. Attribution indicates same-read path proposal and scoring
+overfit repeat-region errors; the next remedy is cross-fitted column generation and
+residual-block description length, not a permutation null. See
+`docs/kmer-sphere-v21f4l-sphere-corridor-inference-findings.md`.
