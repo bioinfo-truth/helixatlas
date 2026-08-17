@@ -202,6 +202,14 @@ so the frozen null-safety gate fails. The identity signal is retained, but ranke
 implementation waits for a small matched-null relative-margin audit. See the
 [V21f4h findings](docs/kmer-sphere-v21f4h-edge-equivalence-audit-findings.md).
 
+V21f4i projects those same fixed truth/competitor pairs onto three matched
+no-target controls. All positive margins remain positive, but 0/3 exceed their
+matched null envelope; the maximum absolute null margin is 1.00. Pairwise-exclusive
+edges frequently belong to the major background, so candidate identity and strain
+presence must be separate gates. The next design must condition edge evidence on a
+major basin plus empirical null before using the V21f4h identity margin. See the
+[V21f4i findings](docs/kmer-sphere-v21f4i-matched-null-margin-findings.md).
+
 ## Run
 
 ```bash
