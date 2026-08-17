@@ -937,3 +937,18 @@ H1 counts were 0/32, 0/16 and 0/16. One proposal miss remained absent even under
 post-hoc 4096-state widening. V21g therefore remains sealed; the next step is an
 evidence-observability/estimand audit rather than weakening presence criteria.
 See `docs/kmer-sphere-v21f4t-fresh-locus-validation-findings.md`.
+
+V21f4u separated path-observable from presence-observable truth labels and tested
+bounded history preservation at reconverged sphere nodes. On revealed V21f4t
+data, three histories per node recovered the known miss, lifted complete-edge
+proposal recall from 30/31 to 31/31, lost no prior truth paths, added no false H1
+identity, and preserved all artifact controls. A frozen 48-cell fresh-seed
+confirmation nevertheless failed proposal recall at 8/9 versus a 0.90 floor; all
+other gates passed, including presence-observable H1 coverage 4/5, conditional
+component truth 4/4, presence-unobservable H1 0, and no-target/systematic/chimera
+H1 counts of 0/8 each. Post-hoc attribution found the fresh miss required at
+least six histories; quotas four and five produced a wrong H1 component before
+truth entered at six. This motivates local reconvergence-adaptive history
+escalation plus a component-stability/search-completeness certificate, not a
+larger fixed global beam. V21g remains sealed. See
+`docs/kmer-sphere-v21f4u-evidence-observability-findings.md`.

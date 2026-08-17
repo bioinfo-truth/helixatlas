@@ -10,6 +10,7 @@ from kmer_sphere_v21f4u_evidence_observability import (
     CONTRACT_SHA256,
     DEVELOPMENT,
 )
+from kmer_sphere_v21f4u_evidence_observability_attribution import ATTRIBUTION
 
 
 class V21f4uEvidenceObservabilityTests(unittest.TestCase):
@@ -47,6 +48,15 @@ class V21f4uEvidenceObservabilityTests(unittest.TestCase):
         self.assertEqual(len(result["rows"]), 48)
         self.assertFalse(result["v21f4t_reclassified"])
         self.assertFalse(result["reserved_heldout_opened"])
+
+    def test_attribution_keeps_failure_and_localizes_history_boundary(self) -> None:
+        audit = json.loads(ATTRIBUTION.read_text())
+        self.assertFalse(audit["frozen_confirmation_passed"])
+        self.assertEqual(audit["failed_frozen_gates"], ["path_observable_proposal_recall"])
+        self.assertEqual(audit["posthoc_minimum_truth_recovery_histories"], 6)
+        self.assertEqual(audit["posthoc_false_h1_history_quotas"], [4, 5])
+        self.assertFalse(audit["v21g_authorized"])
+        self.assertFalse(audit["reserved_heldout_opened"])
 
 
 if __name__ == "__main__":
