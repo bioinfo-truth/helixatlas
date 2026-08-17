@@ -952,3 +952,18 @@ truth entered at six. This motivates local reconvergence-adaptive history
 escalation plus a component-stability/search-completeness certificate, not a
 larger fixed global beam. V21g remains sealed. See
 `docs/kmer-sphere-v21f4u-evidence-observability-findings.md`.
+
+V21f4v replaced the fixed history quota with a truth-blind bounded-stability
+certificate. A saturated frontier with observed node reconvergence follows a
+frozen 3-to-6-to-8 history schedule; H1 is emitted only when the final two caller
+states have the same complete component hash set, otherwise the caller returns
+`search_incomplete_ambiguous`. Both revealed proposal misses recovered and were
+stable at six/eight histories, improving the revealed V21f4u path-observable
+proposal recall from 8/9 to 9/9 without control H1. The frozen 48-cell fresh-seed
+confirmation passed all gates: proposal recall 10/10, presence-observable H1
+coverage and conditional identity 6/6, and no-target/systematic/chimera H1 0/8
+each. However, no fresh cell activated the escalation branch, so the pass proves
+non-regression and certificate safety but does not independently replicate
+adaptive recovery. A geometry-blocked fresh-locus confirmation is required;
+V21g remains sealed. See
+`docs/kmer-sphere-v21f4v-adaptive-history-certificate-findings.md`.
