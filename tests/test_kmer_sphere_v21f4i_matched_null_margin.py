@@ -4,7 +4,11 @@ import json
 import unittest
 
 from kmer_sphere_v21b_observable_benchmark import sha256
-from kmer_sphere_v21f4i_matched_null_margin import CONTRACT, CONTRACT_SHA256
+from kmer_sphere_v21f4i_matched_null_margin import (
+    CONTRACT,
+    CONTRACT_SHA256,
+    DEVELOPMENT,
+)
 
 
 class V21f4iMatchedNullMarginTests(unittest.TestCase):
@@ -19,6 +23,17 @@ class V21f4iMatchedNullMarginTests(unittest.TestCase):
                 contract["sealed_reserved_heldout_accessions"]
             )
         )
+
+    def test_matched_null_blocks_ranker_authorization(self) -> None:
+        result = json.loads(DEVELOPMENT.read_text())
+        self.assertFalse(result["passed"])
+        self.assertFalse(result["same_case_ranker_authorized"])
+        self.assertFalse(result["reserved_heldout_opened"])
+        self.assertTrue(result["gates"]["positive_margins"])
+        self.assertTrue(result["gates"]["v21f4h_reproduction"])
+        self.assertFalse(result["gates"]["matched_separation"])
+        self.assertFalse(result["gates"]["global_complete_separation"])
+        self.assertFalse(result["gates"]["null_envelope"])
 
 
 if __name__ == "__main__":
