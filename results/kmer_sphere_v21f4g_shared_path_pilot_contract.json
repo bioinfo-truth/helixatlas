@@ -1,0 +1,77 @@
+{
+  "authorized_development_accessions": [
+    "GCF_009493705.1",
+    "GCF_019249765.2",
+    "GCF_026015265.1",
+    "GCF_032450655.1",
+    "GCF_051861795.1",
+    "GCF_949820605.1"
+  ],
+  "caller_input_excludes": [
+    "truth_sequence",
+    "source_label",
+    "fragment_start",
+    "realized_insert",
+    "observability",
+    "candidate_rank",
+    "V21f4g outcome"
+  ],
+  "experiment": "kmer_sphere_v21f4g_shared_path_pilot",
+  "experimental_unit": "source genome; stage A is mechanistic and not a performance estimate",
+  "fixed_model": {
+    "candidate_fragment_set": "same deduplicated pairs for every candidate",
+    "common_flank_bases_per_side": 120,
+    "major_path": "bounded candidate zero; depth-leading and truth-blind",
+    "mapping_kmer": 21,
+    "maximum_insert_z": 3.0,
+    "minimum_shared_fragment_support": 2,
+    "parameter_grid": null,
+    "path_component": "largest overlap-connected set of compatible fragment intervals"
+  },
+  "gates": {
+    "candidate_fragment_fairness": true,
+    "deterministic": true,
+    "maximum_peak_rss_gib": 2.0,
+    "maximum_strong_no_target_chains": 0,
+    "minimum_baseline_nonregression_cases": 2,
+    "minimum_correct_over_broken_cases": 2,
+    "minimum_matched_null_separation_cases": 2,
+    "minimum_multifragment_truth_cases": 2,
+    "minimum_strict_rank_improvement_cases": 1,
+    "minimum_top3_truth_cases": 2,
+    "positive_cases": 3
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/35",
+  "matched_no_target_cell_ids": [
+    "GCF_009493705.1:GCF_009493705.1_substitution:abutting:no_target:2026081505",
+    "GCF_026015265.1:GCF_026015265.1_tandem_repeat:gapped_narrow:no_target:2026081505",
+    "GCF_019249765.2:GCF_019249765.2_donor_segment:gapped_wide:no_target:2026081505"
+  ],
+  "positive_cell_ids": [
+    "GCF_009493705.1:GCF_009493705.1_substitution:abutting:two_strain:2026081505",
+    "GCF_026015265.1:GCF_026015265.1_tandem_repeat:gapped_narrow:two_strain:2026081505",
+    "GCF_019249765.2:GCF_019249765.2_donor_segment:gapped_wide:two_strain:2026081505"
+  ],
+  "schema_version": 1,
+  "scope": "three positive mechanism cases plus three matched no-target controls",
+  "sealed_reserved_heldout_accessions": [
+    "GCF_009494035.1",
+    "GCF_024329865.1",
+    "GCF_036938015.1",
+    "GCF_040097505.1",
+    "GCF_052064705.1",
+    "GCF_949820615.1"
+  ],
+  "seed": 2026081702,
+  "source_artifacts": {
+    "docs/kmer-sphere-v21f4g-shared-path-pilot-preregistration.md": "c07bc3ea8d182980507f0012e4c7a3ac8c657ebe3c56ce520312d1aafb1a1919",
+    "helixatlas_path/shared_path.py": "0ae68fbf3655663397d5a26a44abd0843ab767ba7ed081525cac94326d9dc22b",
+    "results/kmer_sphere_v21b_observable_benchmark_contract.json": "50cfa6f1f6c222c385ba186aaf43d6fd01ca32b5ae565ed9967467cce6937477",
+    "results/kmer_sphere_v21f3_pair_constraint_contract.json": "5e8bf4701475a56aad89b3e999a040a5918272061d468d7b0f9e9fcc918439df",
+    "results/kmer_sphere_v21f4f_relative_linkage_contract.json": "617319e6ecc0c3e8a5307243be1ed1456364a0c9eba23c5025248e1ff2252c38",
+    "results/kmer_sphere_v21f4f_relative_linkage_development.json": "069433cbf57af5e5a62fad31661ae414eb64acdc41b05d9c64ed999c52130dc9"
+  },
+  "status": "frozen_before_stage_a_outcomes",
+  "stopping_rule": "stop after stage A; a full pass only authorizes a separately frozen stage B",
+  "technical_seed": 2026081505
+}

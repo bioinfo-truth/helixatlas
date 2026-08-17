@@ -32,6 +32,7 @@ from .likelihood import (
     score_candidate_fair_paths,
     score_candidate_fair_set,
 )
+from .shared_path import score_shared_path_chains
 
 __all__ = [
     "PairObservation",
@@ -62,6 +63,7 @@ __all__ = [
     "score_secondary_candidates",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
+    "score_shared_path_chains",
     "simulate_pairs",
 ]
 __version__ = "0.1.0"
