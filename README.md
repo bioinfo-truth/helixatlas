@@ -885,3 +885,18 @@ was retained in every top set and exact representative recovery rose from 25 to
 34; 31 outputs honestly remained multi-explanation. This targeted development
 pass authorizes a separately frozen fresh-locus validation, not V21g or production
 qualification. See `docs/kmer-sphere-v21f4p-block-aware-classes-findings.md`.
+
+V21f4q prospectively tested that frozen stack on four different public genomes,
+eight newly checksum-selected loci, 96 positives and 64 controls. The conjunctive
+validation failed: complete-observable genome-locus macro presence and exact
+representative rates passed at 0.895 and 0.811, but top-set recovery was 0.832,
+one of 32 matched no-targets emitted H1, and one of 16 adversarial systematic-error
+controls became false unique. Attribution was sharply localized. Conditional on
+H1, top-set truth was 36/38 and exact recovery 35/38; all seven top-set misses had
+truth absent from the residual frontier. Six were recovered by a post-hoc wider
+beam diagnostic, while one truth path had been selected as H0 and excluded from
+the residual identity set. More importantly, all 16 fixed-cycle error controls
+triggered H1, showing that three linked changes on one fragment can propose a path
+but cannot by themselves prove biological strain presence. V21g remains blocked
+and its six reserved genomes remain sealed. See
+`docs/kmer-sphere-v21f4q-fresh-validation-findings.md`.

@@ -1,0 +1,254 @@
+{
+  "complete_observable_by_factor": {
+    "alternate_depth": {
+      "0.5": {
+        "complete_cells": 13,
+        "exact_representative": 6,
+        "presence": 8,
+        "truth_in_top_set": 7
+      },
+      "2.0": {
+        "complete_cells": 30,
+        "exact_representative": 29,
+        "presence": 30,
+        "truth_in_top_set": 29
+      }
+    },
+    "copies": {
+      "3": {
+        "complete_cells": 13,
+        "exact_representative": 12,
+        "presence": 13,
+        "truth_in_top_set": 13
+      },
+      "5": {
+        "complete_cells": 14,
+        "exact_representative": 14,
+        "presence": 14,
+        "truth_in_top_set": 14
+      },
+      "8": {
+        "complete_cells": 16,
+        "exact_representative": 9,
+        "presence": 11,
+        "truth_in_top_set": 9
+      }
+    },
+    "insert_mean": {
+      "220": {
+        "complete_cells": 27,
+        "exact_representative": 20,
+        "presence": 22,
+        "truth_in_top_set": 21
+      },
+      "420": {
+        "complete_cells": 16,
+        "exact_representative": 15,
+        "presence": 16,
+        "truth_in_top_set": 15
+      }
+    },
+    "quality_profile": {
+      "constant": {
+        "complete_cells": 16,
+        "exact_representative": 10,
+        "presence": 11,
+        "truth_in_top_set": 10
+      },
+      "cycle": {
+        "complete_cells": 27,
+        "exact_representative": 25,
+        "presence": 27,
+        "truth_in_top_set": 26
+      }
+    },
+    "topology": {
+      "interrupted": {
+        "complete_cells": 30,
+        "exact_representative": 24,
+        "presence": 25,
+        "truth_in_top_set": 24
+      },
+      "perfect": {
+        "complete_cells": 13,
+        "exact_representative": 11,
+        "presence": 13,
+        "truth_in_top_set": 12
+      }
+    }
+  },
+  "contract_sha256": "0f3027cdac0f10b4deabc6ee2ce4bd45ceaee14f530862e0d86233e7bd10b6c7",
+  "control_attribution": {
+    "chimera": {
+      "evidence_modes": {
+        "single_coherent_only": 1
+      },
+      "h1": 1,
+      "multi_explanation": 1,
+      "resolved": 0
+    },
+    "no_target": {
+      "evidence_modes": {
+        "replicated_only": 1
+      },
+      "h1": 1,
+      "multi_explanation": 1,
+      "resolved": 0
+    },
+    "systematic_error": {
+      "evidence_modes": {
+        "replicated_and_single_coherent": 6,
+        "single_coherent_only": 10
+      },
+      "h1": 16,
+      "multi_explanation": 15,
+      "resolved": 1
+    }
+  },
+  "experiment": "kmer_sphere_v21f4q_fresh_validation_attribution",
+  "frozen_validation_passed": false,
+  "interpretation_boundary": {
+    "systematic_error_control_is_adversarial_not_a_prevalence_estimate": true,
+    "technical_cells_are_nested_not_independent_replicates": true,
+    "wide_beam_is_posthoc_diagnostic_not_a_validated_fix": true
+  },
+  "miss_attribution": {
+    "beam_pruned_truth": 6,
+    "cells": 7,
+    "rows": [
+      {
+        "alternate_depth": 0.5,
+        "attribution": "truth_pruned_by_frozen_beam",
+        "cell_id": "GCF_032490555.1:GCF_032490555.1_v21f4q_1:two_strain:8:interrupted:0.5:220:constant:2026081817",
+        "copies": 8,
+        "frozen_frontier_paths": 0,
+        "frozen_major_is_truth": false,
+        "frozen_presence_status": "non_identifiable",
+        "insert_mean": 220,
+        "minimum_truth_edge_fragment_support": 1,
+        "quality_profile": "constant",
+        "singleton_truth_edges": 19,
+        "topology": "interrupted",
+        "truth_in_frozen_frontier": false,
+        "truth_in_wide_frontier": true,
+        "wide_frontier_paths": 19
+      },
+      {
+        "alternate_depth": 0.5,
+        "attribution": "truth_pruned_by_frozen_beam",
+        "cell_id": "GCF_032452695.1:GCF_032452695.1_v21f4q_2:two_strain:8:interrupted:0.5:220:constant:2026081817",
+        "copies": 8,
+        "frozen_frontier_paths": 0,
+        "frozen_major_is_truth": false,
+        "frozen_presence_status": "non_identifiable",
+        "insert_mean": 220,
+        "minimum_truth_edge_fragment_support": 1,
+        "quality_profile": "constant",
+        "singleton_truth_edges": 20,
+        "topology": "interrupted",
+        "truth_in_frozen_frontier": false,
+        "truth_in_wide_frontier": true,
+        "wide_frontier_paths": 13
+      },
+      {
+        "alternate_depth": 0.5,
+        "attribution": "truth_pruned_by_frozen_beam",
+        "cell_id": "GCF_032452695.1:GCF_032452695.1_v21f4q_1:two_strain:8:interrupted:0.5:220:constant:2026081817",
+        "copies": 8,
+        "frozen_frontier_paths": 0,
+        "frozen_major_is_truth": false,
+        "frozen_presence_status": "non_identifiable",
+        "insert_mean": 220,
+        "minimum_truth_edge_fragment_support": 1,
+        "quality_profile": "constant",
+        "singleton_truth_edges": 24,
+        "topology": "interrupted",
+        "truth_in_frozen_frontier": false,
+        "truth_in_wide_frontier": true,
+        "wide_frontier_paths": 11
+      },
+      {
+        "alternate_depth": 0.5,
+        "attribution": "truth_pruned_by_frozen_beam",
+        "cell_id": "GCF_949820655.1:GCF_949820655.1_v21f4q_2:two_strain:8:interrupted:0.5:220:constant:2026081817",
+        "copies": 8,
+        "frozen_frontier_paths": 0,
+        "frozen_major_is_truth": false,
+        "frozen_presence_status": "non_identifiable",
+        "insert_mean": 220,
+        "minimum_truth_edge_fragment_support": 2,
+        "quality_profile": "constant",
+        "singleton_truth_edges": 0,
+        "topology": "interrupted",
+        "truth_in_frozen_frontier": false,
+        "truth_in_wide_frontier": true,
+        "wide_frontier_paths": 15
+      },
+      {
+        "alternate_depth": 2.0,
+        "attribution": "truth_selected_as_h0_major_component",
+        "cell_id": "GCF_949820655.1:GCF_949820655.1_v21f4q_1:two_strain:8:perfect:2.0:420:cycle:2026081818",
+        "copies": 8,
+        "frozen_frontier_paths": 5,
+        "frozen_major_is_truth": true,
+        "frozen_presence_status": "h1_added",
+        "insert_mean": 420,
+        "minimum_truth_edge_fragment_support": 2,
+        "quality_profile": "cycle",
+        "singleton_truth_edges": 0,
+        "topology": "perfect",
+        "truth_in_frozen_frontier": false,
+        "truth_in_wide_frontier": false,
+        "wide_frontier_paths": 5
+      },
+      {
+        "alternate_depth": 0.5,
+        "attribution": "truth_pruned_by_frozen_beam",
+        "cell_id": "GCF_032490555.1:GCF_032490555.1_v21f4q_2:two_strain:8:interrupted:0.5:220:constant:2026081817",
+        "copies": 8,
+        "frozen_frontier_paths": 1,
+        "frozen_major_is_truth": false,
+        "frozen_presence_status": "h1_added",
+        "insert_mean": 220,
+        "minimum_truth_edge_fragment_support": 1,
+        "quality_profile": "constant",
+        "singleton_truth_edges": 19,
+        "topology": "interrupted",
+        "truth_in_frozen_frontier": false,
+        "truth_in_wide_frontier": true,
+        "wide_frontier_paths": 8
+      },
+      {
+        "alternate_depth": 0.5,
+        "attribution": "truth_pruned_by_frozen_beam",
+        "cell_id": "GCF_026095235.1:GCF_026095235.1_v21f4q_1:two_strain:8:interrupted:0.5:220:constant:2026081817",
+        "copies": 8,
+        "frozen_frontier_paths": 0,
+        "frozen_major_is_truth": false,
+        "frozen_presence_status": "non_identifiable",
+        "insert_mean": 220,
+        "minimum_truth_edge_fragment_support": 1,
+        "quality_profile": "constant",
+        "singleton_truth_edges": 55,
+        "topology": "interrupted",
+        "truth_in_frozen_frontier": false,
+        "truth_in_wide_frontier": true,
+        "wide_frontier_paths": 8
+      }
+    ],
+    "truth_absent_after_wide_beam": 0,
+    "truth_selected_as_h0_major_component": 1,
+    "wide_beam_truth_recovered": 6
+  },
+  "reserved_heldout_opened": false,
+  "stage_decomposition": {
+    "complete_observable_cells": 43,
+    "exact_representative": 35,
+    "exact_representative_given_h1": 0.9210526315789473,
+    "presence_h1": 38,
+    "truth_absent_from_frozen_frontier": 7,
+    "truth_in_top_set": 36,
+    "truth_in_top_set_given_h1": 0.9473684210526315
+  },
+  "status": "posthoc_read_only_audit"
+}
