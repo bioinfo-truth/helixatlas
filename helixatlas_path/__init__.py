@@ -54,6 +54,12 @@ from .repeat_generalization import (
 )
 from .residual_blocks import ResidualBlockConfig, score_residual_path_blocks
 from .block_classes import rank_block_aware_classes
+from .fragment_frontier import FragmentFrontierConfig, propose_fragment_aware_frontier
+from .artifact_presence import (
+    ArtifactPresenceConfig,
+    assemble_component_path_set,
+    score_artifact_aware_presence,
+)
 
 __all__ = [
     "PairObservation",
@@ -68,6 +74,8 @@ __all__ = [
     "SphereCorridorConfig",
     "FragmentPathletEmbedding",
     "FragmentLikelihoodConfig",
+    "FragmentFrontierConfig",
+    "ArtifactPresenceConfig",
     "PathletFactors",
     "SpherePathFactors",
     "SphereBranchProjection",
@@ -103,6 +111,9 @@ __all__ = [
     "score_secondary_candidates",
     "score_residual_path_blocks",
     "rank_block_aware_classes",
+    "propose_fragment_aware_frontier",
+    "score_artifact_aware_presence",
+    "assemble_component_path_set",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
     "score_shared_path_chains",

@@ -131,6 +131,12 @@ def _pair_model(
                     row["score"], row["geometry"] == "compatible", -row["orientation"]
                 ),
             )
+            candidate.update({
+                "left_mate": "r1" if orientation == 0 else "r2",
+                "right_mate": "r2" if orientation == 0 else "r1",
+                "left_cycle_reversed": False,
+                "right_cycle_reversed": True,
+            })
             if best is None or candidate["score"] > best["score"]:
                 best = candidate
     return best or {
@@ -139,6 +145,8 @@ def _pair_model(
         "left_read": "", "left_quality": "",
         "right_read": "", "right_quality": "",
         "insert_z": None, "geometry": "non_mapping",
+        "left_mate": None, "right_mate": None,
+        "left_cycle_reversed": False, "right_cycle_reversed": False,
     }
 
 
@@ -160,9 +168,10 @@ def _supported_events(
     major: str,
     left_flank_bases: int,
     block_lookup: dict[int, int],
-) -> tuple[set[int], set[int]]:
+) -> tuple[set[int], set[int], list[dict]]:
     events: set[int] = set()
     blocks: set[int] = set()
+    observations = []
     for side in ("left", "right"):
         start = model[f"{side}_start"]
         read = model[f"{side}_read"]
@@ -175,7 +184,18 @@ def _supported_events(
             if base == candidate[path_position] and base != major[path_position]:
                 events.add(path_position)
                 blocks.add(block_lookup[path_position])
-    return events, blocks
+                cycle = (
+                    len(read) - 1 - read_offset
+                    if model[f"{side}_cycle_reversed"]
+                    else read_offset
+                )
+                observations.append({
+                    "path_position": path_position,
+                    "read_cycle": cycle,
+                    "mate": model[f"{side}_mate"],
+                    "alignment_orientation": model["orientation"],
+                })
+    return events, blocks, observations
 
 
 def _mixture_log_bayes(deltas: list[float], fractions: tuple[float, ...]) -> tuple[float, float]:
@@ -217,7 +237,7 @@ def _score_candidate(
         candidate_model = _pair_model(pair, extended_candidate, config)
         delta = candidate_model["score"] - major_model["score"]
         deltas.append(delta)
-        events, fragment_blocks = _supported_events(
+        events, fragment_blocks, event_observations = _supported_events(
             candidate_model, candidate, major, len(left_flank), lookup
         )
         if delta >= config.minimum_fragment_log_bayes and events:
@@ -230,6 +250,7 @@ def _score_candidate(
                 "block_ids": sorted(fragment_blocks),
                 "geometry": candidate_model["geometry"],
                 "insert_z": candidate_model["insert_z"],
+                "event_observations": event_observations,
             })
     log_bayes, fraction = _mixture_log_bayes(deltas, config.alternate_fractions)
     penalty = len(blocks) * math.log1p(3 * config.path_edges)
