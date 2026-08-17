@@ -858,3 +858,17 @@ cannot be known to be PCR duplicates versus independent molecules without UMI or
 physical-coordinate evidence. V21g remains unauthorized; the next development
 step is sphere-native, multi-pair residual-block assembly at the presence layer.
 See `docs/kmer-sphere-v21f4n-repeat-generalization-findings.md`.
+
+V21f4o replaces per-edge replication at H0/H1 presence with quality-aware
+physical-fragment path blocks over the same candidate-free sphere frontier. A
+frozen four-cell pilot rescued 3/4 old failures with 0/4 matched no-target H1,
+then the full development expansion rescued 9/10, retained all 29/29 previous H1
+calls, and kept no-target H1 at 0/32. Eight of nine rescues came from one fragment
+carrying 10--39 coherent candidate-specific base events; only one used multiple
+specific fragments, so the result supports joint within-fragment path evidence
+more strongly than a multi-pair claim. Presence among completely observable
+development cells improved from 29/39 to 38/39. The unchanged old denoiser raised
+truth-class-top only from 27/39 to 32/39 and exact top remained 25/39, localizing
+the next bottleneck to block-aware equivalence-class ranking and representative
+selection. Reserved heldout remains sealed and V21g remains unauthorized. See
+`docs/kmer-sphere-v21f4o-residual-path-blocks-findings.md`.

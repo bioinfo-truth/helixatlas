@@ -52,6 +52,7 @@ from .repeat_generalization import (
     exact_duplicate_key,
     infer_layered_repeat_state,
 )
+from .residual_blocks import ResidualBlockConfig, score_residual_path_blocks
 
 __all__ = [
     "PairObservation",
@@ -59,6 +60,7 @@ __all__ = [
     "ResidualPathConfig",
     "RepeatStateConfig",
     "RepeatGeneralizationConfig",
+    "ResidualBlockConfig",
     "CandidatePathSet",
     "SimulatedFragment",
     "SolverConfig",
@@ -98,6 +100,7 @@ __all__ = [
     "repeat_flow_evidence",
     "denoise_sphere_frontier",
     "score_secondary_candidates",
+    "score_residual_path_blocks",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
     "score_shared_path_chains",
