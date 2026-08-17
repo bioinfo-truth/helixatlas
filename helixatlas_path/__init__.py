@@ -33,6 +33,7 @@ from .likelihood import (
     score_candidate_fair_set,
 )
 from .shared_path import score_shared_path_chains
+from .edge_audit import compare_candidate_edge_evidence
 
 __all__ = [
     "PairObservation",
@@ -48,6 +49,7 @@ __all__ = [
     "build_fragment_pathlet_embedding",
     "build_sphere_pathlet_graph",
     "candidate_fragment_similarity",
+    "compare_candidate_edge_evidence",
     "candidate_pathlet_diagnostics",
     "factor_candidate_similarity",
     "factor_path_continuity",
