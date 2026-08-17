@@ -843,3 +843,18 @@ unique, bounded, and theoretically multi-explanation outputs. This is a one-locu
 mechanism pass, not repeat-caller qualification; multi-locus expansion remains the
 next frozen step. See
 `docs/kmer-sphere-v21f4m-repeat-state-findings.md`.
+
+V21f4n expands that mechanism to four development genomes, eight new loci, 192
+positive cells and 64 matched no-targets spanning repeat copy count, interrupted
+topology, depth, insert geometry, quality profile and seed. The frozen experiment
+failed qualification: truth-class coverage among completely observable cells was
+27/39 in development and 26/48 in internal validation, below 95%. Attribution
+localized most loss before denoising: 29/87 completely observable positives never
+passed H0/H1 presence, while truth remained in a denoised class in all 58/58 H1
+cells and ranked first in 53/58. Specificity stayed 0/64, and all 27 identifiable
+perfect-repeat flow states covered the true copy number. Exact duplicate collapse
+also exposed an unavoidable FASTQ-only identity boundary: byte-identical reads
+cannot be known to be PCR duplicates versus independent molecules without UMI or
+physical-coordinate evidence. V21g remains unauthorized; the next development
+step is sphere-native, multi-pair residual-block assembly at the presence layer.
+See `docs/kmer-sphere-v21f4n-repeat-generalization-findings.md`.
