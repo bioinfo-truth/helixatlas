@@ -35,9 +35,11 @@ from .likelihood import (
 from .shared_path import score_shared_path_chains
 from .edge_audit import compare_candidate_edge_evidence
 from .residual_path import ResidualPathConfig, pursue_residual_path
+from .paired_residual import PairedResidualConfig, pair_condition_residual_path
 
 __all__ = [
     "PairObservation",
+    "PairedResidualConfig",
     "ResidualPathConfig",
     "CandidatePathSet",
     "SimulatedFragment",
@@ -64,6 +66,7 @@ __all__ = [
     "observability",
     "observations_from_store",
     "paired_path_constraints",
+    "pair_condition_residual_path",
     "reconstruct_secondary_path",
     "score_secondary_candidates",
     "score_candidate_fair_paths",

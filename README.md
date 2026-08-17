@@ -805,3 +805,16 @@ the prototype deduplicates by fragment but does not yet score joint mate order a
 insert geometry.  Two no-targets also abstained before a complete H0 path, so a
 broader specificity claim is not authorized.  See
 `docs/kmer-sphere-v21f4j-residual-path-pursuit-findings.md`.
+
+V21f4k then isolated the information contributed by physical R1/R2 links.  Path
+proposal used a sorted unlinked mate multiset, making major path, residual path and
+edge-only gain exactly invariant to pair permutation; all three proposals still
+equaled truth with zero reference candidates.  Joint mate order and insert scoring
+favored correct links over the fixed broken control in substitution and tandem
+blocks, and retained H1 in 2/3 positives with 0/3 no-target H1 calls.  The frozen
+pilot failed its complete 3/3 linkage gate because the donor / wide-insert broken
+rotation happened to create five plausible fragments with better insert z-scores
+than the four correct informative fragments.  This establishes paired reads as
+probabilistic sphere-path evidence but not a guarantee against every permutation;
+the next test must calibrate correct linkage against a conditional permutation-null
+distribution.  See `docs/kmer-sphere-v21f4k-paired-path-decision-findings.md`.
