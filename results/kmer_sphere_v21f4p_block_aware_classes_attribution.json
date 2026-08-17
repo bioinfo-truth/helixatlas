@@ -1,0 +1,86 @@
+{
+  "development_passed": true,
+  "experiment": "kmer_sphere_v21f4p_block_aware_classes_attribution",
+  "likelihood_floor_sensitivity": {
+    "truth_coverage_by_floor_out_of_38": {
+      "0.01": 38,
+      "0.05": 38,
+      "0.2": 38,
+      "0.5": 37
+    },
+    "worst_truth_class_relative_log_evidence": -1.165675478481262
+  },
+  "non_exact_rows": [
+    {
+      "block_truth_rank": 2,
+      "cell_id": "GCF_019249765.2:GCF_019249765.2_v21f4n_1:two_strain:3:perfect:0.5:220:constant:2026081805",
+      "class_status": "multi_explanation",
+      "top_set_class_count": 1,
+      "top_set_member_count": 4,
+      "truth_block_log_evidence_gap": 1.165675478514089,
+      "truth_class_relative_log_evidence": 0.0
+    },
+    {
+      "block_truth_rank": 2,
+      "cell_id": "GCF_019249765.2:GCF_019249765.2_v21f4n_2:two_strain:5:perfect:2.0:420:constant:2026081806",
+      "class_status": "multi_explanation",
+      "top_set_class_count": 2,
+      "top_set_member_count": 2,
+      "truth_block_log_evidence_gap": 1.165675478481262,
+      "truth_class_relative_log_evidence": -1.165675478481262
+    },
+    {
+      "block_truth_rank": 2,
+      "cell_id": "GCF_009493705.1:GCF_009493705.1_v21f4n_1:two_strain:3:interrupted:2.0:220:constant:2026081806",
+      "class_status": "multi_explanation",
+      "top_set_class_count": 1,
+      "top_set_member_count": 2,
+      "truth_block_log_evidence_gap": 0.0,
+      "truth_class_relative_log_evidence": 0.0
+    },
+    {
+      "block_truth_rank": 3,
+      "cell_id": "GCF_009493705.1:GCF_009493705.1_v21f4n_1:two_strain:3:perfect:2.0:420:cycle:2026081806",
+      "class_status": "multi_explanation",
+      "top_set_class_count": 1,
+      "top_set_member_count": 8,
+      "truth_block_log_evidence_gap": 0.5027687421989597,
+      "truth_class_relative_log_evidence": 0.0
+    }
+  ],
+  "rescue": {
+    "cells": 9,
+    "exact_representative": 7,
+    "top_set_truth": 9
+  },
+  "reserved_heldout_opened": false,
+  "retention": {
+    "cells": 29,
+    "exact_representative": 27,
+    "top_set_truth": 29
+  },
+  "specificity": {
+    "no_target_cells": 32,
+    "no_target_h1": 0
+  },
+  "stage_comparison": {
+    "complete_development_cells": 39,
+    "v21f4n_exact_representative": 25,
+    "v21f4n_presence_h1": 29,
+    "v21f4n_truth_class_top": 27,
+    "v21f4o_exact_representative": 25,
+    "v21f4o_presence_h1": 38,
+    "v21f4o_truth_class_top": 32,
+    "v21f4p_exact_representative": 34,
+    "v21f4p_top_set_truth": 38
+  },
+  "status": "posthoc_read_only_audit",
+  "uncertainty": {
+    "multi_explanation_cells": 31,
+    "resolved_cells": 7,
+    "top_set_member_count_maximum": 12,
+    "top_set_member_count_median": 3.0,
+    "top_set_member_count_minimum": 1,
+    "top_set_two_class_cells": 2
+  }
+}

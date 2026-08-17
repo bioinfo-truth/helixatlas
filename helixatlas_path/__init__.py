@@ -53,6 +53,7 @@ from .repeat_generalization import (
     infer_layered_repeat_state,
 )
 from .residual_blocks import ResidualBlockConfig, score_residual_path_blocks
+from .block_classes import rank_block_aware_classes
 
 __all__ = [
     "PairObservation",
@@ -101,6 +102,7 @@ __all__ = [
     "denoise_sphere_frontier",
     "score_secondary_candidates",
     "score_residual_path_blocks",
+    "rank_block_aware_classes",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
     "score_shared_path_chains",
