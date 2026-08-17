@@ -194,6 +194,14 @@ block existence, not the exact sphere walk within that block. No broader panel w
 opened; the next step is a same-case observed-edge equivalence audit. See the
 [V21f4g findings](docs/kmer-sphere-v21f4g-shared-path-pilot-findings.md).
 
+V21f4h resolves that pilot at directed-edge level. Truth beats the fixed wrong
+competitor in all 3/3 cases with replicated truth-exclusive edges in all 3/3;
+positive relative margins are +18.84 to +61.43. Absolute replicated edges also
+occur in the evaluable no-target control, whose top-runner margin is only +0.27,
+so the frozen null-safety gate fails. The identity signal is retained, but ranker
+implementation waits for a small matched-null relative-margin audit. See the
+[V21f4h findings](docs/kmer-sphere-v21f4h-edge-equivalence-audit-findings.md).
+
 ## Run
 
 ```bash
