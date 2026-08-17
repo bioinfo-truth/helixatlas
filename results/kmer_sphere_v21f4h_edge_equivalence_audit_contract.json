@@ -1,0 +1,83 @@
+{
+  "authorized_development_accessions": [
+    "GCF_009493705.1",
+    "GCF_019249765.2",
+    "GCF_026015265.1",
+    "GCF_032450655.1",
+    "GCF_051861795.1",
+    "GCF_949820605.1"
+  ],
+  "evaluable_no_target_comparisons": [
+    {
+      "cell_id": "GCF_051861795.1:GCF_051861795.1_donor_segment:gapped_wide:no_target:2026081505",
+      "first_sha256": "3d0e64e3e33144b42adb85e82de8eda0a9c94d0bb84609bd3530fb231dfadfc3",
+      "second_sha256": "fc178e800c1579d9af52c41200f3f8b48c4b7d5fe793c3b5a7638fca96365681"
+    }
+  ],
+  "experiment": "kmer_sphere_v21f4h_edge_equivalence_audit",
+  "fixed_model": {
+    "adjacent_transition_bases": 22,
+    "common_flank_bases_per_side": 120,
+    "directed_edge_bases": 21,
+    "edge_weight": 1.0,
+    "minimum_replicated_fragments": 2,
+    "parameter_grid": null,
+    "preference_order": [
+      "weighted exclusive-edge mass",
+      "candidate-only compatible fragments",
+      "mean conditional linkage"
+    ],
+    "transition_weight": 0.5
+  },
+  "gates": {
+    "candidate_fragment_fairness": true,
+    "deterministic": true,
+    "maximum_peak_rss_gib": 2.0,
+    "maximum_strong_no_target_comparisons": 0,
+    "minimum_correct_over_broken_cases": 1,
+    "minimum_edge_separable_cases": 2,
+    "minimum_replicated_truth_cases": 2,
+    "minimum_truth_favored_cases": 2
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/35",
+  "positive_comparisons": [
+    {
+      "cell_id": "GCF_009493705.1:GCF_009493705.1_substitution:abutting:two_strain:2026081505",
+      "competitor_prior_rank": 1,
+      "competitor_sha256": "7cf2f9795c291a19c5a61e9442f4a17be337e0879bc63a1b72002c48ab4f946d",
+      "truth_prior_rank": 9
+    },
+    {
+      "cell_id": "GCF_026015265.1:GCF_026015265.1_tandem_repeat:gapped_narrow:two_strain:2026081505",
+      "competitor_prior_rank": 1,
+      "competitor_sha256": "a24662cfd952f4a366349b0e3e2002ddeff59269dbae89c572c8e2b2cdf7ff60",
+      "truth_prior_rank": 58
+    },
+    {
+      "cell_id": "GCF_051861795.1:GCF_051861795.1_donor_segment:gapped_wide:two_strain:2026081505",
+      "competitor_prior_rank": 2,
+      "competitor_sha256": "083bcc71f192330fa41f74cb18d807a7c276e395805d3f1f0a8cee17743efad1",
+      "truth_prior_rank": 1
+    }
+  ],
+  "schema_version": 1,
+  "scope": "same three V21f4g positive cases and matched no-target controls only",
+  "sealed_reserved_heldout_accessions": [
+    "GCF_009494035.1",
+    "GCF_024329865.1",
+    "GCF_036938015.1",
+    "GCF_040097505.1",
+    "GCF_052064705.1",
+    "GCF_949820615.1"
+  ],
+  "seed": 2026081704,
+  "source_artifacts": {
+    "docs/kmer-sphere-v21f4h-edge-equivalence-audit-preregistration.md": "bd2a4fbb0f0f374be2143fa129a27ffdab3ccd8a46deb722cd10df61ace4c97c",
+    "helixatlas_path/edge_audit.py": "559e429aab752a441d27f7d873c214f67c48380ff7bee526b3e8c5c03e075d49",
+    "results/kmer_sphere_v21f4g_shared_path_pilot.json": "4e5b017397653474dc978c2f71a3dcdaa956c5f5147483429d0c589fb571ffaf",
+    "results/kmer_sphere_v21f4g_shared_path_pilot_contract_v3.json": "85440b9a1f6e8953f3ea72d96ecdebed103847de2b264575a4a057624dffa3e4"
+  },
+  "status": "frozen_before_edge_audit_outcomes",
+  "stopping_rule": "failed audit forbids edge-ranker implementation and any sample expansion",
+  "technical_seed": 2026081505
+}
