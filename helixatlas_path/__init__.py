@@ -46,12 +46,19 @@ from .repeat_state import (
     find_tandem_repeat,
     repeat_flow_evidence,
 )
+from .repeat_generalization import (
+    RepeatGeneralizationConfig,
+    collapse_exact_duplicate_families,
+    exact_duplicate_key,
+    infer_layered_repeat_state,
+)
 
 __all__ = [
     "PairObservation",
     "PairedResidualConfig",
     "ResidualPathConfig",
     "RepeatStateConfig",
+    "RepeatGeneralizationConfig",
     "CandidatePathSet",
     "SimulatedFragment",
     "SolverConfig",
@@ -67,6 +74,7 @@ __all__ = [
     "candidate_fragment_similarity",
     "candidate_event_evidence",
     "collapse_repeat_explanations",
+    "collapse_exact_duplicate_families",
     "compare_candidate_edge_evidence",
     "copy_number_posterior",
     "candidate_pathlet_diagnostics",
@@ -74,7 +82,9 @@ __all__ = [
     "factor_path_continuity",
     "factorize_fragment_pathlets",
     "factorize_sphere_paths",
+    "exact_duplicate_key",
     "find_tandem_repeat",
+    "infer_layered_repeat_state",
     "project_sphere_branch_neighborhood",
     "pursue_residual_path",
     "geometry_summary",
