@@ -872,3 +872,16 @@ truth-class-top only from 27/39 to 32/39 and exact top remained 25/39, localizin
 the next bottleneck to block-aware equivalence-class ranking and representative
 selection. Reserved heldout remains sealed and V21g remains unauthorized. See
 `docs/kmer-sphere-v21f4o-residual-path-blocks-findings.md`.
+
+V21f4p keeps V21f4o presence frozen and propagates physical-fragment block
+evidence into the existing denoised classes. Each class is scored by its strongest
+member rather than raw-path multiplicity; its representative is the strongest
+observed member, and classes within a fixed 20:1 evidence boundary remain one top
+multi-explanation set. The frozen pilot achieved 4/4 top-set truth and 3/4 exact
+representatives. Development expansion achieved 9/9 rescue and 29/29 retention
+top-set coverage, with exact representatives in 7/9 and 27/29 respectively, while
+presence stayed 38/39 and no-target H1 stayed 0/32. Across the 38 H1 cells, truth
+was retained in every top set and exact representative recovery rose from 25 to
+34; 31 outputs honestly remained multi-explanation. This targeted development
+pass authorizes a separately frozen fresh-locus validation, not V21g or production
+qualification. See `docs/kmer-sphere-v21f4p-block-aware-classes-findings.md`.
