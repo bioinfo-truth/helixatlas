@@ -186,6 +186,14 @@ must infer one connected alternate sphere path jointly across multiple paired
 fragments. See the
 [V21f4f findings](docs/kmer-sphere-v21f4f-relative-linkage-findings.md).
 
+V21f4g stops at a preregistered three-case shared-path pilot. Connected
+multi-fragment truth support appears in 2/3 cases and all three truth scores exceed
+matched no-target controls, but the correct association improves candidate rank
+in 0/3 and truth is top-three in only 1/3. The signal therefore proves alternate
+block existence, not the exact sphere walk within that block. No broader panel was
+opened; the next step is a same-case observed-edge equivalence audit. See the
+[V21f4g findings](docs/kmer-sphere-v21f4g-shared-path-pilot-findings.md).
+
 ## Run
 
 ```bash
