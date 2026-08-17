@@ -39,6 +39,7 @@ class AdaptiveFragmentFrontierTests(unittest.TestCase):
         self.assertFalse(result["adaptive_expanded"])
         self.assertEqual(result["selected_beam_width"], 512)
         self.assertEqual(result["major_path"], "initial")
+        self.assertFalse(result["final_frontier_saturated"])
 
     @patch("helixatlas_path.fragment_frontier.propose_fragment_aware_frontier")
     def test_expands_exactly_once_on_saturation(self, propose) -> None:
@@ -52,6 +53,7 @@ class AdaptiveFragmentFrontierTests(unittest.TestCase):
         self.assertEqual(result["selected_beam_width"], 768)
         self.assertEqual(result["major_path"], "expanded")
         self.assertEqual(result["expanded_states"], 12_120)
+        self.assertFalse(result["final_frontier_saturated"])
 
     def test_rejects_a_non_expanding_second_bound(self) -> None:
         with self.assertRaisesRegex(ValueError, "must exceed"):

@@ -65,6 +65,7 @@ from .artifact_presence import (
     score_artifact_aware_presence,
 )
 from .evidence_observability import score_truth_evidence_observability
+from .search_certificate import SearchStabilityConfig, certify_component_search
 
 __all__ = [
     "PairObservation",
@@ -81,6 +82,7 @@ __all__ = [
     "FragmentLikelihoodConfig",
     "FragmentFrontierConfig",
     "ArtifactPresenceConfig",
+    "SearchStabilityConfig",
     "PathletFactors",
     "SpherePathFactors",
     "SphereBranchProjection",
@@ -121,6 +123,7 @@ __all__ = [
     "score_artifact_aware_presence",
     "assemble_component_path_set",
     "score_truth_evidence_observability",
+    "certify_component_search",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
     "score_shared_path_chains",
