@@ -1,0 +1,224 @@
+{
+  "contract_sha256": "cd97702417950ed3141881631d4e8c5e35d6d1b81802ae0578a31265aff253c9",
+  "controls": {
+    "denoised_class_count": 2,
+    "indistinguishable": {
+      "class_count": 1,
+      "classes": [
+        {
+          "class_id": "a472ba7053db8b0e6f6f6cb98ed4baba24ad2d985c1a716a06efad8948682d84",
+          "credible_copy_numbers": [
+            4,
+            5,
+            6
+          ],
+          "denoised_event_signature": [
+            "repeat-present"
+          ],
+          "entry": "ENTRY",
+          "exit": "EXIT",
+          "length_evidence_signature": [
+            "unspanned"
+          ],
+          "member_count": 2,
+          "member_sequence_sha256": [
+            "11e7fea3a493eeb6bd3715f5974fab244fb3311e3725b3b2ba8305f684da33b7",
+            "e57e73580f5a554df05b38e31a146fe12d09cb585f9fa59862ef31c45d34707b"
+          ],
+          "posterior_mass": 1.0,
+          "rank": 1,
+          "repeat_family": "ACGT"
+        }
+      ],
+      "raw_explanation_count": 2,
+      "status": "multi_explanation"
+    },
+    "partial_flow": {
+      "boundary_depth": 1.0,
+      "credible_copy_numbers": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "credible_mass": 0.9999999940630814,
+      "cycle_kmer_mass": 30,
+      "maximum_posterior_copy_number": 5,
+      "posterior": {
+        "10": 0.108431385770121,
+        "2": 5.936918922917805e-09,
+        "3": 0.06642288637536842,
+        "4": 0.14047295449480338,
+        "5": 0.15378575756529803,
+        "6": 0.1482487926655896,
+        "7": 0.13801162030792943,
+        "8": 0.1272927326604796,
+        "9": 0.11733386422349186
+      },
+      "reason": null,
+      "status": "bounded"
+    },
+    "replicated_event_retained": true,
+    "singleton_collapses": true,
+    "unique_flow": {
+      "boundary_depth": 100.0,
+      "credible_copy_numbers": [
+        5
+      ],
+      "credible_mass": 0.9999999999998499,
+      "cycle_kmer_mass": 3000,
+      "maximum_posterior_copy_number": 5,
+      "posterior": {
+        "10": 1.5001143703222106e-131,
+        "2": 0.0,
+        "3": 5.704511985394118e-228,
+        "4": 3.028093396716025e-29,
+        "5": 0.9999999999998499,
+        "6": 1.5002298165801964e-13,
+        "7": 1.517793282375303e-39,
+        "8": 8.665472468195332e-70,
+        "9": 6.462093356063032e-101
+      },
+      "reason": null,
+      "status": "unique"
+    }
+  },
+  "development_only": true,
+  "experiment": "kmer_sphere_v21f4m_repeat_state",
+  "gates": {
+    "deterministic": true,
+    "indistinguishable_class": true,
+    "memory": true,
+    "no_target_reports": true,
+    "partial_flow": true,
+    "replicated_event_retained": true,
+    "singleton_collapses": true,
+    "tandem_class_compression": true,
+    "tandem_truth_in_frontier": true,
+    "tandem_truth_in_top_class": true,
+    "truth_repeat_family": true,
+    "unique_flow": true,
+    "zero_reference_candidates": true
+  },
+  "multi_locus_expansion_authorized": true,
+  "passed": true,
+  "peak_rss_gib": 0.352874755859375,
+  "reserved_heldout_opened": false,
+  "rows": [
+    {
+      "accession": "GCF_026015265.1",
+      "cell_id": "GCF_026015265.1:GCF_026015265.1_tandem_repeat:gapped_narrow:no_target:2026081505",
+      "presence_status": "non_identifiable",
+      "raw_path_count": 0,
+      "reference_candidate_count": 0,
+      "reported": false,
+      "sample_type": "no_target"
+    },
+    {
+      "accession": "GCF_026015265.1",
+      "cell_id": "GCF_026015265.1:GCF_026015265.1_tandem_repeat:gapped_narrow:two_strain:2026081505",
+      "denoised_class_count": 1,
+      "flow": {
+        "boundary_depth": 1.7777777777777777,
+        "boundary_token_counts": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "credible_copy_numbers": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "credible_mass": 0.9980932104622253,
+        "cycle_kmer_mass": 65,
+        "maximum_posterior_copy_number": 6,
+        "posterior": {
+          "10": 0.08282557856462117,
+          "2": 1.1008825128566198e-28,
+          "3": 0.0019067895377744865,
+          "4": 0.09180610071860565,
+          "5": 0.1932074321339895,
+          "6": 0.20584916055654878,
+          "7": 0.176517928622753,
+          "8": 0.13992928263114887,
+          "9": 0.10795772723455845
+        },
+        "reason": null,
+        "repeat": {
+          "copies": 5,
+          "end": 203,
+          "motif": "CAGGCTTAAT",
+          "motif_bases": 10,
+          "span_bases": 50,
+          "start": 153
+        },
+        "repeat_specific_boundary_tokens": 36,
+        "repeat_specific_cycle_tokens": 10,
+        "status": "bounded"
+      },
+      "presence_status": "h1_added",
+      "raw_path_count": 32,
+      "raw_truth_paired_rank": 12,
+      "reference_candidate_count": 0,
+      "reported": true,
+      "sample_type": "two_strain",
+      "top_class_contains_truth": true,
+      "top_class_member_count": 32,
+      "top_class_posterior_mass": 0.9999999999999907,
+      "top_class_rejected_events": 72,
+      "top_class_retained_events": 0,
+      "truth_class_rank": 1,
+      "truth_in_frontier": true,
+      "truth_repeat": {
+        "copies": 5,
+        "end": 203,
+        "motif": "CAGGCTTAAT",
+        "motif_bases": 10,
+        "span_bases": 50,
+        "start": 153
+      }
+    }
+  ]
+}

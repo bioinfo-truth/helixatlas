@@ -831,3 +831,15 @@ mechanism in 2/3 cases. Attribution indicates same-read path proposal and scorin
 overfit repeat-region errors; the next remedy is cross-fitted column generation and
 residual-block description length, not a permutation null. See
 `docs/kmer-sphere-v21f4l-sphere-corridor-inference-findings.md`.
+
+V21f4m replaces that repeat-specific raw top-1 decision with a DADA2-like event
+denoiser, entry/exit-normalized repeat flow, and explicit path equivalence classes.
+In the fixed tandem cell, all 72 deviations across 31 non-center paths had exactly
+one independent fragment and were rejected; the 32 raw paths collapsed to one
+denoised sequence state represented by truth, while the matched no-target remained
+silent. Repeat flow correctly stayed uncertain: the 95% copy set was 4--10 and
+contained the true five copies, but MAP was 6. Process controls separately verified
+unique, bounded, and theoretically multi-explanation outputs. This is a one-locus
+mechanism pass, not repeat-caller qualification; multi-locus expansion remains the
+next frozen step. See
+`docs/kmer-sphere-v21f4m-repeat-state-findings.md`.

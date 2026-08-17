@@ -37,11 +37,21 @@ from .edge_audit import compare_candidate_edge_evidence
 from .residual_path import ResidualPathConfig, pursue_residual_path
 from .paired_residual import PairedResidualConfig, pair_condition_residual_path
 from .corridor import SphereCorridorConfig, rank_sphere_path_frontier
+from .repeat_state import (
+    RepeatStateConfig,
+    candidate_event_evidence,
+    collapse_repeat_explanations,
+    copy_number_posterior,
+    denoise_sphere_frontier,
+    find_tandem_repeat,
+    repeat_flow_evidence,
+)
 
 __all__ = [
     "PairObservation",
     "PairedResidualConfig",
     "ResidualPathConfig",
+    "RepeatStateConfig",
     "CandidatePathSet",
     "SimulatedFragment",
     "SolverConfig",
@@ -55,12 +65,16 @@ __all__ = [
     "build_fragment_pathlet_embedding",
     "build_sphere_pathlet_graph",
     "candidate_fragment_similarity",
+    "candidate_event_evidence",
+    "collapse_repeat_explanations",
     "compare_candidate_edge_evidence",
+    "copy_number_posterior",
     "candidate_pathlet_diagnostics",
     "factor_candidate_similarity",
     "factor_path_continuity",
     "factorize_fragment_pathlets",
     "factorize_sphere_paths",
+    "find_tandem_repeat",
     "project_sphere_branch_neighborhood",
     "pursue_residual_path",
     "geometry_summary",
@@ -71,6 +85,8 @@ __all__ = [
     "pair_condition_residual_path",
     "reconstruct_secondary_path",
     "rank_sphere_path_frontier",
+    "repeat_flow_evidence",
+    "denoise_sphere_frontier",
     "score_secondary_candidates",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
