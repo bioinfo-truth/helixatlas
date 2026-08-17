@@ -36,6 +36,7 @@ from .shared_path import score_shared_path_chains
 from .edge_audit import compare_candidate_edge_evidence
 from .residual_path import ResidualPathConfig, pursue_residual_path
 from .paired_residual import PairedResidualConfig, pair_condition_residual_path
+from .corridor import SphereCorridorConfig, rank_sphere_path_frontier
 
 __all__ = [
     "PairObservation",
@@ -44,6 +45,7 @@ __all__ = [
     "CandidatePathSet",
     "SimulatedFragment",
     "SolverConfig",
+    "SphereCorridorConfig",
     "FragmentPathletEmbedding",
     "FragmentLikelihoodConfig",
     "PathletFactors",
@@ -68,6 +70,7 @@ __all__ = [
     "paired_path_constraints",
     "pair_condition_residual_path",
     "reconstruct_secondary_path",
+    "rank_sphere_path_frontier",
     "score_secondary_candidates",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
