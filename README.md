@@ -900,3 +900,17 @@ triggered H1, showing that three linked changes on one fragment can propose a pa
 but cannot by themselves prove biological strain presence. V21g remains blocked
 and its six reserved genomes remain sealed. See
 `docs/kmer-sphere-v21f4q-fresh-validation-findings.md`.
+
+V21f4r then separated path proposal from proof of biological origin. A bounded
+fragment-aware sphere portfolio retained all 36 prior truth frontiers, repaired
+the H0/H1 label-swap through a symmetric component set, and recovered 3/6 hard
+beam-pruned paths, below its frozen 5/6 gate. Artifact-aware presence nevertheless
+passed every mechanism control: all 22 prior multi-fragment H1 rows remained H1,
+none of 30 old single-fragment evidence rows was promoted on that evidence alone,
+and fresh no-target, systematic-error and heterogeneous-chimera H1 counts were
+0/16, 0/16 and 0/16. All 16 systematic controls were explicitly retained as
+`molecule_or_cycle_ambiguous`. The three proposal misses all saturated the
+512-state cap; a post-hoc truth-blind 768-state diagnostic recovered all three at
+realized peaks of 597--757, motivating a separately frozen saturation-triggered
+adaptive confirmation. V21g remains blocked. See
+`docs/kmer-sphere-v21f4r-fragment-aware-frontier-findings.md`.

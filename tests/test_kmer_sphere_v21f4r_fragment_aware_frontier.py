@@ -9,6 +9,7 @@ from kmer_sphere_v21f4r_fragment_aware_frontier import (
     CONTRACT_SHA256,
     DEVELOPMENT,
 )
+from kmer_sphere_v21f4r_fragment_aware_frontier_attribution import ATTRIBUTION
 
 
 class V21f4rFragmentAwareFrontierTests(unittest.TestCase):
@@ -37,6 +38,15 @@ class V21f4rFragmentAwareFrontierTests(unittest.TestCase):
         self.assertFalse(result["reserved_heldout_opened"])
         self.assertFalse(result["v21g_authorized"])
         self.assertEqual(len(result["rows"]), 91)
+
+    def test_attribution_preserves_failure_and_saturation_boundary(self) -> None:
+        audit = json.loads(ATTRIBUTION.read_text())
+        self.assertFalse(audit["frozen_development_passed"])
+        self.assertEqual(audit["proposal"]["frozen_truth_recovered"], 3)
+        self.assertEqual(audit["proposal"]["frozen_misses_at_portfolio_cap"], 3)
+        self.assertEqual(audit["proposal"]["posthoc_768_truth_recovered"], 3)
+        self.assertEqual(audit["presence"]["single_fragment_h1"], 0)
+        self.assertFalse(audit["reserved_heldout_opened"])
 
 
 if __name__ == "__main__":

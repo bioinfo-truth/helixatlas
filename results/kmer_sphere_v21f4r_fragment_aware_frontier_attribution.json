@@ -1,0 +1,70 @@
+{
+  "controls": {
+    "chimera": {
+      "ambiguous": 0,
+      "cells": 16,
+      "h1": 0
+    },
+    "no_target": {
+      "ambiguous": 0,
+      "cells": 16,
+      "h1": 0
+    },
+    "systematic_error": {
+      "ambiguous": 16,
+      "cells": 16,
+      "h1": 0
+    }
+  },
+  "experiment": "kmer_sphere_v21f4r_fragment_aware_frontier_attribution",
+  "frozen_development_passed": false,
+  "interpretation_boundary": {
+    "768_state_result_is_posthoc_not_a_frozen_pass": true,
+    "adaptive_expansion_trigger_may_use_saturation_but_not_truth": true,
+    "v21f4q_and_v21f4r_rows_are_development_only": true
+  },
+  "presence": {
+    "positive_statuses": {
+      "h0_sufficient": 3,
+      "h1_added": 26,
+      "molecule_or_cycle_ambiguous": 14
+    },
+    "previous_multi_fragment_h1": 22,
+    "single_fragment_h1": 0,
+    "single_fragment_old_eligible": 14
+  },
+  "proposal": {
+    "frozen_beam_cases": 6,
+    "frozen_misses_at_portfolio_cap": 3,
+    "frozen_truth_recovered": 3,
+    "posthoc_768_truth_recovered": 3,
+    "posthoc_rows": [
+      {
+        "cell_id": "GCF_032490555.1:GCF_032490555.1_v21f4q_1:two_strain:8:interrupted:0.5:220:constant:2026081817",
+        "expanded_peak_states": 757,
+        "expanded_states": 25214,
+        "frontier_paths": 19,
+        "frozen_peak_states": 512,
+        "truth_recovered": true
+      },
+      {
+        "cell_id": "GCF_032452695.1:GCF_032452695.1_v21f4q_1:two_strain:8:interrupted:0.5:220:constant:2026081817",
+        "expanded_peak_states": 626,
+        "expanded_states": 21542,
+        "frontier_paths": 11,
+        "frozen_peak_states": 512,
+        "truth_recovered": true
+      },
+      {
+        "cell_id": "GCF_026095235.1:GCF_026095235.1_v21f4q_1:two_strain:8:interrupted:0.5:220:constant:2026081817",
+        "expanded_peak_states": 597,
+        "expanded_states": 20280,
+        "frontier_paths": 8,
+        "frozen_peak_states": 512,
+        "truth_recovered": true
+      }
+    ]
+  },
+  "reserved_heldout_opened": false,
+  "status": "posthoc_read_only_audit"
+}
