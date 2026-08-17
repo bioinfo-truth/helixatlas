@@ -1,0 +1,97 @@
+{
+  "authorized_development_accessions": [
+    "GCF_009493705.1",
+    "GCF_019249765.2",
+    "GCF_026015265.1",
+    "GCF_032450655.1",
+    "GCF_051861795.1",
+    "GCF_949820605.1"
+  ],
+  "caller_input_excludes": [
+    "truth_sequence",
+    "reference_candidate_sequences",
+    "source_label",
+    "fragment_start",
+    "realized_insert",
+    "observability",
+    "permutation_or_broken_link_control"
+  ],
+  "experiment": "kmer_sphere_v21f4m_repeat_state",
+  "experimental_unit": "one source-genome tandem mechanism cell; controls are not biological replicates",
+  "fixed_repeat_state_model": {
+    "credible_mass": 0.95,
+    "event_kmer": 21,
+    "fallback_phred": 20,
+    "flow_overdispersion": 0.25,
+    "maximum_copy_number": 10,
+    "maximum_motif_bases": 20,
+    "minimum_copy_number": 2,
+    "minimum_error_log_surprisal": 6.0,
+    "minimum_event_fragments": 2,
+    "minimum_motif_bases": 2,
+    "minimum_repeat_copies": 3
+  },
+  "fixed_v21f4l_corridor": "unchanged V21f4l all-pair inference",
+  "gates": {
+    "deterministic": true,
+    "indistinguishable_class_count": 1,
+    "indistinguishable_member_count": 2,
+    "maximum_no_target_reports": 0,
+    "maximum_peak_rss_gib": 2.0,
+    "partial_flow_contains": 5,
+    "partial_flow_minimum_set_size": 2,
+    "replicated_event_retained": true,
+    "singleton_collapses": true,
+    "tandem_class_compression": true,
+    "tandem_truth_in_frontier": true,
+    "tandem_truth_in_top_class": true,
+    "truth_repeat_copies": 5,
+    "truth_repeat_motif_bases": 10,
+    "unique_flow_credible_set": [
+      5
+    ],
+    "zero_reference_candidates": true
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/50",
+  "process_controls": {
+    "indistinguishable_paths": "two strings share one caller-visible observation signature",
+    "partial_flow": {
+      "boundary_depth": 1.0,
+      "cycle_mass": 30,
+      "kmer": 21,
+      "motif_bases": 10,
+      "overdispersion": 1.0
+    },
+    "replicated_event": "two physical fragments; must remain distinct",
+    "singleton_event": "one physical fragment; must collapse",
+    "unique_flow": {
+      "boundary_depth": 100.0,
+      "cycle_mass": 3000,
+      "kmer": 21,
+      "motif_bases": 10,
+      "overdispersion": 0.001
+    }
+  },
+  "schema_version": 1,
+  "scope": "one fixed tandem positive, matched no-target, and deterministic process controls",
+  "sealed_reserved_heldout_accessions": [
+    "GCF_009494035.1",
+    "GCF_024329865.1",
+    "GCF_036938015.1",
+    "GCF_040097505.1",
+    "GCF_052064705.1",
+    "GCF_949820615.1"
+  ],
+  "seed": 2026081804,
+  "source_artifacts": {
+    "docs/kmer-sphere-v21f4m-repeat-state-preregistration.md": "80d88ba827c715cef5a94cc29430d44ccbd540e4b4dab351bf9be2ed52af1b85",
+    "helixatlas_path/repeat_state.py": "2bbb96f6c1c5ad48a2e2037abf26d50c0b43f85c3d377d5198c486abfa75634d",
+    "results/kmer_sphere_v21b_observable_benchmark_contract.json": "50cfa6f1f6c222c385ba186aaf43d6fd01ca32b5ae565ed9967467cce6937477",
+    "results/kmer_sphere_v21f3_pair_constraint_contract.json": "5e8bf4701475a56aad89b3e999a040a5918272061d468d7b0f9e9fcc918439df",
+    "results/kmer_sphere_v21f4l_sphere_corridor_inference_contract_v2.json": "1ff1c4cdfb047e011a5cc095cbdb59964b7358f5e612a820d0763e9c78926358",
+    "results/kmer_sphere_v21f4l_sphere_corridor_inference_v2.json": "9e40f4e99c1c0a343cb7aed2253e0f9854085ee630f68645471293d4b295ff8c"
+  },
+  "status": "frozen_before_development_outcomes",
+  "stopping_rule": "mechanism pass authorizes only a separately frozen multi-locus repeat expansion",
+  "technical_seed": 2026081505
+}
