@@ -924,3 +924,16 @@ the H0-inclusive component repair. Fresh no-target, systematic-error and chimera
 controls remained at 0/16 H1 each, with zero false unique calls. All frozen gates
 passed, authorizing a separately frozen fresh-locus validation but not V21g.
 See `docs/kmer-sphere-v21f4s-adaptive-frontier-findings.md`.
+
+V21f4t then tested the complete stack on four V21-new genomes and eight fresh
+loci. The frozen validation failed one conjunctive gate: unit-macro H1 component
+identity was 0.875 versus a 0.95 floor. Attribution showed no incorrect H1
+identity calls: all 18 complete-observable H1 calls retained truth, and all seven
+H1-bearing units scored 1.0. The eighth unit had two complete-edge cells but both
+correctly remained molecule/cycle ambiguous; the frozen aggregator assigned this
+undefined conditional identity stratum a zero. Proposal recall was 30/31, H1
+coverage 0.548, ambiguity 0.396, and fresh no-target, systematic-error and chimera
+H1 counts were 0/32, 0/16 and 0/16. One proposal miss remained absent even under
+post-hoc 4096-state widening. V21g therefore remains sealed; the next step is an
+evidence-observability/estimand audit rather than weakening presence criteria.
+See `docs/kmer-sphere-v21f4t-fresh-locus-validation-findings.md`.
