@@ -54,7 +54,11 @@ from .repeat_generalization import (
 )
 from .residual_blocks import ResidualBlockConfig, score_residual_path_blocks
 from .block_classes import rank_block_aware_classes
-from .fragment_frontier import FragmentFrontierConfig, propose_fragment_aware_frontier
+from .fragment_frontier import (
+    FragmentFrontierConfig,
+    propose_adaptive_fragment_frontier,
+    propose_fragment_aware_frontier,
+)
 from .artifact_presence import (
     ArtifactPresenceConfig,
     assemble_component_path_set,
@@ -112,6 +116,7 @@ __all__ = [
     "score_residual_path_blocks",
     "rank_block_aware_classes",
     "propose_fragment_aware_frontier",
+    "propose_adaptive_fragment_frontier",
     "score_artifact_aware_presence",
     "assemble_component_path_set",
     "score_candidate_fair_paths",
