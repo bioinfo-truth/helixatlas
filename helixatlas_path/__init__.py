@@ -34,9 +34,11 @@ from .likelihood import (
 )
 from .shared_path import score_shared_path_chains
 from .edge_audit import compare_candidate_edge_evidence
+from .residual_path import ResidualPathConfig, pursue_residual_path
 
 __all__ = [
     "PairObservation",
+    "ResidualPathConfig",
     "CandidatePathSet",
     "SimulatedFragment",
     "SolverConfig",
@@ -56,6 +58,7 @@ __all__ = [
     "factorize_fragment_pathlets",
     "factorize_sphere_paths",
     "project_sphere_branch_neighborhood",
+    "pursue_residual_path",
     "geometry_summary",
     "generate_candidate_paths",
     "observability",
