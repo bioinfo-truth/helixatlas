@@ -51,6 +51,17 @@ class V21f6bProspectiveContractTests(unittest.TestCase):
         self.assertEqual(config["cycle_window_bases"], 3)
         self.assertEqual(config["maximum_cycle_window_fraction"], 0.5)
 
+    def test_confirmation_is_preserved_as_a_two_gate_failure(self) -> None:
+        result = json.loads(v21f6b.CONFIRMATION.read_text())
+        self.assertFalse(result["passed"])
+        failed = {name for name, passed in result["checks"].items() if not passed}
+        self.assertEqual(failed, {
+            "no_presence_unobservable_h1",
+            "target_mechanism_exercised",
+        })
+        self.assertEqual(result["summary"]["control_plugins"], 0)
+        self.assertEqual(result["summary"]["incompatible_positive_languages"], 0)
+
 
 if __name__ == "__main__":
     unittest.main()

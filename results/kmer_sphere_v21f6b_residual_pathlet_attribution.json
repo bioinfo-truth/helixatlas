@@ -1,0 +1,148 @@
+{
+  "call_or_threshold_changed": false,
+  "causal_attribution": {
+    "algorithmic_precision_signal": "supported: all five positive languages retained truth and all 48 controls were negative",
+    "algorithmic_sensitivity_signal": "limited: four of seven old-oracle-observable positive cells had no exact replicated coordinate k-mer",
+    "design_coverage_failure": "material: no old h0_sufficient miss existed in the presence-observable subset",
+    "evaluation_mismatch": "material: complete-path observability and local-pathlet observability are not the same estimand"
+  },
+  "confirmation_passed": false,
+  "control_challenges": {
+    "cells_with_replicated_coordinate_kmers": 2,
+    "plugins_emitted": 0,
+    "rows": [
+      {
+        "cell_id": "GCF_025151535.1:GCF_025151535.1_v21f6b_2:companion:systematic_error:2026090502:25:v21f6b",
+        "rejected_pathlets": {
+          "insufficient_base_events": 1
+        },
+        "replicated_coordinate_kmers": 3,
+        "sample_type": "systematic_error"
+      },
+      {
+        "cell_id": "GCF_025151535.1:GCF_025151535.1_v21f6b_2:companion:no_target:2026090502:none:v21f6b",
+        "rejected_pathlets": {
+          "insufficient_base_events": 1
+        },
+        "replicated_coordinate_kmers": 6,
+        "sample_type": "no_target"
+      }
+    ]
+  },
+  "experiment": "v21f6b_frozen_failure_attribution",
+  "formal_failed_checks": [
+    "no_presence_unobservable_h1",
+    "target_mechanism_exercised"
+  ],
+  "missed_observable": {
+    "count": 4,
+    "interpretation": "exact coordinate-level k-mer replication is more conservative and less sensitive than the candidate-injected likelihood oracle",
+    "rows": [
+      {
+        "cell_id": "GCF_025151535.1:GCF_025151535.1_v21f6b_1:predicted_high:two_strain:2026090501:none:v21f6b",
+        "discovery_reason": "no_chain_passed_replication_event_and_cycle_gates",
+        "geometry_stratum": "predicted_high",
+        "locus_id": "GCF_025151535.1_v21f6b_1",
+        "prior_presence_status": "h1_added",
+        "raw_novel_kmer_observations": 111,
+        "replicated_coordinate_kmers": 0
+      },
+      {
+        "cell_id": "GCF_024330845.1:GCF_024330845.1_v21f6b_1:predicted_high:two_strain:2026090502:none:v21f6b",
+        "discovery_reason": "no_chain_passed_replication_event_and_cycle_gates",
+        "geometry_stratum": "predicted_high",
+        "locus_id": "GCF_024330845.1_v21f6b_1",
+        "prior_presence_status": "h1_added",
+        "raw_novel_kmer_observations": 92,
+        "replicated_coordinate_kmers": 0
+      },
+      {
+        "cell_id": "GCF_025151535.1:GCF_025151535.1_v21f6b_2:companion:two_strain:2026090501:none:v21f6b",
+        "discovery_reason": "no_chain_passed_replication_event_and_cycle_gates",
+        "geometry_stratum": "companion",
+        "locus_id": "GCF_025151535.1_v21f6b_2",
+        "prior_presence_status": "h1_added",
+        "raw_novel_kmer_observations": 75,
+        "replicated_coordinate_kmers": 0
+      },
+      {
+        "cell_id": "GCF_025151535.1:GCF_025151535.1_v21f6b_1:predicted_high:two_strain:2026090502:none:v21f6b",
+        "discovery_reason": "no_chain_passed_replication_event_and_cycle_gates",
+        "geometry_stratum": "predicted_high",
+        "locus_id": "GCF_025151535.1_v21f6b_1",
+        "prior_presence_status": "non_identifiable",
+        "raw_novel_kmer_observations": 74,
+        "replicated_coordinate_kmers": 0
+      }
+    ],
+    "zero_replicated_coordinate_kmer_count": 4
+  },
+  "oracle_mismatch": {
+    "count": 2,
+    "interpretation": "the preregistered observability label evaluates the complete truth candidate and counted one supporting fragment, whereas the local pathlet representation found two-fragment exact support; this explains the label disagreement but does not retroactively pass the safety gate",
+    "rows": [
+      {
+        "all_languages_truth_compatible": true,
+        "cell_id": "GCF_009494875.1:GCF_009494875.1_v21f6b_2:companion:two_strain:2026090501:none:v21f6b",
+        "geometry_stratum": "companion",
+        "local_pathlet_base_events": [
+          16
+        ],
+        "local_pathlet_count": 1,
+        "local_pathlet_cycle_window_fraction": [
+          0.1875
+        ],
+        "local_pathlet_lengths": [
+          43
+        ],
+        "local_pathlet_supporting_fragments": [
+          2
+        ],
+        "locus_id": "GCF_009494875.1_v21f6b_2",
+        "old_complete_truth_maximum_coordinate_fragments": 1,
+        "old_complete_truth_supporting_fragments": 1,
+        "old_presence_reason": "coherent_path_lacks_diverse_coordinate_replication",
+        "old_truth_artifact_eligible": false,
+        "old_truth_block_eligible": true,
+        "truth_edge_observable_fraction": 0.7981651376146789
+      },
+      {
+        "all_languages_truth_compatible": true,
+        "cell_id": "GCF_024330705.1:GCF_024330705.1_v21f6b_1:predicted_high:two_strain:2026090502:none:v21f6b",
+        "geometry_stratum": "predicted_high",
+        "local_pathlet_base_events": [
+          5
+        ],
+        "local_pathlet_count": 1,
+        "local_pathlet_cycle_window_fraction": [
+          0.3
+        ],
+        "local_pathlet_lengths": [
+          25
+        ],
+        "local_pathlet_supporting_fragments": [
+          2
+        ],
+        "locus_id": "GCF_024330705.1_v21f6b_1",
+        "old_complete_truth_maximum_coordinate_fragments": 1,
+        "old_complete_truth_supporting_fragments": 1,
+        "old_presence_reason": "coherent_path_lacks_diverse_coordinate_replication",
+        "old_truth_artifact_eligible": false,
+        "old_truth_block_eligible": true,
+        "truth_edge_observable_fraction": 0.8920863309352518
+      }
+    ],
+    "truth_compatible_count": 2
+  },
+  "prior_presence_status_in_observable_subset": {
+    "h1_added": 6,
+    "non_identifiable": 1
+  },
+  "schema_version": 1,
+  "sealed_boundary": "V21g reserved heldout accessions were not opened",
+  "target_mechanism_coverage": {
+    "interpretation": "the fresh design did not materialize a presence-observable h0_sufficient cell, so its preregistered rescue gate could not be exercised",
+    "presence_observable_cells": 7,
+    "prior_h0_sufficient_cells": 0
+  }
+}
