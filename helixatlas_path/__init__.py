@@ -66,6 +66,10 @@ from .artifact_presence import (
 )
 from .evidence_observability import score_truth_evidence_observability
 from .search_certificate import SearchStabilityConfig, certify_component_search
+from .reconvergence_geometry import (
+    ReconvergenceGeometryConfig,
+    score_reconvergence_geometry,
+)
 
 __all__ = [
     "PairObservation",
@@ -83,6 +87,7 @@ __all__ = [
     "FragmentFrontierConfig",
     "ArtifactPresenceConfig",
     "SearchStabilityConfig",
+    "ReconvergenceGeometryConfig",
     "PathletFactors",
     "SpherePathFactors",
     "SphereBranchProjection",
@@ -124,6 +129,7 @@ __all__ = [
     "assemble_component_path_set",
     "score_truth_evidence_observability",
     "certify_component_search",
+    "score_reconvergence_geometry",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
     "score_shared_path_chains",
