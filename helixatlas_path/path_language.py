@@ -11,6 +11,7 @@ from __future__ import annotations
 import hashlib
 import itertools
 import json
+import math
 from dataclasses import asdict, dataclass, replace
 from typing import Protocol
 
@@ -120,6 +121,34 @@ class SoftEvidenceTerm:
     payload_sha256: str
 
 
+@dataclass(frozen=True, order=True)
+class PathletPotential:
+    """One positioned latent-pathlet explanation inside a soft factor.
+
+    Potentials are ordered A/C/G/T log weights normalized so the best base at
+    each position has weight zero.  Start bounds are inclusive.  They describe
+    relative evidence only and never change language membership.
+    """
+
+    start_min: int
+    start_max: int
+    base_log_potentials: tuple[tuple[float, float, float, float], ...]
+    log_bayes_vs_major: float
+    base_event_count: int
+    maximum_cycle_window_fraction: float
+    consensus_sha256: str
+
+
+@dataclass(frozen=True, order=True)
+class PathletLikelihoodFactor:
+    constraint_id: str
+    source_ids: tuple[str, ...]
+    alternatives: tuple[PathletPotential, ...]
+    null_log_weight: float
+    family: str = "quality_aware_pathlet_denoise"
+    payload_sha256: str = ""
+
+
 @dataclass(frozen=True)
 class PluginApplication:
     plugin_id: str
@@ -145,6 +174,7 @@ class PathLanguage:
     fragment_constraints: tuple[FragmentIntervalConstraint, ...] = ()
     reference_constraints: tuple[ReferencePathConstraint, ...] = ()
     soft_terms: tuple[SoftEvidenceTerm, ...] = ()
+    likelihood_factors: tuple[PathletLikelihoodFactor, ...] = ()
     provenance: tuple[PluginApplication, ...] = ()
 
     def __post_init__(self) -> None:
@@ -172,6 +202,28 @@ class PathLanguage:
                 for path in row.paths
             ):
                 raise ValueError("reference paths must match the language length")
+        for factor in self.likelihood_factors:
+            if not factor.alternatives:
+                raise ValueError("pathlet likelihood factors need alternatives")
+            if not math.isfinite(factor.null_log_weight):
+                raise ValueError("factor null log weight must be finite")
+            for alternative in factor.alternatives:
+                length = len(alternative.base_log_potentials)
+                if length < 1:
+                    raise ValueError("pathlet potentials cannot be empty")
+                if (
+                    alternative.start_min < 0
+                    or alternative.start_max < alternative.start_min
+                    or alternative.start_max + length > self.path_length
+                ):
+                    raise ValueError("pathlet potential lies outside the language")
+                if not math.isfinite(alternative.log_bayes_vs_major):
+                    raise ValueError("pathlet Bayes evidence must be finite")
+                if not 0.0 <= alternative.maximum_cycle_window_fraction <= 1.0:
+                    raise ValueError("cycle-window fraction must lie in [0, 1]")
+                for values in alternative.base_log_potentials:
+                    if len(values) != 4 or any(not math.isfinite(v) for v in values):
+                        raise ValueError("base potentials must be four finite values")
 
     @classmethod
     def unconstrained(
@@ -297,7 +349,37 @@ class PathLanguage:
                 asdict(row) for row in self.reference_constraints
             ],
             "soft_terms": [asdict(row) for row in self.soft_terms],
+            "likelihood_factors": [
+                asdict(row) for row in self.likelihood_factors
+            ],
         })
+
+    def sequence_log_weight(self, sequence: str) -> float:
+        """Return max-product soft evidence without changing membership.
+
+        Each factor retains a path-independent error/null explanation.  Its
+        mutually exclusive pathlet alternatives and allowed starts compete by
+        maximum score; independent factors then add in log space.
+        """
+        if len(sequence) != self.path_length or set(sequence) - set(DNA):
+            raise ValueError("weighted sequences must match the language")
+        score = sum(term.log_weight for term in self.soft_terms)
+        for factor in self.likelihood_factors:
+            selected = factor.null_log_weight
+            for alternative in factor.alternatives:
+                length = len(alternative.base_log_potentials)
+                for start in range(
+                    alternative.start_min, alternative.start_max + 1
+                ):
+                    value = sum(
+                        potentials[DNA.index(sequence[start + offset])]
+                        for offset, potentials in enumerate(
+                            alternative.base_log_potentials
+                        )
+                    )
+                    selected = max(selected, value)
+            score += selected
+        return score
 
     @property
     def status(self) -> str:
@@ -373,6 +455,10 @@ class PathLanguage:
             "compatible_fragment_count": len({
                 row.pair_id for row in self.fragment_constraints
             }),
+            "likelihood_factor_count": len(self.likelihood_factors),
+            "likelihood_factor_ids": [
+                row.constraint_id for row in self.likelihood_factors
+            ],
             "observed_pathlets": [asdict(row) for row in self.pathlet_constraints],
             "fragment_constraints": [asdict(row) for row in self.fragment_constraints],
             "state_sha256": self.state_sha256,
@@ -551,6 +637,21 @@ class LongReadConstraintPlugin:
         after = language._replace_constraints(
             pathlet_constraints=_merge_constraints(
                 language.pathlet_constraints, constraint
+            )
+        )
+        return _finish_plugin(language, after, self.plugin_id, self.plugin_kind)
+
+
+@dataclass(frozen=True)
+class PathletLikelihoodPlugin:
+    plugin_id: str
+    factors: tuple[PathletLikelihoodFactor, ...]
+    plugin_kind: str = "soft_pathlet_likelihood"
+
+    def apply(self, language: PathLanguage) -> tuple[PathLanguage, ConstraintResult]:
+        after = language._replace_constraints(
+            likelihood_factors=_merge_constraints(
+                language.likelihood_factors, *self.factors
             )
         )
         return _finish_plugin(language, after, self.plugin_id, self.plugin_kind)

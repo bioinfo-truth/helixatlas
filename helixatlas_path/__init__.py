@@ -101,6 +101,9 @@ from .path_language import (
     OrderedPathletConstraint,
     OrderedPathletPlugin,
     PairedPathletConstraintPlugin,
+    PathletLikelihoodFactor,
+    PathletLikelihoodPlugin,
+    PathletPotential,
     PathLanguage,
     ReferencePathPlugin,
     SoftEvidencePlugin,
@@ -112,6 +115,11 @@ from .residual_pathlets import (
     ResidualPathletDiscovery,
     ResidualPathletDiscoveryConfig,
     discover_replicated_residual_pathlets,
+)
+from .pathlet_denoise import (
+    PathletDenoiseConfig,
+    PathletDenoiseDiscovery,
+    discover_quality_aware_pathlet_factors,
 )
 
 __all__ = [
@@ -143,10 +151,15 @@ __all__ = [
     "ConstraintResult",
     "ResidualPathletDiscovery",
     "ResidualPathletDiscoveryConfig",
+    "PathletDenoiseConfig",
+    "PathletDenoiseDiscovery",
     "BaseConstraintPlugin",
     "OrderedPathletPlugin",
     "FragmentGeometryPlugin",
     "PairedPathletConstraintPlugin",
+    "PathletPotential",
+    "PathletLikelihoodFactor",
+    "PathletLikelihoodPlugin",
     "ReferencePathPlugin",
     "LongReadConstraintPlugin",
     "SoftEvidencePlugin",
@@ -208,6 +221,7 @@ __all__ = [
     "certify_plugin_order_invariance",
     "plugins_from_conditional_class",
     "discover_replicated_residual_pathlets",
+    "discover_quality_aware_pathlet_factors",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
     "score_shared_path_chains",

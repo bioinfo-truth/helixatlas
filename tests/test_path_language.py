@@ -9,6 +9,9 @@ from helixatlas_path import (
     OrderedPathletConstraint,
     PairedPathletConstraintPlugin,
     PathLanguage,
+    PathletLikelihoodFactor,
+    PathletLikelihoodPlugin,
+    PathletPotential,
     ReferencePathPlugin,
     SoftEvidencePlugin,
     apply_constraint_plugins,
@@ -75,6 +78,47 @@ class PathLanguageTests(unittest.TestCase):
         self.assertNotEqual(self.initial.state_sha256, language.state_sha256)
         self.assertFalse(results[0].membership_changed)
         self.assertEqual(language.reference_candidate_count, 1)
+
+    def test_pathlet_likelihood_is_a_soft_factor_not_a_filter(self) -> None:
+        c_is_best = (-2.0, 0.0, -2.0, -2.0)
+        factor = PathletLikelihoodFactor(
+            constraint_id="denoise:factor:1",
+            source_ids=("fragment:1", "fragment:2"),
+            alternatives=(PathletPotential(
+                start_min=2,
+                start_max=2,
+                base_log_potentials=(c_is_best, c_is_best, c_is_best),
+                log_bayes_vs_major=6.0,
+                base_event_count=3,
+                maximum_cycle_window_fraction=0.25,
+                consensus_sha256="consensus",
+            ),),
+            null_log_weight=-3.0,
+            payload_sha256="payload",
+        )
+        plugin = PathletLikelihoodPlugin("denoise", (factor,))
+        language, results = apply_constraint_plugins(self.initial, (plugin,))
+
+        self.assertEqual(language.membership_sha256, self.initial.membership_sha256)
+        self.assertNotEqual(language.state_sha256, self.initial.state_sha256)
+        self.assertFalse(results[0].membership_changed)
+        self.assertTrue(results[0].state_changed)
+        self.assertTrue(language.accepts("AAAAAAAA"))
+        self.assertTrue(language.accepts("AACCCAAA"))
+        self.assertGreater(
+            language.sequence_log_weight("AACCCAAA"),
+            language.sequence_log_weight("AAAAAAAA"),
+        )
+
+        replayed, replay = apply_constraint_plugins(language, (plugin,))
+        self.assertEqual(replayed.state_sha256, language.state_sha256)
+        self.assertFalse(replay[0].state_changed)
+
+        certificate = certify_plugin_order_invariance(
+            self.initial, (plugin, self.base)
+        )
+        self.assertTrue(certificate["membership_order_invariant"])
+        self.assertTrue(certificate["state_order_invariant"])
 
     def test_closed_reference_intersects_membership(self) -> None:
         reference = ReferencePathPlugin(
