@@ -1136,3 +1136,18 @@ identities. A secondary revealed audit discovered six more wide-linkage cells,
 all truth-compatible. This is a mechanism result, not a fresh performance
 estimate; V21g remains sealed. See
 `docs/kmer-sphere-v21f6a-residual-pathlet-discovery-findings.md`.
+
+V21f6b prospectively froze that plugin and tested 64 newly generated cells from
+four previously unused genomes and eight sequence-only selected loci. The
+confirmation formally failed two of thirteen checks. Observable-subset
+unit-macro conditional recovery reached the 0.50 gate, all 5/5 emitted positive
+languages retained truth, all 48 matched controls remained negative, and no
+unique identity was emitted. However, two correct local pathlets occurred
+outside the old complete-truth observability label, and the fresh panel contained
+no old-stage observable `h0_sufficient` miss, so the preregistered rescue gate was
+not exercised. Attribution shows a real estimand mismatch—complete-path and local
+pathlet observability are not equivalent—and a real sensitivity limit: four
+old-oracle-observable misses had no exact coordinate-replicated 21-mer. The next
+development boundary is quality-aware approximate pathlet consensus, followed
+by a separate prospective confirmation; V21g remains sealed. See
+`docs/kmer-sphere-v21f6b-residual-pathlet-confirmation-findings.md`.
