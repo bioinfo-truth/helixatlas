@@ -1,0 +1,266 @@
+{
+  "checks": {
+    "deterministic": true,
+    "forced_h1_controls_no_exact": true,
+    "forced_h1_controls_no_unique": true,
+    "original_overlap_exact_truth": true,
+    "original_wide_truth_compatible": true,
+    "overlap_caller_is_unique": true,
+    "presence_h0_suppresses_identity": true,
+    "severe_scaffolds_no_wrong_exact": true,
+    "sparse_language_invariant": true,
+    "wide_caller_is_conditional": true,
+    "zero_reference_candidates": true
+  },
+  "control_rows": [
+    {
+      "call_status": "h1_identity_ambiguous",
+      "cell_id": "GCF_026015545.1:GCF_026015545.1_v21f5b_1:predicted_high:no_target:control:none:none:0:220:constant:2026090191:v21f5b",
+      "class_count": 0,
+      "exact_identity_count": 0,
+      "forced_conditional_status": "h0_no_conditional_class",
+      "identity_object_type": "abstention",
+      "label": "wide_positive_no_target",
+      "original_artifact_status": "h0_sufficient",
+      "reference_candidate_count": 0,
+      "sample_type": "no_target",
+      "unique_identity_emitted": false
+    },
+    {
+      "call_status": "h1_conditional_path",
+      "cell_id": "GCF_026015545.1:GCF_026015545.1_v21f5b_1:predicted_high:systematic_error:control:none:none:0:220:constant:2026090191:v21f5b",
+      "class_count": 1,
+      "exact_identity_count": 0,
+      "forced_conditional_status": "conditional_identity",
+      "identity_object_type": "conditional_path",
+      "label": "wide_positive_systematic_error",
+      "original_artifact_status": "molecule_or_cycle_ambiguous",
+      "reference_candidate_count": 0,
+      "sample_type": "systematic_error",
+      "unique_identity_emitted": false
+    },
+    {
+      "call_status": "h1_identity_ambiguous",
+      "cell_id": "GCF_026015545.1:GCF_026015545.1_v21f5b_1:predicted_high:chimera:control:none:none:0:420:cycle:2026090191:v21f5b",
+      "class_count": 0,
+      "exact_identity_count": 0,
+      "forced_conditional_status": "h0_no_conditional_class",
+      "identity_object_type": "abstention",
+      "label": "wide_positive_chimera",
+      "original_artifact_status": "non_identifiable",
+      "reference_candidate_count": 0,
+      "sample_type": "chimera",
+      "unique_identity_emitted": false
+    },
+    {
+      "call_status": "h1_identity_ambiguous",
+      "cell_id": "GCF_026015515.1:GCF_026015515.1_v21f5b_1:predicted_high:no_target:none:none:0:220:constant:2026090202:none:v21f5c",
+      "class_count": 0,
+      "exact_identity_count": 0,
+      "forced_conditional_status": "h1_geometry_unresolved",
+      "identity_object_type": "abstention",
+      "label": "overlap_positive_no_target",
+      "original_artifact_status": "h0_sufficient",
+      "reference_candidate_count": 0,
+      "sample_type": "no_target",
+      "unique_identity_emitted": false
+    },
+    {
+      "call_status": "h1_identity_ambiguous",
+      "cell_id": "GCF_026015515.1:GCF_026015515.1_v21f5b_1:predicted_high:systematic_error:none:none:0:220:constant:2026090202:65:v21f5c",
+      "class_count": 0,
+      "exact_identity_count": 0,
+      "forced_conditional_status": "h1_geometry_unresolved",
+      "identity_object_type": "abstention",
+      "label": "overlap_positive_systematic_error",
+      "original_artifact_status": "molecule_or_cycle_ambiguous",
+      "reference_candidate_count": 0,
+      "sample_type": "systematic_error",
+      "unique_identity_emitted": false
+    },
+    {
+      "call_status": "h1_identity_ambiguous",
+      "cell_id": "GCF_026015515.1:GCF_026015515.1_v21f5b_1:predicted_high:chimera:none:none:0:420:cycle:2026090202:none:v21f5c",
+      "class_count": 0,
+      "exact_identity_count": 0,
+      "forced_conditional_status": "h0_no_conditional_class",
+      "identity_object_type": "abstention",
+      "label": "overlap_positive_chimera",
+      "original_artifact_status": "h0_sufficient",
+      "reference_candidate_count": 0,
+      "sample_type": "chimera",
+      "unique_identity_emitted": false
+    }
+  ],
+  "experiment": "v21f5e_revealed_label_scaffold_robust_caller_integration",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/88",
+  "passed": true,
+  "positive_rows": [
+    {
+      "call_status": "h1_conditional_path",
+      "cell_id": "GCF_026015545.1:GCF_026015545.1_v21f5b_1:predicted_high:two_strain:wide_linkage:8:interrupted:2.0:420:cycle:2026090101:v21f5b",
+      "class_count": 1,
+      "conditional_status": "conditional_identity",
+      "exact_truth": false,
+      "h0_suppressed": true,
+      "identity_object_type": "conditional_path",
+      "label": "wide_positive",
+      "language_sha256": [
+        "82b671d5489de65c0b476f9d42c808663a7932e5113a22c5b41c9d6533023a96"
+      ],
+      "reference_candidate_count": 0,
+      "scaffold_condition": "original",
+      "truth_compatible": true,
+      "unique_identity_emitted": false,
+      "wrong_exact_count": 0
+    },
+    {
+      "call_status": "h1_conditional_path",
+      "cell_id": "GCF_026015545.1:GCF_026015545.1_v21f5b_1:predicted_high:two_strain:wide_linkage:8:interrupted:2.0:420:cycle:2026090101:v21f5b",
+      "class_count": 1,
+      "conditional_status": "conditional_identity",
+      "exact_truth": false,
+      "h0_suppressed": true,
+      "identity_object_type": "conditional_path",
+      "label": "wide_positive",
+      "language_sha256": [
+        "82b671d5489de65c0b476f9d42c808663a7932e5113a22c5b41c9d6533023a96"
+      ],
+      "reference_candidate_count": 0,
+      "scaffold_condition": "sparse",
+      "truth_compatible": true,
+      "unique_identity_emitted": false,
+      "wrong_exact_count": 0
+    },
+    {
+      "call_status": "h1_identity_ambiguous",
+      "cell_id": "GCF_026015545.1:GCF_026015545.1_v21f5b_1:predicted_high:two_strain:wide_linkage:8:interrupted:2.0:420:cycle:2026090101:v21f5b",
+      "class_count": 0,
+      "conditional_status": "h1_geometry_unresolved",
+      "exact_truth": false,
+      "h0_suppressed": true,
+      "identity_object_type": "abstention",
+      "label": "wide_positive",
+      "language_sha256": [],
+      "reference_candidate_count": 0,
+      "scaffold_condition": "block_swap",
+      "truth_compatible": false,
+      "unique_identity_emitted": false,
+      "wrong_exact_count": 0
+    },
+    {
+      "call_status": "h1_identity_ambiguous",
+      "cell_id": "GCF_026015545.1:GCF_026015545.1_v21f5b_1:predicted_high:two_strain:wide_linkage:8:interrupted:2.0:420:cycle:2026090101:v21f5b",
+      "class_count": 0,
+      "conditional_status": "h1_geometry_unresolved",
+      "exact_truth": false,
+      "h0_suppressed": true,
+      "identity_object_type": "abstention",
+      "label": "wide_positive",
+      "language_sha256": [],
+      "reference_candidate_count": 0,
+      "scaffold_condition": "internal_reverse",
+      "truth_compatible": false,
+      "unique_identity_emitted": false,
+      "wrong_exact_count": 0
+    },
+    {
+      "call_status": "h1_unique_path",
+      "cell_id": "GCF_026015515.1:GCF_026015515.1_v21f5b_1:predicted_high:two_strain:8:interrupted:2.0:220:constant:2026090202:none:v21f5c",
+      "class_count": 1,
+      "conditional_status": "exact_identity",
+      "exact_truth": true,
+      "h0_suppressed": true,
+      "identity_object_type": "exact_path",
+      "label": "overlap_positive",
+      "language_sha256": [
+        "61f313f0ae03e00676550181ae0d3afc633ba3a35b09e13c702ccf9a35a23fa3"
+      ],
+      "reference_candidate_count": 0,
+      "scaffold_condition": "original",
+      "truth_compatible": true,
+      "unique_identity_emitted": true,
+      "wrong_exact_count": 0
+    },
+    {
+      "call_status": "h1_unique_path",
+      "cell_id": "GCF_026015515.1:GCF_026015515.1_v21f5b_1:predicted_high:two_strain:8:interrupted:2.0:220:constant:2026090202:none:v21f5c",
+      "class_count": 1,
+      "conditional_status": "exact_identity",
+      "exact_truth": true,
+      "h0_suppressed": true,
+      "identity_object_type": "exact_path",
+      "label": "overlap_positive",
+      "language_sha256": [
+        "61f313f0ae03e00676550181ae0d3afc633ba3a35b09e13c702ccf9a35a23fa3"
+      ],
+      "reference_candidate_count": 0,
+      "scaffold_condition": "sparse",
+      "truth_compatible": true,
+      "unique_identity_emitted": true,
+      "wrong_exact_count": 0
+    },
+    {
+      "call_status": "h1_conditional_path",
+      "cell_id": "GCF_026015515.1:GCF_026015515.1_v21f5b_1:predicted_high:two_strain:8:interrupted:2.0:220:constant:2026090202:none:v21f5c",
+      "class_count": 1,
+      "conditional_status": "conditional_identity",
+      "exact_truth": false,
+      "h0_suppressed": true,
+      "identity_object_type": "conditional_path",
+      "label": "overlap_positive",
+      "language_sha256": [
+        "6e31a370b8b1e71970df878cca0edcb205b66663a31d9bd2ced951e0d12646cb"
+      ],
+      "reference_candidate_count": 0,
+      "scaffold_condition": "block_swap",
+      "truth_compatible": true,
+      "unique_identity_emitted": false,
+      "wrong_exact_count": 0
+    },
+    {
+      "call_status": "h1_identity_ambiguous",
+      "cell_id": "GCF_026015515.1:GCF_026015515.1_v21f5b_1:predicted_high:two_strain:8:interrupted:2.0:220:constant:2026090202:none:v21f5c",
+      "class_count": 0,
+      "conditional_status": "h1_geometry_unresolved",
+      "exact_truth": false,
+      "h0_suppressed": true,
+      "identity_object_type": "abstention",
+      "label": "overlap_positive",
+      "language_sha256": [],
+      "reference_candidate_count": 0,
+      "scaffold_condition": "internal_reverse",
+      "truth_compatible": false,
+      "unique_identity_emitted": false,
+      "wrong_exact_count": 0
+    }
+  ],
+  "reserved_heldout_opened": false,
+  "scaffold_conditions": [
+    "original",
+    "sparse",
+    "block_swap",
+    "internal_reverse"
+  ],
+  "scope": "paired_revealed_label_mechanism_and_safety_test",
+  "summary": {
+    "forced_h1_control_exact": 0,
+    "forced_h1_control_unique": 0,
+    "matched_forced_h1_controls": 6,
+    "paired_scaffold_runs": 8,
+    "positive_call_status_counts": {
+      "h1_conditional_path": 3,
+      "h1_identity_ambiguous": 3,
+      "h1_unique_path": 2
+    },
+    "positive_read_sets": 2,
+    "positive_status_counts": {
+      "conditional_identity": 3,
+      "exact_identity": 2,
+      "h1_geometry_unresolved": 3
+    },
+    "reference_candidate_count": 0,
+    "severe_wrong_exact": 0
+  },
+  "v21g_authorized": false
+}
