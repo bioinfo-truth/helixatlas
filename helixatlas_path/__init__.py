@@ -108,6 +108,11 @@ from .path_language import (
     certify_plugin_order_invariance,
     plugins_from_conditional_class,
 )
+from .residual_pathlets import (
+    ResidualPathletDiscovery,
+    ResidualPathletDiscoveryConfig,
+    discover_replicated_residual_pathlets,
+)
 
 __all__ = [
     "PairObservation",
@@ -136,6 +141,8 @@ __all__ = [
     "OrderedPathletConstraint",
     "FragmentIntervalConstraint",
     "ConstraintResult",
+    "ResidualPathletDiscovery",
+    "ResidualPathletDiscoveryConfig",
     "BaseConstraintPlugin",
     "OrderedPathletPlugin",
     "FragmentGeometryPlugin",
@@ -200,6 +207,7 @@ __all__ = [
     "apply_constraint_plugins",
     "certify_plugin_order_invariance",
     "plugins_from_conditional_class",
+    "discover_replicated_residual_pathlets",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
     "score_shared_path_chains",
