@@ -80,6 +80,7 @@ from .evidence_closure import (
 )
 from .joint_path_cover import JointPathCoverConfig, infer_minimum_joint_path_cover
 from .repeat_equivalence import RepeatEquivalenceConfig, classify_repeat_equivalence
+from .caller_integration import integrate_presence_and_identity
 
 __all__ = [
     "PairObservation",
@@ -150,6 +151,7 @@ __all__ = [
     "propose_evidence_closed_frontier",
     "infer_minimum_joint_path_cover",
     "classify_repeat_equivalence",
+    "integrate_presence_and_identity",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
     "score_shared_path_chains",
