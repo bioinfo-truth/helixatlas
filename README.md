@@ -1067,3 +1067,19 @@ systematic-cycle-error control passed the upstream presence gate as a ten-member
 equivalence. The next boundary is correlated-error likelihood plus conditional
 interior-path representation for wide inserts. V21g remains sealed. See
 `docs/kmer-sphere-v21f5b-fragment-error-class-findings.md`.
+
+V21f5c added a quality-weighted correlated-error likelihood on the original mate
+cycle axis. It decomposes candidate-versus-major placement gain before tandem
+repeat realignment can expand a few raw errors into many apparent path events;
+one three-cycle window explaining at least half of positive gain suppresses that
+candidate from presence H1. Exact V21f5b replay removed the sole systematic
+control H1 while retaining 8/8 identity-observable positive H1 and truth reports;
+the failed control concentrated at least 75% of gain in one window versus at most
+7.39% in targeted positives. A frozen 32-cell new-seed confirmation generalized
+the detector to windows beginning at cycles 25, 65, and 105: systematic,
+no-target, and chimera H1 were all 0/8, and all four presence-observable positives
+retained H1. The confirmation formally failed truth reporting at 3/4 versus 0.80,
+but attribution showed the missing truth path was not edge-observable and was not
+suppressed by V21f5c; truth was 3/3 in the full path-and-presence-observable
+subset. This does not change the frozen failure or open V21g. See
+`docs/kmer-sphere-v21f5c-cycle-error-likelihood-findings.md`.
