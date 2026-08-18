@@ -33,6 +33,9 @@ class ResidualBlockTests(unittest.TestCase):
         ], candidate)
         self.assertEqual(result["status"], "h1_added")
         self.assertEqual(result["rows"][0]["maximum_fragment_events"], 3)
+        gain = result["rows"][0]["fragment_evidence"][0]["positive_cycle_log_gain"]
+        self.assertEqual(set(gain), {30, 34, 38})
+        self.assertGreater(sum(gain.values()), 0.0)
 
     def test_one_fragment_single_event_remains_h0(self) -> None:
         candidate = self._candidate((34,))

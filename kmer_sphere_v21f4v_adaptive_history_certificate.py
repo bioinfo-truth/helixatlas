@@ -152,6 +152,18 @@ def _run_stage(pairs, local: str, insert_mean: int, histories: int) -> dict:
             likelihood_ratio_floor=LIKELIHOOD_RATIO_FLOOR,
         )
     components = assemble_component_path_set(major, ranked)
+    cycle_rows = [{
+        "sequence_sha256": hashlib.sha256(
+            item["sequence"].encode("ascii")
+        ).hexdigest(),
+        "artifact_eligible": item["artifact_eligible"],
+        "correlated_cycle_error_compatible": item.get(
+            "correlated_cycle_error_compatible", False
+        ),
+        "maximum_cycle_gain_fraction": item.get("maximum_cycle_gain_fraction"),
+        "maximum_cycle_window": item.get("maximum_cycle_window"),
+        "positive_cycle_log_gain": item.get("positive_cycle_log_gain", 0.0),
+    } for item in artifact["rows"] if item.get("eligible")]
     return {
         "histories_per_node": histories,
         "proposal_status": proposal["status"],
@@ -159,6 +171,10 @@ def _run_stage(pairs, local: str, insert_mean: int, histories: int) -> dict:
         "frontier_sequences": [item["sequence"] for item in frontier_rows],
         "artifact_presence_status": artifact["status"],
         "artifact_presence_reason": artifact["reason"],
+        "correlated_cycle_error_paths": artifact.get(
+            "correlated_cycle_error_paths", 0
+        ),
+        "cycle_gain_rows": cycle_rows,
         "class_status": ranked["status"] if ranked else None,
         "component_sequence_sha256": components["component_sequence_sha256"],
         "component_count": components["component_count"],

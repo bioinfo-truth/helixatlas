@@ -10,6 +10,7 @@ evidence, while a one-event path still needs independent molecular replication.
 from __future__ import annotations
 
 import math
+from collections import defaultdict
 from dataclasses import dataclass
 
 import numpy as np
@@ -150,6 +151,52 @@ def _pair_model(
     }
 
 
+def _model_cycle_log_scores(
+    model: dict,
+    target: str,
+    config: ResidualBlockConfig,
+) -> dict[tuple[str, int], float]:
+    """Decompose one placement score on the original mate/cycle axis."""
+    output = {}
+    for side in ("left", "right"):
+        start = model[f"{side}_start"]
+        read = model[f"{side}_read"]
+        quality = model[f"{side}_quality"]
+        mate = model[f"{side}_mate"]
+        if start is None or mate is None:
+            continue
+        errors = _error_probabilities(quality, len(read), config.fallback_phred)
+        for offset, (base, error) in enumerate(zip(read, errors, strict=True)):
+            cycle = (
+                len(read) - 1 - offset
+                if model[f"{side}_cycle_reversed"] else offset
+            )
+            output[(mate, cycle)] = (
+                math.log1p(-error) + math.log(4.0)
+                if base == target[start + offset]
+                else math.log(error / 3.0) + math.log(4.0)
+            )
+    return output
+
+
+def _positive_cycle_log_gain(
+    candidate_model: dict,
+    major_model: dict,
+    candidate_target: str,
+    major_target: str,
+    config: ResidualBlockConfig,
+) -> dict[int, float]:
+    """Return quality-weighted candidate gains by raw sequencing cycle."""
+    candidate = _model_cycle_log_scores(candidate_model, candidate_target, config)
+    major = _model_cycle_log_scores(major_model, major_target, config)
+    by_cycle: dict[int, float] = defaultdict(float)
+    for key in set(candidate) | set(major):
+        gain = candidate.get(key, 0.0) - major.get(key, 0.0)
+        if gain > 0.0:
+            by_cycle[key[1]] += gain
+    return dict(sorted(by_cycle.items()))
+
+
 def _event_blocks(candidate: str, major: str, link_bases: int) -> tuple[list[set[int]], dict[int, int]]:
     differences = [index for index, (first, second) in enumerate(zip(candidate, major, strict=True)) if first != second]
     blocks: list[set[int]] = []
@@ -230,6 +277,7 @@ def _score_candidate(
             "reason": "no_candidate_specific_events", "net_gain": -math.inf,
         }
     extended_candidate = left_flank + candidate + right_flank
+    extended_major = left_flank + major + right_flank
     deltas = []
     fragments = []
     supported_blocks: set[int] = set()
@@ -241,6 +289,13 @@ def _score_candidate(
             candidate_model, candidate, major, len(left_flank), lookup
         )
         if delta >= config.minimum_fragment_log_bayes and events:
+            cycle_gain = _positive_cycle_log_gain(
+                candidate_model,
+                major_model,
+                extended_candidate,
+                extended_major,
+                config,
+            )
             supported_blocks.update(fragment_blocks)
             fragments.append({
                 "pair_id": pair.pair_id,
@@ -251,6 +306,8 @@ def _score_candidate(
                 "geometry": candidate_model["geometry"],
                 "insert_z": candidate_model["insert_z"],
                 "event_observations": event_observations,
+                "positive_cycle_log_gain": cycle_gain,
+                "positive_cycle_log_gain_total": sum(cycle_gain.values()),
             })
     log_bayes, fraction = _mixture_log_bayes(deltas, config.alternate_fractions)
     penalty = len(blocks) * math.log1p(3 * config.path_edges)

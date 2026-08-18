@@ -1,0 +1,582 @@
+{
+  "caller_input_excludes": [
+    "truth_sequence",
+    "source_label",
+    "sample_type",
+    "systematic_cycle_start",
+    "fragment_start",
+    "realized_insert",
+    "observability",
+    "reference_candidate_sequences",
+    "permutation_null"
+  ],
+  "cells": [
+    {
+      "accession": "GCF_026015545.1",
+      "cell_id": "GCF_026015545.1:GCF_026015545.1_v21f5b_2:companion:no_target:none:none:0:220:constant:2026090202:none:v21f5c",
+      "geometry_stratum": "companion",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015545.1_v21f5b_2",
+      "quality_profile": "constant",
+      "sample_type": "no_target",
+      "technical_seed": 2026090202
+    },
+    {
+      "accession": "GCF_026015465.1",
+      "alternate_depth": 2.0,
+      "cell_id": "GCF_026015465.1:GCF_026015465.1_v21f5b_1:predicted_high:two_strain:8:interrupted:2.0:220:constant:2026090201:none:v21f5c",
+      "copies": 8,
+      "geometry_stratum": "predicted_high",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015465.1_v21f5b_1",
+      "quality_profile": "constant",
+      "sample_type": "two_strain",
+      "technical_seed": 2026090201,
+      "topology": "interrupted"
+    },
+    {
+      "accession": "GCF_026015465.1",
+      "alternate_depth": 2.0,
+      "cell_id": "GCF_026015465.1:GCF_026015465.1_v21f5b_1:predicted_high:two_strain:8:interrupted:2.0:220:constant:2026090202:none:v21f5c",
+      "copies": 8,
+      "geometry_stratum": "predicted_high",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015465.1_v21f5b_1",
+      "quality_profile": "constant",
+      "sample_type": "two_strain",
+      "technical_seed": 2026090202,
+      "topology": "interrupted"
+    },
+    {
+      "accession": "GCF_026015465.1",
+      "cell_id": "GCF_026015465.1:GCF_026015465.1_v21f5b_1:predicted_high:chimera:none:none:0:420:cycle:2026090202:none:v21f5c",
+      "geometry_stratum": "predicted_high",
+      "insert_mean": 420,
+      "locus_id": "GCF_026015465.1_v21f5b_1",
+      "quality_profile": "cycle",
+      "sample_type": "chimera",
+      "technical_seed": 2026090202
+    },
+    {
+      "accession": "GCF_026015485.1",
+      "cell_id": "GCF_026015485.1:GCF_026015485.1_v21f5b_2:companion:no_target:none:none:0:220:constant:2026090202:none:v21f5c",
+      "geometry_stratum": "companion",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015485.1_v21f5b_2",
+      "quality_profile": "constant",
+      "sample_type": "no_target",
+      "technical_seed": 2026090202
+    },
+    {
+      "accession": "GCF_026015485.1",
+      "cell_id": "GCF_026015485.1:GCF_026015485.1_v21f5b_2:companion:no_target:none:none:0:220:constant:2026090201:none:v21f5c",
+      "geometry_stratum": "companion",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015485.1_v21f5b_2",
+      "quality_profile": "constant",
+      "sample_type": "no_target",
+      "technical_seed": 2026090201
+    },
+    {
+      "accession": "GCF_026015545.1",
+      "alternate_depth": 2.0,
+      "cell_id": "GCF_026015545.1:GCF_026015545.1_v21f5b_2:companion:two_strain:8:interrupted:2.0:220:constant:2026090202:none:v21f5c",
+      "copies": 8,
+      "geometry_stratum": "companion",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015545.1_v21f5b_2",
+      "quality_profile": "constant",
+      "sample_type": "two_strain",
+      "technical_seed": 2026090202,
+      "topology": "interrupted"
+    },
+    {
+      "accession": "GCF_026015465.1",
+      "cell_id": "GCF_026015465.1:GCF_026015465.1_v21f5b_1:predicted_high:chimera:none:none:0:420:cycle:2026090201:none:v21f5c",
+      "geometry_stratum": "predicted_high",
+      "insert_mean": 420,
+      "locus_id": "GCF_026015465.1_v21f5b_1",
+      "quality_profile": "cycle",
+      "sample_type": "chimera",
+      "technical_seed": 2026090201
+    },
+    {
+      "accession": "GCF_026015485.1",
+      "cell_id": "GCF_026015485.1:GCF_026015485.1_v21f5b_2:companion:chimera:none:none:0:420:cycle:2026090202:none:v21f5c",
+      "geometry_stratum": "companion",
+      "insert_mean": 420,
+      "locus_id": "GCF_026015485.1_v21f5b_2",
+      "quality_profile": "cycle",
+      "sample_type": "chimera",
+      "technical_seed": 2026090202
+    },
+    {
+      "accession": "GCF_026015515.1",
+      "cell_id": "GCF_026015515.1:GCF_026015515.1_v21f5b_1:predicted_high:systematic_error:none:none:0:220:constant:2026090202:65:v21f5c",
+      "geometry_stratum": "predicted_high",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015515.1_v21f5b_1",
+      "quality_profile": "constant",
+      "sample_type": "systematic_error",
+      "systematic_cycle_start": 65,
+      "technical_seed": 2026090202
+    },
+    {
+      "accession": "GCF_026015515.1",
+      "cell_id": "GCF_026015515.1:GCF_026015515.1_v21f5b_1:predicted_high:systematic_error:none:none:0:220:constant:2026090201:25:v21f5c",
+      "geometry_stratum": "predicted_high",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015515.1_v21f5b_1",
+      "quality_profile": "constant",
+      "sample_type": "systematic_error",
+      "systematic_cycle_start": 25,
+      "technical_seed": 2026090201
+    },
+    {
+      "accession": "GCF_026015515.1",
+      "alternate_depth": 2.0,
+      "cell_id": "GCF_026015515.1:GCF_026015515.1_v21f5b_1:predicted_high:two_strain:8:interrupted:2.0:220:constant:2026090202:none:v21f5c",
+      "copies": 8,
+      "geometry_stratum": "predicted_high",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015515.1_v21f5b_1",
+      "quality_profile": "constant",
+      "sample_type": "two_strain",
+      "technical_seed": 2026090202,
+      "topology": "interrupted"
+    },
+    {
+      "accession": "GCF_026015485.1",
+      "cell_id": "GCF_026015485.1:GCF_026015485.1_v21f5b_2:companion:systematic_error:none:none:0:220:constant:2026090201:105:v21f5c",
+      "geometry_stratum": "companion",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015485.1_v21f5b_2",
+      "quality_profile": "constant",
+      "sample_type": "systematic_error",
+      "systematic_cycle_start": 105,
+      "technical_seed": 2026090201
+    },
+    {
+      "accession": "GCF_026015545.1",
+      "cell_id": "GCF_026015545.1:GCF_026015545.1_v21f5b_2:companion:systematic_error:none:none:0:220:constant:2026090202:65:v21f5c",
+      "geometry_stratum": "companion",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015545.1_v21f5b_2",
+      "quality_profile": "constant",
+      "sample_type": "systematic_error",
+      "systematic_cycle_start": 65,
+      "technical_seed": 2026090202
+    },
+    {
+      "accession": "GCF_026015465.1",
+      "cell_id": "GCF_026015465.1:GCF_026015465.1_v21f5b_1:predicted_high:no_target:none:none:0:220:constant:2026090202:none:v21f5c",
+      "geometry_stratum": "predicted_high",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015465.1_v21f5b_1",
+      "quality_profile": "constant",
+      "sample_type": "no_target",
+      "technical_seed": 2026090202
+    },
+    {
+      "accession": "GCF_026015465.1",
+      "cell_id": "GCF_026015465.1:GCF_026015465.1_v21f5b_1:predicted_high:systematic_error:none:none:0:220:constant:2026090202:25:v21f5c",
+      "geometry_stratum": "predicted_high",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015465.1_v21f5b_1",
+      "quality_profile": "constant",
+      "sample_type": "systematic_error",
+      "systematic_cycle_start": 25,
+      "technical_seed": 2026090202
+    },
+    {
+      "accession": "GCF_026015545.1",
+      "cell_id": "GCF_026015545.1:GCF_026015545.1_v21f5b_2:companion:systematic_error:none:none:0:220:constant:2026090201:105:v21f5c",
+      "geometry_stratum": "companion",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015545.1_v21f5b_2",
+      "quality_profile": "constant",
+      "sample_type": "systematic_error",
+      "systematic_cycle_start": 105,
+      "technical_seed": 2026090201
+    },
+    {
+      "accession": "GCF_026015515.1",
+      "cell_id": "GCF_026015515.1:GCF_026015515.1_v21f5b_1:predicted_high:chimera:none:none:0:420:cycle:2026090202:none:v21f5c",
+      "geometry_stratum": "predicted_high",
+      "insert_mean": 420,
+      "locus_id": "GCF_026015515.1_v21f5b_1",
+      "quality_profile": "cycle",
+      "sample_type": "chimera",
+      "technical_seed": 2026090202
+    },
+    {
+      "accession": "GCF_026015545.1",
+      "cell_id": "GCF_026015545.1:GCF_026015545.1_v21f5b_2:companion:chimera:none:none:0:420:cycle:2026090202:none:v21f5c",
+      "geometry_stratum": "companion",
+      "insert_mean": 420,
+      "locus_id": "GCF_026015545.1_v21f5b_2",
+      "quality_profile": "cycle",
+      "sample_type": "chimera",
+      "technical_seed": 2026090202
+    },
+    {
+      "accession": "GCF_026015485.1",
+      "cell_id": "GCF_026015485.1:GCF_026015485.1_v21f5b_2:companion:chimera:none:none:0:420:cycle:2026090201:none:v21f5c",
+      "geometry_stratum": "companion",
+      "insert_mean": 420,
+      "locus_id": "GCF_026015485.1_v21f5b_2",
+      "quality_profile": "cycle",
+      "sample_type": "chimera",
+      "technical_seed": 2026090201
+    },
+    {
+      "accession": "GCF_026015545.1",
+      "cell_id": "GCF_026015545.1:GCF_026015545.1_v21f5b_2:companion:chimera:none:none:0:420:cycle:2026090201:none:v21f5c",
+      "geometry_stratum": "companion",
+      "insert_mean": 420,
+      "locus_id": "GCF_026015545.1_v21f5b_2",
+      "quality_profile": "cycle",
+      "sample_type": "chimera",
+      "technical_seed": 2026090201
+    },
+    {
+      "accession": "GCF_026015465.1",
+      "cell_id": "GCF_026015465.1:GCF_026015465.1_v21f5b_1:predicted_high:no_target:none:none:0:220:constant:2026090201:none:v21f5c",
+      "geometry_stratum": "predicted_high",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015465.1_v21f5b_1",
+      "quality_profile": "constant",
+      "sample_type": "no_target",
+      "technical_seed": 2026090201
+    },
+    {
+      "accession": "GCF_026015465.1",
+      "cell_id": "GCF_026015465.1:GCF_026015465.1_v21f5b_1:predicted_high:systematic_error:none:none:0:220:constant:2026090201:25:v21f5c",
+      "geometry_stratum": "predicted_high",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015465.1_v21f5b_1",
+      "quality_profile": "constant",
+      "sample_type": "systematic_error",
+      "systematic_cycle_start": 25,
+      "technical_seed": 2026090201
+    },
+    {
+      "accession": "GCF_026015545.1",
+      "alternate_depth": 2.0,
+      "cell_id": "GCF_026015545.1:GCF_026015545.1_v21f5b_2:companion:two_strain:8:interrupted:2.0:220:constant:2026090201:none:v21f5c",
+      "copies": 8,
+      "geometry_stratum": "companion",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015545.1_v21f5b_2",
+      "quality_profile": "constant",
+      "sample_type": "two_strain",
+      "technical_seed": 2026090201,
+      "topology": "interrupted"
+    },
+    {
+      "accession": "GCF_026015545.1",
+      "cell_id": "GCF_026015545.1:GCF_026015545.1_v21f5b_2:companion:no_target:none:none:0:220:constant:2026090201:none:v21f5c",
+      "geometry_stratum": "companion",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015545.1_v21f5b_2",
+      "quality_profile": "constant",
+      "sample_type": "no_target",
+      "technical_seed": 2026090201
+    },
+    {
+      "accession": "GCF_026015485.1",
+      "alternate_depth": 2.0,
+      "cell_id": "GCF_026015485.1:GCF_026015485.1_v21f5b_2:companion:two_strain:8:interrupted:2.0:220:constant:2026090201:none:v21f5c",
+      "copies": 8,
+      "geometry_stratum": "companion",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015485.1_v21f5b_2",
+      "quality_profile": "constant",
+      "sample_type": "two_strain",
+      "technical_seed": 2026090201,
+      "topology": "interrupted"
+    },
+    {
+      "accession": "GCF_026015515.1",
+      "cell_id": "GCF_026015515.1:GCF_026015515.1_v21f5b_1:predicted_high:no_target:none:none:0:220:constant:2026090202:none:v21f5c",
+      "geometry_stratum": "predicted_high",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015515.1_v21f5b_1",
+      "quality_profile": "constant",
+      "sample_type": "no_target",
+      "technical_seed": 2026090202
+    },
+    {
+      "accession": "GCF_026015515.1",
+      "cell_id": "GCF_026015515.1:GCF_026015515.1_v21f5b_1:predicted_high:chimera:none:none:0:420:cycle:2026090201:none:v21f5c",
+      "geometry_stratum": "predicted_high",
+      "insert_mean": 420,
+      "locus_id": "GCF_026015515.1_v21f5b_1",
+      "quality_profile": "cycle",
+      "sample_type": "chimera",
+      "technical_seed": 2026090201
+    },
+    {
+      "accession": "GCF_026015485.1",
+      "cell_id": "GCF_026015485.1:GCF_026015485.1_v21f5b_2:companion:systematic_error:none:none:0:220:constant:2026090202:105:v21f5c",
+      "geometry_stratum": "companion",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015485.1_v21f5b_2",
+      "quality_profile": "constant",
+      "sample_type": "systematic_error",
+      "systematic_cycle_start": 105,
+      "technical_seed": 2026090202
+    },
+    {
+      "accession": "GCF_026015515.1",
+      "cell_id": "GCF_026015515.1:GCF_026015515.1_v21f5b_1:predicted_high:no_target:none:none:0:220:constant:2026090201:none:v21f5c",
+      "geometry_stratum": "predicted_high",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015515.1_v21f5b_1",
+      "quality_profile": "constant",
+      "sample_type": "no_target",
+      "technical_seed": 2026090201
+    },
+    {
+      "accession": "GCF_026015515.1",
+      "alternate_depth": 2.0,
+      "cell_id": "GCF_026015515.1:GCF_026015515.1_v21f5b_1:predicted_high:two_strain:8:interrupted:2.0:220:constant:2026090201:none:v21f5c",
+      "copies": 8,
+      "geometry_stratum": "predicted_high",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015515.1_v21f5b_1",
+      "quality_profile": "constant",
+      "sample_type": "two_strain",
+      "technical_seed": 2026090201,
+      "topology": "interrupted"
+    },
+    {
+      "accession": "GCF_026015485.1",
+      "alternate_depth": 2.0,
+      "cell_id": "GCF_026015485.1:GCF_026015485.1_v21f5b_2:companion:two_strain:8:interrupted:2.0:220:constant:2026090202:none:v21f5c",
+      "copies": 8,
+      "geometry_stratum": "companion",
+      "insert_mean": 220,
+      "locus_id": "GCF_026015485.1_v21f5b_2",
+      "quality_profile": "constant",
+      "sample_type": "two_strain",
+      "technical_seed": 2026090202,
+      "topology": "interrupted"
+    }
+  ],
+  "counts": {
+    "chimera": 8,
+    "genome_loci": 4,
+    "no_target": 8,
+    "systematic_error": 8,
+    "two_strain": 8
+  },
+  "experiment": "v21f5c_fresh_technical_seed_cycle_error_confirmation",
+  "experimental_unit": "genome-locus; two technical seeds nested",
+  "fixed_caller": {
+    "histories_per_node": 3,
+    "maximum_systematic_cycle_gain_fraction": 0.5,
+    "systematic_cycle_window": 3
+  },
+  "gates": {
+    "deterministic": true,
+    "maximum_chimera_h1": 0,
+    "maximum_control_unique": 0,
+    "maximum_identity_leaks": 0,
+    "maximum_no_target_h1": 0,
+    "maximum_observable_incorrect_unique": 0,
+    "maximum_peak_rss_gib": 2.0,
+    "maximum_resource_bound_exceeded": 0,
+    "maximum_systematic_error_h1": 0,
+    "minimum_observable_positive_h1_coverage": 0.8,
+    "minimum_observable_positive_truth_reported": 0.8,
+    "minimum_presence_observable_positives": 4,
+    "minimum_systematic_cells_exercising_cycle_suppression": 1,
+    "zero_reference_candidates": true
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/84",
+  "panel": [
+    {
+      "accession": "GCF_026015465.1",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_026015465.1/GCF_026015465.1_ASM2601546v1_genomic.fna.gz",
+      "fasta_sha256": "f7362f3651a19b442ae4ee310bad2a8fafa73d12add3f3d4e9ec1d924f9034e9",
+      "loci": [
+        {
+          "contig_start": 200932,
+          "entrance_sha256": "6d2e532f6c8909145b9c19dfcdf2c15dc77d7621433a617da01d983142429758",
+          "exit_sha256": "cb5b273c7bce119d3bcb490c3b4bae9de5eba4dec49f31a63daaf1789b0a7e07",
+          "geometry": {
+            "branch_node_count": 3,
+            "complete_walk_count": 4,
+            "geometry_only": true,
+            "history_count_capped": false,
+            "input_path_count": 2,
+            "kmer": 21,
+            "maximum_same_node_histories": 131,
+            "maximum_total_histories": 684,
+            "merge_node_count": 3,
+            "path_bases": 160,
+            "path_edges": 140,
+            "predicted_high_pressure": true,
+            "reads_or_caller_outcomes_accepted": false,
+            "reconverged_steps": 79,
+            "reference_candidate_count": 0,
+            "saturation_steps": 5,
+            "union_edge_count": 206,
+            "union_node_count": 204
+          },
+          "geometry_stratum": "predicted_high",
+          "local_sha256": "b9a1513547c28d48ff0d2235bc72a4ebdc7f34bba8e4df634508b7abe9b1848a",
+          "locus_id": "GCF_026015465.1_v21f5b_1",
+          "motif_bases": 6,
+          "motif_sha256": "0b859ffee3c981d4dec6aa408f566f0c7ff98ff6abc630bfec4a8ce7fb905d27"
+        }
+      ],
+      "longest_contig_sha256": "4d583efaf74a5ece87134a7f07f1aa6d258f4f26288d57165a659d8c24227249"
+    },
+    {
+      "accession": "GCF_026015485.1",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_026015485.1/GCF_026015485.1_ASM2601548v1_genomic.fna.gz",
+      "fasta_sha256": "791d6133a96679032fea14b20b3bf71f72bb679e4d9a6cfdd578b87787eb84f7",
+      "loci": [
+        {
+          "contig_start": 2558298,
+          "entrance_sha256": "f598662b04ae559daa35a907f0c5aafed284ac4e38fcbbc96bcf23e71b866753",
+          "exit_sha256": "a7958cd7d2ddfd9a43f9b312ffc08fdf0d5b8de91325870c89c436030abc92e3",
+          "geometry": {
+            "branch_node_count": 3,
+            "complete_walk_count": 7,
+            "geometry_only": true,
+            "history_count_capped": false,
+            "input_path_count": 2,
+            "kmer": 21,
+            "maximum_same_node_histories": 28,
+            "maximum_total_histories": 108,
+            "merge_node_count": 3,
+            "path_bases": 160,
+            "path_edges": 140,
+            "predicted_high_pressure": false,
+            "reads_or_caller_outcomes_accepted": false,
+            "reconverged_steps": 75,
+            "reference_candidate_count": 0,
+            "saturation_steps": 0,
+            "union_edge_count": 207,
+            "union_node_count": 205
+          },
+          "geometry_stratum": "companion",
+          "local_sha256": "9bd05da0a0fe3a4a5575d42c5dbb31b69c070023079d17f5085f42a34b8c47da",
+          "locus_id": "GCF_026015485.1_v21f5b_2",
+          "motif_bases": 10,
+          "motif_sha256": "a513a07ecb3c171707e17ced56d37314c1c734f0b7108d5fd8d39c80ec648715"
+        }
+      ],
+      "longest_contig_sha256": "ac629e6017c63fd559125c28cc01cf47e23054214a30ab38821c2624331b9eb4"
+    },
+    {
+      "accession": "GCF_026015515.1",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_026015515.1/GCF_026015515.1_ASM2601551v1_genomic.fna.gz",
+      "fasta_sha256": "b96d36ba82ace86e35fbcd7ac515977b7a72bab5a7928f3887271a018ebcee18",
+      "loci": [
+        {
+          "contig_start": 537883,
+          "entrance_sha256": "d54d700a961988b40019529e934004d4f1e0b68ef45af1982c6fd5b0d9a09304",
+          "exit_sha256": "4dbef99d24dc92100080ea00d3fd59ecfdb118ac6a6b59a1b2b38d083a8aedb6",
+          "geometry": {
+            "branch_node_count": 3,
+            "complete_walk_count": 4,
+            "geometry_only": true,
+            "history_count_capped": false,
+            "input_path_count": 2,
+            "kmer": 21,
+            "maximum_same_node_histories": 131,
+            "maximum_total_histories": 684,
+            "merge_node_count": 3,
+            "path_bases": 160,
+            "path_edges": 140,
+            "predicted_high_pressure": true,
+            "reads_or_caller_outcomes_accepted": false,
+            "reconverged_steps": 79,
+            "reference_candidate_count": 0,
+            "saturation_steps": 6,
+            "union_edge_count": 205,
+            "union_node_count": 203
+          },
+          "geometry_stratum": "predicted_high",
+          "local_sha256": "b68891191342fa5fe0dcf0fd13aa21f264b2f9a4ca01d0b1e6b5eaa33a1e7be6",
+          "locus_id": "GCF_026015515.1_v21f5b_1",
+          "motif_bases": 6,
+          "motif_sha256": "6b734b35aaace1d67d799af48dc60ceb3cec7e1ed18fb45501188ea1ef85f681"
+        }
+      ],
+      "longest_contig_sha256": "3c15d330cad7f281719052e789b1d5b6c005e6250079e18f98058c695a1653ee"
+    },
+    {
+      "accession": "GCF_026015545.1",
+      "fasta_path": "data/ncbi/refseq/bacteria/GCF_026015545.1/GCF_026015545.1_ASM2601554v1_genomic.fna.gz",
+      "fasta_sha256": "6473ba081d2cf8920ba9fc3a461fc7176f4b19acf022cdf6f397030bae19f965",
+      "loci": [
+        {
+          "contig_start": 1595212,
+          "entrance_sha256": "225f1ee9fdfe3be6a6bbe86ac31f7503772d36af73d0acf595189d2f8db2c6f9",
+          "exit_sha256": "3fcd21a2b058672bae38e67065d70b703b539d9368b517c5b6f6f5b5bdfd0fa9",
+          "geometry": {
+            "branch_node_count": 3,
+            "complete_walk_count": 7,
+            "geometry_only": true,
+            "history_count_capped": false,
+            "input_path_count": 2,
+            "kmer": 21,
+            "maximum_same_node_histories": 28,
+            "maximum_total_histories": 108,
+            "merge_node_count": 3,
+            "path_bases": 160,
+            "path_edges": 140,
+            "predicted_high_pressure": false,
+            "reads_or_caller_outcomes_accepted": false,
+            "reconverged_steps": 75,
+            "reference_candidate_count": 0,
+            "saturation_steps": 0,
+            "union_edge_count": 211,
+            "union_node_count": 209
+          },
+          "geometry_stratum": "companion",
+          "local_sha256": "a0a4a6396e1394f3445153b528bf8e9628cb01b0857abd28315dc37e77de2896",
+          "locus_id": "GCF_026015545.1_v21f5b_2",
+          "motif_bases": 10,
+          "motif_sha256": "6cbbeb5640b9ccfa6bd14cfe2b19d470591155abbdc0c5ae1ea1d2eeb03caad0"
+        }
+      ],
+      "longest_contig_sha256": "ce25d82cafe0a897b91680281d7804e468258524a21e0b3773e5fc8195773fa4"
+    }
+  ],
+  "schema_version": 1,
+  "sealed_reserved_heldout_accessions": [
+    "GCF_009494035.1",
+    "GCF_024329865.1",
+    "GCF_036938015.1",
+    "GCF_040097505.1",
+    "GCF_052064705.1",
+    "GCF_949820615.1"
+  ],
+  "seed": 2026090201,
+  "source_artifacts": {
+    "docs/kmer-sphere-v21f5c-cycle-error-likelihood-preregistration.md": "34c69964620cf422f81a3097d1cd227e9d028216a73a19d8f64aa9c458b11d8a",
+    "helixatlas_path/artifact_presence.py": "4abb7490385a38f63e195b0a5f52db8427317dc118444b1cda92db1058a9d631",
+    "helixatlas_path/residual_blocks.py": "0994fc0c8beea4ad34d515e4e362951be3c2b92aaac18ff7503fad52b22a0106",
+    "kmer_sphere_v21f4v_adaptive_history_certificate.py": "078913bac75f13c6b9c4184fa4b4f648c869631beea228107f832d1c0dfc89b4",
+    "results/kmer_sphere_v21f5c_cycle_error_likelihood_development.json": "5bae92c2da3caf575a9da8cc356afa66c1ffca5cc0f9cf2d17d14682cd1b6265"
+  },
+  "status": "frozen_before_fresh_read_outcomes",
+  "stopping_rule": "freeze any failed gate without post-outcome repair; V21g remains sealed",
+  "systematic_error_model": {
+    "allowed_window_starts": [
+      25,
+      65,
+      105
+    ],
+    "cell_specific_window_is_frozen_in_cell_row": true,
+    "quality_is_misleadingly_unchanged": true,
+    "selected_fragment_fraction": 0.25,
+    "window_width": 3
+  }
+}
