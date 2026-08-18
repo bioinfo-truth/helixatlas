@@ -1,0 +1,35 @@
+{
+  "experiment": "v21f5_posthoc_bound_attribution",
+  "frozen_decision_changed": false,
+  "frozen_gate_remains_failed": true,
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/78",
+  "rows": [
+    {
+      "cell_id": "GCF_026015345.1:GCF_026015345.1_v21f5_1:predicted_high:two_strain:stress_high_signal:8:interrupted:2.0:220:constant:2026082901:v21f5",
+      "diagnostic_class": "true_linkage_class_bound",
+      "frozen_joint_reason": "linkage_class_bound_exceeded",
+      "frozen_linkage_class_count": 13,
+      "frozen_maximum_linkage_classes": 12,
+      "identity_observable": true,
+      "presence_h1": true,
+      "posthoc_maximum_linkage_classes": 16,
+      "posthoc_complete_paths": 4,
+      "posthoc_denoised_peak_states": 497,
+      "posthoc_evidence_class_count": 102,
+      "posthoc_joint_status": "minimum_path_set_unique",
+      "posthoc_minimum_component_count": 2,
+      "posthoc_report_status": "path_set_equivalence",
+      "posthoc_truth_in_reported_members": true
+    },
+    {
+      "cell_id": "GCF_026015295.1:GCF_026015295.1_v21f5_1:predicted_high:two_strain:low_abundance_wide_insert:5:interrupted:0.5:420:cycle:2026082902:v21f5",
+      "diagnostic_class": "no_complete_major_path_not_a_capacity_bound",
+      "frozen_joint_reason": "no_complete_major_path",
+      "identity_observable": false,
+      "path_observable": false,
+      "presence_observable": false,
+      "presence_h1": false
+    }
+  ],
+  "interpretation": "The frozen implementation conservatively counted both search-incomplete statuses in its bound summary. One is a genuine 13-versus-12 linkage-class capacity stop; the other is a correct unobservable abstention. The true capacity stop is algorithmic and recoverable without new read information, but its posthoc recovery cannot change the frozen V21f5 decision."
+}

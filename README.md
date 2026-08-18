@@ -1023,3 +1023,16 @@ Multiplicity-adjusted depth-band margins split zero multi-member classes in both
 development and confirmation, establishing that local depth does not resolve the
 remaining copy/order ambiguity in this short-read design. V21g remains sealed.
 See `docs/kmer-sphere-v21f4z-repeat-equivalence-findings.md`.
+
+V21f5 then integrated the artifact-aware presence gate with rank-free
+unique/repeat-equivalence/path-set identity reporting. A fresh four-genome,
+eight-locus confirmation passed every biological and safety endpoint: unit-macro
+presence coverage was 0.750, truth-reported recovery 0.786, correct unique
+recovery 0.643, with zero incorrect unique, presence-unobservable H1, or control
+H1 calls. The frozen result nevertheless failed one capacity gate: one
+identity-observable high-repeat cell carried 13 linkage classes against a limit
+of 12 and safely abstained. Diagnostic widening recovered a truth-containing
+two-path equivalence with only 497 peak states, localizing the remaining defect
+to an artificial class-count envelope rather than missing read information.
+V21g remains sealed. See
+`docs/kmer-sphere-v21f5-integrated-caller-findings.md`.
