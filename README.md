@@ -1151,3 +1151,16 @@ old-oracle-observable misses had no exact coordinate-replicated 21-mer. The next
 development boundary is quality-aware approximate pathlet consensus, followed
 by a separate prospective confirmation; V21g remains sealed. See
 `docs/kmer-sphere-v21f6b-residual-pathlet-confirmation-findings.md`.
+
+V21f6c implemented denoise as a quality-aware soft likelihood plugin on the
+path equivalence class. Instead of correcting reads or requiring exact
+major-coordinate 21-mer replication, it aligns independent fragment reads in a
+latent relative path coordinate, uses Phred likelihoods and paired-insert
+geometry to bound positioned alternatives, and retains an explicit error/null
+explanation. All four frozen V21f6b exact-replication misses gained a positive
+truth-versus-major soft margin (minimum 169.64), while all 48 matched no-target,
+systematic-error, and chimera controls emitted zero factors. Membership never
+changed, no hard or unique call was made, and offset overflow now causes explicit
+abstention rather than rank pruning. This is revealed development evidence, not
+a prospective performance estimate or authorization to open V21g. See
+`docs/kmer-sphere-v21f6c-quality-pathlet-denoise-findings.md`.
