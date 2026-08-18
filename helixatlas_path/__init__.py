@@ -121,6 +121,12 @@ from .pathlet_denoise import (
     PathletDenoiseDiscovery,
     discover_quality_aware_pathlet_factors,
 )
+from .joint_equivalence import (
+    JointEquivalenceComponent,
+    JointEquivalenceConfig,
+    JointPathEquivalence,
+    infer_joint_path_equivalence,
+)
 
 __all__ = [
     "PairObservation",
@@ -153,6 +159,9 @@ __all__ = [
     "ResidualPathletDiscoveryConfig",
     "PathletDenoiseConfig",
     "PathletDenoiseDiscovery",
+    "JointEquivalenceComponent",
+    "JointEquivalenceConfig",
+    "JointPathEquivalence",
     "BaseConstraintPlugin",
     "OrderedPathletPlugin",
     "FragmentGeometryPlugin",
@@ -222,6 +231,7 @@ __all__ = [
     "plugins_from_conditional_class",
     "discover_replicated_residual_pathlets",
     "discover_quality_aware_pathlet_factors",
+    "infer_joint_path_equivalence",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
     "score_shared_path_chains",

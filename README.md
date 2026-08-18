@@ -1164,3 +1164,17 @@ changed, no hard or unique call was made, and offset overflow now causes explici
 abstention rather than rank pruning. This is revealed development evidence, not
 a prospective performance estimate or authorization to open V21g. See
 `docs/kmer-sphere-v21f6c-quality-pathlet-denoise-findings.md`.
+
+V21f6d added bounded joint inference over those plugins. Soft factors are grouped
+only when their possible sphere-path intervals overlap, solved exactly inside
+each local component, and retained as an implicit Cartesian product across
+disjoint components. A fixed 2.0 log-weight band per component preserves read
+uncertainty and tied offsets; resource overflow causes explicit abstention rather
+than ranked-history truncation. All four frozen targets produced correlated
+equivalence classes containing truth and excluding major, with only 12–827
+placement states examined; all 48 matched controls remained uninformative. The
+absolute base marginals fixed zero positions because start uncertainty remains,
+so correlated pathlet-plus-offset hypotheses—not a flattened base mask—are the
+primary result. This is revealed development and does not harden denoise, call
+presence, or open V21g. See
+`docs/kmer-sphere-v21f6d-joint-path-equivalence-findings.md`.
