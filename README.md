@@ -967,3 +967,19 @@ non-regression and certificate safety but does not independently replicate
 adaptive recovery. A geometry-blocked fresh-locus confirmation is required;
 V21g remains sealed. See
 `docs/kmer-sphere-v21f4v-adaptive-history-certificate-findings.md`.
+
+V21f4w prospectively selected 16 fresh loci in four genome blocks using a
+read-outcome-free sphere geometry score. The predicted-high 6-base repeat stratum
+activated history escalation in 3/64 stress draws from three independent loci,
+versus 0/64 in the 10-base companion stratum, validating the geometry enrichment.
+The frozen confirmation nevertheless failed three gates: only 1/3 escalated cells
+was terminally stable, none produced a reportable truth H1, and overall
+presence-observable H1 coverage was 15/19 = 0.789 versus 0.80. The certificate
+safely suppressed two changing component sets and emitted zero uncertified or
+control H1. Post-outcome widening showed one stable H0 plateau through history 16
+became a wrong H1 at 24, proving that adjacent-quota stability is not a search
+completeness certificate. One presence-observable cell also lacked all truth
+edges, establishing `path AND presence` as the exact-identity observability
+stratum. The next mechanism must close observed edge/fragment-linkage evidence
+classes rather than widen a fixed history quota. V21g remains sealed. See
+`docs/kmer-sphere-v21f4w-geometry-blocked-loci-findings.md`.

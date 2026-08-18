@@ -1,0 +1,390 @@
+{
+  "adaptive_branch_coverage_gap_closed": false,
+  "estimand_audit": {
+    "conclusion": "presence evidence can be observable when the exact path is not; exact component identity requires the intersection of path and presence observability",
+    "identity_observable_h1_coverage": 0.8333333333333334,
+    "identity_observable_h1_truth_rate": 1.0,
+    "identity_observable_path_and_presence_cells": 18,
+    "presence_observable_but_path_unobservable_cells": 1,
+    "presence_observable_cells": 19,
+    "presence_only_cell_ids": [
+      "GCF_026015425.1:GCF_026015425.1_v21f4w_2:companion:stress:two_strain:8:interrupted:0.5:220:constant:2026082408:v21f4w"
+    ]
+  },
+  "experiment": "kmer_sphere_v21f4w_geometry_blocked_loci_attribution",
+  "failed_frozen_gates": [
+    "escalated_terminal_stability_rate",
+    "presence_observable_escalated_h1_truth_rate",
+    "presence_observable_h1_coverage"
+  ],
+  "frozen_confirmation_passed": false,
+  "frozen_escalated_cells": {
+    "count": 3,
+    "search_incomplete_ambiguous": 2,
+    "terminally_stable": 1,
+    "uncertified_reported_h1": 0
+  },
+  "geometry_enrichment": {
+    "companion_escalated_cells": 0,
+    "conclusion": "geometry-only blocking enriched the frozen adaptive trigger",
+    "high_minus_companion_rate": 0.046875,
+    "predicted_high_escalated_cells": 3,
+    "predicted_high_escalating_units": 3
+  },
+  "mechanistic_conclusions": [
+    "the frozen geometry score successfully enriched adaptive activation",
+    "two changing terminal component sets were safely suppressed as search_incomplete_ambiguous",
+    "one stable H0 plateau still omitted a presence-observable truth path",
+    "the stable H0 plateau persisted through histories 16 and became a wrong H1 at 24",
+    "adjacent quota stability is not a search-completeness proof",
+    "raising a fixed history quota cannot repair the failure safely"
+  ],
+  "next_mechanism": "replace quota-plateau certification with closure over observed specific-edge and fragment-linkage equivalence classes; emit ambiguity unless every evidence class has a represented compatible path history",
+  "posthoc_history_trajectories": [
+    {
+      "accession": "GCF_026015565.1",
+      "cell_id": "GCF_026015565.1:GCF_026015565.1_v21f4w_4:predicted_high:stress:two_strain:8:interrupted:0.5:220:constant:2026082402:v21f4w",
+      "frozen_certificate_status": "search_stable_within_schedule",
+      "frozen_reported_status": "h0_sufficient",
+      "locus_id": "GCF_026015565.1_v21f4w_4",
+      "posthoc_stable_adjacent_pairs": [
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          12,
+          16
+        ]
+      ],
+      "posthoc_stages": [
+        {
+          "artifact_presence_status": "h0_sufficient",
+          "component_count": 1,
+          "component_sequence_sha256": [
+            "d02518889f585886f362203549b92d25e7be1e223722af8a6ccdec9f53ef6952"
+          ],
+          "histories_per_node": 3,
+          "portfolio_peak_states": 768,
+          "truth_in_component_set": false,
+          "truth_in_proposal": false
+        },
+        {
+          "artifact_presence_status": "h0_sufficient",
+          "component_count": 1,
+          "component_sequence_sha256": [
+            "d02518889f585886f362203549b92d25e7be1e223722af8a6ccdec9f53ef6952"
+          ],
+          "histories_per_node": 6,
+          "portfolio_peak_states": 768,
+          "truth_in_component_set": false,
+          "truth_in_proposal": false
+        },
+        {
+          "artifact_presence_status": "h0_sufficient",
+          "component_count": 1,
+          "component_sequence_sha256": [
+            "d02518889f585886f362203549b92d25e7be1e223722af8a6ccdec9f53ef6952"
+          ],
+          "histories_per_node": 8,
+          "portfolio_peak_states": 768,
+          "truth_in_component_set": false,
+          "truth_in_proposal": false
+        },
+        {
+          "artifact_presence_status": "h0_sufficient",
+          "component_count": 1,
+          "component_sequence_sha256": [
+            "d02518889f585886f362203549b92d25e7be1e223722af8a6ccdec9f53ef6952"
+          ],
+          "histories_per_node": 12,
+          "portfolio_peak_states": 768,
+          "truth_in_component_set": false,
+          "truth_in_proposal": false
+        },
+        {
+          "artifact_presence_status": "h0_sufficient",
+          "component_count": 1,
+          "component_sequence_sha256": [
+            "d02518889f585886f362203549b92d25e7be1e223722af8a6ccdec9f53ef6952"
+          ],
+          "histories_per_node": 16,
+          "portfolio_peak_states": 768,
+          "truth_in_component_set": false,
+          "truth_in_proposal": false
+        },
+        {
+          "artifact_presence_status": "h1_added",
+          "component_count": 2,
+          "component_sequence_sha256": [
+            "d02518889f585886f362203549b92d25e7be1e223722af8a6ccdec9f53ef6952",
+            "aaf9b9c50ac80cae4949eb6ef5bd340aa6a3d961a80fdfb85543a45106dcf66a"
+          ],
+          "histories_per_node": 24,
+          "portfolio_peak_states": 768,
+          "truth_in_component_set": false,
+          "truth_in_proposal": false
+        }
+      ],
+      "posthoc_wrong_h1_histories": [
+        24
+      ],
+      "technical_seed": 2026082402
+    },
+    {
+      "accession": "GCF_009494105.1",
+      "cell_id": "GCF_009494105.1:GCF_009494105.1_v21f4w_4:predicted_high:stress:two_strain:8:interrupted:0.5:220:constant:2026082405:v21f4w",
+      "frozen_certificate_status": "search_incomplete_ambiguous",
+      "frozen_reported_status": "search_incomplete_ambiguous",
+      "locus_id": "GCF_009494105.1_v21f4w_4",
+      "posthoc_stable_adjacent_pairs": [
+        [
+          8,
+          12
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          16,
+          24
+        ]
+      ],
+      "posthoc_stages": [
+        {
+          "artifact_presence_status": "h1_added",
+          "component_count": 4,
+          "component_sequence_sha256": [
+            "84ecb197c15fc9df69382297829e52290c350f484f449018c45f8bafffbca4e6",
+            "2ae2db492fcd86455f3a12a07ce5af377026428d00fa4865437176650f41140b",
+            "330254876b20bf6b7ae791c58ddddeae7dc5771e18ba496f0bb56f9e73ecb197",
+            "45d8a5732f9173747ea81b948db718aaa604912f80ba2d6a061392458a288977"
+          ],
+          "histories_per_node": 3,
+          "portfolio_peak_states": 768,
+          "truth_in_component_set": false,
+          "truth_in_proposal": false
+        },
+        {
+          "artifact_presence_status": "h1_added",
+          "component_count": 7,
+          "component_sequence_sha256": [
+            "84ecb197c15fc9df69382297829e52290c350f484f449018c45f8bafffbca4e6",
+            "254ec45694155eec68121569077256616fbef1cfc5de010946eaac3ddfa095c0",
+            "2ae2db492fcd86455f3a12a07ce5af377026428d00fa4865437176650f41140b",
+            "330254876b20bf6b7ae791c58ddddeae7dc5771e18ba496f0bb56f9e73ecb197",
+            "45d8a5732f9173747ea81b948db718aaa604912f80ba2d6a061392458a288977",
+            "8ca65a51eea0a9bc42bbc989cf7bc35463334aa65ef1167eb0502453722e007e",
+            "8ed50c2832affd1f3a05d295bfceaa3dcc0e98531f8c72331bcc615397ca5452"
+          ],
+          "histories_per_node": 6,
+          "portfolio_peak_states": 768,
+          "truth_in_component_set": true,
+          "truth_in_proposal": true
+        },
+        {
+          "artifact_presence_status": "h1_added",
+          "component_count": 8,
+          "component_sequence_sha256": [
+            "84ecb197c15fc9df69382297829e52290c350f484f449018c45f8bafffbca4e6",
+            "254ec45694155eec68121569077256616fbef1cfc5de010946eaac3ddfa095c0",
+            "2ae2db492fcd86455f3a12a07ce5af377026428d00fa4865437176650f41140b",
+            "330254876b20bf6b7ae791c58ddddeae7dc5771e18ba496f0bb56f9e73ecb197",
+            "45d8a5732f9173747ea81b948db718aaa604912f80ba2d6a061392458a288977",
+            "8ca65a51eea0a9bc42bbc989cf7bc35463334aa65ef1167eb0502453722e007e",
+            "8ed50c2832affd1f3a05d295bfceaa3dcc0e98531f8c72331bcc615397ca5452",
+            "d57fb4a3631b4c921b382ac7c9300bf0103a9cf2339b2a74b682c949a2e89d8e"
+          ],
+          "histories_per_node": 8,
+          "portfolio_peak_states": 768,
+          "truth_in_component_set": true,
+          "truth_in_proposal": true
+        },
+        {
+          "artifact_presence_status": "h1_added",
+          "component_count": 8,
+          "component_sequence_sha256": [
+            "84ecb197c15fc9df69382297829e52290c350f484f449018c45f8bafffbca4e6",
+            "254ec45694155eec68121569077256616fbef1cfc5de010946eaac3ddfa095c0",
+            "2ae2db492fcd86455f3a12a07ce5af377026428d00fa4865437176650f41140b",
+            "330254876b20bf6b7ae791c58ddddeae7dc5771e18ba496f0bb56f9e73ecb197",
+            "45d8a5732f9173747ea81b948db718aaa604912f80ba2d6a061392458a288977",
+            "8ca65a51eea0a9bc42bbc989cf7bc35463334aa65ef1167eb0502453722e007e",
+            "8ed50c2832affd1f3a05d295bfceaa3dcc0e98531f8c72331bcc615397ca5452",
+            "d57fb4a3631b4c921b382ac7c9300bf0103a9cf2339b2a74b682c949a2e89d8e"
+          ],
+          "histories_per_node": 12,
+          "portfolio_peak_states": 768,
+          "truth_in_component_set": true,
+          "truth_in_proposal": true
+        },
+        {
+          "artifact_presence_status": "h1_added",
+          "component_count": 8,
+          "component_sequence_sha256": [
+            "84ecb197c15fc9df69382297829e52290c350f484f449018c45f8bafffbca4e6",
+            "254ec45694155eec68121569077256616fbef1cfc5de010946eaac3ddfa095c0",
+            "2ae2db492fcd86455f3a12a07ce5af377026428d00fa4865437176650f41140b",
+            "330254876b20bf6b7ae791c58ddddeae7dc5771e18ba496f0bb56f9e73ecb197",
+            "45d8a5732f9173747ea81b948db718aaa604912f80ba2d6a061392458a288977",
+            "8ca65a51eea0a9bc42bbc989cf7bc35463334aa65ef1167eb0502453722e007e",
+            "8ed50c2832affd1f3a05d295bfceaa3dcc0e98531f8c72331bcc615397ca5452",
+            "d57fb4a3631b4c921b382ac7c9300bf0103a9cf2339b2a74b682c949a2e89d8e"
+          ],
+          "histories_per_node": 16,
+          "portfolio_peak_states": 768,
+          "truth_in_component_set": true,
+          "truth_in_proposal": true
+        },
+        {
+          "artifact_presence_status": "h1_added",
+          "component_count": 8,
+          "component_sequence_sha256": [
+            "84ecb197c15fc9df69382297829e52290c350f484f449018c45f8bafffbca4e6",
+            "254ec45694155eec68121569077256616fbef1cfc5de010946eaac3ddfa095c0",
+            "2ae2db492fcd86455f3a12a07ce5af377026428d00fa4865437176650f41140b",
+            "330254876b20bf6b7ae791c58ddddeae7dc5771e18ba496f0bb56f9e73ecb197",
+            "45d8a5732f9173747ea81b948db718aaa604912f80ba2d6a061392458a288977",
+            "8ca65a51eea0a9bc42bbc989cf7bc35463334aa65ef1167eb0502453722e007e",
+            "8ed50c2832affd1f3a05d295bfceaa3dcc0e98531f8c72331bcc615397ca5452",
+            "d57fb4a3631b4c921b382ac7c9300bf0103a9cf2339b2a74b682c949a2e89d8e"
+          ],
+          "histories_per_node": 24,
+          "portfolio_peak_states": 768,
+          "truth_in_component_set": true,
+          "truth_in_proposal": true
+        }
+      ],
+      "posthoc_wrong_h1_histories": [
+        3
+      ],
+      "technical_seed": 2026082405
+    },
+    {
+      "accession": "GCF_009695805.1",
+      "cell_id": "GCF_009695805.1:GCF_009695805.1_v21f4w_2:predicted_high:stress:two_strain:8:interrupted:0.5:220:constant:2026082404:v21f4w",
+      "frozen_certificate_status": "search_incomplete_ambiguous",
+      "frozen_reported_status": "search_incomplete_ambiguous",
+      "locus_id": "GCF_009695805.1_v21f4w_2",
+      "posthoc_stable_adjacent_pairs": [
+        [
+          12,
+          16
+        ],
+        [
+          16,
+          24
+        ]
+      ],
+      "posthoc_stages": [
+        {
+          "artifact_presence_status": "molecule_or_cycle_ambiguous",
+          "component_count": 1,
+          "component_sequence_sha256": [
+            "07543fbc821ab97d714df1a639803d1679c9df63d24f58647551c2c39d4c35c5"
+          ],
+          "histories_per_node": 3,
+          "portfolio_peak_states": 768,
+          "truth_in_component_set": false,
+          "truth_in_proposal": false
+        },
+        {
+          "artifact_presence_status": "h1_added",
+          "component_count": 3,
+          "component_sequence_sha256": [
+            "07543fbc821ab97d714df1a639803d1679c9df63d24f58647551c2c39d4c35c5",
+            "1ab1413a9529bf84794fef7171f94a0110f647a78b4da20704e20b29682da71c",
+            "ccd15acd58666c51994a58727f0d0c18c2530fe83382b607c3f42ab9d5a52a15"
+          ],
+          "histories_per_node": 6,
+          "portfolio_peak_states": 768,
+          "truth_in_component_set": false,
+          "truth_in_proposal": false
+        },
+        {
+          "artifact_presence_status": "h1_added",
+          "component_count": 5,
+          "component_sequence_sha256": [
+            "07543fbc821ab97d714df1a639803d1679c9df63d24f58647551c2c39d4c35c5",
+            "1ab1413a9529bf84794fef7171f94a0110f647a78b4da20704e20b29682da71c",
+            "ccd15acd58666c51994a58727f0d0c18c2530fe83382b607c3f42ab9d5a52a15",
+            "e3ef66e933d46d2dd05bf7075ee43d5daef7e546551e3bdb5271373797b67f59",
+            "fe54ba49fb6a570b73a2db66bbb60098c841adef862db2a2f83710e3f53d59b3"
+          ],
+          "histories_per_node": 8,
+          "portfolio_peak_states": 768,
+          "truth_in_component_set": true,
+          "truth_in_proposal": true
+        },
+        {
+          "artifact_presence_status": "h1_added",
+          "component_count": 7,
+          "component_sequence_sha256": [
+            "07543fbc821ab97d714df1a639803d1679c9df63d24f58647551c2c39d4c35c5",
+            "1ab1413a9529bf84794fef7171f94a0110f647a78b4da20704e20b29682da71c",
+            "203cd61b458ba8b5242e778b41862dc475d765e06b99751300d9a3b713c1da7c",
+            "a837c07d544b03813b9b52a9e8862a2f5804a7823c481d83a0d9ac7ce14ba3c0",
+            "ccd15acd58666c51994a58727f0d0c18c2530fe83382b607c3f42ab9d5a52a15",
+            "e3ef66e933d46d2dd05bf7075ee43d5daef7e546551e3bdb5271373797b67f59",
+            "fe54ba49fb6a570b73a2db66bbb60098c841adef862db2a2f83710e3f53d59b3"
+          ],
+          "histories_per_node": 12,
+          "portfolio_peak_states": 768,
+          "truth_in_component_set": true,
+          "truth_in_proposal": true
+        },
+        {
+          "artifact_presence_status": "h1_added",
+          "component_count": 7,
+          "component_sequence_sha256": [
+            "07543fbc821ab97d714df1a639803d1679c9df63d24f58647551c2c39d4c35c5",
+            "1ab1413a9529bf84794fef7171f94a0110f647a78b4da20704e20b29682da71c",
+            "203cd61b458ba8b5242e778b41862dc475d765e06b99751300d9a3b713c1da7c",
+            "a837c07d544b03813b9b52a9e8862a2f5804a7823c481d83a0d9ac7ce14ba3c0",
+            "ccd15acd58666c51994a58727f0d0c18c2530fe83382b607c3f42ab9d5a52a15",
+            "e3ef66e933d46d2dd05bf7075ee43d5daef7e546551e3bdb5271373797b67f59",
+            "fe54ba49fb6a570b73a2db66bbb60098c841adef862db2a2f83710e3f53d59b3"
+          ],
+          "histories_per_node": 16,
+          "portfolio_peak_states": 768,
+          "truth_in_component_set": true,
+          "truth_in_proposal": true
+        },
+        {
+          "artifact_presence_status": "h1_added",
+          "component_count": 7,
+          "component_sequence_sha256": [
+            "07543fbc821ab97d714df1a639803d1679c9df63d24f58647551c2c39d4c35c5",
+            "1ab1413a9529bf84794fef7171f94a0110f647a78b4da20704e20b29682da71c",
+            "203cd61b458ba8b5242e778b41862dc475d765e06b99751300d9a3b713c1da7c",
+            "a837c07d544b03813b9b52a9e8862a2f5804a7823c481d83a0d9ac7ce14ba3c0",
+            "ccd15acd58666c51994a58727f0d0c18c2530fe83382b607c3f42ab9d5a52a15",
+            "e3ef66e933d46d2dd05bf7075ee43d5daef7e546551e3bdb5271373797b67f59",
+            "fe54ba49fb6a570b73a2db66bbb60098c841adef862db2a2f83710e3f53d59b3"
+          ],
+          "histories_per_node": 24,
+          "portfolio_peak_states": 768,
+          "truth_in_component_set": true,
+          "truth_in_proposal": true
+        }
+      ],
+      "posthoc_wrong_h1_histories": [
+        6
+      ],
+      "technical_seed": 2026082404
+    }
+  ],
+  "posthoc_results_reclassify_frozen_failure": false,
+  "reserved_heldout_opened": false,
+  "v21g_opened": false,
+  "v21g_readiness_review_authorized": false
+}
