@@ -30,6 +30,7 @@ class CallerIntegrationTests(unittest.TestCase):
         )
         self.assertTrue(result["unique_identity_emitted"])
         self.assertEqual(result["reported_sequence_sha256"], "truth")
+        self.assertEqual(result["identity_object"]["type"], "exact_path")
 
     def test_repeat_equivalence_is_preserved(self) -> None:
         result = integrate_presence_and_identity(
@@ -87,6 +88,92 @@ class CallerIntegrationTests(unittest.TestCase):
         self.assertTrue(result["unique_identity_set_emitted"])
         self.assertFalse(result["unique_identity_emitted"])
         self.assertEqual(result["reported_identity_sets_capped"], [["a", "b"]])
+
+    @staticmethod
+    def _conditional(status: str, *, digest: str | None = None) -> dict:
+        path_class = {
+            "status": "exact" if digest else "conditional",
+            "language_sha256": "language",
+            "path_length": 80,
+            "exact_sequence_sha256": digest,
+            "fixed_segments": [{"start": 0, "end": 20, "sequence": "A" * 20}],
+            "ambiguous_intervals": [[35, 37]],
+            "unresolved_intervals": [] if digest else [[20, 35]],
+            "fixed_position_count": 80 if digest else 63,
+            "fixed_internal_position_count": 40 if digest else 23,
+            "compatible_fragment_count": 3,
+        }
+        return {
+            "status": status,
+            "classes": [path_class],
+            "reference_candidate_count": 0,
+        }
+
+    def test_conditional_path_is_a_first_class_identity_object(self) -> None:
+        result = integrate_presence_and_identity(
+            {"status": "h1_added"},
+            {"status": "linkage_insufficient_abstention"},
+            self._conditional("conditional_identity"),
+        )
+        self.assertEqual(result["call_status"], "h1_conditional_path")
+        self.assertEqual(result["identity_object"]["type"], "conditional_path")
+        self.assertEqual(result["identity_object"]["unresolved_intervals"], [[20, 35]])
+        self.assertFalse(result["unique_identity_emitted"])
+
+    def test_one_exact_conditional_class_can_emit_unique(self) -> None:
+        result = integrate_presence_and_identity(
+            {"status": "h1_added"},
+            {"status": "linkage_insufficient_abstention"},
+            self._conditional("exact_identity", digest="truth"),
+        )
+        self.assertEqual(result["call_status"], "h1_unique_path")
+        self.assertTrue(result["unique_identity_emitted"])
+        self.assertEqual(result["identity_object"]["source"], "paired_fragment_conditional")
+
+    def test_presence_h0_suppresses_an_exact_conditional_class(self) -> None:
+        result = integrate_presence_and_identity(
+            {"status": "h0_sufficient"},
+            {"status": "linkage_insufficient_abstention"},
+            self._conditional("exact_identity", digest="truth"),
+        )
+        self.assertEqual(result["call_status"], "h0_no_supported_alternate")
+        self.assertFalse(result["unique_identity_emitted"])
+        self.assertEqual(result["identity_object"]["type"], "none")
+
+    def test_structural_and_conditional_exact_disagreement_abstains(self) -> None:
+        result = integrate_presence_and_identity(
+            {"status": "h1_added"},
+            {"status": "depth_band_unique", "selected_sequence_sha256": "wrong"},
+            self._conditional("exact_identity", digest="truth"),
+        )
+        self.assertEqual(result["call_status"], "h1_identity_conflict")
+        self.assertFalse(result["unique_identity_emitted"])
+        self.assertEqual(result["identity_object"]["type"], "identity_conflict")
+
+    def test_malformed_exact_conditional_result_abstains(self) -> None:
+        conditional = self._conditional("exact_identity", digest="truth")
+        conditional["classes"][0]["exact_sequence_sha256"] = None
+        result = integrate_presence_and_identity(
+            {"status": "h1_added"},
+            {"status": "linkage_insufficient_abstention"},
+            conditional,
+        )
+        self.assertEqual(result["call_status"], "h1_identity_ambiguous")
+        self.assertFalse(result["unique_identity_emitted"])
+
+    def test_multiple_exact_conditional_classes_do_not_emit_unique(self) -> None:
+        conditional = self._conditional("exact_identity", digest="first")
+        second = dict(conditional["classes"][0])
+        second["language_sha256"] = "second-language"
+        second["exact_sequence_sha256"] = "second"
+        conditional["classes"].append(second)
+        result = integrate_presence_and_identity(
+            {"status": "h1_added"},
+            {"status": "linkage_insufficient_abstention"},
+            conditional,
+        )
+        self.assertEqual(result["call_status"], "h1_identity_ambiguous")
+        self.assertFalse(result["unique_identity_emitted"])
 
 
 if __name__ == "__main__":

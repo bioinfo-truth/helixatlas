@@ -1096,3 +1096,17 @@ identity classes. This establishes the representation mechanism but is not a
 fresh generalization estimate; proposal-stage H0 misses, coherent enumeration
 inside gaps, and indel-length languages remain open. V21g remains sealed. See
 `docs/kmer-sphere-v21f5d-conditional-path-classes-findings.md`.
+
+V21f5e made that language a first-class caller identity object and challenged its
+dependence on the coordinate scaffold. Two revealed positive read sets were each
+reused under original, sparse-substitution, block-swap, and internal-reversal
+scaffolds. Sparse changes preserved both language hashes; severe perturbations
+only widened the result or forced abstention, with zero wrong exact identities.
+The caller reports the original wide case as a conditional path and the overlap
+case as one exact truth path. Six matched controls forcibly routed through an
+artificial H1 produced zero exact or unique identities, although one systematic
+error control correctly exposed the boundary by retaining a non-unique
+conditional language. This validates the identity containment contract, not a
+replacement for upstream presence control or a fresh performance estimate. V21g
+remains sealed. See
+`docs/kmer-sphere-v21f5e-unified-conditional-identity-findings.md`.
