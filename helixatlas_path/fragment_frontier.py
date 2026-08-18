@@ -24,6 +24,9 @@ class FragmentFrontierConfig:
     coherence_quota_fraction: float = 0.50
     fragment_coherence_weight: float = 1.0
     minimum_histories_per_node: int = 0
+    evidence_class_edges: tuple[tuple[EdgeKey, ...], ...] = ()
+    evidence_class_traces: tuple[tuple[tuple[EdgeKey, ...], ...], ...] = ()
+    maximum_evidence_states: int = 0
 
 
 @dataclass
@@ -69,7 +72,10 @@ def _take_unique(
 def _portfolio_select(
     expanded: list[_FragmentState], config: FragmentFrontierConfig
 ) -> list[_FragmentState]:
+    evidence_order = _evidence_progress_order(expanded, config)
     width = config.portfolio_beam_width
+    if config.maximum_evidence_states and evidence_order:
+        width = max(width, min(config.maximum_evidence_states, len(evidence_order)))
     edge_quota = max(1, round(width * config.edge_quota_fraction))
     coherence_quota = max(1, round(width * config.coherence_quota_fraction))
     edge_order = sorted(
@@ -83,6 +89,12 @@ def _portfolio_select(
         reverse=True,
     )
     selected: list[_FragmentState] = []
+
+    # Evidence-closure mode reserves one non-dominated partial path for every
+    # (current node, observed evidence class, completion progress) state.  This
+    # makes retention depend on the finite observed edge/linkage constraints,
+    # rather than on an arbitrary number of globally ranked histories.
+    _take_unique(selected, evidence_order, width)
 
     # A de Bruijn/sphere node is not a sufficient state once physical-fragment
     # history matters: several walks can reconverge on the same k-mer and diverge
@@ -114,16 +126,21 @@ def _portfolio_select(
     # Reserve one route per observed fragment signature. This keeps a coherent
     # low-depth walk alive when high-depth/error recombinants dominate one scalar
     # edge objective.
-    best_by_route: dict[tuple[str, ...], _FragmentState] = {}
+    best_by_route: dict[tuple, _FragmentState] = {}
     for row in coherence_order:
         signature = tuple(sorted(row.route_fragments))
-        previous = best_by_route.get(signature)
+        route_key = (
+            (row.node, signature)
+            if config.evidence_class_edges or config.evidence_class_traces
+            else signature
+        )
+        previous = best_by_route.get(route_key)
         if previous is None or (
             row.portfolio_score, row.edge_score, row.path
         ) > (
             previous.portfolio_score, previous.edge_score, previous.path
         ):
-            best_by_route[signature] = row
+            best_by_route[route_key] = row
     route_order = sorted(
         best_by_route.values(),
         key=lambda row: (row.portfolio_score, row.edge_score, row.path),
@@ -132,6 +149,56 @@ def _portfolio_select(
     _take_unique(selected, route_order, width)
     _take_unique(selected, coherence_order, width)
     return selected[:width]
+
+
+def _evidence_progress_order(
+    expanded: list[_FragmentState], config: FragmentFrontierConfig
+) -> list[_FragmentState]:
+    classes = config.evidence_class_traces or tuple(
+        (edges,) for edges in config.evidence_class_edges
+    )
+    if not classes:
+        return []
+    best: dict[tuple[str, int, tuple[int, ...]], _FragmentState] = {}
+    for row in expanded:
+        traversed = list(zip(row.path[:-1], row.path[1:], strict=True))
+        for class_index, traces in enumerate(classes):
+            progress = tuple(
+                _ordered_trace_prefix(trace, traversed) for trace in traces
+            )
+            if not any(progress):
+                continue
+            key = (row.node, class_index, progress)
+            previous = best.get(key)
+            if previous is None or (
+                row.portfolio_score,
+                row.coherence_score,
+                row.edge_score,
+                row.path,
+            ) > (
+                previous.portfolio_score,
+                previous.coherence_score,
+                previous.edge_score,
+                previous.path,
+            ):
+                best[key] = row
+    return sorted(
+        best.values(),
+        key=lambda row: (
+            row.portfolio_score, row.coherence_score, row.edge_score, row.path
+        ),
+        reverse=True,
+    )
+
+
+def _ordered_trace_prefix(
+    trace: tuple[EdgeKey, ...], traversed: list[EdgeKey]
+) -> int:
+    matched = 0
+    for edge in traversed:
+        if matched < len(trace) and edge == trace[matched]:
+            matched += 1
+    return matched
 
 
 def _fragment_path_frontier(
@@ -160,6 +227,8 @@ def _fragment_path_frontier(
     peak_states = 1
     maximum_reconverged_nodes = 0
     maximum_node_history_count = 1
+    maximum_evidence_reservations = 0
+    evidence_reservation_cap_hit = False
     for step in range(residual_config.path_edges):
         expanded: list[_FragmentState] = []
         for state in states:
@@ -217,6 +286,15 @@ def _fragment_path_frontier(
             maximum_node_history_count,
             max(histories_by_node.values(), default=0),
         )
+        evidence_reservations = len(_evidence_progress_order(expanded, frontier_config))
+        maximum_evidence_reservations = max(
+            maximum_evidence_reservations, evidence_reservations
+        )
+        if (
+            frontier_config.maximum_evidence_states
+            and evidence_reservations > frontier_config.maximum_evidence_states
+        ):
+            evidence_reservation_cap_hit = True
         states = _portfolio_select(expanded, frontier_config)
         peak_states = max(peak_states, len(states))
     completed = [row for row in states if row.node == exit_node]
@@ -246,6 +324,8 @@ def _fragment_path_frontier(
         "path_output_truncated": len(rows) > frontier_config.maximum_paths,
         "maximum_reconverged_nodes": maximum_reconverged_nodes,
         "maximum_node_history_count": maximum_node_history_count,
+        "maximum_evidence_reservations": maximum_evidence_reservations,
+        "evidence_reservation_cap_hit": evidence_reservation_cap_hit,
     }
     return (
         rows[: frontier_config.maximum_paths],
@@ -270,6 +350,8 @@ def propose_fragment_aware_frontier(
         raise ValueError("maximum_paths must be positive")
     if frontier_config.minimum_histories_per_node < 0:
         raise ValueError("minimum histories per node must be non-negative")
+    if frontier_config.maximum_evidence_states < 0:
+        raise ValueError("maximum evidence states must be non-negative")
     graph = _observed_graph(pairs, residual_config)
     major, major_states = _best_path(
         graph,

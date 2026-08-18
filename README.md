@@ -983,3 +983,17 @@ edges, establishing `path AND presence` as the exact-identity observability
 stratum. The next mechanism must close observed edge/fragment-linkage evidence
 classes rather than widen a fixed history quota. V21g remains sealed. See
 `docs/kmer-sphere-v21f4w-geometry-blocked-loci-findings.md`.
+
+V21f4x replaced rank/history stability with an exact product-automaton
+certificate over observed replicated edges and ordered physical-fragment traces.
+On the three revealed adaptive failures, the ranked frontier recovered truth in
+only one cell, while the rank-free certificate correctly showed that all three
+still admitted multiple complete sphere walks and suppressed exact identity.
+Peak certificate state was 128 and six revealed controls emitted no unique
+identity. A frozen 56-cell, eight-fresh-locus confirmation emitted zero incorrect
+or control unique identities, used no reference candidates, and peaked at 79
+states, but failed its prospective sample-size gates: only one high-stratum and
+zero companion cells were jointly path- and presence-observable versus at least
+two required in each stratum. The mechanism is implemented, but independent
+identity validation is underpowered and V21g remains sealed. See
+`docs/kmer-sphere-v21f4x-evidence-closure-findings.md`.
