@@ -86,6 +86,11 @@ from .fragment_jackknife import (
     resolve_fragment_error_hypothesis_class,
 )
 from .caller_integration import integrate_presence_and_identity
+from .conditional_paths import (
+    ConditionalPathConfig,
+    infer_conditional_path_classes,
+    sequence_is_compatible,
+)
 
 __all__ = [
     "PairObservation",
@@ -108,6 +113,7 @@ __all__ = [
     "JointPathCoverConfig",
     "RepeatEquivalenceConfig",
     "FragmentJackknifeConfig",
+    "ConditionalPathConfig",
     "PathletFactors",
     "SpherePathFactors",
     "SphereBranchProjection",
@@ -160,6 +166,8 @@ __all__ = [
     "build_fragment_error_hypothesis_class",
     "resolve_fragment_error_hypothesis_class",
     "integrate_presence_and_identity",
+    "infer_conditional_path_classes",
+    "sequence_is_compatible",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
     "score_shared_path_chains",
