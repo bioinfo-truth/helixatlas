@@ -1124,3 +1124,15 @@ This is a behavior-preserving architecture result, not recovery of the remaining
 proposal H0 misses; candidate-free residual paired-pathlet discovery is the next
 plugin. V21g remains sealed. See
 `docs/kmer-sphere-v21f5f-path-language-plugins-findings.md`.
+
+V21f6a added the first candidate-free evidence-discovery plugin for that
+language. After subtracting the observed major path, it assembles
+coordinate-consistent non-major 21-mer chains only when at least two independent
+paired fragments reproduce the chain, at least three base events drive it, and
+the support is not concentrated in one raw three-cycle window. The two selected
+wide-insert V21f5b H0 misses became truth-compatible 45 bp and 35 bp conditional
+path languages; all 24 matched controls emitted zero plugins and zero unique
+identities. A secondary revealed audit discovered six more wide-linkage cells,
+all truth-compatible. This is a mechanism result, not a fresh performance
+estimate; V21g remains sealed. See
+`docs/kmer-sphere-v21f6a-residual-pathlet-discovery-findings.md`.
