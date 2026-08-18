@@ -14,6 +14,19 @@ from pilot import reverse_complement
 
 
 class MinimumJointPathCoverTests(unittest.TestCase):
+    def test_raw_linkage_ceiling_can_be_disabled_while_state_bounds_remain(self) -> None:
+        config = JointPathCoverConfig(
+            expected_insert_mean=220,
+            maximum_linkage_classes=None,
+            maximum_evidence_classes=128,
+            maximum_partial_states=100_000,
+            maximum_complete_paths=4096,
+            maximum_cover_states=100_000,
+        )
+        self.assertIsNone(config.maximum_linkage_classes)
+        self.assertEqual(config.maximum_evidence_classes, 128)
+        self.assertEqual(config.maximum_partial_states, 100_000)
+
     def test_one_path_covering_all_classes_is_unique(self) -> None:
         result = _minimum_path_cover([(0b11, "path-a")], 0b11, 2)
         self.assertEqual(result["status"], "minimum_path_set_unique")
