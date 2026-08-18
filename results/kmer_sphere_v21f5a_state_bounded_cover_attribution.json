@@ -1,0 +1,53 @@
+{
+  "experiment": "v21f5a_posthoc_false_unique_attribution",
+  "frozen_decision_changed": false,
+  "frozen_gate_remains_failed": true,
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/80",
+  "mechanism_coverage": {
+    "fresh_maximum_linkage_classes": 6,
+    "frozen_required_completed_above_old_ceiling": 1,
+    "observed_completed_above_old_ceiling": 0,
+    "interpretation": "The fresh draw did not independently exercise the removed 12-class ceiling."
+  },
+  "false_unique": {
+    "cell_id": "GCF_026015395.1:GCF_026015395.1_v21f5a_2:companion:two_strain:8:interrupted:2.0:220:constant:2026083003:v21f5a",
+    "identity_observable": true,
+    "presence_h1": true,
+    "joint_status": "minimum_path_set_unique",
+    "reported_status": "h1_unique_path",
+    "truth_in_enumerated_paths": true,
+    "truth_covered_evidence_classes": 67,
+    "reported_path_covered_evidence_classes": 68,
+    "compatible_evidence_classes": 68,
+    "reported_path_edit_distance_to_truth": 1,
+    "mismatch_path_position": 135,
+    "truth_base": "C",
+    "reported_base": "A",
+    "deciding_class": {
+      "class_id": "7151b267f02c3a5cd076f7aa317a2b3e5f7b8b5877a921819b776fba0328dd5d",
+      "kind": "fragment_linkage",
+      "supporting_fragment_count": 1,
+      "supporting_fragment_id": "fragment:0020",
+      "mate_trace_count": 2,
+      "edge_count": 82,
+      "specific_edge_count": 57,
+      "truth_pair_placement": null,
+      "reported_path_insert_z": 0.4
+    },
+    "exclusive_edge_support": {
+      "truth_exclusive_edges": 21,
+      "truth_exclusive_edges_with_14_or_15_fragments": 17,
+      "truth_exclusive_edges_with_one_fragment": 4,
+      "reported_path_exclusive_edges": 21,
+      "reported_path_exclusive_edges_with_one_fragment": 21
+    },
+    "leave_deciding_class_out_diagnostic": {
+      "minimum_component_count": 1,
+      "optimal_identity_count_capped": 2,
+      "truth_in_optimal_set": true,
+      "reported_path_in_optimal_set": true,
+      "safe_status": "repeat_equivalence_class_not_unique"
+    }
+  },
+  "interpretation": "The false unique was not caused by removing the raw linkage ceiling. Exact cover let one singleton physical-fragment linkage veto a truth path supported by replicated edges and select a one-base connector whose 21 exclusive edges were all singleton observations. Unique identity therefore needs a fragment-jackknife or explicit sequencing-error/background certificate; presence gating alone cannot protect identity from a singleton phase error."
+}

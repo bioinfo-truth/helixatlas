@@ -20,7 +20,7 @@ class JointPathCoverConfig:
     read_length: int = 150
     maximum_insert_z: float = 3.0
     minimum_mapping_kmers: int = 3
-    maximum_linkage_classes: int = 12
+    maximum_linkage_classes: int | None = 12
     maximum_evidence_classes: int = 128
     maximum_complete_paths: int = 4096
     maximum_partial_states: int = 100_000
@@ -303,7 +303,10 @@ def infer_minimum_joint_path_cover(
     """Infer the minimum denoised sphere-path set explaining all linkages."""
     if cover_config.expected_insert_mean <= 0 or cover_config.insert_sd <= 0:
         raise ValueError("insert mean and dispersion must be positive")
-    if cover_config.maximum_linkage_classes < 1:
+    if (
+        cover_config.maximum_linkage_classes is not None
+        and cover_config.maximum_linkage_classes < 1
+    ):
         raise ValueError("maximum linkage classes must be positive")
     if cover_config.maximum_evidence_classes < 1:
         raise ValueError("maximum evidence classes must be positive")
@@ -334,7 +337,10 @@ def infer_minimum_joint_path_cover(
             "unique_path_set": False,
             "reference_candidate_count": 0,
         }
-    if len(linkage) > cover_config.maximum_linkage_classes:
+    if (
+        cover_config.maximum_linkage_classes is not None
+        and len(linkage) > cover_config.maximum_linkage_classes
+    ):
         return {
             "status": "search_incomplete_ambiguous",
             "reason": "linkage_class_bound_exceeded",

@@ -1036,3 +1036,18 @@ two-path equivalence with only 497 peak states, localizing the remaining defect
 to an artificial class-count envelope rather than missing read information.
 V21g remains sealed. See
 `docs/kmer-sphere-v21f5-integrated-caller-findings.md`.
+
+V21f5a replaced the artificial raw linkage-class cutoff with hard limits on the
+actual evidence, enumeration, path-cover, and memory work.  Revealed replay
+recovered the known 13-class V21f5 stop as a truth-containing path-set
+equivalence at 497 peak states and retained all 54 previously completed calls.
+A fresh four-genome/eight-locus confirmation nevertheless failed: its maximum
+linkage count was only six, so it did not independently cover the target
+mechanism, and one of 23 identity-observable cells emitted a one-base wrong
+unique path.  Attribution showed that one singleton physical-fragment linkage
+vetoed truth even though 17/21 truth-exclusive edges had 14--15-fragment support,
+whereas all 21 wrong-path-exclusive edges were singleton observations.  Removing
+that one singleton obligation yielded a safe two-member equivalence.  The next
+boundary is therefore a fragment-jackknife/error-background uniqueness
+certificate, still using the same short reads.  V21g remains sealed.  See
+`docs/kmer-sphere-v21f5a-state-bounded-cover-findings.md`.
