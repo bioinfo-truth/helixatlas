@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import random
 import unittest
+from collections import Counter
 
 from helixatlas_path import (
     FragmentFrontierConfig,
@@ -10,6 +11,7 @@ from helixatlas_path import (
     propose_fragment_aware_frontier,
 )
 from pilot import reverse_complement
+from helixatlas_path.fragment_frontier import _FragmentState, _evidence_progress_order
 
 
 def _fragments(sequence: str, prefix: str, copies: int) -> list[PairObservation]:
@@ -70,6 +72,23 @@ class FragmentAwareFrontierTests(unittest.TestCase):
             [], self.entrance, self.exit_node, self.residual, self.frontier
         )
         self.assertEqual(result["status"], "non_identifiable")
+
+    def test_evidence_signature_keeps_distinct_mate_progress_vectors(self) -> None:
+        def state(path: tuple[str, ...]) -> _FragmentState:
+            return _FragmentState(
+                node="ZZ", path=path, edge_score=1.0, coherence_score=0.0,
+                node_visits=Counter(path), edge_visits=Counter(),
+                recent_fragments=frozenset(), route_fragments=frozenset(),
+                last_specific=False, specific_edges=0,
+            )
+
+        first = state(("AA", "AB", "ZZ"))
+        second = state(("AA", "AC", "ZZ"))
+        config = FragmentFrontierConfig(evidence_class_traces=((
+            (("AA", "AB"),), (("AA", "AC"),)
+        ),))
+        retained = _evidence_progress_order([first, second], config)
+        self.assertEqual({row.path for row in retained}, {first.path, second.path})
 
 
 if __name__ == "__main__":

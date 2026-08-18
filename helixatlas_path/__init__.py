@@ -70,6 +70,14 @@ from .reconvergence_geometry import (
     ReconvergenceGeometryConfig,
     score_reconvergence_geometry,
 )
+from .evidence_closure import (
+    EvidenceClosureConfig,
+    audit_completed_evidence_closure,
+    build_observed_evidence_classes,
+    certify_evidence_languages,
+    certify_observed_evidence_closure,
+    propose_evidence_closed_frontier,
+)
 
 __all__ = [
     "PairObservation",
@@ -88,6 +96,7 @@ __all__ = [
     "ArtifactPresenceConfig",
     "SearchStabilityConfig",
     "ReconvergenceGeometryConfig",
+    "EvidenceClosureConfig",
     "PathletFactors",
     "SpherePathFactors",
     "SphereBranchProjection",
@@ -130,6 +139,11 @@ __all__ = [
     "score_truth_evidence_observability",
     "certify_component_search",
     "score_reconvergence_geometry",
+    "audit_completed_evidence_closure",
+    "build_observed_evidence_classes",
+    "certify_evidence_languages",
+    "certify_observed_evidence_closure",
+    "propose_evidence_closed_frontier",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
     "score_shared_path_chains",
