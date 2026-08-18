@@ -997,3 +997,17 @@ zero companion cells were jointly path- and presence-observable versus at least
 two required in each stratum. The mechanism is implemented, but independent
 identity validation is underpowered and V21g remains sealed. See
 `docs/kmer-sphere-v21f4x-evidence-closure-findings.md`.
+
+V21f4y generalized per-class evidence closure into an exact minimum path-set
+cover across all replicated events and physical-fragment linkages.  It fully
+enumerates bounded observed-corridor walks without rank pruning, applies ordered
+mate anchors and insert compatibility, and finds the smallest path set explaining
+all structurally compatible evidence.  A prospective 56-cell, eight-fresh-locus
+confirmation passed every gate: 22 positives were jointly path- and
+presence-observable, 15/22 had a unique correct path set, 19/22 contained truth
+in an optimal witness, and incorrect observable/control unique identities were
+0/22 and 0/24. Companion geometry reached 11/12 unique correct versus 4/10 in the
+predicted-high tandem-repeat stratum, localizing the remaining ambiguity. An
+insert-cutoff ablation was unchanged, so ordered multi-fragment cover—not the
+numeric interval threshold—drove this panel's gain. V21g remains sealed. See
+`docs/kmer-sphere-v21f4y-joint-path-cover-findings.md`.

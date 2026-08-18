@@ -78,6 +78,7 @@ from .evidence_closure import (
     certify_observed_evidence_closure,
     propose_evidence_closed_frontier,
 )
+from .joint_path_cover import JointPathCoverConfig, infer_minimum_joint_path_cover
 
 __all__ = [
     "PairObservation",
@@ -97,6 +98,7 @@ __all__ = [
     "SearchStabilityConfig",
     "ReconvergenceGeometryConfig",
     "EvidenceClosureConfig",
+    "JointPathCoverConfig",
     "PathletFactors",
     "SpherePathFactors",
     "SphereBranchProjection",
@@ -144,6 +146,7 @@ __all__ = [
     "certify_evidence_languages",
     "certify_observed_evidence_closure",
     "propose_evidence_closed_frontier",
+    "infer_minimum_joint_path_cover",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
     "score_shared_path_chains",
