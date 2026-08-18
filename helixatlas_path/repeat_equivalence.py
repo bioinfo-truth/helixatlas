@@ -38,10 +38,25 @@ def classify_repeat_equivalence(
     if config.maximum_members < 2:
         raise ValueError("maximum members must permit ambiguity detection")
     if joint.get("minimum_component_count") != 1:
+        identity_sets = joint.get("optimal_identity_sets_capped", [])
+        payload = "||".join(
+            "|".join(sorted(member_set)) for member_set in identity_sets
+        )
         return {
             "status": "path_set_equivalence",
             "reason": "minimum_explanation_requires_multiple_paths",
-            "member_count": len(joint.get("optimal_identity_sets_capped", [])),
+            "class_id": (
+                hashlib.sha256(payload.encode("ascii")).hexdigest()
+                if payload else None
+            ),
+            "member_count": len({
+                digest for member_set in identity_sets for digest in member_set
+            }),
+            "optimal_identity_set_count_capped": len(identity_sets),
+            "optimal_identity_sets_capped": identity_sets,
+            "member_sequence_sha256": sorted({
+                digest for member_set in identity_sets for digest in member_set
+            }),
             "truth_or_reference_used": False,
         }
     compatible = joint.get("compatible_evidence_mask", 0)

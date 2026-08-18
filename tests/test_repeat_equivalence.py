@@ -6,6 +6,15 @@ from helixatlas_path import RepeatEquivalenceConfig, classify_repeat_equivalence
 
 
 class RepeatEquivalenceTests(unittest.TestCase):
+    def test_multi_path_identity_sets_are_retained(self) -> None:
+        result = classify_repeat_equivalence({
+            "minimum_component_count": 2,
+            "optimal_identity_sets_capped": [["a", "b"], ["a", "c"]],
+        })
+        self.assertEqual(result["status"], "path_set_equivalence")
+        self.assertEqual(result["member_sequence_sha256"], ["a", "b", "c"])
+        self.assertEqual(result["optimal_identity_set_count_capped"], 2)
+
     def test_equal_depth_members_remain_an_equivalence_class(self) -> None:
         result = classify_repeat_equivalence({
             "minimum_component_count": 1, "compatible_evidence_mask": 3,
