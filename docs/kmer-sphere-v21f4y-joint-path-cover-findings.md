@@ -103,7 +103,7 @@ This is substantially stronger than ranking candidates independently and avoids
 assuming a predefined strain catalogue.
 
 The remaining gap is concentrated in predicted-high tandem-repeat geometry.
-The next mechanism should represent the 6/22 unresolved observable cells as
+The next mechanism should represent the 7/22 unresolved observable cells as
 equivalence classes with explicit copy/order uncertainty, then ask whether depth
 band consistency, longer fragments, or external references can split those
 classes.  It should not force an arbitrary representative sequence.  Production

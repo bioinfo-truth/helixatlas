@@ -79,6 +79,7 @@ from .evidence_closure import (
     propose_evidence_closed_frontier,
 )
 from .joint_path_cover import JointPathCoverConfig, infer_minimum_joint_path_cover
+from .repeat_equivalence import RepeatEquivalenceConfig, classify_repeat_equivalence
 
 __all__ = [
     "PairObservation",
@@ -99,6 +100,7 @@ __all__ = [
     "ReconvergenceGeometryConfig",
     "EvidenceClosureConfig",
     "JointPathCoverConfig",
+    "RepeatEquivalenceConfig",
     "PathletFactors",
     "SpherePathFactors",
     "SphereBranchProjection",
@@ -147,6 +149,7 @@ __all__ = [
     "certify_observed_evidence_closure",
     "propose_evidence_closed_frontier",
     "infer_minimum_joint_path_cover",
+    "classify_repeat_equivalence",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
     "score_shared_path_chains",
