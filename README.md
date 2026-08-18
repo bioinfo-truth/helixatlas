@@ -1083,3 +1083,16 @@ but attribution showed the missing truth path was not edge-observable and was no
 suppressed by V21f5c; truth was 3/3 in the full path-and-presence-observable
 subset. This does not change the frozen failure or open V21g. See
 `docs/kmer-sphere-v21f5c-cycle-error-likelihood-findings.md`.
+
+V21f5d implemented the next identity order directly: artifact-eligible H1 reads
+are projected as ordered sphere pathlets with paired-insert constraints, then
+quality-weighted into a conditional entrance-to-exit sequence language. A
+revealed-label mechanism test passed all gates. The 420 bp wide-insert case
+recovered compatible geometry after extending observed flanks from 80 bp to
+215/207 bp, fixed 58/120 internal positions, and retained truth while leaving 50
+unknown and 12 ambiguous positions explicit. The 220 bp overlap case converged
+from three fragments to the exact 160 bp truth. Six matched controls emitted no
+identity classes. This establishes the representation mechanism but is not a
+fresh generalization estimate; proposal-stage H0 misses, coherent enumeration
+inside gaps, and indel-length languages remain open. V21g remains sealed. See
+`docs/kmer-sphere-v21f5d-conditional-path-classes-findings.md`.
