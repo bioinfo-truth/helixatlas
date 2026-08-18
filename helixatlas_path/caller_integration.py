@@ -24,6 +24,7 @@ def integrate_presence_and_identity(presence: dict, identity: dict) -> dict:
         "presence_passed": presence_status == "h1_added",
         "h1_emitted": False,
         "unique_identity_emitted": False,
+        "unique_identity_set_emitted": False,
         "call_status": "insufficient_evidence",
         "reason": "presence_or_identity_evidence_is_incomplete",
         "uncertainty_type": "none",
@@ -80,6 +81,45 @@ def integrate_presence_and_identity(presence: dict, identity: dict) -> dict:
             "class_id": identity.get("class_id"),
             "variable_intervals": identity.get("variable_intervals", []),
             "invariant_base_fraction": identity.get("invariant_base_fraction"),
+        })
+    elif identity_status == "fragment_error_equivalence" and identity.get(
+        "member_sequence_sha256"
+    ):
+        output.update({
+            "call_status": "h1_fragment_error_equivalence",
+            "reason": "presence_passed_but_unique_identity_depends_on_one_fragment",
+            "uncertainty_type": "fragment_error_equivalence",
+            "reported_member_sequence_sha256": identity["member_sequence_sha256"],
+            "class_id": identity.get("class_id"),
+            "variable_intervals": identity.get("variable_intervals", []),
+            "invariant_base_fraction": identity.get("invariant_base_fraction"),
+        })
+    elif identity_status == "depth_band_path_set_unique" and identity.get(
+        "selected_identity_set"
+    ):
+        selected_set = identity["selected_identity_set"]
+        output.update({
+            "call_status": "h1_unique_path_set",
+            "reason": "presence_passed_and_one_strain_combination_is_supported",
+            "uncertainty_type": "unique_path_set",
+            "unique_identity_set_emitted": True,
+            "reported_member_sequence_sha256": selected_set,
+            "reported_identity_sets_capped": [selected_set],
+            "class_id": identity.get("class_id"),
+        })
+    elif identity_status == "fragment_error_path_set_equivalence" and identity.get(
+        "optimal_identity_sets_capped"
+    ):
+        identity_sets = identity["optimal_identity_sets_capped"]
+        output.update({
+            "call_status": "h1_fragment_error_path_set_equivalence",
+            "reason": "presence_passed_but_no_strain_combination_is_stable_to_one_fragment",
+            "uncertainty_type": "fragment_error_path_set_equivalence",
+            "reported_member_sequence_sha256": sorted({
+                digest for identity_set in identity_sets for digest in identity_set
+            }),
+            "reported_identity_sets_capped": identity_sets,
+            "class_id": identity.get("class_id"),
         })
     elif identity_status == "path_set_equivalence" and identity.get(
         "optimal_identity_sets_capped"

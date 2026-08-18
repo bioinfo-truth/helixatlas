@@ -1051,3 +1051,19 @@ that one singleton obligation yielded a safe two-member equivalence.  The next
 boundary is therefore a fragment-jackknife/error-background uniqueness
 certificate, still using the same short reads.  V21g remains sealed.  See
 `docs/kmer-sphere-v21f5a-state-bounded-cover-findings.md`.
+
+V21f5b changed the identity order from “emit unique, then demote under a
+jackknife” to “construct an error-aware path/path-set class first, then resolve
+it.” Exact minimum covers are unioned across the baseline and every
+leave-one-singleton-physical-fragment-out state; depth evidence may emit a
+strain or combination only when the same winner is stable in every state.
+Revealed replay removed the known V21f5a false unique, retained truth for all
+14/14 prior correct unique and 21/21 prior truth-reporting calls, and left 9/14
+prior correct unique calls stable. The frozen 56-cell fresh confirmation was
+safe but failed three gates: truth was retained in 8/8 observable H1 calls and
+incorrect/control unique remained 0, but stable correct unique was only 1/9,
+wide-insert identity observability was 3 rather than 4, and one correlated
+systematic-cycle-error control passed the upstream presence gate as a ten-member
+equivalence. The next boundary is correlated-error likelihood plus conditional
+interior-path representation for wide inserts. V21g remains sealed. See
+`docs/kmer-sphere-v21f5b-fragment-error-class-findings.md`.

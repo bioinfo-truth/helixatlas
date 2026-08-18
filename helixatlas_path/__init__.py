@@ -80,6 +80,11 @@ from .evidence_closure import (
 )
 from .joint_path_cover import JointPathCoverConfig, infer_minimum_joint_path_cover
 from .repeat_equivalence import RepeatEquivalenceConfig, classify_repeat_equivalence
+from .fragment_jackknife import (
+    FragmentJackknifeConfig,
+    build_fragment_error_hypothesis_class,
+    resolve_fragment_error_hypothesis_class,
+)
 from .caller_integration import integrate_presence_and_identity
 
 __all__ = [
@@ -102,6 +107,7 @@ __all__ = [
     "EvidenceClosureConfig",
     "JointPathCoverConfig",
     "RepeatEquivalenceConfig",
+    "FragmentJackknifeConfig",
     "PathletFactors",
     "SpherePathFactors",
     "SphereBranchProjection",
@@ -151,6 +157,8 @@ __all__ = [
     "propose_evidence_closed_frontier",
     "infer_minimum_joint_path_cover",
     "classify_repeat_equivalence",
+    "build_fragment_error_hypothesis_class",
+    "resolve_fragment_error_hypothesis_class",
     "integrate_presence_and_identity",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
