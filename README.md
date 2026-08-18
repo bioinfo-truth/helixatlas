@@ -1011,3 +1011,15 @@ predicted-high tandem-repeat stratum, localizing the remaining ambiguity. An
 insert-cutoff ablation was unchanged, so ordered multi-fragment cover—not the
 numeric interval threshold—drove this panel's gain. V21g remains sealed. See
 `docs/kmer-sphere-v21f4y-joint-path-cover-findings.md`.
+
+V21f4z added a caller-facing uncertainty object for tandem-repeat paths: members
+with identical observed event/linkage coverage are reported as one repeat
+equivalence class with invariant fraction and variable intervals, while
+multi-path minima remain path-set equivalence. A frozen 40-cell, eight-fresh-locus
+confirmation passed all gates: high and companion strata each contained five
+identity-observable cells, truth belonged to the reported unique/equivalence
+class in 9/10, and incorrect/control unique selections were 0/10 and 0/24.
+Multiplicity-adjusted depth-band margins split zero multi-member classes in both
+development and confirmation, establishing that local depth does not resolve the
+remaining copy/order ambiguity in this short-read design. V21g remains sealed.
+See `docs/kmer-sphere-v21f4z-repeat-equivalence-findings.md`.

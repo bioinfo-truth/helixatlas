@@ -243,6 +243,7 @@ def _minimum_path_cover(
         "optimal_cover_count_capped": len(identity_solutions),
         "unique_path_set": unique,
         "witness_sequence_sha256": list(identity_solutions[0]),
+        "optimal_identity_sets_capped": [list(row) for row in identity_solutions],
     }
 
 
@@ -401,11 +402,31 @@ def infer_minimum_joint_path_cover(
                     continue
             mask |= 1 << index
         path_masks.append((mask, path["sequence_sha256"]))
+        multiplicity = Counter(map(tuple, path["edges"]))
+        event_depths = [
+            len(graph[left][right].fragments) / multiplicity[(left, right)]
+            for left, right in multiplicity
+            if (left, right) not in set(map(tuple, major["edges"]))
+            and len(graph[left][right].fragments) >= 2
+        ]
+        median_depth = (
+            sorted(event_depths)[len(event_depths) // 2] if event_depths else 0.0
+        )
+        depth_mad = (
+            sorted(abs(value - median_depth) for value in event_depths)[
+                len(event_depths) // 2
+            ]
+            if event_depths else 0.0
+        )
         path_rows.append({
+            "sequence": path["sequence"],
             "sequence_sha256": path["sequence_sha256"],
             "covered_linkage_mask": mask,
             "covered_linkage_count": mask.bit_count(),
             "insert_z_by_class": insert_z,
+            "event_depth_count": len(event_depths),
+            "multiplicity_adjusted_depth_median": median_depth,
+            "multiplicity_adjusted_depth_mad": depth_mad,
         })
     compatible_mask = 0
     for mask, _sequence_hash in path_masks:
@@ -467,6 +488,7 @@ def infer_minimum_joint_path_cover(
         "structurally_incompatible_event_class_count": sum(
             row["kind"] == "replicated_edge" for row in incompatible_classes
         ),
+        "compatible_evidence_mask": compatible_mask,
         "path_coverage": path_rows,
         "reference_candidate_count": 0,
     }
