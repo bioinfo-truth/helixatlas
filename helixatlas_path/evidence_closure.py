@@ -121,16 +121,34 @@ def build_observed_evidence_classes(
         })
 
     collapsed_linkages: dict[tuple[tuple[EdgeKey, ...], ...], list[str]] = defaultdict(list)
+    linkage_specific_counts: dict[tuple[tuple[EdgeKey, ...], ...], int] = {}
     for pair in pairs:
-        traces = tuple(
-            trace
-            for sequence in (pair.r1, pair.r2)
-            if (trace := _best_corridor_trace(
-                sequence, replicated, residual_config.kmer
-            ))
+        sequences = (pair.r1, pair.r2)
+        specific_traces = tuple(
+            _best_corridor_trace(sequence, replicated, residual_config.kmer)
+            for sequence in sequences
         )
+        if not any(specific_traces):
+            continue
+        corridor_traces = tuple(
+            _best_corridor_trace(sequence, corridor, residual_config.kmer)
+            for sequence in sequences
+        )
+        # If only one mate crosses a replicated event, retain an observed
+        # corridor trace from the other mate as a placement anchor.  This turns
+        # the physical fragment and its insert interval into a real linkage
+        # constraint instead of discarding the otherwise shared mate.
+        traces = tuple(
+            specific or anchor
+            for specific, anchor in zip(
+                specific_traces, corridor_traces, strict=True
+            )
+            if specific or anchor
+        )
+        specific_count = sum(len(trace) for trace in specific_traces)
         if sum(len(trace) for trace in traces) >= closure_config.minimum_linked_edges:
             collapsed_linkages[traces].append(pair.pair_id)
+            linkage_specific_counts[traces] = specific_count
     for traces, fragments in sorted(collapsed_linkages.items()):
         flattened = tuple(edge for trace in traces for edge in trace)
         classes.append({
@@ -139,7 +157,10 @@ def build_observed_evidence_classes(
             "traces": [list(trace) for trace in traces],
             "edges": list(flattened),
             "edge_count": len(flattened),
+            "specific_edge_count": linkage_specific_counts[traces],
             "supporting_fragment_count": len(fragments),
+            "supporting_fragment_ids": sorted(fragments),
+            "mate_trace_count": len(traces),
         })
 
     classes.sort(key=lambda row: (row["kind"], row["class_id"]))

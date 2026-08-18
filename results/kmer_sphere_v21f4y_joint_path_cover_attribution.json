@@ -1,0 +1,218 @@
+{
+  "change": "maximum_insert_z set to an effectively unbounded value",
+  "experiment": "kmer_sphere_v21f4y_insert_interval_ablation",
+  "interpretation": "unchanged outcomes imply that ordered multi-fragment path cover, not the insert cutoff, drove this panel's gain",
+  "rows": [
+    {
+      "cell_id": "GCF_009494105.1:GCF_009494105.1_v21f4y_1:predicted_high:two_strain:8:interrupted:2.0:220:constant:2026082701:v21f4y",
+      "geometry_stratum": "predicted_high",
+      "status": "minimum_path_set_unique",
+      "truth_in_witness": true,
+      "two_mate_interval_class_count": 2,
+      "unique_path_set": true,
+      "unique_path_set_is_truth": true
+    },
+    {
+      "cell_id": "GCF_026015425.1:GCF_026015425.1_v21f4y_1:predicted_high:two_strain:8:interrupted:2.0:220:constant:2026082702:v21f4y",
+      "geometry_stratum": "predicted_high",
+      "status": "minimum_path_set_unique",
+      "truth_in_witness": true,
+      "two_mate_interval_class_count": 3,
+      "unique_path_set": true,
+      "unique_path_set_is_truth": true
+    },
+    {
+      "cell_id": "GCF_009494105.1:GCF_009494105.1_v21f4y_2:companion:two_strain:8:interrupted:2.0:220:constant:2026082702:v21f4y",
+      "geometry_stratum": "companion",
+      "status": "minimum_path_set_unique",
+      "truth_in_witness": true,
+      "two_mate_interval_class_count": 3,
+      "unique_path_set": true,
+      "unique_path_set_is_truth": true
+    },
+    {
+      "cell_id": "GCF_026015565.1:GCF_026015565.1_v21f4y_2:companion:two_strain:8:interrupted:2.0:220:constant:2026082703:v21f4y",
+      "geometry_stratum": "companion",
+      "status": "minimum_path_set_unique",
+      "truth_in_witness": true,
+      "two_mate_interval_class_count": 2,
+      "unique_path_set": true,
+      "unique_path_set_is_truth": true
+    },
+    {
+      "cell_id": "GCF_009494105.1:GCF_009494105.1_v21f4y_2:companion:two_strain:8:interrupted:2.0:220:constant:2026082703:v21f4y",
+      "geometry_stratum": "companion",
+      "status": "minimum_path_set_unique",
+      "truth_in_witness": true,
+      "two_mate_interval_class_count": 1,
+      "unique_path_set": true,
+      "unique_path_set_is_truth": true
+    },
+    {
+      "cell_id": "GCF_009695805.1:GCF_009695805.1_v21f4y_2:companion:two_strain:8:interrupted:2.0:220:constant:2026082702:v21f4y",
+      "geometry_stratum": "companion",
+      "status": "minimum_path_set_unique",
+      "truth_in_witness": true,
+      "two_mate_interval_class_count": 1,
+      "unique_path_set": true,
+      "unique_path_set_is_truth": true
+    },
+    {
+      "cell_id": "GCF_009695805.1:GCF_009695805.1_v21f4y_2:companion:two_strain:8:interrupted:2.0:220:constant:2026082703:v21f4y",
+      "geometry_stratum": "companion",
+      "status": "minimum_path_set_unique",
+      "truth_in_witness": true,
+      "two_mate_interval_class_count": 3,
+      "unique_path_set": true,
+      "unique_path_set_is_truth": true
+    },
+    {
+      "cell_id": "GCF_009494105.1:GCF_009494105.1_v21f4y_1:predicted_high:two_strain:8:interrupted:2.0:220:constant:2026082702:v21f4y",
+      "geometry_stratum": "predicted_high",
+      "status": "minimum_path_set_multi_explanation",
+      "truth_in_witness": true,
+      "two_mate_interval_class_count": 2,
+      "unique_path_set": false,
+      "unique_path_set_is_truth": false
+    },
+    {
+      "cell_id": "GCF_026015565.1:GCF_026015565.1_v21f4y_2:companion:two_strain:8:interrupted:2.0:220:constant:2026082704:v21f4y",
+      "geometry_stratum": "companion",
+      "status": "minimum_path_set_unique",
+      "truth_in_witness": true,
+      "two_mate_interval_class_count": 4,
+      "unique_path_set": true,
+      "unique_path_set_is_truth": true
+    },
+    {
+      "cell_id": "GCF_009695805.1:GCF_009695805.1_v21f4y_1:predicted_high:two_strain:8:interrupted:2.0:220:constant:2026082701:v21f4y",
+      "geometry_stratum": "predicted_high",
+      "status": "minimum_path_set_multi_explanation",
+      "truth_in_witness": true,
+      "two_mate_interval_class_count": 2,
+      "unique_path_set": false,
+      "unique_path_set_is_truth": false
+    },
+    {
+      "cell_id": "GCF_009494105.1:GCF_009494105.1_v21f4y_1:predicted_high:two_strain:8:interrupted:2.0:220:constant:2026082703:v21f4y",
+      "geometry_stratum": "predicted_high",
+      "status": "minimum_path_set_multi_explanation",
+      "truth_in_witness": false,
+      "two_mate_interval_class_count": 3,
+      "unique_path_set": false,
+      "unique_path_set_is_truth": false
+    },
+    {
+      "cell_id": "GCF_009695805.1:GCF_009695805.1_v21f4y_1:predicted_high:two_strain:8:interrupted:2.0:220:constant:2026082704:v21f4y",
+      "geometry_stratum": "predicted_high",
+      "status": "minimum_path_set_unique",
+      "truth_in_witness": true,
+      "two_mate_interval_class_count": 3,
+      "unique_path_set": true,
+      "unique_path_set_is_truth": true
+    },
+    {
+      "cell_id": "GCF_026015565.1:GCF_026015565.1_v21f4y_2:companion:two_strain:8:interrupted:2.0:220:constant:2026082702:v21f4y",
+      "geometry_stratum": "companion",
+      "status": "minimum_path_set_unique",
+      "truth_in_witness": true,
+      "two_mate_interval_class_count": 3,
+      "unique_path_set": true,
+      "unique_path_set_is_truth": true
+    },
+    {
+      "cell_id": "GCF_026015565.1:GCF_026015565.1_v21f4y_1:predicted_high:two_strain:8:interrupted:2.0:220:constant:2026082704:v21f4y",
+      "geometry_stratum": "predicted_high",
+      "status": "minimum_path_set_unlinked_ambiguous",
+      "truth_in_witness": false,
+      "two_mate_interval_class_count": 4,
+      "unique_path_set": false,
+      "unique_path_set_is_truth": false
+    },
+    {
+      "cell_id": "GCF_009695805.1:GCF_009695805.1_v21f4y_2:companion:two_strain:8:interrupted:2.0:220:constant:2026082701:v21f4y",
+      "geometry_stratum": "companion",
+      "status": "minimum_path_set_unique",
+      "truth_in_witness": true,
+      "two_mate_interval_class_count": 6,
+      "unique_path_set": true,
+      "unique_path_set_is_truth": true
+    },
+    {
+      "cell_id": "GCF_026015425.1:GCF_026015425.1_v21f4y_1:predicted_high:two_strain:8:interrupted:2.0:220:constant:2026082703:v21f4y",
+      "geometry_stratum": "predicted_high",
+      "status": "minimum_path_set_unique",
+      "truth_in_witness": true,
+      "two_mate_interval_class_count": 5,
+      "unique_path_set": true,
+      "unique_path_set_is_truth": true
+    },
+    {
+      "cell_id": "GCF_009494105.1:GCF_009494105.1_v21f4y_2:companion:two_strain:8:interrupted:2.0:220:constant:2026082704:v21f4y",
+      "geometry_stratum": "companion",
+      "status": "minimum_path_set_unique",
+      "truth_in_witness": true,
+      "two_mate_interval_class_count": 2,
+      "unique_path_set": true,
+      "unique_path_set_is_truth": true
+    },
+    {
+      "cell_id": "GCF_026015425.1:GCF_026015425.1_v21f4y_1:predicted_high:two_strain:8:interrupted:2.0:220:constant:2026082704:v21f4y",
+      "geometry_stratum": "predicted_high",
+      "status": "minimum_path_set_multi_explanation",
+      "truth_in_witness": true,
+      "two_mate_interval_class_count": 6,
+      "unique_path_set": false,
+      "unique_path_set_is_truth": false
+    },
+    {
+      "cell_id": "GCF_009494105.1:GCF_009494105.1_v21f4y_2:companion:two_strain:8:interrupted:2.0:220:constant:2026082701:v21f4y",
+      "geometry_stratum": "companion",
+      "status": "minimum_path_set_multi_explanation",
+      "truth_in_witness": false,
+      "two_mate_interval_class_count": 3,
+      "unique_path_set": false,
+      "unique_path_set_is_truth": false
+    },
+    {
+      "cell_id": "GCF_026015565.1:GCF_026015565.1_v21f4y_1:predicted_high:two_strain:8:interrupted:2.0:220:constant:2026082702:v21f4y",
+      "geometry_stratum": "predicted_high",
+      "status": "minimum_path_set_multi_explanation",
+      "truth_in_witness": true,
+      "two_mate_interval_class_count": 5,
+      "unique_path_set": false,
+      "unique_path_set_is_truth": false
+    },
+    {
+      "cell_id": "GCF_009695805.1:GCF_009695805.1_v21f4y_2:companion:two_strain:8:interrupted:2.0:220:constant:2026082704:v21f4y",
+      "geometry_stratum": "companion",
+      "status": "minimum_path_set_unique",
+      "truth_in_witness": true,
+      "two_mate_interval_class_count": 3,
+      "unique_path_set": true,
+      "unique_path_set_is_truth": true
+    },
+    {
+      "cell_id": "GCF_026015425.1:GCF_026015425.1_v21f4y_2:companion:two_strain:8:interrupted:2.0:220:constant:2026082701:v21f4y",
+      "geometry_stratum": "companion",
+      "status": "minimum_path_set_unique",
+      "truth_in_witness": true,
+      "two_mate_interval_class_count": 2,
+      "unique_path_set": true,
+      "unique_path_set_is_truth": true
+    }
+  ],
+  "stage": "post_confirmation_diagnostic_only",
+  "summary": {
+    "cells": 22,
+    "incorrect_unique": 0,
+    "matches_primary_unique_truth_count": true,
+    "status_counts": {
+      "minimum_path_set_multi_explanation": 6,
+      "minimum_path_set_unique": 15,
+      "minimum_path_set_unlinked_ambiguous": 1
+    },
+    "truth_in_witness": 19,
+    "unique_truth": 15
+  }
+}
