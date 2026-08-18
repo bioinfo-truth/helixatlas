@@ -1110,3 +1110,17 @@ conditional language. This validates the identity containment contract, not a
 replacement for upstream presence control or a fresh performance estimate. V21g
 remains sealed. See
 `docs/kmer-sphere-v21f5e-unified-conditional-identity-findings.md`.
+
+V21f5f made the equivalence class itself an immutable `PathLanguage` and added an
+auditable constraint-plugin kernel. Hard denoised bases, ordered short-read
+pathlets, paired-fragment intervals, soft evidence, open/closed-world references,
+and long-read pathlets now share one interface. Synthetic contracts established
+order-invariant membership/state hashes, idempotent replay, explicit empty-language
+conflicts, open-world reference non-exclusion, and safe long-read/reference
+conflict handling. Replaying the V21f5d wide and overlap classes through every
+order of three plugins preserved 58/120 and 120/120 fixed internal bases,
+truth-compatible conditional and exact-truth status, and the V21f5e caller outputs.
+This is a behavior-preserving architecture result, not recovery of the remaining
+proposal H0 misses; candidate-free residual paired-pathlet discovery is the next
+plugin. V21g remains sealed. See
+`docs/kmer-sphere-v21f5f-path-language-plugins-findings.md`.

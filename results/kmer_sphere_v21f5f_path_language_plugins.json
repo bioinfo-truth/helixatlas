@@ -1,0 +1,255 @@
+{
+  "biological_rows": [
+    {
+      "allowed_bases_preserved": true,
+      "call_status": "h1_conditional_path",
+      "cell_id": "GCF_026015545.1:GCF_026015545.1_v21f5b_1:predicted_high:two_strain:wide_linkage:8:interrupted:2.0:420:cycle:2026090101:v21f5b",
+      "conditional_identity_status": "conditional_identity",
+      "exact_truth": false,
+      "fixed_internal_positions": 58,
+      "idempotent_membership": true,
+      "idempotent_state": true,
+      "identity_object_type": "conditional_path",
+      "label": "wide_positive",
+      "membership_order_invariant": true,
+      "membership_sha256": "d0d799118b5eebb28d6b7ac2e8e92cf114b32fcc8631627bc3d9e083da0b6648",
+      "order_count": 6,
+      "plugin_ids": [
+        "wide_positive:replay:bases",
+        "wide_positive:replay:paired_pathlets",
+        "wide_positive:replay:quality_likelihood"
+      ],
+      "plugin_results": [
+        {
+          "after_membership_sha256": "8d07ba7270ea0f2d8e91305ccbd39e831fbbcb17b838d845e111059f116eb91a",
+          "after_state_sha256": "fa53bbb971b4c5bdd6a7df7e5963c4750a0e35fe19d6b6c297324a115bc2d6f0",
+          "before_membership_sha256": "b5ec521473f8af20210f4b6d904b921ccc31b32e1356e0b32556f808186e46ae",
+          "before_state_sha256": "1dfe465a46aef7544c2aa08ad131caa7bf3ef60e06c9f6bce513db0e0b8e69ca",
+          "conflict_constraint_ids": [],
+          "empty_after": false,
+          "membership_changed": true,
+          "plugin_id": "wide_positive:replay:bases",
+          "plugin_kind": "hard_base_filter",
+          "state_changed": true
+        },
+        {
+          "after_membership_sha256": "d0d799118b5eebb28d6b7ac2e8e92cf114b32fcc8631627bc3d9e083da0b6648",
+          "after_state_sha256": "357880e35a352dc5d2d50d5af2a68cde4387f11aea78f1ae981a59d85b18de0e",
+          "before_membership_sha256": "8d07ba7270ea0f2d8e91305ccbd39e831fbbcb17b838d845e111059f116eb91a",
+          "before_state_sha256": "fa53bbb971b4c5bdd6a7df7e5963c4750a0e35fe19d6b6c297324a115bc2d6f0",
+          "conflict_constraint_ids": [],
+          "empty_after": false,
+          "membership_changed": true,
+          "plugin_id": "wide_positive:replay:paired_pathlets",
+          "plugin_kind": "paired_pathlet_filter",
+          "state_changed": true
+        },
+        {
+          "after_membership_sha256": "d0d799118b5eebb28d6b7ac2e8e92cf114b32fcc8631627bc3d9e083da0b6648",
+          "after_state_sha256": "01c10420d077b9bd6faecd79c27b298948b7d148bc7aeb81ce39c85e36eeae2c",
+          "before_membership_sha256": "d0d799118b5eebb28d6b7ac2e8e92cf114b32fcc8631627bc3d9e083da0b6648",
+          "before_state_sha256": "357880e35a352dc5d2d50d5af2a68cde4387f11aea78f1ae981a59d85b18de0e",
+          "conflict_constraint_ids": [],
+          "empty_after": false,
+          "membership_changed": false,
+          "plugin_id": "wide_positive:replay:quality_likelihood",
+          "plugin_kind": "soft_evidence",
+          "state_changed": true
+        }
+      ],
+      "prior_fixed_internal_positions": 58,
+      "reference_candidate_count": 0,
+      "repeat_plugin_changes": 0,
+      "state_order_invariant": true,
+      "state_sha256": "01c10420d077b9bd6faecd79c27b298948b7d148bc7aeb81ce39c85e36eeae2c",
+      "status": "conditional",
+      "truth_compatible": true
+    },
+    {
+      "allowed_bases_preserved": true,
+      "call_status": "h1_unique_path",
+      "cell_id": "GCF_026015515.1:GCF_026015515.1_v21f5b_1:predicted_high:two_strain:8:interrupted:2.0:220:constant:2026090202:none:v21f5c",
+      "conditional_identity_status": "exact_identity",
+      "exact_truth": true,
+      "fixed_internal_positions": 120,
+      "idempotent_membership": true,
+      "idempotent_state": true,
+      "identity_object_type": "exact_path",
+      "label": "overlap_positive",
+      "membership_order_invariant": true,
+      "membership_sha256": "6acf7352cf303d591c6790c57c76167ccd5252da56411b76332ffa2cd7a1258e",
+      "order_count": 6,
+      "plugin_ids": [
+        "overlap_positive:replay:bases",
+        "overlap_positive:replay:paired_pathlets",
+        "overlap_positive:replay:quality_likelihood"
+      ],
+      "plugin_results": [
+        {
+          "after_membership_sha256": "f2f98aaf164ca49fe66c3fddd603d0fbc2717a4bb12c423dc1f5960ab2478c8e",
+          "after_state_sha256": "1bde45d562d3b8ac5dc86affe8c96dd4b693317b011d8af77d7e111a2c1e77c5",
+          "before_membership_sha256": "b5ec521473f8af20210f4b6d904b921ccc31b32e1356e0b32556f808186e46ae",
+          "before_state_sha256": "1dfe465a46aef7544c2aa08ad131caa7bf3ef60e06c9f6bce513db0e0b8e69ca",
+          "conflict_constraint_ids": [],
+          "empty_after": false,
+          "membership_changed": true,
+          "plugin_id": "overlap_positive:replay:bases",
+          "plugin_kind": "hard_base_filter",
+          "state_changed": true
+        },
+        {
+          "after_membership_sha256": "6acf7352cf303d591c6790c57c76167ccd5252da56411b76332ffa2cd7a1258e",
+          "after_state_sha256": "2089ccbc2b8b87de5c961a281195f1ea71be41a2ae9d824eff0abcc2d1db54c2",
+          "before_membership_sha256": "f2f98aaf164ca49fe66c3fddd603d0fbc2717a4bb12c423dc1f5960ab2478c8e",
+          "before_state_sha256": "1bde45d562d3b8ac5dc86affe8c96dd4b693317b011d8af77d7e111a2c1e77c5",
+          "conflict_constraint_ids": [],
+          "empty_after": false,
+          "membership_changed": true,
+          "plugin_id": "overlap_positive:replay:paired_pathlets",
+          "plugin_kind": "paired_pathlet_filter",
+          "state_changed": true
+        },
+        {
+          "after_membership_sha256": "6acf7352cf303d591c6790c57c76167ccd5252da56411b76332ffa2cd7a1258e",
+          "after_state_sha256": "b7d129a88ea3eb63f177bdedf76daad93c7c404dfa8385ff6a9f4a247e9d699d",
+          "before_membership_sha256": "6acf7352cf303d591c6790c57c76167ccd5252da56411b76332ffa2cd7a1258e",
+          "before_state_sha256": "2089ccbc2b8b87de5c961a281195f1ea71be41a2ae9d824eff0abcc2d1db54c2",
+          "conflict_constraint_ids": [],
+          "empty_after": false,
+          "membership_changed": false,
+          "plugin_id": "overlap_positive:replay:quality_likelihood",
+          "plugin_kind": "soft_evidence",
+          "state_changed": true
+        }
+      ],
+      "prior_fixed_internal_positions": 120,
+      "reference_candidate_count": 0,
+      "repeat_plugin_changes": 0,
+      "state_order_invariant": true,
+      "state_sha256": "b7d129a88ea3eb63f177bdedf76daad93c7c404dfa8385ff6a9f4a247e9d699d",
+      "status": "exact",
+      "truth_compatible": true
+    }
+  ],
+  "checks": {
+    "biological_allowed_bases_preserved": true,
+    "biological_idempotent": true,
+    "biological_order_invariant": true,
+    "closed_reference_intersects": true,
+    "constraint_id_content_stable": true,
+    "deterministic": true,
+    "hard_conflict_explicit": true,
+    "long_read_converges_and_conflicts_safely": true,
+    "open_reference_does_not_filter": true,
+    "overlap_exact_truth": true,
+    "plugin_idempotent": true,
+    "synthetic_membership_order_invariant": true,
+    "synthetic_state_order_invariant": true,
+    "wide_truth_compatible_conditional": true,
+    "zero_biological_reference_candidates": true
+  },
+  "experiment": "v21f5f_path_language_constraint_plugin_kernel",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/90",
+  "passed": true,
+  "reserved_heldout_opened": false,
+  "scope": "behavior_preserving_architecture_and_extension_contract",
+  "summary": {
+    "biological_exact_truth": 1,
+    "biological_plugin_orders": 12,
+    "biological_reference_candidate_count": 0,
+    "biological_truth_compatible": 2,
+    "biological_units": 2,
+    "synthetic_plugin_orders": 6
+  },
+  "synthetic_audit": {
+    "closed_reference_exact_sequence": "ACGTACGT",
+    "conflict_call_status": "h1_identity_ambiguous",
+    "conflict_constraint_ids": [
+      "conflict:first",
+      "conflict:second"
+    ],
+    "conflict_empty": true,
+    "constraint_id_content_drift_rejected": true,
+    "idempotent_membership": true,
+    "idempotent_state": true,
+    "long_read_conflict_ids": [
+      "long:incompatible",
+      "long:reference"
+    ],
+    "long_read_exact_sequence": "ACGTACGT",
+    "long_read_reference_conflict": true,
+    "open_reference_membership_unchanged": true,
+    "open_reference_state_changed": true,
+    "order_certificate": {
+      "membership_order_invariant": true,
+      "membership_sha256": "dca613205576c4f42120c5caddfa7c0207c0dc65a4725bf38f8ecc4d9c6e888e",
+      "order_count": 6,
+      "rows": [
+        {
+          "membership_sha256": "dca613205576c4f42120c5caddfa7c0207c0dc65a4725bf38f8ecc4d9c6e888e",
+          "plugin_order": [
+            "synthetic:bases",
+            "synthetic:paired",
+            "synthetic:quality"
+          ],
+          "state_sha256": "638488a3cf445fefdcdbcdeea4699ff81ffd3fbf72600bdfd44e7e89beaed3dd",
+          "status": "conditional"
+        },
+        {
+          "membership_sha256": "dca613205576c4f42120c5caddfa7c0207c0dc65a4725bf38f8ecc4d9c6e888e",
+          "plugin_order": [
+            "synthetic:bases",
+            "synthetic:quality",
+            "synthetic:paired"
+          ],
+          "state_sha256": "638488a3cf445fefdcdbcdeea4699ff81ffd3fbf72600bdfd44e7e89beaed3dd",
+          "status": "conditional"
+        },
+        {
+          "membership_sha256": "dca613205576c4f42120c5caddfa7c0207c0dc65a4725bf38f8ecc4d9c6e888e",
+          "plugin_order": [
+            "synthetic:paired",
+            "synthetic:bases",
+            "synthetic:quality"
+          ],
+          "state_sha256": "638488a3cf445fefdcdbcdeea4699ff81ffd3fbf72600bdfd44e7e89beaed3dd",
+          "status": "conditional"
+        },
+        {
+          "membership_sha256": "dca613205576c4f42120c5caddfa7c0207c0dc65a4725bf38f8ecc4d9c6e888e",
+          "plugin_order": [
+            "synthetic:paired",
+            "synthetic:quality",
+            "synthetic:bases"
+          ],
+          "state_sha256": "638488a3cf445fefdcdbcdeea4699ff81ffd3fbf72600bdfd44e7e89beaed3dd",
+          "status": "conditional"
+        },
+        {
+          "membership_sha256": "dca613205576c4f42120c5caddfa7c0207c0dc65a4725bf38f8ecc4d9c6e888e",
+          "plugin_order": [
+            "synthetic:quality",
+            "synthetic:bases",
+            "synthetic:paired"
+          ],
+          "state_sha256": "638488a3cf445fefdcdbcdeea4699ff81ffd3fbf72600bdfd44e7e89beaed3dd",
+          "status": "conditional"
+        },
+        {
+          "membership_sha256": "dca613205576c4f42120c5caddfa7c0207c0dc65a4725bf38f8ecc4d9c6e888e",
+          "plugin_order": [
+            "synthetic:quality",
+            "synthetic:paired",
+            "synthetic:bases"
+          ],
+          "state_sha256": "638488a3cf445fefdcdbcdeea4699ff81ffd3fbf72600bdfd44e7e89beaed3dd",
+          "status": "conditional"
+        }
+      ],
+      "state_order_invariant": true,
+      "state_sha256": "638488a3cf445fefdcdbcdeea4699ff81ffd3fbf72600bdfd44e7e89beaed3dd"
+    },
+    "repeat_plugin_changes": 0
+  },
+  "v21g_authorized": false
+}
