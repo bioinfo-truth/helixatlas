@@ -348,6 +348,8 @@ def discover_quality_aware_pathlet_factors(
 
     grouped: dict[tuple[str, str], list[tuple[PathletPotential, dict]]] = defaultdict(list)
     candidate_states = 0
+    raw_offset_states = 0
+    collapsed_offset_states = 0
     for index, (first_id, first_reads) in enumerate(fragments):
         for second_id, second_reads in fragments[index + 1 :]:
             key = first_id, second_id
@@ -357,12 +359,30 @@ def discover_quality_aware_pathlet_factors(
                     offsets = _seed_offsets(
                         first.sequence, second.sequence, config
                     )
-                    if len(offsets) > config.maximum_offsets_per_read_pair:
+                    raw_offset_states += len(offsets)
+                    equivalent = {}
+                    for delta, seed_votes in offsets:
+                        signature = first.side, second.side, delta
+                        if signature in seen:
+                            continue
+                        seen.add(signature)
+                        selected = _candidate(
+                            first, second, delta, seed_votes,
+                            major_context, path_start, path_end, config,
+                        )
+                        if selected is not None:
+                            potential, row = selected
+                            equivalent.setdefault(potential, {
+                                **row,
+                                "source_ids": list(key),
+                            })
+                    if len(equivalent) > config.maximum_offsets_per_read_pair:
                         return PathletDenoiseDiscovery(None, {
                             "status": "resource_bound_exceeded",
                             "reason": "read_pair_offset_bound_exceeded",
                             "candidate_states": candidate_states,
-                            "observed_offsets": len(offsets),
+                            "raw_offsets": len(offsets),
+                            "observed_offsets": len(equivalent),
                             "maximum_offsets_per_read_pair": (
                                 config.maximum_offsets_per_read_pair
                             ),
@@ -374,33 +394,24 @@ def discover_quality_aware_pathlet_factors(
                             )),
                             "factors": [],
                         })
-                    for delta, seed_votes in offsets:
-                        signature = first.side, second.side, delta
-                        if signature in seen:
-                            continue
-                        seen.add(signature)
-                        candidate_states += 1
-                        if candidate_states > config.maximum_candidate_states:
-                            return PathletDenoiseDiscovery(None, {
-                                "status": "resource_bound_exceeded",
-                                "reason": "candidate_state_bound_exceeded",
-                                "candidate_states": candidate_states,
-                                "factor_count": 0,
-                                "reference_candidate_count": 0,
-                                "duplicates": duplicate_audit,
-                                "geometry_counts": dict(sorted(geometry_counts.items())),
-                                "factors": [],
-                            })
-                        selected = _candidate(
-                            first, second, delta, seed_votes,
-                            major_context, path_start, path_end, config,
+                    collapsed_offset_states += len(equivalent)
+                    candidate_states += len(equivalent)
+                    if candidate_states > config.maximum_candidate_states:
+                        return PathletDenoiseDiscovery(None, {
+                            "status": "resource_bound_exceeded",
+                            "reason": "candidate_state_bound_exceeded",
+                            "candidate_states": candidate_states,
+                            "factor_count": 0,
+                            "reference_candidate_count": 0,
+                            "duplicates": duplicate_audit,
+                            "geometry_counts": dict(sorted(geometry_counts.items())),
+                            "factors": [],
+                        })
+                    if equivalent:
+                        grouped[key].extend(
+                            (potential, equivalent[potential])
+                            for potential in sorted(equivalent)
                         )
-                        if selected is not None:
-                            potential, row = selected
-                            grouped[key].append((potential, {
-                                **row,
-                                "source_ids": list(key),
-                            }))
 
     # Pairwise overlaps are proposals, not independent observations.  Merge all
     # proposals connected through a shared molecule into one factor so the same
@@ -529,6 +540,11 @@ def discover_quality_aware_pathlet_factors(
         "status": "soft_factors_emitted",
         "reason": None,
         "candidate_states": candidate_states,
+        "raw_offset_states": raw_offset_states,
+        "collapsed_offset_states": collapsed_offset_states,
+        "offset_equivalence_collapsed": (
+            raw_offset_states - collapsed_offset_states
+        ),
         "factor_count": len(factors),
         "alternative_count": sum(len(row.alternatives) for row in factors),
         "reference_candidate_count": 0,

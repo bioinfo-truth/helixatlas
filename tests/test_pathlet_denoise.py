@@ -130,7 +130,7 @@ class QualityAwarePathletDenoiseTests(unittest.TestCase):
         self.assertEqual(discovery.audit["factor_count"], 1)
         self.assertEqual(len(discovery.plugin.factors[0].source_ids), 3)
 
-    def test_offset_bound_abstains_without_rank_pruning(self) -> None:
+    def test_raw_offsets_collapse_before_bound_without_rank_pruning(self) -> None:
         discovery = discover_quality_aware_pathlet_factors(
             self._pairs(self.alternate),
             self.major,
@@ -143,11 +143,13 @@ class QualityAwarePathletDenoiseTests(unittest.TestCase):
                 maximum_offsets_per_read_pair=1,
             ),
         )
-        self.assertEqual(discovery.audit["status"], "resource_bound_exceeded")
-        self.assertEqual(
-            discovery.audit["reason"], "read_pair_offset_bound_exceeded"
+        self.assertEqual(discovery.audit["status"], "soft_factors_emitted")
+        self.assertGreater(
+            discovery.audit["raw_offset_states"],
+            discovery.audit["collapsed_offset_states"],
         )
-        self.assertIsNone(discovery.plugin)
+        self.assertEqual(discovery.audit["offset_equivalence_collapsed"], 7)
+        self.assertIsNotNone(discovery.plugin)
 
 
 if __name__ == "__main__":

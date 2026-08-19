@@ -250,12 +250,57 @@ def _hypotheses(
                     placement[active_index] for placement in starts
                 ])
             }
+        elif len(active) == 2:
+            active_indices = [
+                index for index, value in enumerate(alternative_indices)
+                if value >= 0
+            ]
+            relation: dict[int, list[int]] = defaultdict(list)
+            for placement in starts:
+                relation[placement[active_indices[0]]].append(
+                    placement[active_indices[1]]
+                )
+            rows = []
+            for first_start in sorted(relation):
+                second_ranges = _ranges(relation[first_start])
+                if (
+                    rows
+                    and rows[-1]["first_start_range"][1] == first_start
+                    and rows[-1]["second_start_ranges"] == second_ranges
+                ):
+                    rows[-1]["first_start_range"][1] = first_start + 1
+                else:
+                    rows.append({
+                        "first_start_range": [first_start, first_start + 1],
+                        "second_start_ranges": second_ranges,
+                    })
+            row["retained_start_relation"] = {
+                "factor_ids": active,
+                "rows": rows,
+            }
         elif active:
             row["retained_start_tuples"] = [
                 [value for value in placement] for placement in sorted(starts)
             ]
         output.append(row)
     return tuple(output)
+
+
+def _represented_state_count(hypotheses: tuple[dict, ...]) -> int:
+    """Count exact relation blocks rather than raw offset Cartesian states."""
+    count = 0
+    for row in hypotheses:
+        if "retained_start_relation" in row:
+            count += len(row["retained_start_relation"]["rows"])
+        elif "retained_start_ranges" in row:
+            count += sum(
+                len(ranges) for ranges in row["retained_start_ranges"].values()
+            )
+        elif "retained_start_tuples" in row:
+            count += len(row["retained_start_tuples"])
+        else:
+            count += 1
+    return count
 
 
 def _evaluate_placement(
@@ -376,12 +421,6 @@ def _solve_two_factor_component(
         - config.numerical_tolerance
     )
     retained_indices = np.argwhere(scores >= threshold)
-    if len(retained_indices) > config.maximum_retained_states_per_component:
-        return None, {
-            "reason": "retained_state_bound_exceeded",
-            "observed": len(retained_indices),
-            "maximum": config.maximum_retained_states_per_component,
-        }
     retained = []
     retained_first = []
     retained_second = []
@@ -402,6 +441,14 @@ def _solve_two_factor_component(
             config.maximum_component_log_weight_drop - (best - score),
         ) + config.numerical_tolerance)
     hypotheses = _hypotheses(factors, retained)
+    represented_states = _represented_state_count(hypotheses)
+    if represented_states > config.maximum_retained_states_per_component:
+        return None, {
+            "reason": "retained_state_bound_exceeded",
+            "observed": represented_states,
+            "raw_retained_placements": len(retained_indices),
+            "maximum": config.maximum_retained_states_per_component,
+        }
     if len(hypotheses) > config.maximum_hypotheses_per_component:
         return None, {
             "reason": "hypothesis_bound_exceeded",
@@ -447,7 +494,7 @@ def _solve_two_factor_component(
         optimal_log_weight=best,
         all_null_log_weight=all_null,
         gain_over_all_null=best - all_null,
-        retained_state_count=len(retained),
+        retained_state_count=represented_states,
         retained_hypotheses=hypotheses,
         marginal_allowed_bases=tuple(marginal),
         retained_null_factor_ids=tuple(sorted(null_ids)),

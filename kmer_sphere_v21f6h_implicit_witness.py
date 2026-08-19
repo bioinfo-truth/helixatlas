@@ -81,6 +81,16 @@ def _run_arm(cell: dict, local: str, truth: str | None, arm: str, contract: dict
         "witness_status": None if union is None else union.status,
         "witness_count": 0 if union is None else len(union.alternatives),
         "h1_emitted": h1,
+        "input_language_status": base.status,
+        "input_language_truth_accepted": (
+            base.accepts(truth) if truth else None
+        ),
+        "plugin_inputs_match": (
+            union.audit.get("all_plugin_inputs_match") if h1 else None
+        ),
+        "merged_outputs_are_input_subsets": (
+            union.audit.get("all_outputs_are_input_subsets") if h1 else None
+        ),
         "truth_accepted": union.accepts(truth) if h1 and truth else None,
         "truth_supporting_witness_count": (
             union.supporting_alternative_count(truth) if h1 and truth else None

@@ -489,11 +489,162 @@ class ConstraintResult:
     conflict_constraint_ids: tuple[str, ...]
 
 
+@dataclass(frozen=True)
+class ConstraintOpinion:
+    """One plugin's additive opinion on a shared path-language snapshot.
+
+    Plugins publish opinions independently.  They cannot remove constraints
+    already present in the input snapshot, and the proposed constraints are
+    not made visible to another plugin until :func:`merge_constraint_opinions`
+    reaches the round barrier.
+    """
+
+    plugin_id: str
+    plugin_kind: str
+    input_membership_sha256: str
+    input_state_sha256: str
+    proposed_membership_sha256: str
+    proposed_state_sha256: str
+    constraint_mode: str
+    status: str
+    evidence_ids: tuple[str, ...]
+    base_constraints: tuple[BaseSetConstraint, ...] = ()
+    pathlet_constraints: tuple[OrderedPathletConstraint, ...] = ()
+    fragment_constraints: tuple[FragmentIntervalConstraint, ...] = ()
+    reference_constraints: tuple[ReferencePathConstraint, ...] = ()
+    soft_terms: tuple[SoftEvidenceTerm, ...] = ()
+    likelihood_factors: tuple[PathletLikelihoodFactor, ...] = ()
+    result: ConstraintResult | None = None
+
+    @property
+    def constraint_ids(self) -> tuple[str, ...]:
+        rows = (
+            *self.base_constraints,
+            *self.pathlet_constraints,
+            *self.fragment_constraints,
+            *self.reference_constraints,
+            *self.soft_terms,
+            *self.likelihood_factors,
+        )
+        return tuple(sorted(row.constraint_id for row in rows))
+
+    def to_dict(self) -> dict:
+        return {
+            "plugin_id": self.plugin_id,
+            "plugin_kind": self.plugin_kind,
+            "input_membership_sha256": self.input_membership_sha256,
+            "input_state_sha256": self.input_state_sha256,
+            "proposed_membership_sha256": self.proposed_membership_sha256,
+            "proposed_state_sha256": self.proposed_state_sha256,
+            "constraint_mode": self.constraint_mode,
+            "status": self.status,
+            "constraint_ids": list(self.constraint_ids),
+            "evidence_ids": list(self.evidence_ids),
+            "empty_proposal": bool(self.result and self.result.empty_after),
+            "conflict_constraint_ids": (
+                list(self.result.conflict_constraint_ids) if self.result else []
+            ),
+        }
+
+
+@dataclass(frozen=True)
+class ConstraintMergeResult:
+    """Audit record for one order-independent plugin merge barrier."""
+
+    input_membership_sha256: str
+    input_state_sha256: str
+    output_membership_sha256: str
+    output_state_sha256: str
+    plugin_ids: tuple[str, ...]
+    membership_changed: bool
+    state_changed: bool
+    output_is_input_subset: bool
+    empty_after: bool
+    conflict_constraint_ids: tuple[str, ...]
+
+    def to_dict(self) -> dict:
+        payload = asdict(self)
+        payload["plugin_ids"] = list(self.plugin_ids)
+        payload["conflict_constraint_ids"] = list(
+            self.conflict_constraint_ids
+        )
+        return payload
+
+
 class ConstraintPlugin(Protocol):
     plugin_id: str
     plugin_kind: str
 
     def apply(self, language: PathLanguage) -> tuple[PathLanguage, ConstraintResult]: ...
+
+
+_CONSTRAINT_FIELDS = (
+    "base_constraints",
+    "pathlet_constraints",
+    "fragment_constraints",
+    "reference_constraints",
+    "soft_terms",
+    "likelihood_factors",
+)
+
+
+def _added_constraints(before: PathLanguage, after: PathLanguage, field: str):
+    """Return a plugin delta and reject mutation/removal of prior evidence."""
+    before_rows = {row.constraint_id: row for row in getattr(before, field)}
+    after_rows = {row.constraint_id: row for row in getattr(after, field)}
+    for constraint_id, row in before_rows.items():
+        if constraint_id not in after_rows:
+            raise ValueError(
+                f"plugin removed existing constraint {constraint_id!r}"
+            )
+        if after_rows[constraint_id] != row:
+            raise ValueError(
+                f"plugin changed existing constraint {constraint_id!r}"
+            )
+    return tuple(
+        after_rows[constraint_id]
+        for constraint_id in sorted(set(after_rows) - set(before_rows))
+    )
+
+
+def _opinion_mode(opinion: dict[str, tuple]) -> str:
+    hard = bool(opinion["base_constraints"])
+    hard = hard or any(
+        row.hard_bases for row in opinion["pathlet_constraints"]
+    )
+    hard = hard or any(
+        row.mode == "closed_world" for row in opinion["reference_constraints"]
+    )
+    soft = bool(
+        opinion["fragment_constraints"]
+        or opinion["soft_terms"]
+        or opinion["likelihood_factors"]
+    )
+    soft = soft or any(
+        not row.hard_bases for row in opinion["pathlet_constraints"]
+    )
+    soft = soft or any(
+        row.mode == "open_world" for row in opinion["reference_constraints"]
+    )
+    if hard and soft:
+        return "mixed"
+    if hard:
+        return "hard"
+    if soft:
+        return "soft"
+    return "uninformative"
+
+
+def _opinion_evidence_ids(opinion: dict[str, tuple]) -> tuple[str, ...]:
+    identifiers = {
+        row.source_id for row in opinion["pathlet_constraints"]
+    }
+    identifiers.update(
+        row.pair_id for row in opinion["fragment_constraints"]
+    )
+    for row in opinion["likelihood_factors"]:
+        identifiers.update(row.source_ids)
+    return tuple(sorted(identifiers))
 
 
 def _finish_plugin(
@@ -675,16 +826,122 @@ class SoftEvidencePlugin:
         return _finish_plugin(language, after, self.plugin_id, self.plugin_kind)
 
 
+def publish_constraint_opinions(
+    language: PathLanguage,
+    plugins: tuple[ConstraintPlugin, ...] | list[ConstraintPlugin],
+) -> tuple[ConstraintOpinion, ...]:
+    """Evaluate every plugin against the same immutable input snapshot."""
+    identifiers = [plugin.plugin_id for plugin in plugins]
+    if len(set(identifiers)) != len(identifiers):
+        raise ValueError("plugin ids must be unique within one merge round")
+    output = []
+    for plugin in plugins:
+        proposed, result = plugin.apply(language)
+        additions = {
+            field: _added_constraints(language, proposed, field)
+            for field in _CONSTRAINT_FIELDS
+        }
+        mode = _opinion_mode(additions)
+        if result.empty_after:
+            status = "conflict"
+        elif result.state_changed:
+            status = "informative"
+        else:
+            status = "uninformative"
+        output.append(ConstraintOpinion(
+            plugin_id=plugin.plugin_id,
+            plugin_kind=plugin.plugin_kind,
+            input_membership_sha256=language.membership_sha256,
+            input_state_sha256=language.state_sha256,
+            proposed_membership_sha256=proposed.membership_sha256,
+            proposed_state_sha256=proposed.state_sha256,
+            constraint_mode=mode,
+            status=status,
+            evidence_ids=_opinion_evidence_ids(additions),
+            result=result,
+            **additions,
+        ))
+    return tuple(output)
+
+
+def merge_constraint_opinions(
+    language: PathLanguage,
+    opinions: tuple[ConstraintOpinion, ...] | list[ConstraintOpinion],
+) -> tuple[PathLanguage, ConstraintMergeResult]:
+    """Merge one round of independently published additive opinions.
+
+    All opinions must refer to the exact same input revision.  The merger only
+    adds constraints, so the output language is necessarily a semantic subset
+    of (or equal to) the input language.  Empty intersections remain explicit.
+    """
+    ordered = tuple(sorted(opinions, key=lambda row: row.plugin_id))
+    if len({row.plugin_id for row in ordered}) != len(ordered):
+        raise ValueError("plugin opinions must have unique plugin ids")
+    for opinion in ordered:
+        if (
+            opinion.input_membership_sha256 != language.membership_sha256
+            or opinion.input_state_sha256 != language.state_sha256
+        ):
+            raise ValueError(
+                f"stale plugin opinion from {opinion.plugin_id!r}"
+            )
+
+    updates = {}
+    for field in _CONSTRAINT_FIELDS:
+        additions = tuple(
+            row
+            for opinion in ordered
+            for row in getattr(opinion, field)
+        )
+        updates[field] = _merge_constraints(
+            getattr(language, field), *additions
+        )
+    semantic_after = language._replace_constraints(**updates)
+    applications = tuple(
+        PluginApplication(
+            plugin_id=opinion.plugin_id,
+            plugin_kind=opinion.plugin_kind,
+            before_membership_sha256=opinion.input_membership_sha256,
+            after_membership_sha256=opinion.proposed_membership_sha256,
+            before_state_sha256=opinion.input_state_sha256,
+            after_state_sha256=opinion.proposed_state_sha256,
+            membership_changed=bool(
+                opinion.result and opinion.result.membership_changed
+            ),
+            state_changed=bool(opinion.result and opinion.result.state_changed),
+            empty_after=bool(opinion.result and opinion.result.empty_after),
+        )
+        for opinion in ordered
+    )
+    merged = replace(
+        semantic_after,
+        provenance=(*language.provenance, *applications),
+    )
+    result = ConstraintMergeResult(
+        input_membership_sha256=language.membership_sha256,
+        input_state_sha256=language.state_sha256,
+        output_membership_sha256=merged.membership_sha256,
+        output_state_sha256=merged.state_sha256,
+        plugin_ids=tuple(row.plugin_id for row in ordered),
+        membership_changed=language.membership_sha256 != merged.membership_sha256,
+        state_changed=language.state_sha256 != merged.state_sha256,
+        output_is_input_subset=True,
+        empty_after=merged.is_empty,
+        conflict_constraint_ids=merged.conflict_constraint_ids,
+    )
+    return merged, result
+
+
 def apply_constraint_plugins(
     language: PathLanguage,
     plugins: tuple[ConstraintPlugin, ...] | list[ConstraintPlugin],
 ) -> tuple[PathLanguage, list[ConstraintResult]]:
-    results = []
-    current = language
-    for plugin in plugins:
-        current, result = plugin.apply(current)
-        results.append(result)
-    return current, results
+    """Compatibility wrapper around publish-then-merge round semantics."""
+    opinions = publish_constraint_opinions(language, plugins)
+    merged, _ = merge_constraint_opinions(language, opinions)
+    return merged, [
+        opinion.result for opinion in opinions if opinion.result is not None
+    ]
 
 
 def certify_plugin_order_invariance(

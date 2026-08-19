@@ -20,6 +20,8 @@ from .path_language import (
     PathLanguage,
     PathletLikelihoodFactor,
     PathletLikelihoodPlugin,
+    merge_constraint_opinions,
+    publish_constraint_opinions,
 )
 from .joint_equivalence import (
     JointEquivalenceConfig,
@@ -220,6 +222,8 @@ def discover_pairwise_quality_pathlet_factors(
 
     grouped = defaultdict(list)
     candidate_states = 0
+    raw_offset_states = 0
+    collapsed_offset_states = 0
     for (first_id, first_reads), (second_id, second_reads) in itertools.combinations(
         fragments, 2
     ):
@@ -230,41 +234,13 @@ def discover_pairwise_quality_pathlet_factors(
                 offsets = _seed_offsets(
                     first.sequence, second.sequence, denoise_config
                 )
-                if len(offsets) > denoise_config.maximum_offsets_per_read_pair:
-                    return PairwisePathletFactorDiscovery((), {
-                        "status": "resource_bound_exceeded",
-                        "reason": "read_pair_offset_bound_exceeded",
-                        "pair_comparisons": pair_comparisons,
-                        "candidate_states": candidate_states,
-                        "observed_offsets": len(offsets),
-                        "factor_count": 0,
-                        "rank_pruning_used": False,
-                        "reference_candidate_count": 0,
-                        "duplicates": duplicate_audit,
-                    })
+                raw_offset_states += len(offsets)
+                equivalent = {}
                 for delta, seed_votes in offsets:
                     signature = first.side, second.side, delta
                     if signature in seen:
                         continue
                     seen.add(signature)
-                    candidate_states += 1
-                    if (
-                        candidate_states
-                        > set_config.maximum_pairwise_candidate_states
-                    ):
-                        return PairwisePathletFactorDiscovery((), {
-                            "status": "resource_bound_exceeded",
-                            "reason": "pairwise_candidate_state_bound_exceeded",
-                            "pair_comparisons": pair_comparisons,
-                            "candidate_states": candidate_states,
-                            "maximum_pairwise_candidate_states": (
-                                set_config.maximum_pairwise_candidate_states
-                            ),
-                            "factor_count": 0,
-                            "rank_pruning_used": False,
-                            "reference_candidate_count": 0,
-                            "duplicates": duplicate_audit,
-                        })
                     selected = _candidate(
                         first,
                         second,
@@ -277,10 +253,53 @@ def discover_pairwise_quality_pathlet_factors(
                     )
                     if selected is not None:
                         potential, row = selected
-                        grouped[key].append((potential, {
+                        equivalent.setdefault(potential, {
                             **row,
                             "source_ids": list(key),
-                        }))
+                        })
+                if (
+                    len(equivalent)
+                    > denoise_config.maximum_offsets_per_read_pair
+                ):
+                    return PairwisePathletFactorDiscovery((), {
+                        "status": "resource_bound_exceeded",
+                        "reason": "read_pair_offset_bound_exceeded",
+                        "pair_comparisons": pair_comparisons,
+                        "candidate_states": candidate_states,
+                        "raw_offsets": len(offsets),
+                        "observed_offsets": len(equivalent),
+                        "maximum_offsets_per_read_pair": (
+                            denoise_config.maximum_offsets_per_read_pair
+                        ),
+                        "factor_count": 0,
+                        "rank_pruning_used": False,
+                        "reference_candidate_count": 0,
+                        "duplicates": duplicate_audit,
+                    })
+                collapsed_offset_states += len(equivalent)
+                candidate_states += len(equivalent)
+                if (
+                    candidate_states
+                    > set_config.maximum_pairwise_candidate_states
+                ):
+                    return PairwisePathletFactorDiscovery((), {
+                        "status": "resource_bound_exceeded",
+                        "reason": "pairwise_candidate_state_bound_exceeded",
+                        "pair_comparisons": pair_comparisons,
+                        "candidate_states": candidate_states,
+                        "maximum_pairwise_candidate_states": (
+                            set_config.maximum_pairwise_candidate_states
+                        ),
+                        "factor_count": 0,
+                        "rank_pruning_used": False,
+                        "reference_candidate_count": 0,
+                        "duplicates": duplicate_audit,
+                    })
+                if equivalent:
+                    grouped[key].extend(
+                        (potential, equivalent[potential])
+                        for potential in sorted(equivalent)
+                    )
 
     factors = []
     for source_ids, candidates in sorted(grouped.items()):
@@ -367,6 +386,11 @@ def discover_pairwise_quality_pathlet_factors(
         "pair_comparisons": pair_comparisons,
         "positive_molecule_pairs": len(ordered),
         "candidate_states": candidate_states,
+        "raw_offset_states": raw_offset_states,
+        "collapsed_offset_states": collapsed_offset_states,
+        "offset_equivalence_collapsed": (
+            raw_offset_states - collapsed_offset_states
+        ),
         "factor_count": len(ordered),
         "source_molecule_count": len(molecules),
         "rank_pruning_used": False,
@@ -527,8 +551,15 @@ def infer_factor_set_union_equivalence(
 
     alternatives = []
     state_hashes = []
+    merge_audits = []
     for factor_set in discovery.factor_sets:
-        selected, plugin_audit = factor_set.plugin().apply(language)
+        opinions = publish_constraint_opinions(
+            language, (factor_set.plugin(),)
+        )
+        selected, merge_audit = merge_constraint_opinions(language, opinions)
+        plugin_audit = opinions[0].result
+        if plugin_audit is None:
+            raise RuntimeError("factor-set plugin did not publish an audit")
         if plugin_audit.membership_changed:
             raise RuntimeError("soft factor set changed hard language membership")
         equivalence = infer_joint_path_equivalence(selected, config)
@@ -549,6 +580,7 @@ def infer_factor_set_union_equivalence(
             )
         alternatives.append(equivalence)
         state_hashes.append(selected.state_sha256)
+        merge_audits.append(merge_audit.to_dict())
 
     marginal = tuple(
         "".join(
@@ -574,6 +606,7 @@ def infer_factor_set_union_equivalence(
         {
             "alternative_count": len(alternatives),
             "matching_state_sha256": state_hashes,
+            "plugin_merge_audits": merge_audits,
             "rank_pruning_used": False,
             "evidence_weights_combined_across_alternatives": False,
             "language_membership_unchanged": all(
@@ -642,6 +675,7 @@ def infer_minimum_pair_witness_union(
 
     alternatives = []
     identifiers = []
+    merge_audits = []
     for first, second in selected:
         factor_ids = (first.constraint_id, second.constraint_id)
         digest = hashlib.sha256(json.dumps(
@@ -651,7 +685,13 @@ def infer_minimum_pair_witness_union(
             plugin_id=f"minimum-pair-witness:{digest}",
             factors=(first, second),
         )
-        selected_language, audit = plugin.apply(language)
+        opinions = publish_constraint_opinions(language, (plugin,))
+        selected_language, merge_audit = merge_constraint_opinions(
+            language, opinions
+        )
+        audit = opinions[0].result
+        if audit is None:
+            raise RuntimeError("pair-witness plugin did not publish an audit")
         if audit.membership_changed:
             raise RuntimeError("soft pair witness changed language membership")
         equivalence = infer_joint_path_equivalence(selected_language, config)
@@ -671,6 +711,7 @@ def infer_minimum_pair_witness_union(
             )
         alternatives.append(equivalence)
         identifiers.append(f"minimum-pair-witness:{digest}")
+        merge_audits.append(merge_audit.to_dict())
 
     marginal = tuple(
         "".join(
@@ -696,6 +737,14 @@ def infer_minimum_pair_witness_union(
         {
             "alternative_count": len(alternatives),
             "minimum_factors_per_witness": 2,
+            "plugin_merge_audits": merge_audits,
+            "all_plugin_inputs_match": all(
+                row["input_state_sha256"] == language.state_sha256
+                for row in merge_audits
+            ),
+            "all_outputs_are_input_subsets": all(
+                row["output_is_input_subset"] for row in merge_audits
+            ),
             "maximal_matching_extensions_materialized": False,
             "rank_pruning_used": False,
             "evidence_weights_combined_across_alternatives": False,
