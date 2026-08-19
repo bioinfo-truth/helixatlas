@@ -1,0 +1,272 @@
+{
+  "boundaries": {
+    "V21g": "sealed",
+    "abundance": "not modeled",
+    "biological_performance_claim": "none",
+    "hardening": "none",
+    "presence_call": "none",
+    "rank_pruning": "none"
+  },
+  "checks": {
+    "all_materialized_sets_retain_truth": true,
+    "all_sets_two_factor_four_source": true,
+    "disjoint_intervals_emit_no_set": true,
+    "duplicates_collapsed_before_matching": true,
+    "factor_and_input_order_invariant": true,
+    "four_molecules_emit_six_pairwise_proposals": true,
+    "frozen_v21f6c_to_e_unchanged": true,
+    "no_hard_unique_rank_or_reference_output": true,
+    "resource_overflow_abstains": true,
+    "three_maximal_matchings_retained": true,
+    "three_molecule_triangle_cannot_pseudoreplicate": true
+  },
+  "controls": {
+    "disjoint_intervals": {
+      "candidate_subsets": 1,
+      "covered_factor_count": 0,
+      "input_factor_count": 2,
+      "maximal_factor_sets": 0,
+      "minimum_factors_per_set": 2,
+      "rank_pruning_used": false,
+      "reason": "no_source_disjoint_interval_connected_subset_met_minimum",
+      "reference_candidate_count": 0,
+      "status": "no_independent_overlap_set",
+      "uncovered_factor_ids": [
+        "left",
+        "right"
+      ],
+      "valid_factor_sets": 0
+    },
+    "exact_duplicate": {
+      "factor_set_count": 3,
+      "proposal_audit": {
+        "candidate_states": 18,
+        "duplicates": {
+          "duplicate_families": 1,
+          "duplicate_observations_removed": 1,
+          "effective_molecules": 4,
+          "input_pairs": 5,
+          "maximum_family_size": 2
+        },
+        "factor_count": 6,
+        "pair_comparisons": 6,
+        "positive_molecule_pairs": 6,
+        "rank_pruning_used": false,
+        "reason": null,
+        "reference_candidate_count": 0,
+        "source_molecule_count": 4,
+        "status": "pairwise_factors_emitted"
+      }
+    },
+    "molecule_reuse_triangle": {
+      "audit": {
+        "candidate_subsets": 4,
+        "covered_factor_count": 0,
+        "input_factor_count": 3,
+        "maximal_factor_sets": 0,
+        "minimum_factors_per_set": 2,
+        "rank_pruning_used": false,
+        "reason": "no_source_disjoint_interval_connected_subset_met_minimum",
+        "reference_candidate_count": 0,
+        "status": "no_independent_overlap_set",
+        "uncovered_factor_ids": [
+          "v21f6f:triangle:1001b9825b98f9d5:factor:7189496fc6a0b554",
+          "v21f6f:triangle:5410021d7f013659:factor:84b900351e7926c1",
+          "v21f6f:triangle:f56e489ae91e0d56:factor:8e644a539ea36200"
+        ],
+        "valid_factor_sets": 0
+      },
+      "factor_set_count": 0,
+      "proposal_count": 3
+    },
+    "resource_overflow": {
+      "candidate_subsets": 26,
+      "input_factor_count": 5,
+      "maximum_candidate_subsets": 5,
+      "rank_pruning_used": false,
+      "reason": "candidate_subset_bound_exceeded",
+      "status": "resource_bound_exceeded"
+    }
+  },
+  "estimand": "whether pairwise quality-aware read-overlap proposals can be organized into every maximal source-disjoint interval-connected factor set without molecule reuse or ranked matching selection",
+  "experiment": "v21f6f_source_disjoint_overlapping_factor_sets",
+  "fixed_design": {
+    "alternate_event_positions": [
+      120,
+      122,
+      124,
+      126,
+      128,
+      130,
+      132,
+      134
+    ],
+    "fragment_length": 180,
+    "fragment_starts": [
+      30,
+      40,
+      50,
+      60
+    ],
+    "matching_rule": "globally unique physical molecule IDs",
+    "minimum_factors_per_set": 2,
+    "path_rule": "connected possible sphere-path intervals",
+    "physical_molecules": 4,
+    "read_length": 100,
+    "selection_rule": "retain every maximal valid set; no rank"
+  },
+  "frozen_artifact_sha256": {
+    "docs/kmer-sphere-v21f6c-quality-pathlet-denoise-findings.md": "131765796e411755a070af5bd1a23f886bc0bee4d4053e44f7eafebc580f82ec",
+    "docs/kmer-sphere-v21f6d-joint-path-equivalence-findings.md": "a1458c353587ba63507a44aaca0a16c885f765363fe088efc9b364d8992d071f",
+    "docs/kmer-sphere-v21f6e-offset-contraction-findings.md": "a66875cd34ce71d65184749de398112720116e08dd38bb30d14268c2c5e6c61d",
+    "results/kmer_sphere_v21f6c_quality_pathlet_denoise.json": "4e9a7b5a3271bc8d8eef7ed75ab7373c6470af1e43d80a27b0e2eb31adf26554",
+    "results/kmer_sphere_v21f6d_joint_path_equivalence.json": "4468dacc2011b6a26aec5806ab030209cc8221c8f3898f3b19d989fa0122b415",
+    "results/kmer_sphere_v21f6e_offset_contraction.json": "963bf831b9082acb693ac3587d1259230eec3ed8793a94218f15495061f9711a"
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/102",
+  "limitations": [
+    "The positive is one synthetic equal-length substitution locus.",
+    "Pairwise denoise is rerun for every molecule pair and the exact subset enumerator is intentionally bounded.",
+    "Alternative matchings are preserved as separate factor-set equivalences; they are not yet unified into one outer language."
+  ],
+  "passed": true,
+  "positive": {
+    "alternatives": [
+      {
+        "contracted": true,
+        "contraction_ratio": 0.09090909090909091,
+        "exact_sequence_emitted": false,
+        "factor_count": 2,
+        "factor_ids": [
+          "v21f6f:positive:1001b9825b98f9d5:factor:7189496fc6a0b554",
+          "v21f6f:positive:5e715e8a6230fee1:factor:6b854de01bb2af9a"
+        ],
+        "factor_set_id": "v21f6f:positive:set:a6fbe5d19ac0f5be",
+        "joint_factorized_states": 34,
+        "major_accepted": false,
+        "membership_changed": false,
+        "rank_pruning_used": false,
+        "reference_candidate_count": 0,
+        "source_ids": [
+          "molecule:523feac4c75b438ec94bbd5e14418d77722bec16f57dd3d425ba673496052abb",
+          "molecule:8b46ba8da610314cf9966f104268288ec1d5fe1286f15638247b552590750a48",
+          "molecule:92c9dac74ab73e4963e71473338f8d5ab99add352f9c9957aba5e5997a1d4113",
+          "molecule:aec87efc5a6ebe7342c609f14028f6c30bdfe0644105386195d5fd385f6e7317"
+        ],
+        "span": [
+          0,
+          155
+        ],
+        "standalone_state_product": 374,
+        "truth_accepted": true,
+        "unique_source_count": 4
+      },
+      {
+        "contracted": true,
+        "contraction_ratio": 0.09358288770053476,
+        "exact_sequence_emitted": false,
+        "factor_count": 2,
+        "factor_ids": [
+          "v21f6f:positive:5410021d7f013659:factor:84b900351e7926c1",
+          "v21f6f:positive:a0fab6e7a70c55cd:factor:28a7a06dc97c1efd"
+        ],
+        "factor_set_id": "v21f6f:positive:set:c56ec5aaa555edfc",
+        "joint_factorized_states": 35,
+        "major_accepted": false,
+        "membership_changed": false,
+        "rank_pruning_used": false,
+        "reference_candidate_count": 0,
+        "source_ids": [
+          "molecule:523feac4c75b438ec94bbd5e14418d77722bec16f57dd3d425ba673496052abb",
+          "molecule:8b46ba8da610314cf9966f104268288ec1d5fe1286f15638247b552590750a48",
+          "molecule:92c9dac74ab73e4963e71473338f8d5ab99add352f9c9957aba5e5997a1d4113",
+          "molecule:aec87efc5a6ebe7342c609f14028f6c30bdfe0644105386195d5fd385f6e7317"
+        ],
+        "span": [
+          0,
+          155
+        ],
+        "standalone_state_product": 374,
+        "truth_accepted": true,
+        "unique_source_count": 4
+      },
+      {
+        "contracted": true,
+        "contraction_ratio": 0.09342560553633218,
+        "exact_sequence_emitted": false,
+        "factor_count": 2,
+        "factor_ids": [
+          "v21f6f:positive:9f0f1ec85377c25a:factor:b3561d0e81624c77",
+          "v21f6f:positive:f56e489ae91e0d56:factor:8e644a539ea36200"
+        ],
+        "factor_set_id": "v21f6f:positive:set:dab7cd1a613887fd",
+        "joint_factorized_states": 27,
+        "major_accepted": false,
+        "membership_changed": false,
+        "rank_pruning_used": false,
+        "reference_candidate_count": 0,
+        "source_ids": [
+          "molecule:523feac4c75b438ec94bbd5e14418d77722bec16f57dd3d425ba673496052abb",
+          "molecule:8b46ba8da610314cf9966f104268288ec1d5fe1286f15638247b552590750a48",
+          "molecule:92c9dac74ab73e4963e71473338f8d5ab99add352f9c9957aba5e5997a1d4113",
+          "molecule:aec87efc5a6ebe7342c609f14028f6c30bdfe0644105386195d5fd385f6e7317"
+        ],
+        "span": [
+          0,
+          160
+        ],
+        "standalone_state_product": 289,
+        "truth_accepted": true,
+        "unique_source_count": 4
+      }
+    ],
+    "factor_set_audit": {
+      "candidate_subsets": 57,
+      "covered_factor_count": 6,
+      "input_factor_count": 6,
+      "maximal_factor_sets": 3,
+      "minimum_factors_per_set": 2,
+      "rank_pruning_used": false,
+      "reason": null,
+      "reference_candidate_count": 0,
+      "status": "factor_sets_emitted",
+      "uncovered_factor_ids": [],
+      "valid_factor_sets": 3
+    },
+    "major_sha256": "f18828081432d8f936972f60d5b2db08938fdd17ef2c9806274d7513453bb7c8",
+    "proposal_audit": {
+      "candidate_states": 18,
+      "duplicates": {
+        "duplicate_families": 0,
+        "duplicate_observations_removed": 0,
+        "effective_molecules": 4,
+        "input_pairs": 4,
+        "maximum_family_size": 1
+      },
+      "factor_count": 6,
+      "pair_comparisons": 6,
+      "positive_molecule_pairs": 6,
+      "rank_pruning_used": false,
+      "reason": null,
+      "reference_candidate_count": 0,
+      "source_molecule_count": 4,
+      "status": "pairwise_factors_emitted"
+    },
+    "truth_sha256": "3cc328a4974e981b1e23ccb2397e43dc4676de7ce8060a4f62ee1a7c2f9cb8f2"
+  },
+  "schema_version": 1,
+  "status": "revealed_small_mechanism_test_not_performance_estimate",
+  "summary": {
+    "contracted_sets": 3,
+    "contraction_ratios": [
+      0.09090909090909091,
+      0.09358288770053476,
+      0.09342560553633218
+    ],
+    "major_retained_sets": 0,
+    "maximal_factor_sets": 3,
+    "pairwise_proposals": 6,
+    "peak_rss_gib": 0.2769012451171875,
+    "truth_retained_sets": 3
+  }
+}
