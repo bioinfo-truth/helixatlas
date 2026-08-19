@@ -7,10 +7,13 @@ from helixatlas_path import (
     FactorSetConfig,
     PairObservation,
     PathletDenoiseConfig,
+    PathLanguage,
     PathletLikelihoodFactor,
     PathletPotential,
     discover_independent_overlapping_factor_sets,
     discover_pairwise_quality_pathlet_factors,
+    infer_factor_set_union_equivalence,
+    infer_minimum_pair_witness_union,
 )
 from pilot import reverse_complement
 
@@ -82,6 +85,25 @@ class IndependentOverlappingFactorSetTests(unittest.TestCase):
         })
         self.assertEqual(forward, reverse)
         self.assertFalse(forward.audit["rank_pruning_used"])
+
+        union = infer_factor_set_union_equivalence(
+            PathLanguage.unconstrained(20), forward
+        )
+        self.assertEqual(union.status, "factor_set_union_equivalence")
+        self.assertEqual(len(union.alternatives), 3)
+        self.assertFalse(
+            union.audit["evidence_weights_combined_across_alternatives"]
+        )
+        self.assertEqual(union.exact_sequence, "ACGT" * 5)
+
+        implicit = infer_minimum_pair_witness_union(
+            PathLanguage.unconstrained(20), factors
+        )
+        self.assertEqual(implicit.status, "minimum_pair_witness_union")
+        self.assertEqual(len(implicit.alternatives), 3)
+        self.assertFalse(
+            implicit.audit["maximal_matching_extensions_materialized"]
+        )
 
     def test_three_molecule_triangle_and_disjoint_intervals_emit_none(self) -> None:
         triangle = tuple(

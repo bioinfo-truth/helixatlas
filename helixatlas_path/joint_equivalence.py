@@ -16,6 +16,8 @@ import math
 from collections import defaultdict
 from dataclasses import asdict, dataclass, field, replace
 
+import numpy as np
+
 from .path_language import DNA, PathLanguage, PathletLikelihoodFactor
 
 
@@ -295,6 +297,163 @@ def _evaluate_placement(
     return score, tuple(winners) if include_winners else None
 
 
+def _factor_states(
+    factor: PathletLikelihoodFactor,
+    span_start: int,
+    span_end: int,
+) -> tuple[list[tuple[int, int | None]], np.ndarray, np.ndarray]:
+    """Materialize all states of one factor for vectorized pair inference."""
+    identities: list[tuple[int, int | None]] = [(-1, None)]
+    for alternative_index, alternative in enumerate(factor.alternatives):
+        identities.extend(
+            (alternative_index, start)
+            for start in range(alternative.start_min, alternative.start_max + 1)
+        )
+    potentials = np.zeros(
+        (len(identities), span_end - span_start, len(DNA)), dtype=np.float64
+    )
+    scalar = np.zeros(len(identities), dtype=np.float64)
+    scalar[0] = factor.null_log_weight
+    for state_index, (alternative_index, start) in enumerate(identities[1:], 1):
+        alternative = factor.alternatives[alternative_index]
+        values = np.asarray(alternative.base_log_potentials, dtype=np.float64)
+        offset = start - span_start
+        potentials[state_index, offset : offset + len(values), :] = values
+    return identities, potentials, scalar
+
+
+def _solve_two_factor_component(
+    factors: tuple[PathletLikelihoodFactor, PathletLikelihoodFactor],
+    allowed_bases: tuple[str, ...],
+    config: JointEquivalenceConfig,
+    state_budget: list[int],
+) -> tuple[JointEquivalenceComponent | None, dict | None]:
+    """Solve a two-factor component exactly with shared vectorized scoring.
+
+    Pair-witness unions repeatedly solve two-factor components.  The generic
+    solver rebuilds a Python potential matrix for every placement pair; this
+    implementation scores the same Cartesian product position-wise in NumPy.
+    It preserves every state and the identical log-weight-drop equivalence.
+    """
+    choice_combinations = math.prod(
+        1 + len(factor.alternatives) for factor in factors
+    )
+    if choice_combinations > config.maximum_choice_combinations_per_component:
+        return None, {
+            "reason": "component_choice_bound_exceeded",
+            "observed": choice_combinations,
+            "maximum": config.maximum_choice_combinations_per_component,
+        }
+    spans = [_factor_span(factor) for factor in factors]
+    span_start = min(row[0] for row in spans)
+    span_end = max(row[1] for row in spans)
+    first_ids, first_potentials, first_scalar = _factor_states(
+        factors[0], span_start, span_end
+    )
+    second_ids, second_potentials, second_scalar = _factor_states(
+        factors[1], span_start, span_end
+    )
+    placement_count = len(first_ids) * len(second_ids)
+    if state_budget[0] + placement_count > config.maximum_placement_states:
+        return None, {
+            "reason": "placement_state_bound_exceeded",
+            "observed": state_budget[0] + placement_count,
+            "maximum": config.maximum_placement_states,
+        }
+    state_budget[0] += placement_count
+    scores = first_scalar[:, None] + second_scalar[None, :]
+    for offset, bases in enumerate(allowed_bases[span_start:span_end]):
+        indices = [DNA.index(base) for base in bases]
+        scores += np.max(
+            first_potentials[:, None, offset, indices]
+            + second_potentials[None, :, offset, indices],
+            axis=2,
+        )
+    best = float(np.max(scores))
+    threshold = (
+        best
+        - config.maximum_component_log_weight_drop
+        - config.numerical_tolerance
+    )
+    retained_indices = np.argwhere(scores >= threshold)
+    if len(retained_indices) > config.maximum_retained_states_per_component:
+        return None, {
+            "reason": "retained_state_bound_exceeded",
+            "observed": len(retained_indices),
+            "maximum": config.maximum_retained_states_per_component,
+        }
+    retained = []
+    retained_first = []
+    retained_second = []
+    allowances = []
+    for first_index, second_index in retained_indices:
+        first_identity = first_ids[int(first_index)]
+        second_identity = second_ids[int(second_index)]
+        score = float(scores[int(first_index), int(second_index)])
+        retained.append({
+            "score": score,
+            "alternative_indices": (first_identity[0], second_identity[0]),
+            "starts": (first_identity[1], second_identity[1]),
+        })
+        retained_first.append(int(first_index))
+        retained_second.append(int(second_index))
+        allowances.append(max(
+            0.0,
+            config.maximum_component_log_weight_drop - (best - score),
+        ) + config.numerical_tolerance)
+    hypotheses = _hypotheses(factors, retained)
+    if len(hypotheses) > config.maximum_hypotheses_per_component:
+        return None, {
+            "reason": "hypothesis_bound_exceeded",
+            "observed": len(hypotheses),
+            "maximum": config.maximum_hypotheses_per_component,
+        }
+    first_index_array = np.asarray(retained_first, dtype=np.int64)
+    second_index_array = np.asarray(retained_second, dtype=np.int64)
+    allowance_array = np.asarray(allowances, dtype=np.float64)
+    marginal = []
+    for offset, allowed in enumerate(allowed_bases[span_start:span_end]):
+        indices = np.asarray([DNA.index(base) for base in allowed], dtype=np.int64)
+        combined = (
+            first_potentials[first_index_array, offset, :]
+            + second_potentials[second_index_array, offset, :]
+        )
+        best_allowed = np.max(combined[:, indices], axis=1)
+        observed = []
+        for base in DNA:
+            base_index = DNA.index(base)
+            if base in allowed and np.any(
+                best_allowed - combined[:, base_index]
+                <= allowance_array
+            ):
+                observed.append(base)
+        marginal.append("".join(observed))
+    null_ids = {
+        factor.constraint_id
+        for factor_index, factor in enumerate(factors)
+        if any(
+            state["alternative_indices"][factor_index] < 0
+            for state in retained
+        )
+    }
+    all_null = sum(factor.null_log_weight for factor in factors)
+    return JointEquivalenceComponent(
+        factor_ids=tuple(factor.constraint_id for factor in factors),
+        source_ids=tuple(sorted({
+            source for factor in factors for source in factor.source_ids
+        })),
+        span_start=span_start,
+        span_end=span_end,
+        optimal_log_weight=best,
+        all_null_log_weight=all_null,
+        gain_over_all_null=best - all_null,
+        retained_state_count=len(retained),
+        retained_hypotheses=hypotheses,
+        marginal_allowed_bases=tuple(marginal),
+        retained_null_factor_ids=tuple(sorted(null_ids)),
+    ), None
+
+
 def _solve_component(
     factors: tuple[PathletLikelihoodFactor, ...],
     allowed_bases: tuple[str, ...],
@@ -307,6 +466,10 @@ def _solve_component(
             "observed": len(factors),
             "maximum": config.maximum_factors_per_component,
         }
+    if len(factors) == 2:
+        return _solve_two_factor_component(
+            factors, allowed_bases, config, state_budget
+        )
     spans = [_factor_span(factor) for factor in factors]
     span_start = min(row[0] for row in spans)
     span_end = max(row[1] for row in spans)
