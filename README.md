@@ -1178,3 +1178,16 @@ so correlated pathlet-plus-offset hypotheses—not a flattened base mask—are t
 primary result. This is revealed development and does not harden denoise, call
 presence, or open V21g. See
 `docs/kmer-sphere-v21f6d-joint-path-equivalence-findings.md`.
+
+V21f6e validated the expected offset-contraction mechanism with five fully
+enumerable synthetic cases. Two independent overlapping aperiodic pathlets
+collapsed a 25-state Cartesian offset product to one truth-compatible state;
+period-4 and period-1 repeats retained 7 and 25 states, respectively. Disjoint
+pathlets remained a 25-state implicit product, while incompatible truth/donor
+evidence widened to two explicit null-backed explanations instead of forcing a
+false fusion. All 65,536 sequences in a small exhaustive contract agreed with
+direct likelihood evaluation, and no case used references, rank pruning, or
+emitted a unique identity. This establishes overlap compatibility as a real
+equivalence-class contraction operation; discovering source-disjoint overlapping
+factor covers from actual paired reads is the next boundary. V21g remains sealed.
+See `docs/kmer-sphere-v21f6e-offset-contraction-findings.md`.

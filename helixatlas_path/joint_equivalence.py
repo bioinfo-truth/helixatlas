@@ -14,7 +14,7 @@ import itertools
 import json
 import math
 from collections import defaultdict
-from dataclasses import asdict, dataclass, field
+from dataclasses import asdict, dataclass, field, replace
 
 from .path_language import DNA, PathLanguage, PathletLikelihoodFactor
 
@@ -121,6 +121,12 @@ class JointPathEquivalence:
             "reference_candidate_count": self.reference_candidate_count,
             "audit": self.audit,
         }
+
+
+@dataclass
+class OffsetContractionDiagnostic:
+    equivalence: JointPathEquivalence
+    audit: dict
 
 
 def _component_factors(
@@ -650,3 +656,90 @@ def infer_joint_path_equivalence(
             "hard_membership_preserved": True,
         },
     )
+
+
+def measure_offset_contraction(
+    language: PathLanguage,
+    config: JointEquivalenceConfig | None = None,
+) -> OffsetContractionDiagnostic:
+    """Compare joint retained states with source-isolated factor products.
+
+    The diagnostic does not alter the language or select a representative path.
+    A ratio below one means overlap compatibility contracted the independent
+    Cartesian product; a ratio above one means joint conflict introduced extra
+    null/error explanations.
+    """
+    config = config or JointEquivalenceConfig()
+    joint = infer_joint_path_equivalence(language, config)
+    if joint.status != "factorized_path_equivalence":
+        return OffsetContractionDiagnostic(joint, {
+            "status": "not_measurable",
+            "reason": f"joint_inference_{joint.status}",
+            "rank_pruning_used": False,
+        })
+
+    standalone = {}
+    factor_rows = []
+    for factor in sorted(language.likelihood_factors):
+        isolated_language = replace(
+            language,
+            likelihood_factors=(factor,),
+        )
+        isolated = infer_joint_path_equivalence(isolated_language, config)
+        if isolated.status != "factorized_path_equivalence":
+            return OffsetContractionDiagnostic(joint, {
+                "status": "not_measurable",
+                "reason": f"isolated_factor_{isolated.status}",
+                "factor_id": factor.constraint_id,
+                "rank_pruning_used": False,
+            })
+        standalone[factor.constraint_id] = isolated.factorized_state_count
+        factor_rows.append({
+            "factor_id": factor.constraint_id,
+            "source_ids": list(factor.source_ids),
+            "standalone_retained_states": isolated.factorized_state_count,
+            "possible_interval": list(_factor_span(factor)),
+        })
+
+    component_rows = []
+    for component in joint.components:
+        product = math.prod(standalone[factor_id] for factor_id in component.factor_ids)
+        retained = component.retained_state_count
+        component_rows.append({
+            "factor_ids": list(component.factor_ids),
+            "span": [component.span_start, component.span_end],
+            "standalone_state_product": product,
+            "joint_retained_states": retained,
+            "joint_to_standalone_ratio": retained / product,
+            "states_removed_by_joint_compatibility": product - retained,
+            "contracted": retained < product,
+            "expanded_by_conflict": retained > product,
+            "retained_null_factor_ids": list(
+                component.retained_null_factor_ids
+            ),
+        })
+    standalone_product = math.prod(standalone.values())
+    joint_states = joint.factorized_state_count
+    return OffsetContractionDiagnostic(joint, {
+        "status": "measured",
+        "reason": "joint_vs_source_isolated_factor_state_product",
+        "factor_count": len(factor_rows),
+        "component_count": len(component_rows),
+        "standalone_state_product": standalone_product,
+        "joint_factorized_states": joint_states,
+        "joint_to_standalone_ratio": joint_states / standalone_product,
+        "states_removed_by_joint_compatibility": (
+            standalone_product - joint_states
+        ),
+        "contracted": joint_states < standalone_product,
+        "expanded_by_conflict": joint_states > standalone_product,
+        "factors": factor_rows,
+        "components": component_rows,
+        "rank_pruning_used": False,
+        "language_membership_unchanged": (
+            language.membership_sha256 == joint.language_membership_sha256
+        ),
+        "language_state_unchanged": (
+            language.state_sha256 == joint.language_state_sha256
+        ),
+    })
