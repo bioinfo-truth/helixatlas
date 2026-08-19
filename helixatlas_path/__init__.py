@@ -207,6 +207,10 @@ from .sphere_bubble_extraction import (
     extract_sphere_bubble_evidence,
     joint_inputs_from_extraction,
 )
+from .bubble_presence import (
+    BubblePresenceMergeResult,
+    merge_bubble_presence_opinions,
+)
 
 __all__ = [
     "PairObservation",
@@ -288,6 +292,8 @@ __all__ = [
     "build_extracted_bubble_relations",
     "extract_sphere_bubble_evidence",
     "joint_inputs_from_extraction",
+    "BubblePresenceMergeResult",
+    "merge_bubble_presence_opinions",
     "build_resolution_equivalence",
     "resolution_accepts_sequence",
     "late_bound_accepts_sequence",
