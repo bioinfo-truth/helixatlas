@@ -125,7 +125,9 @@ from .joint_equivalence import (
     JointEquivalenceComponent,
     JointEquivalenceConfig,
     JointPathEquivalence,
+    OffsetContractionDiagnostic,
     infer_joint_path_equivalence,
+    measure_offset_contraction,
 )
 
 __all__ = [
@@ -162,6 +164,7 @@ __all__ = [
     "JointEquivalenceComponent",
     "JointEquivalenceConfig",
     "JointPathEquivalence",
+    "OffsetContractionDiagnostic",
     "BaseConstraintPlugin",
     "OrderedPathletPlugin",
     "FragmentGeometryPlugin",
@@ -232,6 +235,7 @@ __all__ = [
     "discover_replicated_residual_pathlets",
     "discover_quality_aware_pathlet_factors",
     "infer_joint_path_equivalence",
+    "measure_offset_contraction",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
     "score_shared_path_chains",
