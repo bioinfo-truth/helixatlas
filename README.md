@@ -1337,3 +1337,11 @@ order, and macOS byte-valued `ru_maxrss` was divided as if it were KiB. Correcte
 RSS is 0.378–0.391 GiB, but the failed artifact is retained unchanged. Automatic
 continuation is paused pending an audit-only V21m2 decision. See
 `docs/kmer-sphere-v21m-real-e0-bubble-extraction-findings.md`.
+
+V21m2 repaired only those two audit representations against a field-for-field
+snapshot of the published V21m artifact. All 19 prior passing checks and every
+component semantic output remained unchanged. Provenance matched as an exact
+two-read set, and platform-corrected RSS was 0.378–0.391 GiB. All eight V21m2
+checks passed without rerunning extraction. This authorizes a separately frozen
+full development replay, while the original V21m 19/21 artifact remains intact.
+See `docs/kmer-sphere-v21m2-audit-representation-repair-findings.md`.
