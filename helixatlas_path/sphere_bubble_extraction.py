@@ -172,6 +172,8 @@ class SphereBubbleExtractionResult:
     abstained_factors: tuple[AbstainedSphereFactor, ...]
     semantic_sha256: str
     audit: dict
+    cover_classes: tuple[ObservedFactorCoverClass, ...] = ()
+    neutral_factor_ids: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -592,6 +594,7 @@ def extract_sphere_bubble_evidence(
     reads_by_id = {row.read_id: row for row in reads}
     events = []
     abstained = []
+    neutral = []
     cover_classes = []
     for factor in evidence.factors:
         factor_walk = _linear_factor_walk(factor.edges)
@@ -604,13 +607,7 @@ def extract_sphere_bubble_evidence(
         )
         cover_classes.append(cover_class)
         if cover_class.status == "nonlinear_multi_explanation":
-            abstained.append(
-                AbstainedSphereFactor(
-                    factor.factor_id,
-                    len(factor.edges),
-                    "nonlinear_multi_explanation",
-                )
-            )
+            neutral.append(factor.factor_id)
             continue
         complete_covers = cover_class.complete_alternatives
         if not complete_covers:
@@ -623,13 +620,7 @@ def extract_sphere_bubble_evidence(
             )
             continue
         if len(complete_covers) != 1:
-            abstained.append(
-                AbstainedSphereFactor(
-                    factor.factor_id,
-                    len(factor.edges),
-                    "multiple_complete_cover_explanations",
-                )
-            )
+            neutral.append(factor.factor_id)
             continue
         cover = complete_covers[0]
         coordinate = cover.coordinate_start
@@ -739,6 +730,7 @@ def extract_sphere_bubble_evidence(
             }
             for row in cover_classes
         ],
+        "neutral_factor_ids": sorted(neutral),
         "events": [
             {
                 "event_id": row.event_id,
@@ -787,6 +779,7 @@ def extract_sphere_bubble_evidence(
             ),
             "event_count": len(events),
             "abstained_factor_count": len(abstained),
+            "neutral_factor_count": len(neutral),
             "local_relation_count": len(local),
             "paired_relation_count": len(paired),
             "joint_likelihood_eligible_event_count": sum(
@@ -799,6 +792,8 @@ def extract_sphere_bubble_evidence(
             "reference_candidate_count": 0,
             "rank_pruning_used": False,
         },
+        tuple(cover_classes),
+        tuple(sorted(neutral)),
     )
 
 

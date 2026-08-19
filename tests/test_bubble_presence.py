@@ -29,13 +29,31 @@ def event(factor_id: str, event_id: str, divergent=(20,), reads=("r1", "r2")):
     )
 
 
-def extraction(events, abstained=()):
+def extraction(events, abstained=(), neutral=()):
     return SphereBubbleExtractionResult(
-        tuple(events), (), (), tuple(abstained), "semantic", {"status": "test"}
+        tuple(events),
+        (),
+        (),
+        tuple(abstained),
+        "semantic",
+        {"status": "test"},
+        neutral_factor_ids=tuple(neutral),
     )
 
 
 class BubblePresenceMergeTests(unittest.TestCase):
+    def test_neutral_multi_explanation_preserves_input_without_creating_path(self) -> None:
+        extracted = extraction((), neutral=("f1",))
+        joint = infer_joint_bubble_explanations((), ())
+        result = merge_bubble_presence_opinions(("f1",), extracted, joint)
+
+        self.assertTrue(result.h1_emitted)
+        self.assertEqual(result.neutral_passthrough_factor_ids, ("f1",))
+        self.assertEqual(result.retained_factor_ids, ("f1",))
+        self.assertEqual(result.abstained_factor_ids, ())
+        self.assertFalse(result.paths_created)
+        self.assertFalse(result.audit["presence_created_by_plugin"])
+
     def test_isolated_unresolved_single_base_factor_cannot_emit_presence(self) -> None:
         extracted = extraction((event("f1", "e1"),))
         events, relations = joint_inputs_from_extraction(extracted)

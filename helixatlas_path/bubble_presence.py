@@ -14,6 +14,7 @@ class BubblePresenceMergeResult:
     retained_factor_ids: tuple[str, ...]
     suppressed_factor_ids: tuple[str, ...]
     compound_passthrough_factor_ids: tuple[str, ...]
+    neutral_passthrough_factor_ids: tuple[str, ...]
     biological_factor_ids: tuple[str, ...]
     unresolved_factor_ids: tuple[str, ...]
     error_factor_ids: tuple[str, ...]
@@ -39,10 +40,18 @@ def merge_bubble_presence_opinions(
     }
     retained = set()
     compound = set()
+    neutral = {
+        factor_id
+        for factor_id in extraction.neutral_factor_ids
+        if factor_id in inputs
+    }
     biological = set()
     unresolved = set()
     errors = set()
     for factor_id in inputs:
+        if factor_id in neutral:
+            retained.add(factor_id)
+            continue
         event = event_by_factor.get(factor_id)
         if event is None:
             abstained.add(factor_id)
@@ -78,6 +87,7 @@ def merge_bubble_presence_opinions(
         tuple(sorted(retained)),
         tuple(sorted(suppressed)),
         tuple(sorted(compound)),
+        tuple(sorted(neutral)),
         tuple(sorted(biological)),
         tuple(sorted(unresolved)),
         tuple(sorted(errors)),
@@ -92,12 +102,14 @@ def merge_bubble_presence_opinions(
             "retained_factor_count": len(retained),
             "suppressed_factor_count": len(suppressed),
             "compound_passthrough_count": len(compound),
+            "neutral_passthrough_count": len(neutral),
             "biological_factor_count": len(biological),
             "unresolved_factor_count": len(unresolved),
             "error_factor_count": len(errors),
             "abstained_factor_count": len(abstained),
             "output_is_input_subset": output_subset,
             "path_membership_changed": False,
+            "presence_created_by_plugin": False,
             "paths_created": False,
             "reference_candidate_count": 0,
             "rank_pruning_used": False,
