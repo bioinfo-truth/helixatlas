@@ -1385,3 +1385,19 @@ seconds, and RSS 0.481 GiB. No development factor received an active
 integration rather than broad positive denoise classification. A new genome-
 disjoint qualification is now required. See
 `docs/kmer-sphere-v21p-cover-merge-development-findings.md`.
+
+V21q then opened six new complete RefSeq genomes outside all 298 historical ANI
+clusters. Selection, checksums, source loci, and a 72-cell/144-arm design were
+frozen before outcomes. The qualification failed 3/44 gates. Overall E0 breadth
+was 25/36 and wide correct recovery was 88.9% with a +50.0-point pairing margin;
+narrow pairing remained strong (+38.9 points, genome-clustered p=0.03125) but
+absolute correct recovery was only 44.4%, below 60%, because just 9/18 narrow
+cells were E0-truth observable. Conditional recovery was 8/9 narrow and 16/16
+wide. No-target/chimera H1 remained zero. Two correct/broken arms from one
+*C. jejuni* tandem-repeat cell abstained: two reads supported the same sphere
+factor at different repeat coordinates, so no coordinate had replicated support.
+This is a distributed multi-coordinate repeat boundary, not the old complete-
+read bug or state explosion; maximum filter state was 99,528, runtime 6.22
+seconds, and RSS 0.511 GiB. V21p remains development-passing but unqualified,
+and automatic continuation stops for algorithm discussion. See
+`docs/kmer-sphere-v21q-genome-disjoint-qualification-findings.md`.
