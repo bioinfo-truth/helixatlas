@@ -1,0 +1,238 @@
+{
+  "checks": {
+    "coordinate_conflict_preserves_two_covers": true,
+    "correct_broken_local_invariant": true,
+    "deleted_midpoint_is_incomplete": true,
+    "error_controls_unresolved_without_presence": true,
+    "exact_duplicate_invariant": true,
+    "exact_positive_factor_edges": true,
+    "input_order_invariant": true,
+    "no_paths_materialized": true,
+    "no_rank_pruning": true,
+    "nonlinear_boundary_preserved": true,
+    "pair_independent_local_cover": true,
+    "pair_label_invariant": true,
+    "pathlet_state_bound": true,
+    "positive_extraction_without_abstention": true,
+    "positive_minimum_edge_support": true,
+    "positive_unique_complete_covers": true,
+    "rss_bound": true,
+    "runtime_bound": true,
+    "zero_complete_spanning_reads": true,
+    "zero_reference_candidates": true
+  },
+  "contract_sha256": "2fe2b930b4ef81ff4a2db17b838afb867ec0b26c6c7c72e54fa7ec32ab79fecf",
+  "coordinate_conflict_control": {
+    "alternatives": [
+      {
+        "coordinate_start": 100,
+        "edge_read_support": [
+          2,
+          2,
+          2
+        ],
+        "minimum_required_support": 2,
+        "pathlets": [
+          {
+            "coordinate_start": 100,
+            "factor_end_edge": 3,
+            "factor_start_edge": 0,
+            "read_id": "source:100:0",
+            "read_start_edge": 0
+          },
+          {
+            "coordinate_start": 100,
+            "factor_end_edge": 3,
+            "factor_start_edge": 0,
+            "read_id": "source:100:1",
+            "read_start_edge": 0
+          }
+        ]
+      },
+      {
+        "coordinate_start": 120,
+        "edge_read_support": [
+          2,
+          2,
+          2
+        ],
+        "minimum_required_support": 2,
+        "pathlets": [
+          {
+            "coordinate_start": 120,
+            "factor_end_edge": 3,
+            "factor_start_edge": 0,
+            "read_id": "source:120:0",
+            "read_start_edge": 0
+          },
+          {
+            "coordinate_start": 120,
+            "factor_end_edge": 3,
+            "factor_start_edge": 0,
+            "read_id": "source:120:1",
+            "read_start_edge": 0
+          }
+        ]
+      }
+    ],
+    "factor_edge_count": 3,
+    "factor_id": "synthetic-coordinate-conflict",
+    "status": "multiple_complete_covers",
+    "unanchored_pathlet_count": 0
+  },
+  "decision": "authorize_full_development_integration_design",
+  "error_controls": [
+    {
+      "abstained_factors": [],
+      "case": "klebsiella_false",
+      "event_opinions": [
+        "unresolved"
+      ],
+      "presence_supported_relation_ids": []
+    },
+    {
+      "abstained_factors": [],
+      "case": "salmonella_false",
+      "event_opinions": [
+        "unresolved"
+      ],
+      "presence_supported_relation_ids": []
+    }
+  ],
+  "experiment": "v21o_observed_path_cover",
+  "gap_control": {
+    "abstention_reasons": [
+      "incomplete_local_pathlet_cover"
+    ],
+    "cover_statuses": [
+      "incomplete_local_cover"
+    ],
+    "event_count": 0,
+    "midpoint_edge_sha256": "41ce392f51e02d2fe67f3120f77a27ec60cd5833a356c47f2fb3725c0ab01079",
+    "removed_pair_count": 3,
+    "source_case": "donor_narrow_gcf009"
+  },
+  "inference_class": "revealed_targeted_mechanism_study_not_qualification",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/115",
+  "nonlinear_boundary": {
+    "cell_id": "GCF_026015265.1:GCF_026015265.1_tandem_repeat:gapped_narrow:two_strain:2026081917",
+    "cover_classes": [
+      {
+        "alternatives": [],
+        "factor_edge_count": 48,
+        "factor_id": "local-factor:bca409aba700c39b",
+        "status": "nonlinear_multi_explanation",
+        "unanchored_pathlet_count": 0
+      }
+    ]
+  },
+  "passed": true,
+  "rows": [
+    {
+      "abstained_factors": [],
+      "case": "donor_narrow_gcf009",
+      "cell_id": "GCF_009493705.1:GCF_009493705.1_donor_segment:gapped_narrow:two_strain:2026081917",
+      "complete_spanning_read_count": 0,
+      "correct_broken_local_invariant": true,
+      "cover_statuses": [
+        "unique_complete_cover"
+      ],
+      "elapsed_seconds": 1.5298958751372993,
+      "event_count": 1,
+      "exact_duplicate_invariant": true,
+      "factor_edge_counts": [
+        70
+      ],
+      "input_order_invariant": true,
+      "minimum_edge_read_support": 2,
+      "pair_identity_used": false,
+      "pair_label_invariant": true,
+      "paths_materialized": false,
+      "rank_pruning_used": false,
+      "reference_candidate_count": 0,
+      "stored_pathlet_states": 7
+    },
+    {
+      "abstained_factors": [],
+      "case": "donor_narrow_gcf051",
+      "cell_id": "GCF_051861795.1:GCF_051861795.1_donor_segment:gapped_narrow:two_strain:2026081917",
+      "complete_spanning_read_count": 0,
+      "correct_broken_local_invariant": true,
+      "cover_statuses": [
+        "unique_complete_cover"
+      ],
+      "elapsed_seconds": 0.629469333216548,
+      "event_count": 1,
+      "exact_duplicate_invariant": true,
+      "factor_edge_counts": [
+        70
+      ],
+      "input_order_invariant": true,
+      "minimum_edge_read_support": 2,
+      "pair_identity_used": false,
+      "pair_label_invariant": true,
+      "paths_materialized": false,
+      "rank_pruning_used": false,
+      "reference_candidate_count": 0,
+      "stored_pathlet_states": 7
+    },
+    {
+      "abstained_factors": [],
+      "case": "substitution_narrow_gcf009",
+      "cell_id": "GCF_009493705.1:GCF_009493705.1_substitution:gapped_narrow:two_strain:2026081917",
+      "complete_spanning_read_count": 0,
+      "correct_broken_local_invariant": true,
+      "cover_statuses": [
+        "unique_complete_cover"
+      ],
+      "elapsed_seconds": 1.3747723340056837,
+      "event_count": 1,
+      "exact_duplicate_invariant": true,
+      "factor_edge_counts": [
+        50
+      ],
+      "input_order_invariant": true,
+      "minimum_edge_read_support": 2,
+      "pair_identity_used": false,
+      "pair_label_invariant": true,
+      "paths_materialized": false,
+      "rank_pruning_used": false,
+      "reference_candidate_count": 0,
+      "stored_pathlet_states": 6
+    },
+    {
+      "abstained_factors": [],
+      "case": "substitution_wide_gcf949",
+      "cell_id": "GCF_949820605.1:GCF_949820605.1_substitution:gapped_wide:two_strain:2026081917",
+      "complete_spanning_read_count": 0,
+      "correct_broken_local_invariant": true,
+      "cover_statuses": [
+        "unique_complete_cover"
+      ],
+      "elapsed_seconds": 0.9910009999293834,
+      "event_count": 1,
+      "exact_duplicate_invariant": true,
+      "factor_edge_counts": [
+        50
+      ],
+      "input_order_invariant": true,
+      "minimum_edge_read_support": 2,
+      "pair_identity_used": false,
+      "pair_label_invariant": true,
+      "paths_materialized": false,
+      "rank_pruning_used": false,
+      "reference_candidate_count": 0,
+      "stored_pathlet_states": 4
+    }
+  ],
+  "schema_version": 1,
+  "status": "targeted_path_cover_study_complete",
+  "summary": {
+    "maximum_case_seconds": 1.5298958751372993,
+    "maximum_stored_pathlet_states": 7,
+    "peak_rss_gib": 0.45941162109375,
+    "positive_complete_cover_count": 4,
+    "positive_complete_spanning_read_count": 0,
+    "positive_component_count": 4
+  }
+}

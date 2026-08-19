@@ -1357,3 +1357,17 @@ from overlapping partial reads. Remediation requires an ordered interval-cover
 representation, not a looser threshold or silent pass-through. No new
 qualification is authorized. See
 `docs/kmer-sphere-v21n-joint-bubble-full-development-findings.md`.
+
+V21o replaced that invalid criterion for linear factors with a symbolic cover of
+coordinate-lifted read pathlets. Four frozen 50–70-edge positive factors had no
+complete spanning read, yet each formed one complete cover from only 4–7
+pathlets, extracted without abstention, and retained at least two distinct read
+sources per edge. Removing the three reads crossing one midpoint correctly made
+the cover incomplete. Duplicate, order, pair-label, and correct/broken pairing
+controls were invariant; both V21m isolated-error controls remained unresolved
+without presence. A nonlinear tandem-repeat factor and a synthetic dual-origin
+case remained explicit multi-explanation classes without ranking or path
+materialization. All 20 gates passed. The next boundary is carrying these
+multi-explanation classes through the full development merge without equating a
+neutral denoise opinion with either resource failure or biological presence. See
+`docs/kmer-sphere-v21o-observed-path-cover-findings.md`.
