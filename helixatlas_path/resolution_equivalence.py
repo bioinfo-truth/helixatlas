@@ -127,6 +127,9 @@ class LateBoundFactorResult:
     required_consensus: int
     maximum_satisfied: int
     resource_unresolved: bool
+    visited_filter_states: int
+    peak_path_frontier_states: int
+    peak_requirement_frontier_maps: int
 
 
 @dataclass(frozen=True)
@@ -417,6 +420,7 @@ def _path_exists(
     transitions: tuple[UnresolvedTransitionClass, ...],
     requirements: RequirementMap,
     factor_edges: tuple[tuple[str, str], ...] = (),
+    stats: dict[str, int] | None = None,
 ) -> bool:
     required = {edge.left.position: edge for edge in requirements}
     factor_bit = {edge: 1 << index for index, edge in enumerate(factor_edges)}
@@ -431,8 +435,13 @@ def _path_exists(
     reachable: dict[int, set[tuple[ResolutionNode, int, int]]] = defaultdict(set)
     for node in equivalence.start_nodes:
         reachable[node.position].add((node, 0, 0))
+    visited = 0
+    peak = len(equivalence.start_nodes)
     for position in range(equivalence.path_node_count):
-        for node, bridge_used, factor_mask in tuple(reachable.get(position, ())):
+        current = tuple(reachable.get(position, ()))
+        visited += len(current)
+        peak = max(peak, len(current))
+        for node, bridge_used, factor_mask in current:
             expected = required.get(position)
             for edge in observed_by_left.get(node, ()):
                 if expected is not None and edge != expected:
@@ -456,12 +465,20 @@ def _path_exists(
                     (transition.right, 1, factor_mask)
                 )
     accepts = set(equivalence.accept_nodes)
-    return any(
+    compatible = any(
         node in accepts and factor_mask == complete_factor_mask
         for node, _bridge_used, factor_mask in reachable.get(
             equivalence.path_node_count - 1, ()
         )
     )
+    if stats is not None:
+        stats["visited_filter_states"] = (
+            stats.get("visited_filter_states", 0) + visited
+        )
+        stats["peak_path_frontier_states"] = max(
+            stats.get("peak_path_frontier_states", 0), peak
+        )
+    return compatible
 
 
 def build_resolution_equivalence(
@@ -510,6 +527,7 @@ def build_resolution_equivalence(
     )
 
     factor_classes = []
+    filter_stats: dict[str, int] = {}
     for factor in evidence.factors:
         factor_nodes = {
             node
@@ -527,6 +545,7 @@ def build_resolution_equivalence(
             scoped_transitions,
             (),
             factor.edges,
+            filter_stats,
         )
         factor_classes.append(
             ResolutionFactorClass(
@@ -556,6 +575,12 @@ def build_resolution_equivalence(
         "compatible_factor_count": sum(row.compatible for row in factor_classes),
         "resource_unresolved_factor_count": 0,
         "stored_state_count": result.stored_state_count,
+        "visited_local_filter_states": filter_stats.get(
+            "visited_filter_states", 0
+        ),
+        "peak_local_frontier_states": filter_stats.get(
+            "peak_path_frontier_states", 0
+        ),
         "pair_identity_used": False,
         "paths_materialized": False,
     }
@@ -640,14 +665,25 @@ def _refine_factor(
             required,
             0,
             factor.resource_unresolved,
+            0,
+            0,
+            0,
         )
 
+    filter_stats: dict[str, int] = {}
     frontier: dict[RequirementMap, int] = {
         row: 0
         for row in factor.local_requirements
-        if _path_exists(equivalence, factor.transitions, row, factor.factor_edges)
+        if _path_exists(
+            equivalence,
+            factor.transitions,
+            row,
+            factor.factor_edges,
+            filter_stats,
+        )
     }
     resource_unresolved = factor.resource_unresolved
+    peak_requirement_frontier = len(frontier)
     for opinion in relevant:
         following = dict(frontier)  # Treat this opinion as a possible null.
         for requirement, satisfied in frontier.items():
@@ -656,7 +692,11 @@ def _refine_factor(
                 if merged is None:
                     continue
                 if not _path_exists(
-                    equivalence, factor.transitions, merged, factor.factor_edges
+                    equivalence,
+                    factor.transitions,
+                    merged,
+                    factor.factor_edges,
+                    filter_stats,
                 ):
                     continue
                 following[merged] = max(following.get(merged, 0), satisfied + 1)
@@ -668,6 +708,9 @@ def _refine_factor(
         if resource_unresolved:
             break
         frontier = following
+        peak_requirement_frontier = max(
+            peak_requirement_frontier, len(frontier)
+        )
     maximum = max(frontier.values(), default=0)
     return LateBoundFactorResult(
         factor.factor_id,
@@ -677,6 +720,9 @@ def _refine_factor(
         required,
         maximum,
         resource_unresolved,
+        filter_stats.get("visited_filter_states", 0),
+        filter_stats.get("peak_path_frontier_states", 0),
+        peak_requirement_frontier,
     )
 
 
@@ -722,6 +768,15 @@ def refine_resolution_with_paired_links(
             "opinions_with_members": sum(bool(row.alternatives) for row in opinions),
             "input_factor_count": len(input_ids),
             "output_factor_count": len(output),
+            "visited_filter_states": sum(
+                row.visited_filter_states for row in results
+            ),
+            "peak_path_frontier_states": max(
+                (row.peak_path_frontier_states for row in results), default=0
+            ),
+            "peak_requirement_frontier_maps": max(
+                (row.peak_requirement_frontier_maps for row in results), default=0
+            ),
             "output_is_input_subset": subset,
             "carrier_changed_by_pair_plugin": False,
             "paths_materialized": False,

@@ -1274,3 +1274,14 @@ truth stayed excluded. Maximum stored carrier state was 3,700 and maximum arm
 time was 1.57 seconds. This is outcome-informed remediation, so V21i3 remains
 the qualified baseline pending a full development replay. See
 `docs/kmer-sphere-v21j-v21j2-resolution-late-binding-findings.md`.
+
+V21j3 replayed the resolution-first implementation over all 72 development
+cells. It increased exact-truth E0 observability from 22 to 25 and raised narrow
+and wide correct recovery to 72.2% and 66.7%, while preserving the V21i3 pairing
+margins of +55.6 and +33.3 points. All no-target, chimera, abstention, subset,
+runtime, RSS, and stored-state gates passed. One frozen resource gate failed:
+repeated feasibility queries accumulated 406,157 visited filter states in the
+worst arm, despite a simultaneous path frontier of only 1,195 and a maximum of
+4,879 stored carrier objects. V21i3 remains qualified; the next remediation is a
+memoized block-relation feasibility automaton that preserves V21j3 membership.
+See `docs/kmer-sphere-v21j3-full-development-findings.md`.
