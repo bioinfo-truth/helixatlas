@@ -197,6 +197,16 @@ from .sphere_joint_denoise import (
     SphereBubblePathRelation,
     infer_joint_bubble_explanations,
 )
+from .sphere_bubble_extraction import (
+    AbstainedSphereFactor,
+    BubbleExtractionConfig,
+    ExtractedSphereBubbleEvent,
+    ExtractedSphereBubbleRelation,
+    SphereBubbleExtractionResult,
+    build_extracted_bubble_relations,
+    extract_sphere_bubble_evidence,
+    joint_inputs_from_extraction,
+)
 
 __all__ = [
     "PairObservation",
@@ -270,6 +280,14 @@ __all__ = [
     "SphereBubbleEvent",
     "SphereBubblePathRelation",
     "infer_joint_bubble_explanations",
+    "AbstainedSphereFactor",
+    "BubbleExtractionConfig",
+    "ExtractedSphereBubbleEvent",
+    "ExtractedSphereBubbleRelation",
+    "SphereBubbleExtractionResult",
+    "build_extracted_bubble_relations",
+    "extract_sphere_bubble_evidence",
+    "joint_inputs_from_extraction",
     "build_resolution_equivalence",
     "resolution_accepts_sequence",
     "late_bound_accepts_sequence",
