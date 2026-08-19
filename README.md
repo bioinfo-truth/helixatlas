@@ -1229,3 +1229,17 @@ remains blocked. The heldout panel is consumed; the next development boundary
 is fragment-likelihood-aware wide-insert equivalence, followed by a new
 genome-disjoint panel rather than reuse of V21g. See
 `docs/kmer-sphere-v21g-heldout-qualification-findings.md`.
+
+V21h formalized every evidence plugin as an independent opinion on one immutable
+path-equivalence snapshot followed by a single subset-preserving merge barrier.
+All architecture fixtures passed, and a first development replay retained the
+narrow +33.3-point pairing gain while changing wide correct-minus-broken to
++5.6 points with zero no-target H1; however, 10/144 arms abstained. Exact state
+compression reduced abstentions to one but admitted correct and broken wide
+explanations equally (38.9% each) and raised maximum cell time to 27.3 seconds.
+The compression is therefore rejected. Stage auditing showed that paired
+witnesses currently receive an unconstrained path language, so they still act
+as a presence generator rather than only a contraction plugin. V21i / #107 must
+first construct a pair-independent path equivalence class from the ungrouped
+read multiset. See
+`docs/kmer-sphere-v21h-plugin-merge-findings.md`.

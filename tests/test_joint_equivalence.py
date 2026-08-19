@@ -221,41 +221,6 @@ class JointPathEquivalenceTests(unittest.TestCase):
             ),
         )
 
-    def test_likelihood_equivalent_offset_rectangle_is_stored_once(self) -> None:
-        first = self._factor(
-            "first", "m1", self._potential(0, 8, "A", mismatch=0.0)
-        )
-        second = self._factor(
-            "second", "m2", self._potential(0, 8, "C", mismatch=0.0)
-        )
-        initial = PathLanguage.unconstrained(10)
-        language, _ = apply_constraint_plugins(
-            initial, (PathletLikelihoodPlugin("soft", (first, second)),)
-        )
-
-        result = infer_joint_path_equivalence(
-            language,
-            JointEquivalenceConfig(
-                maximum_component_log_weight_drop=0.0,
-                maximum_retained_states_per_component=1,
-            ),
-        )
-
-        self.assertEqual(result.status, "factorized_path_equivalence")
-        component = result.components[0]
-        self.assertEqual(component.retained_state_count, 1)
-        hypothesis = component.retained_hypotheses[0]
-        self.assertEqual(hypothesis["retained_placement_count"], 81)
-        self.assertEqual(
-            hypothesis["retained_start_relation"]["rows"],
-            [{
-                "first_start_range": [0, 9],
-                "second_start_ranges": [[0, 9]],
-            }],
-        )
-        self.assertTrue(result.accepts("A" * 10))
-        self.assertTrue(result.accepts("C" * 10))
-
 
 if __name__ == "__main__":
     unittest.main()

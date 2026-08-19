@@ -222,8 +222,6 @@ def discover_pairwise_quality_pathlet_factors(
 
     grouped = defaultdict(list)
     candidate_states = 0
-    raw_offset_states = 0
-    collapsed_offset_states = 0
     for (first_id, first_reads), (second_id, second_reads) in itertools.combinations(
         fragments, 2
     ):
@@ -234,13 +232,41 @@ def discover_pairwise_quality_pathlet_factors(
                 offsets = _seed_offsets(
                     first.sequence, second.sequence, denoise_config
                 )
-                raw_offset_states += len(offsets)
-                equivalent = {}
+                if len(offsets) > denoise_config.maximum_offsets_per_read_pair:
+                    return PairwisePathletFactorDiscovery((), {
+                        "status": "resource_bound_exceeded",
+                        "reason": "read_pair_offset_bound_exceeded",
+                        "pair_comparisons": pair_comparisons,
+                        "candidate_states": candidate_states,
+                        "observed_offsets": len(offsets),
+                        "factor_count": 0,
+                        "rank_pruning_used": False,
+                        "reference_candidate_count": 0,
+                        "duplicates": duplicate_audit,
+                    })
                 for delta, seed_votes in offsets:
                     signature = first.side, second.side, delta
                     if signature in seen:
                         continue
                     seen.add(signature)
+                    candidate_states += 1
+                    if (
+                        candidate_states
+                        > set_config.maximum_pairwise_candidate_states
+                    ):
+                        return PairwisePathletFactorDiscovery((), {
+                            "status": "resource_bound_exceeded",
+                            "reason": "pairwise_candidate_state_bound_exceeded",
+                            "pair_comparisons": pair_comparisons,
+                            "candidate_states": candidate_states,
+                            "maximum_pairwise_candidate_states": (
+                                set_config.maximum_pairwise_candidate_states
+                            ),
+                            "factor_count": 0,
+                            "rank_pruning_used": False,
+                            "reference_candidate_count": 0,
+                            "duplicates": duplicate_audit,
+                        })
                     selected = _candidate(
                         first,
                         second,
@@ -253,53 +279,10 @@ def discover_pairwise_quality_pathlet_factors(
                     )
                     if selected is not None:
                         potential, row = selected
-                        equivalent.setdefault(potential, {
+                        grouped[key].append((potential, {
                             **row,
                             "source_ids": list(key),
-                        })
-                if (
-                    len(equivalent)
-                    > denoise_config.maximum_offsets_per_read_pair
-                ):
-                    return PairwisePathletFactorDiscovery((), {
-                        "status": "resource_bound_exceeded",
-                        "reason": "read_pair_offset_bound_exceeded",
-                        "pair_comparisons": pair_comparisons,
-                        "candidate_states": candidate_states,
-                        "raw_offsets": len(offsets),
-                        "observed_offsets": len(equivalent),
-                        "maximum_offsets_per_read_pair": (
-                            denoise_config.maximum_offsets_per_read_pair
-                        ),
-                        "factor_count": 0,
-                        "rank_pruning_used": False,
-                        "reference_candidate_count": 0,
-                        "duplicates": duplicate_audit,
-                    })
-                collapsed_offset_states += len(equivalent)
-                candidate_states += len(equivalent)
-                if (
-                    candidate_states
-                    > set_config.maximum_pairwise_candidate_states
-                ):
-                    return PairwisePathletFactorDiscovery((), {
-                        "status": "resource_bound_exceeded",
-                        "reason": "pairwise_candidate_state_bound_exceeded",
-                        "pair_comparisons": pair_comparisons,
-                        "candidate_states": candidate_states,
-                        "maximum_pairwise_candidate_states": (
-                            set_config.maximum_pairwise_candidate_states
-                        ),
-                        "factor_count": 0,
-                        "rank_pruning_used": False,
-                        "reference_candidate_count": 0,
-                        "duplicates": duplicate_audit,
-                    })
-                if equivalent:
-                    grouped[key].extend(
-                        (potential, equivalent[potential])
-                        for potential in sorted(equivalent)
-                    )
+                        }))
 
     factors = []
     for source_ids, candidates in sorted(grouped.items()):
@@ -386,11 +369,6 @@ def discover_pairwise_quality_pathlet_factors(
         "pair_comparisons": pair_comparisons,
         "positive_molecule_pairs": len(ordered),
         "candidate_states": candidate_states,
-        "raw_offset_states": raw_offset_states,
-        "collapsed_offset_states": collapsed_offset_states,
-        "offset_equivalence_collapsed": (
-            raw_offset_states - collapsed_offset_states
-        ),
         "factor_count": len(ordered),
         "source_molecule_count": len(molecules),
         "rank_pruning_used": False,
