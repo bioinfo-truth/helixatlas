@@ -1,0 +1,245 @@
+{
+  "checks": {
+    "compound_events_preserved_outside_v21l": true,
+    "event_bound": true,
+    "exact_duplicate_invariant": true,
+    "exact_expected_event_rows": true,
+    "exact_false_source_provenance": false,
+    "false_joint_unresolved_without_presence": true,
+    "input_order_invariant": true,
+    "no_paths_created": true,
+    "no_rank_pruning": true,
+    "observation_state_bound": true,
+    "pair_independent_event_proposal": true,
+    "pair_label_invariant": true,
+    "positive_component_connected": true,
+    "positive_factors_truth_edge_subsets": true,
+    "provenance_break_removes_local_relations": true,
+    "relation_bound": true,
+    "rss": false,
+    "runtime": true,
+    "zero_paired_relation_in_local_cells": true,
+    "zero_reference_candidates": true,
+    "zero_unexpected_abstention": true
+  },
+  "contract_sha256": "237b8bf76c0229db5c2c987c90e7e3f8d8e744c8a5dfae1fc047ab0210f92af7",
+  "decision": "stop_automatic_issue_chain_and_discuss_anomaly",
+  "experiment": "v21m_real_e0_bubble_extraction",
+  "inference_class": "outcome_informed_extraction_audit_not_qualification",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/112",
+  "passed": false,
+  "rows": [
+    {
+      "abstained_factors": [],
+      "audit": {
+        "abstained_factor_count": 0,
+        "event_count": 1,
+        "exact_duplicate_read_count": 2,
+        "factor_count": 1,
+        "joint_likelihood_eligible_event_count": 1,
+        "local_relation_count": 0,
+        "pair_identity_used_for_event_proposal": false,
+        "paired_relation_count": 0,
+        "paired_relations_added_after_local": true,
+        "paths_materialized": false,
+        "rank_pruning_used": false,
+        "raw_read_count": 34,
+        "reason": null,
+        "reference_candidate_count": 0,
+        "status": "extraction_complete",
+        "stored_observation_states": 9,
+        "unique_read_count": 32
+      },
+      "broken_local_relation_count": 0,
+      "case": "klebsiella_false",
+      "cell_id": "GCF_000240185.1:GCF_000240185.1_substitution:gapped_wide:no_target:2026081920",
+      "component_connected": true,
+      "elapsed_seconds": 0.1901692079845816,
+      "event_rows": [
+        [
+          349,
+          21,
+          1,
+          2,
+          7,
+          [
+            27,
+            27
+          ]
+        ]
+      ],
+      "exact_duplicate_invariant": true,
+      "input_order_invariant": true,
+      "joint_event_opinions": {
+        "bubble:9fc512352a1db8078f0f": "unresolved"
+      },
+      "joint_input_event_count": 1,
+      "joint_input_relation_count": 0,
+      "local_relation_count": 0,
+      "pair_label_invariant": true,
+      "paired_relation_count": 0,
+      "peak_rss_gib": 387.515625,
+      "presence_supported_relation_ids": [],
+      "semantic_sha256": "955df5951ae901ca2912dd0c4dc7d63ed71ff8417ee6b40e0a64b25d40f08a8c",
+      "supporting_source_labels": [
+        "major:15/R2",
+        "major:9/R2"
+      ],
+      "truth_factor_edge_subset_flags": [
+        false
+      ]
+    },
+    {
+      "abstained_factors": [],
+      "audit": {
+        "abstained_factor_count": 0,
+        "event_count": 1,
+        "exact_duplicate_read_count": 2,
+        "factor_count": 1,
+        "joint_likelihood_eligible_event_count": 1,
+        "local_relation_count": 0,
+        "pair_identity_used_for_event_proposal": false,
+        "paired_relation_count": 0,
+        "paired_relations_added_after_local": true,
+        "paths_materialized": false,
+        "rank_pruning_used": false,
+        "raw_read_count": 26,
+        "reason": null,
+        "reference_candidate_count": 0,
+        "status": "extraction_complete",
+        "stored_observation_states": 8,
+        "unique_read_count": 24
+      },
+      "broken_local_relation_count": 0,
+      "case": "salmonella_false",
+      "cell_id": "GCF_000006945.2:GCF_000006945.2_tandem_repeat:gapped_wide:no_target:2026081920",
+      "component_connected": true,
+      "elapsed_seconds": 0.19128404185175896,
+      "event_rows": [
+        [
+          380,
+          21,
+          1,
+          2,
+          6,
+          [
+            27,
+            27
+          ]
+        ]
+      ],
+      "exact_duplicate_invariant": true,
+      "input_order_invariant": true,
+      "joint_event_opinions": {
+        "bubble:5ed5062dec804cb42308": "unresolved"
+      },
+      "joint_input_event_count": 1,
+      "joint_input_relation_count": 0,
+      "local_relation_count": 0,
+      "pair_label_invariant": true,
+      "paired_relation_count": 0,
+      "peak_rss_gib": 393.28125,
+      "presence_supported_relation_ids": [],
+      "semantic_sha256": "76d68914819bc34af01d076e269fec687ce4ea38ea079a971277d626e1e07752",
+      "supporting_source_labels": [
+        "major:1/R2",
+        "major:10/R2"
+      ],
+      "truth_factor_edge_subset_flags": [
+        false
+      ]
+    },
+    {
+      "abstained_factors": [],
+      "audit": {
+        "abstained_factor_count": 0,
+        "event_count": 3,
+        "exact_duplicate_read_count": 1,
+        "factor_count": 3,
+        "joint_likelihood_eligible_event_count": 1,
+        "local_relation_count": 2,
+        "pair_identity_used_for_event_proposal": false,
+        "paired_relation_count": 0,
+        "paired_relations_added_after_local": true,
+        "paths_materialized": false,
+        "rank_pruning_used": false,
+        "raw_read_count": 50,
+        "reason": null,
+        "reference_candidate_count": 0,
+        "status": "extraction_complete",
+        "stored_observation_states": 20,
+        "unique_read_count": 49
+      },
+      "broken_local_relation_count": 0,
+      "case": "staphylococcus_positive_component",
+      "cell_id": "GCF_000013425.1:GCF_000013425.1_substitution:gapped_narrow:two_strain:2026081920",
+      "component_connected": true,
+      "elapsed_seconds": 0.4772567921318114,
+      "event_rows": [
+        [
+          265,
+          24,
+          24,
+          2,
+          3,
+          [
+            27,
+            27
+          ]
+        ],
+        [
+          292,
+          16,
+          23,
+          2,
+          4,
+          [
+            27,
+            27
+          ]
+        ],
+        [
+          314,
+          1,
+          1,
+          3,
+          4,
+          [
+            27,
+            27,
+            27
+          ]
+        ]
+      ],
+      "exact_duplicate_invariant": true,
+      "input_order_invariant": true,
+      "joint_event_opinions": {
+        "bubble:3e19f15860f9e521721b": "unresolved"
+      },
+      "joint_input_event_count": 1,
+      "joint_input_relation_count": 0,
+      "local_relation_count": 2,
+      "pair_label_invariant": true,
+      "paired_relation_count": 0,
+      "peak_rss_gib": 400.609375,
+      "presence_supported_relation_ids": [],
+      "semantic_sha256": "4e9820962665e64cdc322a03ea63244458f4e2f1d4098f5f76e7dbb5ca7c90a8",
+      "supporting_source_labels": [
+        "alternate:0/R2",
+        "alternate:0/R2",
+        "alternate:1/R1",
+        "alternate:1/R1",
+        "alternate:3/R1",
+        "alternate:5/R2",
+        "alternate:7/R2"
+      ],
+      "truth_factor_edge_subset_flags": [
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "status": "real_e0_extraction_audit_complete"
+}

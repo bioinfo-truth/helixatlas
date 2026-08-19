@@ -1325,3 +1325,15 @@ or rank pruning. This authorizes development-only merge-barrier integration,
 followed by extraction auditing on real E0 evidence; it does not repair V21k or
 qualify the caller. See
 `docs/kmer-sphere-v21l-joint-bubble-inference-findings.md`.
+
+V21m connected that likelihood to three frozen real-E0 components. Both V21k
+false H1 mechanisms collapsed from 21 correlated edges to one Q27 bubble and
+became unresolved without presence. A real *S. aureus* positive produced three
+truth-path events and two same-read relations forming one connected component;
+compound events were preserved outside the single-base likelihood. All semantic,
+invariance, and path-safety checks passed. The frozen audit nevertheless stopped
+at 19/21 checks: one unordered provenance set was compared in the wrong list
+order, and macOS byte-valued `ru_maxrss` was divided as if it were KiB. Corrected
+RSS is 0.378–0.391 GiB, but the failed artifact is retained unchanged. Automatic
+continuation is paused pending an audit-only V21m2 decision. See
+`docs/kmer-sphere-v21m-real-e0-bubble-extraction-findings.md`.
