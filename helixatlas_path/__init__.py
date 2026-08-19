@@ -188,6 +188,15 @@ from .resolution_equivalence import (
     refine_resolution_with_paired_links,
     resolution_accepts_sequence,
 )
+from .sphere_joint_denoise import (
+    BubbleDenoiseOpinion,
+    BubblePathExplanation,
+    JointBubbleDenoiseConfig,
+    JointBubbleDenoiseResult,
+    SphereBubbleEvent,
+    SphereBubblePathRelation,
+    infer_joint_bubble_explanations,
+)
 
 __all__ = [
     "PairObservation",
@@ -254,6 +263,13 @@ __all__ = [
     "PairPartitionOpinion",
     "LateBoundFactorResult",
     "LateBoundResolutionResult",
+    "BubbleDenoiseOpinion",
+    "BubblePathExplanation",
+    "JointBubbleDenoiseConfig",
+    "JointBubbleDenoiseResult",
+    "SphereBubbleEvent",
+    "SphereBubblePathRelation",
+    "infer_joint_bubble_explanations",
     "build_resolution_equivalence",
     "resolution_accepts_sequence",
     "late_bound_accepts_sequence",
