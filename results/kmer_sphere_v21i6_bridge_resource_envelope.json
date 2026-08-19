@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "experiment": "v21i6_targeted_bridge_resource_envelope",
+  "status": "recorded_after_exploratory_resource_audit",
+  "inference_class": "revealed_development_not_confirmatory",
+  "baseline_result": "results/kmer_sphere_v21i5_factor_scoped_bridge_development.json",
+  "selection": "the four V21i5 cells with at least one resource-unresolved arm",
+  "change_from_v21i5": {
+    "maximum_filter_states": [200000, 300000],
+    "evidence_thresholds_changed": false,
+    "bridge_rules_changed": false,
+    "paired_consensus_rule": "existential frozen 80-percent factor-relevant consensus",
+    "bridge_interior_contributes_evidence": false
+  },
+  "rows": [
+    {
+      "accession": "GCF_026015265.1",
+      "geometry": "gapped_narrow",
+      "context": "tandem_repeat",
+      "correct": {"status": "compatible", "visited_filter_states": 146164, "seconds": 6.286, "truth_retained": true},
+      "broken": {"status": "incompatible", "visited_filter_states": 219086, "seconds": 10.623, "truth_retained": false}
+    },
+    {
+      "accession": "GCF_009493705.1",
+      "geometry": "gapped_wide",
+      "context": "tandem_repeat",
+      "correct": {"status": "compatible", "visited_filter_states": 248530, "seconds": 8.055, "truth_retained": true},
+      "broken": {"status": "resource_unresolved", "visited_filter_states": 300001, "seconds": 10.993, "truth_retained": false}
+    },
+    {
+      "accession": "GCF_032450655.1",
+      "geometry": "gapped_wide",
+      "context": "tandem_repeat",
+      "correct": {"status": "compatible", "visited_filter_states": 123243, "seconds": 2.963, "truth_retained": true},
+      "broken": {"status": "incompatible", "visited_filter_states": 200218, "seconds": 4.915, "truth_retained": false}
+    },
+    {
+      "accession": "GCF_051861795.1",
+      "geometry": "gapped_wide",
+      "context": "tandem_repeat",
+      "correct": {"status": "compatible", "visited_filter_states": 258662, "seconds": 10.800, "truth_retained": true},
+      "broken": {"status": "resource_unresolved", "visited_filter_states": 300001, "seconds": 13.577, "truth_retained": false}
+    }
+  ],
+  "summary": {
+    "correct_arms_resolved": 4,
+    "correct_arms": 4,
+    "all_arms_resolved": false,
+    "resource_unresolved_arms": 2,
+    "maximum_seconds": 13.577,
+    "maximum_rss_gib_observed_during_v21i5_full_replay": 0.763458251953125
+  },
+  "checks": {
+    "all_correct_arms_resolved": true,
+    "all_arms_resolved": false,
+    "maximum_runtime_at_most_10_seconds": false
+  },
+  "decision": "do_not_expand_state_budget; retain_v21i3_and_design_provenance_aware_state_compression",
+  "source_artifact_sha256": {
+    "helixatlas_path/sphere_automaton.py": "4c4c43ff33cc6f9a5a1af762e5ae9d2a83790af79585371e2d591f6bc508db94",
+    "helixatlas_path/sphere_evidence.py": "0b5629ec00b8d52127fb5e638c06f901acbc56f9b61b150b3f4243c5aa4dc853",
+    "kmer_sphere_v21i_pair_independent_development.py": "e9de98cabe9d5a93cdb500b676207ff059c414c1c4c22fc4236359584541ec0e",
+    "results/kmer_sphere_v21i4_bounded_bridge_development.json": "e90f890ec8de30142d8f4a0cac23270d95e6fdbec02da95a8106797e429de6cb",
+    "results/kmer_sphere_v21i5_factor_scoped_bridge_development.json": "d3c7d5016170a603c9e99ebb82de2e662506eaa637a56fcf22a10acfccd39efb"
+  }
+}

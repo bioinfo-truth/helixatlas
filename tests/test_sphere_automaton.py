@@ -12,6 +12,8 @@ from helixatlas_path import (
     SpherePathAlternative,
     SpherePathEquivalence,
     SpherePathUnionEquivalence,
+    SphereBridgeWalk,
+    bounded_sphere_bridge_walks,
     merge_sphere_constraint_opinions,
     publish_sphere_constraint_opinions,
     sequence_to_kmer_walk,
@@ -67,6 +69,42 @@ class SpherePathEquivalenceTests(unittest.TestCase):
         self.assertTrue(inspect.isgenerator(paths))
         self.assertEqual(next(paths).sequence, "AACCGGTT")
         self.assertFalse(self.e0.summary()["paths_materialized"])
+
+    def test_bounded_bridge_keeps_all_theoretical_paths_as_macro_edges(self) -> None:
+        walks = bounded_sphere_bridge_walks("AA", "TT", 3, maximum_walks=4)
+        self.assertEqual(len(walks), 4)
+        bridged = self.e0.with_bridge_walks(
+            tuple(
+                SphereBridgeWalk("coordinate-gap:3", walk) for walk in walks
+            ),
+            maximum_used=1,
+        )
+
+        self.assertEqual(bridged.state_count, self.e0.state_count)
+        self.assertEqual(bridged.bridge_walk_count, 4)
+        self.assertEqual(bridged.path_count(), self.e0.path_count() + 4)
+        self.assertTrue(bridged.accepts_sequence("AACTT"))
+        self.assertIn("AACTT", {row.sequence for row in bridged.iter_paths()})
+        self.assertFalse(bridged.summary()["paths_materialized"])
+
+    def test_bounded_bridge_refuses_unbounded_middle_sequence_space(self) -> None:
+        self.assertEqual(
+            bounded_sphere_bridge_walks("AA", "TT", 6, maximum_walks=4),
+            (),
+        )
+
+    def test_theoretical_bridge_interior_cannot_manufacture_evidence(self) -> None:
+        bridge = SphereBridgeWalk(
+            "coordinate-gap:3",
+            sequence_to_kmer_walk("AACTT", 2),
+        )
+        bridged = self.e0.with_bridge_walks((bridge,), maximum_used=1)
+        constrained = bridged.with_ordered_constraints(
+            (OrderedSphereWalkConstraint("unobserved-interior", ("AC", "CT")),)
+        )
+
+        self.assertTrue(bridged.accepts_sequence("AACTT"))
+        self.assertFalse(constrained.accepts_sequence("AACTT"))
 
     def test_narrow_pair_is_a_subset_of_wide_pair_and_e0(self) -> None:
         narrow_link = PairedSphereLinkConstraint(

@@ -69,7 +69,7 @@ class PairIndependentSphereEvidenceTests(unittest.TestCase):
         self.assertGreaterEqual(result.audit["output_alternative_count"], 1)
         self.assertEqual(
             result.audit["merge_rule"],
-            "per_local_factor_maximum_paired_link_consensus_with_bounded_null_fraction",
+            "per_local_factor_existential_paired_consensus_with_bounded_null_fraction",
         )
         self.assertEqual(
             result.audit["compatibility"]["maximum_pair_null_fraction"], 0.2

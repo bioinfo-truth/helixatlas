@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import math
-from collections import defaultdict
+from collections import Counter, defaultdict
 from dataclasses import dataclass
 from itertools import pairwise
 
@@ -14,9 +14,11 @@ from .solver import PairObservation
 from .sphere_automaton import (
     OrderedSphereWalkConstraint,
     PairedSphereLinkConstraint,
+    SphereBridgeWalk,
     SpherePathAlternative,
     SpherePathEquivalence,
     SpherePathUnionEquivalence,
+    bounded_sphere_bridge_walks,
     sequence_to_kmer_walk,
 )
 
@@ -38,6 +40,12 @@ class SphereEvidenceConfig:
     maximum_pair_witnesses: int = 256
     maximum_paired_alternatives: int = 512
     maximum_pair_null_fraction: float = 0.20
+    minimum_bridge_edges: int = 8
+    maximum_bridge_edges: int = 21
+    minimum_bridge_coordinate_fraction: float = 0.80
+    maximum_bridge_paths_per_event: int = 4
+    maximum_bridge_walks: int = 4_096
+    maximum_bridges_per_path: int = 1
 
     def __post_init__(self) -> None:
         if self.kmer < 1:
@@ -67,6 +75,16 @@ class SphereEvidenceConfig:
             raise ValueError("union construction bounds must be positive")
         if not 0 <= self.maximum_pair_null_fraction < 1:
             raise ValueError("paired null fraction must lie in [0, 1)")
+        if not 1 <= self.minimum_bridge_edges <= self.maximum_bridge_edges:
+            raise ValueError("bridge edge interval must be positive and increasing")
+        if not 0.5 < self.minimum_bridge_coordinate_fraction <= 1:
+            raise ValueError("bridge coordinate fraction must lie in (0.5, 1]")
+        if min(
+            self.maximum_bridge_paths_per_event,
+            self.maximum_bridge_walks,
+            self.maximum_bridges_per_path,
+        ) < 1:
+            raise ValueError("bridge bounds must be positive")
 
 
 @dataclass(frozen=True, order=True)
@@ -160,6 +178,7 @@ def _build_local_union(
     base: SpherePathEquivalence,
     factors: tuple[SphereEvidenceFactor, ...],
     config: SphereEvidenceConfig,
+    bridges: tuple[SphereBridgeWalk, ...] = (),
 ) -> tuple[SpherePathUnionEquivalence, dict]:
     candidate_count = len(factors)
     if candidate_count > config.maximum_local_factor_subsets:
@@ -179,6 +198,7 @@ def _build_local_union(
         for factor in factors
     }
     retained = []
+    retained_bridge_counts = []
     tested = 0
     resource_unresolved = False
     for factor in factors:
@@ -189,6 +209,24 @@ def _build_local_union(
             resource_unresolved = True
         if audit["compatible"] is not True:
             continue
+        factor_edges = set(factor.edges)
+        factor_read_nodes = {
+            node
+            for walk, _count in base.observed_walk_support
+            if set(pairwise(walk)) & factor_edges
+            for node in walk
+        }
+        factor_bridges = tuple(
+            row
+            for row in bridges
+            if row.walk[0] in factor_read_nodes or row.walk[-1] in factor_read_nodes
+        )
+        if factor_bridges:
+            language = language.with_bridge_walks(
+                factor_bridges,
+                maximum_used=config.maximum_bridges_per_path,
+            )
+        retained_bridge_counts.append(len(factor_bridges))
         digest = hashlib.sha256(factor.factor_id.encode("ascii")).hexdigest()[:16]
         retained.append(
             SpherePathAlternative(
@@ -219,7 +257,118 @@ def _build_local_union(
         "factor_count": len(factors),
         "alternative_count": len(alternatives),
         "factors_per_alternative": 1,
+        "factor_bridge_walk_counts": retained_bridge_counts,
+        "maximum_factor_bridge_walks": max(retained_bridge_counts, default=0),
         "evidence_weights_combined_across_alternatives": False,
+    }
+
+
+def _discover_bounded_bridge_walks(
+    base: SpherePathEquivalence,
+    major_walk: tuple[str, ...],
+    config: SphereEvidenceConfig,
+) -> tuple[tuple[SphereBridgeWalk, ...], dict]:
+    """Infer bounded carrier gaps from read/H0 relative-coordinate votes."""
+    major_positions: dict[str, list[int]] = defaultdict(list)
+    for position, node in enumerate(major_walk):
+        major_positions[node].append(position)
+    retained_labels = set(base.node_labels)
+    coordinate_votes: dict[str, Counter[int]] = defaultdict(Counter)
+    for walk, count in base.observed_walk_support:
+        read_votes = set()
+        for read_position, anchor in enumerate(walk):
+            positions = major_positions.get(anchor, ())
+            if len(positions) != 1:
+                continue
+            for offset, node in enumerate(walk):
+                coordinate = positions[0] + offset - read_position
+                if node in retained_labels and 0 <= coordinate < len(major_walk):
+                    read_votes.add((node, coordinate))
+        for node, coordinate in read_votes:
+            coordinate_votes[node][coordinate] += count
+
+    coordinate_by_node = {}
+    coordinate_support = {}
+    for node, votes in coordinate_votes.items():
+        coordinate, support = votes.most_common(1)[0]
+        if support / sum(votes.values()) < config.minimum_bridge_coordinate_fraction:
+            continue
+        coordinate_by_node[node] = coordinate
+        coordinate_support[node] = support
+    nodes_by_coordinate: dict[int, list[str]] = defaultdict(list)
+    for node, coordinate in coordinate_by_node.items():
+        nodes_by_coordinate[coordinate].append(node)
+
+    observed_edges = {
+        (base.node_labels[left], base.node_labels[right])
+        for left, right in base.transitions
+    }
+    bridges = []
+    event_count = skipped_observed = skipped_path_bound = 0
+    for left in sorted(coordinate_by_node):
+        left_coordinate = coordinate_by_node[left]
+        for distance in range(
+            config.minimum_bridge_edges, config.maximum_bridge_edges + 1
+        ):
+            for right in sorted(nodes_by_coordinate.get(left_coordinate + distance, ())):
+                walks = bounded_sphere_bridge_walks(
+                    left,
+                    right,
+                    distance,
+                    maximum_walks=config.maximum_bridge_paths_per_event,
+                )
+                if not walks:
+                    skipped_path_bound += 1
+                    continue
+                missing_walks = tuple(
+                    walk
+                    for walk in walks
+                    if any(edge not in observed_edges for edge in pairwise(walk))
+                )
+                skipped_observed += len(walks) - len(missing_walks)
+                if not missing_walks:
+                    continue
+                event_count += 1
+                digest = hashlib.sha256(
+                    f"{left}>{right}:{distance}".encode("ascii")
+                ).hexdigest()[:16]
+                bridges.extend(
+                    SphereBridgeWalk(
+                        f"bounded-coordinate-bridge:{digest}",
+                        walk,
+                        (
+                            f"left-coordinate:{left_coordinate}",
+                            f"right-coordinate:{left_coordinate + distance}",
+                            f"left-read-support:{coordinate_support[left]}",
+                            f"right-read-support:{coordinate_support[right]}",
+                        ),
+                    )
+                    for walk in missing_walks
+                )
+                if len(bridges) > config.maximum_bridge_walks:
+                    return (), {
+                        "status": "resource_unresolved",
+                        "reason": "bridge_walk_bound_exceeded",
+                        "coordinate_node_count": len(coordinate_by_node),
+                        "candidate_event_count": event_count,
+                        "bridge_walk_count": len(bridges),
+                        "maximum_bridge_walks": config.maximum_bridge_walks,
+                    }
+    rows = tuple(sorted(set(bridges)))
+    return rows, {
+        "status": "bounded_bridges_emitted" if rows else "no_bounded_bridge",
+        "reason": None,
+        "coordinate_node_count": len(coordinate_by_node),
+        "candidate_event_count": event_count,
+        "bridge_walk_count": len(rows),
+        "skipped_fully_observed_walks": skipped_observed,
+        "skipped_path_bound_events": skipped_path_bound,
+        "minimum_bridge_edges": config.minimum_bridge_edges,
+        "maximum_bridge_edges": config.maximum_bridge_edges,
+        "maximum_bridges_per_path": config.maximum_bridges_per_path,
+        "complete_paths_materialized": False,
+        "truth_used": False,
+        "reference_candidate_count": 0,
     }
 
 
@@ -269,7 +418,21 @@ def build_pair_independent_e0(
         )
     )
     factors = _specific_edge_factors(specific)
-    language, union_audit = _build_local_union(base, factors, config)
+    bridges: tuple[SphereBridgeWalk, ...] = ()
+    if factors:
+        bridges, bridge_audit = _discover_bounded_bridge_walks(base, major_walk, config)
+    else:
+        bridge_audit = {
+            "status": "not_requested_without_local_factor",
+            "reason": None,
+            "coordinate_node_count": 0,
+            "candidate_event_count": 0,
+            "bridge_walk_count": 0,
+            "complete_paths_materialized": False,
+            "truth_used": False,
+            "reference_candidate_count": 0,
+        }
+    language, union_audit = _build_local_union(base, factors, config, bridges)
     compatibility = language.compatibility_audit(config.maximum_filter_states)
     return PairIndependentSphereEvidence(
         base_language=base,
@@ -284,6 +447,7 @@ def build_pair_independent_e0(
                 else "local_class_resource_unresolved"
                 if compatibility["compatible"] is None
                 or union_audit["status"] == "resource_unresolved"
+                or bridge_audit["status"] == "resource_unresolved"
                 else "replicated_factors_incompatible"
                 if specific
                 else "no_replicated_specific_edge"
@@ -295,6 +459,11 @@ def build_pair_independent_e0(
             "e0_state_sha256": language.state_sha256,
             "base_graph_states": base.state_count,
             "base_graph_edges": base.edge_count,
+            "bridge_walk_count": base.bridge_walk_count,
+            "maximum_factor_bridge_walks": union_audit.get(
+                "maximum_factor_bridge_walks", 0
+            ),
+            "bridge": bridge_audit,
             "replicated_specific_edge_count": len(specific),
             "local_factor_count": len(factors),
             "local_alternative_count": len(language.alternatives),
@@ -437,7 +606,7 @@ def contract_e0_with_paired_links(
     insert_sd: float,
     config: SphereEvidenceConfig | None = None,
 ) -> PairedSphereContraction:
-    """Contract E0 to alternatives with maximum jointly satisfiable link support."""
+    """Contract E0 to alternatives meeting the frozen joint-link consensus."""
     config = config or SphereEvidenceConfig()
     constraints, discovery = discover_paired_link_constraints(
         evidence, pairs, expected_insert_mean, insert_sd, config
@@ -462,48 +631,46 @@ def contract_e0_with_paired_links(
     tested = 0
     visited = 0
     peak_frontier = 0
-    scored_rows = []
+    compatible_rows = []
+    certified_support = []
     if not resource_unresolved:
         for local in evidence.language.alternatives:
             relevant = relevant_by_alternative[local.alternative_id]
+            required_consensus = max(
+                width,
+                math.ceil((1 - config.maximum_pair_null_fraction) * len(relevant)),
+            )
+            if required_consensus > len(relevant):
+                continue
             language = local.language.with_paired_constraints(
                 relevant
-            ).with_paired_support_threshold(0)
-            audit = language.maximum_paired_support_audit(config.maximum_filter_states)
+            ).with_paired_support_threshold(required_consensus)
+            audit = language.compatibility_audit(config.maximum_filter_states)
             tested += 1
             visited += audit["visited_filter_states"]
             peak_frontier = max(peak_frontier, audit["peak_frontier_states"])
             if audit["status"] == "resource_unresolved":
                 resource_unresolved = True
-            if audit["maximum_satisfied"] is not None:
-                scored_rows.append(
-                    (local, language, audit["maximum_satisfied"], relevant)
+            if audit["compatible"] is not True:
+                continue
+            certified_support.append(required_consensus)
+            evidence_ids = tuple(
+                sorted((*local.evidence_ids, *(row.constraint_id for row in relevant)))
+            )
+            digest = hashlib.sha256(
+                "|".join(
+                    (
+                        *evidence_ids,
+                        f"support-at-least:{required_consensus}",
+                        f"threshold:{required_consensus}",
+                    )
+                ).encode("ascii")
+            ).hexdigest()[:16]
+            compatible_rows.append(
+                SpherePathAlternative(
+                    f"paired-consensus:{digest}", language, evidence_ids
                 )
-    maximum_support = max((row[2] for row in scored_rows), default=0)
-    compatible_rows = []
-    for local, language, support, relevant in scored_rows:
-        required_consensus = max(
-            width,
-            math.ceil((1 - config.maximum_pair_null_fraction) * len(relevant)),
-        )
-        if support < required_consensus:
-            continue
-        selected = language.with_paired_support_threshold(required_consensus)
-        evidence_ids = tuple(
-            sorted((*local.evidence_ids, *(row.constraint_id for row in relevant)))
-        )
-        digest = hashlib.sha256(
-            "|".join(
-                (
-                    *evidence_ids,
-                    f"support:{support}",
-                    f"threshold:{required_consensus}",
-                )
-            ).encode("ascii")
-        ).hexdigest()[:16]
-        compatible_rows.append(
-            SpherePathAlternative(f"paired-consensus:{digest}", selected, evidence_ids)
-        )
+            )
     alternatives = tuple(sorted(compatible_rows))
     if len(alternatives) > config.maximum_paired_alternatives:
         alternatives = ()
@@ -524,7 +691,7 @@ def contract_e0_with_paired_links(
         "maximum_states_per_alternative": config.maximum_filter_states,
         "candidate_pair_witnesses": candidate_count,
         "tested_pair_witnesses": tested,
-        "maximum_satisfied_pair_constraints": maximum_support,
+        "maximum_certified_pair_constraints": max(certified_support, default=0),
         "maximum_pair_null_fraction": config.maximum_pair_null_fraction,
         "paired_constraint_count": len(constraints),
         "factor_scoped_constraint_counts": {
@@ -558,7 +725,10 @@ def contract_e0_with_paired_links(
             "input_alternative_count": merge.input_alternative_count,
             "output_alternative_count": merge.output_alternative_count,
             "pair_witness_width": width,
-            "merge_rule": "per_local_factor_maximum_paired_link_consensus_with_bounded_null_fraction",
+            "merge_rule": (
+                "per_local_factor_existential_paired_consensus_"
+                "with_bounded_null_fraction"
+            ),
             "evidence_weights_combined_across_alternatives": False,
             "compatibility": compatibility,
         },

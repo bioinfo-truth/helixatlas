@@ -18,7 +18,7 @@ from collections import Counter, defaultdict, deque
 from collections.abc import Iterable, Iterator
 from dataclasses import asdict, dataclass, replace
 from functools import cache
-from itertools import pairwise
+from itertools import pairwise, product
 from typing import Protocol
 
 DNA = frozenset("ACGT")
@@ -75,6 +75,51 @@ class PairedSphereLinkConstraint:
 class SpherePath:
     kmers: tuple[str, ...]
     sequence: str
+
+
+@dataclass(frozen=True, order=True)
+class SphereBridgeWalk:
+    """One bounded theoretical sphere walk between two observed endpoints.
+
+    Bridge walks are carrier transitions, not evidence.  Their internal nodes are
+    kept inside this compact macro edge and are exposed to symbolic filters only
+    while the automaton is traversed.
+    """
+
+    bridge_id: str
+    walk: tuple[str, ...]
+    source_ids: tuple[str, ...] = ()
+
+
+def bounded_sphere_bridge_walks(
+    left: str,
+    right: str,
+    shifts: int,
+    *,
+    maximum_walks: int = 64,
+) -> tuple[tuple[str, ...], ...]:
+    """Return every exact-length shift path, subject to a frozen output bound."""
+    if not left or len(left) != len(right) or set(left + right) - DNA:
+        raise ValueError("bridge endpoints must be equal-length A/C/G/T k-mers")
+    if shifts < 1:
+        raise ValueError("bridge shifts must be positive")
+    if maximum_walks < 1:
+        raise ValueError("maximum bridge walks must be positive")
+    k = len(left)
+    if shifts < k:
+        if left[shifts:] != right[:-shifts]:
+            return ()
+        sequences = (left + right[-shifts:],)
+    else:
+        free_bases = shifts - k
+        count = 4**free_bases
+        if count > maximum_walks:
+            return ()
+        sequences = tuple(
+            left + "".join(middle) + right
+            for middle in product("ACGT", repeat=free_bases)
+        )
+    return tuple(sequence_to_kmer_walk(sequence, k) for sequence in sequences)
 
 
 @dataclass(frozen=True, order=True)
@@ -201,6 +246,8 @@ class SpherePathEquivalence:
     ordered_constraints: tuple[OrderedSphereWalkConstraint, ...] = ()
     paired_constraints: tuple[PairedSphereLinkConstraint, ...] = ()
     minimum_paired_constraints_satisfied: int | None = None
+    bridge_walks: tuple[SphereBridgeWalk, ...] = ()
+    maximum_bridge_walks_used: int = 0
 
     def __post_init__(self) -> None:
         if self.k < 1:
@@ -231,6 +278,17 @@ class SpherePathEquivalence:
                 raise ValueError("paired minimum gap must be non-negative")
             if row.maximum_gap_nodes < row.minimum_gap_nodes:
                 raise ValueError("paired maximum gap must be at least the minimum")
+        if tuple(sorted(set(self.bridge_walks))) != self.bridge_walks:
+            raise ValueError("bridge walks must be unique and canonically sorted")
+        labels = set(self.node_labels)
+        for row in self.bridge_walks:
+            _validate_walk(row.walk, self.k)
+            if len(row.walk) < 2:
+                raise ValueError("bridge walks must contain at least one edge")
+            if row.walk[0] not in labels or row.walk[-1] not in labels:
+                raise ValueError("bridge endpoints must be observed carrier nodes")
+        if not 0 <= self.maximum_bridge_walks_used <= len(self.bridge_walks):
+            raise ValueError("bridge-use bound lies outside bridge walk count")
         if (
             self.minimum_paired_constraints_satisfied is not None
             and not 0
@@ -361,6 +419,10 @@ class SpherePathEquivalence:
     def symbolic_constraint_count(self) -> int:
         return len(self.ordered_constraints) + len(self.paired_constraints)
 
+    @property
+    def bridge_walk_count(self) -> int:
+        return len(self.bridge_walks)
+
     def _membership_payload(self) -> dict:
         return {
             "k": self.k,
@@ -373,9 +435,22 @@ class SpherePathEquivalence:
             "minimum_paired_constraints_satisfied": (
                 self.minimum_paired_constraints_satisfied
             ),
+            "bridge_walks": [asdict(row) for row in self.bridge_walks],
+            "maximum_bridge_walks_used": self.maximum_bridge_walks_used,
         }
 
     def _carrier_payload(self) -> dict:
+        return {
+            "k": self.k,
+            "node_labels": self.node_labels,
+            "transitions": self.transitions,
+            "start_states": self.start_states,
+            "accept_states": self.accept_states,
+            "bridge_walks": [asdict(row) for row in self.bridge_walks],
+            "maximum_bridge_walks_used": self.maximum_bridge_walks_used,
+        }
+
+    def _observed_graph_payload(self) -> dict:
         return {
             "k": self.k,
             "node_labels": self.node_labels,
@@ -388,6 +463,11 @@ class SpherePathEquivalence:
     def carrier_sha256(self) -> str:
         """Hash the shared graph carrier without symbolic path filters."""
         return _hash(self._carrier_payload())
+
+    @property
+    def observed_graph_sha256(self) -> str:
+        """Hash observed graph state, excluding factor-scoped bridge opinions."""
+        return _hash(self._observed_graph_payload())
 
     @property
     def membership_sha256(self) -> str:
@@ -439,6 +519,21 @@ class SpherePathEquivalence:
             minimum_paired_constraints_satisfied=minimum_satisfied,
         )
 
+    def with_bridge_walks(
+        self,
+        bridges: Iterable[SphereBridgeWalk],
+        *,
+        maximum_used: int = 1,
+    ) -> SpherePathEquivalence:
+        """Add bounded macro transitions without materializing internal nodes."""
+        rows = tuple(bridges)
+        merged = tuple(sorted(set((*self.bridge_walks, *rows))))
+        return replace(
+            self,
+            bridge_walks=merged,
+            maximum_bridge_walks_used=maximum_used,
+        )
+
     @property
     def _successors(self) -> tuple[tuple[int, ...], ...]:
         rows: list[list[int]] = [[] for _ in self.node_labels]
@@ -447,13 +542,33 @@ class SpherePathEquivalence:
         return tuple(tuple(sorted(values)) for values in rows)
 
     @property
+    def _moves(self) -> tuple[tuple[tuple[int, tuple[str, ...], bool], ...], ...]:
+        """Carrier moves as (end state, labels after start, consumes bridge)."""
+        state_for = {label: state for state, label in enumerate(self.node_labels)}
+        rows: list[list[tuple[int, tuple[str, ...], bool]]] = [
+            [] for _ in self.node_labels
+        ]
+        for left, right in self.transitions:
+            rows[left].append((right, (self.node_labels[right],), False))
+        for bridge in self.bridge_walks:
+            left = state_for[bridge.walk[0]]
+            right = state_for[bridge.walk[-1]]
+            rows[left].append((right, bridge.walk[1:], True))
+        return tuple(tuple(sorted(values)) for values in rows)
+
+    @property
     def is_acyclic(self) -> bool:
         indegree = [0] * self.state_count
-        for _left, right in self.transitions:
+        endpoint_edges = {
+            (left, right) for left, moves in enumerate(self._moves) for right, _, _ in moves
+        }
+        for _left, right in endpoint_edges:
             indegree[right] += 1
         queue = deque(index for index, value in enumerate(indegree) if value == 0)
         visited = 0
-        successors = self._successors
+        successors = tuple(
+            tuple(sorted({right for right, _, _ in moves})) for moves in self._moves
+        )
         while queue:
             node = queue.popleft()
             visited += 1
@@ -500,6 +615,52 @@ class SpherePathEquivalence:
         )
         return tuple(ordered), paired
 
+    def _advance_filter_labels(
+        self,
+        state: tuple[tuple[int, ...], tuple[_PairProgress, ...]],
+        labels: tuple[str, ...],
+    ) -> tuple[tuple[int, ...], tuple[_PairProgress, ...]]:
+        for label in labels:
+            state = self._advance_filter_state(state, label)
+        return state
+
+    def _advance_move_filters(
+        self,
+        state: tuple[tuple[int, ...], tuple[_PairProgress, ...]],
+        labels: tuple[str, ...],
+        uses_bridge: bool,
+    ) -> tuple[tuple[int, ...], tuple[_PairProgress, ...]]:
+        """Advance filters while keeping theoretical bridge interiors non-evidential."""
+        if not uses_bridge:
+            return self._advance_filter_labels(state, labels)
+        ordered, paired = state
+        hidden_nodes = len(labels) - 1
+        ordered = tuple(
+            progress if progress == len(row.walk) else 0
+            for progress, row in zip(
+                ordered, self.ordered_constraints, strict=True
+            )
+        )
+        reset_pairs = []
+        for progress, row in zip(paired, self.paired_constraints, strict=True):
+            gaps = tuple(
+                sorted(
+                    gap + hidden_nodes
+                    for gap in progress.gaps
+                    if gap + hidden_nodes <= row.maximum_gap_nodes
+                )
+            )
+            reset_pairs.append(
+                _PairProgress(
+                    left_prefix=0,
+                    gaps=gaps,
+                    right_prefixes=(),
+                    accepted=progress.accepted,
+                )
+            )
+        reset = (ordered, tuple(reset_pairs))
+        return self._advance_filter_state(reset, labels[-1])
+
     def _filters_accept(
         self, state: tuple[tuple[int, ...], tuple[_PairProgress, ...]]
     ) -> bool:
@@ -528,17 +689,17 @@ class SpherePathEquivalence:
                 "maximum_states": maximum_states,
             }
         accept = set(self.accept_states)
-        successors = self._successors
+        moves = self._moves
         queue = deque()
         seen = set()
         for node in self.start_states:
-            state = (node, self._initial_filter_state(self.node_labels[node]))
+            state = (node, self._initial_filter_state(self.node_labels[node]), 0)
             queue.append(state)
             seen.add(state)
         peak_frontier = len(queue)
         maximum_satisfied = None
         while queue:
-            node, filters = queue.popleft()
+            node, filters, bridges_used = queue.popleft()
             ordered, paired = filters
             ordered_accept = all(
                 progress == len(row.walk)
@@ -551,10 +712,14 @@ class SpherePathEquivalence:
                     if maximum_satisfied is None
                     else max(maximum_satisfied, support)
                 )
-            for following in successors[node]:
+            for following, labels, uses_bridge in moves[node]:
+                next_bridge_count = bridges_used + uses_bridge
+                if next_bridge_count > self.maximum_bridge_walks_used:
+                    continue
                 advanced = (
                     following,
-                    self._advance_filter_state(filters, self.node_labels[following]),
+                    self._advance_move_filters(filters, labels, uses_bridge),
+                    next_bridge_count,
                 )
                 if advanced in seen:
                     continue
@@ -590,16 +755,16 @@ class SpherePathEquivalence:
                 "maximum_states": maximum_states,
             }
         accept = set(self.accept_states)
-        successors = self._successors
+        moves = self._moves
         queue = deque()
         seen = set()
         for node in self.start_states:
-            state = (node, self._initial_filter_state(self.node_labels[node]))
+            state = (node, self._initial_filter_state(self.node_labels[node]), 0)
             queue.append(state)
             seen.add(state)
         peak_frontier = len(queue)
         while queue:
-            node, filters = queue.popleft()
+            node, filters, bridges_used = queue.popleft()
             if node in accept and self._filters_accept(filters):
                 return {
                     "status": "compatible",
@@ -608,10 +773,14 @@ class SpherePathEquivalence:
                     "peak_frontier_states": peak_frontier,
                     "maximum_states": maximum_states,
                 }
-            for following in successors[node]:
+            for following, labels, uses_bridge in moves[node]:
+                next_bridge_count = bridges_used + uses_bridge
+                if next_bridge_count > self.maximum_bridge_walks_used:
+                    continue
                 advanced = (
                     following,
-                    self._advance_filter_state(filters, self.node_labels[following]),
+                    self._advance_move_filters(filters, labels, uses_bridge),
+                    next_bridge_count,
                 )
                 if advanced in seen:
                     continue
@@ -653,22 +822,29 @@ class SpherePathEquivalence:
             raise ValueError("cyclic languages require a maximum edge bound for output")
 
         accept = set(self.accept_states)
-        successors = self._successors
+        moves = self._moves
         emitted = 0
         for start in self.start_states:
             if limit is not None and emitted >= limit:
                 return
             filters = self._initial_filter_state(self.node_labels[start])
-            path = [start]
+            path = [self.node_labels[start]]
             # Mutable frames avoid Python recursion and retain only one DFS
-            # branch: [node, filter-state, next-successor-index, accept-checked].
-            frames: list[list] = [[start, filters, 0, False]]
+            # branch: [node, filters, bridges, next-move, accept-checked, appended].
+            frames: list[list] = [[start, filters, 0, 0, False, 1]]
             while frames:
-                node, current_filters, next_index, accept_checked = frames[-1]
+                (
+                    node,
+                    current_filters,
+                    bridges_used,
+                    next_index,
+                    accept_checked,
+                    appended,
+                ) = frames[-1]
                 if not accept_checked:
-                    frames[-1][3] = True
+                    frames[-1][4] = True
                     if node in accept and self._filters_accept(current_filters):
-                        kmers = tuple(self.node_labels[state] for state in path)
+                        kmers = tuple(path)
                         emitted += 1
                         yield SpherePath(
                             kmers,
@@ -678,20 +854,27 @@ class SpherePathEquivalence:
                             return
                 if maximum_edges is not None and len(path) - 1 >= maximum_edges:
                     frames.pop()
-                    path.pop()
+                    del path[-appended:]
                     continue
-                following_states = successors[node]
-                if next_index >= len(following_states):
+                available = moves[node]
+                if next_index >= len(available):
                     frames.pop()
-                    path.pop()
+                    del path[-appended:]
                     continue
-                following = following_states[next_index]
-                frames[-1][2] += 1
-                advanced = self._advance_filter_state(
-                    current_filters, self.node_labels[following]
+                following, labels, uses_bridge = available[next_index]
+                frames[-1][3] += 1
+                next_bridge_count = bridges_used + uses_bridge
+                if next_bridge_count > self.maximum_bridge_walks_used:
+                    continue
+                if maximum_edges is not None and len(path) - 1 + len(labels) > maximum_edges:
+                    continue
+                advanced = self._advance_move_filters(
+                    current_filters, labels, uses_bridge
                 )
-                path.append(following)
-                frames.append([following, advanced, 0, False])
+                path.extend(labels)
+                frames.append(
+                    [following, advanced, next_bridge_count, 0, False, len(labels)]
+                )
 
     def path_count(
         self,
@@ -706,99 +889,125 @@ class SpherePathEquivalence:
             raise ValueError(
                 "cyclic languages require a maximum edge bound for counting"
             )
-        successors = self._successors
+        moves = self._moves
         accept = set(self.accept_states)
 
         def bounded(value: int) -> int:
             return min(value, cap) if cap is not None else value
 
         if not self.is_acyclic:
-            frontier = {
-                (start, self._initial_filter_state(self.node_labels[start])): 1
-                for start in self.start_states
-            }
+            frontiers = [defaultdict(int) for _ in range(maximum_edges + 1)]
+            for start in self.start_states:
+                key = (start, self._initial_filter_state(self.node_labels[start]), 0)
+                frontiers[0][key] = bounded(frontiers[0][key] + 1)
             total = 0
-            for _edge_count in range(maximum_edges + 1):
-                following_frontier: dict[
-                    tuple[int, tuple[tuple[int, ...], tuple[_PairProgress, ...]]],
-                    int,
-                ] = {}
-                for (node, filters), count in frontier.items():
+            for edge_count, frontier in enumerate(frontiers):
+                for (node, filters, bridges_used), count in frontier.items():
                     if node in accept and self._filters_accept(filters):
                         total = bounded(total + count)
                         if cap is not None and total >= cap:
                             return cap
-                    for following in successors[node]:
-                        advanced = self._advance_filter_state(
-                            filters, self.node_labels[following]
+                    for following, labels, uses_bridge in moves[node]:
+                        next_bridge_count = bridges_used + uses_bridge
+                        next_edge_count = edge_count + len(labels)
+                        if (
+                            next_bridge_count > self.maximum_bridge_walks_used
+                            or next_edge_count > maximum_edges
+                        ):
+                            continue
+                        advanced = self._advance_move_filters(
+                            filters, labels, uses_bridge
                         )
-                        key = (following, advanced)
-                        following_frontier[key] = bounded(
-                            following_frontier.get(key, 0) + count
-                        )
-                frontier = following_frontier
+                        key = (following, advanced, next_bridge_count)
+                        target = frontiers[next_edge_count]
+                        target[key] = bounded(target[key] + count)
             return total
 
         indegree = [0] * self.state_count
-        for _left, right in self.transitions:
+        endpoint_edges = {
+            (left, right) for left, rows in enumerate(moves) for right, _, _ in rows
+        }
+        for _left, right in endpoint_edges:
             indegree[right] += 1
         queue = deque(index for index, value in enumerate(indegree) if value == 0)
         topological = []
         while queue:
             node = queue.popleft()
             topological.append(node)
-            for following in successors[node]:
+            for following in sorted(
+                {right for right, _, _ in moves[node]}
+            ):
                 indegree[following] -= 1
                 if indegree[following] == 0:
                     queue.append(following)
 
-        states: list[dict[tuple[tuple[int, ...], tuple[_PairProgress, ...]], int]] = [
+        states: list[
+            dict[tuple[tuple[tuple[int, ...], tuple[_PairProgress, ...]], int], int]
+        ] = [
             defaultdict(int) for _ in self.node_labels
         ]
         for start in self.start_states:
             filters = self._initial_filter_state(self.node_labels[start])
-            states[start][filters] = bounded(states[start][filters] + 1)
+            states[start][(filters, 0)] = bounded(states[start][(filters, 0)] + 1)
         total = 0
         for node in topological:
-            for filters, count in states[node].items():
+            for (filters, bridges_used), count in states[node].items():
                 if node in accept and self._filters_accept(filters):
                     total = bounded(total + count)
                     if cap is not None and total >= cap:
                         return cap
-                for following in successors[node]:
-                    advanced = self._advance_filter_state(
-                        filters, self.node_labels[following]
+                for following, labels, uses_bridge in moves[node]:
+                    next_bridge_count = bridges_used + uses_bridge
+                    if next_bridge_count > self.maximum_bridge_walks_used:
+                        continue
+                    advanced = self._advance_move_filters(
+                        filters, labels, uses_bridge
                     )
-                    states[following][advanced] = bounded(
-                        states[following][advanced] + count
+                    key = (advanced, next_bridge_count)
+                    states[following][key] = bounded(
+                        states[following][key] + count
                     )
         return total
 
     def accepts_kmer_path(self, kmers: tuple[str, ...]) -> bool:
         if not kmers:
             return False
-        states_for_label: dict[str, list[int]] = defaultdict(list)
-        for state, label in enumerate(self.node_labels):
-            states_for_label[label].append(state)
-        candidates = set(self.start_states) & set(states_for_label[kmers[0]])
-        if not candidates:
+        state_for = {label: state for state, label in enumerate(self.node_labels)}
+        start = state_for.get(kmers[0])
+        if start is None or start not in self.start_states:
             return False
-        edge_set = set(self.transitions)
-        filters = self._initial_filter_state(kmers[0])
-        for label in kmers[1:]:
-            following = {
-                right
-                for left in candidates
-                for right in states_for_label[label]
-                if (left, right) in edge_set
-            }
-            if not following:
-                return False
-            candidates = following
-            filters = self._advance_filter_state(filters, label)
-        return bool(candidates & set(self.accept_states)) and self._filters_accept(
-            filters
-        )
+        frontier = {
+            (0, start, self._initial_filter_state(kmers[0]), 0)
+        }
+        seen = set(frontier)
+        accept = set(self.accept_states)
+        while frontier:
+            following_frontier = set()
+            for index, node, filters, bridges_used in frontier:
+                if index == len(kmers) - 1:
+                    if node in accept and self._filters_accept(filters):
+                        return True
+                    continue
+                for following, labels, uses_bridge in self._moves[node]:
+                    next_bridge_count = bridges_used + uses_bridge
+                    stop = index + len(labels) + 1
+                    if (
+                        next_bridge_count > self.maximum_bridge_walks_used
+                        or stop > len(kmers)
+                        or tuple(kmers[index + 1 : stop]) != labels
+                    ):
+                        continue
+                    row = (
+                        stop - 1,
+                        following,
+                        self._advance_move_filters(filters, labels, uses_bridge),
+                        next_bridge_count,
+                    )
+                    if row not in seen:
+                        seen.add(row)
+                        following_frontier.add(row)
+            frontier = following_frontier
+        return False
 
     def accepts_sequence(self, sequence: str) -> bool:
         return self.accepts_kmer_path(sequence_to_kmer_walk(sequence, self.k))
@@ -818,6 +1027,8 @@ class SpherePathEquivalence:
             "k": self.k,
             "graph_state_count": self.state_count,
             "graph_edge_count": self.edge_count,
+            "bridge_walk_count": self.bridge_walk_count,
+            "maximum_bridge_walks_used": self.maximum_bridge_walks_used,
             "symbolic_constraint_count": self.symbolic_constraint_count,
             "read_count": self.read_count,
             "unique_observed_walk_count": len(self.observed_walk_support),
@@ -840,7 +1051,8 @@ class SpherePathAlternative:
 class SpherePathUnionEquivalence:
     """Canonical outer union of conjunctive sphere-path explanations.
 
-    Every alternative shares one immutable graph carrier. Alternatives are
+    Every alternative shares one immutable observed graph.  A local alternative
+    may carry its own bounded bridge opinions over that graph. Alternatives are
     explanations of the same observation pool, not independent votes, so union
     membership is Boolean and never sums support across alternatives.
     """
@@ -855,10 +1067,10 @@ class SpherePathUnionEquivalence:
         if len(set(identifiers)) != len(identifiers):
             raise ValueError("sphere union alternative ids must be unique")
         if any(
-            row.language.carrier_sha256 != self.carrier.carrier_sha256
+            row.language.observed_graph_sha256 != self.carrier.observed_graph_sha256
             for row in self.alternatives
         ):
-            raise ValueError("sphere union alternatives must share one graph carrier")
+            raise ValueError("sphere union alternatives must share one observed graph")
 
     @property
     def state_count(self) -> int:
@@ -872,7 +1084,7 @@ class SpherePathUnionEquivalence:
     def membership_sha256(self) -> str:
         return _hash(
             {
-                "carrier": self.carrier.carrier_sha256,
+                "carrier": self.carrier.observed_graph_sha256,
                 "alternatives": [
                     {
                         "alternative_id": row.alternative_id,

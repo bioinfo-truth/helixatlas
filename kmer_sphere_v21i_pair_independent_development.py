@@ -169,6 +169,8 @@ def _run_arm(
         "pair_count": len(pairs),
         "base_graph_states": evidence.base_language.state_count,
         "base_graph_edges": evidence.base_language.edge_count,
+        "bridge_walk_count": evidence.audit["maximum_factor_bridge_walks"],
+        "bridge_status": evidence.audit["bridge"]["status"],
         "replicated_specific_edge_count": len(evidence.replicated_specific_edges),
         "local_factor_count": len(evidence.factors),
         "e0_alternative_count": len(evidence.language.alternatives),
@@ -402,6 +404,7 @@ def run(contract_path: Path = CONTRACT) -> dict:
         ),
         "maximum_base_graph_states": max(row["base_graph_states"] for row in rows),
         "maximum_base_graph_edges": max(row["base_graph_edges"] for row in rows),
+        "maximum_bridge_walks": max(row["bridge_walk_count"] for row in rows),
         "maximum_paired_constraints": max(
             row["paired_constraint_count"] for row in rows
         ),

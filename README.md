@@ -1243,3 +1243,21 @@ as a presence generator rather than only a contraction plugin. V21i / #107 must
 first construct a pair-independent path equivalence class from the ungrouped
 read multiset. See
 `docs/kmer-sphere-v21h-plugin-merge-findings.md`.
+
+V21i–V21i3 then made E0 pair-independent: ungrouped oriented reads define the
+observed sphere carrier, replicated non-major edges define local-factor
+alternatives, and paired links only contract those alternatives. V21i3 passed
+the revealed development replay with 22 truth-observable positive cells, 100%
+conditional recovery in that observable subset, zero no-target/chimera H1, and
+no resource abstention.
+
+V21i4–V21i6 tested bounded theoretical sphere bridges for one short missing
+carrier segment. The mechanism recovered all three targeted 8–21-edge truth
+gaps while rejecting a matched 50-edge artifact and all matched no-targets.
+However, global and factor-scoped full replays both produced six resource-
+unresolved paired arms; factor scoping reduced worst runtime from 52.8 to 22.6
+seconds but remained outside the frozen 10-second envelope. Raising the filter
+budget to 300k still left two broken arms unresolved. V21i3 therefore remains
+the passing development version; the next boundary is provenance-aware
+prefix/bridge/suffix state quotienting, not a larger state budget. See
+`docs/kmer-sphere-v21i4-v21i6-bounded-bridge-findings.md`.
