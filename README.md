@@ -1191,3 +1191,16 @@ emitted a unique identity. This establishes overlap compatibility as a real
 equivalence-class contraction operation; discovering source-disjoint overlapping
 factor covers from actual paired reads is the next boundary. V21g remains sealed.
 See `docs/kmer-sphere-v21f6e-offset-contraction-findings.md`.
+
+V21f6f connected that contraction mechanism to ungrouped paired reads. Four
+materialized molecules generated six quality-aware pairwise pathlet proposals;
+the new exact bounded organizer retained all three maximal two-factor matchings
+that used every molecule once and formed connected sphere-path intervals. Every
+matching retained truth, excluded major, and reduced its standalone offset state
+product to 9.1%–9.4%, without hardening, reference candidates, rank selection,
+or a unique call. A three-molecule proposal triangle emitted no independent set,
+disjoint path intervals did not combine, and exact duplicates were collapsed
+before matching. These alternatives are competing explanations, not independent
+votes; unifying their matching-specific path equivalences as an outer union is
+the next representation boundary. V21g remains sealed. See
+`docs/kmer-sphere-v21f6f-independent-factor-sets-findings.md`.
