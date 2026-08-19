@@ -1312,3 +1312,16 @@ the state-sharing boundary but is not yet genome-disjoint functionally
 qualified. The next development boundary is a non-path-creating denoise opinion
 plus a separate E0 observability audit. See
 `docs/kmer-sphere-v21k-genome-disjoint-qualification-findings.md`.
+
+V21l implements that denoise boundary as joint error-versus-minor-path inference,
+not destructive read cleanup. On a frozen seven-case mechanism panel, isolated
+Q27 7:2 bubbles—including the two V21k false H1 mechanisms and an evidence-matched
+true SNP—remained unresolved and emitted no presence. Three bubbles linked by
+the same molecules produced +14.22 log evidence for a biological path; two
+distant bubbles linked by two paired observations produced +6.56; matched
+unlinked bubbles produced no presence; and a Q10 bubble was error-favoring at
+-12.57. Every invariant gate passed with no path creation, candidate enumeration,
+or rank pruning. This authorizes development-only merge-barrier integration,
+followed by extraction auditing on real E0 evidence; it does not repair V21k or
+qualify the caller. See
+`docs/kmer-sphere-v21l-joint-bubble-inference-findings.md`.

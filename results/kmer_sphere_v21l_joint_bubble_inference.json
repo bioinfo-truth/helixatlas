@@ -1,0 +1,335 @@
+{
+  "checks": {
+    "all_expected_event_opinions": true,
+    "all_expected_presence_relations": true,
+    "event_state_bound": true,
+    "no_paths_created": true,
+    "no_rank_pruning": true,
+    "order_invariant": true,
+    "output_is_input_subset": true,
+    "unresolved_preserved": true,
+    "zero_reference_candidates": true
+  },
+  "contract_sha256": "777611416d092c613ab430b10c897fb32cd6567ed2d843aecc073a86323b8eee",
+  "decision": "authorize_development_merge_barrier_integration",
+  "experiment": "v21l_joint_sphere_bubble_inference",
+  "inference_class": "outcome_informed_targeted_mechanism_not_qualification",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/111",
+  "passed": true,
+  "rows": [
+    {
+      "audit": {
+        "biological_relation_count": 0,
+        "error_model": "quality-calibrated same-substitution binomial",
+        "event_count": 1,
+        "minor_model": "shared-abundance beta-binomial per explicit path relation",
+        "pair_links_create_events": false,
+        "paths_created": false,
+        "rank_pruning_used": false,
+        "reference_candidate_count": 0,
+        "relation_count": 1,
+        "single_bubble_presence_allowed": false,
+        "status": "joint_error_path_opinions",
+        "unresolved_events_preserved": true
+      },
+      "case_id": "v21k_klebsiella_single_error",
+      "event_count": 1,
+      "event_opinions": {
+        "kpn:G369A": "unresolved"
+      },
+      "expected_event_opinions": {
+        "kpn:G369A": "unresolved"
+      },
+      "expected_presence_supported_relation_ids": [],
+      "order_invariant": true,
+      "output_is_input_subset": true,
+      "path_explanations": [
+        {
+          "eligible_linkage": false,
+          "event_ids": [
+            "kpn:G369A"
+          ],
+          "log_bayes_with_prior": -2.9699608258423247,
+          "opinion": "unresolved",
+          "paired_link_count": 2,
+          "relation_id": "kpn:placement",
+          "shared_molecule_count": 0
+        }
+      ],
+      "paths_created": false,
+      "presence_supported_relation_ids": [],
+      "standalone_scores": {
+        "kpn:G369A": -4.969960825842325
+      },
+      "unresolved_preserved": true
+    },
+    {
+      "audit": {
+        "biological_relation_count": 0,
+        "error_model": "quality-calibrated same-substitution binomial",
+        "event_count": 1,
+        "minor_model": "shared-abundance beta-binomial per explicit path relation",
+        "pair_links_create_events": false,
+        "paths_created": false,
+        "rank_pruning_used": false,
+        "reference_candidate_count": 0,
+        "relation_count": 1,
+        "single_bubble_presence_allowed": false,
+        "status": "joint_error_path_opinions",
+        "unresolved_events_preserved": true
+      },
+      "case_id": "v21k_salmonella_single_error",
+      "event_count": 1,
+      "event_opinions": {
+        "sen:single": "unresolved"
+      },
+      "expected_event_opinions": {
+        "sen:single": "unresolved"
+      },
+      "expected_presence_supported_relation_ids": [],
+      "order_invariant": true,
+      "output_is_input_subset": true,
+      "path_explanations": [
+        {
+          "eligible_linkage": false,
+          "event_ids": [
+            "sen:single"
+          ],
+          "log_bayes_with_prior": -2.7883045777554543,
+          "opinion": "unresolved",
+          "paired_link_count": 2,
+          "relation_id": "sen:placement",
+          "shared_molecule_count": 0
+        }
+      ],
+      "paths_created": false,
+      "presence_supported_relation_ids": [],
+      "standalone_scores": {
+        "sen:single": -4.788304577755454
+      },
+      "unresolved_preserved": true
+    },
+    {
+      "audit": {
+        "biological_relation_count": 0,
+        "error_model": "quality-calibrated same-substitution binomial",
+        "event_count": 1,
+        "minor_model": "shared-abundance beta-binomial per explicit path relation",
+        "pair_links_create_events": false,
+        "paths_created": false,
+        "rank_pruning_used": false,
+        "reference_candidate_count": 0,
+        "relation_count": 0,
+        "single_bubble_presence_allowed": false,
+        "status": "joint_error_path_opinions",
+        "unresolved_events_preserved": true
+      },
+      "case_id": "matched_true_single_snp",
+      "event_count": 1,
+      "event_opinions": {
+        "true:single": "unresolved"
+      },
+      "expected_event_opinions": {
+        "true:single": "unresolved"
+      },
+      "expected_presence_supported_relation_ids": [],
+      "order_invariant": true,
+      "output_is_input_subset": true,
+      "path_explanations": [],
+      "paths_created": false,
+      "presence_supported_relation_ids": [],
+      "standalone_scores": {
+        "true:single": -4.969960825842325
+      },
+      "unresolved_preserved": true
+    },
+    {
+      "audit": {
+        "biological_relation_count": 1,
+        "error_model": "quality-calibrated same-substitution binomial",
+        "event_count": 3,
+        "minor_model": "shared-abundance beta-binomial per explicit path relation",
+        "pair_links_create_events": false,
+        "paths_created": false,
+        "rank_pruning_used": false,
+        "reference_candidate_count": 0,
+        "relation_count": 1,
+        "single_bubble_presence_allowed": false,
+        "status": "joint_error_path_opinions",
+        "unresolved_events_preserved": true
+      },
+      "case_id": "three_molecule_linked_bubbles",
+      "event_count": 3,
+      "event_opinions": {
+        "local:e0": "biological_path",
+        "local:e1": "biological_path",
+        "local:e2": "biological_path"
+      },
+      "expected_event_opinions": {
+        "local:e0": "biological_path",
+        "local:e1": "biological_path",
+        "local:e2": "biological_path"
+      },
+      "expected_presence_supported_relation_ids": [
+        "local:path"
+      ],
+      "order_invariant": true,
+      "output_is_input_subset": true,
+      "path_explanations": [
+        {
+          "eligible_linkage": true,
+          "event_ids": [
+            "local:e0",
+            "local:e1",
+            "local:e2"
+          ],
+          "log_bayes_with_prior": 14.221343935732165,
+          "opinion": "biological_path",
+          "paired_link_count": 0,
+          "relation_id": "local:path",
+          "shared_molecule_count": 2
+        }
+      ],
+      "paths_created": false,
+      "presence_supported_relation_ids": [
+        "local:path"
+      ],
+      "standalone_scores": {
+        "local:e0": -4.969960825842325,
+        "local:e1": -4.969960825842325,
+        "local:e2": -4.969960825842325
+      },
+      "unresolved_preserved": true
+    },
+    {
+      "audit": {
+        "biological_relation_count": 1,
+        "error_model": "quality-calibrated same-substitution binomial",
+        "event_count": 2,
+        "minor_model": "shared-abundance beta-binomial per explicit path relation",
+        "pair_links_create_events": false,
+        "paths_created": false,
+        "rank_pruning_used": false,
+        "reference_candidate_count": 0,
+        "relation_count": 1,
+        "single_bubble_presence_allowed": false,
+        "status": "joint_error_path_opinions",
+        "unresolved_events_preserved": true
+      },
+      "case_id": "two_distant_pair_linked_bubbles",
+      "event_count": 2,
+      "event_opinions": {
+        "paired:left": "biological_path",
+        "paired:right": "biological_path"
+      },
+      "expected_event_opinions": {
+        "paired:left": "biological_path",
+        "paired:right": "biological_path"
+      },
+      "expected_presence_supported_relation_ids": [
+        "paired:path"
+      ],
+      "order_invariant": true,
+      "output_is_input_subset": true,
+      "path_explanations": [
+        {
+          "eligible_linkage": true,
+          "event_ids": [
+            "paired:left",
+            "paired:right"
+          ],
+          "log_bayes_with_prior": 6.560603613420401,
+          "opinion": "biological_path",
+          "paired_link_count": 2,
+          "relation_id": "paired:path",
+          "shared_molecule_count": 0
+        }
+      ],
+      "paths_created": false,
+      "presence_supported_relation_ids": [
+        "paired:path"
+      ],
+      "standalone_scores": {
+        "paired:left": -4.969960825842325,
+        "paired:right": -4.969960825842325
+      },
+      "unresolved_preserved": true
+    },
+    {
+      "audit": {
+        "biological_relation_count": 0,
+        "error_model": "quality-calibrated same-substitution binomial",
+        "event_count": 3,
+        "minor_model": "shared-abundance beta-binomial per explicit path relation",
+        "pair_links_create_events": false,
+        "paths_created": false,
+        "rank_pruning_used": false,
+        "reference_candidate_count": 0,
+        "relation_count": 0,
+        "single_bubble_presence_allowed": false,
+        "status": "joint_error_path_opinions",
+        "unresolved_events_preserved": true
+      },
+      "case_id": "three_unlinked_bubbles",
+      "event_count": 3,
+      "event_opinions": {
+        "unlinked:e0": "unresolved",
+        "unlinked:e1": "unresolved",
+        "unlinked:e2": "unresolved"
+      },
+      "expected_event_opinions": {
+        "unlinked:e0": "unresolved",
+        "unlinked:e1": "unresolved",
+        "unlinked:e2": "unresolved"
+      },
+      "expected_presence_supported_relation_ids": [],
+      "order_invariant": true,
+      "output_is_input_subset": true,
+      "path_explanations": [],
+      "paths_created": false,
+      "presence_supported_relation_ids": [],
+      "standalone_scores": {
+        "unlinked:e0": -4.969960825842325,
+        "unlinked:e1": -4.969960825842325,
+        "unlinked:e2": -4.969960825842325
+      },
+      "unresolved_preserved": true
+    },
+    {
+      "audit": {
+        "biological_relation_count": 0,
+        "error_model": "quality-calibrated same-substitution binomial",
+        "event_count": 1,
+        "minor_model": "shared-abundance beta-binomial per explicit path relation",
+        "pair_links_create_events": false,
+        "paths_created": false,
+        "rank_pruning_used": false,
+        "reference_candidate_count": 0,
+        "relation_count": 0,
+        "single_bubble_presence_allowed": false,
+        "status": "joint_error_path_opinions",
+        "unresolved_events_preserved": true
+      },
+      "case_id": "low_quality_single_error",
+      "event_count": 1,
+      "event_opinions": {
+        "lowq:single": "error"
+      },
+      "expected_event_opinions": {
+        "lowq:single": "error"
+      },
+      "expected_presence_supported_relation_ids": [],
+      "order_invariant": true,
+      "output_is_input_subset": true,
+      "path_explanations": [],
+      "paths_created": false,
+      "presence_supported_relation_ids": [],
+      "standalone_scores": {
+        "lowq:single": -12.566096441241925
+      },
+      "unresolved_preserved": true
+    }
+  ],
+  "schema_version": 1,
+  "status": "targeted_mechanism_complete"
+}
