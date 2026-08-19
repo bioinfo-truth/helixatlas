@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "experiment": "v21h2_equivalent_offset_state_compression",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/106",
+  "status": "frozen_before_paired_v21h1_development_replay",
+  "preregistration": "docs/kmer-sphere-v21h2-equivalent-state-compression-preregistration.md",
+  "development_accessions": [
+    "GCF_009493705.1",
+    "GCF_019249765.2",
+    "GCF_026015265.1",
+    "GCF_032450655.1",
+    "GCF_051861795.1",
+    "GCF_949820605.1"
+  ],
+  "reserved_heldout_accessions": [
+    "GCF_009494035.1",
+    "GCF_024329865.1",
+    "GCF_036938015.1",
+    "GCF_040097505.1",
+    "GCF_052064705.1",
+    "GCF_949820615.1"
+  ],
+  "locked_slice": {
+    "geometries": ["gapped_narrow", "gapped_wide"],
+    "insert_mean": 420,
+    "narrow_insert_sd": 15,
+    "wide_insert_sd": 60,
+    "read_length": 150,
+    "alternate_depth": 4.0,
+    "dominant_depth": 10.0,
+    "error_rate": 0.002,
+    "path_start": 120,
+    "path_end": 480,
+    "contexts": ["substitution", "tandem_repeat", "donor_segment"],
+    "sample_types": ["two_strain", "no_target"],
+    "technical_seed": 2026081917
+  },
+  "caller": {
+    "plugin_round": "same-snapshot opinions followed by one merge barrier",
+    "offset_representation": "identical positioned pathlet potentials collapse before the offset bound",
+    "two_factor_representation": "exact run-length encoded retained start relation",
+    "factor_set_config": {
+      "minimum_factors_per_set": 2,
+      "maximum_input_factors": 64,
+      "maximum_candidate_subsets": 100000,
+      "maximum_factor_sets": 512,
+      "maximum_pair_comparisons": 2000,
+      "maximum_pairwise_candidate_states": 100000
+    },
+    "joint_component_log_weight_drop": 2.0,
+    "maximum_pair_witnesses": 2000,
+    "maximum_offsets_per_read_pair": 12,
+    "maximum_retained_states_per_component": 20000,
+    "rank_pruning": false,
+    "presence_rule_under_audit": "legacy minimum source-disjoint two-factor witness union"
+  },
+  "gates": {
+    "minimum_wide_pairing_gain": 0.05,
+    "minimum_narrow_pairing_gain": 0.05,
+    "minimum_context_pairing_delta": 0.0,
+    "maximum_no_target_h1_rate": 0.02,
+    "maximum_resource_bound": 0,
+    "maximum_rank_pruning": 0,
+    "maximum_reference_candidates": 0,
+    "maximum_source_reuse_violations": 0,
+    "maximum_cell_runtime_seconds": 10.0,
+    "maximum_peak_rss_gib": 2.0
+  },
+  "source_artifact_sha256": {
+    "helixatlas_path/path_language.py": "d380affdfd6977c92544e32abc6fe61ff5801098e12426d9281e56b6ecce7340",
+    "helixatlas_path/factor_sets.py": "631bfb6cbb231414bc1145952e08f0bc19f9a97bc20da354e0db81b7a9f3cb92",
+    "helixatlas_path/pathlet_denoise.py": "9cbcc25bed7d06a9a39dd9088891e5c084fe7e088037135635dbe10914810991",
+    "helixatlas_path/joint_equivalence.py": "ffbe0f106a99120b778abb71ba027c703d297907b7a82341317388c96d8af4a7",
+    "kmer_sphere_v21f6h_implicit_witness.py": "bd183a70ad8d5c01d8d01a3e6ac9c0a6d5c6bc0145ad4220df4b2a0923256c0e",
+    "kmer_sphere_v21h_plugin_merge_audit.py": "d4e767a9b31e85d1fe8932ebe4e94405d07c893e21393402d4e90fff01293d2e",
+    "results/kmer_sphere_v21h_plugin_merge_audit.json": "a8ab7e0f1e0d314b4b184f442a4466989bc4a57453382d4496f6da96d94e5e8e",
+    "results/kmer_sphere_v21b_observable_benchmark_contract.json": "50cfa6f1f6c222c385ba186aaf43d6fd01ca32b5ae565ed9967467cce6937477",
+    "results/kmer_sphere_v21f3_pair_constraint_development.json": "72ed056ad25684aae665c665d5bd2b41c309c345cacbb5b9119dcc983e98864c",
+    "results/kmer_sphere_v21f3_pair_constraint_contract.json": "5e8bf4701475a56aad89b3e999a040a5918272061d468d7b0f9e9fcc918439df"
+  },
+  "caller_input_excludes": [
+    "truth_sequence",
+    "source_label",
+    "sample_type",
+    "fragment_origin",
+    "reference_candidate_sequences",
+    "reserved_heldout_genomes"
+  ],
+  "stopping_rule": "publish every failed gate without threshold repair; a pass only authorizes a new genome-disjoint requalification design"
+}

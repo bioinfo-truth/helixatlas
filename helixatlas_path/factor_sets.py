@@ -20,6 +20,8 @@ from .path_language import (
     PathLanguage,
     PathletLikelihoodFactor,
     PathletLikelihoodPlugin,
+    merge_constraint_opinions,
+    publish_constraint_opinions,
 )
 from .joint_equivalence import (
     JointEquivalenceConfig,
@@ -527,8 +529,15 @@ def infer_factor_set_union_equivalence(
 
     alternatives = []
     state_hashes = []
+    merge_audits = []
     for factor_set in discovery.factor_sets:
-        selected, plugin_audit = factor_set.plugin().apply(language)
+        opinions = publish_constraint_opinions(
+            language, (factor_set.plugin(),)
+        )
+        selected, merge_audit = merge_constraint_opinions(language, opinions)
+        plugin_audit = opinions[0].result
+        if plugin_audit is None:
+            raise RuntimeError("factor-set plugin did not publish an audit")
         if plugin_audit.membership_changed:
             raise RuntimeError("soft factor set changed hard language membership")
         equivalence = infer_joint_path_equivalence(selected, config)
@@ -549,6 +558,7 @@ def infer_factor_set_union_equivalence(
             )
         alternatives.append(equivalence)
         state_hashes.append(selected.state_sha256)
+        merge_audits.append(merge_audit.to_dict())
 
     marginal = tuple(
         "".join(
@@ -574,6 +584,7 @@ def infer_factor_set_union_equivalence(
         {
             "alternative_count": len(alternatives),
             "matching_state_sha256": state_hashes,
+            "plugin_merge_audits": merge_audits,
             "rank_pruning_used": False,
             "evidence_weights_combined_across_alternatives": False,
             "language_membership_unchanged": all(
@@ -642,6 +653,7 @@ def infer_minimum_pair_witness_union(
 
     alternatives = []
     identifiers = []
+    merge_audits = []
     for first, second in selected:
         factor_ids = (first.constraint_id, second.constraint_id)
         digest = hashlib.sha256(json.dumps(
@@ -651,7 +663,13 @@ def infer_minimum_pair_witness_union(
             plugin_id=f"minimum-pair-witness:{digest}",
             factors=(first, second),
         )
-        selected_language, audit = plugin.apply(language)
+        opinions = publish_constraint_opinions(language, (plugin,))
+        selected_language, merge_audit = merge_constraint_opinions(
+            language, opinions
+        )
+        audit = opinions[0].result
+        if audit is None:
+            raise RuntimeError("pair-witness plugin did not publish an audit")
         if audit.membership_changed:
             raise RuntimeError("soft pair witness changed language membership")
         equivalence = infer_joint_path_equivalence(selected_language, config)
@@ -671,6 +689,7 @@ def infer_minimum_pair_witness_union(
             )
         alternatives.append(equivalence)
         identifiers.append(f"minimum-pair-witness:{digest}")
+        merge_audits.append(merge_audit.to_dict())
 
     marginal = tuple(
         "".join(
@@ -696,6 +715,14 @@ def infer_minimum_pair_witness_union(
         {
             "alternative_count": len(alternatives),
             "minimum_factors_per_witness": 2,
+            "plugin_merge_audits": merge_audits,
+            "all_plugin_inputs_match": all(
+                row["input_state_sha256"] == language.state_sha256
+                for row in merge_audits
+            ),
+            "all_outputs_are_input_subsets": all(
+                row["output_is_input_subset"] for row in merge_audits
+            ),
             "maximal_matching_extensions_materialized": False,
             "rank_pruning_used": False,
             "evidence_weights_combined_across_alternatives": False,

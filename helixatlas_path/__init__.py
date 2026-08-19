@@ -94,6 +94,8 @@ from .conditional_paths import (
 from .path_language import (
     BaseConstraintPlugin,
     BaseSetConstraint,
+    ConstraintMergeResult,
+    ConstraintOpinion,
     ConstraintResult,
     FragmentGeometryPlugin,
     FragmentIntervalConstraint,
@@ -109,7 +111,9 @@ from .path_language import (
     SoftEvidencePlugin,
     apply_constraint_plugins,
     certify_plugin_order_invariance,
+    merge_constraint_opinions,
     plugins_from_conditional_class,
+    publish_constraint_opinions,
 )
 from .residual_pathlets import (
     ResidualPathletDiscovery,
@@ -167,6 +171,8 @@ __all__ = [
     "BaseSetConstraint",
     "OrderedPathletConstraint",
     "FragmentIntervalConstraint",
+    "ConstraintOpinion",
+    "ConstraintMergeResult",
     "ConstraintResult",
     "ResidualPathletDiscovery",
     "ResidualPathletDiscoveryConfig",
@@ -247,6 +253,8 @@ __all__ = [
     "sequence_is_compatible",
     "apply_constraint_plugins",
     "certify_plugin_order_invariance",
+    "publish_constraint_opinions",
+    "merge_constraint_opinions",
     "plugins_from_conditional_class",
     "discover_replicated_residual_pathlets",
     "discover_quality_aware_pathlet_factors",

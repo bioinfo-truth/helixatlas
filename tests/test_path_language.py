@@ -16,7 +16,9 @@ from helixatlas_path import (
     SoftEvidencePlugin,
     apply_constraint_plugins,
     certify_plugin_order_invariance,
+    merge_constraint_opinions,
     plugins_from_conditional_class,
+    publish_constraint_opinions,
 )
 
 
@@ -43,6 +45,66 @@ class PathLanguageTests(unittest.TestCase):
         self.assertEqual(certificate["order_count"], 6)
         self.assertTrue(certificate["membership_order_invariant"])
         self.assertTrue(certificate["state_order_invariant"])
+
+    def test_plugins_publish_against_one_snapshot_then_merge_once(self) -> None:
+        opinions = publish_constraint_opinions(
+            self.initial, (self.base, self.paired, self.soft)
+        )
+
+        self.assertEqual(
+            {row.input_state_sha256 for row in opinions},
+            {self.initial.state_sha256},
+        )
+        self.assertEqual(opinions[1].constraint_mode, "soft")
+        self.assertEqual(opinions[1].evidence_ids, ("fragment:1",))
+        self.assertEqual(opinions[1].status, "informative")
+        merged, audit = merge_constraint_opinions(self.initial, opinions)
+        legacy, _ = apply_constraint_plugins(
+            self.initial, (self.base, self.paired, self.soft)
+        )
+
+        self.assertEqual(merged.membership_sha256, legacy.membership_sha256)
+        self.assertEqual(merged.state_sha256, legacy.state_sha256)
+        self.assertTrue(audit.output_is_input_subset)
+        self.assertEqual(
+            audit.plugin_ids, ("bases", "paired", "quality")
+        )
+        self.assertEqual(len(merged.provenance), 3)
+
+    def test_merge_rejects_stale_opinion(self) -> None:
+        opinions = publish_constraint_opinions(self.initial, (self.base,))
+        changed, _ = apply_constraint_plugins(self.initial, (self.soft,))
+
+        with self.assertRaisesRegex(ValueError, "stale plugin opinion"):
+            merge_constraint_opinions(changed, opinions)
+
+    def test_independent_conflicts_are_exposed_only_at_merge_barrier(self) -> None:
+        first = BaseConstraintPlugin("first", ("A", *(["ACGT"] * 7)))
+        second = BaseConstraintPlugin("second", ("C", *(["ACGT"] * 7)))
+        opinions = publish_constraint_opinions(
+            self.initial, (first, second)
+        )
+
+        self.assertTrue(all(row.status == "informative" for row in opinions))
+        merged, audit = merge_constraint_opinions(self.initial, opinions)
+        self.assertTrue(merged.is_empty)
+        self.assertTrue(audit.empty_after)
+        self.assertEqual(
+            set(audit.conflict_constraint_ids), {"first", "second"}
+        )
+
+    def test_opinion_order_does_not_change_merged_semantics(self) -> None:
+        opinions = publish_constraint_opinions(
+            self.initial, (self.base, self.paired, self.soft)
+        )
+        forward, first = merge_constraint_opinions(self.initial, opinions)
+        reverse, second = merge_constraint_opinions(
+            self.initial, tuple(reversed(opinions))
+        )
+
+        self.assertEqual(forward.membership_sha256, reverse.membership_sha256)
+        self.assertEqual(forward.state_sha256, reverse.state_sha256)
+        self.assertEqual(first, second)
 
     def test_reapplying_plugin_is_idempotent(self) -> None:
         once, _ = apply_constraint_plugins(self.initial, (self.base,))

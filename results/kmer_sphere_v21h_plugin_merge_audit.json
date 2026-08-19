@@ -1,0 +1,189 @@
+{
+  "checks": {
+    "architecture_contract": true,
+    "merged_outputs_are_subsets": true,
+    "narrow_context_nonregression": true,
+    "narrow_pairing_gain": true,
+    "no_rank_pruning": true,
+    "no_resource_bound": false,
+    "no_source_reuse": true,
+    "no_target_safety": true,
+    "plugin_inputs_match": true,
+    "reserved_heldout_sealed": true,
+    "rss": true,
+    "runtime": true,
+    "wide_context_nonregression": true,
+    "wide_pairing_gain": true,
+    "zero_reference_candidates": true
+  },
+  "contract_sha256": "75f07b80b75932b0f7d6e2563ebc8d171347801b064f10ff1b916bde83996478",
+  "decision": "retain_v19_and_repair_pair_independent_path_input",
+  "experiment": "v21h_plugin_opinion_merge_boundary_development",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/106",
+  "passed": false,
+  "reserved_heldout_opened": false,
+  "row_count": 144,
+  "rows_sha256": "975e2b69188645f7c7675d5a4e13e1dbd9fbe9f1864e23e572b204daddfa754c",
+  "schema_version": 1,
+  "status": "completed_development_audit",
+  "summary": {
+    "all_emitted_outputs_are_input_subsets": true,
+    "all_emitted_plugin_inputs_match": true,
+    "all_input_languages_accept_truth": true,
+    "architecture": {
+      "checks": {
+        "joint_conflict_explicit": true,
+        "merge_subset_certificate": true,
+        "merged_output_is_input_subset": true,
+        "paired_does_not_create_members": true,
+        "paired_provenance_retained": true,
+        "plugin_order_invariant": true,
+        "same_input_snapshot": true,
+        "stale_opinion_rejected": true
+      },
+      "input_member_count": 256,
+      "merge": {
+        "conflict_constraint_ids": [],
+        "empty_after": false,
+        "input_membership_sha256": "f5e4471a68a74b67ff3db61ccea193fed583e50228bec0c8e2141af2003f578b",
+        "input_state_sha256": "97e8d7a210d4f2a430ae7ff12004dc6b946de7c24bad7f51e11bb37685aff1e5",
+        "membership_changed": true,
+        "output_is_input_subset": true,
+        "output_membership_sha256": "e4717ecbed4460d1660492aac0ccb1f2f36e9e5556f83528a395f195064e6400",
+        "output_state_sha256": "de9daedf119b93440f04eea9e73f40639ab6c02034fa4e82ae6bf10bd7eae017",
+        "plugin_ids": [
+          "local-path",
+          "paired-link",
+          "quality"
+        ],
+        "state_changed": true
+      },
+      "opinions": [
+        {
+          "conflict_constraint_ids": [],
+          "constraint_ids": [
+            "local-path"
+          ],
+          "constraint_mode": "hard",
+          "empty_proposal": false,
+          "evidence_ids": [],
+          "input_membership_sha256": "f5e4471a68a74b67ff3db61ccea193fed583e50228bec0c8e2141af2003f578b",
+          "input_state_sha256": "97e8d7a210d4f2a430ae7ff12004dc6b946de7c24bad7f51e11bb37685aff1e5",
+          "plugin_id": "local-path",
+          "plugin_kind": "hard_base_filter",
+          "proposed_membership_sha256": "4c3c001f869078218826328cbcb9626c0b1392ed30f292fc89b3bc29c6ef515e",
+          "proposed_state_sha256": "4d04b3456575a113d16c04f80bdd945a37bf0e3928e9e59c9f32ed3996e42861",
+          "status": "informative"
+        },
+        {
+          "conflict_constraint_ids": [],
+          "constraint_ids": [
+            "fragment:1"
+          ],
+          "constraint_mode": "soft",
+          "empty_proposal": false,
+          "evidence_ids": [
+            "pair:1"
+          ],
+          "input_membership_sha256": "f5e4471a68a74b67ff3db61ccea193fed583e50228bec0c8e2141af2003f578b",
+          "input_state_sha256": "97e8d7a210d4f2a430ae7ff12004dc6b946de7c24bad7f51e11bb37685aff1e5",
+          "plugin_id": "paired-link",
+          "plugin_kind": "paired_pathlet_filter",
+          "proposed_membership_sha256": "070d807a3c1dd6df2948e56c79c916c28481dc5ad384ba1610f42e5ef5b37d87",
+          "proposed_state_sha256": "4fdf3bf9b22e4ce59dd1547a1ba9e1d0e02f9832ee4c69fe138351e211ffe15f",
+          "status": "informative"
+        },
+        {
+          "conflict_constraint_ids": [],
+          "constraint_ids": [
+            "quality"
+          ],
+          "constraint_mode": "soft",
+          "empty_proposal": false,
+          "evidence_ids": [],
+          "input_membership_sha256": "f5e4471a68a74b67ff3db61ccea193fed583e50228bec0c8e2141af2003f578b",
+          "input_state_sha256": "97e8d7a210d4f2a430ae7ff12004dc6b946de7c24bad7f51e11bb37685aff1e5",
+          "plugin_id": "quality",
+          "plugin_kind": "soft_evidence",
+          "proposed_membership_sha256": "f5e4471a68a74b67ff3db61ccea193fed583e50228bec0c8e2141af2003f578b",
+          "proposed_state_sha256": "a3687560f91a8e1f8f7abf4b78ff194e99a8445ac2ece7c3a93f9d36165a342d",
+          "status": "informative"
+        }
+      ],
+      "order_count": 6,
+      "output_member_count": 16,
+      "passed": true
+    },
+    "cells": 72,
+    "input_language_status_counts": {
+      "conditional": 72
+    },
+    "maximum_cell_runtime_seconds": 5.55939904099796,
+    "narrow": {
+      "broken_recovery": 0.16666666666666666,
+      "contexts": {
+        "donor_segment": {
+          "broken_recovery": 0.16666666666666666,
+          "correct_recovery": 0.5,
+          "delta": 0.33333333333333337
+        },
+        "substitution": {
+          "broken_recovery": 0.3333333333333333,
+          "correct_recovery": 0.6666666666666666,
+          "delta": 0.3333333333333333
+        },
+        "tandem_repeat": {
+          "broken_recovery": 0.0,
+          "correct_recovery": 0.3333333333333333,
+          "delta": 0.3333333333333333
+        }
+      },
+      "correct_recovery": 0.5,
+      "delta": 0.33333333333333337,
+      "no_target_h1_rate": 0.0,
+      "resource_bound_arms": 2,
+      "status_counts": {
+        "minimum_pair_witness_union": 15,
+        "no_independent_overlap_set": 15,
+        "no_pairwise_pathlet_factor": 40,
+        "resource_bound_exceeded": 2
+      }
+    },
+    "peak_rss_gib": 0.3648681640625,
+    "rank_pruning": 0,
+    "reference_candidate_count": 0,
+    "resource_bound_arms": 10,
+    "rows": 144,
+    "source_reuse_violations": 0,
+    "wide": {
+      "broken_recovery": 0.16666666666666666,
+      "contexts": {
+        "donor_segment": {
+          "broken_recovery": 0.3333333333333333,
+          "correct_recovery": 0.3333333333333333,
+          "delta": 0.0
+        },
+        "substitution": {
+          "broken_recovery": 0.0,
+          "correct_recovery": 0.16666666666666666,
+          "delta": 0.16666666666666666
+        },
+        "tandem_repeat": {
+          "broken_recovery": 0.16666666666666666,
+          "correct_recovery": 0.16666666666666666,
+          "delta": 0.0
+        }
+      },
+      "correct_recovery": 0.2222222222222222,
+      "delta": 0.05555555555555555,
+      "no_target_h1_rate": 0.0,
+      "resource_bound_arms": 8,
+      "status_counts": {
+        "minimum_pair_witness_union": 7,
+        "no_independent_overlap_set": 15,
+        "no_pairwise_pathlet_factor": 42,
+        "resource_bound_exceeded": 8
+      }
+    }
+  }
+}
