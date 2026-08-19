@@ -1,0 +1,17 @@
+{
+  "classification": "aggregation_key_name_typo_after_all_frozen_cells_completed",
+  "contract_threshold_changed": false,
+  "error": {
+    "exception": "KeyError",
+    "failing_reference": "gates[maximum_no_target_false_alternate]",
+    "frozen_contract_key": "maximum_short_no_target_false_alternate",
+    "location": "kmer_sphere_v21g_heldout_qualification.py:506"
+  },
+  "heldout_summary_inspected_before_correction": false,
+  "methodological_change": false,
+  "original_contract_sha256": "1088d3e65ffd06da1cf8da8bc92a2634ab13eb8f38cd956ec69474e497cb1154",
+  "original_runner_sha256": "7cb94f583b2dac317cbb87bfd538c754d4e9ee0eb096a48e8fe2339505c16206",
+  "permitted_correction": "replace only the nonexistent aggregation lookup with the existing frozen key; rerun identical deterministic simulation and caller because rows were not persisted before aggregation",
+  "schema_version": 1,
+  "threshold_repair": false
+}

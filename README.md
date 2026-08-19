@@ -1204,3 +1204,28 @@ before matching. These alternatives are competing explanations, not independent
 votes; unifying their matching-specific path equivalences as an outer union is
 the next representation boundary. V21g remains sealed. See
 `docs/kmer-sphere-v21f6f-independent-factor-sets-findings.md`.
+
+V21f6g–V21f6i completed the long-path calibration required by #35. The final
+caller represents presence as the outer union of every minimum source-disjoint,
+overlapping two-factor witness, never sums alternative matching weights, caches
+per-molecule placement models, and solves two-factor placement products exactly
+with vectorized scoring. On a frozen six-genome development slice it recovered
+truth-containing H1 in 55.6% of correct-link cells versus 16.7% with broken
+links (+38.9 points), with 0 no-target H1, no resource abstention, 8.22-second
+maximum cell time, and 0.347 GiB RSS. This passed every calibration gate and
+authorized the one-time V21g reveal. See
+`docs/kmer-sphere-v21f6i-vectorized-witness-findings.md`.
+
+V21g then opened the six genome-disjoint reserved genomes exactly once. The
+core local caller generalized: complete-observability exact recovery was 86.3%
+(minimum genome 77.8%), natural-sampling exact was 79.6%, short and long
+no-target rates were 0, nearest-outside target confusion was 0, and chimera H1
+was 0. Under the calibrated narrow insert distribution, correct links recovered
+50.0% versus 16.7% for broken links (+33.3 points; exact genome-clustered
+one-sided p=0.03125). However, gapped-wide inserts reversed the effect (27.8%
+versus 38.9%) and produced five explicit resource abstentions. V21g therefore
+fails 2 of 21 conjunctive gates: V19 remains the production baseline and V22
+remains blocked. The heldout panel is consumed; the next development boundary
+is fragment-likelihood-aware wide-insert equivalence, followed by a new
+genome-disjoint panel rather than reuse of V21g. See
+`docs/kmer-sphere-v21g-heldout-qualification-findings.md`.
