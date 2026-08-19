@@ -64,12 +64,18 @@
     "path_end": 480,
     "path_start": 120
   },
+  "pre_outcome_audit_repair": {
+    "algorithm_or_gate_changed": false,
+    "failure": "ObservedFactorPathlet JSON serialization",
+    "original_freeze_commit": "ef0908c",
+    "target_outcomes_reached": false
+  },
   "schema_version": 1,
   "source_artifact_sha256": {
     "docs/kmer-sphere-v21o-observed-path-cover-preregistration.md": "7c8bef1a8fd1a9ffa0984d8f4ea8709ba49466427618edd8c01c639fc1b749e0",
     "helixatlas_path/resolution_equivalence.py": "5e790dfbaf9f36a127ef387a59c0ad4115863788cd1f15c3376f3627ddd58d33",
-    "helixatlas_path/sphere_bubble_extraction.py": "627313f11f8ad1096ad1b862602c819f3d2bea84362ddce64247959ad9271302",
-    "kmer_sphere_v21o_observed_path_cover.py": "19fb0910436a8d78671f7232c8ba71496b59c117d1f9e73e7a8015a704d2abfa",
+    "helixatlas_path/sphere_bubble_extraction.py": "555ba6260c0c47e2a654816807acd80d310e682a33348c65d0d5fb0a62577a47",
+    "kmer_sphere_v21o_observed_path_cover.py": "37856f9f8d415f983c7d347d685b26e39b6a76b68c424dded90ef2b57861026a",
     "results/kmer_sphere_v21j5_suffix_oracle_contract.json": "81467b660e098d748ca16807d0b102363b0228b6b8d2bbb2e3e35a47bb64d123",
     "results/kmer_sphere_v21j5_suffix_oracle_development.json": "5de2678eb5f9a7472d5267e069af37ae1fc7a5f819020b2e4f38eaaf87a7bf39",
     "results/kmer_sphere_v21m_real_e0_bubble_extraction.json": "22b66a6c30d40fe65b2874f242b9464c3710e746cc832220a935edfe5028a9c5",

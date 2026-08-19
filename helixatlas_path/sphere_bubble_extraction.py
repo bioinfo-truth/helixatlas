@@ -10,7 +10,7 @@ from __future__ import annotations
 import hashlib
 import json
 from collections import Counter, defaultdict
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass
 from itertools import combinations, pairwise
 
 from pilot import reverse_complement
@@ -731,7 +731,7 @@ def extract_sphere_bubble_evidence(
                     {
                         "coordinate_start": cover.coordinate_start,
                         "edge_read_support": cover.edge_read_support,
-                        "pathlets": cover.pathlets,
+                        "pathlets": [asdict(pathlet) for pathlet in cover.pathlets],
                         "complete": cover.complete,
                     }
                     for cover in row.alternatives

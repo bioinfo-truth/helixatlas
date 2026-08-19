@@ -151,6 +151,12 @@ def prepare_contract() -> dict:
         "experiment": "v21o_observed_path_cover",
         "issue": ISSUE,
         "status": "frozen_before_targeted_outcomes",
+        "pre_outcome_audit_repair": {
+            "original_freeze_commit": "ef0908c",
+            "failure": "ObservedFactorPathlet JSON serialization",
+            "target_outcomes_reached": False,
+            "algorithm_or_gate_changed": False,
+        },
         "inference_class": "revealed_targeted_mechanism_study_not_qualification",
         "experimental_unit": "frozen local E0 factor component",
         "nested_observations": ["unique oriented reads", "factor edges"],
