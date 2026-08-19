@@ -252,6 +252,10 @@ def _run_arm(
         "peak_requirement_frontier_maps": result.audit[
             "peak_requirement_frontier_maps"
         ],
+        "compatibility_cache_hits": result.audit["compatibility_cache_hits"],
+        "compatibility_cache_misses": result.audit["compatibility_cache_misses"],
+        "suffix_cache_hits": result.audit["suffix_cache_hits"],
+        "suffix_cache_misses": result.audit["suffix_cache_misses"],
         "resource_unresolved": result.audit["status"] == "resource_unresolved",
         "source_reuse_violations": len(source_ids) - len(set(source_ids)),
         "rank_pruning_used": False,
@@ -413,6 +417,20 @@ def run() -> dict:
         ),
         "maximum_peak_requirement_frontier_maps": max(
             row["peak_requirement_frontier_maps"] for row in rows
+        ),
+        "maximum_compatibility_cache_hits": max(
+            row["compatibility_cache_hits"] for row in rows
+        ),
+        "total_compatibility_cache_hits": sum(
+            row["compatibility_cache_hits"] for row in rows
+        ),
+        "total_compatibility_cache_misses": sum(
+            row["compatibility_cache_misses"] for row in rows
+        ),
+        "maximum_suffix_cache_hits": max(row["suffix_cache_hits"] for row in rows),
+        "total_suffix_cache_hits": sum(row["suffix_cache_hits"] for row in rows),
+        "total_suffix_cache_misses": sum(
+            row["suffix_cache_misses"] for row in rows
         ),
         "maximum_pair_opinions": max(row["pair_opinion_count"] for row in rows),
         "maximum_local_factors": max(row["local_factor_count"] for row in rows),

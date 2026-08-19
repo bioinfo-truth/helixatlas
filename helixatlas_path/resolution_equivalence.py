@@ -130,6 +130,10 @@ class LateBoundFactorResult:
     visited_filter_states: int
     peak_path_frontier_states: int
     peak_requirement_frontier_maps: int
+    compatibility_cache_hits: int
+    compatibility_cache_misses: int
+    suffix_cache_hits: int
+    suffix_cache_misses: int
 
 
 @dataclass(frozen=True)
@@ -481,6 +485,118 @@ def _path_exists(
     return compatible
 
 
+class _SuffixFeasibilityOracle:
+    """Share exact suffix reachability across canonical requirement maps."""
+
+    def __init__(
+        self,
+        equivalence: ResolutionPathEquivalence,
+        transitions: tuple[UnresolvedTransitionClass, ...],
+        factor_edges: tuple[tuple[str, str], ...],
+    ) -> None:
+        self.equivalence = equivalence
+        self.factor_bit = {
+            edge: 1 << index for index, edge in enumerate(factor_edges)
+        }
+        self.complete_factor_mask = (1 << len(factor_edges)) - 1
+        self.observed_by_left: dict[
+            ResolutionNode, tuple[ResolutionEdge, ...]
+        ] = {
+            node: tuple(
+                edge for edge in equivalence.observed_edges if edge.left == node
+            )
+            for node in equivalence.nodes
+        }
+        self.bridge_by_left: dict[
+            ResolutionNode, tuple[UnresolvedTransitionClass, ...]
+        ] = {
+            node: tuple(row for row in transitions if row.left == node)
+            for node in equivalence.nodes
+        }
+        self.accepts = set(equivalence.accept_nodes)
+        self.memo: dict[
+            tuple[ResolutionNode, bool, int, RequirementMap], bool
+        ] = {}
+        self.cache_hits = 0
+        self.cache_misses = 0
+        self.states_by_position: Counter[int] = Counter()
+
+    def _visit(
+        self,
+        node: ResolutionNode,
+        bridge_used: bool,
+        factor_mask: int,
+        remaining: RequirementMap,
+    ) -> bool:
+        key = (node, bridge_used, factor_mask, remaining)
+        cached = self.memo.get(key)
+        if cached is not None:
+            self.cache_hits += 1
+            return cached
+        self.cache_misses += 1
+        self.states_by_position[node.position] += 1
+        if node.position == self.equivalence.path_node_count - 1:
+            compatible = (
+                node in self.accepts
+                and factor_mask == self.complete_factor_mask
+                and not remaining
+            )
+            self.memo[key] = compatible
+            return compatible
+
+        expected = (
+            remaining[0]
+            if remaining and remaining[0].left.position == node.position
+            else None
+        )
+        for edge in self.observed_by_left.get(node, ()):
+            if expected is not None and edge != expected:
+                continue
+            following_remaining = remaining[1:] if expected is not None else remaining
+            sphere_edge = (edge.left.kmer, edge.right.kmer)
+            following_mask = factor_mask | self.factor_bit.get(sphere_edge, 0)
+            if self._visit(
+                edge.right,
+                bridge_used,
+                following_mask,
+                following_remaining,
+            ):
+                self.memo[key] = True
+                return True
+
+        if not bridge_used:
+            for transition in self.bridge_by_left.get(node, ()):
+                if (
+                    remaining
+                    and remaining[0].left.position < transition.right.position
+                ):
+                    continue
+                if self._visit(
+                    transition.right,
+                    True,
+                    factor_mask,
+                    remaining,
+                ):
+                    self.memo[key] = True
+                    return True
+        self.memo[key] = False
+        return False
+
+    def compatible(self, requirements: RequirementMap) -> bool:
+        return any(
+            self._visit(node, False, 0, requirements)
+            for node in self.equivalence.start_nodes
+        )
+
+    @property
+    def visited_filter_states(self) -> int:
+        return self.cache_misses
+
+    @property
+    def peak_path_frontier_states(self) -> int:
+        return max(self.states_by_position.values(), default=0)
+
+
 def build_resolution_equivalence(
     evidence: PairIndependentSphereEvidence,
     major_context: str,
@@ -668,19 +784,33 @@ def _refine_factor(
             0,
             0,
             0,
+            0,
+            0,
+            0,
+            0,
         )
 
-    filter_stats: dict[str, int] = {}
+    oracle = _SuffixFeasibilityOracle(
+        equivalence, factor.transitions, factor.factor_edges
+    )
+    compatibility_cache: dict[RequirementMap, bool] = {}
+    cache_hits = cache_misses = 0
+
+    def compatible(requirement: RequirementMap) -> bool:
+        nonlocal cache_hits, cache_misses
+        cached = compatibility_cache.get(requirement)
+        if cached is not None:
+            cache_hits += 1
+            return cached
+        cache_misses += 1
+        result = oracle.compatible(requirement)
+        compatibility_cache[requirement] = result
+        return result
+
     frontier: dict[RequirementMap, int] = {
         row: 0
         for row in factor.local_requirements
-        if _path_exists(
-            equivalence,
-            factor.transitions,
-            row,
-            factor.factor_edges,
-            filter_stats,
-        )
+        if compatible(row)
     }
     resource_unresolved = factor.resource_unresolved
     peak_requirement_frontier = len(frontier)
@@ -691,13 +821,7 @@ def _refine_factor(
                 merged = _merge_requirements(requirement, alternative)
                 if merged is None:
                     continue
-                if not _path_exists(
-                    equivalence,
-                    factor.transitions,
-                    merged,
-                    factor.factor_edges,
-                    filter_stats,
-                ):
+                if not compatible(merged):
                     continue
                 following[merged] = max(following.get(merged, 0), satisfied + 1)
                 if len(following) > config.maximum_filter_states:
@@ -720,9 +844,13 @@ def _refine_factor(
         required,
         maximum,
         resource_unresolved,
-        filter_stats.get("visited_filter_states", 0),
-        filter_stats.get("peak_path_frontier_states", 0),
+        oracle.visited_filter_states,
+        oracle.peak_path_frontier_states,
         peak_requirement_frontier,
+        cache_hits,
+        cache_misses,
+        oracle.cache_hits,
+        oracle.cache_misses,
     )
 
 
@@ -776,6 +904,16 @@ def refine_resolution_with_paired_links(
             ),
             "peak_requirement_frontier_maps": max(
                 (row.peak_requirement_frontier_maps for row in results), default=0
+            ),
+            "compatibility_cache_hits": sum(
+                row.compatibility_cache_hits for row in results
+            ),
+            "compatibility_cache_misses": sum(
+                row.compatibility_cache_misses for row in results
+            ),
+            "suffix_cache_hits": sum(row.suffix_cache_hits for row in results),
+            "suffix_cache_misses": sum(
+                row.suffix_cache_misses for row in results
             ),
             "output_is_input_subset": subset,
             "carrier_changed_by_pair_plugin": False,

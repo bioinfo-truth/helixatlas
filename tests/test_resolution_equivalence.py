@@ -118,6 +118,8 @@ class ResolutionEquivalenceTests(unittest.TestCase):
         self.assertEqual(factor.relevant_opinion_count, 3)
         self.assertEqual(factor.required_consensus, 3)
         self.assertEqual(factor.maximum_satisfied, 3)
+        self.assertGreater(factor.compatibility_cache_hits, 0)
+        self.assertGreater(factor.compatibility_cache_misses, 0)
         self.assertTrue(late_bound_accepts_sequence(result, self.alternate))
 
     def test_incompatible_fragment_geometry_does_not_create_a_path(self) -> None:

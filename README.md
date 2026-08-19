@@ -1285,3 +1285,16 @@ worst arm, despite a simultaneous path frontier of only 1,195 and a maximum of
 4,879 stored carrier objects. V21i3 remains qualified; the next remediation is a
 memoized block-relation feasibility automaton that preserves V21j3 membership.
 See `docs/kmer-sphere-v21j3-full-development-findings.md`.
+
+V21j4–V21j5 then tested two exact, outcome-informed computational remedies on
+the same development replay. Caching complete canonical requirement maps in
+V21j4 preserved every decision but reduced the worst arm only from 406,157 to
+273,030 visited states, so it failed the frozen 200,000-state gate. V21j5 shared
+exact suffix feasibility by `(coordinate-kmer node, bridge-used flag, factor
+mask, remaining requirements)`. It again preserved every V21j3 decision and all
+functional/safety summaries while reducing the worst arm to 50,986 states
+(-87.4%), with no resource abstention, path materialization, rank pruning, or
+reference candidates. All frozen V21j5 gates pass. The computational boundary
+is resolved on development data; V21j5 now requires a new genome-disjoint
+qualification and is not itself independent validation. See
+`docs/kmer-sphere-v21j4-v21j5-feasibility-sharing-findings.md`.

@@ -1,0 +1,183 @@
+{
+  "baseline_decision_sha256": "5759ba20853f7fc506dca44640b10ddb9e01ac3ed1f0aa55ea880d78a382ca1e",
+  "blocking": [
+    "source genome",
+    "context",
+    "library geometry",
+    "sample type"
+  ],
+  "caller": {
+    "complete_path_materialization": false,
+    "e0": "pair-independent relative-position cross k-mer DAG",
+    "exact_identity_output": false,
+    "local_factor": "streaming symbolic sphere-edge satisfaction bit mask",
+    "merge": "one common refinement returning a subset of E0",
+    "paired_consensus": "at least two and at least 80 percent",
+    "paired_role": "late-bound independent pathlet-fragment partition opinion",
+    "transition": "bounded 8-21-edge unresolved carrier; interior non-evidential"
+  },
+  "caller_input_excludes": [
+    "truth_sequence",
+    "sample_type",
+    "source_strain_label",
+    "fragment_origin",
+    "reference_candidate_sequences",
+    "reserved_heldout_genomes"
+  ],
+  "contexts": [
+    "substitution",
+    "tandem_repeat",
+    "donor_segment"
+  ],
+  "decision_fields": [
+    "cell_id",
+    "arm",
+    "local_h1",
+    "e0_truth_accepted",
+    "compatible_factor_count",
+    "pair_opinion_count",
+    "opinions_with_members",
+    "paired_output_factor_count",
+    "paired_informative",
+    "paired_status",
+    "truth_after_pair",
+    "recovered",
+    "output_is_input_subset",
+    "carrier_changed_by_pair_plugin",
+    "paths_materialized",
+    "resource_unresolved"
+  ],
+  "development_accessions": [
+    "GCF_009493705.1",
+    "GCF_019249765.2",
+    "GCF_026015265.1",
+    "GCF_032450655.1",
+    "GCF_051861795.1",
+    "GCF_949820605.1"
+  ],
+  "experiment": "v21j5_exact_shared_suffix_feasibility_oracle",
+  "experimental_unit": "source genome",
+  "functional_summary_fields": [
+    "cells",
+    "rows",
+    "e0_truth_observable_cells",
+    "positive_e0_truth_accepted_arms",
+    "positive_e0_truth_absent_arms",
+    "resource_unresolved_arms",
+    "source_reuse_violations",
+    "wrong_exact_calls",
+    "rank_pruning",
+    "reference_candidate_count",
+    "maximum_stored_state_count",
+    "maximum_lifted_nodes",
+    "maximum_observed_edges",
+    "maximum_transition_classes",
+    "maximum_observed_blocks",
+    "maximum_pair_opinions",
+    "maximum_local_factors",
+    "narrow",
+    "wide"
+  ],
+  "gates": {
+    "maximum_cell_runtime_seconds": 10.0,
+    "maximum_chimera_h1_rate": 0.02,
+    "maximum_no_target_h1_rate": 0.02,
+    "maximum_peak_rss_gib": 2.0,
+    "maximum_rank_pruning": 0,
+    "maximum_reference_candidates": 0,
+    "maximum_resource_unresolved_arms": 0,
+    "maximum_source_reuse_violations": 0,
+    "maximum_stored_state_count": 47152,
+    "maximum_visited_filter_states": 200000,
+    "maximum_wrong_exact_calls": 0,
+    "minimum_context_pairing_delta": 0.0,
+    "minimum_e0_truth_observable_cells": 25,
+    "minimum_narrow_correct_recovery": 0.611111111111111,
+    "minimum_narrow_pairing_delta": 0.5555555555555555,
+    "minimum_observable_correct_recovery": 1.0,
+    "minimum_wide_correct_recovery": 0.5555555555555555,
+    "minimum_wide_pairing_delta": 0.33333333333333326
+  },
+  "geometries": [
+    "gapped_narrow",
+    "gapped_wide"
+  ],
+  "inference_class": "outcome_informed_computational_equivalence_replay",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/107",
+  "minimum_compatibility_cache_hits": 1,
+  "minimum_suffix_cache_hits": 1,
+  "nesting": "locus/context, geometry, sample type, and arm are nested within genome",
+  "outcome_visibility": {
+    "independent_confirmation_claimed": false,
+    "parameter_grid_searched": false,
+    "v21i3_full_development_seen": true,
+    "v21j2_targeted_mechanism_seen": true,
+    "v21j3_full_development_seen": true,
+    "v21j4_full_development_seen": true,
+    "v21j5_full_development_seen": false
+  },
+  "path_carrier": {
+    "kmer": 20,
+    "maximum_filter_states": 200000,
+    "maximum_insert_z": 5.0,
+    "maximum_local_alternatives": 128,
+    "maximum_local_factor_subsets": 4096,
+    "maximum_pair_null_fraction": 0.2,
+    "maximum_pair_witnesses": 256,
+    "maximum_paired_alternatives": 512,
+    "minimum_edge_read_support": 2,
+    "minimum_pair_constraints_per_alternative": 2,
+    "minimum_segment_nodes": 8,
+    "path_end": 480,
+    "path_start": 120
+  },
+  "remediation": {
+    "cache_value": "exact Boolean suffix feasibility",
+    "membership_changes_allowed": 0,
+    "panel_changes": 0,
+    "scope": "one factor within one cell arm",
+    "suffix_key": [
+      "current coordinate-kmer node",
+      "bridge-used flag",
+      "factor mask",
+      "remaining canonical requirement tuple"
+    ],
+    "threshold_changes": 0,
+    "whole_map_cache": "retained from V21j4"
+  },
+  "reserved_heldout_accessions": [
+    "GCF_009494035.1",
+    "GCF_024329865.1",
+    "GCF_036938015.1",
+    "GCF_040097505.1",
+    "GCF_052064705.1",
+    "GCF_949820615.1"
+  ],
+  "sample_types": [
+    "two_strain",
+    "no_target"
+  ],
+  "schema_version": 1,
+  "source_artifact_sha256": {
+    "docs/kmer-sphere-v21j5-suffix-oracle-preregistration.md": "d8a86a06375aba89f27a18a00129f22addf0a1894f71ee276ed766a6391bfbb2",
+    "helixatlas_path/resolution_equivalence.py": "5e790dfbaf9f36a127ef387a59c0ad4115863788cd1f15c3376f3627ddd58d33",
+    "helixatlas_path/sphere_automaton.py": "4c4c43ff33cc6f9a5a1af762e5ae9d2a83790af79585371e2d591f6bc508db94",
+    "helixatlas_path/sphere_evidence.py": "0b5629ec00b8d52127fb5e638c06f901acbc56f9b61b150b3f4243c5aa4dc853",
+    "kmer_sphere_v21j3_full_development.py": "a71a590ae8e7b70e774ef7e42c13302c4c000877da9e031d0496a9aa408ebbb3",
+    "kmer_sphere_v21j4_feasibility_cache.py": "a6570286cf310977727d79048264ea2a258ebc6e22d7b807f2daf12b9cdd7a1e",
+    "kmer_sphere_v21j5_suffix_oracle.py": "c5f11a241e2dfaedead23a1c7897d10ef5468085d5bdc787e9b744276a29b88f",
+    "results/kmer_sphere_v21b_observable_benchmark_contract.json": "50cfa6f1f6c222c385ba186aaf43d6fd01ca32b5ae565ed9967467cce6937477",
+    "results/kmer_sphere_v21f3_pair_constraint_contract.json": "5e8bf4701475a56aad89b3e999a040a5918272061d468d7b0f9e9fcc918439df",
+    "results/kmer_sphere_v21i3_factor_scoped_consensus_contract.json": "27a2f08108817fb9454f4366d68cb638e5d29a32c64d3b14d60859d4aa77031f",
+    "results/kmer_sphere_v21i3_factor_scoped_consensus_development.json": "0f85595177fd30ab7b9c23fba96255b4e11c466a9b18680f7fe8e0a8e9cea4e0",
+    "results/kmer_sphere_v21j3_full_development.json": "a5d0eb7de56ef035991c45516c7412cac6db75791f2585a5c05c640ba33c5476",
+    "results/kmer_sphere_v21j3_full_development_contract.json": "ed2f1647c8145077318523cf140acf085c0de280e891927804ca858afe17ef2c",
+    "results/kmer_sphere_v21j4_feasibility_cache_contract.json": "9c390bfb16cd98f6d282eb50381ad210c1d610d8c53ce51c7be47b3162b7e24e",
+    "results/kmer_sphere_v21j4_feasibility_cache_development.json": "7aaf692dae28ab0ace166fb85154c82dc394542fd3d184003276b986bc6cc21f"
+  },
+  "status": "frozen_after_v21j4_boundary_before_v21j5_replay",
+  "stopping_rule": "publish every failed gate without changing the algorithm, panel, thresholds, or exclusions; reserved heldout accessions remain sealed",
+  "technical_seed": 2026081917,
+  "v21j4_maximum_visited_filter_states": 273030,
+  "within_cell_control": "correct versus deterministic half-rotation of complete R2 records"
+}
