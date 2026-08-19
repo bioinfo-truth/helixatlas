@@ -132,10 +132,13 @@ from .joint_equivalence import (
 from .factor_sets import (
     FactorSetConfig,
     FactorSetDiscovery,
+    FactorSetUnionEquivalence,
     IndependentOverlappingFactorSet,
     PairwisePathletFactorDiscovery,
     discover_independent_overlapping_factor_sets,
     discover_pairwise_quality_pathlet_factors,
+    infer_factor_set_union_equivalence,
+    infer_minimum_pair_witness_union,
 )
 
 __all__ = [
@@ -175,6 +178,7 @@ __all__ = [
     "OffsetContractionDiagnostic",
     "FactorSetConfig",
     "FactorSetDiscovery",
+    "FactorSetUnionEquivalence",
     "IndependentOverlappingFactorSet",
     "PairwisePathletFactorDiscovery",
     "BaseConstraintPlugin",
@@ -250,6 +254,8 @@ __all__ = [
     "measure_offset_contraction",
     "discover_independent_overlapping_factor_sets",
     "discover_pairwise_quality_pathlet_factors",
+    "infer_factor_set_union_equivalence",
+    "infer_minimum_pair_witness_union",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
     "score_shared_path_chains",

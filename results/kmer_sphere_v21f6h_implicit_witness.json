@@ -1,0 +1,73 @@
+{
+  "checks": {
+    "context_nonregression": true,
+    "long_correct_recovery": true,
+    "long_no_target": true,
+    "long_pairing_gain": true,
+    "no_incorrect_exact": true,
+    "no_rank_pruning": true,
+    "no_resource_bound": true,
+    "no_source_reuse": true,
+    "reserved_heldout_sealed": true,
+    "rss": true,
+    "runtime": false,
+    "short_genome_macro_exact": true,
+    "short_no_target": true,
+    "short_nonrepeat_exact": true,
+    "zero_reference_candidates": true
+  },
+  "contract_sha256": "5f91b7e3cb52e983a714f0eafdf565ab4b769105e453873996abe2a8257883d2",
+  "decision": "keep_v21g_sealed",
+  "experiment": "v21f6h_implicit_minimum_pair_witness_calibration",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/35",
+  "passed": false,
+  "reserved_heldout_opened": false,
+  "row_count": 72,
+  "rows_sha256": "bc19449e70dc864ea772aa65706fe2b96866befccb6bc7885a2a9cd89982c2f1",
+  "schema_version": 1,
+  "status": "locked_development_calibration_not_heldout",
+  "summary": {
+    "cells": 36,
+    "contexts": {
+      "donor_segment": {
+        "broken_recovery": 0.0,
+        "correct_recovery": 0.16666666666666666,
+        "delta": 0.16666666666666666
+      },
+      "substitution": {
+        "broken_recovery": 0.0,
+        "correct_recovery": 0.6666666666666666,
+        "delta": 0.6666666666666666
+      },
+      "tandem_repeat": {
+        "broken_recovery": 0.3333333333333333,
+        "correct_recovery": 0.6666666666666666,
+        "delta": 0.3333333333333333
+      }
+    },
+    "correct_status_counts": {
+      "minimum_pair_witness_union": 9,
+      "no_independent_overlap_set": 8,
+      "no_pairwise_pathlet_factor": 19
+    },
+    "incorrect_exact": 0,
+    "long_broken_genome_macro_recovery": 0.1111111111111111,
+    "long_correct_genome_macro_recovery": 0.5,
+    "long_no_target_h1_rate": 0.0,
+    "long_pairing_gain": 0.3888888888888889,
+    "maximum_cell_runtime_seconds": 36.62167416699231,
+    "maximum_proposal_factor_count": 15,
+    "maximum_witness_count": 45,
+    "peak_rss_gib": 0.4160308837890625,
+    "rank_pruning": 0,
+    "reference_candidate_count": 0,
+    "resource_bound": 0,
+    "rows": 72,
+    "short": {
+      "genome_macro_exact": 0.8333333333333334,
+      "no_target_false_alternate": 0.0,
+      "nonrepeat_exact": 1.0
+    },
+    "source_reuse_violations": 0
+  }
+}

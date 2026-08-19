@@ -1,0 +1,72 @@
+{
+  "checks": {
+    "context_nonregression": true,
+    "long_correct_recovery": true,
+    "long_no_target": true,
+    "long_pairing_gain": true,
+    "no_incorrect_exact": true,
+    "no_rank_pruning": true,
+    "no_resource_bound": false,
+    "no_source_reuse": true,
+    "reserved_heldout_sealed": true,
+    "rss": true,
+    "runtime": false,
+    "short_genome_macro_exact": true,
+    "short_no_target": true,
+    "short_nonrepeat_exact": true,
+    "zero_reference_candidates": true
+  },
+  "contract_sha256": "0c88916cc15330a0da5aad467511b42ab1c3183bec3aa71e0d0d3a90321e0abb",
+  "decision": "keep_v21g_sealed",
+  "experiment": "v21f6g_source_disjoint_long_path_calibration",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/35",
+  "passed": false,
+  "reserved_heldout_opened": false,
+  "row_count": 72,
+  "rows_sha256": "67c6d6e7661318533a0def9618d9e75ad19cea889e72f0853571a86985a88c65",
+  "schema_version": 1,
+  "status": "locked_development_calibration_not_heldout",
+  "summary": {
+    "cells": 36,
+    "contexts": {
+      "donor_segment": {
+        "broken_recovery": 0.3333333333333333,
+        "correct_recovery": 0.5,
+        "delta": 0.16666666666666669
+      },
+      "substitution": {
+        "broken_recovery": 0.0,
+        "correct_recovery": 0.0,
+        "delta": 0.0
+      },
+      "tandem_repeat": {
+        "broken_recovery": 0.16666666666666666,
+        "correct_recovery": 0.5,
+        "delta": 0.33333333333333337
+      }
+    },
+    "correct_status_counts": {
+      "factor_sets_emitted": 6,
+      "no_independent_overlap_set": 8,
+      "no_pairwise_pathlet_factor": 21,
+      "resource_bound_exceeded": 1
+    },
+    "incorrect_exact": 0,
+    "long_broken_genome_macro_recovery": 0.16666666666666666,
+    "long_correct_genome_macro_recovery": 0.3333333333333333,
+    "long_no_target_h1_rate": 0.0,
+    "long_pairing_gain": 0.16666666666666666,
+    "maximum_cell_runtime_seconds": 12.041264540981501,
+    "peak_rss_gib": 0.374359130859375,
+    "rank_pruning": 0,
+    "reference_candidate_count": 0,
+    "resource_bound": 2,
+    "rows": 72,
+    "short": {
+      "genome_macro_exact": 0.8333333333333334,
+      "no_target_false_alternate": 0.0,
+      "nonrepeat_exact": 1.0
+    },
+    "source_reuse_violations": 0
+  }
+}

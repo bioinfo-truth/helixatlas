@@ -12,16 +12,28 @@ import hashlib
 import itertools
 import json
 import math
+from collections import Counter, defaultdict
 from dataclasses import dataclass
 
 from .path_language import (
+    DNA as PATH_DNA,
+    PathLanguage,
     PathletLikelihoodFactor,
     PathletLikelihoodPlugin,
 )
-from .pathlet_denoise import (
-    PathletDenoiseConfig,
-    discover_quality_aware_pathlet_factors,
+from .joint_equivalence import (
+    JointEquivalenceConfig,
+    JointPathEquivalence,
+    infer_joint_path_equivalence,
 )
+from .pathlet_denoise import (
+    DNA,
+    PathletDenoiseConfig,
+    _candidate,
+    _read_evidence,
+    _seed_offsets,
+)
+from .residual_blocks import ResidualBlockConfig, _pair_model
 from .repeat_generalization import collapse_exact_duplicate_families
 from .solver import PairObservation
 
@@ -73,6 +85,23 @@ class IndependentOverlappingFactorSet:
 class FactorSetDiscovery:
     factor_sets: tuple[IndependentOverlappingFactorSet, ...]
     audit: dict
+
+
+@dataclass(frozen=True)
+class FactorSetUnionEquivalence:
+    status: str
+    reason: str
+    alternatives: tuple[JointPathEquivalence, ...]
+    factor_set_ids: tuple[str, ...]
+    marginal_allowed_bases: tuple[str, ...]
+    exact_sequence: str | None
+    audit: dict
+
+    def accepts(self, sequence: str) -> bool:
+        return any(row.accepts(sequence) for row in self.alternatives)
+
+    def supporting_alternative_count(self, sequence: str) -> int:
+        return sum(row.accepts(sequence) for row in self.alternatives)
 
 
 def _factor_span(factor: PathletLikelihoodFactor) -> tuple[int, int]:
@@ -137,6 +166,12 @@ def discover_pairwise_quality_pathlet_factors(
         set_config.maximum_pairwise_candidate_states,
     ) < 1:
         raise ValueError("pairwise search bounds must be positive")
+    if set(major_context) - set(DNA):
+        raise ValueError("major context must contain only A/C/G/T")
+    if not 0 <= path_start < path_end <= len(major_context):
+        raise ValueError("path interval lies outside the major context")
+    if not 0 < denoise_config.seed_kmer <= denoise_config.minimum_overlap_bases:
+        raise ValueError("seed k-mer must not exceed the minimum overlap")
     molecules, duplicate_audit = collapse_exact_duplicate_families(pairs)
     pair_comparisons = math.comb(len(molecules), 2)
     if pair_comparisons > set_config.maximum_pair_comparisons:
@@ -153,67 +188,174 @@ def discover_pairwise_quality_pathlet_factors(
             "duplicates": duplicate_audit,
         })
 
-    factors = []
+    placement_config = ResidualBlockConfig(
+        expected_insert_mean=denoise_config.expected_insert_mean,
+        insert_sd=denoise_config.insert_sd,
+        path_edges=path_end - path_start - 20,
+        maximum_alignments_per_mate=(
+            denoise_config.maximum_alignments_per_mate
+        ),
+        maximum_insert_z=denoise_config.maximum_insert_z,
+        fallback_phred=denoise_config.fallback_phred,
+    )
+    models = {
+        pair.pair_id: _pair_model(pair, major_context, placement_config)
+        for pair in molecules
+    }
+    geometry_counts = Counter(model["geometry"] for model in models.values())
+    fragments = []
+    for fragment_id, model in sorted(models.items()):
+        if model["geometry"] == "non_mapping":
+            continue
+        reads = tuple(
+            row for side in ("left", "right")
+            if (
+                row := _read_evidence(
+                    fragment_id, model, side, denoise_config
+                )
+            ) is not None
+        )
+        if reads:
+            fragments.append((fragment_id, reads))
+
+    grouped = defaultdict(list)
     candidate_states = 0
-    positive_pairs = 0
-    for first, second in itertools.combinations(molecules, 2):
+    for (first_id, first_reads), (second_id, second_reads) in itertools.combinations(
+        fragments, 2
+    ):
+        key = first_id, second_id
+        seen = set()
+        for first in first_reads:
+            for second in second_reads:
+                offsets = _seed_offsets(
+                    first.sequence, second.sequence, denoise_config
+                )
+                if len(offsets) > denoise_config.maximum_offsets_per_read_pair:
+                    return PairwisePathletFactorDiscovery((), {
+                        "status": "resource_bound_exceeded",
+                        "reason": "read_pair_offset_bound_exceeded",
+                        "pair_comparisons": pair_comparisons,
+                        "candidate_states": candidate_states,
+                        "observed_offsets": len(offsets),
+                        "factor_count": 0,
+                        "rank_pruning_used": False,
+                        "reference_candidate_count": 0,
+                        "duplicates": duplicate_audit,
+                    })
+                for delta, seed_votes in offsets:
+                    signature = first.side, second.side, delta
+                    if signature in seen:
+                        continue
+                    seen.add(signature)
+                    candidate_states += 1
+                    if (
+                        candidate_states
+                        > set_config.maximum_pairwise_candidate_states
+                    ):
+                        return PairwisePathletFactorDiscovery((), {
+                            "status": "resource_bound_exceeded",
+                            "reason": "pairwise_candidate_state_bound_exceeded",
+                            "pair_comparisons": pair_comparisons,
+                            "candidate_states": candidate_states,
+                            "maximum_pairwise_candidate_states": (
+                                set_config.maximum_pairwise_candidate_states
+                            ),
+                            "factor_count": 0,
+                            "rank_pruning_used": False,
+                            "reference_candidate_count": 0,
+                            "duplicates": duplicate_audit,
+                        })
+                    selected = _candidate(
+                        first,
+                        second,
+                        delta,
+                        seed_votes,
+                        major_context,
+                        path_start,
+                        path_end,
+                        denoise_config,
+                    )
+                    if selected is not None:
+                        potential, row = selected
+                        grouped[key].append((potential, {
+                            **row,
+                            "source_ids": list(key),
+                        }))
+
+    factors = []
+    for source_ids, candidates in sorted(grouped.items()):
+        by_semantics = {}
+        for potential, row in candidates:
+            semantic = (
+                potential.start_min,
+                potential.start_max,
+                potential.consensus_sha256,
+                potential.base_event_count,
+            )
+            previous = by_semantics.get(semantic)
+            if (
+                previous is None
+                or potential.log_bayes_vs_major
+                > previous[0].log_bayes_vs_major
+            ):
+                by_semantics[semantic] = potential, row
+        selected = sorted(
+            by_semantics.values(),
+            key=lambda item: (
+                item[0].start_min,
+                item[0].start_max,
+                item[0].consensus_sha256,
+            ),
+        )
+        if len(selected) > denoise_config.maximum_alternatives_per_factor:
+            return PairwisePathletFactorDiscovery((), {
+                "status": "resource_bound_exceeded",
+                "reason": "pairwise_factor_alternative_bound_exceeded",
+                "pair_comparisons": pair_comparisons,
+                "candidate_states": candidate_states,
+                "observed_alternatives": len(selected),
+                "factor_count": 0,
+                "rank_pruning_used": False,
+                "reference_candidate_count": 0,
+                "duplicates": duplicate_audit,
+            })
+        alternatives = tuple(item[0] for item in selected)
+        payload = {
+            "source_ids": source_ids,
+            "alternatives": [item[1] for item in selected],
+        }
+        encoded = json.dumps(
+            payload, sort_keys=True, separators=(",", ":")
+        ).encode("utf-8")
+        digest = hashlib.sha256(encoded).hexdigest()
         pair_payload = json.dumps(
-            sorted((first.pair_id, second.pair_id)), separators=(",", ":")
+            list(source_ids), separators=(",", ":")
         ).encode("ascii")
         pair_digest = hashlib.sha256(pair_payload).hexdigest()[:16]
-        discovery = discover_quality_aware_pathlet_factors(
-            [first, second],
-            major_context,
-            path_start,
-            path_end,
-            denoise_config,
-            f"{scope}:{pair_digest}",
-        )
-        candidate_states += discovery.audit["candidate_states"]
-        if candidate_states > set_config.maximum_pairwise_candidate_states:
+        factors.append(PathletLikelihoodFactor(
+            constraint_id=(
+                f"{scope}:{pair_digest}:factor:{digest[:16]}"
+            ),
+            source_ids=source_ids,
+            alternatives=alternatives,
+            null_log_weight=-max(
+                row.log_bayes_vs_major for row in alternatives
+            ),
+            payload_sha256=digest,
+        ))
+        if len(factors) > set_config.maximum_input_factors:
             return PairwisePathletFactorDiscovery((), {
                 "status": "resource_bound_exceeded",
-                "reason": "pairwise_candidate_state_bound_exceeded",
+                "reason": "pairwise_factor_bound_exceeded",
                 "pair_comparisons": pair_comparisons,
                 "candidate_states": candidate_states,
-                "maximum_pairwise_candidate_states": (
-                    set_config.maximum_pairwise_candidate_states
-                ),
+                "observed_factors": len(factors),
+                "maximum_input_factors": set_config.maximum_input_factors,
                 "factor_count": 0,
                 "rank_pruning_used": False,
                 "reference_candidate_count": 0,
                 "duplicates": duplicate_audit,
             })
-        if discovery.audit["status"] == "resource_bound_exceeded":
-            return PairwisePathletFactorDiscovery((), {
-                "status": "resource_bound_exceeded",
-                "reason": "pairwise_denoise_resource_bound_exceeded",
-                "pair_reason": discovery.audit["reason"],
-                "pair_comparisons": pair_comparisons,
-                "candidate_states": candidate_states,
-                "factor_count": 0,
-                "rank_pruning_used": False,
-                "reference_candidate_count": 0,
-                "duplicates": duplicate_audit,
-            })
-        if discovery.plugin is not None:
-            positive_pairs += 1
-            factors.extend(discovery.plugin.factors)
-            if len(factors) > set_config.maximum_input_factors:
-                return PairwisePathletFactorDiscovery((), {
-                    "status": "resource_bound_exceeded",
-                    "reason": "pairwise_factor_bound_exceeded",
-                    "pair_comparisons": pair_comparisons,
-                    "candidate_states": candidate_states,
-                    "observed_factors": len(factors),
-                    "maximum_input_factors": (
-                        set_config.maximum_input_factors
-                    ),
-                    "factor_count": 0,
-                    "rank_pruning_used": False,
-                    "reference_candidate_count": 0,
-                    "duplicates": duplicate_audit,
-                })
 
     ordered = tuple(sorted(factors))
     return PairwisePathletFactorDiscovery(ordered, {
@@ -223,13 +365,15 @@ def discover_pairwise_quality_pathlet_factors(
         ),
         "reason": None if ordered else "no_molecule_pair_passed_denoise_gates",
         "pair_comparisons": pair_comparisons,
-        "positive_molecule_pairs": positive_pairs,
+        "positive_molecule_pairs": len(ordered),
         "candidate_states": candidate_states,
         "factor_count": len(ordered),
         "source_molecule_count": len(molecules),
         "rank_pruning_used": False,
         "reference_candidate_count": 0,
         "duplicates": duplicate_audit,
+        "geometry_counts": dict(sorted(geometry_counts.items())),
+        "placement_models_reused": True,
     })
 
 
@@ -339,3 +483,224 @@ def discover_independent_overlapping_factor_sets(
         "rank_pruning_used": False,
         "reference_candidate_count": 0,
     })
+
+
+def infer_factor_set_union_equivalence(
+    language: PathLanguage,
+    discovery: FactorSetDiscovery,
+    config: JointEquivalenceConfig | None = None,
+) -> FactorSetUnionEquivalence:
+    """Return the union language across alternative molecule matchings.
+
+    Matching-specific log weights are never added: alternatives reuse the same
+    observation pool and are competing explanations rather than replication.
+    """
+    config = config or JointEquivalenceConfig()
+    if discovery.audit["status"] == "resource_bound_exceeded":
+        return FactorSetUnionEquivalence(
+            "resource_bound_exceeded",
+            discovery.audit["reason"],
+            (),
+            (),
+            language.allowed_bases,
+            None,
+            {
+                "alternative_count": 0,
+                "rank_pruning_used": False,
+                "evidence_weights_combined_across_alternatives": False,
+            },
+        )
+    if not discovery.factor_sets:
+        return FactorSetUnionEquivalence(
+            "no_independent_overlap_set",
+            discovery.audit["reason"],
+            (),
+            (),
+            language.allowed_bases,
+            None,
+            {
+                "alternative_count": 0,
+                "rank_pruning_used": False,
+                "evidence_weights_combined_across_alternatives": False,
+            },
+        )
+
+    alternatives = []
+    state_hashes = []
+    for factor_set in discovery.factor_sets:
+        selected, plugin_audit = factor_set.plugin().apply(language)
+        if plugin_audit.membership_changed:
+            raise RuntimeError("soft factor set changed hard language membership")
+        equivalence = infer_joint_path_equivalence(selected, config)
+        if equivalence.status == "resource_bound_exceeded":
+            return FactorSetUnionEquivalence(
+                "resource_bound_exceeded",
+                equivalence.reason,
+                (),
+                (),
+                language.allowed_bases,
+                None,
+                {
+                    "failed_factor_set_id": factor_set.factor_set_id,
+                    "alternative_count": 0,
+                    "rank_pruning_used": False,
+                    "evidence_weights_combined_across_alternatives": False,
+                },
+            )
+        alternatives.append(equivalence)
+        state_hashes.append(selected.state_sha256)
+
+    marginal = tuple(
+        "".join(
+            base for base in PATH_DNA
+            if any(base in row.marginal_allowed_bases[position]
+                   for row in alternatives)
+        )
+        for position in range(language.path_length)
+    )
+    exact_values = {row.exact_sequence for row in alternatives}
+    exact = (
+        next(iter(exact_values))
+        if len(exact_values) == 1 and None not in exact_values
+        else None
+    )
+    return FactorSetUnionEquivalence(
+        "factor_set_union_equivalence",
+        "union_of_all_maximal_source_disjoint_matching_equivalences",
+        tuple(alternatives),
+        tuple(row.factor_set_id for row in discovery.factor_sets),
+        marginal,
+        exact,
+        {
+            "alternative_count": len(alternatives),
+            "matching_state_sha256": state_hashes,
+            "rank_pruning_used": False,
+            "evidence_weights_combined_across_alternatives": False,
+            "language_membership_unchanged": all(
+                row.language_membership_sha256 == language.membership_sha256
+                for row in alternatives
+            ),
+            "reference_candidate_count": sum(
+                row.reference_candidate_count for row in alternatives
+            ),
+        },
+    )
+
+
+def infer_minimum_pair_witness_union(
+    language: PathLanguage,
+    factors: tuple[PathletLikelihoodFactor, ...],
+    config: JointEquivalenceConfig | None = None,
+    maximum_pair_witnesses: int = 2_000,
+) -> FactorSetUnionEquivalence:
+    """Implicit outer union over minimum two-factor independent witnesses.
+
+    This is the non-enumerative presence boundary for a factor-set family.  It
+    materializes only compatible pairs, not every maximal extension of each
+    pair.  Unselected pairwise proposals are alternative comparisons over the
+    same molecule pool and contribute neither extra support nor a penalty.
+    """
+    if maximum_pair_witnesses < 1:
+        raise ValueError("maximum pair witnesses must be positive")
+    config = config or JointEquivalenceConfig()
+    selected = []
+    for first, second in itertools.combinations(tuple(sorted(factors)), 2):
+        if set(first.source_ids) & set(second.source_ids):
+            continue
+        if not _overlaps(_factor_span(first), _factor_span(second)):
+            continue
+        selected.append((first, second))
+        if len(selected) > maximum_pair_witnesses:
+            return FactorSetUnionEquivalence(
+                "resource_bound_exceeded",
+                "pair_witness_bound_exceeded",
+                (),
+                (),
+                language.allowed_bases,
+                None,
+                {
+                    "observed_pair_witnesses": len(selected),
+                    "maximum_pair_witnesses": maximum_pair_witnesses,
+                    "rank_pruning_used": False,
+                    "evidence_weights_combined_across_alternatives": False,
+                },
+            )
+    if not selected:
+        return FactorSetUnionEquivalence(
+            "no_independent_overlap_set",
+            "no_source_disjoint_overlapping_factor_pair",
+            (),
+            (),
+            language.allowed_bases,
+            None,
+            {
+                "alternative_count": 0,
+                "rank_pruning_used": False,
+                "evidence_weights_combined_across_alternatives": False,
+            },
+        )
+
+    alternatives = []
+    identifiers = []
+    for first, second in selected:
+        factor_ids = (first.constraint_id, second.constraint_id)
+        digest = hashlib.sha256(json.dumps(
+            factor_ids, separators=(",", ":")
+        ).encode()).hexdigest()[:16]
+        plugin = PathletLikelihoodPlugin(
+            plugin_id=f"minimum-pair-witness:{digest}",
+            factors=(first, second),
+        )
+        selected_language, audit = plugin.apply(language)
+        if audit.membership_changed:
+            raise RuntimeError("soft pair witness changed language membership")
+        equivalence = infer_joint_path_equivalence(selected_language, config)
+        if equivalence.status == "resource_bound_exceeded":
+            return FactorSetUnionEquivalence(
+                "resource_bound_exceeded",
+                equivalence.reason,
+                (),
+                (),
+                language.allowed_bases,
+                None,
+                {
+                    "failed_factor_ids": list(factor_ids),
+                    "rank_pruning_used": False,
+                    "evidence_weights_combined_across_alternatives": False,
+                },
+            )
+        alternatives.append(equivalence)
+        identifiers.append(f"minimum-pair-witness:{digest}")
+
+    marginal = tuple(
+        "".join(
+            base for base in PATH_DNA
+            if any(base in row.marginal_allowed_bases[position]
+                   for row in alternatives)
+        )
+        for position in range(language.path_length)
+    )
+    exact_values = {row.exact_sequence for row in alternatives}
+    exact = (
+        next(iter(exact_values))
+        if len(exact_values) == 1 and None not in exact_values
+        else None
+    )
+    return FactorSetUnionEquivalence(
+        "minimum_pair_witness_union",
+        "union_of_source_disjoint_overlapping_two_factor_witnesses",
+        tuple(alternatives),
+        tuple(identifiers),
+        marginal,
+        exact,
+        {
+            "alternative_count": len(alternatives),
+            "minimum_factors_per_witness": 2,
+            "maximal_matching_extensions_materialized": False,
+            "rank_pruning_used": False,
+            "evidence_weights_combined_across_alternatives": False,
+            "reference_candidate_count": sum(
+                row.reference_candidate_count for row in alternatives
+            ),
+        },
+    )

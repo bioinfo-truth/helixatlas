@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import itertools
 import unittest
 
 from helixatlas_path import (
@@ -174,6 +175,51 @@ class JointPathEquivalenceTests(unittest.TestCase):
         self.assertEqual(result.status, "closed_reference_equivalence")
         self.assertTrue(result.accepts("ACAAAAAA"))
         self.assertFalse(result.accepts("AGAAAAAA"))
+
+    def test_vectorized_two_factor_solver_matches_brute_force_language(self) -> None:
+        first = PathletLikelihoodFactor(
+            constraint_id="first",
+            source_ids=("m1",),
+            alternatives=(
+                self._potential(0, 2, "CG", mismatch=-3.0),
+                self._potential(1, 1, "TT", mismatch=-2.0),
+            ),
+            null_log_weight=-4.0,
+        )
+        second = PathletLikelihoodFactor(
+            constraint_id="second",
+            source_ids=("m2",),
+            alternatives=(self._potential(1, 3, "GA", mismatch=-2.5),),
+            null_log_weight=-3.0,
+        )
+        base = PathLanguage.unconstrained(5)
+        language, _ = PathletLikelihoodPlugin(
+            "two-factor", (first, second)
+        ).apply(base)
+        config = JointEquivalenceConfig(maximum_component_log_weight_drop=1.5)
+
+        result = infer_joint_path_equivalence(language, config)
+        sequences = tuple(map("".join, itertools.product("ACGT", repeat=5)))
+        scores = {sequence: language.sequence_log_weight(sequence) for sequence in sequences}
+        optimum = max(scores.values())
+        expected = {
+            sequence for sequence, score in scores.items()
+            if score >= optimum - 1.5 - config.numerical_tolerance
+        }
+
+        self.assertEqual(
+            {sequence for sequence in sequences if result.accepts(sequence)},
+            expected,
+        )
+        self.assertEqual(
+            result.marginal_allowed_bases,
+            tuple(
+                "".join(base for base in "ACGT" if any(
+                    sequence[position] == base for sequence in expected
+                ))
+                for position in range(5)
+            ),
+        )
 
 
 if __name__ == "__main__":
