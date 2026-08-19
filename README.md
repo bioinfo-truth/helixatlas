@@ -1345,3 +1345,15 @@ two-read set, and platform-corrected RSS was 0.378–0.391 GiB. All eight V21m2
 checks passed without rerunning extraction. This authorizes a separately frozen
 full development replay, while the original V21m 19/21 artifact remains intact.
 See `docs/kmer-sphere-v21m2-audit-representation-repair-findings.md`.
+
+V21n then integrated bubble opinions into the complete 72-cell revealed
+development replay. The V21j5 path digest and every path/safety/resource
+invariant remained exact, but the presence integration failed 7/29 gates. Thirty
+compatible-factor arms abstained, 18/34 baseline recovered arms were lost,
+narrow correct recovery fell from 72.2% to 16.7%, and wide fell from 66.7% to
+38.9%. The failure is not state explosion: extraction stored at most 24
+observation states. Its complete-read assumption is invalid for E0 factors built
+from overlapping partial reads. Remediation requires an ordered interval-cover
+representation, not a looser threshold or silent pass-through. No new
+qualification is authorized. See
+`docs/kmer-sphere-v21n-joint-bubble-full-development-findings.md`.
