@@ -157,6 +157,14 @@ from .sphere_automaton import (
     publish_sphere_constraint_opinions,
     sequence_to_kmer_walk,
 )
+from .sphere_evidence import (
+    PairIndependentSphereEvidence,
+    PairedSphereContraction,
+    SphereEvidenceConfig,
+    build_pair_independent_e0,
+    contract_e0_with_paired_links,
+    discover_paired_link_constraints,
+)
 
 __all__ = [
     "PairObservation",
@@ -206,6 +214,9 @@ __all__ = [
     "SphereConstraintMergeResult",
     "OrderedSphereWalkPlugin",
     "PairedSphereLinkPlugin",
+    "SphereEvidenceConfig",
+    "PairIndependentSphereEvidence",
+    "PairedSphereContraction",
     "IndependentOverlappingFactorSet",
     "PairwisePathletFactorDiscovery",
     "BaseConstraintPlugin",
@@ -288,6 +299,9 @@ __all__ = [
     "sequence_to_kmer_walk",
     "publish_sphere_constraint_opinions",
     "merge_sphere_constraint_opinions",
+    "build_pair_independent_e0",
+    "discover_paired_link_constraints",
+    "contract_e0_with_paired_links",
     "score_candidate_fair_paths",
     "score_candidate_fair_set",
     "score_shared_path_chains",

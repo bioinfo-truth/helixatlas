@@ -31,7 +31,7 @@
     "dense_graph_states": 4,
     "dense_member_count_capped": 1000000,
     "streamed_path_prefix_count": 3,
-    "runtime_seconds": 0.0013487499672919512
+    "runtime_seconds": 0.001352416118606925
   },
   "hashes": {
     "e0_membership_sha256": "888241e326e1d4f69bd6f6bd083cebb5741248875378eeba91ba92acd80c5a15",

@@ -255,7 +255,10 @@ class SpherePathEquivalence:
         node_set = {node for walk in walks for node in walk}
         edge_counts: Counter[tuple[str, str]] = Counter()
         for walk in walks:
-            edge_counts.update(pairwise(walk))
+            # One read is one independent local observation.  A tandem repeat
+            # traversing the same edge several times must not manufacture
+            # replicated-read support for that edge.
+            edge_counts.update(set(pairwise(walk)))
 
         if not node_set:
             return cls.empty(k)
@@ -470,12 +473,18 @@ class SpherePathEquivalence:
             for progress, row in zip(ordered, self.ordered_constraints, strict=True)
         ) and all(progress.accepted for progress in paired)
 
-    def compatibility(self, maximum_states: int = 100_000) -> bool | None:
-        """Return compatible/incompatible/unresolved without enumerating paths."""
+    def compatibility_audit(self, maximum_states: int = 100_000) -> dict:
+        """Audit exact filter reachability without enumerating complete paths."""
         if maximum_states < 1:
             raise ValueError("maximum states must be positive")
         if not self.start_states or not self.accept_states:
-            return False
+            return {
+                "status": "incompatible",
+                "compatible": False,
+                "visited_filter_states": 0,
+                "peak_frontier_states": 0,
+                "maximum_states": maximum_states,
+            }
         accept = set(self.accept_states)
         successors = self._successors
         queue = deque()
@@ -484,10 +493,17 @@ class SpherePathEquivalence:
             state = (node, self._initial_filter_state(self.node_labels[node]))
             queue.append(state)
             seen.add(state)
+        peak_frontier = len(queue)
         while queue:
             node, filters = queue.popleft()
             if node in accept and self._filters_accept(filters):
-                return True
+                return {
+                    "status": "compatible",
+                    "compatible": True,
+                    "visited_filter_states": len(seen),
+                    "peak_frontier_states": peak_frontier,
+                    "maximum_states": maximum_states,
+                }
             for following in successors[node]:
                 advanced = (
                     following,
@@ -497,9 +513,26 @@ class SpherePathEquivalence:
                     continue
                 seen.add(advanced)
                 if len(seen) > maximum_states:
-                    return None
+                    return {
+                        "status": "resource_unresolved",
+                        "compatible": None,
+                        "visited_filter_states": len(seen),
+                        "peak_frontier_states": max(peak_frontier, len(queue)),
+                        "maximum_states": maximum_states,
+                    }
                 queue.append(advanced)
-        return False
+                peak_frontier = max(peak_frontier, len(queue))
+        return {
+            "status": "incompatible",
+            "compatible": False,
+            "visited_filter_states": len(seen),
+            "peak_frontier_states": peak_frontier,
+            "maximum_states": maximum_states,
+        }
+
+    def compatibility(self, maximum_states: int = 100_000) -> bool | None:
+        """Return compatible/incompatible/unresolved without enumerating paths."""
+        return self.compatibility_audit(maximum_states)["compatible"]
 
     def iter_paths(
         self,
@@ -722,8 +755,10 @@ class SphereConstraintPlugin(Protocol):
     def publish(self, language: SpherePathEquivalence) -> SphereConstraintOpinion: ...
 
 
-def _opinion_status(language: SpherePathEquivalence) -> str:
-    compatible = language.compatibility()
+def _opinion_status(
+    language: SpherePathEquivalence, maximum_states: int = 100_000
+) -> str:
+    compatible = language.compatibility(maximum_states)
     if compatible is True:
         return "compatible"
     if compatible is False:
@@ -736,6 +771,7 @@ class OrderedSphereWalkPlugin:
     plugin_id: str
     constraints: tuple[OrderedSphereWalkConstraint, ...]
     plugin_kind: str = "ordered_read_walk"
+    maximum_compatibility_states: int = 100_000
 
     def publish(self, language: SpherePathEquivalence) -> SphereConstraintOpinion:
         proposed = language.with_ordered_constraints(self.constraints)
@@ -745,7 +781,7 @@ class OrderedSphereWalkPlugin:
             language.membership_sha256,
             language.state_sha256,
             proposed.membership_sha256,
-            _opinion_status(proposed),
+            _opinion_status(proposed, self.maximum_compatibility_states),
             ordered_constraints=self.constraints,
         )
 
@@ -755,6 +791,7 @@ class PairedSphereLinkPlugin:
     plugin_id: str
     constraints: tuple[PairedSphereLinkConstraint, ...]
     plugin_kind: str = "paired_link"
+    maximum_compatibility_states: int = 100_000
 
     def publish(self, language: SpherePathEquivalence) -> SphereConstraintOpinion:
         proposed = language.with_paired_constraints(self.constraints)
@@ -764,7 +801,7 @@ class PairedSphereLinkPlugin:
             language.membership_sha256,
             language.state_sha256,
             proposed.membership_sha256,
-            _opinion_status(proposed),
+            _opinion_status(proposed, self.maximum_compatibility_states),
             paired_constraints=self.constraints,
         )
 
@@ -780,6 +817,7 @@ def publish_sphere_constraint_opinions(
 def merge_sphere_constraint_opinions(
     language: SpherePathEquivalence,
     opinions: Iterable[SphereConstraintOpinion],
+    maximum_compatibility_states: int = 100_000,
 ) -> tuple[SpherePathEquivalence, SphereConstraintMergeResult]:
     """Intersect canonical opinions without constructing candidate paths."""
     rows = tuple(sorted(opinions, key=lambda row: (row.plugin_id, row.plugin_kind)))
@@ -796,7 +834,7 @@ def merge_sphere_constraint_opinions(
     ).with_paired_constraints(
         constraint for row in rows for constraint in row.paired_constraints
     )
-    compatible = merged.compatibility()
+    compatible = merged.compatibility(maximum_compatibility_states)
     audit = SphereConstraintMergeResult(
         input_membership_sha256=language.membership_sha256,
         output_membership_sha256=merged.membership_sha256,
