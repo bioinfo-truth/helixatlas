@@ -1371,3 +1371,17 @@ materialization. All 20 gates passed. The next boundary is carrying these
 multi-explanation classes through the full development merge without equating a
 neutral denoise opinion with either resource failure or biological presence. See
 `docs/kmer-sphere-v21o-observed-path-cover-findings.md`.
+
+V21p integrated those covers and explicit neutral multi-explanation opinions
+across the full 72-cell development replay. All 37 frozen gates passed. Every one
+of V21j5's 34 recovered arms was preserved, with narrow/wide correct recovery of
+72.2%/66.7% and correct-minus-broken margins of +55.6/+33.3 points. Compatible-
+factor extraction abstentions fell from V21n's 30 to zero; no-target and chimera
+H1 remained zero. Seven nonlinear factors exercised neutral passthrough without
+creating a factor or path, while both V21m isolated-error controls remained
+unresolved without H1. Maximum cover storage was eight pathlets, cell time 3.56
+seconds, and RSS 0.481 GiB. No development factor received an active
+`biological_path` denoise opinion, so the result establishes non-destructive
+integration rather than broad positive denoise classification. A new genome-
+disjoint qualification is now required. See
+`docs/kmer-sphere-v21p-cover-merge-development-findings.md`.
