@@ -18,6 +18,7 @@ from pilot import reverse_complement
 from .solver import PairObservation
 from .sphere_automaton import sequence_to_kmer_walk
 from .sphere_evidence import PairIndependentSphereEvidence, SphereEvidenceConfig
+from .resolution_equivalence import ResolutionPathEquivalence
 from .sphere_joint_denoise import SphereBubbleEvent, SphereBubblePathRelation
 
 
@@ -27,7 +28,10 @@ class BubbleExtractionConfig:
     minimum_anchor_kmers: int = 2
     minimum_offset_vote_fraction: float = 0.80
     minimum_coordinate_vote_fraction: float = 1.0
-    minimum_complete_supporting_reads: int = 2
+    minimum_factor_edge_read_support: int = 2
+    # Compatibility-only input for frozen V21m/V21n contracts.  Complete-read
+    # support is not an extraction criterion after V21o.
+    minimum_complete_supporting_reads: int | None = None
     maximum_events: int = 64
     maximum_relations: int = 128
     maximum_observation_states: int = 512
@@ -42,12 +46,64 @@ class BubbleExtractionConfig:
         if not 0.5 < self.minimum_coordinate_vote_fraction <= 1:
             raise ValueError("coordinate vote fraction must lie in (0.5, 1]")
         if min(
-            self.minimum_complete_supporting_reads,
+            self.minimum_factor_edge_read_support,
             self.maximum_events,
             self.maximum_relations,
             self.maximum_observation_states,
         ) < 1:
             raise ValueError("extraction bounds must be positive")
+        if (
+            self.minimum_complete_supporting_reads is not None
+            and self.minimum_complete_supporting_reads < 1
+        ):
+            raise ValueError("legacy complete-read support must be positive")
+
+
+@dataclass(frozen=True, order=True)
+class ObservedFactorPathlet:
+    """One unique read's exact, coordinate-lifted interval on a linear factor."""
+
+    read_id: str
+    factor_start_edge: int
+    factor_end_edge: int
+    read_start_edge: int
+    coordinate_start: int
+
+    @property
+    def edge_count(self) -> int:
+        return self.factor_end_edge - self.factor_start_edge
+
+
+@dataclass(frozen=True, order=True)
+class ObservedFactorCover:
+    """All observed pathlets supporting one factor-coordinate explanation."""
+
+    coordinate_start: int
+    pathlets: tuple[ObservedFactorPathlet, ...]
+    edge_read_support: tuple[int, ...]
+    minimum_required_support: int
+
+    @property
+    def complete(self) -> bool:
+        return bool(self.edge_read_support) and all(
+            support >= self.minimum_required_support
+            for support in self.edge_read_support
+        )
+
+
+@dataclass(frozen=True, order=True)
+class ObservedFactorCoverClass:
+    """A symbolic set of local cover explanations; never a ranked path list."""
+
+    factor_id: str
+    factor_edge_count: int
+    alternatives: tuple[ObservedFactorCover, ...]
+    status: str
+    unanchored_pathlet_count: int = 0
+
+    @property
+    def complete_alternatives(self) -> tuple[ObservedFactorCover, ...]:
+        return tuple(row for row in self.alternatives if row.complete)
 
 
 @dataclass(frozen=True, order=True)
@@ -173,6 +229,7 @@ def _read_rows(
     major_context: str,
     kmer: int,
     config: BubbleExtractionConfig,
+    resolution_offsets: dict[tuple[str, ...], int] | None = None,
 ) -> tuple[tuple[_OrientedRead, ...], tuple[tuple[str, str, str], ...], dict]:
     major_walk = sequence_to_kmer_walk(major_context, kmer)
     positions = _major_positions(major_walk)
@@ -189,6 +246,7 @@ def _read_rows(
             phred = _phred(quality, len(sequence), config.fallback_phred)
             read_id = _digest("read", sequence, phred)
             walk = sequence_to_kmer_walk(sequence, kmer)
+            direct_offset = _project_offset(walk, positions, config)
             unique.setdefault(
                 read_id,
                 _OrientedRead(
@@ -196,7 +254,11 @@ def _read_rows(
                     sequence,
                     phred,
                     walk,
-                    _project_offset(walk, positions, config),
+                    (
+                        resolution_offsets.get(walk, direct_offset)
+                        if resolution_offsets is not None
+                        else direct_offset
+                    ),
                 ),
             )
             labels[read_id].add(f"{pair.pair_id}/{mate}")
@@ -249,6 +311,208 @@ def _occurrences(needle: tuple[str, ...], haystack: tuple[str, ...]) -> tuple[in
         for start in range(len(haystack) - len(needle) + 1)
         if haystack[start : start + len(needle)] == needle
     )
+
+
+def _maximal_factor_pathlets(
+    factor_walk: tuple[str, ...], read: _OrientedRead
+) -> tuple[ObservedFactorPathlet, ...]:
+    """Return maximal exact shared edge-runs without aligning base strings."""
+    if read.offset is None or len(factor_walk) < 2 or len(read.walk) < 2:
+        return ()
+    factor_edges = tuple(pairwise(factor_walk))
+    read_edges = tuple(pairwise(read.walk))
+    positions: dict[tuple[str, str], list[int]] = defaultdict(list)
+    for factor_index, edge in enumerate(factor_edges):
+        positions[edge].append(factor_index)
+    rows = set()
+    for read_index, edge in enumerate(read_edges):
+        for factor_index in positions.get(edge, ()):
+            if (
+                read_index > 0
+                and factor_index > 0
+                and read_edges[read_index - 1] == factor_edges[factor_index - 1]
+            ):
+                continue
+            length = 1
+            while (
+                read_index + length < len(read_edges)
+                and factor_index + length < len(factor_edges)
+                and read_edges[read_index + length]
+                == factor_edges[factor_index + length]
+            ):
+                length += 1
+            rows.add(
+                ObservedFactorPathlet(
+                    read.read_id,
+                    factor_index,
+                    factor_index + length,
+                    read_index,
+                    read.offset + read_index - factor_index,
+                )
+            )
+    # Retain alternate placements, but remove strictly contained runs from the
+    # same read and coordinate explanation.  This is a quotient, not ranking.
+    maximal = []
+    for row in rows:
+        if any(
+            other.read_id == row.read_id
+            and other.coordinate_start == row.coordinate_start
+            and other.factor_start_edge <= row.factor_start_edge
+            and other.factor_end_edge >= row.factor_end_edge
+            and other != row
+            for other in rows
+        ):
+            continue
+        maximal.append(row)
+    return tuple(sorted(maximal))
+
+
+def _factor_cover_class(
+    factor_id: str,
+    factor_walk: tuple[str, ...] | None,
+    reads: tuple[_OrientedRead, ...],
+    minimum_support: int,
+    factor_edge_count: int,
+) -> ObservedFactorCoverClass:
+    if factor_walk is None:
+        return ObservedFactorCoverClass(
+            factor_id,
+            factor_edge_count,
+            (),
+            "nonlinear_multi_explanation",
+        )
+    pathlets = tuple(
+        row
+        for read in reads
+        for row in _maximal_factor_pathlets(factor_walk, read)
+    )
+    return compile_observed_factor_cover_class(
+        factor_id,
+        factor_edge_count,
+        pathlets,
+        minimum_support,
+    )
+
+
+def compile_observed_factor_cover_class(
+    factor_id: str,
+    factor_edge_count: int,
+    pathlets: tuple[ObservedFactorPathlet, ...],
+    minimum_support: int = 2,
+) -> ObservedFactorCoverClass:
+    """Quotient observed pathlets by coordinate without selecting a winner."""
+    if factor_edge_count < 1 or minimum_support < 1:
+        raise ValueError("factor edge count and minimum support must be positive")
+    by_coordinate: dict[int, list[ObservedFactorPathlet]] = defaultdict(list)
+    for row in set(pathlets):
+        if not (
+            0 <= row.factor_start_edge
+            < row.factor_end_edge
+            <= factor_edge_count
+        ):
+            raise ValueError("pathlet lies outside the factor interval")
+        by_coordinate[row.coordinate_start].append(row)
+    alternatives = []
+    for coordinate, rows in sorted(by_coordinate.items()):
+        edge_support = tuple(
+            len(
+                {
+                    row.read_id
+                    for row in rows
+                    if row.factor_start_edge <= edge_index < row.factor_end_edge
+                }
+            )
+            for edge_index in range(factor_edge_count)
+        )
+        alternatives.append(
+            ObservedFactorCover(
+                coordinate,
+                tuple(sorted(rows)),
+                edge_support,
+                minimum_support,
+            )
+        )
+    complete = sum(row.complete for row in alternatives)
+    status = (
+        "unique_complete_cover"
+        if complete == 1
+        else "multiple_complete_covers"
+        if complete > 1
+        else "incomplete_local_cover"
+        if alternatives
+        else "no_anchored_pathlets"
+    )
+    return ObservedFactorCoverClass(
+        factor_id,
+        factor_edge_count,
+        tuple(alternatives),
+        status,
+        0,
+    )
+
+
+def _resolution_offsets(
+    equivalence: ResolutionPathEquivalence | None,
+    path_start: int,
+) -> dict[tuple[str, ...], int] | None:
+    if equivalence is None:
+        return None
+    return {
+        row.walk: path_start + row.offset
+        for row in equivalence.lifted_walks
+    }
+
+
+def build_observed_factor_cover_classes(
+    evidence: PairIndependentSphereEvidence,
+    pairs: list[PairObservation],
+    major_context: str,
+    sphere_config: SphereEvidenceConfig | None = None,
+    extraction_config: BubbleExtractionConfig | None = None,
+    resolution_equivalence: ResolutionPathEquivalence | None = None,
+) -> tuple[tuple[ObservedFactorCoverClass, ...], dict]:
+    """Build pair-independent local covers from observed sphere pathlets."""
+    sphere_config = sphere_config or SphereEvidenceConfig()
+    config = extraction_config or BubbleExtractionConfig()
+    reads, _fragments, read_audit = _read_rows(
+        pairs,
+        major_context,
+        sphere_config.kmer,
+        config,
+        _resolution_offsets(resolution_equivalence, sphere_config.path_start),
+    )
+    classes = tuple(
+        _factor_cover_class(
+            factor.factor_id,
+            _linear_factor_walk(factor.edges),
+            reads,
+            config.minimum_factor_edge_read_support,
+            len(factor.edges),
+        )
+        for factor in evidence.factors
+    )
+    return classes, {
+        **read_audit,
+        "factor_cover_class_count": len(classes),
+        "unique_complete_cover_count": sum(
+            row.status == "unique_complete_cover" for row in classes
+        ),
+        "multiple_complete_cover_count": sum(
+            row.status == "multiple_complete_covers" for row in classes
+        ),
+        "nonlinear_multi_explanation_count": sum(
+            row.status == "nonlinear_multi_explanation" for row in classes
+        ),
+        "stored_pathlet_states": sum(
+            len(cover.pathlets)
+            for row in classes
+            for cover in row.alternatives
+        ),
+        "pair_identity_used": False,
+        "paths_materialized": False,
+        "rank_pruning_used": False,
+        "reference_candidate_count": 0,
+    }
 
 
 def _event_digest(
@@ -313,48 +577,62 @@ def extract_sphere_bubble_evidence(
     major_context: str,
     sphere_config: SphereEvidenceConfig | None = None,
     extraction_config: BubbleExtractionConfig | None = None,
+    resolution_equivalence: ResolutionPathEquivalence | None = None,
 ) -> SphereBubbleExtractionResult:
     """Extract event and relation opinions without creating a sphere path."""
     sphere_config = sphere_config or SphereEvidenceConfig()
     config = extraction_config or BubbleExtractionConfig()
     reads, fragments, read_audit = _read_rows(
-        pairs, major_context, sphere_config.kmer, config
+        pairs,
+        major_context,
+        sphere_config.kmer,
+        config,
+        _resolution_offsets(resolution_equivalence, sphere_config.path_start),
     )
+    reads_by_id = {row.read_id: row for row in reads}
     events = []
     abstained = []
+    cover_classes = []
     for factor in evidence.factors:
         factor_walk = _linear_factor_walk(factor.edges)
-        if factor_walk is None:
-            abstained.append(
-                AbstainedSphereFactor(factor.factor_id, len(factor.edges), "nonlinear_factor")
-            )
-            continue
-        occurrences = []
-        for read in reads:
-            starts = _occurrences(factor_walk, read.walk)
-            if len(starts) == 1 and read.offset is not None:
-                occurrences.append((read, starts[0]))
-        if len(occurrences) < config.minimum_complete_supporting_reads:
+        cover_class = _factor_cover_class(
+            factor.factor_id,
+            factor_walk,
+            reads,
+            config.minimum_factor_edge_read_support,
+            len(factor.edges),
+        )
+        cover_classes.append(cover_class)
+        if cover_class.status == "nonlinear_multi_explanation":
             abstained.append(
                 AbstainedSphereFactor(
                     factor.factor_id,
                     len(factor.edges),
-                    "insufficient_complete_anchored_reads",
+                    "nonlinear_multi_explanation",
                 )
             )
             continue
-        coordinate_votes = Counter(read.offset + start for read, start in occurrences)
-        coordinate, count = coordinate_votes.most_common(1)[0]
-        if (
-            sum(value == count for value in coordinate_votes.values()) != 1
-            or count / len(occurrences) < config.minimum_coordinate_vote_fraction
-        ):
+        complete_covers = cover_class.complete_alternatives
+        if not complete_covers:
             abstained.append(
                 AbstainedSphereFactor(
-                    factor.factor_id, len(factor.edges), "ambiguous_event_coordinate"
+                    factor.factor_id,
+                    len(factor.edges),
+                    "incomplete_local_pathlet_cover",
                 )
             )
             continue
+        if len(complete_covers) != 1:
+            abstained.append(
+                AbstainedSphereFactor(
+                    factor.factor_id,
+                    len(factor.edges),
+                    "multiple_complete_cover_explanations",
+                )
+            )
+            continue
+        cover = complete_covers[0]
+        coordinate = cover.coordinate_start
         alternate = factor_walk[0] + "".join(node[-1] for node in factor_walk[1:])
         if coordinate < 0 or coordinate + len(alternate) > len(major_context):
             abstained.append(
@@ -378,20 +656,40 @@ def extract_sphere_bubble_evidence(
                 )
             )
             continue
-        supporting = tuple(sorted(read.read_id for read, _start in occurrences))
+        alternate_quality: dict[str, dict[int, int]] = defaultdict(dict)
+        for pathlet in cover.pathlets:
+            read = reads_by_id[pathlet.read_id]
+            for offset in divergent:
+                if not (
+                    pathlet.factor_start_edge
+                    <= offset
+                    < pathlet.factor_end_edge + sphere_config.kmer
+                ):
+                    continue
+                read_offset = (
+                    pathlet.read_start_edge
+                    + offset
+                    - pathlet.factor_start_edge
+                )
+                if 0 <= read_offset < len(read.phred):
+                    alternate_quality[read.read_id][offset] = read.phred[read_offset]
+        supporting = tuple(sorted(alternate_quality))
         major_support = tuple(
             sorted(
                 read.read_id
                 for read in reads
                 if read.offset is not None
-                and 0 <= (start := coordinate - read.offset)
-                and start + len(major) <= len(read.sequence)
-                and read.sequence[start : start + len(major)] == major
+                and all(
+                    0 <= (read_offset := coordinate + offset - read.offset)
+                    < len(read.sequence)
+                    and read.sequence[read_offset] == major[offset]
+                    for offset in divergent
+                )
             )
         )
         observation_phred = tuple(
-            min(read.phred[start + offset] for offset in divergent)
-            for read, start in sorted(occurrences, key=lambda row: row[0].read_id)
+            min(alternate_quality[read_id].values())
+            for read_id in supporting
         )
         events.append(
             ExtractedSphereBubbleEvent(
@@ -424,6 +722,23 @@ def extract_sphere_bubble_evidence(
     elif observation_states > config.maximum_observation_states:
         resource_reason = "observation_state_bound_exceeded"
     semantic = {
+        "factor_covers": [
+            {
+                "factor_id": row.factor_id,
+                "factor_edge_count": row.factor_edge_count,
+                "status": row.status,
+                "alternatives": [
+                    {
+                        "coordinate_start": cover.coordinate_start,
+                        "edge_read_support": cover.edge_read_support,
+                        "pathlets": cover.pathlets,
+                        "complete": cover.complete,
+                    }
+                    for cover in row.alternatives
+                ],
+            }
+            for row in cover_classes
+        ],
         "events": [
             {
                 "event_id": row.event_id,
@@ -462,6 +777,14 @@ def extract_sphere_bubble_evidence(
             "reason": resource_reason,
             **read_audit,
             "factor_count": len(evidence.factors),
+            "factor_cover_status_counts": dict(
+                sorted(Counter(row.status for row in cover_classes).items())
+            ),
+            "stored_pathlet_states": sum(
+                len(cover.pathlets)
+                for row in cover_classes
+                for cover in row.alternatives
+            ),
             "event_count": len(events),
             "abstained_factor_count": len(abstained),
             "local_relation_count": len(local),

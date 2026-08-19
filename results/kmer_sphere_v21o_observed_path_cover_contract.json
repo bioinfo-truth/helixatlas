@@ -1,0 +1,87 @@
+{
+  "blocking": [
+    "biological context",
+    "fragment geometry"
+  ],
+  "expected_factor_edge_counts": {
+    "donor_narrow_gcf009": [
+      70
+    ],
+    "donor_narrow_gcf051": [
+      70
+    ],
+    "substitution_narrow_gcf009": [
+      50
+    ],
+    "substitution_wide_gcf949": [
+      50
+    ]
+  },
+  "experiment": "v21o_observed_path_cover",
+  "experimental_unit": "frozen local E0 factor component",
+  "extraction_config": {
+    "fallback_phred": 20,
+    "maximum_events": 64,
+    "maximum_observation_states": 512,
+    "maximum_relations": 128,
+    "minimum_anchor_kmers": 2,
+    "minimum_complete_supporting_reads": null,
+    "minimum_coordinate_vote_fraction": 1.0,
+    "minimum_factor_edge_read_support": 2,
+    "minimum_offset_vote_fraction": 0.8
+  },
+  "gates": {
+    "maximum_case_seconds": 10.0,
+    "maximum_complete_spanning_reads": 0,
+    "maximum_paths_materialized": 0,
+    "maximum_peak_rss_gib": 2.0,
+    "maximum_positive_cover_extraction_abstentions": 0,
+    "maximum_rank_pruning": 0,
+    "maximum_reference_candidates": 0,
+    "maximum_stored_pathlet_states": 256,
+    "minimum_distinct_read_support_per_edge": 2,
+    "minimum_positive_components": 4
+  },
+  "inference_class": "revealed_targeted_mechanism_study_not_qualification",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/115",
+  "nested_observations": [
+    "unique oriented reads",
+    "factor edges"
+  ],
+  "nonlinear_boundary_cell": "GCF_026015265.1:GCF_026015265.1_tandem_repeat:gapped_narrow:two_strain:2026081917",
+  "path_carrier": {
+    "kmer": 20,
+    "maximum_filter_states": 200000,
+    "maximum_insert_z": 5.0,
+    "maximum_local_alternatives": 128,
+    "maximum_local_factor_subsets": 4096,
+    "maximum_pair_null_fraction": 0.2,
+    "maximum_pair_witnesses": 256,
+    "maximum_paired_alternatives": 512,
+    "minimum_edge_read_support": 2,
+    "minimum_pair_constraints_per_alternative": 2,
+    "minimum_segment_nodes": 8,
+    "path_end": 480,
+    "path_start": 120
+  },
+  "schema_version": 1,
+  "source_artifact_sha256": {
+    "docs/kmer-sphere-v21o-observed-path-cover-preregistration.md": "7c8bef1a8fd1a9ffa0984d8f4ea8709ba49466427618edd8c01c639fc1b749e0",
+    "helixatlas_path/resolution_equivalence.py": "5e790dfbaf9f36a127ef387a59c0ad4115863788cd1f15c3376f3627ddd58d33",
+    "helixatlas_path/sphere_bubble_extraction.py": "627313f11f8ad1096ad1b862602c819f3d2bea84362ddce64247959ad9271302",
+    "kmer_sphere_v21o_observed_path_cover.py": "19fb0910436a8d78671f7232c8ba71496b59c117d1f9e73e7a8015a704d2abfa",
+    "results/kmer_sphere_v21j5_suffix_oracle_contract.json": "81467b660e098d748ca16807d0b102363b0228b6b8d2bbb2e3e35a47bb64d123",
+    "results/kmer_sphere_v21j5_suffix_oracle_development.json": "5de2678eb5f9a7472d5267e069af37ae1fc7a5f819020b2e4f38eaaf87a7bf39",
+    "results/kmer_sphere_v21m_real_e0_bubble_extraction.json": "22b66a6c30d40fe65b2874f242b9464c3710e746cc832220a935edfe5028a9c5",
+    "results/kmer_sphere_v21m_real_e0_bubble_extraction_contract.json": "237b8bf76c0229db5c2c987c90e7e3f8d8e744c8a5dfae1fc047ab0210f92af7",
+    "results/kmer_sphere_v21n_joint_bubble_full_development.json": "729bfa6cd11a168a3475aabee80fcdc70e5c907232156dcb09cea9b100aa4dd7"
+  },
+  "status": "frozen_before_targeted_outcomes",
+  "stopping_rule": "run once and publish every failed gate; any algorithm, resource, or scientific anomaly stops for discussion",
+  "target_cells": {
+    "donor_narrow_gcf009": "GCF_009493705.1:GCF_009493705.1_donor_segment:gapped_narrow:two_strain:2026081917",
+    "donor_narrow_gcf051": "GCF_051861795.1:GCF_051861795.1_donor_segment:gapped_narrow:two_strain:2026081917",
+    "substitution_narrow_gcf009": "GCF_009493705.1:GCF_009493705.1_substitution:gapped_narrow:two_strain:2026081917",
+    "substitution_wide_gcf949": "GCF_949820605.1:GCF_949820605.1_substitution:gapped_wide:two_strain:2026081917"
+  }
+}
