@@ -200,6 +200,7 @@ class SpherePathEquivalence:
     read_multiset_sha256: str = ""
     ordered_constraints: tuple[OrderedSphereWalkConstraint, ...] = ()
     paired_constraints: tuple[PairedSphereLinkConstraint, ...] = ()
+    minimum_paired_constraints_satisfied: int | None = None
 
     def __post_init__(self) -> None:
         if self.k < 1:
@@ -230,6 +231,13 @@ class SpherePathEquivalence:
                 raise ValueError("paired minimum gap must be non-negative")
             if row.maximum_gap_nodes < row.minimum_gap_nodes:
                 raise ValueError("paired maximum gap must be at least the minimum")
+        if (
+            self.minimum_paired_constraints_satisfied is not None
+            and not 0
+            <= self.minimum_paired_constraints_satisfied
+            <= len(self.paired_constraints)
+        ):
+            raise ValueError("paired support threshold lies outside constraint count")
 
     @classmethod
     def empty(cls, k: int) -> SpherePathEquivalence:
@@ -362,7 +370,24 @@ class SpherePathEquivalence:
             "accept_states": self.accept_states,
             "ordered_constraints": [asdict(row) for row in self.ordered_constraints],
             "paired_constraints": [asdict(row) for row in self.paired_constraints],
+            "minimum_paired_constraints_satisfied": (
+                self.minimum_paired_constraints_satisfied
+            ),
         }
+
+    def _carrier_payload(self) -> dict:
+        return {
+            "k": self.k,
+            "node_labels": self.node_labels,
+            "transitions": self.transitions,
+            "start_states": self.start_states,
+            "accept_states": self.accept_states,
+        }
+
+    @property
+    def carrier_sha256(self) -> str:
+        """Hash the shared graph carrier without symbolic path filters."""
+        return _hash(self._carrier_payload())
 
     @property
     def membership_sha256(self) -> str:
@@ -401,6 +426,17 @@ class SpherePathEquivalence:
         return replace(
             self,
             paired_constraints=_merge_rows(self.paired_constraints, rows),
+        )
+
+    def with_paired_support_threshold(
+        self, minimum_satisfied: int
+    ) -> SpherePathEquivalence:
+        """Require at least this many paired filters, treating others as null."""
+        if not 0 <= minimum_satisfied <= len(self.paired_constraints):
+            raise ValueError("paired support threshold lies outside constraint count")
+        return replace(
+            self,
+            minimum_paired_constraints_satisfied=minimum_satisfied,
         )
 
     @property
@@ -468,10 +504,78 @@ class SpherePathEquivalence:
         self, state: tuple[tuple[int, ...], tuple[_PairProgress, ...]]
     ) -> bool:
         ordered, paired = state
-        return all(
+        ordered_accept = all(
             progress == len(row.walk)
             for progress, row in zip(ordered, self.ordered_constraints, strict=True)
-        ) and all(progress.accepted for progress in paired)
+        )
+        required = (
+            len(paired)
+            if self.minimum_paired_constraints_satisfied is None
+            else self.minimum_paired_constraints_satisfied
+        )
+        return ordered_accept and sum(row.accepted for row in paired) >= required
+
+    def maximum_paired_support_audit(self, maximum_states: int = 100_000) -> dict:
+        """Find the maximum jointly satisfiable paired-link count in one traversal."""
+        if maximum_states < 1:
+            raise ValueError("maximum states must be positive")
+        if not self.start_states or not self.accept_states:
+            return {
+                "status": "incompatible",
+                "maximum_satisfied": None,
+                "visited_filter_states": 0,
+                "peak_frontier_states": 0,
+                "maximum_states": maximum_states,
+            }
+        accept = set(self.accept_states)
+        successors = self._successors
+        queue = deque()
+        seen = set()
+        for node in self.start_states:
+            state = (node, self._initial_filter_state(self.node_labels[node]))
+            queue.append(state)
+            seen.add(state)
+        peak_frontier = len(queue)
+        maximum_satisfied = None
+        while queue:
+            node, filters = queue.popleft()
+            ordered, paired = filters
+            ordered_accept = all(
+                progress == len(row.walk)
+                for progress, row in zip(ordered, self.ordered_constraints, strict=True)
+            )
+            if node in accept and ordered_accept:
+                support = sum(row.accepted for row in paired)
+                maximum_satisfied = (
+                    support
+                    if maximum_satisfied is None
+                    else max(maximum_satisfied, support)
+                )
+            for following in successors[node]:
+                advanced = (
+                    following,
+                    self._advance_filter_state(filters, self.node_labels[following]),
+                )
+                if advanced in seen:
+                    continue
+                seen.add(advanced)
+                if len(seen) > maximum_states:
+                    return {
+                        "status": "resource_unresolved",
+                        "maximum_satisfied": None,
+                        "visited_filter_states": len(seen),
+                        "peak_frontier_states": max(peak_frontier, len(queue)),
+                        "maximum_states": maximum_states,
+                    }
+                queue.append(advanced)
+                peak_frontier = max(peak_frontier, len(queue))
+        return {
+            "status": "compatible" if maximum_satisfied is not None else "incompatible",
+            "maximum_satisfied": maximum_satisfied,
+            "visited_filter_states": len(seen),
+            "peak_frontier_states": peak_frontier,
+            "maximum_states": maximum_states,
+        }
 
     def compatibility_audit(self, maximum_states: int = 100_000) -> dict:
         """Audit exact filter reachability without enumerating complete paths."""
@@ -720,6 +824,131 @@ class SpherePathEquivalence:
             "paths_materialized": False,
             "reference_candidate_count": 0,
             "rank_pruning_used": False,
+        }
+
+
+@dataclass(frozen=True, order=True)
+class SpherePathAlternative:
+    """One conjunctive explanation inside an outer path-language union."""
+
+    alternative_id: str
+    language: SpherePathEquivalence
+    evidence_ids: tuple[str, ...] = ()
+
+
+@dataclass(frozen=True)
+class SpherePathUnionEquivalence:
+    """Canonical outer union of conjunctive sphere-path explanations.
+
+    Every alternative shares one immutable graph carrier. Alternatives are
+    explanations of the same observation pool, not independent votes, so union
+    membership is Boolean and never sums support across alternatives.
+    """
+
+    carrier: SpherePathEquivalence
+    alternatives: tuple[SpherePathAlternative, ...]
+
+    def __post_init__(self) -> None:
+        if tuple(sorted(self.alternatives)) != self.alternatives:
+            raise ValueError("sphere union alternatives must be canonically sorted")
+        identifiers = tuple(row.alternative_id for row in self.alternatives)
+        if len(set(identifiers)) != len(identifiers):
+            raise ValueError("sphere union alternative ids must be unique")
+        if any(
+            row.language.carrier_sha256 != self.carrier.carrier_sha256
+            for row in self.alternatives
+        ):
+            raise ValueError("sphere union alternatives must share one graph carrier")
+
+    @property
+    def state_count(self) -> int:
+        return self.carrier.state_count
+
+    @property
+    def edge_count(self) -> int:
+        return self.carrier.edge_count
+
+    @property
+    def membership_sha256(self) -> str:
+        return _hash(
+            {
+                "carrier": self.carrier.carrier_sha256,
+                "alternatives": [
+                    {
+                        "alternative_id": row.alternative_id,
+                        "membership_sha256": row.language.membership_sha256,
+                    }
+                    for row in self.alternatives
+                ],
+            }
+        )
+
+    @property
+    def state_sha256(self) -> str:
+        return _hash(
+            {
+                "membership_sha256": self.membership_sha256,
+                "carrier_state_sha256": self.carrier.state_sha256,
+                "alternatives": [
+                    {
+                        "alternative_id": row.alternative_id,
+                        "state_sha256": row.language.state_sha256,
+                        "evidence_ids": row.evidence_ids,
+                    }
+                    for row in self.alternatives
+                ],
+            }
+        )
+
+    def compatibility_audit(self, maximum_states: int = 100_000) -> dict:
+        if maximum_states < 1:
+            raise ValueError("maximum states must be positive")
+        rows = []
+        for alternative in self.alternatives:
+            audit = alternative.language.compatibility_audit(maximum_states)
+            rows.append({"alternative_id": alternative.alternative_id, **audit})
+        compatible = any(row["compatible"] is True for row in rows)
+        unresolved = not compatible and any(row["compatible"] is None for row in rows)
+        return {
+            "status": (
+                "compatible"
+                if compatible
+                else "resource_unresolved"
+                if unresolved
+                else "incompatible"
+            ),
+            "compatible": True if compatible else None if unresolved else False,
+            "visited_filter_states": sum(row["visited_filter_states"] for row in rows),
+            "peak_frontier_states": max(
+                (row["peak_frontier_states"] for row in rows), default=0
+            ),
+            "maximum_states_per_alternative": maximum_states,
+            "alternative_count": len(rows),
+            "alternatives": rows,
+        }
+
+    def compatibility(self, maximum_states: int = 100_000) -> bool | None:
+        return self.compatibility_audit(maximum_states)["compatible"]
+
+    def accepts_sequence(self, sequence: str) -> bool:
+        return any(row.language.accepts_sequence(sequence) for row in self.alternatives)
+
+    def supporting_alternative_count(self, sequence: str) -> int:
+        return sum(row.language.accepts_sequence(sequence) for row in self.alternatives)
+
+    def summary(self) -> dict:
+        audit = self.compatibility_audit()
+        return {
+            "status": audit["status"],
+            "membership_sha256": self.membership_sha256,
+            "state_sha256": self.state_sha256,
+            "graph_state_count": self.state_count,
+            "graph_edge_count": self.edge_count,
+            "alternative_count": len(self.alternatives),
+            "paths_materialized": False,
+            "reference_candidate_count": 0,
+            "rank_pruning_used": False,
+            "evidence_weights_combined_across_alternatives": False,
         }
 
 

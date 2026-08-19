@@ -9,7 +9,9 @@ from helixatlas_path import (
     OrderedSphereWalkPlugin,
     PairedSphereLinkConstraint,
     PairedSphereLinkPlugin,
+    SpherePathAlternative,
     SpherePathEquivalence,
+    SpherePathUnionEquivalence,
     merge_sphere_constraint_opinions,
     publish_sphere_constraint_opinions,
     sequence_to_kmer_walk,
@@ -102,6 +104,55 @@ class SpherePathEquivalenceTests(unittest.TestCase):
         contracted = empty.with_paired_constraints((link,))
         self.assertFalse(contracted.compatibility())
         self.assertEqual(list(contracted.iter_paths()), [])
+
+    def test_outer_union_preserves_alternatives_without_multiplying_support(
+        self,
+    ) -> None:
+        short = self.e0.with_ordered_constraints(
+            (OrderedSphereWalkConstraint("short", ("AC", "CG")),)
+        )
+        long = self.e0.with_ordered_constraints(
+            (OrderedSphereWalkConstraint("long", ("AC", "CC", "CG", "GG")),)
+        )
+        union = SpherePathUnionEquivalence(
+            self.e0,
+            tuple(
+                sorted(
+                    (
+                        SpherePathAlternative("long", long, ("factor:long",)),
+                        SpherePathAlternative("short", short, ("factor:short",)),
+                    )
+                )
+            ),
+        )
+
+        self.assertTrue(union.accepts_sequence("AACGTT"))
+        self.assertTrue(union.accepts_sequence("AACCGGTT"))
+        self.assertEqual(union.supporting_alternative_count("AACGTT"), 1)
+        self.assertEqual(union.supporting_alternative_count("AACCGGTT"), 1)
+        self.assertEqual(union.state_count, self.e0.state_count)
+        self.assertFalse(
+            union.summary()["evidence_weights_combined_across_alternatives"]
+        )
+
+    def test_maximum_paired_support_selects_consensus_without_subset_enumeration(
+        self,
+    ) -> None:
+        constraints = (
+            PairedSphereLinkConstraint("short:1", ("AA", "AC"), ("GT", "TT"), 1, 1),
+            PairedSphereLinkConstraint("short:2", ("AA", "AC"), ("GT", "TT"), 1, 1),
+            PairedSphereLinkConstraint("long", ("AA", "AC"), ("GG", "GT"), 2, 2),
+        )
+        scored = self.e0.with_paired_constraints(
+            constraints
+        ).with_paired_support_threshold(0)
+        audit = scored.maximum_paired_support_audit()
+        consensus = scored.with_paired_support_threshold(audit["maximum_satisfied"])
+
+        self.assertEqual(audit["maximum_satisfied"], 2)
+        self.assertTrue(consensus.accepts_sequence("AACGTT"))
+        self.assertFalse(consensus.accepts_sequence("AACCGGTT"))
+        self.assertEqual(consensus.state_count, self.e0.state_count)
 
     def test_plugins_publish_on_one_snapshot_and_merge_symbolically(self) -> None:
         checkpoint = OrderedSphereWalkPlugin(

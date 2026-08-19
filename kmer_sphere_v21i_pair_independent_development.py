@@ -170,12 +170,18 @@ def _run_arm(
         "base_graph_states": evidence.base_language.state_count,
         "base_graph_edges": evidence.base_language.edge_count,
         "replicated_specific_edge_count": len(evidence.replicated_specific_edges),
+        "local_factor_count": len(evidence.factors),
+        "e0_alternative_count": len(evidence.language.alternatives),
         "e0_membership_sha256": evidence.language.membership_sha256,
         "e0_state_sha256": evidence.language.state_sha256,
         "e0_status": evidence.audit["status"],
         "e0_truth_accepted": truth_after_e0,
         "local_h1": local_h1,
         "paired_constraint_count": len(contraction.constraints),
+        "pair_witness_width": contraction.audit["pair_witness_width"],
+        "candidate_pair_witnesses": compatibility["candidate_pair_witnesses"],
+        "tested_pair_witnesses": compatibility["tested_pair_witnesses"],
+        "paired_output_alternative_count": len(contraction.language.alternatives),
         "paired_informative": paired_informative,
         "paired_opinion_status": contraction.audit["opinion_status"],
         "paired_compatible": compatibility["compatible"],
@@ -398,6 +404,14 @@ def run(contract_path: Path = CONTRACT) -> dict:
         "maximum_base_graph_edges": max(row["base_graph_edges"] for row in rows),
         "maximum_paired_constraints": max(
             row["paired_constraint_count"] for row in rows
+        ),
+        "maximum_local_factors": max(row["local_factor_count"] for row in rows),
+        "maximum_e0_alternatives": max(row["e0_alternative_count"] for row in rows),
+        "maximum_candidate_pair_witnesses": max(
+            row["candidate_pair_witnesses"] for row in rows
+        ),
+        "maximum_paired_output_alternatives": max(
+            row["paired_output_alternative_count"] for row in rows
         ),
     }
     gates = contract["gates"]

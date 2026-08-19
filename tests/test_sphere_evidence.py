@@ -64,6 +64,24 @@ class PairIndependentSphereEvidenceTests(unittest.TestCase):
         )
 
         self.assertTrue(result.constraints)
+        self.assertEqual(result.audit["pair_witness_width"], 2)
+        self.assertGreaterEqual(result.audit["input_alternative_count"], 1)
+        self.assertGreaterEqual(result.audit["output_alternative_count"], 1)
+        self.assertEqual(
+            result.audit["merge_rule"],
+            "per_local_factor_maximum_paired_link_consensus_with_bounded_null_fraction",
+        )
+        self.assertEqual(
+            result.audit["compatibility"]["maximum_pair_null_fraction"], 0.2
+        )
+        self.assertTrue(
+            all(
+                count >= 2
+                for count in result.audit["compatibility"][
+                    "factor_scoped_constraint_counts"
+                ].values()
+            )
+        )
         self.assertTrue(result.language.accepts_sequence(self.alternate))
         self.assertTrue(result.merge.output_is_input_subset)
         self.assertEqual(
