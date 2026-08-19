@@ -1,0 +1,463 @@
+{
+  "e0_absent_by_geometry_context": {
+    "gapped_narrow:donor_segment": 1,
+    "gapped_narrow:substitution": 3,
+    "gapped_narrow:tandem_repeat": 4,
+    "gapped_wide:donor_segment": 3,
+    "gapped_wide:substitution": 1,
+    "gapped_wide:tandem_repeat": 2
+  },
+  "e0_truth_absent_positive_cells": 14,
+  "experiment": "v21k_frozen_failure_attribution",
+  "false_h1_cells": 2,
+  "false_h1_factors": [
+    {
+      "accession": "GCF_000240185.1",
+      "bridge_walk_count": 1317,
+      "cell_id": "GCF_000240185.1:GCF_000240185.1_substitution:gapped_wide:no_target:2026081920",
+      "context": "substitution",
+      "edge_support_counts": {
+        "2": 21
+      },
+      "edges": [
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "ACCAACGCCATCGCTATTCCT"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "ACCGGCGATCCGTCACCAACG"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "ATCCGTCACCAACGCCATCGC"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "CACCAACGCCATCGCTATTCC"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "CACCGGCGATCCGTCACCAAC"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "CCGGCGATCCGTCACCAACGC"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "CCGTCACCAACGCCATCGCTA"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "CGATCCGTCACCAACGCCATC"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "CGGCGATCCGTCACCAACGCC"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "CGTCACCAACGCCATCGCTAT"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "CTGCACCGGCGATCCGTCACC"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "GATCCGTCACCAACGCCATCG"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "GCACCGGCGATCCGTCACCAA"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "GCGATCCGTCACCAACGCCAT"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "GCTGCACCGGCGATCCGTCAC"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "GGCGATCCGTCACCAACGCCA"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "GTCACCAACGCCATCGCTATT"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "TCACCAACGCCATCGCTATTC"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "TCCGTCACCAACGCCATCGCT"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "TGCACCGGCGATCCGTCACCA"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:15/R2",
+            "major:9/R2"
+          ],
+          "word": "TGCTGCACCGGCGATCCGTCA"
+        }
+      ],
+      "factor_edge_count": 21,
+      "factor_id": "local-factor:8285a47e9d4d0f87",
+      "geometry": "gapped_wide",
+      "minimum_hamming_counts": {
+        "1": 21
+      },
+      "pair_count": 17,
+      "shared_supporting_read_count": 2,
+      "shared_supporting_reads": [
+        "major:15/R2",
+        "major:9/R2"
+      ],
+      "uniform_phred_scores": [
+        27
+      ]
+    },
+    {
+      "accession": "GCF_000006945.2",
+      "bridge_walk_count": 2381,
+      "cell_id": "GCF_000006945.2:GCF_000006945.2_tandem_repeat:gapped_wide:no_target:2026081920",
+      "context": "tandem_repeat",
+      "edge_support_counts": {
+        "2": 21
+      },
+      "edges": [
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "AATCGCGGTGATCTCTGGCAT"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "ATAATCGCGGTGATCTCTGGC"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "ATGGTCCGGCGCGCGCATAAT"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "CATAATCGCGGTGATCTCTGG"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "CCGGCGCGCGCATAATCGCGG"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "CGCATAATCGCGGTGATCTCT"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "CGCGCATAATCGCGGTGATCT"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "CGCGCGCATAATCGCGGTGAT"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "CGGCGCGCGCATAATCGCGGT"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "GCATAATCGCGGTGATCTCTG"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "GCGCATAATCGCGGTGATCTC"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "GCGCGCATAATCGCGGTGATC"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "GCGCGCGCATAATCGCGGTGA"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "GGCGCGCGCATAATCGCGGTG"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "GGTCCGGCGCGCGCATAATCG"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "GTCCGGCGCGCGCATAATCGC"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "TAATCGCGGTGATCTCTGGCA"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "TATGGTCCGGCGCGCGCATAA"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "TCCGGCGCGCGCATAATCGCG"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "TGGTCCGGCGCGCGCATAATC"
+        },
+        {
+          "minimum_hamming_to_major_21mer": 1,
+          "read_support": 2,
+          "supporting_reads": [
+            "major:1/R2",
+            "major:10/R2"
+          ],
+          "word": "TTATGGTCCGGCGCGCGCATA"
+        }
+      ],
+      "factor_edge_count": 21,
+      "factor_id": "local-factor:68e96023bc9ca799",
+      "geometry": "gapped_wide",
+      "minimum_hamming_counts": {
+        "1": 21
+      },
+      "pair_count": 13,
+      "shared_supporting_read_count": 2,
+      "shared_supporting_reads": [
+        "major:1/R2",
+        "major:10/R2"
+      ],
+      "uniform_phred_scores": [
+        27
+      ]
+    }
+  ],
+  "false_h1_interpretation": "each false factor is a 21-edge single-base-error bubble repeated in exactly two independent R2 reads at uniform simulated Q27",
+  "observable_truth_lost_after_pair": [
+    {
+      "accession": "GCF_000013425.1",
+      "cell_id": "GCF_000013425.1:GCF_000013425.1_donor_segment:gapped_narrow:two_strain:2026081920",
+      "context": "donor_segment",
+      "geometry": "gapped_narrow",
+      "opinions_with_members": 1,
+      "pair_opinion_count": 1,
+      "paired_status": "no_jointly_compatible_factor",
+      "truth_after_pair": false
+    }
+  ],
+  "observable_truth_lost_after_pair_count": 1,
+  "qualification_passed": false,
+  "schema_version": 1,
+  "status": "post_qualification_diagnostic_no_caller_change",
+  "threshold_repair_performed": false
+}

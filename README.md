@@ -1298,3 +1298,17 @@ reference candidates. All frozen V21j5 gates pass. The computational boundary
 is resolved on development data; V21j5 now requires a new genome-disjoint
 qualification and is not itself independent validation. See
 `docs/kmer-sphere-v21j4-v21j5-feasibility-sharing-findings.md`.
+
+V21k then ran V21j5 once on six complete RefSeq genomes outside every historical
+95% ANI cluster. The pre-outcome contract was published before replay. The
+computational result generalized: maximum unique suffix states were 43,715,
+stored carrier objects 4,703, with zero resource abstention and all resource
+gates passing. Functional qualification failed 7 of 26 gates. E0 truth breadth
+fell to 22/36 positive cells, narrow correct-minus-broken recovery was +38.9
+points, wide was +22.2 points, and two wide no-target cells emitted local H1.
+Post hoc attribution showed that each false H1 was a 21-edge single-base-error
+bubble repeated in exactly two independent Q27 reads. V21j5 therefore resolves
+the state-sharing boundary but is not yet genome-disjoint functionally
+qualified. The next development boundary is a non-path-creating denoise opinion
+plus a separate E0 observability audit. See
+`docs/kmer-sphere-v21k-genome-disjoint-qualification-findings.md`.
