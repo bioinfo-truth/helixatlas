@@ -1261,3 +1261,16 @@ budget to 300k still left two broken arms unresolved. V21i3 therefore remains
 the passing development version; the next boundary is provenance-aware
 prefix/bridge/suffix state quotienting, not a larger state budget. See
 `docs/kmer-sphere-v21i4-v21i6-bounded-bridge-findings.md`.
+
+V21j lifted the carrier to `(relative position, k-mer)` resolution blocks and
+introduced late-bound paired pathlet opinions. Its first frozen run exposed one
+remaining Cartesian expansion: assigning every tandem-repeat factor edge to a
+coordinate produced 8/8 resource abstentions. V21j2 replaced that expansion
+with a streaming symbolic factor bit mask and passed the fixed 12-cell mechanism
+panel: all 3 predefined positive truths and all 4 former resource-failure truths
+were retained under correct links, the 4 resource controls were rejected under
+broken links, no matched no-target emitted local H1, and the 50-edge artifact
+truth stayed excluded. Maximum stored carrier state was 3,700 and maximum arm
+time was 1.57 seconds. This is outcome-informed remediation, so V21i3 remains
+the qualified baseline pending a full development replay. See
+`docs/kmer-sphere-v21j-v21j2-resolution-late-binding-findings.md`.
