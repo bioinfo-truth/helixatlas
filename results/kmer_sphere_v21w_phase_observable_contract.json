@@ -1,0 +1,65 @@
+{
+  "experiment": "V21w_phase_observable_short_read_challenge",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/123",
+  "preregistration": "docs/kmer-sphere-v21w-phase-observable-preregistration.md",
+  "qualification_claimed": false,
+  "seeds": {
+    "source": 2026082400,
+    "technical": [
+      2026082401,
+      2026082402
+    ],
+    "execution_order": 2026082403
+  },
+  "independent_source_contexts": 3,
+  "factorial": {
+    "event_separation_bp": [
+      140,
+      200
+    ],
+    "phase_informative_molecules": [
+      1,
+      4
+    ],
+    "marginal_alternate_reads_per_event": [
+      5,
+      9
+    ],
+    "insert_sd_bp": [
+      5,
+      25
+    ]
+  },
+  "fixed": {
+    "context_length": 600,
+    "path_start": 120,
+    "path_end": 480,
+    "kmer": 20,
+    "read_length": 100,
+    "insert_mean_bp": 260,
+    "left_event_coordinate": 200,
+    "phred": 40,
+    "top_k": 8,
+    "phase_log_weight_per_molecule": 1.0
+  },
+  "arms": [
+    "phased_alternate",
+    "unlinked_alternate",
+    "matched_major_only"
+  ],
+  "expected": {
+    "matched_blocks": 96,
+    "arm_rows": 288,
+    "monotonic_pairs": 48,
+    "equal_conflict_source_rows": 3
+  },
+  "gates": {
+    "minimum_positive_phase_margin_gain": 1e-09,
+    "maximum_monotonic_tolerance": 1e-09,
+    "maximum_phase_mass_per_molecule": 1.000000000001,
+    "maximum_complete_local_hypothesis_space": 256,
+    "maximum_priority_queue_size": 256,
+    "maximum_runtime_seconds_per_arm": 0.5,
+    "maximum_peak_rss_gib": 2.0
+  }
+}

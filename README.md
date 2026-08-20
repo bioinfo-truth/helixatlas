@@ -1428,3 +1428,16 @@ remained truth-free and threshold-free, no global path product was materialized,
 and the production caller was unchanged. This is a shadow engineering result,
 not qualification. See
 `docs/kmer-sphere-v21t-raw-read-local-path-cover-findings.md`.
+
+V21u and V21v then added persistent paired-fragment scaffolds and a
+molecule-normalized cross-event phase plugin without changing the frozen path
+carrier. The unchanged development replay had no alternate fragment spanning
+two events, so V21v correctly remained neutral there. V21w supplied the missing
+phase-observable positive control: across 96 matched factorial blocks, phased
+and unlinked arms had identical marginal reads, while one or four genuinely
+spanning molecules improved the exact truth-combination competitor margin by
+exactly +1 or +4. All 48 monotonic comparisons and all safety/resource gates
+passed; three equal-conflict contexts retained two tied best explanations.
+Truth was already rank 1 in every positive arm, so the next boundary is a
+misranking-rescue challenge rather than another rank-ceiling replay. See
+`docs/kmer-sphere-v21w-phase-observable-findings.md`.
