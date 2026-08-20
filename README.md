@@ -1401,3 +1401,16 @@ read bug or state explosion; maximum filter state was 99,528, runtime 6.22
 seconds, and RSS 0.511 GiB. V21p remains development-passing but unqualified,
 and automatic continuation stops for algorithm discussion. See
 `docs/kmer-sphere-v21q-genome-disjoint-qualification-findings.md`.
+
+V21r separated that narrow E0 boundary from downstream caller behavior with a
+caller-independent common-random-number audit. Across 24 nested technical seeds,
+six genomes, 18 loci, and 864 matched cells, all 10 integrity/resource gates
+passed, but narrow E0 truth membership was 58.6% versus 78.2% wide. Every genome
+favored wide, for a -19.7-point genome-macro contrast and a one-sided exact
+sign-flip p of 0.015625. The main cause was factor admission: replicated specific
+factors occurred in 60.6% narrow versus 78.9% wide cells, while truth retention
+given a factor was 96.6%/99.1%. Thus V21q was not merely an unlucky seed; the
+frozen low-depth read placement interacts systematically with the minimum-two-read
+E0 rule. No resource alarm occurred. Automatic repeat-equivalence development
+remains paused pending a depth-by-geometry discussion. See
+`docs/kmer-sphere-v21r-matched-seed-e0-observability-findings.md`.
