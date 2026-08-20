@@ -1,0 +1,38 @@
+{
+  "experiment": "v21u_paired_fragment_scaffold",
+  "geometry": "gapped_narrow",
+  "inference_class": "revealed_development_architecture_replay_not_qualification",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/121",
+  "outcome_visibility": {
+    "independent_confirmation_claimed": false,
+    "placement_only_neutral_result_seen": true,
+    "v21t_outcomes_seen": true
+  },
+  "sample_types": [
+    "two_strain",
+    "matched_major_only"
+  ],
+  "schema_version": 1,
+  "source_contract": "results/kmer_sphere_v21t_raw_read_local_path_cover_contract.json",
+  "technical_seed": 2026082103,
+  "top_k_per_local_block": 8,
+  "architecture_contract": {
+    "fragment_identity_persists_across_path_growth": true,
+    "insert_geometry_is_soft": true,
+    "one_physical_molecule_counted_once": true,
+    "path_candidates_created": false,
+    "path_candidates_deleted": false,
+    "scaffold_bridge_sequence_materialized": false,
+    "scaffold_endpoints_lift_only_to_existing_path_alternatives": true,
+    "single_merge_barrier": true
+  },
+  "gates": {
+    "expected_matched_major_only_cells": 18,
+    "expected_two_strain_cells": 18,
+    "maximum_matched_major_only_truth_retained": 0,
+    "maximum_peak_rss_gib": 2.0,
+    "minimum_fully_observable_truth_retained": 10,
+    "minimum_substitution_truth_retained": 6
+  },
+  "stopping_rule": "Report all 18 positive and 18 matched-major-only cells; stop on candidate carrier change, observable-truth deletion, molecule double counting, order dependence, no-target truth retention, or uncontrolled local state growth."
+}
