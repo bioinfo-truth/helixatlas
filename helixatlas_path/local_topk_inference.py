@@ -55,6 +55,7 @@ class LocalBlockTopKResult:
     event_component_ids: tuple[str, ...]
     incident_read_placement_ids: tuple[str, ...]
     paired_placement_relation_ids: tuple[str, ...]
+    paired_event_relation_ids: tuple[str, ...]
     hypotheses: tuple[LocalBlockHypothesis, ...]
     residual_equivalence_present: bool
     best_unexpanded_log_weight_upper_bound: float | None
@@ -88,7 +89,10 @@ def _relations_by_event(
     output: dict[str, list[tuple[str, SparseCompatibilityRelation]]] = {}
     for opinion in graph.opinions:
         for relation in opinion.relations:
-            if not relation.right_component_id.startswith("path-event:"):
+            if (
+                not relation.left_component_id.startswith("read-placement:")
+                or not relation.right_component_id.startswith("path-event:")
+            ):
                 continue
             output.setdefault(relation.right_component_id, []).append(
                 (relation.left_component_id, relation)
@@ -109,6 +113,72 @@ def _paired_placement_relations(
         if relation.left_component_id.startswith("read-placement:")
         and relation.right_component_id.startswith("read-placement:")
     ))
+
+
+def _paired_event_relations(
+    graph: RawReadSoftFactorGraph,
+) -> tuple[SparseCompatibilityRelation, ...]:
+    return tuple(sorted(
+        relation
+        for opinion in graph.opinions
+        for relation in opinion.relations
+        if relation.left_component_id.startswith("path-event:")
+        and relation.right_component_id.startswith("path-event:")
+    ))
+
+
+def _joint_resolution_blocks(
+    graph: RawReadSoftFactorGraph,
+    event_relations: tuple[SparseCompatibilityRelation, ...],
+) -> tuple[tuple[int, int, tuple[str, ...]], ...]:
+    """Join only deterministic blocks connected by a paired phase factor."""
+    blocks = raw_read_resolution_blocks(graph.components)
+    if not event_relations:
+        return blocks
+    block_by_event = {
+        event_id: index
+        for index, (_start, _end, event_ids) in enumerate(blocks)
+        for event_id in event_ids
+    }
+    parent = list(range(len(blocks)))
+
+    def root(index: int) -> int:
+        while parent[index] != index:
+            parent[index] = parent[parent[index]]
+            index = parent[index]
+        return index
+
+    def union(left: int, right: int) -> None:
+        left_root = root(left)
+        right_root = root(right)
+        if left_root != right_root:
+            parent[max(left_root, right_root)] = min(left_root, right_root)
+
+    for relation in event_relations:
+        if (
+            relation.left_component_id not in block_by_event
+            or relation.right_component_id not in block_by_event
+        ):
+            raise ValueError("paired phase relation references an unknown path event")
+        union(
+            block_by_event[relation.left_component_id],
+            block_by_event[relation.right_component_id],
+        )
+    grouped: dict[int, list[int]] = {}
+    for index in range(len(blocks)):
+        grouped.setdefault(root(index), []).append(index)
+    output = []
+    for indices in grouped.values():
+        output.append((
+            min(blocks[index][0] for index in indices),
+            max(blocks[index][1] for index in indices),
+            tuple(sorted({
+                event_id
+                for index in indices
+                for event_id in blocks[index][2]
+            })),
+        ))
+    return tuple(sorted(output))
 
 
 def _placement_groups(
@@ -189,6 +259,31 @@ def _placement_network_bound(
     return total
 
 
+def _event_relation_bound(
+    assignment: dict[str, str],
+    event_domains: dict[str, tuple[str, ...]],
+    relations: tuple[SparseCompatibilityRelation, ...],
+) -> float:
+    total = 0.0
+    for relation in relations:
+        left = assignment.get(relation.left_component_id)
+        right = assignment.get(relation.right_component_id)
+        left_domain = (
+            (left,) if left is not None
+            else event_domains[relation.left_component_id]
+        )
+        right_domain = (
+            (right,) if right is not None
+            else event_domains[relation.right_component_id]
+        )
+        total += max(
+            relation.score(left_value, right_value)
+            for left_value in left_domain
+            for right_value in right_domain
+        )
+    return total
+
+
 def _local_score_bound(
     assignment: dict[str, str],
     event_order: tuple[str, ...],
@@ -201,6 +296,7 @@ def _local_score_bound(
         str, tuple[tuple[str, SparseCompatibilityRelation], ...]
     ],
     paired_relations: tuple[SparseCompatibilityRelation, ...],
+    event_relations: tuple[SparseCompatibilityRelation, ...],
 ) -> float:
     score = 0.0
     for event_id in event_order:
@@ -220,6 +316,9 @@ def _local_score_bound(
         relations_by_placement,
         paired_relations,
     )
+    score += _event_relation_bound(
+        assignment, event_domains, event_relations
+    )
     return score
 
 
@@ -233,6 +332,7 @@ def _block_top_k(
         str, tuple[tuple[str, SparseCompatibilityRelation], ...]
     ],
     all_paired_relations: tuple[SparseCompatibilityRelation, ...],
+    all_event_relations: tuple[SparseCompatibilityRelation, ...],
     top_k: int,
 ) -> LocalBlockTopKResult:
     components = {row.component_id: row for row in graph.components}
@@ -269,6 +369,11 @@ def _block_top_k(
         relation for relation in all_paired_relations
         if relation.left_component_id in selected_placements
         and relation.right_component_id in selected_placements
+    )
+    event_relations = tuple(
+        relation for relation in all_event_relations
+        if relation.left_component_id in event_ids
+        and relation.right_component_id in event_ids
     )
     placement_domains = {
         placement_id: tuple(
@@ -307,14 +412,22 @@ def _block_top_k(
     event_order = tuple(sorted(
         event_ids,
         key=lambda event_id: (
-            -len(relations_by_event.get(event_id, ())), event_id
+            -len(relations_by_event.get(event_id, ()))
+            - sum(
+                event_id in (
+                    relation.left_component_id,
+                    relation.right_component_id,
+                )
+                for relation in event_relations
+            ),
+            event_id,
         ),
     ))
     complete_space_size = math.prod(len(event_domains[row]) for row in event_order)
     initial_bound = _local_score_bound(
         {}, event_order, event_domains, event_priors,
         placement_domains, placement_priors, placement_groups,
-        canonical_relations, paired_relations,
+        canonical_relations, paired_relations, event_relations,
     )
     queue: list[tuple[float, int, tuple[tuple[str, str], ...]]] = [
         (-initial_bound, 0, ())
@@ -335,7 +448,7 @@ def _block_top_k(
             bound = _local_score_bound(
                 dict(following), event_order, event_domains, event_priors,
                 placement_domains, placement_priors, placement_groups,
-                canonical_relations, paired_relations,
+                canonical_relations, paired_relations, event_relations,
             )
             heapq.heappush(queue, (-bound, depth + 1, following))
         maximum_queue = max(maximum_queue, len(queue))
@@ -362,6 +475,9 @@ def _block_top_k(
         paired_placement_relation_ids=tuple(
             row.relation_id for row in paired_relations
         ),
+        paired_event_relation_ids=tuple(
+            row.relation_id for row in event_relations
+        ),
         hypotheses=hypotheses,
         residual_equivalence_present=bool(queue),
         best_unexpanded_log_weight_upper_bound=residual_bound,
@@ -384,13 +500,18 @@ def infer_local_top_k(
     config = config or LocalTopKConfig()
     relations_by_event = _relations_by_event(graph)
     paired_relations = _paired_placement_relations(graph)
+    event_relations = _paired_event_relations(graph)
+    resolution_blocks = _joint_resolution_blocks(graph, event_relations)
     blocks = tuple(
         _block_top_k(
             graph, block_id, start, end, event_ids,
-            relations_by_event, paired_relations, config.top_k,
+            relations_by_event,
+            paired_relations,
+            event_relations,
+            config.top_k,
         )
         for block_id, (start, end, event_ids) in enumerate(
-            raw_read_resolution_blocks(graph.components)
+            resolution_blocks
         )
     )
     payload = [asdict(row) for row in blocks]
@@ -419,6 +540,14 @@ def infer_local_top_k(
                 row.residual_equivalence_present for row in blocks
             ),
             "paired_placement_relation_count": len(paired_relations),
+            "paired_event_relation_count": len(event_relations),
+            "paired_event_relation_evaluation_count": sum(
+                len(row.paired_event_relation_ids) for row in blocks
+            ),
+            "paired_event_relations_evaluated_once": sum(
+                len(row.paired_event_relation_ids) for row in blocks
+            ) == len(event_relations),
+            "phase_connected_resolution_block_count": len(resolution_blocks),
             "maximum_placement_network_assignment_count": max(
                 (
                     row.maximum_placement_network_assignment_count
