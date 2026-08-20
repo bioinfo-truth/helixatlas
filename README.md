@@ -1414,3 +1414,17 @@ frozen low-depth read placement interacts systematically with the minimum-two-re
 E0 rule. No resource alarm occurred. Automatic repeat-equivalence development
 remains paused pending a depth-by-geometry discussion. See
 `docs/kmer-sphere-v21r-matched-seed-e0-observability-findings.md`.
+
+V21t removes the invalid single-read full-factor requirement at the raw-read
+adapter boundary. Every anchor-licensed read placement emits coordinate-lifted
+partial pathlets, and compatible pathlets form local covers through exact
+overlap or one k-mer-sphere shift. In the frozen revealed-development replay,
+all six substitution truths and all 10/10 fully truth-edge-observable truths
+were retained; the other eight positive cells each lacked at least one raw
+truth edge. Matched-major-only alternate-truth retention was 0/18. All retained
+truths used multi-read covers, with at most 19 quotient cover states, 256 K=8
+separator entries, 0.016 seconds per cell and 0.332 GiB peak RSS. Construction
+remained truth-free and threshold-free, no global path product was materialized,
+and the production caller was unchanged. This is a shadow engineering result,
+not qualification. See
+`docs/kmer-sphere-v21t-raw-read-local-path-cover-findings.md`.

@@ -178,6 +178,12 @@ class SparseCompatibilityRelation:
     pair_log_weights: tuple[tuple[str, str, float], ...] = ()
     default_log_weight: float = 0.0
     logically_impossible_pairs: tuple[tuple[str, str], ...] = ()
+    _pair_log_weight_index: dict[tuple[str, str], float] = field(
+        init=False, repr=False, compare=False
+    )
+    _logically_impossible_pair_index: frozenset[tuple[str, str]] = field(
+        init=False, repr=False, compare=False
+    )
 
     def __post_init__(self) -> None:
         if self.left_component_id == self.right_component_id:
@@ -189,16 +195,27 @@ class SparseCompatibilityRelation:
             raise ValueError("relation alternative pairs must be unique")
         if any(not math.isfinite(weight) for _, _, weight in self.pair_log_weights):
             raise ValueError("relation evidence weights must be finite")
+        object.__setattr__(
+            self,
+            "_pair_log_weight_index",
+            {
+                (left_id, right_id): weight
+                for left_id, right_id, weight in self.pair_log_weights
+            },
+        )
+        object.__setattr__(
+            self,
+            "_logically_impossible_pair_index",
+            frozenset(self.logically_impossible_pairs),
+        )
 
     def score(self, left: str, right: str) -> float:
-        selected = {
-            (left_id, right_id): weight
-            for left_id, right_id, weight in self.pair_log_weights
-        }
-        return selected.get((left, right), self.default_log_weight)
+        return self._pair_log_weight_index.get(
+            (left, right), self.default_log_weight
+        )
 
     def is_logically_possible(self, left: str, right: str) -> bool:
-        return (left, right) not in set(self.logically_impossible_pairs)
+        return (left, right) not in self._logically_impossible_pair_index
 
 
 @dataclass(frozen=True, order=True)
