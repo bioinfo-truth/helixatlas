@@ -1441,3 +1441,15 @@ passed; three equal-conflict contexts retained two tied best explanations.
 Truth was already rank 1 in every positive arm, so the next boundary is a
 misranking-rescue challenge rather than another rank-ceiling replay. See
 `docs/kmer-sphere-v21w-phase-observable-findings.md`.
+
+V21x removed that rank ceiling with a matched decoy challenge. Independent
+marginal reads ranked the wrong two-event combination first in all 96 blocks,
+even though phased and unlinked arms had identical read/quality multisets.
+Bounded phase rescued the exact truth in the preregistered 72 blocks and left
+the 24 deliberately underpowered blocks at rank 2: four molecules overcame one
+Q10 excess decoy read but not two, while eight overcame both. Every margin
+equaled `P - E*log(27)` exactly; major-only, equal-conflict, unit-mass,
+single-evaluation, local-state, and resource gates all passed. This validates
+joint evidence arbitration without a hard presence threshold. The next
+boundary is multi-coordinate/repeat quotienting. See
+`docs/kmer-sphere-v21x-misranking-rescue-findings.md`.
