@@ -1,0 +1,3367 @@
+{
+  "checks": {
+    "all_requested_events_observable": true,
+    "asymmetric_conjunction_not_favored": true,
+    "candidate_carrier_unchanged": true,
+    "equal_conflict_retains_multiple_best_explanations": true,
+    "exact_frozen_schedule": true,
+    "informative_opposite_geometry_converges": true,
+    "local_hypothesis_space_bounded": true,
+    "matched_major_only_safe": true,
+    "matched_read_multisets_identical": true,
+    "no_global_hypothesis_product": true,
+    "no_upstream_evidence_rescored": true,
+    "one_factor_per_informative_molecule": true,
+    "one_molecule_phase_mass_bounded": true,
+    "peak_rss_bounded": true,
+    "placement_network_bounded": true,
+    "priority_queue_bounded": true,
+    "production_caller_unchanged": true,
+    "redundant_information_does_not_false_resolve": true,
+    "relations_and_factors_evaluated_once": true,
+    "runtime_bounded": true,
+    "symmetric_repeat_retains_three_explanations": true,
+    "unique_coordinate_phase_gain_exact": true,
+    "unlinked_phase_abstains": true,
+    "v21w_exact_regression": true,
+    "v21x_exact_regression": true
+  },
+  "comparisons": [
+    {
+      "block_id": "3b3c17533669f1ba",
+      "informative_best_tied_count": 1,
+      "informative_marginal_reads_identical": true,
+      "informative_truth_rank": 1,
+      "unique_marginal_reads_identical": true,
+      "unique_phase_margin_gain": 1.0,
+      "unlinked_truth_rank": 3
+    },
+    {
+      "block_id": "464edf6f932646f8",
+      "informative_best_tied_count": 1,
+      "informative_marginal_reads_identical": true,
+      "informative_truth_rank": 1,
+      "unique_marginal_reads_identical": true,
+      "unique_phase_margin_gain": 1.0,
+      "unlinked_truth_rank": 3
+    },
+    {
+      "block_id": "47e897004086b4de",
+      "informative_best_tied_count": 1,
+      "informative_marginal_reads_identical": true,
+      "informative_truth_rank": 1,
+      "unique_marginal_reads_identical": true,
+      "unique_phase_margin_gain": 1.0,
+      "unlinked_truth_rank": 3
+    },
+    {
+      "block_id": "9325ac1fd4bf5b40",
+      "informative_best_tied_count": 1,
+      "informative_marginal_reads_identical": true,
+      "informative_truth_rank": 1,
+      "unique_marginal_reads_identical": true,
+      "unique_phase_margin_gain": 1.0,
+      "unlinked_truth_rank": 3
+    },
+    {
+      "block_id": "c5b1821a75210f98",
+      "informative_best_tied_count": 1,
+      "informative_marginal_reads_identical": true,
+      "informative_truth_rank": 1,
+      "unique_marginal_reads_identical": true,
+      "unique_phase_margin_gain": 1.0,
+      "unlinked_truth_rank": 3
+    },
+    {
+      "block_id": "ea04fee219273683",
+      "informative_best_tied_count": 1,
+      "informative_marginal_reads_identical": true,
+      "informative_truth_rank": 1,
+      "unique_marginal_reads_identical": true,
+      "unique_phase_margin_gain": 1.0,
+      "unlinked_truth_rank": 3
+    }
+  ],
+  "decision": "retain_disjunctive_phase_factor",
+  "equal_conflict_rows": [
+    {
+      "alternate_event_count": 4,
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:a288971b0989511c",
+            "walk:0d824765915c885c"
+          ],
+          [
+            "path-event:dd007a45940d6b54",
+            "walk:d18998ebaf75f149"
+          ]
+        ],
+        [
+          [
+            "path-event:a288971b0989511c",
+            "walk:7de10f1fc181d6df"
+          ],
+          [
+            "path-event:dd007a45940d6b54",
+            "walk:c788df27e5899a85"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 2,
+      "event_count": 2,
+      "informative_phase_molecules": 4,
+      "relations_evaluated_once": true,
+      "source_index": 0
+    },
+    {
+      "alternate_event_count": 4,
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:3d7cd5c329d8e96b",
+            "walk:1ca7cfc2956c9da8"
+          ],
+          [
+            "path-event:4ca0f677c4d74c85",
+            "walk:ba830fc2e53745a9"
+          ]
+        ],
+        [
+          [
+            "path-event:3d7cd5c329d8e96b",
+            "walk:7105a1bfda0c40cb"
+          ],
+          [
+            "path-event:4ca0f677c4d74c85",
+            "walk:f5474082733ef0b3"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 2,
+      "event_count": 2,
+      "informative_phase_molecules": 4,
+      "relations_evaluated_once": true,
+      "source_index": 1
+    },
+    {
+      "alternate_event_count": 4,
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:d0f744d478f91ef8",
+            "walk:87750ab1789fe77d"
+          ],
+          [
+            "path-event:f4baa7b3e87e327a",
+            "walk:217f9a729e6f8126"
+          ]
+        ],
+        [
+          [
+            "path-event:d0f744d478f91ef8",
+            "walk:b092ad38de604862"
+          ],
+          [
+            "path-event:f4baa7b3e87e327a",
+            "walk:6150300402e55464"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 2,
+      "event_count": 2,
+      "informative_phase_molecules": 4,
+      "relations_evaluated_once": true,
+      "source_index": 2
+    }
+  ],
+  "experiment": "V21y_multicoordinate_fragment_phase_quotient",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/125",
+  "passed": true,
+  "qualification_claimed": false,
+  "rows": [
+    {
+      "alternate_event_count": 4,
+      "arm": "unlinked_intersection",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "major"
+          ],
+          [
+            "path-event:73284f67e46fb166",
+            "walk:f07a44ef5d2f9ce4"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "walk:9b5eb120be3e1eeb"
+          ]
+        ],
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:73284f67e46fb166",
+            "walk:f07a44ef5d2f9ce4"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "major"
+          ]
+        ],
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:73284f67e46fb166",
+            "walk:f07a44ef5d2f9ce4"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "walk:9b5eb120be3e1eeb"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 3,
+      "block_id": "3b3c17533669f1ba",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 16,
+      "elapsed_seconds": 0.002399583114311099,
+      "event_count": 4,
+      "factor_count": 0,
+      "factor_evaluation_count": 0,
+      "factor_term_count": 0,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 0,
+      "maximum_phase_mass_per_molecule": 0.0,
+      "maximum_placement_network_assignment_count": 2,
+      "maximum_priority_queue_size": 11,
+      "read_count": 4,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 3,
+      "relations_evaluated_once": true,
+      "source_index": 2,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:665a5a47325d4820",
+          "walk:9b5eb120be3e1eeb"
+        ],
+        [
+          "path-event:73284f67e46fb166",
+          "walk:f07a44ef5d2f9ce4"
+        ],
+        [
+          "path-event:a53aecf865e1db9f",
+          "walk:fe53f239310ebb8b"
+        ],
+        [
+          "path-event:ab69449ff73616a3",
+          "walk:9b5eb120be3e1eeb"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 0.0,
+      "truth_rank": 3,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 2,
+      "arm": "unique_coordinate_unlinked",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 1,
+      "block_id": "464edf6f932646f8",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 4,
+      "elapsed_seconds": 0.002259250031784177,
+      "event_count": 2,
+      "factor_count": 0,
+      "factor_evaluation_count": 0,
+      "factor_term_count": 0,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 0,
+      "maximum_phase_mass_per_molecule": 0.0,
+      "maximum_placement_network_assignment_count": 1,
+      "maximum_priority_queue_size": 3,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 1,
+      "relations_evaluated_once": true,
+      "source_index": 1,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:242f86b5a502e1fc",
+          "walk:d0055f29a9e545a1"
+        ],
+        [
+          "path-event:6d3fdba895f84a39",
+          "walk:edcb68322416181c"
+        ]
+      ],
+      "truth_competitor_margin": 10.308852655643959,
+      "truth_log_weight": 0.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 3,
+      "arm": "redundant_same_information",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "major"
+          ]
+        ],
+        [
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "walk:edcb68322416181c"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 2,
+      "block_id": "ea04fee219273683",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 8,
+      "elapsed_seconds": 0.0020847918931394815,
+      "event_count": 3,
+      "factor_count": 2,
+      "factor_evaluation_count": 2,
+      "factor_term_count": 4,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 2,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 4,
+      "read_count": 4,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 1,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:242f86b5a502e1fc",
+          "walk:d0055f29a9e545a1"
+        ],
+        [
+          "path-event:6d3fdba895f84a39",
+          "walk:edcb68322416181c"
+        ],
+        [
+          "path-event:ecc9e893c374e4d9",
+          "major"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 2.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 3,
+      "arm": "asymmetric_single",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "major"
+          ]
+        ],
+        [
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "walk:edcb68322416181c"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 2,
+      "block_id": "464edf6f932646f8",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 8,
+      "elapsed_seconds": 0.001224959036335349,
+      "event_count": 3,
+      "factor_count": 1,
+      "factor_evaluation_count": 1,
+      "factor_term_count": 2,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 1,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 4,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 1,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:242f86b5a502e1fc",
+          "walk:d0055f29a9e545a1"
+        ],
+        [
+          "path-event:6d3fdba895f84a39",
+          "walk:edcb68322416181c"
+        ],
+        [
+          "path-event:ecc9e893c374e4d9",
+          "major"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 1.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 3,
+      "arm": "redundant_same_information",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "major"
+          ]
+        ],
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "walk:9b5eb120be3e1eeb"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 2,
+      "block_id": "3b3c17533669f1ba",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 8,
+      "elapsed_seconds": 0.0020202910527586937,
+      "event_count": 3,
+      "factor_count": 2,
+      "factor_evaluation_count": 2,
+      "factor_term_count": 4,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 2,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 4,
+      "read_count": 4,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 2,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:665a5a47325d4820",
+          "walk:9b5eb120be3e1eeb"
+        ],
+        [
+          "path-event:a53aecf865e1db9f",
+          "walk:fe53f239310ebb8b"
+        ],
+        [
+          "path-event:ab69449ff73616a3",
+          "major"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 2.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 3,
+      "arm": "asymmetric_single",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "major"
+          ]
+        ],
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "walk:9b5eb120be3e1eeb"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 2,
+      "block_id": "3b3c17533669f1ba",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 8,
+      "elapsed_seconds": 0.0012043341994285583,
+      "event_count": 3,
+      "factor_count": 1,
+      "factor_evaluation_count": 1,
+      "factor_term_count": 2,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 1,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 4,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 2,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:665a5a47325d4820",
+          "walk:9b5eb120be3e1eeb"
+        ],
+        [
+          "path-event:a53aecf865e1db9f",
+          "walk:fe53f239310ebb8b"
+        ],
+        [
+          "path-event:ab69449ff73616a3",
+          "major"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 1.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 3,
+      "arm": "symmetric_single",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:5b7ac1262f191ede",
+            "major"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ],
+        [
+          [
+            "path-event:5b7ac1262f191ede",
+            "walk:a43e226c018db1c1"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "major"
+          ]
+        ],
+        [
+          [
+            "path-event:5b7ac1262f191ede",
+            "walk:a43e226c018db1c1"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 3,
+      "block_id": "c5b1821a75210f98",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 8,
+      "elapsed_seconds": 0.0011930838227272034,
+      "event_count": 3,
+      "factor_count": 1,
+      "factor_evaluation_count": 1,
+      "factor_term_count": 2,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 1,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 6,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 0,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:5b7ac1262f191ede",
+          "major"
+        ],
+        [
+          "path-event:9d8a9578ea10e63b",
+          "walk:0754bc64738b9042"
+        ],
+        [
+          "path-event:fc690f4bc08f39ea",
+          "walk:a43e226c018db1c1"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 1.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 4,
+      "arm": "informative_intersection",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:5968618d7f4cb09e",
+            "walk:8d15546f812ae67d"
+          ],
+          [
+            "path-event:5b7ac1262f191ede",
+            "walk:a43e226c018db1c1"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 1,
+      "block_id": "c5b1821a75210f98",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 16,
+      "elapsed_seconds": 0.0024078749120235443,
+      "event_count": 4,
+      "factor_count": 2,
+      "factor_evaluation_count": 2,
+      "factor_term_count": 4,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 2,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 9,
+      "read_count": 4,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 0,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:5968618d7f4cb09e",
+          "walk:8d15546f812ae67d"
+        ],
+        [
+          "path-event:5b7ac1262f191ede",
+          "walk:a43e226c018db1c1"
+        ],
+        [
+          "path-event:9d8a9578ea10e63b",
+          "walk:0754bc64738b9042"
+        ],
+        [
+          "path-event:fc690f4bc08f39ea",
+          "walk:a43e226c018db1c1"
+        ]
+      ],
+      "truth_competitor_margin": 2.995732273553991,
+      "truth_log_weight": 2.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 3,
+      "arm": "asymmetric_single",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:5b7ac1262f191ede",
+            "major"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ],
+        [
+          [
+            "path-event:5b7ac1262f191ede",
+            "walk:a43e226c018db1c1"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 2,
+      "block_id": "c5b1821a75210f98",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 8,
+      "elapsed_seconds": 0.0012164581567049026,
+      "event_count": 3,
+      "factor_count": 1,
+      "factor_evaluation_count": 1,
+      "factor_term_count": 2,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 1,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 6,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 0,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:5b7ac1262f191ede",
+          "major"
+        ],
+        [
+          "path-event:9d8a9578ea10e63b",
+          "walk:0754bc64738b9042"
+        ],
+        [
+          "path-event:fc690f4bc08f39ea",
+          "walk:a43e226c018db1c1"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 1.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 3,
+      "arm": "redundant_same_information",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:5b7ac1262f191ede",
+            "major"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ],
+        [
+          [
+            "path-event:5b7ac1262f191ede",
+            "walk:a43e226c018db1c1"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 2,
+      "block_id": "c5b1821a75210f98",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 8,
+      "elapsed_seconds": 0.0020004170946776867,
+      "event_count": 3,
+      "factor_count": 2,
+      "factor_evaluation_count": 2,
+      "factor_term_count": 4,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 2,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 6,
+      "read_count": 4,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 0,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:5b7ac1262f191ede",
+          "major"
+        ],
+        [
+          "path-event:9d8a9578ea10e63b",
+          "walk:0754bc64738b9042"
+        ],
+        [
+          "path-event:fc690f4bc08f39ea",
+          "walk:a43e226c018db1c1"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 2.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 3,
+      "arm": "asymmetric_single",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "major"
+          ]
+        ],
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "walk:9b5eb120be3e1eeb"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 2,
+      "block_id": "47e897004086b4de",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 8,
+      "elapsed_seconds": 0.0011937909293919802,
+      "event_count": 3,
+      "factor_count": 1,
+      "factor_evaluation_count": 1,
+      "factor_term_count": 2,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 1,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 4,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 2,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:665a5a47325d4820",
+          "walk:9b5eb120be3e1eeb"
+        ],
+        [
+          "path-event:a53aecf865e1db9f",
+          "walk:fe53f239310ebb8b"
+        ],
+        [
+          "path-event:ab69449ff73616a3",
+          "major"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 1.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 3,
+      "arm": "symmetric_single",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:5b7ac1262f191ede",
+            "major"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ],
+        [
+          [
+            "path-event:5b7ac1262f191ede",
+            "walk:a43e226c018db1c1"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "major"
+          ]
+        ],
+        [
+          [
+            "path-event:5b7ac1262f191ede",
+            "walk:a43e226c018db1c1"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 3,
+      "block_id": "9325ac1fd4bf5b40",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 8,
+      "elapsed_seconds": 0.0011753749568015337,
+      "event_count": 3,
+      "factor_count": 1,
+      "factor_evaluation_count": 1,
+      "factor_term_count": 2,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 1,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 6,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 0,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:5b7ac1262f191ede",
+          "major"
+        ],
+        [
+          "path-event:9d8a9578ea10e63b",
+          "walk:0754bc64738b9042"
+        ],
+        [
+          "path-event:fc690f4bc08f39ea",
+          "walk:a43e226c018db1c1"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 1.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 3,
+      "arm": "redundant_same_information",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "major"
+          ]
+        ],
+        [
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "walk:edcb68322416181c"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 2,
+      "block_id": "464edf6f932646f8",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 8,
+      "elapsed_seconds": 0.001988624921068549,
+      "event_count": 3,
+      "factor_count": 2,
+      "factor_evaluation_count": 2,
+      "factor_term_count": 4,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 2,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 4,
+      "read_count": 4,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 1,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:242f86b5a502e1fc",
+          "walk:d0055f29a9e545a1"
+        ],
+        [
+          "path-event:6d3fdba895f84a39",
+          "walk:edcb68322416181c"
+        ],
+        [
+          "path-event:ecc9e893c374e4d9",
+          "major"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 2.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 0,
+      "arm": "matched_major_only",
+      "block_id": "3b3c17533669f1ba",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 0,
+      "elapsed_seconds": 0.000871957978233695,
+      "event_count": 0,
+      "factor_count": 0,
+      "factor_evaluation_count": 0,
+      "factor_term_count": 0,
+      "factors_evaluated_once": true,
+      "informative_phase_molecules": 0,
+      "maximum_phase_mass_per_molecule": 0.0,
+      "maximum_placement_network_assignment_count": 0,
+      "maximum_priority_queue_size": 0,
+      "read_count": 4,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 2,
+      "technical_jitter_bp": 0
+    },
+    {
+      "alternate_event_count": 4,
+      "arm": "informative_intersection",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:5968618d7f4cb09e",
+            "walk:8d15546f812ae67d"
+          ],
+          [
+            "path-event:5b7ac1262f191ede",
+            "walk:a43e226c018db1c1"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 1,
+      "block_id": "9325ac1fd4bf5b40",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 16,
+      "elapsed_seconds": 0.002396875061094761,
+      "event_count": 4,
+      "factor_count": 2,
+      "factor_evaluation_count": 2,
+      "factor_term_count": 4,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 2,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 9,
+      "read_count": 4,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 0,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:5968618d7f4cb09e",
+          "walk:8d15546f812ae67d"
+        ],
+        [
+          "path-event:5b7ac1262f191ede",
+          "walk:a43e226c018db1c1"
+        ],
+        [
+          "path-event:9d8a9578ea10e63b",
+          "walk:0754bc64738b9042"
+        ],
+        [
+          "path-event:fc690f4bc08f39ea",
+          "walk:a43e226c018db1c1"
+        ]
+      ],
+      "truth_competitor_margin": 2.995732273553991,
+      "truth_log_weight": 2.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 3,
+      "arm": "symmetric_single",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "major"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "walk:edcb68322416181c"
+          ]
+        ],
+        [
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "major"
+          ]
+        ],
+        [
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "walk:edcb68322416181c"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 3,
+      "block_id": "ea04fee219273683",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 8,
+      "elapsed_seconds": 0.0011885410640388727,
+      "event_count": 3,
+      "factor_count": 1,
+      "factor_evaluation_count": 1,
+      "factor_term_count": 2,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 1,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 5,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 1,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:242f86b5a502e1fc",
+          "walk:d0055f29a9e545a1"
+        ],
+        [
+          "path-event:6d3fdba895f84a39",
+          "walk:edcb68322416181c"
+        ],
+        [
+          "path-event:ecc9e893c374e4d9",
+          "major"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 1.0,
+      "truth_rank": 2,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 2,
+      "arm": "unique_coordinate_phased",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 1,
+      "block_id": "464edf6f932646f8",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 4,
+      "elapsed_seconds": 0.0007362079340964556,
+      "event_count": 2,
+      "factor_count": 1,
+      "factor_evaluation_count": 1,
+      "factor_term_count": 1,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 1,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 1,
+      "maximum_priority_queue_size": 3,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 1,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:242f86b5a502e1fc",
+          "walk:d0055f29a9e545a1"
+        ],
+        [
+          "path-event:6d3fdba895f84a39",
+          "walk:edcb68322416181c"
+        ]
+      ],
+      "truth_competitor_margin": 11.308852655643959,
+      "truth_log_weight": 1.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 2,
+      "arm": "unique_coordinate_unlinked",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 1,
+      "block_id": "9325ac1fd4bf5b40",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 4,
+      "elapsed_seconds": 0.0007720000576227903,
+      "event_count": 2,
+      "factor_count": 0,
+      "factor_evaluation_count": 0,
+      "factor_term_count": 0,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 0,
+      "maximum_phase_mass_per_molecule": 0.0,
+      "maximum_placement_network_assignment_count": 1,
+      "maximum_priority_queue_size": 3,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 1,
+      "relations_evaluated_once": true,
+      "source_index": 0,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:9d8a9578ea10e63b",
+          "walk:0754bc64738b9042"
+        ],
+        [
+          "path-event:fc690f4bc08f39ea",
+          "walk:a43e226c018db1c1"
+        ]
+      ],
+      "truth_competitor_margin": 10.308852655643959,
+      "truth_log_weight": 0.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 3,
+      "arm": "asymmetric_single",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "major"
+          ]
+        ],
+        [
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "walk:edcb68322416181c"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 2,
+      "block_id": "ea04fee219273683",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 8,
+      "elapsed_seconds": 0.0012371251359581947,
+      "event_count": 3,
+      "factor_count": 1,
+      "factor_evaluation_count": 1,
+      "factor_term_count": 2,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 1,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 4,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 1,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:242f86b5a502e1fc",
+          "walk:d0055f29a9e545a1"
+        ],
+        [
+          "path-event:6d3fdba895f84a39",
+          "walk:edcb68322416181c"
+        ],
+        [
+          "path-event:ecc9e893c374e4d9",
+          "major"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 1.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 2,
+      "arm": "unique_coordinate_unlinked",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 1,
+      "block_id": "c5b1821a75210f98",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 4,
+      "elapsed_seconds": 0.0007849589455872774,
+      "event_count": 2,
+      "factor_count": 0,
+      "factor_evaluation_count": 0,
+      "factor_term_count": 0,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 0,
+      "maximum_phase_mass_per_molecule": 0.0,
+      "maximum_placement_network_assignment_count": 1,
+      "maximum_priority_queue_size": 3,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 1,
+      "relations_evaluated_once": true,
+      "source_index": 0,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:9d8a9578ea10e63b",
+          "walk:0754bc64738b9042"
+        ],
+        [
+          "path-event:fc690f4bc08f39ea",
+          "walk:a43e226c018db1c1"
+        ]
+      ],
+      "truth_competitor_margin": 10.308852655643959,
+      "truth_log_weight": 0.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 2,
+      "arm": "unique_coordinate_phased",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 1,
+      "block_id": "3b3c17533669f1ba",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 4,
+      "elapsed_seconds": 0.0007577498909085989,
+      "event_count": 2,
+      "factor_count": 1,
+      "factor_evaluation_count": 1,
+      "factor_term_count": 1,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 1,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 1,
+      "maximum_priority_queue_size": 3,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 2,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:665a5a47325d4820",
+          "walk:9b5eb120be3e1eeb"
+        ],
+        [
+          "path-event:a53aecf865e1db9f",
+          "walk:fe53f239310ebb8b"
+        ]
+      ],
+      "truth_competitor_margin": 11.308852655643959,
+      "truth_log_weight": 1.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 4,
+      "arm": "unlinked_intersection",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:5968618d7f4cb09e",
+            "walk:8d15546f812ae67d"
+          ],
+          [
+            "path-event:5b7ac1262f191ede",
+            "major"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ],
+        [
+          [
+            "path-event:5968618d7f4cb09e",
+            "walk:8d15546f812ae67d"
+          ],
+          [
+            "path-event:5b7ac1262f191ede",
+            "walk:a43e226c018db1c1"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "major"
+          ]
+        ],
+        [
+          [
+            "path-event:5968618d7f4cb09e",
+            "walk:8d15546f812ae67d"
+          ],
+          [
+            "path-event:5b7ac1262f191ede",
+            "walk:a43e226c018db1c1"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 3,
+      "block_id": "9325ac1fd4bf5b40",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 16,
+      "elapsed_seconds": 0.0023732499685138464,
+      "event_count": 4,
+      "factor_count": 0,
+      "factor_evaluation_count": 0,
+      "factor_term_count": 0,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 0,
+      "maximum_phase_mass_per_molecule": 0.0,
+      "maximum_placement_network_assignment_count": 2,
+      "maximum_priority_queue_size": 11,
+      "read_count": 4,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 3,
+      "relations_evaluated_once": true,
+      "source_index": 0,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:5968618d7f4cb09e",
+          "walk:8d15546f812ae67d"
+        ],
+        [
+          "path-event:5b7ac1262f191ede",
+          "walk:a43e226c018db1c1"
+        ],
+        [
+          "path-event:9d8a9578ea10e63b",
+          "walk:0754bc64738b9042"
+        ],
+        [
+          "path-event:fc690f4bc08f39ea",
+          "walk:a43e226c018db1c1"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 0.0,
+      "truth_rank": 3,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 4,
+      "arm": "unlinked_intersection",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:1a8adff3a61d4432",
+            "walk:d0fe9454812bafbf"
+          ],
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "major"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "walk:edcb68322416181c"
+          ]
+        ],
+        [
+          [
+            "path-event:1a8adff3a61d4432",
+            "walk:d0fe9454812bafbf"
+          ],
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "major"
+          ]
+        ],
+        [
+          [
+            "path-event:1a8adff3a61d4432",
+            "walk:d0fe9454812bafbf"
+          ],
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "walk:edcb68322416181c"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 3,
+      "block_id": "ea04fee219273683",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 16,
+      "elapsed_seconds": 0.00222266698256135,
+      "event_count": 4,
+      "factor_count": 0,
+      "factor_evaluation_count": 0,
+      "factor_term_count": 0,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 0,
+      "maximum_phase_mass_per_molecule": 0.0,
+      "maximum_placement_network_assignment_count": 2,
+      "maximum_priority_queue_size": 11,
+      "read_count": 4,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 3,
+      "relations_evaluated_once": true,
+      "source_index": 1,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:1a8adff3a61d4432",
+          "walk:d0fe9454812bafbf"
+        ],
+        [
+          "path-event:242f86b5a502e1fc",
+          "walk:d0055f29a9e545a1"
+        ],
+        [
+          "path-event:6d3fdba895f84a39",
+          "walk:edcb68322416181c"
+        ],
+        [
+          "path-event:ecc9e893c374e4d9",
+          "walk:edcb68322416181c"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 0.0,
+      "truth_rank": 3,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 2,
+      "arm": "unique_coordinate_phased",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 1,
+      "block_id": "ea04fee219273683",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 4,
+      "elapsed_seconds": 0.0008055840153247118,
+      "event_count": 2,
+      "factor_count": 1,
+      "factor_evaluation_count": 1,
+      "factor_term_count": 1,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 1,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 1,
+      "maximum_priority_queue_size": 3,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 1,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:242f86b5a502e1fc",
+          "walk:d0055f29a9e545a1"
+        ],
+        [
+          "path-event:6d3fdba895f84a39",
+          "walk:edcb68322416181c"
+        ]
+      ],
+      "truth_competitor_margin": 11.308852655643959,
+      "truth_log_weight": 1.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 4,
+      "arm": "unlinked_intersection",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:5968618d7f4cb09e",
+            "walk:8d15546f812ae67d"
+          ],
+          [
+            "path-event:5b7ac1262f191ede",
+            "major"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ],
+        [
+          [
+            "path-event:5968618d7f4cb09e",
+            "walk:8d15546f812ae67d"
+          ],
+          [
+            "path-event:5b7ac1262f191ede",
+            "walk:a43e226c018db1c1"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "major"
+          ]
+        ],
+        [
+          [
+            "path-event:5968618d7f4cb09e",
+            "walk:8d15546f812ae67d"
+          ],
+          [
+            "path-event:5b7ac1262f191ede",
+            "walk:a43e226c018db1c1"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 3,
+      "block_id": "c5b1821a75210f98",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 16,
+      "elapsed_seconds": 0.002157833892852068,
+      "event_count": 4,
+      "factor_count": 0,
+      "factor_evaluation_count": 0,
+      "factor_term_count": 0,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 0,
+      "maximum_phase_mass_per_molecule": 0.0,
+      "maximum_placement_network_assignment_count": 2,
+      "maximum_priority_queue_size": 11,
+      "read_count": 4,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 3,
+      "relations_evaluated_once": true,
+      "source_index": 0,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:5968618d7f4cb09e",
+          "walk:8d15546f812ae67d"
+        ],
+        [
+          "path-event:5b7ac1262f191ede",
+          "walk:a43e226c018db1c1"
+        ],
+        [
+          "path-event:9d8a9578ea10e63b",
+          "walk:0754bc64738b9042"
+        ],
+        [
+          "path-event:fc690f4bc08f39ea",
+          "walk:a43e226c018db1c1"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 0.0,
+      "truth_rank": 3,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 0,
+      "arm": "matched_major_only",
+      "block_id": "47e897004086b4de",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 0,
+      "elapsed_seconds": 0.00086741684935987,
+      "event_count": 0,
+      "factor_count": 0,
+      "factor_evaluation_count": 0,
+      "factor_term_count": 0,
+      "factors_evaluated_once": true,
+      "informative_phase_molecules": 0,
+      "maximum_phase_mass_per_molecule": 0.0,
+      "maximum_placement_network_assignment_count": 0,
+      "maximum_priority_queue_size": 0,
+      "read_count": 4,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 2,
+      "technical_jitter_bp": 5
+    },
+    {
+      "alternate_event_count": 3,
+      "arm": "asymmetric_single",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:5b7ac1262f191ede",
+            "major"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ],
+        [
+          [
+            "path-event:5b7ac1262f191ede",
+            "walk:a43e226c018db1c1"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 2,
+      "block_id": "9325ac1fd4bf5b40",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 8,
+      "elapsed_seconds": 0.0013446251396089792,
+      "event_count": 3,
+      "factor_count": 1,
+      "factor_evaluation_count": 1,
+      "factor_term_count": 2,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 1,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 6,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 0,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:5b7ac1262f191ede",
+          "major"
+        ],
+        [
+          "path-event:9d8a9578ea10e63b",
+          "walk:0754bc64738b9042"
+        ],
+        [
+          "path-event:fc690f4bc08f39ea",
+          "walk:a43e226c018db1c1"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 1.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 0,
+      "arm": "matched_major_only",
+      "block_id": "ea04fee219273683",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 0,
+      "elapsed_seconds": 0.0009094581473618746,
+      "event_count": 0,
+      "factor_count": 0,
+      "factor_evaluation_count": 0,
+      "factor_term_count": 0,
+      "factors_evaluated_once": true,
+      "informative_phase_molecules": 0,
+      "maximum_phase_mass_per_molecule": 0.0,
+      "maximum_placement_network_assignment_count": 0,
+      "maximum_priority_queue_size": 0,
+      "read_count": 4,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 1,
+      "technical_jitter_bp": 0
+    },
+    {
+      "alternate_event_count": 2,
+      "arm": "unique_coordinate_unlinked",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 1,
+      "block_id": "ea04fee219273683",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 4,
+      "elapsed_seconds": 0.0010001659393310547,
+      "event_count": 2,
+      "factor_count": 0,
+      "factor_evaluation_count": 0,
+      "factor_term_count": 0,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 0,
+      "maximum_phase_mass_per_molecule": 0.0,
+      "maximum_placement_network_assignment_count": 1,
+      "maximum_priority_queue_size": 3,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 1,
+      "relations_evaluated_once": true,
+      "source_index": 1,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:242f86b5a502e1fc",
+          "walk:d0055f29a9e545a1"
+        ],
+        [
+          "path-event:6d3fdba895f84a39",
+          "walk:edcb68322416181c"
+        ]
+      ],
+      "truth_competitor_margin": 10.308852655643959,
+      "truth_log_weight": 0.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 3,
+      "arm": "symmetric_single",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "major"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "walk:edcb68322416181c"
+          ]
+        ],
+        [
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "major"
+          ]
+        ],
+        [
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "walk:edcb68322416181c"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 3,
+      "block_id": "464edf6f932646f8",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 8,
+      "elapsed_seconds": 0.0013270420022308826,
+      "event_count": 3,
+      "factor_count": 1,
+      "factor_evaluation_count": 1,
+      "factor_term_count": 2,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 1,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 5,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 1,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:242f86b5a502e1fc",
+          "walk:d0055f29a9e545a1"
+        ],
+        [
+          "path-event:6d3fdba895f84a39",
+          "walk:edcb68322416181c"
+        ],
+        [
+          "path-event:ecc9e893c374e4d9",
+          "major"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 1.0,
+      "truth_rank": 2,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 4,
+      "arm": "informative_intersection",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:1a8adff3a61d4432",
+            "walk:d0fe9454812bafbf"
+          ],
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "walk:edcb68322416181c"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 1,
+      "block_id": "464edf6f932646f8",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 16,
+      "elapsed_seconds": 0.002688875189051032,
+      "event_count": 4,
+      "factor_count": 2,
+      "factor_evaluation_count": 2,
+      "factor_term_count": 4,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 2,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 9,
+      "read_count": 4,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 1,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:1a8adff3a61d4432",
+          "walk:d0fe9454812bafbf"
+        ],
+        [
+          "path-event:242f86b5a502e1fc",
+          "walk:d0055f29a9e545a1"
+        ],
+        [
+          "path-event:6d3fdba895f84a39",
+          "walk:edcb68322416181c"
+        ],
+        [
+          "path-event:ecc9e893c374e4d9",
+          "walk:edcb68322416181c"
+        ]
+      ],
+      "truth_competitor_margin": 2.995732273553991,
+      "truth_log_weight": 2.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 2,
+      "arm": "unique_coordinate_unlinked",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 1,
+      "block_id": "3b3c17533669f1ba",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 4,
+      "elapsed_seconds": 0.000846541952341795,
+      "event_count": 2,
+      "factor_count": 0,
+      "factor_evaluation_count": 0,
+      "factor_term_count": 0,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 0,
+      "maximum_phase_mass_per_molecule": 0.0,
+      "maximum_placement_network_assignment_count": 1,
+      "maximum_priority_queue_size": 3,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 1,
+      "relations_evaluated_once": true,
+      "source_index": 2,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:665a5a47325d4820",
+          "walk:9b5eb120be3e1eeb"
+        ],
+        [
+          "path-event:a53aecf865e1db9f",
+          "walk:fe53f239310ebb8b"
+        ]
+      ],
+      "truth_competitor_margin": 10.308852655643959,
+      "truth_log_weight": 0.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 2,
+      "arm": "unique_coordinate_unlinked",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 1,
+      "block_id": "47e897004086b4de",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 4,
+      "elapsed_seconds": 0.0008569580968469381,
+      "event_count": 2,
+      "factor_count": 0,
+      "factor_evaluation_count": 0,
+      "factor_term_count": 0,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 0,
+      "maximum_phase_mass_per_molecule": 0.0,
+      "maximum_placement_network_assignment_count": 1,
+      "maximum_priority_queue_size": 3,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 1,
+      "relations_evaluated_once": true,
+      "source_index": 2,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:665a5a47325d4820",
+          "walk:9b5eb120be3e1eeb"
+        ],
+        [
+          "path-event:a53aecf865e1db9f",
+          "walk:fe53f239310ebb8b"
+        ]
+      ],
+      "truth_competitor_margin": 10.308852655643959,
+      "truth_log_weight": 0.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 0,
+      "arm": "matched_major_only",
+      "block_id": "464edf6f932646f8",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 0,
+      "elapsed_seconds": 0.0009422909934073687,
+      "event_count": 0,
+      "factor_count": 0,
+      "factor_evaluation_count": 0,
+      "factor_term_count": 0,
+      "factors_evaluated_once": true,
+      "informative_phase_molecules": 0,
+      "maximum_phase_mass_per_molecule": 0.0,
+      "maximum_placement_network_assignment_count": 0,
+      "maximum_priority_queue_size": 0,
+      "read_count": 4,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 1,
+      "technical_jitter_bp": 5
+    },
+    {
+      "alternate_event_count": 2,
+      "arm": "unique_coordinate_phased",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 1,
+      "block_id": "9325ac1fd4bf5b40",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 4,
+      "elapsed_seconds": 0.0007902910001575947,
+      "event_count": 2,
+      "factor_count": 1,
+      "factor_evaluation_count": 1,
+      "factor_term_count": 1,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 1,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 1,
+      "maximum_priority_queue_size": 3,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 0,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:9d8a9578ea10e63b",
+          "walk:0754bc64738b9042"
+        ],
+        [
+          "path-event:fc690f4bc08f39ea",
+          "walk:a43e226c018db1c1"
+        ]
+      ],
+      "truth_competitor_margin": 11.308852655643959,
+      "truth_log_weight": 1.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 4,
+      "arm": "informative_intersection",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:1a8adff3a61d4432",
+            "walk:d0fe9454812bafbf"
+          ],
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "walk:edcb68322416181c"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 1,
+      "block_id": "ea04fee219273683",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 16,
+      "elapsed_seconds": 0.002452000044286251,
+      "event_count": 4,
+      "factor_count": 2,
+      "factor_evaluation_count": 2,
+      "factor_term_count": 4,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 2,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 9,
+      "read_count": 4,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 1,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:1a8adff3a61d4432",
+          "walk:d0fe9454812bafbf"
+        ],
+        [
+          "path-event:242f86b5a502e1fc",
+          "walk:d0055f29a9e545a1"
+        ],
+        [
+          "path-event:6d3fdba895f84a39",
+          "walk:edcb68322416181c"
+        ],
+        [
+          "path-event:ecc9e893c374e4d9",
+          "walk:edcb68322416181c"
+        ]
+      ],
+      "truth_competitor_margin": 2.995732273553991,
+      "truth_log_weight": 2.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 0,
+      "arm": "matched_major_only",
+      "block_id": "c5b1821a75210f98",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 0,
+      "elapsed_seconds": 0.0008353341836482286,
+      "event_count": 0,
+      "factor_count": 0,
+      "factor_evaluation_count": 0,
+      "factor_term_count": 0,
+      "factors_evaluated_once": true,
+      "informative_phase_molecules": 0,
+      "maximum_phase_mass_per_molecule": 0.0,
+      "maximum_placement_network_assignment_count": 0,
+      "maximum_priority_queue_size": 0,
+      "read_count": 4,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 0,
+      "technical_jitter_bp": 0
+    },
+    {
+      "alternate_event_count": 4,
+      "arm": "unlinked_intersection",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:1a8adff3a61d4432",
+            "walk:d0fe9454812bafbf"
+          ],
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "major"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "walk:edcb68322416181c"
+          ]
+        ],
+        [
+          [
+            "path-event:1a8adff3a61d4432",
+            "walk:d0fe9454812bafbf"
+          ],
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "major"
+          ]
+        ],
+        [
+          [
+            "path-event:1a8adff3a61d4432",
+            "walk:d0fe9454812bafbf"
+          ],
+          [
+            "path-event:242f86b5a502e1fc",
+            "walk:d0055f29a9e545a1"
+          ],
+          [
+            "path-event:6d3fdba895f84a39",
+            "walk:edcb68322416181c"
+          ],
+          [
+            "path-event:ecc9e893c374e4d9",
+            "walk:edcb68322416181c"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 3,
+      "block_id": "464edf6f932646f8",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 16,
+      "elapsed_seconds": 0.0020833751186728477,
+      "event_count": 4,
+      "factor_count": 0,
+      "factor_evaluation_count": 0,
+      "factor_term_count": 0,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 0,
+      "maximum_phase_mass_per_molecule": 0.0,
+      "maximum_placement_network_assignment_count": 2,
+      "maximum_priority_queue_size": 11,
+      "read_count": 4,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 3,
+      "relations_evaluated_once": true,
+      "source_index": 1,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:1a8adff3a61d4432",
+          "walk:d0fe9454812bafbf"
+        ],
+        [
+          "path-event:242f86b5a502e1fc",
+          "walk:d0055f29a9e545a1"
+        ],
+        [
+          "path-event:6d3fdba895f84a39",
+          "walk:edcb68322416181c"
+        ],
+        [
+          "path-event:ecc9e893c374e4d9",
+          "walk:edcb68322416181c"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 0.0,
+      "truth_rank": 3,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 3,
+      "arm": "redundant_same_information",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "major"
+          ]
+        ],
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "walk:9b5eb120be3e1eeb"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 2,
+      "block_id": "47e897004086b4de",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 8,
+      "elapsed_seconds": 0.0020340420305728912,
+      "event_count": 3,
+      "factor_count": 2,
+      "factor_evaluation_count": 2,
+      "factor_term_count": 4,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 2,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 4,
+      "read_count": 4,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 2,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:665a5a47325d4820",
+          "walk:9b5eb120be3e1eeb"
+        ],
+        [
+          "path-event:a53aecf865e1db9f",
+          "walk:fe53f239310ebb8b"
+        ],
+        [
+          "path-event:ab69449ff73616a3",
+          "major"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 2.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 2,
+      "arm": "unique_coordinate_phased",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 1,
+      "block_id": "c5b1821a75210f98",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 4,
+      "elapsed_seconds": 0.0007500411011278629,
+      "event_count": 2,
+      "factor_count": 1,
+      "factor_evaluation_count": 1,
+      "factor_term_count": 1,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 1,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 1,
+      "maximum_priority_queue_size": 3,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 0,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:9d8a9578ea10e63b",
+          "walk:0754bc64738b9042"
+        ],
+        [
+          "path-event:fc690f4bc08f39ea",
+          "walk:a43e226c018db1c1"
+        ]
+      ],
+      "truth_competitor_margin": 11.308852655643959,
+      "truth_log_weight": 1.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 4,
+      "arm": "unlinked_intersection",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "major"
+          ],
+          [
+            "path-event:73284f67e46fb166",
+            "walk:f07a44ef5d2f9ce4"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "walk:9b5eb120be3e1eeb"
+          ]
+        ],
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:73284f67e46fb166",
+            "walk:f07a44ef5d2f9ce4"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "major"
+          ]
+        ],
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:73284f67e46fb166",
+            "walk:f07a44ef5d2f9ce4"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "walk:9b5eb120be3e1eeb"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 3,
+      "block_id": "47e897004086b4de",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 16,
+      "elapsed_seconds": 0.002094541909173131,
+      "event_count": 4,
+      "factor_count": 0,
+      "factor_evaluation_count": 0,
+      "factor_term_count": 0,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 0,
+      "maximum_phase_mass_per_molecule": 0.0,
+      "maximum_placement_network_assignment_count": 2,
+      "maximum_priority_queue_size": 11,
+      "read_count": 4,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 3,
+      "relations_evaluated_once": true,
+      "source_index": 2,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:665a5a47325d4820",
+          "walk:9b5eb120be3e1eeb"
+        ],
+        [
+          "path-event:73284f67e46fb166",
+          "walk:f07a44ef5d2f9ce4"
+        ],
+        [
+          "path-event:a53aecf865e1db9f",
+          "walk:fe53f239310ebb8b"
+        ],
+        [
+          "path-event:ab69449ff73616a3",
+          "walk:9b5eb120be3e1eeb"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 0.0,
+      "truth_rank": 3,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 4,
+      "arm": "informative_intersection",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:73284f67e46fb166",
+            "walk:f07a44ef5d2f9ce4"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "walk:9b5eb120be3e1eeb"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 1,
+      "block_id": "3b3c17533669f1ba",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 16,
+      "elapsed_seconds": 0.0024355840869247913,
+      "event_count": 4,
+      "factor_count": 2,
+      "factor_evaluation_count": 2,
+      "factor_term_count": 4,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 2,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 9,
+      "read_count": 4,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 2,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:665a5a47325d4820",
+          "walk:9b5eb120be3e1eeb"
+        ],
+        [
+          "path-event:73284f67e46fb166",
+          "walk:f07a44ef5d2f9ce4"
+        ],
+        [
+          "path-event:a53aecf865e1db9f",
+          "walk:fe53f239310ebb8b"
+        ],
+        [
+          "path-event:ab69449ff73616a3",
+          "walk:9b5eb120be3e1eeb"
+        ]
+      ],
+      "truth_competitor_margin": 2.995732273553991,
+      "truth_log_weight": 2.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 2,
+      "arm": "unique_coordinate_phased",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 1,
+      "block_id": "47e897004086b4de",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 4,
+      "elapsed_seconds": 0.0007472911383956671,
+      "event_count": 2,
+      "factor_count": 1,
+      "factor_evaluation_count": 1,
+      "factor_term_count": 1,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 1,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 1,
+      "maximum_priority_queue_size": 3,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 2,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:665a5a47325d4820",
+          "walk:9b5eb120be3e1eeb"
+        ],
+        [
+          "path-event:a53aecf865e1db9f",
+          "walk:fe53f239310ebb8b"
+        ]
+      ],
+      "truth_competitor_margin": 11.308852655643959,
+      "truth_log_weight": 1.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 3,
+      "arm": "redundant_same_information",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:5b7ac1262f191ede",
+            "major"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ],
+        [
+          [
+            "path-event:5b7ac1262f191ede",
+            "walk:a43e226c018db1c1"
+          ],
+          [
+            "path-event:9d8a9578ea10e63b",
+            "walk:0754bc64738b9042"
+          ],
+          [
+            "path-event:fc690f4bc08f39ea",
+            "walk:a43e226c018db1c1"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 2,
+      "block_id": "9325ac1fd4bf5b40",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 8,
+      "elapsed_seconds": 0.002276750048622489,
+      "event_count": 3,
+      "factor_count": 2,
+      "factor_evaluation_count": 2,
+      "factor_term_count": 4,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 2,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 6,
+      "read_count": 4,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 0,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:5b7ac1262f191ede",
+          "major"
+        ],
+        [
+          "path-event:9d8a9578ea10e63b",
+          "walk:0754bc64738b9042"
+        ],
+        [
+          "path-event:fc690f4bc08f39ea",
+          "walk:a43e226c018db1c1"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 2.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 3,
+      "arm": "symmetric_single",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "major"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "walk:9b5eb120be3e1eeb"
+          ]
+        ],
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "major"
+          ]
+        ],
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "walk:9b5eb120be3e1eeb"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 3,
+      "block_id": "47e897004086b4de",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 8,
+      "elapsed_seconds": 0.001225791871547699,
+      "event_count": 3,
+      "factor_count": 1,
+      "factor_evaluation_count": 1,
+      "factor_term_count": 2,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 1,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 6,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 2,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:665a5a47325d4820",
+          "walk:9b5eb120be3e1eeb"
+        ],
+        [
+          "path-event:a53aecf865e1db9f",
+          "walk:fe53f239310ebb8b"
+        ],
+        [
+          "path-event:ab69449ff73616a3",
+          "major"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 1.0,
+      "truth_rank": 2,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 4,
+      "arm": "informative_intersection",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:73284f67e46fb166",
+            "walk:f07a44ef5d2f9ce4"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "walk:9b5eb120be3e1eeb"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 1,
+      "block_id": "47e897004086b4de",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 16,
+      "elapsed_seconds": 0.002420332981273532,
+      "event_count": 4,
+      "factor_count": 2,
+      "factor_evaluation_count": 2,
+      "factor_term_count": 4,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 2,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 9,
+      "read_count": 4,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 2,
+      "technical_jitter_bp": 5,
+      "truth_assignments": [
+        [
+          "path-event:665a5a47325d4820",
+          "walk:9b5eb120be3e1eeb"
+        ],
+        [
+          "path-event:73284f67e46fb166",
+          "walk:f07a44ef5d2f9ce4"
+        ],
+        [
+          "path-event:a53aecf865e1db9f",
+          "walk:fe53f239310ebb8b"
+        ],
+        [
+          "path-event:ab69449ff73616a3",
+          "walk:9b5eb120be3e1eeb"
+        ]
+      ],
+      "truth_competitor_margin": 2.995732273553991,
+      "truth_log_weight": 2.0,
+      "truth_rank": 1,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 3,
+      "arm": "symmetric_single",
+      "best_tied_assignments": [
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "major"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "walk:9b5eb120be3e1eeb"
+          ]
+        ],
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "major"
+          ]
+        ],
+        [
+          [
+            "path-event:665a5a47325d4820",
+            "walk:9b5eb120be3e1eeb"
+          ],
+          [
+            "path-event:a53aecf865e1db9f",
+            "walk:fe53f239310ebb8b"
+          ],
+          [
+            "path-event:ab69449ff73616a3",
+            "walk:9b5eb120be3e1eeb"
+          ]
+        ]
+      ],
+      "best_tied_hypothesis_count": 3,
+      "block_id": "3b3c17533669f1ba",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 8,
+      "elapsed_seconds": 0.001205333974212408,
+      "event_count": 3,
+      "factor_count": 1,
+      "factor_evaluation_count": 1,
+      "factor_term_count": 2,
+      "factors_evaluated_once": true,
+      "global_hypothesis_combinations_materialized": false,
+      "informative_phase_molecules": 1,
+      "maximum_phase_mass_per_molecule": 1.0,
+      "maximum_placement_network_assignment_count": 4,
+      "maximum_priority_queue_size": 6,
+      "read_count": 2,
+      "read_placement_combinations_materialized": false,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 2,
+      "technical_jitter_bp": 0,
+      "truth_assignments": [
+        [
+          "path-event:665a5a47325d4820",
+          "walk:9b5eb120be3e1eeb"
+        ],
+        [
+          "path-event:a53aecf865e1db9f",
+          "walk:fe53f239310ebb8b"
+        ],
+        [
+          "path-event:ab69449ff73616a3",
+          "major"
+        ]
+      ],
+      "truth_competitor_margin": 0.0,
+      "truth_log_weight": 1.0,
+      "truth_rank": 2,
+      "upstream_evidence_rescored": false
+    },
+    {
+      "alternate_event_count": 0,
+      "arm": "matched_major_only",
+      "block_id": "9325ac1fd4bf5b40",
+      "candidate_set_changed": false,
+      "complete_local_hypothesis_space": 0,
+      "elapsed_seconds": 0.0008417090866714716,
+      "event_count": 0,
+      "factor_count": 0,
+      "factor_evaluation_count": 0,
+      "factor_term_count": 0,
+      "factors_evaluated_once": true,
+      "informative_phase_molecules": 0,
+      "maximum_phase_mass_per_molecule": 0.0,
+      "maximum_placement_network_assignment_count": 0,
+      "maximum_priority_queue_size": 0,
+      "read_count": 4,
+      "relation_evaluation_count": 0,
+      "relations_evaluated_once": true,
+      "source_index": 0,
+      "technical_jitter_bp": 5
+    }
+  ],
+  "source_context_sha256": [
+    "01bfe320d5242ea0",
+    "d3d394c1ecc1e5a1",
+    "1a552e4d48c5d558"
+  ],
+  "status": "revealed_development_quotient_audit_complete",
+  "summary": {
+    "arm_rows": 48,
+    "matched_blocks": 6,
+    "maximum_complete_local_hypothesis_space": 16,
+    "maximum_factor_term_count_per_arm": 4,
+    "maximum_phase_mass_per_molecule": 1.0,
+    "maximum_placement_network_assignment_count": 4,
+    "maximum_priority_queue_size": 11,
+    "maximum_runtime_seconds_per_arm": 0.002688875189051032,
+    "peak_rss_gib": 0.2827911376953125,
+    "v21w_maximum_phase_margin_gain": 4.0,
+    "v21w_minimum_phase_margin_gain": 1.0,
+    "v21x_deliberately_unrescued_blocks": 24,
+    "v21x_rescued_blocks": 72
+  }
+}

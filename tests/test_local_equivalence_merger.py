@@ -14,6 +14,8 @@ from helixatlas_path.local_equivalence_merger import (
     LocalPathAlternative,
     LocalRefinementProposal,
     SparseCompatibilityRelation,
+    SparseDisjunctiveCompatibilityFactor,
+    SparseDisjunctiveFactorTerm,
     StateAlternativeCoupling,
     StateWeight,
     merge_local_equivalence_opinions,
@@ -39,6 +41,64 @@ class LocalEquivalenceMergerTests(unittest.TestCase):
                 for alternative_id, walk in sorted(alternatives.items())
             ),
         )
+
+    def test_disjunctive_factor_scores_one_or_many_matching_terms_once(self) -> None:
+        components = tuple(
+            self._component(
+                component_id,
+                index * 10,
+                index * 10 + 2,
+                "A",
+                "C",
+                {
+                    "major": ("A", "B", "C"),
+                    alternate: ("A", alternate, "C"),
+                },
+            )
+            for index, (component_id, alternate) in enumerate((
+                ("unique", "u"),
+                ("repeat-1", "x"),
+                ("repeat-2", "y"),
+            ))
+        )
+        factor = SparseDisjunctiveCompatibilityFactor(
+            "molecule-1",
+            tuple(sorted((
+                SparseDisjunctiveFactorTerm(tuple(sorted((
+                    ("unique", "u"), ("repeat-1", "x")
+                )))),
+                SparseDisjunctiveFactorTerm(tuple(sorted((
+                    ("unique", "u"), ("repeat-2", "y")
+                )))),
+            ))),
+            1.0,
+        )
+        opinion = LocalEvidenceOpinion(
+            "phase-1",
+            "phase",
+            "informative",
+            disjunctive_factors=(factor,),
+        )
+        result = merge_local_equivalence_opinions(
+            components, opinions=(opinion,)
+        )
+        scores = {
+            tuple(row.selected_values): row.log_weight
+            for row in result.groups[0].assignments
+        }
+
+        def score(unique: str, first: str, second: str) -> float:
+            return scores[tuple(sorted((
+                ("component:unique", unique),
+                ("component:repeat-1", first),
+                ("component:repeat-2", second),
+            )))]
+
+        self.assertEqual(score("u", "x", "major"), 1.0)
+        self.assertEqual(score("u", "major", "y"), 1.0)
+        self.assertEqual(score("u", "x", "y"), 1.0)
+        self.assertEqual(score("major", "x", "y"), 0.0)
+        self.assertEqual(result.audit["disjunctive_factor_count"], 1)
 
     def test_single_read_retains_a_low_weight_alternate(self) -> None:
         component = self._component(

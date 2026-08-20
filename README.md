@@ -1453,3 +1453,16 @@ single-evaluation, local-state, and resource gates all passed. This validates
 joint evidence arbitration without a hard presence threshold. The next
 boundary is multi-coordinate/repeat quotienting. See
 `docs/kmer-sphere-v21x-misranking-rescue-findings.md`.
+
+V21y found and repaired the first multi-coordinate phase quotient defect. V21v
+had split one ambiguous molecule into additive coordinate relations, so a
+two-copy conjunction could outrank either mutually exclusive placement even
+while total molecule mass remained one. V21y now publishes one
+placement-conditioned disjunctive factor per molecule and evaluates it by
+max/OR inside the existing local placement group. Across three independent
+repeat contexts and two technical layouts, asymmetric and symmetric ambiguity
+remained explicit, redundant same-direction molecules did not falsely resolve
+the copy, and two genuinely opposite-geometry molecules uniquely supported the
+both-copy truth. All 25 gates passed; local space was 16, placement assignments
+four, queue 11, and V21w/V21x exact results were unchanged. See
+`docs/kmer-sphere-v21y-multicoordinate-phase-findings.md`.

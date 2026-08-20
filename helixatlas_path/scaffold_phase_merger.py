@@ -11,14 +11,15 @@ from __future__ import annotations
 
 import hashlib
 import math
-from collections import Counter, defaultdict
+from collections import Counter
 from dataclasses import dataclass, replace
 
 from .late_paired_link import FragmentScaffold
 from .local_equivalence_merger import (
     EvidenceAtom,
     LocalEvidenceOpinion,
-    SparseCompatibilityRelation,
+    SparseDisjunctiveCompatibilityFactor,
+    SparseDisjunctiveFactorTerm,
 )
 from .raw_read_soft_factors import RawReadSoftFactorGraph
 
@@ -53,6 +54,11 @@ class ScaffoldPhaseResult:
                 relation.relation_id
                 for row in self.opinions
                 for relation in row.relations
+            ],
+            "factor_ids": [
+                factor.factor_id
+                for row in self.opinions
+                for factor in row.disjunctive_factors
             ],
             "audit": self.audit,
         }
@@ -102,6 +108,7 @@ def publish_scaffold_phase_opinions(
     for scaffold in canonical:
         raw_constraints = {
             (
+                row.interpretation_id,
                 row.first_component_id,
                 row.first_alternative_id,
                 row.second_component_id,
@@ -112,6 +119,7 @@ def publish_scaffold_phase_opinions(
         excluded_single_end += not raw_constraints and bool(scaffold.endpoint_lifts)
         cross_event = set()
         for (
+            interpretation_id,
             left_component,
             left_alternative,
             right_component,
@@ -138,45 +146,61 @@ def publish_scaffold_phase_opinions(
                     left_alternative,
                 )
             cross_event.add((
+                interpretation_id,
                 left_component,
                 left_alternative,
                 right_component,
                 right_alternative,
             ))
 
-        by_components: dict[
-            tuple[str, str], list[tuple[str, str]]
-        ] = defaultdict(list)
         if cross_event:
-            unit = config.phase_log_weight_per_molecule / len(cross_event)
+            interpretation_by_id = {
+                row.interpretation_id: row for row in scaffold.interpretations
+            }
+            if (
+                scaffold.first_endpoint.placement_component_id is None
+                or scaffold.second_endpoint.placement_component_id is None
+            ):
+                raise ValueError(
+                    "informative scaffold phase requires endpoint placement components"
+                )
+            terms = set()
             for (
+                interpretation_id,
                 left_component,
                 left_alternative,
                 right_component,
                 right_alternative,
             ) in sorted(cross_event):
-                by_components[(left_component, right_component)].append((
-                    left_alternative, right_alternative
-                ))
-            relations = tuple(
-                SparseCompatibilityRelation(
-                    relation_id=(
-                        f"scaffold-phase:{_digest(f'{scaffold.scaffold_id}:{left}:{right}')}"
+                interpretation = interpretation_by_id.get(interpretation_id)
+                if interpretation is None:
+                    raise ValueError(
+                        "scaffold phase constraint references an unknown interpretation"
+                    )
+                terms.add(SparseDisjunctiveFactorTerm(tuple(sorted((
+                    (
+                        scaffold.first_endpoint.placement_component_id,
+                        interpretation.first_placement_id,
                     ),
-                    left_component_id=left,
-                    right_component_id=right,
-                    pair_log_weights=tuple(
-                        (left_alt, right_alt, unit)
-                        for left_alt, right_alt in sorted(pairs)
+                    (
+                        scaffold.second_endpoint.placement_component_id,
+                        interpretation.second_placement_id,
                     ),
-                )
-                for (left, right), pairs in sorted(by_components.items())
-            )
-            mass = unit * len(cross_event)
+                    (left_component, left_alternative),
+                    (right_component, right_alternative),
+                )))))
+            factors = (SparseDisjunctiveCompatibilityFactor(
+                factor_id=f"scaffold-phase:{_digest(scaffold.scaffold_id)}",
+                terms=tuple(sorted(terms)),
+                log_weight=config.phase_log_weight_per_molecule,
+            ),)
+            relations = ()
+            mass = config.phase_log_weight_per_molecule
             opinion_state = "informative"
             unique_constraint_count += len(cross_event)
         else:
             relations = ()
+            factors = ()
             mass = 0.0
             opinion_state = "neutral"
         opinion = LocalEvidenceOpinion(
@@ -189,6 +213,7 @@ def publish_scaffold_phase_opinions(
                 "paired_cross_event_phase",
             ),),
             relations=relations,
+            disjunctive_factors=factors,
         )
         opinions.append(opinion)
         applicability[opinion_state] += 1
@@ -215,6 +240,9 @@ def publish_scaffold_phase_opinions(
             "scaffold_phase_relation_count": sum(
                 len(row.relations) for row in opinions_tuple
             ),
+            "scaffold_phase_factor_count": sum(
+                len(row.disjunctive_factors) for row in opinions_tuple
+            ),
         },
     )
     following_components = tuple(
@@ -240,6 +268,14 @@ def publish_scaffold_phase_opinions(
             "neutral_molecule_count": applicability["neutral"],
             "cross_event_constraint_count": unique_constraint_count,
             "relation_count": sum(len(row.relations) for row in opinions_tuple),
+            "factor_count": sum(
+                len(row.disjunctive_factors) for row in opinions_tuple
+            ),
+            "factor_term_count": sum(
+                len(factor.terms)
+                for row in opinions_tuple
+                for factor in row.disjunctive_factors
+            ),
             "same_event_constraint_excluded_count": excluded_same_event,
             "single_end_scaffold_excluded_count": excluded_single_end,
             "maximum_phase_mass_per_molecule": maximum_mass,

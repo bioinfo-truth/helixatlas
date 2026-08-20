@@ -1,13 +1,17 @@
 from __future__ import annotations
 
 import itertools
+import random
 import unittest
 
 from helixatlas_path.late_paired_link import (
     FragmentScaffold,
     FragmentScaffoldEndpoint,
+    FragmentScaffoldInterpretation,
     FragmentScaffoldPathConstraint,
     ScaffoldEndpointLift,
+    LatePairedLinkConfig,
+    publish_late_paired_link_opinions,
 )
 from helixatlas_path.local_equivalence_merger import (
     BoundarySignature,
@@ -18,11 +22,17 @@ from helixatlas_path.local_topk_inference import (
     LocalTopKConfig,
     infer_local_top_k,
 )
-from helixatlas_path.raw_read_soft_factors import RawReadSoftFactorGraph
+from helixatlas_path.raw_read_soft_factors import (
+    RawReadSoftFactorConfig,
+    RawReadSoftFactorGraph,
+    extract_raw_read_soft_factor_graph,
+)
 from helixatlas_path.scaffold_phase_merger import (
     ScaffoldPhaseConfig,
     publish_scaffold_phase_opinions,
 )
+from helixatlas_path.solver import PairObservation
+from pilot import reverse_complement
 
 
 class ScaffoldPhaseMergerTests(unittest.TestCase):
@@ -54,6 +64,8 @@ class ScaffoldPhaseMergerTests(unittest.TestCase):
     def _graph(cls, second_alternatives=("major", "b")) -> RawReadSoftFactorGraph:
         return RawReadSoftFactorGraph(
             components=(
+                cls._component("read-placement:first", -20, ("p-first",)),
+                cls._component("read-placement:second", -10, ("p-second",)),
                 cls._component("path-event:left", 0, ("major", "a")),
                 cls._component(
                     "path-event:right", 10, second_alternatives
@@ -77,8 +89,13 @@ class ScaffoldPhaseMergerTests(unittest.TestCase):
         *,
         endpoint_lifts: tuple[ScaffoldEndpointLift, ...] = (),
     ) -> FragmentScaffold:
-        endpoint = FragmentScaffoldEndpoint(
-            f"{molecule_id}:r1", "r1", 8, ("AAA", "CCC"), None, ()
+        first_endpoint = FragmentScaffoldEndpoint(
+            f"{molecule_id}:r1", "r1", 8, ("AAA", "CCC"),
+            "read-placement:first", ("p-first",)
+        )
+        second_endpoint = FragmentScaffoldEndpoint(
+            f"{molecule_id}:r2", "r2", 8, ("AAA", "CCC"),
+            "read-placement:second", ("p-second",)
         )
         constraints = tuple(
             FragmentScaffoldPathConstraint(
@@ -95,12 +112,34 @@ class ScaffoldPhaseMergerTests(unittest.TestCase):
                 right_alternative,
             ) in enumerate(pairs)
         )
+        interpretations = tuple(
+            FragmentScaffoldInterpretation(
+                f"interpretation-{index}",
+                "p-first",
+                "p-second",
+                0,
+                10,
+                18,
+                0.0,
+                "CCC",
+                "AAA",
+                8,
+                7,
+                (),
+                (),
+                2,
+                10,
+                8,
+                0,
+            )
+            for index, _pair in enumerate(pairs)
+        )
         return FragmentScaffold(
             f"scaffold:{molecule_id}",
             molecule_id,
-            endpoint,
-            endpoint,
-            (),
+            first_endpoint,
+            second_endpoint,
+            interpretations,
             endpoint_lifts,
             constraints,
             "lifted" if endpoint_lifts or constraints else "registered",
@@ -134,11 +173,11 @@ class ScaffoldPhaseMergerTests(unittest.TestCase):
             (("path-event:left", "a"), ("path-event:right", "b")),
         )
         self.assertEqual(result.blocks[0].hypotheses[0].log_weight, 3.0)
-        self.assertEqual(result.audit["paired_event_relation_count"], 3)
+        self.assertEqual(result.audit["disjunctive_factor_count"], 3)
         self.assertEqual(
-            result.audit["paired_event_relation_evaluation_count"], 3
+            result.audit["disjunctive_factor_evaluation_count"], 3
         )
-        self.assertTrue(result.audit["paired_event_relations_evaluated_once"])
+        self.assertTrue(result.audit["disjunctive_factors_evaluated_once"])
 
     def test_one_fragment_is_soft_and_deletes_no_combination(self) -> None:
         graph = self._graph()
@@ -191,13 +230,54 @@ class ScaffoldPhaseMergerTests(unittest.TestCase):
             (scaffold,),
             ScaffoldPhaseConfig(phase_log_weight_per_molecule=1.0),
         )
-        relation = phase.opinions[0].relations[0]
+        factor = phase.opinions[0].disjunctive_factors[0]
 
-        self.assertEqual(
-            sum(weight for _left, _right, weight in relation.pair_log_weights),
-            1.0,
-        )
+        self.assertEqual(factor.log_weight, 1.0)
+        self.assertEqual(len(factor.terms), 2)
         self.assertEqual(phase.audit["maximum_phase_mass_per_molecule"], 1.0)
+
+    def test_actual_multi_coordinate_fragment_does_not_favor_conjunction(self) -> None:
+        rng = random.Random(125)
+
+        def sequence(length: int) -> str:
+            return "".join(rng.choice("ACGT") for _ in range(length))
+
+        repeat = sequence(120)
+        major = sequence(100) + repeat + sequence(80) + repeat + sequence(180)
+        truth = list(major)
+        for position in (160, 260):
+            truth[position] = "ACGT"[("ACGT".index(truth[position]) + 1) % 4]
+        truth = "".join(truth)
+        pair = PairObservation(
+            "repeat-phase:0",
+            truth[120:220],
+            reverse_complement(truth[230:330]),
+            "I" * 100,
+            "I" * 100,
+        )
+        graph = extract_raw_read_soft_factor_graph(
+            [pair], major, RawReadSoftFactorConfig(20, 120, 480)
+        )
+        paired = publish_late_paired_link_opinions(
+            graph, [pair], LatePairedLinkConfig(210, 10)
+        )
+        phase = publish_scaffold_phase_opinions(
+            paired.output_graph, paired.scaffolds
+        )
+        result = infer_local_top_k(
+            phase.output_graph, LocalTopKConfig(top_k=8)
+        )
+
+        self.assertEqual(phase.audit["factor_count"], 1)
+        self.assertEqual(phase.audit["factor_term_count"], 2)
+        self.assertEqual(
+            [row.log_weight for row in result.blocks[0].hypotheses[:2]],
+            [1.0, 1.0],
+        )
+        self.assertTrue(result.audit["disjunctive_factors_evaluated_once"])
+        self.assertEqual(
+            result.audit["disjunctive_factor_evaluation_count"], 1
+        )
 
     def test_duplicates_abstentions_and_order_are_invariant(self) -> None:
         graph = self._graph()

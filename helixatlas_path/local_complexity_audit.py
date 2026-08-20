@@ -45,10 +45,16 @@ def raw_read_resolution_blocks(
 
 
 def _relation_edges(graph: RawReadSoftFactorGraph) -> tuple[tuple[str, str], ...]:
-    return tuple(sorted({
+    edges = {
         tuple(sorted((relation.left_component_id, relation.right_component_id)))
         for opinion in graph.opinions for relation in opinion.relations
-    }))
+    }
+    for opinion in graph.opinions:
+        for factor in opinion.disjunctive_factors:
+            for index, left in enumerate(factor.component_ids):
+                for right in factor.component_ids[index + 1 :]:
+                    edges.add(tuple(sorted((left, right))))
+    return tuple(sorted(edges))
 
 
 def _connected_components(

@@ -219,6 +219,82 @@ class SparseCompatibilityRelation:
 
 
 @dataclass(frozen=True, order=True)
+class SparseDisjunctiveFactorTerm:
+    """One mutually exclusive interpretation of a local molecule factor."""
+
+    assignments: tuple[tuple[str, str], ...]
+
+    def __post_init__(self) -> None:
+        if not self.assignments:
+            raise ValueError("disjunctive factor terms require assignments")
+        component_ids = [component_id for component_id, _ in self.assignments]
+        if len(component_ids) != len(set(component_ids)):
+            raise ValueError("a factor term may assign each component only once")
+        if any(not component_id or not alternative_id for component_id, alternative_id in self.assignments):
+            raise ValueError("factor assignments require non-empty identifiers")
+        if self.assignments != tuple(sorted(self.assignments)):
+            raise ValueError("factor term assignments must be canonical")
+
+    def compatible(self, selected: dict[str, str]) -> bool:
+        return all(
+            component_id not in selected or selected[component_id] == alternative_id
+            for component_id, alternative_id in self.assignments
+        )
+
+    def satisfied(self, selected: dict[str, str]) -> bool:
+        return all(selected.get(component_id) == alternative_id for component_id, alternative_id in self.assignments)
+
+
+@dataclass(frozen=True, order=True)
+class SparseDisjunctiveCompatibilityFactor:
+    """One bounded opinion that is invariant to equivalent interpretations.
+
+    Terms are alternatives, not additive evidence channels.  A complete local
+    assignment receives ``log_weight`` when any term is satisfied, even when
+    several terms are satisfied.  This is max/OR quotient semantics.
+    """
+
+    factor_id: str
+    terms: tuple[SparseDisjunctiveFactorTerm, ...]
+    log_weight: float
+    default_log_weight: float = 0.0
+
+    def __post_init__(self) -> None:
+        if not self.factor_id or not self.terms:
+            raise ValueError("disjunctive factors require an id and terms")
+        if len(self.terms) != len(set(self.terms)):
+            raise ValueError("disjunctive factor terms must be unique")
+        if self.terms != tuple(sorted(self.terms)):
+            raise ValueError("disjunctive factor terms must be canonical")
+        if not math.isfinite(self.log_weight) or not math.isfinite(self.default_log_weight):
+            raise ValueError("disjunctive factor weights must be finite")
+        if self.log_weight < self.default_log_weight:
+            raise ValueError("disjunctive factor match weight must bound its default")
+
+    @property
+    def component_ids(self) -> tuple[str, ...]:
+        return tuple(sorted({
+            component_id
+            for term in self.terms
+            for component_id, _alternative_id in term.assignments
+        }))
+
+    def score(self, selected: dict[str, str]) -> float:
+        return (
+            self.log_weight
+            if any(term.satisfied(selected) for term in self.terms)
+            else self.default_log_weight
+        )
+
+    def upper_bound(self, selected: dict[str, str]) -> float:
+        return (
+            self.log_weight
+            if any(term.compatible(selected) for term in self.terms)
+            else self.default_log_weight
+        )
+
+
+@dataclass(frozen=True, order=True)
 class LogicalAlternativeConflict:
     component_id: str
     alternative_id: str
@@ -247,6 +323,7 @@ class LocalEvidenceOpinion:
     state_weights: tuple[StateWeight, ...] = ()
     state_alternative_couplings: tuple[StateAlternativeCoupling, ...] = ()
     relations: tuple[SparseCompatibilityRelation, ...] = ()
+    disjunctive_factors: tuple[SparseDisjunctiveCompatibilityFactor, ...] = ()
     refinements: tuple[LocalRefinementProposal, ...] = ()
     logical_conflicts: tuple[LogicalAlternativeConflict, ...] = ()
 
@@ -258,6 +335,7 @@ class LocalEvidenceOpinion:
             self.state_weights,
             self.state_alternative_couplings,
             self.relations,
+            self.disjunctive_factors,
             self.refinements,
             self.logical_conflicts,
         )))
@@ -429,6 +507,7 @@ def _connected_variable_groups(
     components: tuple[LocalEquivalenceComponent, ...],
     events: tuple[LocalInconsistencyEvent, ...],
     relations: tuple[SparseCompatibilityRelation, ...],
+    disjunctive_factors: tuple[SparseDisjunctiveCompatibilityFactor, ...],
     couplings: tuple[StateAlternativeCoupling, ...],
 ) -> tuple[tuple[str, ...], ...]:
     variables = {
@@ -468,6 +547,14 @@ def _connected_variable_groups(
         second = f"component:{relation.right_component_id}"
         adjacency[first].add(second)
         adjacency[second].add(first)
+    for factor in disjunctive_factors:
+        factor_variables = [
+            f"component:{component_id}" for component_id in factor.component_ids
+        ]
+        for first in factor_variables:
+            for second in factor_variables:
+                if first != second:
+                    adjacency[first].add(second)
     for coupling in couplings:
         first = f"component:{coupling.component_id}"
         second = f"event:{coupling.event_id}"
@@ -525,10 +612,14 @@ def merge_local_equivalence_opinions(
         row for opinion in canonical for row in opinion.state_alternative_couplings
     )
     relations = tuple(sorted(row for opinion in canonical for row in opinion.relations))
+    disjunctive_factors = tuple(sorted(
+        row for opinion in canonical for row in opinion.disjunctive_factors
+    ))
     conflicts = tuple(sorted(
         row for opinion in canonical for row in opinion.logical_conflicts
     ))
     _validate_unique_ids(relations, "relation_id", "relation")
+    _validate_unique_ids(disjunctive_factors, "factor_id", "disjunctive factor")
 
     for row in alternative_weights:
         if row.alternative_id not in alternative_ids.get(row.component_id, set()):
@@ -553,6 +644,13 @@ def merge_local_equivalence_opinions(
         for left, right in relation.logically_impossible_pairs:
             if left not in alternative_ids[relation.left_component_id] or right not in alternative_ids[relation.right_component_id]:
                 raise ValueError("logical relation refers to an unknown alternative")
+    for factor in disjunctive_factors:
+        for term in factor.terms:
+            for component_id, alternative_id in term.assignments:
+                if alternative_id not in alternative_ids.get(component_id, set()):
+                    raise ValueError(
+                        "disjunctive factor refers to an unknown local alternative"
+                    )
 
     eliminated = {(row.component_id, row.alternative_id): row.reason for row in conflicts}
     domains: dict[str, tuple[str, ...]] = {}
@@ -611,7 +709,9 @@ def merge_local_equivalence_opinions(
     for row in couplings:
         coupling_index[(row.component_id, row.alternative_id, row.event_id, row.state)] += row.log_weight
 
-    variable_groups = _connected_variable_groups(components, events, relations, couplings)
+    variable_groups = _connected_variable_groups(
+        components, events, relations, disjunctive_factors, couplings
+    )
     inference_groups = []
     marginals: dict[tuple[str, str], float] = defaultdict(float)
     total_assignment_count = 0
@@ -635,6 +735,17 @@ def merge_local_equivalence_opinions(
                 score += relation.score(left, right)
             if not possible:
                 continue
+            raw_selected = {
+                variable.removeprefix("component:"): value
+                for variable, value in selected.items()
+                if variable.startswith("component:")
+            }
+            for factor in disjunctive_factors:
+                if all(
+                    f"component:{component_id}" in selected
+                    for component_id in factor.component_ids
+                ):
+                    score += factor.score(raw_selected)
             for (component_id, alternative_id, event_id, state), weight in coupling_index.items():
                 if (
                     selected.get(f"component:{component_id}") == alternative_id
@@ -744,6 +855,10 @@ def merge_local_equivalence_opinions(
             "logical_elimination_count": len(eliminated),
             "logical_relation_exclusion_count": sum(
                 len(row.logically_impossible_pairs) for row in relations
+            ),
+            "disjunctive_factor_count": len(disjunctive_factors),
+            "disjunctive_factor_term_count": sum(
+                len(row.terms) for row in disjunctive_factors
             ),
             "refinement_count": len(refinements),
         },

@@ -17,7 +17,10 @@ import math
 from dataclasses import asdict, dataclass
 
 from .local_complexity_audit import raw_read_resolution_blocks
-from .local_equivalence_merger import SparseCompatibilityRelation
+from .local_equivalence_merger import (
+    SparseCompatibilityRelation,
+    SparseDisjunctiveCompatibilityFactor,
+)
 from .raw_read_soft_factors import RawReadSoftFactorGraph
 from .sphere_automaton import sequence_to_kmer_walk
 
@@ -56,6 +59,7 @@ class LocalBlockTopKResult:
     incident_read_placement_ids: tuple[str, ...]
     paired_placement_relation_ids: tuple[str, ...]
     paired_event_relation_ids: tuple[str, ...]
+    disjunctive_factor_ids: tuple[str, ...]
     hypotheses: tuple[LocalBlockHypothesis, ...]
     residual_equivalence_present: bool
     best_unexpanded_log_weight_upper_bound: float | None
@@ -127,13 +131,46 @@ def _paired_event_relations(
     ))
 
 
+def _disjunctive_factors(
+    graph: RawReadSoftFactorGraph,
+) -> tuple[SparseDisjunctiveCompatibilityFactor, ...]:
+    factors = tuple(sorted(
+        factor
+        for opinion in graph.opinions
+        for factor in opinion.disjunctive_factors
+    ))
+    components = {
+        row.component_id: {alternative.alternative_id for alternative in row.alternatives}
+        for row in graph.components
+    }
+    for factor in factors:
+        if not any(
+            component_id.startswith("read-placement:")
+            for component_id in factor.component_ids
+        ) or not any(
+            component_id.startswith("path-event:")
+            for component_id in factor.component_ids
+        ):
+            raise ValueError(
+                "raw-read Top-K disjunctive factors require placement and event components"
+            )
+        for term in factor.terms:
+            for component_id, alternative_id in term.assignments:
+                if alternative_id not in components.get(component_id, set()):
+                    raise ValueError(
+                        "disjunctive factor refers to an unknown graph alternative"
+                    )
+    return factors
+
+
 def _joint_resolution_blocks(
     graph: RawReadSoftFactorGraph,
     event_relations: tuple[SparseCompatibilityRelation, ...],
+    disjunctive_factors: tuple[SparseDisjunctiveCompatibilityFactor, ...],
 ) -> tuple[tuple[int, int, tuple[str, ...]], ...]:
     """Join only deterministic blocks connected by a paired phase factor."""
     blocks = raw_read_resolution_blocks(graph.components)
-    if not event_relations:
+    if not event_relations and not disjunctive_factors:
         return blocks
     block_by_event = {
         event_id: index
@@ -164,6 +201,15 @@ def _joint_resolution_blocks(
             block_by_event[relation.left_component_id],
             block_by_event[relation.right_component_id],
         )
+    for factor in disjunctive_factors:
+        event_ids = tuple(
+            component_id for component_id in factor.component_ids
+            if component_id.startswith("path-event:")
+        )
+        if any(event_id not in block_by_event for event_id in event_ids):
+            raise ValueError("disjunctive factor references an unknown path event")
+        for event_id in event_ids[1:]:
+            union(block_by_event[event_ids[0]], block_by_event[event_id])
     grouped: dict[int, list[int]] = {}
     for index in range(len(blocks)):
         grouped.setdefault(root(index), []).append(index)
@@ -184,11 +230,21 @@ def _joint_resolution_blocks(
 def _placement_groups(
     placement_ids: tuple[str, ...],
     paired_relations: tuple[SparseCompatibilityRelation, ...],
+    disjunctive_factors: tuple[SparseDisjunctiveCompatibilityFactor, ...],
 ) -> tuple[tuple[str, ...], ...]:
     adjacency = {row: set() for row in placement_ids}
     for relation in paired_relations:
         adjacency[relation.left_component_id].add(relation.right_component_id)
         adjacency[relation.right_component_id].add(relation.left_component_id)
+    for factor in disjunctive_factors:
+        factor_placements = tuple(
+            component_id for component_id in factor.component_ids
+            if component_id.startswith("read-placement:")
+        )
+        for left in factor_placements:
+            for right in factor_placements:
+                if left != right:
+                    adjacency[left].add(right)
     groups = []
     remaining = set(placement_ids)
     while remaining:
@@ -216,12 +272,23 @@ def _placement_network_bound(
         str, tuple[tuple[str, SparseCompatibilityRelation], ...]
     ],
     paired_relations: tuple[SparseCompatibilityRelation, ...],
+    disjunctive_factors: tuple[SparseDisjunctiveCompatibilityFactor, ...],
 ) -> float:
     paired_by_group = {
         group: tuple(
             relation for relation in paired_relations
             if relation.left_component_id in group
             and relation.right_component_id in group
+        )
+        for group in placement_groups
+    }
+    factors_by_group = {
+        group: tuple(
+            factor for factor in disjunctive_factors
+            if {
+                component_id for component_id in factor.component_ids
+                if component_id.startswith("read-placement:")
+            } <= set(group)
         )
         for group in placement_groups
     }
@@ -254,6 +321,9 @@ def _placement_network_bound(
                     selected[relation.left_component_id],
                     selected[relation.right_component_id],
                 )
+            combined = {**assignment, **selected}
+            for factor in factors_by_group[group]:
+                value += factor.upper_bound(combined)
             best = max(best, value)
         total += best
     return total
@@ -297,6 +367,7 @@ def _local_score_bound(
     ],
     paired_relations: tuple[SparseCompatibilityRelation, ...],
     event_relations: tuple[SparseCompatibilityRelation, ...],
+    disjunctive_factors: tuple[SparseDisjunctiveCompatibilityFactor, ...],
 ) -> float:
     score = 0.0
     for event_id in event_order:
@@ -315,6 +386,7 @@ def _local_score_bound(
         placement_priors,
         relations_by_placement,
         paired_relations,
+        disjunctive_factors,
     )
     score += _event_relation_bound(
         assignment, event_domains, event_relations
@@ -333,6 +405,7 @@ def _block_top_k(
     ],
     all_paired_relations: tuple[SparseCompatibilityRelation, ...],
     all_event_relations: tuple[SparseCompatibilityRelation, ...],
+    all_disjunctive_factors: tuple[SparseDisjunctiveCompatibilityFactor, ...],
     top_k: int,
 ) -> LocalBlockTopKResult:
     components = {row.component_id: row for row in graph.components}
@@ -351,6 +424,16 @@ def _block_top_k(
         for event_id in event_ids
         for placement_id, _relation in relations_by_event.get(event_id, ())
     }
+    disjunctive_factors = tuple(
+        factor for factor in all_disjunctive_factors
+        if any(component_id in event_ids for component_id in factor.component_ids)
+    )
+    selected_placements.update(
+        component_id
+        for factor in disjunctive_factors
+        for component_id in factor.component_ids
+        if component_id.startswith("read-placement:")
+    )
     changed = True
     while changed:
         changed = False
@@ -397,7 +480,7 @@ def _block_top_k(
         for placement_id, rows in relations_by_placement.items()
     }
     placement_groups = _placement_groups(
-        incident_placements, paired_relations
+        incident_placements, paired_relations, disjunctive_factors
     )
     maximum_placement_assignments = max(
         (
@@ -428,6 +511,7 @@ def _block_top_k(
         {}, event_order, event_domains, event_priors,
         placement_domains, placement_priors, placement_groups,
         canonical_relations, paired_relations, event_relations,
+        disjunctive_factors,
     )
     queue: list[tuple[float, int, tuple[tuple[str, str], ...]]] = [
         (-initial_bound, 0, ())
@@ -449,6 +533,7 @@ def _block_top_k(
                 dict(following), event_order, event_domains, event_priors,
                 placement_domains, placement_priors, placement_groups,
                 canonical_relations, paired_relations, event_relations,
+                disjunctive_factors,
             )
             heapq.heappush(queue, (-bound, depth + 1, following))
         maximum_queue = max(maximum_queue, len(queue))
@@ -478,6 +563,9 @@ def _block_top_k(
         paired_event_relation_ids=tuple(
             row.relation_id for row in event_relations
         ),
+        disjunctive_factor_ids=tuple(
+            row.factor_id for row in disjunctive_factors
+        ),
         hypotheses=hypotheses,
         residual_equivalence_present=bool(queue),
         best_unexpanded_log_weight_upper_bound=residual_bound,
@@ -501,13 +589,17 @@ def infer_local_top_k(
     relations_by_event = _relations_by_event(graph)
     paired_relations = _paired_placement_relations(graph)
     event_relations = _paired_event_relations(graph)
-    resolution_blocks = _joint_resolution_blocks(graph, event_relations)
+    disjunctive_factors = _disjunctive_factors(graph)
+    resolution_blocks = _joint_resolution_blocks(
+        graph, event_relations, disjunctive_factors
+    )
     blocks = tuple(
         _block_top_k(
             graph, block_id, start, end, event_ids,
             relations_by_event,
             paired_relations,
             event_relations,
+            disjunctive_factors,
             config.top_k,
         )
         for block_id, (start, end, event_ids) in enumerate(
@@ -547,6 +639,13 @@ def infer_local_top_k(
             "paired_event_relations_evaluated_once": sum(
                 len(row.paired_event_relation_ids) for row in blocks
             ) == len(event_relations),
+            "disjunctive_factor_count": len(disjunctive_factors),
+            "disjunctive_factor_evaluation_count": sum(
+                len(row.disjunctive_factor_ids) for row in blocks
+            ),
+            "disjunctive_factors_evaluated_once": sum(
+                len(row.disjunctive_factor_ids) for row in blocks
+            ) == len(disjunctive_factors),
             "phase_connected_resolution_block_count": len(resolution_blocks),
             "maximum_placement_network_assignment_count": max(
                 (

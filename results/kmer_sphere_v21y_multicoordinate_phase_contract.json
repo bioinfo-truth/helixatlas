@@ -1,0 +1,53 @@
+{
+  "experiment": "V21y_multicoordinate_fragment_phase_quotient",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/125",
+  "preregistration": "docs/kmer-sphere-v21y-multicoordinate-phase-preregistration.md",
+  "qualification_claimed": false,
+  "seeds": {
+    "source": 2026082600,
+    "technical_jitter_bp": [0, 5],
+    "execution_order": 2026082603
+  },
+  "independent_source_contexts": 3,
+  "fixed": {
+    "context_length": 600,
+    "repeat_start_coordinates": [100, 300],
+    "repeat_length": 120,
+    "repeat_event_coordinates": [160, 360],
+    "unique_event_coordinates": [260, 460],
+    "path_start": 100,
+    "path_end": 540,
+    "kmer": 20,
+    "read_length": 100,
+    "insert_mean_bp": 210,
+    "insert_sd_bp": 10,
+    "symmetric_insert_sd_bp": 1000000000,
+    "phred": 40,
+    "top_k": 16,
+    "phase_log_weight_per_molecule": 1.0
+  },
+  "arms": [
+    "asymmetric_single",
+    "symmetric_single",
+    "redundant_same_information",
+    "informative_intersection",
+    "unlinked_intersection",
+    "unique_coordinate_phased",
+    "unique_coordinate_unlinked",
+    "matched_major_only"
+  ],
+  "expected": {
+    "matched_blocks": 6,
+    "arm_rows": 48,
+    "equal_conflict_source_rows": 3
+  },
+  "gates": {
+    "score_tolerance": 1e-09,
+    "maximum_phase_mass_per_molecule": 1.000000000001,
+    "maximum_complete_local_hypothesis_space": 32,
+    "maximum_priority_queue_size": 64,
+    "maximum_placement_network_assignment_count": 4,
+    "maximum_runtime_seconds_per_arm": 0.5,
+    "maximum_peak_rss_gib": 2.0
+  }
+}
