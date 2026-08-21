@@ -19,6 +19,14 @@ lag of 16 bases.
 Genome coordinates and strain labels are retained only for evaluation and
 plot coloring. They are not inputs to the embedding.
 
+## Project wiki
+
+The [project wiki](docs/wiki/README.md) provides a document-driven working
+synthesis of HelixAtlas concepts, terminology, evidence boundaries, version
+history, and current claims. Its core k-mer sphere and minimum-hypothesis model
+includes the project owner's conceptual calibration; frozen preregistrations
+and findings remain the primary experimental record.
+
 ## Versioned strain caller
 
 V19 packages the independently validated HDE04/HDE06 branch-evidence caller as

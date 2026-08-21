@@ -1,0 +1,86 @@
+# HelixAtlas 术语表
+
+_统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
+
+---
+
+## 📋 基础观测术语
+
+| 术语 | 工作定义 | 边界 |
+| --- | --- | --- |
+| `sample` / library | 一次待分析的测序输入及其运行元数据 | 不等同于独立生物学单位 |
+| `fragment` | 一个 paired-end DNA fragment，是 R1/R2 的共同物理来源 | 多个坐标解释仍是同一个 fragment |
+| `read` | fragment 一端产生的有方向序列观测 | R1 和 R2 是两条 reads |
+| `molecule_id` / `pair_id` | 在实现和模拟中标识一个 fragment 的 ID | “molecule”应在自然语言中优先写作 fragment |
+| read point embedding | 将整条 read 映射为空间单点，并让 overlap 严格对应距离的原始设想 | 尚未由现有实验实现或验证 |
+| k-mer | 长度为 `k` 的序列状态 | k-mer identity 本身不包含基因组坐标 |
+| k-mer sphere | 用隐式 k-mer 状态和合法 shifts 预定义 sequence path space，并用 observed walks 表达 read manifold 的 path-valued embedding | 不等于完整无权重图的 shortest-path geometry |
+| universal sphere | 固定 `k` 下所有理论 states 与合法 shifts | 隐式存在，不物化 `4^k` 图 |
+| sphere node | 当前 V20R/V21 语境中的 oriented k-mer 状态 | 早期 Unitig–Bubble 可用 `(k-1)`-mer node 约定 |
+| sphere edge / shift | 相邻 k-mer 之间的一碱基有向滑动 | 不是 Hamming-distance 替换 |
+| sphere walk | read 或序列对应的有序 k-mer 状态序列 | 顺序是表示的一部分 |
+| observed sphere | 只包含样本实际观察到的 nodes、edges 和支持 | 不物化完整 `4^k` 图 |
+| sphere manifold | 全部 observed walks 共享 pathlets 后形成的有向、分支、带密度结构 | 是 graph-like 工作对象，不要求数学上的光滑流形 |
+| sphere flow | pathlet/edge 被独立 fragments 重复观察的数目及其沿 manifold 的变化 | raw k-mer occurrence 不等于独立 flow evidence |
+
+## 📚 局部路径术语
+
+| 术语 | 工作定义 | 边界 |
+| --- | --- | --- |
+| major path / band | 局部共享或主导的序列路径 | 不必等同于完整参考菌株 |
+| branch / bubble | 从共享路径分叉并在局部重汇的 alternate path structure | 单个 bubble 不证明 strain identity |
+| anchor | 用于定位或聚合局部证据的序列结构 | 不同版本的 anchor 定义不同 |
+| identity anchor | 经外部或 catalog challenge 后仍支持 neighborhood identity 的局部结构 | V19 使用冻结 anchor/marker 数据库 |
+| marker island | anchor 内成组出现的特异 marker 区段 | 用于支持局部 identity，而非全局 assembly |
+| pathlet | sphere 上连续、有方向、可解码且可被多个 reads 共享引用的路径片段 | canonical 切分粒度仍待设计 |
+| pathlet connection | 两个 pathlets 之间的 sequence-compatible、directly observed 或 paired-fragment 关系 | 必须保留连接类型，不能全部压成普通 edge |
+| path cover | 多个兼容 pathlets 对一个局部路径的有序覆盖 | 不应补造未观察的中间序列 |
+| local path alternative | 同一局部边界内一个可行的序列 walk | 不等同于完整 strain haplotype |
+| candidate | 被某一阶段显式比较的路径或身份对象 | V21 后期多次尝试减少 reference candidate 依赖 |
+
+## 📚 等价与推断术语
+
+| 术语 | 工作定义 | 边界 |
+| --- | --- | --- |
+| placement | 一条 read 对局部 carrier 的一个坐标解释 | 同一 read 的 placements 不是独立证据 |
+| placement equivalence | 一条 read 的多个兼容坐标 alternatives | 推断可延迟选择或保留多解释 |
+| path equivalence class | 当前 observations、flow 和插件约束无法区分的一组路径解释 | 表示解释空间，不是共享 topology 的同义词 |
+| hypothesis equivalence class | 对当前数据给出同样解释、且具有同样最简 genome 数量的一组 genome/path combinations | 成员不必全部物化 |
+| resolution block | 由 fragment skeleton 的内部、边界和冲突 observations 定义的局部求解范围 | 无直接 linkage 不等于 blocks 来自不同 genomes |
+| `E0` | paired refinement 之前、由局部 read/path evidence 构造的初始路径语言或成员集合 | 各历史版本实现细节有变化，需继续校准 |
+| `E1` | 插件意见和 merge 后的收缩结果，预期满足 `E1 ⊆ E0` | paired evidence 不应创建 E0 外成员 |
+| `H1` | 文档中用于表示具备 biological-path / presence 条件的输出状态 | 不能简单等同于 Top-K 第一名 |
+| `PathLanguage` | 对可行 sphere paths 及其约束的符号化 carrier | 当前定义来自 V21f5f 之后的研究线 |
+| opinion / plugin | 针对冻结 carrier 发布 hard、soft 或 neutral 约束的证据模块 | 同一 fragment 派生的插件意见必须联合处理，避免重复计权 |
+| relation | 两个局部变量之间的 sparse compatibility score | 可为 neutral，不必硬删除候选 |
+| factor | 对多个变量或 alternatives 的联合兼容性意见 | V21y fragment factor 采用 max/OR 语义 |
+| genome hypothesis | 能共同解释一组局部 paths、flow 和 fragment skeletons 的 genome-level 解释 | 可以包含 unresolved bridges，不要求完整 assembly |
+| minimum hypothesis combination | 在 evidence/error/copy constraints 下能够解释 observations 的最少 genome hypotheses | genome 数量优先，等价组合保留为 quotient |
+| residual equivalence | Top-K 或当前观测之外尚未完全展开的剩余解释集合 | 存在 residual 不等于负结果 |
+
+## 📚 Fragment 与相位术语
+
+| 术语 | 工作定义 | 边界 |
+| --- | --- | --- |
+| fragment skeleton | 单个 paired fragment 的两个 observed endpoint walks 加 symbolic unresolved bridge | 是局部计算问题边界，不是全体 reads 的聚合图 |
+| endpoint lift | fragment endpoint placement 对已有 path alternative 的兼容关系 | 只能连接已有 alternatives |
+| insert geometry | R1/R2 orientation 和 insert-size likelihood 对 bridge/placements 的约束 | 与 paired linkage 同源时不能当作完全独立证据 |
+| phase | 同一 fragment 或多个 fragments 对跨事件组合的连接信息 | 不能重复计算 read sequence 支持 |
+| disjunctive fragment factor | 一个 fragment 对多个互斥 placement-conditioned terms 的 OR 意见 | 满足多个 terms 也只计一次 fragment weight |
+| quotient | 把多个等价描述视作一个证据单位的运算语义 | 当前最明确实例是 V21y 的 fragment phase quotient |
+| copy multiplicity | 某个 genome path 对一个 collapsed pathlet/edge 的整数重复次数 | 与 genome abundance 共同决定 expected flow |
+| flow conservation | 分支前后 observed density 在误差范围内满足汇入、分出和重汇关系 | 是 likelihood 约束，不是绝对相等 |
+
+## ⚠️ 科学与验证术语
+
+| 术语 | 工作定义 |
+| --- | --- |
+| observable | 所需原始边、anchors 或 fragment 关系确实出现在观测中 |
+| recoverable | 在已观察证据和冻结算法下，truth 仍属于输出集合或达到目标状态 |
+| development | 可用于设计、诊断或选择的已揭示材料 |
+| heldout / qualification | 在代码、参数和 gates 冻结后一次性打开的独立材料 |
+| mechanism validation | 证明某个局部因果或软件语义能按预期工作 |
+| production qualification | 在明确任务和运行包络内授权生产使用 |
+| `abstain` | 当前输入、状态或证据不允许给出科学结论 |
+| `negative` | 在受支持条件下没有达到报告证据；不排除报告下限以下的存在 |
+| `non_identifiable` | 观测本身不足以区分多个解释 |
