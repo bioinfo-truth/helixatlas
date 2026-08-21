@@ -170,4 +170,3 @@ Machine-readable artifacts:
 - [Frozen development contract](../results/kmer_sphere_v21i_pair_independent_development_contract.json)
 - [Full 144-arm replay](../results/kmer_sphere_v21i_pair_independent_development.json)
 - [Architecture pilot](../results/kmer_sphere_v21i_symbolic_path_automaton_pilot.json)
-

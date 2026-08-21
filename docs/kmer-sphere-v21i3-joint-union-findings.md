@@ -142,4 +142,3 @@ Machine-readable artifacts:
 - [V21i2 failed replay](../results/kmer_sphere_v21i2_joint_union_development.json)
 - [V21i3 frozen contract](../results/kmer_sphere_v21i3_factor_scoped_consensus_contract.json)
 - [V21i3 full replay](../results/kmer_sphere_v21i3_factor_scoped_consensus_development.json)
-
