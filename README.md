@@ -1478,10 +1478,17 @@ both-copy truth. All 25 gates passed; local space was 16, placement assignments
 four, queue 11, and V21w/V21x exact results were unchanged. See
 `docs/kmer-sphere-v21y-multicoordinate-phase-findings.md`.
 
-V21z freezes the first natural-repeat stress audit design for that quotient
+V21z froze the first natural-repeat stress audit design for that quotient
 semantics (Issue #126): six complete, ANI-cluster-disjoint RefSeq genomes with
 one natural same-contig exact-repeat locus each, selected by sequence structure
-only before any read outcome exists. The preregistration, machine-readable
-source contract, selection audit, and their integrity tests are frozen; no V21z
-read outcomes have been generated. See
-`docs/kmer-sphere-v21z-natural-repeat-preregistration.md`.
+only before any read outcome exists. The audit then ran the unchanged
+V21t -> V21u -> V21y -> local Top-K pipeline on those natural loci and **did
+not pass**: four of 26 frozen gates failed. Natural sequence produced extra
+non-truth path events on two loci (Psychrobacillus both jitters,
+Cutibacterium jitter 0) breaking truth assignment, the opposite-geometry
+molecules failed to uniquely resolve the both-copy truth on Chondrinema
+(rank 2, three-way tie), and the V21y fixture-derived placement bound was
+exceeded on Streptomyces (9 > 4). Three of six loci passed the informative
+gate robustly, and all V21w/V21x/V21y regressions stayed exact. The decision is
+`stop_for_algorithm_or_resource_review`; V19 remains the released baseline.
+See `docs/kmer-sphere-v21z-natural-repeat-findings.md`.
