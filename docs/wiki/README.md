@@ -70,7 +70,7 @@ flowchart LR
 - V21 系列是局部路径、等价类和 fragment 联合证据的研究线
 - V21 的多次开发机制通过不等于生产资格通过
 - 最新完成的 V21y 是受控重复表示审计，不是一般 copy-number 或生产资格验证
-- V21z 天然重复压力审计设计已冻结（[Issue #126](https://github.com/bioinfo-truth/helixatlas/issues/126)）；尚无 read outcomes，也非资格验证
+- V21z 天然重复压力审计已完成（[Issue #126](https://github.com/bioinfo-truth/helixatlas/issues/126)）：4/26 冻结 gates 失败，非资格验证
 - Wiki 中的目标推断模型是校准后的项目意图，不代表当前代码已经实现或验证
 
 ## 🔄 维护规则
