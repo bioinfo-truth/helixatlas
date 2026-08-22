@@ -223,6 +223,9 @@ major basin plus empirical null before using the V21f4h identity margin. See the
 ```bash
 uv sync
 uv run python -m unittest
+uv run python -m unittest discover -s tests -v
+uv run helixatlas-strain-caller validate-release
+uv run python scripts/check_wiki.py
 uv run python pilot.py
 uv run python sensitivity.py
 uv run python compare_vectorizers.py
