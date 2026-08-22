@@ -46,7 +46,7 @@ HelixAtlas 不是单一算法。历史文档包含至少三条相互关联但不
 - V21u–V21v：加入 persistent fragment scaffold 与 phase merger
 - V21w–V21x：验证 phase margin 及 misranking rescue
 - V21y：修复多坐标 fragment phase 的重复计票缺陷
-- 开放的 [Issue #126](https://github.com/bioinfo-truth/helixatlas/issues/126) 提议以 V21z 名称在天然重复结构上审计 quotient 语义；尚未冻结 preregistration
+- V21z：天然重复压力审计设计已冻结（[Issue #126](https://github.com/bioinfo-truth/helixatlas/issues/126)）；尚未生成 read outcomes
 
 ## 🔗 新会话阅读顺序
 

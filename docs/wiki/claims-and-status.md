@@ -83,7 +83,7 @@ V19 当前生产契约为：
 - V21w 验证每个 phase-informative fragment 的线性 margin contribution
 - V21x 在预注册条件下救回 72/96 个被 marginal evidence 误排的 truth combinations
 - V21y 在文档记录的 carrier-boundary fixture amendment 后完成 accepted replay，修复 multi-coordinate fragment phase quotient defect，25 个开发与回归 gates 通过
-- 开放的 [Issue #126](https://github.com/bioinfo-truth/helixatlas/issues/126) 提议以 V21z 名称将该语义放到天然 genomic repeats 上审计；尚未冻结 preregistration
+- V21z 天然重复压力审计设计已冻结（[Issue #126](https://github.com/bioinfo-truth/helixatlas/issues/126)）：6 个 ANI-cluster-disjoint 完整 RefSeq 基因组、每基因组 1 个天然同 contig exact-repeat locus、8 arms / 48 行、全部 gates 与 hashes 已冻结；尚未生成任何 read outcomes
 
 ## ⚠️ 当前主要风险
 

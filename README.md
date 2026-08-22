@@ -1477,3 +1477,11 @@ the copy, and two genuinely opposite-geometry molecules uniquely supported the
 both-copy truth. All 25 gates passed; local space was 16, placement assignments
 four, queue 11, and V21w/V21x exact results were unchanged. See
 `docs/kmer-sphere-v21y-multicoordinate-phase-findings.md`.
+
+V21z freezes the first natural-repeat stress audit design for that quotient
+semantics (Issue #126): six complete, ANI-cluster-disjoint RefSeq genomes with
+one natural same-contig exact-repeat locus each, selected by sequence structure
+only before any read outcome exists. The preregistration, machine-readable
+source contract, selection audit, and their integrity tests are frozen; no V21z
+read outcomes have been generated. See
+`docs/kmer-sphere-v21z-natural-repeat-preregistration.md`.
