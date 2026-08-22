@@ -26,7 +26,7 @@ class V21zSourceSelectionContractTests(unittest.TestCase):
         # allowed to hash itself, so integrity lives here (V21b convention).
         self.assertEqual(
             file_sha256(SOURCE_CONTRACT),
-            "c586dbd9d581b76c59c74a714d9887d8863216d781cf21302814d95b65813f8a",
+            "4c569a9055655f32145db2e8b3c1dfcaaa11eb2c4e6dd7db58701b14c52e5185",
         )
 
     def test_contract_is_frozen_before_any_outcome(self) -> None:
@@ -93,7 +93,7 @@ class V21zSourceSelectionContractTests(unittest.TestCase):
             )
             self.assertIsNotNone(locus["unique_replacement"])
             self.assertEqual(
-                locus["unique_replacement"]["length"], v21z.UNIQUE_REPLACEMENT_LENGTH
+                locus["unique_replacement"]["length"], locus["repeat_length"]
             )
 
     def test_materialized_panel_reproduces_frozen_loci(self) -> None:

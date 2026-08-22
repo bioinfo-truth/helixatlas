@@ -54,7 +54,6 @@ MIN_SPACER_BP = 40
 MAX_SPACER_BP = 800
 DOWNSTREAM_PATH_MARGIN_BP = 100
 CONTEXT_TAIL_BP = 60
-UNIQUE_REPLACEMENT_LENGTH = 120
 UNIQUE_REPLACEMENT_TRIES = 200
 
 ARMS = (
@@ -249,19 +248,30 @@ def _unique_20mer(text: str, start: int, contigs: list[str]) -> bool:
 
 
 def _find_unique_replacement(
-    contigs: list[str], contig_index: int, start_min: int, start_max: int, exclusion: tuple[int, int]
+    contigs: list[str],
+    contig_index: int,
+    start_min: int,
+    start_max: int,
+    exclusion: tuple[int, int],
+    length: int,
 ) -> dict | None:
+    """Find a natural unique segment of exactly ``length`` bp.
+
+    The segment must be aperiodic, every k-mer genome-unique, ACGT-only, and
+    outside the locus window, so the unique-coordinate control replaces one
+    repeat copy 1:1 with an independent natural sequence of equal footprint.
+    """
     contig = contigs[contig_index]
     begin = start_min
-    end = max(start_min, start_max - UNIQUE_REPLACEMENT_LENGTH)
+    end = max(start_min, start_max - length)
     for attempt in range(UNIQUE_REPLACEMENT_TRIES):
         start = begin + (
             _stable_offset(SEED, attempt, "unique-replacement") % (end - begin)
         )
         if exclusion[0] - 200 <= start <= exclusion[1] + 200:
             continue
-        segment = contig[start : start + UNIQUE_REPLACEMENT_LENGTH]
-        if len(segment) != UNIQUE_REPLACEMENT_LENGTH or set(segment) - set("ACGT"):
+        segment = contig[start : start + length]
+        if len(segment) != length or set(segment) - set("ACGT"):
             continue
         walk = [segment[i : i + KMER] for i in range(len(segment) - KMER + 1)]
         if len(walk) != len(set(walk)):
@@ -272,7 +282,7 @@ def _find_unique_replacement(
         ):
             return {
                 "start": start,
-                "length": UNIQUE_REPLACEMENT_LENGTH,
+                "length": length,
                 "sha256": text_sha256(segment),
             }
     return None
@@ -376,6 +386,7 @@ def _locus_from_candidate(
         context_start,
         len(contig),
         (context_start, context_start + context_length),
+        length,
     )
     if unique_replacement is None:
         return None

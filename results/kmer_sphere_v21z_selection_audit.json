@@ -336,7 +336,7 @@
     "GCF_949820655.1",
     "GCF_964244035.1"
   ],
-  "history_commit": "0015beaa778e0148d5489bcffcb6130f8edde1e2",
+  "history_commit": "b88d71f2ee22882954d7e206d17de4c5f280339a",
   "issue": "https://github.com/bioinfo-truth/helixatlas/issues/126",
   "maximum_nonself_candidate_pair_ani": 0.0,
   "passed": true,

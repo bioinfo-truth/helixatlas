@@ -76,9 +76,9 @@
         "spacer_20mer": "CTTTGGTAGGTTGAATACTT",
         "spacer_length": 182,
         "unique_replacement": {
-          "length": 120,
-          "sha256": "5893470872ce30a03fe88e82e62b20e1029ee73942825dc4f5851f6b7ec02f58",
-          "start": 2806207
+          "length": 166,
+          "sha256": "27123f4e763cc2a1de3b0c43985ac209086bcfc394e845b980987bffea086652",
+          "start": 3730417
         }
       },
       "longest_contig_sha256": "4d6222ff0d00e0e6503e4409d3884245614f9a5f4d07fc07ce6ca63d05c4108b",
@@ -107,9 +107,9 @@
         "spacer_20mer": "ATGTTGAAGTTGAGTCGGGT",
         "spacer_length": 639,
         "unique_replacement": {
-          "length": 120,
-          "sha256": "92501439ba8dfad24cfbde36d030bc1e28cec3c3d20e91ddfcbb120db6c38a3f",
-          "start": 929195
+          "length": 131,
+          "sha256": "c6314540f7bc4a113bd22478bedf66a71621f53f2db724053593ad08312bc902",
+          "start": 2336602
         }
       },
       "longest_contig_sha256": "2050a406ef3a5dcde62d1c2c098ae2fd1e7d47f47c2c425683a2e7ae5ce21c24",
@@ -138,9 +138,9 @@
         "spacer_20mer": "GATCCTTCCCGCGAGATCAT",
         "spacer_length": 139,
         "unique_replacement": {
-          "length": 120,
-          "sha256": "1a45f1ab664c74f636e9c33d816b1fa2c9255dd191e8e73056fe570ab1a0a74b",
-          "start": 7326851
+          "length": 172,
+          "sha256": "f3ba69143dc280b60ca79cc66b47aa454ec1f5cd2842fa58f9205fe4e426ad73",
+          "start": 7055832
         }
       },
       "longest_contig_sha256": "5b26d4812141d93fbce75750d83abc7aea53d81a440c8beed2f5748936492192",
@@ -169,9 +169,9 @@
         "spacer_20mer": "GAGGTCGAGGGTGTAGGTCA",
         "spacer_length": 455,
         "unique_replacement": {
-          "length": 120,
-          "sha256": "f8e27ec221f523b577036dd7df8356d271588fd4838400c0d12da70d826013a0",
-          "start": 1370579
+          "length": 134,
+          "sha256": "07981a860445b86ac01d19ee6b11b281eda18931df8cba51314432f9b7aa0b26",
+          "start": 695844
         }
       },
       "longest_contig_sha256": "6facbce1834c474eeaa04ee7e7f4a7dab254deff4c8aed153320c1657b534a37",
@@ -200,9 +200,9 @@
         "spacer_20mer": "ACCAATATCAGAAGGATCAA",
         "spacer_length": 167,
         "unique_replacement": {
-          "length": 120,
-          "sha256": "404bf74e5afc7523e0310147fe8ba05500581713033258cdaedd8dcf594c2768",
-          "start": 4651576
+          "length": 202,
+          "sha256": "5822b533217b29b33e69cadaf60093ff314d9514406d554715acc2e8df180bf5",
+          "start": 4741632
         }
       },
       "longest_contig_sha256": "813daa04d807c7f64ea67e6de41be97f2d7dbc1d41b30312c1d2621d5994774b",
@@ -231,9 +231,9 @@
         "spacer_20mer": "CGCCGGTGTGGGTGCCGGTG",
         "spacer_length": 359,
         "unique_replacement": {
-          "length": 120,
-          "sha256": "1b3a0e6dae9c6262933d4c1c2e6a2e9c672b4b9da943c24118215165da3d3ccb",
-          "start": 6356292
+          "length": 121,
+          "sha256": "ccda8806dae92a799c4105b9425b650cb35288e52dd5e7460d748f00b38b3663",
+          "start": 5360984
         }
       },
       "longest_contig_sha256": "1f0c797084a13b29fd081b035cae686cf8d4c326e1a15121b1996e28e231cf45",
@@ -245,7 +245,7 @@
   "qualification_claimed": false,
   "schema_version": 1,
   "seed": 2026082201,
-  "selection_audit_sha256": "19be3d25948df40c3b0ca61f8816ee1cdd023d2f59b27f8f6878c309a63a96a0",
+  "selection_audit_sha256": "282342ffee72f7822a9865d2c5c1f7035bf74743bae99aa6d754adad6fe6b4f8",
   "selection_checks": {
     "all_candidate_fastas_audited": true,
     "all_historical_fastas_audited": true,
@@ -256,16 +256,16 @@
     "zero_exact_accession_overlap": true
   },
   "source_artifact_sha256": {
-    "docs/kmer-sphere-v21z-natural-repeat-preregistration.md": "263287bac43b8a651c90866f50f89012db37f0638213bf29e47fd82c40f0b2f3",
+    "docs/kmer-sphere-v21z-natural-repeat-preregistration.md": "eae7b24f172a86ccf4c29659d746fac87575db143e78425e57b31c469d42ca37",
     "helixatlas_path/late_paired_link.py": "c35bd3fa5a27571a9e6329cb12cba9d2df131da963ad418daf1e56c019974205",
     "helixatlas_path/local_equivalence_merger.py": "269c3123f7505972f87983116daa2c293fa2e24987ba2b059e0822e7d854eb0b",
     "helixatlas_path/local_topk_inference.py": "ea37041ddf29572f32e2c96e100aa501692a6ec87b382109bbbc5235c6de4127",
     "helixatlas_path/raw_read_soft_factors.py": "6503aa98dd1e31e5d01adc8738e356ec649ce46ae00f7289b0bf94444ae35544",
     "helixatlas_path/scaffold_phase_merger.py": "411ab65017a482e69a3c7cfad3ec4e4e564729aa9710881c3d1e79abe0bfac34",
     "helixatlas_path/sphere_automaton.py": "4c4c43ff33cc6f9a5a1af762e5ae9d2a83790af79585371e2d591f6bc508db94",
-    "kmer_sphere_v21z_source_selection.py": "fe691557cd66ed06110136b1cd82ecbbacb13dc8c4934aaacb05bd4645edfb92",
+    "kmer_sphere_v21z_source_selection.py": "500e4b113a3520fb10686aa2fee66db437dd97569393a0e5f9494ec20046b45d",
     "results/kmer_sphere_v21y_multicoordinate_phase.json": "7700d247badcb29fb51f9a5d8def4a5373f62381680885caa1b7f6c659a04331",
-    "results/kmer_sphere_v21z_selection_audit.json": "19be3d25948df40c3b0ca61f8816ee1cdd023d2f59b27f8f6878c309a63a96a0"
+    "results/kmer_sphere_v21z_selection_audit.json": "282342ffee72f7822a9865d2c5c1f7035bf74743bae99aa6d754adad6fe6b4f8"
   },
   "status": "frozen_before_outcomes",
   "stopping_rule": "freeze accessions, FASTA hashes, loci, seeds, layouts, and all gates before any read outcome is generated; run once and publish every failed gate without changing the panel, pipeline, thresholds, seeds, or exclusions; fixture or audit defects may be fixed transparently with an amendment recorded before the accepted replay"

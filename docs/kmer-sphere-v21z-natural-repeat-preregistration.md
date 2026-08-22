@@ -60,9 +60,10 @@ For the genome's contigs, in FASTA order:
 - the derived carrier layout fits inside the contig: copy 1 at relative
   coordinate 100, path interval starts at 100, a 100 bp downstream path margin
   after copy 2, a 60 bp context tail, and the whole context is ACGT-only;
-- a 120 bp natural unique replacement segment (aperiodic, all k-mers unique
-  genome-wide, outside the locus window) exists for the unique-coordinate
-  control, chosen deterministically.
+- a natural unique replacement segment of exactly the repeat length
+  (aperiodic, all k-mers unique genome-wide, outside the locus window) exists
+  for the unique-coordinate control, chosen deterministically, so one repeat
+  copy is replaced 1:1 by an independent natural sequence.
 
 The frozen layout is recorded per locus (copy starts, repeat length, spacer
 length, context/path coordinates, entrance/exit/spacer 20-mers, hashes).
