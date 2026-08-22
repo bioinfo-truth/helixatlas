@@ -1,0 +1,61 @@
+{
+  "experiment": "v21s_local_equivalence_merger_oracle",
+  "inference_class": "revealed_development_architecture_audit_not_biological_qualification",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/119",
+  "oracle_contract": {
+    "biological_hard_thresholds": 0,
+    "calculation_scope": "evidence_connected_local_factor_component",
+    "candidate_elimination_semantics": "explicit_logical_conflict_only",
+    "global_cartesian_product": false,
+    "noninformative_plugin_semantics": "neutral_or_unresolved_passthrough",
+    "rank_pruning": false
+  },
+  "required_checks": [
+    "source_artifacts_unchanged",
+    "oracle_has_no_biological_hard_threshold",
+    "no_global_cartesian_product_materialized",
+    "neutral_pair_preserves_local_factor",
+    "extraction_unresolved_preserves_local_factor",
+    "compound_unresolved_preserves_ambiguity_without_auto_biological_label",
+    "upstream_deleted_hypotheses_are_reported_not_claimed_recovered"
+  ],
+  "revealed_artifact_shadow_cases": {
+    "v21q_downstream_semantics": [
+      "compatible_factor_with_fewer_than_two_pair_opinions",
+      "extraction_abstention",
+      "compound_passthrough"
+    ],
+    "v21r_upstream_information_loss": [
+      "no_replicated_specific_factor",
+      "missing_path_start_anchor",
+      "incomplete_truth_edge_observation",
+      "resolution_language_mismatch"
+    ]
+  },
+  "schema_version": 1,
+  "scope": {
+    "biological_recovery_claimed": false,
+    "candidate_discovery_from_raw_reads_evaluated": false,
+    "derived_artifact_semantics_only": true,
+    "production_caller_changed": false
+  },
+  "source_artifact_sha256": {
+    "docs/kmer-sphere-v21s-local-equivalence-merger-preregistration.md": "e209f6abced5364003e8bf8a6b4861f04916c136a4757ec9adfb50a5dfc336ec",
+    "helixatlas_path/local_equivalence_merger.py": "4ae894805d23671145053d1b9bf0f08984b7433db231a92d84bb33030977e46b",
+    "results/kmer_sphere_v21q_genome_disjoint_qualification.json": "6be8d17192e3991c2ab4a704954f845d59d75313fe5c5c6545e142529a7eb7b7",
+    "results/kmer_sphere_v21r_matched_seed_e0_observability.json": "c26d8978c2afc745491f4f2107f843e71fa30d74ea4436299da3a2302a0601a2",
+    "tests/test_local_equivalence_merger.py": "224469cf22eb7ffbddba9d0e36dc2f62cbee7936f6f3a99fd8eac4e4ab824a92"
+  },
+  "status": "frozen_before_real_artifact_shadow_audit",
+  "stopping_rule": "run once; retain all shadow rows; do not tune weights, reinterpret biological recovery, or switch the production caller",
+  "synthetic_software_checks": [
+    "singleton_alternate_retained",
+    "overlapping_reads_form_local_component",
+    "repeat_coordinates_remain_weighted",
+    "paired_relation_is_sparse_and_neutral_when_absent",
+    "error_to_minor_strain_state_transition_is_continuous",
+    "unexplained_residual_can_refine_local_path_class",
+    "opinion_order_is_invariant",
+    "physical_observation_channels_are_not_double_counted"
+  ]
+}

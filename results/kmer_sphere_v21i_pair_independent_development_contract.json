@@ -1,0 +1,102 @@
+{
+  "blocking": [
+    "source genome",
+    "context",
+    "library geometry",
+    "sample type"
+  ],
+  "caller": {
+    "concrete_path_output": "disabled during inference",
+    "denoise": "edge support counts distinct reads, never repeated traversal within one read",
+    "e0_input": "ungrouped R1 plus orientation-normalized R2 read multiset",
+    "exact_identity_output": "disabled in this development replay",
+    "local_presence": "all read-replicated non-major edges must coexist on one E0 path",
+    "major_context_role": "declared H0 scaffold used only to identify non-major local edges",
+    "paired_role": "one same-snapshot symbolic intersection opinion; never path creation",
+    "paired_selection": "only event-bearing fragments with two replicated supported segments"
+  },
+  "caller_input_excludes": [
+    "truth_sequence",
+    "sample_type",
+    "source_strain_label",
+    "fragment_origin",
+    "reference_candidate_sequences",
+    "reserved_heldout_genomes"
+  ],
+  "contexts": [
+    "substitution",
+    "tandem_repeat",
+    "donor_segment"
+  ],
+  "development_accessions": [
+    "GCF_009493705.1",
+    "GCF_019249765.2",
+    "GCF_026015265.1",
+    "GCF_032450655.1",
+    "GCF_051861795.1",
+    "GCF_949820605.1"
+  ],
+  "experiment": "v21i_pair_independent_e0_development_replay",
+  "experimental_unit": "source genome",
+  "gates": {
+    "maximum_cell_runtime_seconds": 10.0,
+    "maximum_chimera_h1_rate": 0.02,
+    "maximum_no_target_h1_rate": 0.02,
+    "maximum_peak_rss_gib": 2.0,
+    "maximum_rank_pruning": 0,
+    "maximum_reference_candidates": 0,
+    "maximum_resource_unresolved_arms": 0,
+    "maximum_source_reuse_violations": 0,
+    "maximum_wrong_exact_calls": 0,
+    "minimum_context_pairing_delta": 0.0,
+    "minimum_narrow_pairing_gain": 0.05,
+    "minimum_wide_pairing_gain": 0.05
+  },
+  "geometries": [
+    "gapped_narrow",
+    "gapped_wide"
+  ],
+  "inference_class": "development_not_outcome_blind_not_heldout",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/107",
+  "nesting": "locus/context, geometry, sample type, and arm are nested within genome",
+  "outcome_visibility": {
+    "architecture_pilot_seen": true,
+    "independent_confirmation_claimed": false,
+    "one_full_development_wiring_pass_seen": true,
+    "parameter_grid_searched": false
+  },
+  "path_carrier": {
+    "kmer": 20,
+    "maximum_filter_states": 200000,
+    "maximum_insert_z": 5.0,
+    "minimum_edge_read_support": 2,
+    "minimum_segment_nodes": 8,
+    "path_end": 480,
+    "path_start": 120
+  },
+  "reserved_heldout_accessions": [
+    "GCF_009494035.1",
+    "GCF_024329865.1",
+    "GCF_036938015.1",
+    "GCF_040097505.1",
+    "GCF_052064705.1",
+    "GCF_949820615.1"
+  ],
+  "sample_types": [
+    "two_strain",
+    "no_target"
+  ],
+  "schema_version": 1,
+  "source_artifact_sha256": {
+    "helixatlas_path/sphere_automaton.py": "2ab14d9474870b9dadcd4ad3947049445e1af65986fcb54dd89ffe08d7a117d9",
+    "helixatlas_path/sphere_evidence.py": "bf61a49375b90ae9b6209ea92e7ed99ba1392b8623f74ae88989f97dc42147d1",
+    "kmer_sphere_v21f3_pair_constraints.py": "9db97f4f138ddaeca99c332fd44c8317a3028e79166f2c7d735a2d910681b101",
+    "results/kmer_sphere_v21b_observable_benchmark_contract.json": "50cfa6f1f6c222c385ba186aaf43d6fd01ca32b5ae565ed9967467cce6937477",
+    "results/kmer_sphere_v21f3_pair_constraint_contract.json": "5e8bf4701475a56aad89b3e999a040a5918272061d468d7b0f9e9fcc918439df",
+    "results/kmer_sphere_v21i_symbolic_path_automaton_pilot.json": "4682ec519b2d8dbc8b70dc58cb3f02da23e338c3485d02dab71a04e85af72992"
+  },
+  "status": "recorded_after_exploratory_wiring_before_reproducible_replay",
+  "stopping_rule": "publish every failed gate without changing thresholds; this replay can complete the development contract but cannot establish heldout performance",
+  "technical_seed": 2026081917,
+  "within_cell_control": "correct versus deterministic half-rotation of complete R2 records"
+}

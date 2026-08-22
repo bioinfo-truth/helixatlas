@@ -1,0 +1,140 @@
+{
+  "artifact_target": [
+    "GCF_949820605.1",
+    "substitution",
+    "gapped_narrow"
+  ],
+  "caller_input_excludes": [
+    "truth_sequence",
+    "sample_type",
+    "source_strain_label",
+    "fragment_origin",
+    "reference_candidate_sequences",
+    "reserved_heldout_genomes"
+  ],
+  "experiment": "v21j_resolution_first_late_bound_paired_link_audit",
+  "experimental_unit": "source genome",
+  "gates": {
+    "maximum_arm_runtime_seconds": 10.0,
+    "maximum_artifact_truth_e0": 0,
+    "maximum_broken_minus_correct_recovery": 0,
+    "maximum_no_target_h1": 0,
+    "maximum_resource_unresolved_arms": 0,
+    "maximum_stored_state_count": 47152,
+    "minimum_positive_correct_truth_after_pair": 3,
+    "minimum_positive_truth_e0": 3
+  },
+  "inference_class": "revealed_mechanism_audit_not_heldout",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/107",
+  "no_target_matches": [
+    [
+      "GCF_019249765.2",
+      "donor_segment",
+      "gapped_wide"
+    ],
+    [
+      "GCF_032450655.1",
+      "tandem_repeat",
+      "gapped_narrow"
+    ],
+    [
+      "GCF_051861795.1",
+      "substitution",
+      "gapped_wide"
+    ],
+    [
+      "GCF_949820605.1",
+      "substitution",
+      "gapped_narrow"
+    ]
+  ],
+  "outcome_visibility": {
+    "independent_confirmation_claimed": false,
+    "parameter_grid_searched": false,
+    "target_cells_mechanism_selected": true,
+    "v21i4_v21i6_outcomes_seen": true,
+    "v21j_fixture_outcomes_seen": true,
+    "v21j_targeted_panel_seen": false
+  },
+  "path_carrier": {
+    "kmer": 20,
+    "maximum_bridge_edges": 21,
+    "maximum_bridge_paths_per_event": 4,
+    "maximum_bridge_walks": 4096,
+    "maximum_bridges_per_path": 1,
+    "maximum_filter_states": 200000,
+    "maximum_insert_z": 5.0,
+    "maximum_local_alternatives": 128,
+    "maximum_local_factor_subsets": 4096,
+    "maximum_pair_null_fraction": 0.2,
+    "maximum_pair_witnesses": 256,
+    "maximum_paired_alternatives": 512,
+    "minimum_bridge_coordinate_fraction": 0.8,
+    "minimum_bridge_edges": 8,
+    "minimum_edge_read_support": 2,
+    "minimum_pair_constraints_per_alternative": 2,
+    "minimum_segment_nodes": 8,
+    "path_end": 480,
+    "path_start": 120
+  },
+  "positive_targets": [
+    [
+      "GCF_019249765.2",
+      "donor_segment",
+      "gapped_wide"
+    ],
+    [
+      "GCF_032450655.1",
+      "tandem_repeat",
+      "gapped_narrow"
+    ],
+    [
+      "GCF_051861795.1",
+      "substitution",
+      "gapped_wide"
+    ]
+  ],
+  "representation": {
+    "complete_path_materialization": false,
+    "local_resolution": "maximal_nonbranching_observed_blocks",
+    "merge": "common_refinement_subset_of_E0",
+    "pair_output": "independent_partition_opinion",
+    "pair_timing": "late_bound_after_pair_independent_E0",
+    "state": "relative_position_cross_kmer",
+    "unresolved_transition": "endpoint_distance_and_path_multiplicity"
+  },
+  "resource_units": [
+    [
+      "GCF_009493705.1",
+      "tandem_repeat",
+      "gapped_wide"
+    ],
+    [
+      "GCF_026015265.1",
+      "tandem_repeat",
+      "gapped_narrow"
+    ],
+    [
+      "GCF_032450655.1",
+      "tandem_repeat",
+      "gapped_wide"
+    ],
+    [
+      "GCF_051861795.1",
+      "tandem_repeat",
+      "gapped_wide"
+    ]
+  ],
+  "schema_version": 1,
+  "source_artifact_sha256": {
+    "docs/kmer-sphere-v21j-resolution-late-binding-preregistration.md": "48962e41a50d7068ce0005824b18c0553810ebc7f999a6d586062daf6aa28061",
+    "helixatlas_path/resolution_equivalence.py": "d517af90585ea20713516a73bb4d9cacf47415bc8b115c213bcba1c3e6469218",
+    "helixatlas_path/sphere_automaton.py": "4c4c43ff33cc6f9a5a1af762e5ae9d2a83790af79585371e2d591f6bc508db94",
+    "helixatlas_path/sphere_evidence.py": "0b5629ec00b8d52127fb5e638c06f901acbc56f9b61b150b3f4243c5aa4dc853",
+    "kmer_sphere_v21j_resolution_late_binding.py": "0f1543aaf2ff011c56be1e1092bc319233f2614ee1813610321e3fbe54f03697",
+    "results/kmer_sphere_v21f3_pair_constraint_contract.json": "5e8bf4701475a56aad89b3e999a040a5918272061d468d7b0f9e9fcc918439df",
+    "results/kmer_sphere_v21i_pair_independent_development_contract.json": "ceb0fbc185d97f02f7723068644bde515ba451047b1812a31252c75250dc987b"
+  },
+  "status": "frozen_after_implementation_fixtures_before_targeted_outcome",
+  "stopping_rule": "publish the fixed targeted panel once without changing thresholds, targets, resource units, or gates"
+}

@@ -1,0 +1,45 @@
+{
+  "case_ids": [
+    "v21k_klebsiella_single_error",
+    "v21k_salmonella_single_error",
+    "matched_true_single_snp",
+    "three_molecule_linked_bubbles",
+    "two_distant_pair_linked_bubbles",
+    "three_unlinked_bubbles",
+    "low_quality_single_error"
+  ],
+  "config": {
+    "beta_minor_alpha": 1.0,
+    "beta_minor_beta": 9.0,
+    "decision_log_margin": 5.0,
+    "log_minor_path_prior": -14.0,
+    "minimum_linked_events": 2,
+    "minimum_paired_links": 2,
+    "minimum_shared_molecules": 2,
+    "paired_link_log_bayes": 1.0
+  },
+  "experiment": "v21l_joint_sphere_bubble_inference",
+  "experimental_unit": "bubble/path explanation component",
+  "gates": {
+    "all_expected_event_opinions": true,
+    "all_expected_presence_relations": true,
+    "maximum_event_states": 7,
+    "order_invariant": true,
+    "output_is_input_subset": true,
+    "paths_created": 0,
+    "rank_pruning": 0,
+    "reference_candidates": 0,
+    "unresolved_preserved": true
+  },
+  "inference_class": "outcome_informed_targeted_mechanism_not_qualification",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/111",
+  "schema_version": 1,
+  "source_artifact_sha256": {
+    "docs/kmer-sphere-v21l-joint-bubble-inference-preregistration.md": "47a0b223af39b9745234883b80f939bd86c8c59e8ded7af8bf64b4cdbbd34943",
+    "helixatlas_path/sphere_joint_denoise.py": "a6ab85df13262713f0b8e6522d931151b78dabd9de9f19a26e9d70e3dc0d7a61",
+    "kmer_sphere_v21l_joint_bubble_inference.py": "eb3d44615547608955abdecd107bd09032ddd04df57ed9be98063dc556e63959",
+    "results/kmer_sphere_v21k_failure_attribution.json": "ccf5e1f0443619e4b73e9013bf048cd680b7fc7443d8f37728302a0475f692c8"
+  },
+  "status": "frozen_before_targeted_mechanism_outcomes",
+  "stopping_rule": "run once and publish without parameter or fixture repair"
+}

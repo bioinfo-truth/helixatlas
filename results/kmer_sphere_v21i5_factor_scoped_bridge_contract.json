@@ -1,0 +1,201 @@
+{
+  "blocking": [
+    "source genome",
+    "context",
+    "library geometry",
+    "sample type"
+  ],
+  "caller": {
+    "bridge_budget": "at most one bridge macro transition per complete path",
+    "bridge_interval_edges": [
+      8,
+      21
+    ],
+    "bridge_paths": "all exact-length sphere paths up to four per endpoint event",
+    "bridge_role": "carrier completion only; bridge creates no local or paired evidence",
+    "bridge_scope": "per local-factor alternative; at least one endpoint occurs in a read walk bearing that factor",
+    "bridge_trigger": "at least one replicated non-major local factor",
+    "complete_path_materialization": "disabled during inference",
+    "coordinate_consensus": "at least 80 percent of within-read coordinate votes",
+    "coordinate_system": "unique H0 k-mer anchors plus ordered read-walk offsets",
+    "exact_identity_output": "disabled in this development replay",
+    "local_and_paired_merge": {
+      "concrete_path_output": "disabled during inference",
+      "consensus_gate": "at least two and at least 80 percent of factor-relevant paired links must coexist",
+      "evidence_accounting": "alternative explanations never multiply support",
+      "exact_identity_output": "disabled in this development replay",
+      "local_factor": "one weakly connected component of distinct-read-replicated non-major sphere edges",
+      "local_union": "outer Boolean union of individually compatible local factors",
+      "output": "outer union across accepted local factors; intersection within each factor",
+      "paired_merge": "one filter traversal finds maximum satisfiable relevant links per local factor",
+      "paired_provenance": "a paired link is evaluated only inside local factors touched by either selected mate segment"
+    },
+    "union_carrier": "alternatives share the observed graph but retain separate bridge opinions"
+  },
+  "caller_input_excludes": [
+    "truth_sequence",
+    "sample_type",
+    "source_strain_label",
+    "fragment_origin",
+    "reference_candidate_sequences",
+    "reserved_heldout_genomes"
+  ],
+  "contexts": [
+    "substitution",
+    "tandem_repeat",
+    "donor_segment"
+  ],
+  "development_accessions": [
+    "GCF_009493705.1",
+    "GCF_019249765.2",
+    "GCF_026015265.1",
+    "GCF_032450655.1",
+    "GCF_051861795.1",
+    "GCF_949820605.1"
+  ],
+  "experiment": "v21i5_factor_scoped_bounded_sphere_bridge",
+  "experimental_unit": "source genome",
+  "gates": {
+    "maximum_artifact_truth_e0_recovery": 0,
+    "maximum_bridge_walks": 4096,
+    "maximum_bridges_per_path": 1,
+    "maximum_cell_runtime_seconds": 10.0,
+    "maximum_chimera_h1_rate": 0.02,
+    "maximum_no_target_h1_rate": 0.02,
+    "maximum_peak_rss_gib": 2.0,
+    "maximum_rank_pruning": 0,
+    "maximum_reference_candidates": 0,
+    "maximum_resource_unresolved_arms": 0,
+    "maximum_source_reuse_violations": 0,
+    "maximum_union_weight_multiplication": 0,
+    "maximum_wrong_exact_calls": 0,
+    "minimum_context_pairing_delta": 0.0,
+    "minimum_e0_truth_observable_cells": 25,
+    "minimum_narrow_correct_recovery": 0.6666666666666666,
+    "minimum_narrow_pairing_delta": 0.5555555555555556,
+    "minimum_narrow_pairing_gain": 0.05,
+    "minimum_targeted_truth_e0_recovery": 3,
+    "minimum_wide_correct_recovery": 0.5555555555555555,
+    "minimum_wide_pairing_delta": 0.33333333333333326,
+    "minimum_wide_pairing_gain": 0.05
+  },
+  "geometries": [
+    "gapped_narrow",
+    "gapped_wide"
+  ],
+  "inference_class": "development_not_outcome_blind_not_heldout",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/107",
+  "nesting": "locus/context, geometry, sample type, and arm are nested within genome",
+  "outcome_visibility": {
+    "full_v21i4_replay_seen": false,
+    "full_v21i5_replay_seen": false,
+    "independent_confirmation_claimed": false,
+    "matched_no_target_cells_inspected": 4,
+    "parameter_grid_searched": false,
+    "targeted_artifact_cells_inspected": 1,
+    "targeted_factor_scope_artifact_cells_inspected": 1,
+    "targeted_factor_scope_positive_cells_inspected": 3,
+    "targeted_positive_cells_inspected": 3,
+    "v21i3_full_development_outcomes_seen": true,
+    "v21i4_full_development_outcomes_seen": true
+  },
+  "path_carrier": {
+    "kmer": 20,
+    "maximum_bridge_edges": 21,
+    "maximum_bridge_paths_per_event": 4,
+    "maximum_bridge_walks": 4096,
+    "maximum_bridges_per_path": 1,
+    "maximum_filter_states": 200000,
+    "maximum_insert_z": 5.0,
+    "maximum_local_alternatives": 128,
+    "maximum_local_factor_subsets": 4096,
+    "maximum_pair_null_fraction": 0.2,
+    "maximum_pair_witnesses": 256,
+    "maximum_paired_alternatives": 512,
+    "minimum_bridge_coordinate_fraction": 0.8,
+    "minimum_bridge_edges": 8,
+    "minimum_edge_read_support": 2,
+    "minimum_pair_constraints_per_alternative": 2,
+    "minimum_segment_nodes": 8,
+    "path_end": 480,
+    "path_start": 120
+  },
+  "reserved_heldout_accessions": [
+    "GCF_009494035.1",
+    "GCF_024329865.1",
+    "GCF_036938015.1",
+    "GCF_040097505.1",
+    "GCF_052064705.1",
+    "GCF_949820615.1"
+  ],
+  "sample_types": [
+    "two_strain",
+    "no_target"
+  ],
+  "schema_version": 1,
+  "source_artifact_sha256": {
+    "helixatlas_path/sphere_automaton.py": "2166d84ad58ba989884494351e59c492ba1a2e05b9f404ecbd0640f8eab5a49c",
+    "helixatlas_path/sphere_evidence.py": "bad6bbcad09f97188684587fb2f3bf137931301b2a6118ca713cc15710c62c48",
+    "kmer_sphere_v21f3_pair_constraints.py": "9db97f4f138ddaeca99c332fd44c8317a3028e79166f2c7d735a2d910681b101",
+    "kmer_sphere_v21i3_factor_scoped_consensus.py": "020c58e04003d758fa8e5c6bf41afe39d001508461521605245d9bf971ffcfd0",
+    "kmer_sphere_v21i5_factor_scoped_bridge.py": "8a31a5b981af75ad1d2b4c38cd639040dc819b63dee8116954a4953380da7e3f",
+    "kmer_sphere_v21i_pair_independent_development.py": "e9de98cabe9d5a93cdb500b676207ff059c414c1c4c22fc4236359584541ec0e",
+    "results/kmer_sphere_v21b_observable_benchmark_contract.json": "50cfa6f1f6c222c385ba186aaf43d6fd01ca32b5ae565ed9967467cce6937477",
+    "results/kmer_sphere_v21f3_pair_constraint_contract.json": "5e8bf4701475a56aad89b3e999a040a5918272061d468d7b0f9e9fcc918439df",
+    "results/kmer_sphere_v21i2_joint_union_contract.json": "6ae5a81817b3ce2464520b05ff03ddbfe0020d878ab504ed01eb0407774ab12c",
+    "results/kmer_sphere_v21i2_joint_union_development.json": "77c46a3f4bd8b208a862f35999931cf034c49980a429c6d314d0a7972e430b9c",
+    "results/kmer_sphere_v21i3_factor_scoped_consensus_contract.json": "27a2f08108817fb9454f4366d68cb638e5d29a32c64d3b14d60859d4aa77031f",
+    "results/kmer_sphere_v21i3_factor_scoped_consensus_development.json": "0f85595177fd30ab7b9c23fba96255b4e11c466a9b18680f7fe8e0a8e9cea4e0",
+    "results/kmer_sphere_v21i4_bounded_bridge_contract.json": "3ee0051b8f25c423db3031b3acf312a178138a3d9661476aef66e2b34658db74",
+    "results/kmer_sphere_v21i4_bounded_bridge_development.json": "e90f890ec8de30142d8f4a0cac23270d95e6fdbec02da95a8106797e429de6cb",
+    "results/kmer_sphere_v21i_pair_independent_development.json": "34bc7dcd82c6a6295d9645796fb4e76bb56206e0086bf1cb62bcc0a9b5832b3a",
+    "results/kmer_sphere_v21i_pair_independent_development_contract.json": "ceb0fbc185d97f02f7723068644bde515ba451047b1812a31252c75250dc987b",
+    "results/kmer_sphere_v21i_symbolic_path_automaton_pilot.json": "4682ec519b2d8dbc8b70dc58cb3f02da23e338c3485d02dab71a04e85af72992"
+  },
+  "status": "frozen_after_targeted_factor_scope_audit_before_full_replay",
+  "stopping_rule": "publish the full replay without changing factor scope, coordinate consensus, bridge interval, one-bridge budget, path cap, resource bounds, or gates; this remains a revealed development result",
+  "targeted_mechanism_audit": {
+    "artifact_factor_bridge_walk_count": 553,
+    "artifact_target": [
+      "GCF_949820605.1",
+      "substitution",
+      "gapped_narrow"
+    ],
+    "factor_scope": "a bridge endpoint must occur in a read walk carrying the same replicated local factor",
+    "factor_scoped_artifact_truth_e0_recovery": "0/1",
+    "factor_scoped_positive_truth_e0_recovery": "3/3",
+    "matched_no_target_h1": "0/4",
+    "observed_artifact_gap_edges": 50,
+    "observed_positive_gap_edges": [
+      8,
+      21,
+      21
+    ],
+    "positive_targets": [
+      [
+        "GCF_019249765.2",
+        "donor_segment",
+        "gapped_wide"
+      ],
+      [
+        "GCF_032450655.1",
+        "tandem_repeat",
+        "gapped_narrow"
+      ],
+      [
+        "GCF_051861795.1",
+        "substitution",
+        "gapped_wide"
+      ]
+    ],
+    "target_factor_bridge_walk_counts": [
+      2043,
+      1228,
+      1836
+    ],
+    "targeted_artifact_truth_e0_recovery": "0/1",
+    "targeted_positive_truth_e0_recovery": "3/3"
+  },
+  "technical_seed": 2026081917,
+  "within_cell_control": "correct versus deterministic half-rotation of complete R2 records"
+}

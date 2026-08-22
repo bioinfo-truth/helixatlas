@@ -19,6 +19,14 @@ lag of 16 bases.
 Genome coordinates and strain labels are retained only for evaluation and
 plot coloring. They are not inputs to the embedding.
 
+## Project wiki
+
+The [project wiki](docs/wiki/README.md) provides a document-driven working
+synthesis of HelixAtlas concepts, terminology, evidence boundaries, version
+history, and current claims. Its core k-mer sphere and minimum-hypothesis model
+includes the project owner's conceptual calibration; frozen preregistrations
+and findings remain the primary experimental record.
+
 ## Versioned strain caller
 
 V19 packages the independently validated HDE04/HDE06 branch-evidence caller as
@@ -1243,3 +1251,226 @@ as a presence generator rather than only a contraction plugin. V21i / #107 must
 first construct a pair-independent path equivalence class from the ungrouped
 read multiset. See
 `docs/kmer-sphere-v21h-plugin-merge-findings.md`.
+
+V21i–V21i3 then made E0 pair-independent: ungrouped oriented reads define the
+observed sphere carrier, replicated non-major edges define local-factor
+alternatives, and paired links only contract those alternatives. V21i3 passed
+the revealed development replay with 22 truth-observable positive cells, 100%
+conditional recovery in that observable subset, zero no-target/chimera H1, and
+no resource abstention.
+
+V21i4–V21i6 tested bounded theoretical sphere bridges for one short missing
+carrier segment. The mechanism recovered all three targeted 8–21-edge truth
+gaps while rejecting a matched 50-edge artifact and all matched no-targets.
+However, global and factor-scoped full replays both produced six resource-
+unresolved paired arms; factor scoping reduced worst runtime from 52.8 to 22.6
+seconds but remained outside the frozen 10-second envelope. Raising the filter
+budget to 300k still left two broken arms unresolved. V21i3 therefore remains
+the passing development version; the next boundary is provenance-aware
+prefix/bridge/suffix state quotienting, not a larger state budget. See
+`docs/kmer-sphere-v21i4-v21i6-bounded-bridge-findings.md`.
+
+V21j lifted the carrier to `(relative position, k-mer)` resolution blocks and
+introduced late-bound paired pathlet opinions. Its first frozen run exposed one
+remaining Cartesian expansion: assigning every tandem-repeat factor edge to a
+coordinate produced 8/8 resource abstentions. V21j2 replaced that expansion
+with a streaming symbolic factor bit mask and passed the fixed 12-cell mechanism
+panel: all 3 predefined positive truths and all 4 former resource-failure truths
+were retained under correct links, the 4 resource controls were rejected under
+broken links, no matched no-target emitted local H1, and the 50-edge artifact
+truth stayed excluded. Maximum stored carrier state was 3,700 and maximum arm
+time was 1.57 seconds. This is outcome-informed remediation, so V21i3 remains
+the qualified baseline pending a full development replay. See
+`docs/kmer-sphere-v21j-v21j2-resolution-late-binding-findings.md`.
+
+V21j3 replayed the resolution-first implementation over all 72 development
+cells. It increased exact-truth E0 observability from 22 to 25 and raised narrow
+and wide correct recovery to 72.2% and 66.7%, while preserving the V21i3 pairing
+margins of +55.6 and +33.3 points. All no-target, chimera, abstention, subset,
+runtime, RSS, and stored-state gates passed. One frozen resource gate failed:
+repeated feasibility queries accumulated 406,157 visited filter states in the
+worst arm, despite a simultaneous path frontier of only 1,195 and a maximum of
+4,879 stored carrier objects. V21i3 remains qualified; the next remediation is a
+memoized block-relation feasibility automaton that preserves V21j3 membership.
+See `docs/kmer-sphere-v21j3-full-development-findings.md`.
+
+V21j4–V21j5 then tested two exact, outcome-informed computational remedies on
+the same development replay. Caching complete canonical requirement maps in
+V21j4 preserved every decision but reduced the worst arm only from 406,157 to
+273,030 visited states, so it failed the frozen 200,000-state gate. V21j5 shared
+exact suffix feasibility by `(coordinate-kmer node, bridge-used flag, factor
+mask, remaining requirements)`. It again preserved every V21j3 decision and all
+functional/safety summaries while reducing the worst arm to 50,986 states
+(-87.4%), with no resource abstention, path materialization, rank pruning, or
+reference candidates. All frozen V21j5 gates pass. The computational boundary
+is resolved on development data; V21j5 now requires a new genome-disjoint
+qualification and is not itself independent validation. See
+`docs/kmer-sphere-v21j4-v21j5-feasibility-sharing-findings.md`.
+
+V21k then ran V21j5 once on six complete RefSeq genomes outside every historical
+95% ANI cluster. The pre-outcome contract was published before replay. The
+computational result generalized: maximum unique suffix states were 43,715,
+stored carrier objects 4,703, with zero resource abstention and all resource
+gates passing. Functional qualification failed 7 of 26 gates. E0 truth breadth
+fell to 22/36 positive cells, narrow correct-minus-broken recovery was +38.9
+points, wide was +22.2 points, and two wide no-target cells emitted local H1.
+Post hoc attribution showed that each false H1 was a 21-edge single-base-error
+bubble repeated in exactly two independent Q27 reads. V21j5 therefore resolves
+the state-sharing boundary but is not yet genome-disjoint functionally
+qualified. The next development boundary is a non-path-creating denoise opinion
+plus a separate E0 observability audit. See
+`docs/kmer-sphere-v21k-genome-disjoint-qualification-findings.md`.
+
+V21l implements that denoise boundary as joint error-versus-minor-path inference,
+not destructive read cleanup. On a frozen seven-case mechanism panel, isolated
+Q27 7:2 bubbles—including the two V21k false H1 mechanisms and an evidence-matched
+true SNP—remained unresolved and emitted no presence. Three bubbles linked by
+the same molecules produced +14.22 log evidence for a biological path; two
+distant bubbles linked by two paired observations produced +6.56; matched
+unlinked bubbles produced no presence; and a Q10 bubble was error-favoring at
+-12.57. Every invariant gate passed with no path creation, candidate enumeration,
+or rank pruning. This authorizes development-only merge-barrier integration,
+followed by extraction auditing on real E0 evidence; it does not repair V21k or
+qualify the caller. See
+`docs/kmer-sphere-v21l-joint-bubble-inference-findings.md`.
+
+V21m connected that likelihood to three frozen real-E0 components. Both V21k
+false H1 mechanisms collapsed from 21 correlated edges to one Q27 bubble and
+became unresolved without presence. A real *S. aureus* positive produced three
+truth-path events and two same-read relations forming one connected component;
+compound events were preserved outside the single-base likelihood. All semantic,
+invariance, and path-safety checks passed. The frozen audit nevertheless stopped
+at 19/21 checks: one unordered provenance set was compared in the wrong list
+order, and macOS byte-valued `ru_maxrss` was divided as if it were KiB. Corrected
+RSS is 0.378–0.391 GiB, but the failed artifact is retained unchanged. Automatic
+continuation is paused pending an audit-only V21m2 decision. See
+`docs/kmer-sphere-v21m-real-e0-bubble-extraction-findings.md`.
+
+V21m2 repaired only those two audit representations against a field-for-field
+snapshot of the published V21m artifact. All 19 prior passing checks and every
+component semantic output remained unchanged. Provenance matched as an exact
+two-read set, and platform-corrected RSS was 0.378–0.391 GiB. All eight V21m2
+checks passed without rerunning extraction. This authorizes a separately frozen
+full development replay, while the original V21m 19/21 artifact remains intact.
+See `docs/kmer-sphere-v21m2-audit-representation-repair-findings.md`.
+
+V21n then integrated bubble opinions into the complete 72-cell revealed
+development replay. The V21j5 path digest and every path/safety/resource
+invariant remained exact, but the presence integration failed 7/29 gates. Thirty
+compatible-factor arms abstained, 18/34 baseline recovered arms were lost,
+narrow correct recovery fell from 72.2% to 16.7%, and wide fell from 66.7% to
+38.9%. The failure is not state explosion: extraction stored at most 24
+observation states. Its complete-read assumption is invalid for E0 factors built
+from overlapping partial reads. Remediation requires an ordered interval-cover
+representation, not a looser threshold or silent pass-through. No new
+qualification is authorized. See
+`docs/kmer-sphere-v21n-joint-bubble-full-development-findings.md`.
+
+V21o replaced that invalid criterion for linear factors with a symbolic cover of
+coordinate-lifted read pathlets. Four frozen 50–70-edge positive factors had no
+complete spanning read, yet each formed one complete cover from only 4–7
+pathlets, extracted without abstention, and retained at least two distinct read
+sources per edge. Removing the three reads crossing one midpoint correctly made
+the cover incomplete. Duplicate, order, pair-label, and correct/broken pairing
+controls were invariant; both V21m isolated-error controls remained unresolved
+without presence. A nonlinear tandem-repeat factor and a synthetic dual-origin
+case remained explicit multi-explanation classes without ranking or path
+materialization. All 20 gates passed. The next boundary is carrying these
+multi-explanation classes through the full development merge without equating a
+neutral denoise opinion with either resource failure or biological presence. See
+`docs/kmer-sphere-v21o-observed-path-cover-findings.md`.
+
+V21p integrated those covers and explicit neutral multi-explanation opinions
+across the full 72-cell development replay. All 37 frozen gates passed. Every one
+of V21j5's 34 recovered arms was preserved, with narrow/wide correct recovery of
+72.2%/66.7% and correct-minus-broken margins of +55.6/+33.3 points. Compatible-
+factor extraction abstentions fell from V21n's 30 to zero; no-target and chimera
+H1 remained zero. Seven nonlinear factors exercised neutral passthrough without
+creating a factor or path, while both V21m isolated-error controls remained
+unresolved without H1. Maximum cover storage was eight pathlets, cell time 3.56
+seconds, and RSS 0.481 GiB. No development factor received an active
+`biological_path` denoise opinion, so the result establishes non-destructive
+integration rather than broad positive denoise classification. A new genome-
+disjoint qualification is now required. See
+`docs/kmer-sphere-v21p-cover-merge-development-findings.md`.
+
+V21q then opened six new complete RefSeq genomes outside all 298 historical ANI
+clusters. Selection, checksums, source loci, and a 72-cell/144-arm design were
+frozen before outcomes. The qualification failed 3/44 gates. Overall E0 breadth
+was 25/36 and wide correct recovery was 88.9% with a +50.0-point pairing margin;
+narrow pairing remained strong (+38.9 points, genome-clustered p=0.03125) but
+absolute correct recovery was only 44.4%, below 60%, because just 9/18 narrow
+cells were E0-truth observable. Conditional recovery was 8/9 narrow and 16/16
+wide. No-target/chimera H1 remained zero. Two correct/broken arms from one
+*C. jejuni* tandem-repeat cell abstained: two reads supported the same sphere
+factor at different repeat coordinates, so no coordinate had replicated support.
+This is a distributed multi-coordinate repeat boundary, not the old complete-
+read bug or state explosion; maximum filter state was 99,528, runtime 6.22
+seconds, and RSS 0.511 GiB. V21p remains development-passing but unqualified,
+and automatic continuation stops for algorithm discussion. See
+`docs/kmer-sphere-v21q-genome-disjoint-qualification-findings.md`.
+
+V21r separated that narrow E0 boundary from downstream caller behavior with a
+caller-independent common-random-number audit. Across 24 nested technical seeds,
+six genomes, 18 loci, and 864 matched cells, all 10 integrity/resource gates
+passed, but narrow E0 truth membership was 58.6% versus 78.2% wide. Every genome
+favored wide, for a -19.7-point genome-macro contrast and a one-sided exact
+sign-flip p of 0.015625. The main cause was factor admission: replicated specific
+factors occurred in 60.6% narrow versus 78.9% wide cells, while truth retention
+given a factor was 96.6%/99.1%. Thus V21q was not merely an unlucky seed; the
+frozen low-depth read placement interacts systematically with the minimum-two-read
+E0 rule. No resource alarm occurred. Automatic repeat-equivalence development
+remains paused pending a depth-by-geometry discussion. See
+`docs/kmer-sphere-v21r-matched-seed-e0-observability-findings.md`.
+
+V21t removes the invalid single-read full-factor requirement at the raw-read
+adapter boundary. Every anchor-licensed read placement emits coordinate-lifted
+partial pathlets, and compatible pathlets form local covers through exact
+overlap or one k-mer-sphere shift. In the frozen revealed-development replay,
+all six substitution truths and all 10/10 fully truth-edge-observable truths
+were retained; the other eight positive cells each lacked at least one raw
+truth edge. Matched-major-only alternate-truth retention was 0/18. All retained
+truths used multi-read covers, with at most 19 quotient cover states, 256 K=8
+separator entries, 0.016 seconds per cell and 0.332 GiB peak RSS. Construction
+remained truth-free and threshold-free, no global path product was materialized,
+and the production caller was unchanged. This is a shadow engineering result,
+not qualification. See
+`docs/kmer-sphere-v21t-raw-read-local-path-cover-findings.md`.
+
+V21u and V21v then added persistent paired-fragment scaffolds and a
+molecule-normalized cross-event phase plugin without changing the frozen path
+carrier. The unchanged development replay had no alternate fragment spanning
+two events, so V21v correctly remained neutral there. V21w supplied the missing
+phase-observable positive control: across 96 matched factorial blocks, phased
+and unlinked arms had identical marginal reads, while one or four genuinely
+spanning molecules improved the exact truth-combination competitor margin by
+exactly +1 or +4. All 48 monotonic comparisons and all safety/resource gates
+passed; three equal-conflict contexts retained two tied best explanations.
+Truth was already rank 1 in every positive arm, so the next boundary is a
+misranking-rescue challenge rather than another rank-ceiling replay. See
+`docs/kmer-sphere-v21w-phase-observable-findings.md`.
+
+V21x removed that rank ceiling with a matched decoy challenge. Independent
+marginal reads ranked the wrong two-event combination first in all 96 blocks,
+even though phased and unlinked arms had identical read/quality multisets.
+Bounded phase rescued the exact truth in the preregistered 72 blocks and left
+the 24 deliberately underpowered blocks at rank 2: four molecules overcame one
+Q10 excess decoy read but not two, while eight overcame both. Every margin
+equaled `P - E*log(27)` exactly; major-only, equal-conflict, unit-mass,
+single-evaluation, local-state, and resource gates all passed. This validates
+joint evidence arbitration without a hard presence threshold. The next
+boundary is multi-coordinate/repeat quotienting. See
+`docs/kmer-sphere-v21x-misranking-rescue-findings.md`.
+
+V21y found and repaired the first multi-coordinate phase quotient defect. V21v
+had split one ambiguous molecule into additive coordinate relations, so a
+two-copy conjunction could outrank either mutually exclusive placement even
+while total molecule mass remained one. V21y now publishes one
+placement-conditioned disjunctive factor per molecule and evaluates it by
+max/OR inside the existing local placement group. Across three independent
+repeat contexts and two technical layouts, asymmetric and symmetric ambiguity
+remained explicit, redundant same-direction molecules did not falsely resolve
+the copy, and two genuinely opposite-geometry molecules uniquely supported the
+both-copy truth. All 25 gates passed; local space was 16, placement assignments
+four, queue 11, and V21w/V21x exact results were unchanged. See
+`docs/kmer-sphere-v21y-multicoordinate-phase-findings.md`.

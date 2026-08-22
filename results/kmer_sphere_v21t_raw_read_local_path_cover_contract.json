@@ -1,0 +1,71 @@
+{
+  "algorithm_boundary": {
+    "candidate_free": true,
+    "global_path_cartesian_product_materialized": false,
+    "ordered_partial_pathlets_joined_by": [
+      "coordinate_overlap",
+      "one_kmer_sphere_shift"
+    ],
+    "production_caller_changed": false,
+    "reference_candidate_count": 0,
+    "single_read_full_factor_required": false,
+    "truth_used_only_post_hoc": true
+  },
+  "expected_fully_truth_edge_observable_cells": 10,
+  "expected_no_target_cells": 18,
+  "expected_substitution_cells": 6,
+  "expected_two_strain_cells": 18,
+  "experiment": "v21t_raw_read_ordered_local_path_cover",
+  "gates": {
+    "maximum_cell_runtime_seconds": 0.25,
+    "maximum_kbest_separator_entries_per_cell": 512,
+    "maximum_no_target_truth_like_topk": 0,
+    "maximum_path_cover_states_per_cell": 64,
+    "maximum_peak_rss_gib": 2.0,
+    "minimum_observable_truth_retained": 10,
+    "minimum_substitution_truth_retained": 6
+  },
+  "geometry": "gapped_narrow",
+  "inference_class": "revealed_development_engineering_replay_not_qualification",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/120",
+  "outcome_visibility": {
+    "independent_confirmation_claimed": false,
+    "qualification_claimed": false,
+    "targeted_v21t_substitution_debugging_seen": true,
+    "v21r_observability_seen": true
+  },
+  "path_carrier": {
+    "kmer": 20,
+    "maximum_filter_states": 200000,
+    "maximum_insert_z": 5.0,
+    "maximum_local_alternatives": 128,
+    "maximum_local_factor_subsets": 4096,
+    "maximum_pair_null_fraction": 0.2,
+    "maximum_pair_witnesses": 256,
+    "maximum_paired_alternatives": 512,
+    "minimum_edge_read_support": 2,
+    "minimum_pair_constraints_per_alternative": 2,
+    "minimum_segment_nodes": 8,
+    "path_end": 480,
+    "path_start": 120
+  },
+  "sample_types": [
+    "two_strain",
+    "matched_major_only"
+  ],
+  "schema_version": 1,
+  "source_artifact_sha256": {
+    "docs/kmer-sphere-v21t-raw-read-local-path-cover-preregistration.md": "1526d84fb1a1536508cafa877c67adb1c32223c490322da6bea9f24aaa637fd8",
+    "helixatlas_path/local_complexity_audit.py": "0521113402d885d941e6a09d92464646f7ade6b4820fed321792335bfe33293d",
+    "helixatlas_path/local_equivalence_merger.py": "8d8f1ee02a77eee57ed860ea9fb8e877860f12ca29b55fb0a29fc93da96d60bf",
+    "helixatlas_path/local_topk_inference.py": "2a052846ee000f6754c55fef890fec3ec3aa1ab81148e5e3b3b652810e4715ed",
+    "helixatlas_path/raw_read_soft_factors.py": "6503aa98dd1e31e5d01adc8738e356ec649ce46ae00f7289b0bf94444ae35544",
+    "results/kmer_sphere_v21r_matched_seed_e0_observability.json": "c26d8978c2afc745491f4f2107f843e71fa30d74ea4436299da3a2302a0601a2",
+    "results/kmer_sphere_v21r_matched_seed_e0_observability_contract.json": "ef2388f2ab349dfe72250b555169c2deec2842c624dbacb2843bf81010a1b74a"
+  },
+  "source_experiment": "results/kmer_sphere_v21r_matched_seed_e0_observability.json",
+  "status": "frozen_engineering_replay_after_targeted_debugging",
+  "stopping_rule": "publish all 18 positive and 18 matched-major-only cells; do not reinterpret incomplete truth-edge cells as sensitivity failures or promote this revealed-development replay to qualification",
+  "technical_seed": 2026082103,
+  "top_k_per_local_block": 8
+}

@@ -1,0 +1,3949 @@
+{
+  "biological_qualification_claimed": false,
+  "checks": {
+    "compound_unresolved_preserves_ambiguity_without_auto_biological_label": true,
+    "extraction_unresolved_preserves_local_factor": true,
+    "neutral_pair_preserves_local_factor": true,
+    "no_global_cartesian_product_materialized": true,
+    "oracle_has_no_biological_hard_threshold": true,
+    "source_artifacts_unchanged": true,
+    "upstream_deleted_hypotheses_are_reported_not_claimed_recovered": true
+  },
+  "compound_unresolved_shadows": [
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_substitution:gapped_wide:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "3779eaf7ce3bfe8ea149a1c2892f8986994dac8c2bfbee0c2abbfdfbc550d731"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_substitution:gapped_wide:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "a6b1629088c72d4c8805de36e818d48918229fa3e832eb19d8984395bbc7c5a6"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_substitution:gapped_narrow:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "6c77e6f320a91986d1d4c97c53270f963e6ff3677a2649f9e2b84c7283fff176"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_substitution:gapped_narrow:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "2aca1ea971ac05861618ef233a338fbbd9ed59e195198171ee158d2c780bcf47"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_substitution:gapped_narrow:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "8589510fca4cb4c792d5b42818e0a7812b7afbb9f8c0aa0bb5c659269e19703a"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_substitution:gapped_narrow:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "e6472d3231da4e5a498b58e3a50dab13c39b18da70de7793984123658a9e0e3d"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_donor_segment:gapped_wide:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "e68adf7ce30b66187198b111aa5cd527deb1a2dbd2f8b380e41bf2f5939c770e"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_donor_segment:gapped_wide:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "264315b474bf03484cd619b2e5cde741fb394e3ab3db743e2f9d0a84e49f19de"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_wide:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "79a5a3040fd975dc8e77796e6331492c1cfda87e3739b1ef42ea0e7c89a22170"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_wide:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "e7d41676a74eb6c9130212ce04ddf061fe552083dd80cde376cf9ed1df372cd9"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_tandem_repeat:gapped_narrow:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "72734f71eaf66353874cd22180e87a47145dddb01c9d40fdaa078b8cc5e39a1d"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_tandem_repeat:gapped_narrow:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "a00287245a9dd077a08960cf536ee174a9419aa1f2d38b268de6a6fbccd61767"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_tandem_repeat:gapped_wide:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "a34206898352a8adb82e7a4c9d314d4191b663457737661cddbcbad5c1b2bc38"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_tandem_repeat:gapped_wide:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "8ed94da3f9156bf4d6d35952f8f06eac56229668f01093da776854f80bd490dd"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_substitution:gapped_narrow:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "211a7b287588cc643c420845e2f4e9e70bce5771376d30ac02f90596b68da4b6"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_substitution:gapped_narrow:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "dfc5e654a79fb0337af462ca29865ed2af96657fc7e4401d1e64aecdb8516147"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_narrow:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "dce40d780f0b4855f921aa2e51cffee9f559d8b0526aac770b87df1944b5a4b3"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_narrow:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "96f2da8fe7fd711cc57bd01f9241ed0ef5f81092e446355e2a88344e92941ed1"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_substitution:gapped_wide:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "3d4d6a3d333830314d9ba45ded27d2e5b59bc6320891478999c36beb943b7a53"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_substitution:gapped_wide:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "5eda5b3cc81c549a4193f7ee4f58cab686fc462687b903239315c99160d79409"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_donor_segment:gapped_wide:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "47de049c1033253e53771493e96e19327f960093add6471815f788890d856f44"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_donor_segment:gapped_wide:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "1ec385da7975880a1cbb64da5fd1911eca88a6818c1bfacd4c038fb1990a2658"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_substitution:gapped_wide:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "8ee27dc1f9c889128a2c77229d66b764e341101ca37c54cb58bd63aaa4d86e13"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_substitution:gapped_wide:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "5b9029471a9305d5b4efa179eb701d283d9d32cfcadc8fd67f5bb83523175d3b"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_substitution:gapped_wide:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "8d4d414d6c254ef475f83c0d936dd1be480e40bb81d50c5d4dabc427c852f418"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_substitution:gapped_wide:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "ad33c3267eef771c3df54ac5a3f38ee85d20142a968d05f146ee893e5d5a774b"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_wide:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "564c8ad9da87e47b9d63b8b8c791d8b847ab5db70f0dc25fbbd0cc615024f6ea"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_wide:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "34afaa65fc109e19c9caf05d447e7e6bb702d2e70c6ebe27b9931f20df662c6e"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_donor_segment:gapped_narrow:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "ff89ee2c4c7f3b06476932a4d05e91d82e75c17625e9694bae3dce9aec7fe89b"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_donor_segment:gapped_narrow:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "069158c4bac64d7155b71b3ed7fa31f1b48945bd31b0d9d0b931aa54a054010b"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_donor_segment:gapped_wide:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "8a7f85b7637d40b6737b663bb813e7687f8c081b7ef3ff07d8ff47786d51a5b0"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_donor_segment:gapped_wide:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "96f03dfc00fc14fc402ea66cc4df21f31350226f2287c2620dda2dcb863db867"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_tandem_repeat:gapped_wide:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "cf0d44e67a4335546e5da53381a67f092ad0869e4d5ff1a05e7377840837bbfc"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_tandem_repeat:gapped_wide:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "8315b41b1eef7dedef58ecd9fc259f6ab1daf598e1123aadb7d4f822fc0ec1a7"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_substitution:gapped_wide:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "a225ab2782884b924fba62288f122deb58649eab1b9d2386dad6cb88bb8048d1"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_substitution:gapped_wide:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "3657785f6caf4dfda92c507284480ac1e23a81f5b6c054846ca1f88a3c1cfec5"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_donor_segment:gapped_wide:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "3552b1e7c330abed0d87ae05e1278a0533079ccc1943572071062852788bb7a1"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_donor_segment:gapped_wide:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "0000b51d4bcb7f30d4dac408954fc53e29ee76f97f25c4603dd28777652a2d0a"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_tandem_repeat:gapped_narrow:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "d6401f6a44d64a9ed215597ff982564b05f79a2dbc337aadc9a28fb44389069c"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_tandem_repeat:gapped_narrow:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "7cf66f8d41ab0dc42accc56eeaeb9eeec22ff00480d21c6f4197a9661406e78d"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_wide:two_strain:2026082001:correct",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "3832cb84775f176a273a445af168072b5441b7f924ba93887c67a34530b7038c"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 1,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 12,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 12,
+        "unresolved_opinion_count": 1
+      },
+      "biological_state_selected": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_wide:two_strain:2026082001:broken",
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "joint-denoise",
+      "state_posterior": {
+        "library_artifact": 0.16666666666666666,
+        "minor_strain": 0.16666666666666666,
+        "missing_path": 0.16666666666666666,
+        "repeat_ambiguity": 0.16666666666666666,
+        "sequencing_error": 0.16666666666666666,
+        "unresolved": 0.16666666666666666
+      },
+      "state_sha256": "fc3922e41665f4de5d7705494b3c151491011fc9b8d1826698d75ec28226358f"
+    }
+  ],
+  "contract_sha256": "7122652f36aea1c947d0ae0097c1b555bd0ceced124b87a39704c294eaba37b0",
+  "decision": "retain the local merger oracle; next build a raw-read soft-factor adapter because already-deleted E0 hypotheses cannot be recovered by any downstream merger",
+  "experiment": "v21s_local_equivalence_merger_oracle",
+  "extraction_unresolved_shadows": [
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 0,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 2,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 2,
+        "unresolved_opinion_count": 1
+      },
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_narrow:two_strain:2026082001:correct",
+      "input_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "local_factor_posterior_mass": 0.5,
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "extraction",
+      "state_sha256": "2f3ed0bfcdb3c394d647175bb09d22364323fd2512835e44adf1e2bb378472a5"
+    },
+    {
+      "applicability": "unresolved",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 0,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 2,
+        "neutral_opinion_count": 0,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 2,
+        "unresolved_opinion_count": 1
+      },
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_narrow:two_strain:2026082001:broken",
+      "input_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "local_factor_posterior_mass": 0.5,
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "extraction",
+      "state_sha256": "38c5bdf5283eb81fb78175fb2356a36d23213e6f13e7dcb79b04d41a8a4c8ea2"
+    }
+  ],
+  "inference_class": "revealed_development_architecture_audit_not_biological_qualification",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/119",
+  "paired_neutral_shadows": [
+    {
+      "applicability": "neutral",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 0,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 2,
+        "neutral_opinion_count": 1,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 2,
+        "unresolved_opinion_count": 0
+      },
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_narrow:two_strain:2026082001:correct",
+      "input_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "local_factor_posterior_mass": 0.5,
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "paired-link",
+      "state_sha256": "f83ec6baa5b1e2d2068031ac518916b5f225622c657592a4f6f427a6136d15d8"
+    },
+    {
+      "applicability": "neutral",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 0,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 2,
+        "neutral_opinion_count": 1,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 2,
+        "unresolved_opinion_count": 0
+      },
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_narrow:two_strain:2026082001:broken",
+      "input_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "local_factor_posterior_mass": 0.5,
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "paired-link",
+      "state_sha256": "0bca3b3ba5ff260d101cd4ec7d9cad5ae8853753dcaa623194fca70caf016bc4"
+    },
+    {
+      "applicability": "neutral",
+      "audit": {
+        "biological_hard_thresholds_used": false,
+        "component_count": 1,
+        "event_count": 0,
+        "global_cartesian_product_materialized": false,
+        "informative_opinion_count": 0,
+        "local_group_count": 1,
+        "logical_elimination_count": 0,
+        "logical_relation_exclusion_count": 0,
+        "maximum_local_assignment_count": 2,
+        "neutral_opinion_count": 1,
+        "opinion_count": 1,
+        "rank_pruning_used": false,
+        "refinement_count": 0,
+        "total_materialized_local_assignments": 2,
+        "unresolved_opinion_count": 0
+      },
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_substitution:gapped_wide:two_strain:2026082001:broken",
+      "input_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "local_factor_posterior_mass": 0.5,
+      "local_factor_retained": true,
+      "output_alternatives": [
+        "baseline",
+        "local_factor"
+      ],
+      "plugin": "paired-link",
+      "state_sha256": "62a3d41eb59a6499bb5089e12ca85d2d88081668dada4f56d711306c10503ca8"
+    }
+  ],
+  "passed": true,
+  "production_caller_changed": false,
+  "schema_version": 1,
+  "status": "passed_architecture_oracle",
+  "summary": {
+    "shadow_cases": 47,
+    "shadow_local_factors_retained": 47,
+    "synthetic_software_checks": 8,
+    "v21q_biological_factor_count": 0,
+    "v21q_compatible_factor_low_pair_rows": 3,
+    "v21q_compound_passthrough_factors": 54,
+    "v21q_compound_passthrough_rows": 42,
+    "v21q_extraction_abstention_rows": 2,
+    "v21r_absence_reason_counts": {
+      "incomplete_truth_edge_observation": 11,
+      "missing_path_start_anchor": 12,
+      "no_replicated_specific_factor": 249,
+      "resolution_language_mismatch": 1
+    },
+    "v21r_upstream_information_loss_rows": 273
+  },
+  "upstream_information_loss_rows": [
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_wide:2026082001",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8621700879765396
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_narrow:2026082117",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9736070381231672
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_substitution:gapped_wide:2026082115",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9266862170087976
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_substitution:gapped_wide:2026082104",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9882697947214076
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_wide:2026082117",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.7976539589442815
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_substitution:gapped_wide:2026082115",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8563049853372434
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_narrow:2026082112",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9736070381231672
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_substitution:gapped_narrow:2026082109",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9354838709677419
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_substitution:gapped_narrow:2026082123",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8768328445747801
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_donor_segment:gapped_narrow:2026082114",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9882697947214076
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_donor_segment:gapped_narrow:2026082119",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9501466275659824
+    },
+    {
+      "absence_reason": "resolution_language_mismatch",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_donor_segment:gapped_narrow:2026082109",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 21,
+      "truth_edge_observable_fraction": 1.0
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_tandem_repeat:gapped_narrow:2026082120",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.984375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_donor_segment:gapped_narrow:2026082121",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8680351906158358
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_narrow:2026082110",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9736070381231672
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_donor_segment:gapped_narrow:2026082116",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9706744868035191
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_tandem_repeat:gapped_wide:2026082107",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.971875
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_narrow:2026082106",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9296187683284457
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_narrow:2026082119",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 1.0
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_substitution:gapped_wide:2026082123",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8563049853372434
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_substitution:gapped_narrow:2026082001",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8563049853372434
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_tandem_repeat:gapped_narrow:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8553459119496856
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_donor_segment:gapped_narrow:2026082112",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9736070381231672
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_substitution:gapped_narrow:2026082113",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9882697947214076
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_tandem_repeat:gapped_narrow:2026082116",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.85625
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_narrow:2026082114",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8797653958944281
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_wide:2026082118",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9780564263322884
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_donor_segment:gapped_narrow:2026082117",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9706744868035191
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_narrow:2026082115",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9354838709677419
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_substitution:gapped_narrow:2026082115",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.967741935483871
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_tandem_repeat:gapped_narrow:2026082121",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9591194968553459
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_donor_segment:gapped_wide:2026082115",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9178885630498533
+    },
+    {
+      "absence_reason": "missing_path_start_anchor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_narrow:2026082114",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8299120234604106
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_wide:2026082109",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8005865102639296
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_donor_segment:gapped_narrow:2026082101",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9589442815249267
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_narrow:2026082117",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.7976539589442815
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_tandem_repeat:gapped_wide:2026082115",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.984375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_tandem_repeat:gapped_wide:2026082111",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.884375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_tandem_repeat:gapped_narrow:2026082103",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.996875
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_substitution:gapped_narrow:2026082115",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8563049853372434
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_tandem_repeat:gapped_narrow:2026082116",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.88125
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_tandem_repeat:gapped_narrow:2026082001",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 1.0
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_donor_segment:gapped_wide:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9648093841642229
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_narrow:2026082103",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9843260188087775
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_narrow:2026082118",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.877742946708464
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_narrow:2026082116",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9237536656891495
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_substitution:gapped_narrow:2026082106",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.967741935483871
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_tandem_repeat:gapped_wide:2026082119",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.95
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_donor_segment:gapped_narrow:2026082117",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9824046920821115
+    },
+    {
+      "absence_reason": "missing_path_start_anchor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_narrow:2026082121",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8557993730407524
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_substitution:gapped_narrow:2026082115",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8797653958944281
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_narrow:2026082001",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9941348973607038
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_substitution:gapped_narrow:2026082120",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9912023460410557
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_substitution:gapped_narrow:2026082102",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9120234604105572
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_substitution:gapped_narrow:2026082121",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9765395894428153
+    },
+    {
+      "absence_reason": "incomplete_truth_edge_observation",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_donor_segment:gapped_narrow:2026082113",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 4,
+      "truth_edge_observable_fraction": 0.9970674486803519
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_wide:2026082109",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9467084639498433
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_tandem_repeat:gapped_wide:2026082109",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.975
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_tandem_repeat:gapped_narrow:2026082108",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.94375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_wide:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.873900293255132
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_substitution:gapped_wide:2026082114",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9736070381231672
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_tandem_repeat:gapped_narrow:2026082111",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9
+    },
+    {
+      "absence_reason": "incomplete_truth_edge_observation",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_substitution:gapped_narrow:2026082116",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 21,
+      "truth_edge_observable_fraction": 0.9208211143695014
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_wide:2026082120",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9941348973607038
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_narrow:2026082116",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.987460815047022
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_substitution:gapped_narrow:2026082107",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9530791788856305
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_tandem_repeat:gapped_narrow:2026082118",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.99375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_tandem_repeat:gapped_wide:2026082106",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.984375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_tandem_repeat:gapped_narrow:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.940625
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_donor_segment:gapped_wide:2026082103",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9824046920821115
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_donor_segment:gapped_narrow:2026082115",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9618768328445748
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_wide:2026082119",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9970674486803519
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_wide:2026082101",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9247648902821317
+    },
+    {
+      "absence_reason": "missing_path_start_anchor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_narrow:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9853372434017595
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_narrow:2026082120",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9325513196480938
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_tandem_repeat:gapped_narrow:2026082110",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9308176100628931
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_substitution:gapped_wide:2026082109",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9178885630498533
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_substitution:gapped_narrow:2026082109",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8944281524926686
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_donor_segment:gapped_wide:2026082001",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8035190615835777
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_substitution:gapped_narrow:2026082105",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9706744868035191
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_tandem_repeat:gapped_wide:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.85625
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_narrow:2026082120",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9736070381231672
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_tandem_repeat:gapped_wide:2026082123",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.94375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_tandem_repeat:gapped_narrow:2026082123",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9654088050314465
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_substitution:gapped_narrow:2026082114",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9912023460410557
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_donor_segment:gapped_narrow:2026082113",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9560117302052786
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_narrow:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9120234604105572
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_substitution:gapped_wide:2026082116",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8973607038123167
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_narrow:2026082103",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9882697947214076
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_donor_segment:gapped_narrow:2026082121",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9296187683284457
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_tandem_repeat:gapped_wide:2026082117",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.94375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_narrow:2026082111",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9824046920821115
+    },
+    {
+      "absence_reason": "incomplete_truth_edge_observation",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_narrow:2026082103",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 21,
+      "truth_edge_observable_fraction": 0.967741935483871
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_donor_segment:gapped_narrow:2026082116",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8973607038123167
+    },
+    {
+      "absence_reason": "missing_path_start_anchor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_substitution:gapped_narrow:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9501466275659824
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_tandem_repeat:gapped_narrow:2026082103",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9119496855345912
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_substitution:gapped_wide:2026082001",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9325513196480938
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_tandem_repeat:gapped_wide:2026082110",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.90625
+    },
+    {
+      "absence_reason": "missing_path_start_anchor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_donor_segment:gapped_narrow:2026082110",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9530791788856305
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_wide:2026082121",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8557993730407524
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_tandem_repeat:gapped_narrow:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_tandem_repeat:gapped_wide:2026082121",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.940251572327044
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_substitution:gapped_narrow:2026082117",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9178885630498533
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_tandem_repeat:gapped_narrow:2026082115",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.95625
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_tandem_repeat:gapped_narrow:2026082117",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9875
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_tandem_repeat:gapped_narrow:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.921875
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_narrow:2026082105",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9149560117302052
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_substitution:gapped_wide:2026082001",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9589442815249267
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_donor_segment:gapped_narrow:2026082115",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9589442815249267
+    },
+    {
+      "absence_reason": "incomplete_truth_edge_observation",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_tandem_repeat:gapped_wide:2026082103",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 6,
+      "truth_edge_observable_fraction": 0.9811320754716981
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_donor_segment:gapped_wide:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9853372434017595
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_substitution:gapped_wide:2026082102",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9002932551319648
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_tandem_repeat:gapped_narrow:2026082102",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.940625
+    },
+    {
+      "absence_reason": "incomplete_truth_edge_observation",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_tandem_repeat:gapped_narrow:2026082123",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 4,
+      "truth_edge_observable_fraction": 0.971875
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_tandem_repeat:gapped_wide:2026082107",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.95
+    },
+    {
+      "absence_reason": "missing_path_start_anchor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_tandem_repeat:gapped_narrow:2026082112",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.95625
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_substitution:gapped_narrow:2026082114",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9472140762463344
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_substitution:gapped_narrow:2026082104",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9237536656891495
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_tandem_repeat:gapped_wide:2026082116",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 1.0
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_wide:2026082105",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9237536656891495
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_tandem_repeat:gapped_wide:2026082103",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.984375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_narrow:2026082111",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9296187683284457
+    },
+    {
+      "absence_reason": "incomplete_truth_edge_observation",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_wide:2026082115",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 1,
+      "truth_edge_observable_fraction": 0.9824046920821115
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_narrow:2026082120",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9373040752351097
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_substitution:gapped_wide:2026082104",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9618768328445748
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_donor_segment:gapped_narrow:2026082104",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9589442815249267
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_substitution:gapped_narrow:2026082107",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9501466275659824
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_tandem_repeat:gapped_wide:2026082118",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9465408805031447
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_narrow:2026082114",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9266862170087976
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_donor_segment:gapped_narrow:2026082106",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9354838709677419
+    },
+    {
+      "absence_reason": "incomplete_truth_edge_observation",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_tandem_repeat:gapped_narrow:2026082104",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 18,
+      "truth_edge_observable_fraction": 0.934375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_substitution:gapped_narrow:2026082117",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9266862170087976
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_donor_segment:gapped_narrow:2026082109",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9237536656891495
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_substitution:gapped_wide:2026082104",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 1.0
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_tandem_repeat:gapped_narrow:2026082113",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.94375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_narrow:2026082108",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9560117302052786
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_substitution:gapped_wide:2026082107",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 1.0
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_donor_segment:gapped_wide:2026082103",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8944281524926686
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_wide:2026082106",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9467084639498433
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_narrow:2026082109",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9843260188087775
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_tandem_repeat:gapped_narrow:2026082115",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.94375
+    },
+    {
+      "absence_reason": "missing_path_start_anchor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_tandem_repeat:gapped_wide:2026082117",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.959375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_donor_segment:gapped_narrow:2026082111",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9354838709677419
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_narrow:2026082106",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9717868338557993
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_tandem_repeat:gapped_narrow:2026082106",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.95
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_narrow:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9404388714733543
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_wide:2026082102",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8211143695014663
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_donor_segment:gapped_narrow:2026082103",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8944281524926686
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_wide:2026082120",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9325513196480938
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_donor_segment:gapped_wide:2026082101",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9970674486803519
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_tandem_repeat:gapped_wide:2026082116",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.85625
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_tandem_repeat:gapped_wide:2026082110",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8930817610062893
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_narrow:2026082118",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9824046920821115
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_substitution:gapped_narrow:2026082109",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9442815249266863
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_wide:2026082110",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9882697947214076
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_narrow:2026082119",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9354838709677419
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_tandem_repeat:gapped_wide:2026082115",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.99375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_substitution:gapped_narrow:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9442815249266863
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_donor_segment:gapped_narrow:2026082120",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9706744868035191
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_wide:2026082120",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9002932551319648
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_tandem_repeat:gapped_wide:2026082113",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.965625
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_narrow:2026082001",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.967741935483871
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_substitution:gapped_narrow:2026082116",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9325513196480938
+    },
+    {
+      "absence_reason": "missing_path_start_anchor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_wide:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9325513196480938
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_wide:2026082105",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8563049853372434
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_wide:2026082118",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9882697947214076
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_narrow:2026082102",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8651026392961877
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_donor_segment:gapped_narrow:2026082103",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8651026392961877
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_wide:2026082114",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9765395894428153
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_substitution:gapped_narrow:2026082112",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8563049853372434
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_donor_segment:gapped_wide:2026082113",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8181818181818182
+    },
+    {
+      "absence_reason": "missing_path_start_anchor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_narrow:2026082102",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9002932551319648
+    },
+    {
+      "absence_reason": "missing_path_start_anchor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_donor_segment:gapped_narrow:2026082108",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.967741935483871
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_tandem_repeat:gapped_wide:2026082121",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.86875
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_narrow:2026082109",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8005865102639296
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_narrow:2026082123",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9736070381231672
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_substitution:gapped_narrow:2026082105",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9853372434017595
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_tandem_repeat:gapped_narrow:2026082104",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.98125
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_substitution:gapped_wide:2026082117",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9706744868035191
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_substitution:gapped_narrow:2026082106",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9765395894428153
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_substitution:gapped_narrow:2026082113",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9765395894428153
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_donor_segment:gapped_wide:2026082116",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9442815249266863
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_substitution:gapped_wide:2026082111",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 1.0
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_tandem_repeat:gapped_narrow:2026082116",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9591194968553459
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_substitution:gapped_narrow:2026082001",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.906158357771261
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_wide:2026082102",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8973607038123167
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_substitution:gapped_narrow:2026082106",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8563049853372434
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_narrow:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9266862170087976
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_tandem_repeat:gapped_wide:2026082105",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.990625
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_wide:2026082001",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9530791788856305
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_substitution:gapped_narrow:2026082110",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9266862170087976
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_narrow:2026082113",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9882697947214076
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_wide:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9354838709677419
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_donor_segment:gapped_narrow:2026082107",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9648093841642229
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_substitution:gapped_narrow:2026082111",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9560117302052786
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_tandem_repeat:gapped_narrow:2026082111",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.984375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_tandem_repeat:gapped_narrow:2026082119",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.934375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_substitution:gapped_narrow:2026082111",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9120234604105572
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_donor_segment:gapped_narrow:2026082120",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9120234604105572
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_tandem_repeat:gapped_narrow:2026082111",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9779874213836478
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_narrow:2026082121",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9648093841642229
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_tandem_repeat:gapped_narrow:2026082102",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.99375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_substitution:gapped_narrow:2026082114",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 1.0
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_substitution:gapped_wide:2026082106",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8914956011730205
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_donor_segment:gapped_wide:2026082121",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 1.0
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_tandem_repeat:gapped_narrow:2026082104",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.98125
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_substitution:gapped_narrow:2026082119",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9882697947214076
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_donor_segment:gapped_narrow:2026082113",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9032258064516129
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_substitution:gapped_wide:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9208211143695014
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_tandem_repeat:gapped_narrow:2026082105",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.98125
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_tandem_repeat:gapped_wide:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8867924528301887
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_donor_segment:gapped_wide:2026082101",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8826979472140762
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_donor_segment:gapped_narrow:2026082121",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9384164222873901
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_donor_segment:gapped_wide:2026082118",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9442815249266863
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_substitution:gapped_wide:2026082110",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9472140762463344
+    },
+    {
+      "absence_reason": "incomplete_truth_edge_observation",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_narrow:2026082101",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 17,
+      "truth_edge_observable_fraction": 0.9853372434017595
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_wide:2026082120",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9717868338557993
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_tandem_repeat:gapped_narrow:2026082110",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_substitution:gapped_narrow:2026082104",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.873900293255132
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_narrow:2026082106",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9032258064516129
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_wide:2026082114",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8826979472140762
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_substitution:gapped_narrow:2026082113",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9853372434017595
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_tandem_repeat:gapped_narrow:2026082121",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.94375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_tandem_repeat:gapped_wide:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9875
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_narrow:2026082107",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9970674486803519
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_narrow:2026082118",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9824046920821115
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_donor_segment:gapped_wide:2026082121",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8475073313782991
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_substitution:gapped_narrow:2026082106",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9384164222873901
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_donor_segment:gapped_narrow:2026082117",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9765395894428153
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_narrow:2026082001",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 1.0
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_tandem_repeat:gapped_wide:2026082103",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.984375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_donor_segment:gapped_wide:2026082113",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.906158357771261
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_substitution:gapped_wide:2026082123",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9413489736070382
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_tandem_repeat:gapped_narrow:2026082118",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9465408805031447
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_narrow:2026082101",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9467084639498433
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_substitution:gapped_narrow:2026082115",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9296187683284457
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_tandem_repeat:gapped_narrow:2026082112",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.971875
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_donor_segment:gapped_narrow:2026082101",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9736070381231672
+    },
+    {
+      "absence_reason": "missing_path_start_anchor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_donor_segment:gapped_narrow:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9354838709677419
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_substitution:gapped_narrow:2026082104",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9530791788856305
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_substitution:gapped_narrow:2026082111",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9530791788856305
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_wide:2026082115",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9325513196480938
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_tandem_repeat:gapped_narrow:2026082102",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.959375
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_donor_segment:gapped_narrow:2026082001",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8035190615835777
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_narrow:2026082102",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9811912225705329
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_narrow:2026082104",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9618768328445748
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_narrow:2026082104",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9237536656891495
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_donor_segment:gapped_narrow:2026082110",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9413489736070382
+    },
+    {
+      "absence_reason": "incomplete_truth_edge_observation",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_tandem_repeat:gapped_narrow:2026082001",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 19,
+      "truth_edge_observable_fraction": 0.975
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_wide:2026082116",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9120234604105572
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_substitution:gapped_narrow:2026082111",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9120234604105572
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_donor_segment:gapped_narrow:2026082107",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9794721407624634
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_narrow:2026082105",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8856304985337243
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_tandem_repeat:gapped_narrow:2026082105",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.996875
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_substitution:gapped_narrow:2026082116",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9824046920821115
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_donor_segment:gapped_narrow:2026082110",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9794721407624634
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_donor_segment:gapped_narrow:2026082110",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9208211143695014
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_donor_segment:gapped_narrow:2026082111",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9794721407624634
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_tandem_repeat:gapped_wide:2026082112",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 1.0
+    },
+    {
+      "absence_reason": "incomplete_truth_edge_observation",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_donor_segment:gapped_narrow:2026082123",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 3,
+      "truth_edge_observable_fraction": 0.9882697947214076
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_wide:2026082116",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 1.0
+    },
+    {
+      "absence_reason": "missing_path_start_anchor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000196035.1:GCF_000196035.1_donor_segment:gapped_wide:2026082108",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9853372434017595
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_donor_segment:gapped_narrow:2026082108",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9413489736070382
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000009085.1:GCF_000009085.1_tandem_repeat:gapped_narrow:2026082105",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9780564263322884
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_tandem_repeat:gapped_wide:2026082122",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.940625
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_narrow:2026082120",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9794721407624634
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_donor_segment:gapped_narrow:2026082109",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.8563049853372434
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_donor_segment:gapped_wide:2026082106",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9618768328445748
+    },
+    {
+      "absence_reason": "incomplete_truth_edge_observation",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000006745.1:GCF_000006745.1_substitution:gapped_wide:2026082112",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 21,
+      "truth_edge_observable_fraction": 0.9237536656891495
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_wide:2026082106",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9648093841642229
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_001077675.1:GCF_001077675.1_donor_segment:gapped_narrow:2026082112",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9882697947214076
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000008805.1:GCF_000008805.1_substitution:gapped_narrow:2026082116",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 0.9325513196480938
+    },
+    {
+      "absence_reason": "no_replicated_specific_factor",
+      "biological_recovery_claimed": false,
+      "cell_id": "GCF_000195955.2:GCF_000195955.2_substitution:gapped_narrow:2026082103",
+      "disposition": "upstream_information_loss_not_recoverable_from_derived_artifact",
+      "replicated_specific_edge_count": 0,
+      "truth_edge_observable_fraction": 1.0
+    }
+  ]
+}

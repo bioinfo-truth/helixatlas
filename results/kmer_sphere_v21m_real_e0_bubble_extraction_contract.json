@@ -1,0 +1,131 @@
+{
+  "expected": {
+    "klebsiella_false": {
+      "event_rows": [
+        [
+          349,
+          21,
+          1,
+          2,
+          7,
+          [
+            27,
+            27
+          ]
+        ]
+      ],
+      "supporting_source_labels": [
+        "major:9/R2",
+        "major:15/R2"
+      ]
+    },
+    "salmonella_false": {
+      "event_rows": [
+        [
+          380,
+          21,
+          1,
+          2,
+          6,
+          [
+            27,
+            27
+          ]
+        ]
+      ]
+    },
+    "staphylococcus_positive_component": {
+      "event_rows": [
+        [
+          265,
+          24,
+          24,
+          2,
+          3,
+          [
+            27,
+            27
+          ]
+        ],
+        [
+          292,
+          16,
+          23,
+          2,
+          4,
+          [
+            27,
+            27
+          ]
+        ],
+        [
+          314,
+          1,
+          1,
+          3,
+          4,
+          [
+            27,
+            27,
+            27
+          ]
+        ]
+      ],
+      "joint_likelihood_eligible_event_count": 1,
+      "local_relation_count": 2
+    }
+  },
+  "experiment": "v21m_real_e0_bubble_extraction",
+  "experimental_unit": "frozen local E0 component",
+  "extraction_config": {
+    "fallback_phred": 20,
+    "maximum_events": 3,
+    "maximum_observation_states": 64,
+    "maximum_relations": 2,
+    "minimum_anchor_kmers": 2,
+    "minimum_complete_supporting_reads": 2,
+    "minimum_coordinate_vote_fraction": 1.0,
+    "minimum_offset_vote_fraction": 0.8
+  },
+  "gates": {
+    "compound_events_preserved_outside_v21l": true,
+    "exact_duplicate_invariant": true,
+    "exact_expected_event_rows": true,
+    "exact_false_source_provenance": true,
+    "false_joint_unresolved_without_presence": true,
+    "input_order_invariant": true,
+    "maximum_cell_seconds": 10.0,
+    "maximum_events": 3,
+    "maximum_observation_states": 64,
+    "maximum_peak_rss_gib": 1.0,
+    "maximum_relations": 2,
+    "pair_label_invariant": true,
+    "paths_created": 0,
+    "positive_component_connected": true,
+    "positive_factors_truth_edge_subsets": true,
+    "provenance_break_removes_local_relations": true,
+    "rank_pruning": 0,
+    "reference_candidates": 0,
+    "zero_paired_relation_in_local_cells": true,
+    "zero_unexpected_abstention": true
+  },
+  "inference_class": "outcome_informed_extraction_audit_not_qualification",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/112",
+  "schema_version": 1,
+  "source_artifact_sha256": {
+    "docs/kmer-sphere-v21m-real-e0-bubble-extraction-preregistration.md": "a3143fd7ad18b434c536fc3d1ba4f59a7875a9ee4a838e8568fb3269b7096598",
+    "helixatlas_path/sphere_bubble_extraction.py": "64e2e2e201dee2906ba02b1bea1a39ca378ff5a7197e43bbd09822b6129fd7ad",
+    "helixatlas_path/sphere_joint_denoise.py": "a6ab85df13262713f0b8e6522d931151b78dabd9de9f19a26e9d70e3dc0d7a61",
+    "kmer_sphere_v21m_real_e0_bubble_extraction.py": "1756427e1edae914927c89924709afd42e6b13ef1c9b5aeecfa9568bdd7457c0",
+    "results/kmer_sphere_v21k_failure_attribution.json": "ccf5e1f0443619e4b73e9013bf048cd680b7fc7443d8f37728302a0475f692c8",
+    "results/kmer_sphere_v21k_genome_disjoint_qualification_contract.json": "0d1bd18c527c52be549b49e81383b8f4fbb897a44e045f571ca17196cf930831",
+    "results/kmer_sphere_v21k_genome_disjoint_source_contract.json": "9d768cb75f09a43f3690655a678c0fe81c200d5fce35c497b00c01db10cc55f7"
+  },
+  "status": "frozen_before_extraction_outcomes",
+  "stopping_rule": "run once; any failed gate stops automatic issue continuation; otherwise open the full development replay issue",
+  "target_cells": {
+    "klebsiella_false": "GCF_000240185.1:GCF_000240185.1_substitution:gapped_wide:no_target:2026081920",
+    "salmonella_false": "GCF_000006945.2:GCF_000006945.2_tandem_repeat:gapped_wide:no_target:2026081920",
+    "staphylococcus_positive_component": "GCF_000013425.1:GCF_000013425.1_substitution:gapped_narrow:two_strain:2026081920"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "checks": {
+    "all_nineteen_prior_checks_remain_true": true,
+    "corrected_rss_within_original_gate": true,
+    "immutable_rows_exact": true,
+    "no_extraction_rerun": true,
+    "provenance_cardinality_preserved": true,
+    "provenance_exact_set": true,
+    "rss_uses_byte_branch": true,
+    "v21m_failure_boundary_preserved": true
+  },
+  "contract_sha256": "c7430f0363c4df63b86cbdb747c02cd22f1f9ffe588a94419b24bf981f8ef92c",
+  "corrected_rss_rows": [
+    {
+      "case": "klebsiella_false",
+      "corrected_peak_rss_gib": 0.3784332275390625,
+      "reconstructed_raw_ru_maxrss": 406339584.0,
+      "recorded_v21m_value": 387.515625
+    },
+    {
+      "case": "salmonella_false",
+      "corrected_peak_rss_gib": 0.384063720703125,
+      "reconstructed_raw_ru_maxrss": 412385280.0,
+      "recorded_v21m_value": 393.28125
+    },
+    {
+      "case": "staphylococcus_positive_component",
+      "corrected_peak_rss_gib": 0.3912200927734375,
+      "reconstructed_raw_ru_maxrss": 420069376.0,
+      "recorded_v21m_value": 400.609375
+    }
+  ],
+  "decision": "authorize_full_development_replay_issue",
+  "experiment": "v21m2_audit_representation_repair",
+  "inference_class": "audit_only_repair_not_biological_reanalysis",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/113",
+  "passed": true,
+  "provenance": {
+    "canonical_expected": [
+      "major:15/R2",
+      "major:9/R2"
+    ],
+    "canonical_observed": [
+      "major:15/R2",
+      "major:9/R2"
+    ],
+    "recorded_order": [
+      "major:15/R2",
+      "major:9/R2"
+    ]
+  },
+  "schema_version": 1,
+  "status": "audit_representation_re_evaluation_complete",
+  "v21m_result_sha256": "22b66a6c30d40fe65b2874f242b9464c3710e746cc832220a935edfe5028a9c5"
+}

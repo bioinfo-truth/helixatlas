@@ -1,0 +1,93 @@
+{
+  "schema": "helixatlas.kmer_sphere_v21i_symbolic_path_automaton_pilot.v1",
+  "status": "pilot_pass",
+  "scope": "synthetic_architecture_fixture_only",
+  "issue": 107,
+  "checks": {
+    "pair_independent_e0_hash": true,
+    "read_multiset_state_hash": true,
+    "a_c_has_multiple_explanations": true,
+    "a_b_c_converges_to_one": true,
+    "checkpoint_does_not_expand_graph": true,
+    "narrow_subset_wide_subset_e0": true,
+    "paired_only_cannot_create_h1": true,
+    "opinions_share_e0_revision": true,
+    "merge_is_order_invariant": true,
+    "merge_certifies_subset": true,
+    "merge_does_not_materialize_paths": true,
+    "merge_does_not_expand_graph": true,
+    "million_members_remain_four_states": true,
+    "final_output_is_bounded_stream": true,
+    "reference_candidate_count_zero": true,
+    "rank_pruning_unused": true
+  },
+  "metrics": {
+    "e0_graph_states": 7,
+    "e0_graph_edges": 8,
+    "e0_member_paths": 4,
+    "checkpoint_member_paths": 1,
+    "narrow_member_paths": 1,
+    "wide_member_paths": 4,
+    "dense_graph_states": 4,
+    "dense_member_count_capped": 1000000,
+    "streamed_path_prefix_count": 3,
+    "runtime_seconds": 0.001352416118606925
+  },
+  "hashes": {
+    "e0_membership_sha256": "888241e326e1d4f69bd6f6bd083cebb5741248875378eeba91ba92acd80c5a15",
+    "relinked_e0_membership_sha256": "888241e326e1d4f69bd6f6bd083cebb5741248875378eeba91ba92acd80c5a15",
+    "merged_membership_sha256": "7f61c09ff5d6ad45c03baa541a0aeae6ecb350c2d97784be22c823c647124495"
+  },
+  "paths": {
+    "e0": [
+      "AACCGGTT",
+      "AACCGTT",
+      "AACGGTT",
+      "AACGTT"
+    ],
+    "after_checkpoint": [
+      "AACCGGTT"
+    ],
+    "narrow": [
+      "AACGTT"
+    ],
+    "wide": [
+      "AACCGGTT",
+      "AACCGTT",
+      "AACGGTT",
+      "AACGTT"
+    ],
+    "streamed_prefix": [
+      "ACCCCCCCCCCCCCCCCCCCCCCCT",
+      "ACCCCCCCCCCCCCCCCCCCCCCGT",
+      "ACCCCCCCCCCCCCCCCCCCCCCT"
+    ]
+  },
+  "merge_audit": {
+    "input_membership_sha256": "888241e326e1d4f69bd6f6bd083cebb5741248875378eeba91ba92acd80c5a15",
+    "output_membership_sha256": "7f61c09ff5d6ad45c03baa541a0aeae6ecb350c2d97784be22c823c647124495",
+    "plugin_ids": [
+      "local",
+      "pair"
+    ],
+    "opinion_statuses": [
+      [
+        "local",
+        "compatible"
+      ],
+      [
+        "pair",
+        "compatible"
+      ]
+    ],
+    "output_is_input_subset": true,
+    "graph_state_count_before": 7,
+    "graph_state_count_after": 7,
+    "paths_materialized": false,
+    "compatibility": "compatible"
+  },
+  "heldout_genomes_opened": false,
+  "reference_candidates_used": 0,
+  "rank_pruning_used": false,
+  "promotion_authorized": false
+}
