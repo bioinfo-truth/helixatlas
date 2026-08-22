@@ -41,9 +41,18 @@ class V21bBenchmarkContractTests(unittest.TestCase):
         self.assertIn("realized_insert", excluded)
 
     def test_each_alternate_shares_the_frozen_entrance_and_exit(self) -> None:
-        sequences = {
-            row["accession"]: load_longest(CONTRACT.parent.parent / row["fasta_path"])
+        fasta_paths = {
+            row["accession"]: CONTRACT.parent.parent / row["fasta_path"]
             for row in self.contract["panel"]
+        }
+        missing = tuple(path for path in fasta_paths.values() if not path.is_file())
+        if missing:
+            self.skipTest(
+                "requires the materialized V21b FASTA panel "
+                f"({len(missing)}/{len(fasta_paths)} files missing)"
+            )
+        sequences = {
+            accession: load_longest(path) for accession, path in fasta_paths.items()
         }
         start = self.contract["parameters"]["truth_path_start"]
         end = self.contract["parameters"]["truth_path_end"]
