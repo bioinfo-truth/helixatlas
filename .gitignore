@@ -42,3 +42,6 @@ results/kmer_sphere_v5_quick.json
 results/kmer_sphere_v5_quick_candidates.json.gz
 results/kmer_sphere_v5_external_markers.npz
 results/kmer_sphere_v5_training_markers_*.npz
+
+# V21z assembly summary snapshot (hash frozen in selection audit)
+data/v21z/
