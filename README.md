@@ -1492,3 +1492,14 @@ exceeded on Streptomyces (9 > 4). Three of six loci passed the informative
 gate robustly, and all V21w/V21x/V21y regressions stayed exact. The decision is
 `stop_for_algorithm_or_resource_review`; V19 remains the released baseline.
 See `docs/kmer-sphere-v21z-natural-repeat-findings.md`.
+
+A transparent post-outcome diagnostic subsequently found that the runner had
+made realized inserts depend on natural repeat length (`L+90`/`L+80`) instead
+of preserving the frozen 210 bp geometry. Correcting read starts only (same
+panel, gates, pipeline, arms, and reads per arm) restores observability and
+unique informative convergence on all 12 locus/jitter rows. The two surviving
+formal failures are secondary fixture-derived contracts: Streptomyces needs 9
+placements rather than 4 while absolute resources stay tiny, and natural
+carriers do not always make paired-minus-unlinked *total* margin equal exactly
+the one-unit phase weight. Core max/OR phase mass remains bounded and single-
+evaluated. See `docs/kmer-sphere-v21z-geometry-diagnostic-findings.md`.
