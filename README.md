@@ -1503,3 +1503,16 @@ placements rather than 4 while absolute resources stay tiny, and natural
 carriers do not always make paired-minus-unlinked *total* margin equal exactly
 the one-unit phase weight. Core max/OR phase mass remains bounded and single-
 evaluated. See `docs/kmer-sphere-v21z-geometry-diagnostic-findings.md`.
+
+V21z.2 re-froze the same audit on six fresh genomes with the runner geometry
+made an explicit frozen invariant (every informative molecule realizes insert
+210 exactly) and the two non-transferring secondary gates re-derived before
+outcomes (a structural placement bound of 18; a decomposed unique-coordinate
+check). The clean result is still negative: four of 26 gates fail. Natural
+carriers produce internal ambiguity the synthetic fixtures never had —
+major-only arms emit alternate events on three loci with zero designed
+mutation, Wolbachia and Planococcus lose their truth assignment, and unique
+coordinates stay tied on four loci. Per-molecule phase mass and single
+evaluation hold everywhere. This is the genuine natural-repeat boundary for
+the V21y phase mechanism; V19 remains the released baseline. See
+`docs/kmer-sphere-v21z2-natural-repeat-findings.md`.

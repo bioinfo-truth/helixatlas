@@ -73,6 +73,7 @@ _第一版主题索引，不替代 `docs/` 中的完整历史记录_
 | natural-repeat phase audit (frozen design) | [V21z preregistration](../kmer-sphere-v21z-natural-repeat-preregistration.md) |
 | natural-repeat phase audit (outcome) | [V21z findings](../kmer-sphere-v21z-natural-repeat-findings.md) |
 | natural-repeat insert-faithful diagnostic | [V21z geometry diagnostic findings](../kmer-sphere-v21z-geometry-diagnostic-findings.md) |
+| natural-repeat re-freeze (fresh genomes) | [V21z.2 preregistration](../kmer-sphere-v21z2-natural-repeat-preregistration.md)、[V21z.2 findings](../kmer-sphere-v21z2-natural-repeat-findings.md) |
 
 ## ⚠️ 尚未完成的索引工作
 

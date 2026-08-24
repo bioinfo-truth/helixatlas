@@ -53,7 +53,7 @@ _按证据成熟度整理的工作版状态表_
 | 任意局部 bubble 都是目标菌株证据 | major-only、repeat、error controls 多次产生局部 alternatives |
 | paired linkage 能恢复完全未观察的路径 | 文档明确区分 missing observation 与 solver failure |
 | V21y 解决一般 copy number | V21y 只测试受控双拷贝 repeat fixtures |
-| V21y 的全部 fixture-derived gates 可直接迁移到天然 repeats | V21z 原审计 4 门失败；几何修正后核心 informative 机制 12/12 收敛，但 placement≤4 与 total-margin=+1 两个二级契约仍不迁移 |
+| V21y 的全部 fixture-derived gates 与 phase 机制可直接迁移到天然 repeats | V21z.2 用新基因组 + 正确几何 + 重新推的门仍失败 4/26：天然 carrier 内部歧义导致 major-only alternate events、truth 缺失与非唯一 |
 | sphere-flow 优于成熟 aligner 或 assembler | 尚无完成的外部统一 benchmark |
 | 稀疏 sphere 已实现低于 FASTQ 的存储成本 | V20R 是 fidelity-first baseline，派生 indexes 当前更大 |
 | 当前 solver 已能求通用最少 genome 组合 | 仍是待实现和资格验证的目标模型 |

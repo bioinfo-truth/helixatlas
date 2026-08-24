@@ -45,3 +45,6 @@ results/kmer_sphere_v5_training_markers_*.npz
 
 # V21z assembly summary snapshot (hash frozen in selection audit)
 data/v21z/
+
+# V21z.2 assembly summary snapshot
+data/v21z2/
