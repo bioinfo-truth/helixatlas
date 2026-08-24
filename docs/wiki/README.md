@@ -70,7 +70,7 @@ flowchart LR
 - V21 系列是局部路径、等价类和 fragment 联合证据的研究线
 - V21 的多次开发机制通过不等于生产资格通过
 - 最新完成的 V21y 是受控重复表示审计，不是一般 copy-number 或生产资格验证
-- V21z 原冻结审计 4/26 gates 失败；透明 insert-faithful 诊断恢复全部 12/12 informative rows，仅两个二级 fixture-derived gates 仍不迁移；非资格验证
+- V21z.2 用 6 个新基因组重新冻结：正确几何 + 重新推的门仍失败 4/26，暴露天然 carrier 内部歧义这一真实表示边界；非资格验证
 - Wiki 中的目标推断模型是校准后的项目意图，不代表当前代码已经实现或验证
 
 ## 🔄 维护规则
