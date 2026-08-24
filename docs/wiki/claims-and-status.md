@@ -53,7 +53,7 @@ _按证据成熟度整理的工作版状态表_
 | 任意局部 bubble 都是目标菌株证据 | major-only、repeat、error controls 多次产生局部 alternatives |
 | paired linkage 能恢复完全未观察的路径 | 文档明确区分 missing observation 与 solver failure |
 | V21y 解决一般 copy number | V21y 只测试受控双拷贝 repeat fixtures |
-| V21y quotient 语义可直接迁移到天然 repeats | V21z 4 个冻结 gates 失败（天然额外事件、相位收敛、placement 资源） |
+| V21y 的全部 fixture-derived gates 可直接迁移到天然 repeats | V21z 原审计 4 门失败；几何修正后核心 informative 机制 12/12 收敛，但 placement≤4 与 total-margin=+1 两个二级契约仍不迁移 |
 | sphere-flow 优于成熟 aligner 或 assembler | 尚无完成的外部统一 benchmark |
 | 稀疏 sphere 已实现低于 FASTQ 的存储成本 | V20R 是 fidelity-first baseline，派生 indexes 当前更大 |
 | 当前 solver 已能求通用最少 genome 组合 | 仍是待实现和资格验证的目标模型 |
@@ -84,7 +84,7 @@ V19 当前生产契约为：
 - V21w 验证每个 phase-informative fragment 的线性 margin contribution
 - V21x 在预注册条件下救回 72/96 个被 marginal evidence 误排的 truth combinations
 - V21y 在文档记录的 carrier-boundary fixture amendment 后完成 accepted replay，修复 multi-coordinate fragment phase quotient defect，25 个开发与回归 gates 通过
-- V21z 天然重复压力审计已完成（[Issue #126](https://github.com/bioinfo-truth/helixatlas/issues/126)）：4/26 冻结 gates 失败——Psychrobacillus 与 Cutibacterium(jitter 0) 出现天然额外 path events 导致 truth 缺失、Chondrinema 相位收敛失败（truth rank 2 三向并列）、Streptomyces placement 分配 9 > 冻结 4；decision 为 stop_for_algorithm_or_resource_review；非资格验证，V19 基线不变
+- V21z 原冻结审计 4/26 gates 失败；透明 post-outcome 诊断发现 runner 的 realized insert 随 repeat length 变为 L+90/L+80。仅修正 read starts、保持 panel/gates/pipeline 不变后，observability 与 informative convergence 两门恢复，12/12 informative rows 全部 truth rank 1 且唯一。placement 分配 9 > 冻结 4 与 unique total-margin 必须恰为 +1 两个二级契约仍失败；核心 max/OR phase mass 保持 ≤1、单次求值；非资格验证，V19 基线不变
 
 ## ⚠️ 当前主要风险
 
