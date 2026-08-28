@@ -1,0 +1,177 @@
+{
+  "experiment": "v22_event_classification_probe",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/126",
+  "qualification_claimed": false,
+  "rows": [
+    {
+      "accession": "GCF_030295935.1",
+      "events": {
+        "e1": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 2,
+          "position": 222
+        },
+        "e2": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 3,
+          "position": 322
+        },
+        "e3": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 2,
+          "position": 882
+        },
+        "e4": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 3,
+          "position": 982
+        }
+      },
+      "multi_coordinate_event_count": 4,
+      "repeat_length": 192,
+      "spacer_length": 468
+    },
+    {
+      "accession": "GCF_000022565.1",
+      "events": {
+        "e1": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 2,
+          "position": 153
+        },
+        "e2": {
+          "kind": "unique_coordinate_variant",
+          "max_overlap_multiplicity": 1,
+          "position": 253
+        },
+        "e3": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 2,
+          "position": 647
+        },
+        "e4": {
+          "kind": "unique_coordinate_variant",
+          "max_overlap_multiplicity": 1,
+          "position": 747
+        }
+      },
+      "multi_coordinate_event_count": 2,
+      "repeat_length": 123,
+      "spacer_length": 371
+    },
+    {
+      "accession": "GCF_037482225.1",
+      "events": {
+        "e1": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 2,
+          "position": 319
+        },
+        "e2": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 2,
+          "position": 419
+        },
+        "e3": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 2,
+          "position": 974
+        },
+        "e4": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 2,
+          "position": 1074
+        }
+      },
+      "multi_coordinate_event_count": 4,
+      "repeat_length": 289,
+      "spacer_length": 366
+    },
+    {
+      "accession": "GCF_947251945.1",
+      "events": {
+        "e1": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 2,
+          "position": 173
+        },
+        "e2": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 2,
+          "position": 273
+        },
+        "e3": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 2,
+          "position": 920
+        },
+        "e4": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 2,
+          "position": 1020
+        }
+      },
+      "multi_coordinate_event_count": 4,
+      "repeat_length": 143,
+      "spacer_length": 604
+    },
+    {
+      "accession": "GCF_014524565.1",
+      "events": {
+        "e1": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 2,
+          "position": 158
+        },
+        "e2": {
+          "kind": "unique_coordinate_variant",
+          "max_overlap_multiplicity": 1,
+          "position": 258
+        },
+        "e3": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 2,
+          "position": 812
+        },
+        "e4": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 3,
+          "position": 912
+        }
+      },
+      "multi_coordinate_event_count": 3,
+      "repeat_length": 128,
+      "spacer_length": 526
+    },
+    {
+      "accession": "GCF_001687625.2",
+      "events": {
+        "e1": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 3,
+          "position": 161
+        },
+        "e2": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 2,
+          "position": 261
+        },
+        "e3": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 3,
+          "position": 377
+        },
+        "e4": {
+          "kind": "multi_coordinate_variant",
+          "max_overlap_multiplicity": 2,
+          "position": 477
+        }
+      },
+      "multi_coordinate_event_count": 4,
+      "repeat_length": 131,
+      "spacer_length": 85
+    }
+  ],
+  "source_contract_sha256": "dce0e21fb01ad7edcdafe8cdae53a6d7373fe69b5783cf88708792075af42543",
+  "status": "diagnostic"
+}
