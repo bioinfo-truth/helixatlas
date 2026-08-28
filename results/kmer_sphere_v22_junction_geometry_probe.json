@@ -1,0 +1,82 @@
+{
+  "conclusion_key": "one junction fragment resolves placement with insert-geometry LLR proportional to (copy separation)^2; multiplicity counting still needs depth, but placement and copy-existence do not",
+  "experiment": "v22_junction_geometry_probe",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/126",
+  "qualification_claimed": false,
+  "rows": [
+    {
+      "accession": "GCF_030295935.1",
+      "context_length": 1112,
+      "copy2_relative": 760,
+      "far_insert_llr": 2178.0,
+      "far_placement_resolved_by_one_fragment": true,
+      "far_wrong_insert_bp": 870,
+      "near_placement": "impossible",
+      "near_wrong_insert_bp": -450,
+      "repeat_length": 192,
+      "uniform_depth_to_sample_one_junction_fragment": 5.0
+    },
+    {
+      "accession": "GCF_000022565.1",
+      "context_length": 877,
+      "copy2_relative": 594,
+      "far_insert_llr": 1220.18,
+      "far_placement_resolved_by_one_fragment": true,
+      "far_wrong_insert_bp": 704,
+      "near_placement": "impossible",
+      "near_wrong_insert_bp": -284,
+      "repeat_length": 123,
+      "uniform_depth_to_sample_one_junction_fragment": 5.0
+    },
+    {
+      "accession": "GCF_037482225.1",
+      "context_length": 1204,
+      "copy2_relative": 755,
+      "far_insert_llr": 2145.125,
+      "far_placement_resolved_by_one_fragment": true,
+      "far_wrong_insert_bp": 865,
+      "near_placement": "impossible",
+      "near_wrong_insert_bp": -445,
+      "repeat_length": 289,
+      "uniform_depth_to_sample_one_junction_fragment": 5.0
+    },
+    {
+      "accession": "GCF_947251945.1",
+      "context_length": 1150,
+      "copy2_relative": 847,
+      "far_insert_llr": 2790.045,
+      "far_placement_resolved_by_one_fragment": true,
+      "far_wrong_insert_bp": 957,
+      "near_placement": "impossible",
+      "near_wrong_insert_bp": -537,
+      "repeat_length": 143,
+      "uniform_depth_to_sample_one_junction_fragment": 5.0
+    },
+    {
+      "accession": "GCF_014524565.1",
+      "context_length": 1042,
+      "copy2_relative": 754,
+      "far_insert_llr": 2138.58,
+      "far_placement_resolved_by_one_fragment": true,
+      "far_wrong_insert_bp": 864,
+      "near_placement": "impossible",
+      "near_wrong_insert_bp": -444,
+      "repeat_length": 128,
+      "uniform_depth_to_sample_one_junction_fragment": 5.0
+    },
+    {
+      "accession": "GCF_001687625.2",
+      "context_length": 607,
+      "copy2_relative": 316,
+      "far_insert_llr": 233.28,
+      "far_placement_resolved_by_one_fragment": true,
+      "far_wrong_insert_bp": 426,
+      "near_placement": "impossible",
+      "near_wrong_insert_bp": -6,
+      "repeat_length": 131,
+      "uniform_depth_to_sample_one_junction_fragment": 5.0
+    }
+  ],
+  "source_contract_sha256": "dce0e21fb01ad7edcdafe8cdae53a6d7373fe69b5783cf88708792075af42543",
+  "status": "diagnostic"
+}
