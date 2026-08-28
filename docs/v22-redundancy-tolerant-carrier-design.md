@@ -52,11 +52,19 @@ multiplicity m`, and `placement` selects one of the m occurrences.
 
 ### 2.4 Flow multiplicity
 
-Copy multiplicity is also a flow fact: segment coverage / unique-flank
-coverage. The carrier records both the sequence occurrence count and the flow
-ratio; they must agree within a frozen tolerance. This is what turns "same
-k-mer appears twice" into "there are two copies", and it is independent of
-the sequence-level index.
+Copy multiplicity is also a flow fact, measured on the **collapsed sequence
+graph** (per distinct k-mer/edge read-traversal count), not on per-coordinate
+coverage. Two identical copies collapse to one k-mer/edge; its traversal flow
+is the sum over reads covering either copy, so flow(duplicated k-mer) /
+flow(unique k-mer) recovers the copy multiplicity. Per-coordinate coverage is
+the wrong (lifted) quantity: each copy then carries only the per-copy depth,
+so the ratio is ~1 regardless of copy count.
+
+The carrier records both the sequence occurrence count and the collapsed-flow
+ratio; they must agree within a frozen, depth-aware tolerance. Prototype:
+5/6 natural carriers round correctly at depth >=10-20; a compact locus (short
+spacer) mis-rounds because close occurrences overlap within one read, an edge
+case the tolerance must handle explicitly.
 
 ## 3. Algorithm: three-way event classification
 
