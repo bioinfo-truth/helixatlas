@@ -1,0 +1,207 @@
+{
+  "experiment": "v22_oriented_ambiguity_probe",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/126",
+  "qualification_claimed": false,
+  "rows": [
+    {
+      "accession": "GCF_030295935.1",
+      "carrier": {
+        "any_reverse_complement_match": 0.0,
+        "counts": {
+          "cross_strand": 0,
+          "direct": 561,
+          "inverted": 0,
+          "palindromic": 0,
+          "unique": 532
+        },
+        "direct_repeat": 0.513266,
+        "inverted_partner": 0.0,
+        "palindromic": 0.0,
+        "total": 1093,
+        "unique_both_strands": 0.486734
+      },
+      "genome_background": {
+        "any_reverse_complement_match": 0.01018,
+        "counts": {
+          "cross_strand": 38484,
+          "direct": 49844,
+          "inverted": 9108,
+          "palindromic": 51,
+          "unique": 3721269
+        },
+        "direct_repeat": 0.013185,
+        "inverted_partner": 0.002409,
+        "palindromic": 1.3e-05,
+        "total": 3780221,
+        "unique_both_strands": 0.984405
+      }
+    },
+    {
+      "accession": "GCF_000022565.1",
+      "carrier": {
+        "any_reverse_complement_match": 0.0,
+        "counts": {
+          "cross_strand": 0,
+          "direct": 311,
+          "inverted": 0,
+          "palindromic": 0,
+          "unique": 547
+        },
+        "direct_repeat": 0.362471,
+        "inverted_partner": 0.0,
+        "palindromic": 0.0,
+        "total": 858,
+        "unique_both_strands": 0.637529
+      },
+      "genome_background": {
+        "any_reverse_complement_match": 0.006834,
+        "counts": {
+          "cross_strand": 28022,
+          "direct": 17094,
+          "inverted": 19002,
+          "palindromic": 29,
+          "unique": 4064507
+        },
+        "direct_repeat": 0.004169,
+        "inverted_partner": 0.004634,
+        "palindromic": 7e-06,
+        "total": 4100603,
+        "unique_both_strands": 0.991197
+      }
+    },
+    {
+      "accession": "GCF_037482225.1",
+      "carrier": {
+        "any_reverse_complement_match": 0.0,
+        "counts": {
+          "cross_strand": 0,
+          "direct": 837,
+          "inverted": 0,
+          "palindromic": 0,
+          "unique": 348
+        },
+        "direct_repeat": 0.706329,
+        "inverted_partner": 0.0,
+        "palindromic": 0.0,
+        "total": 1185,
+        "unique_both_strands": 0.293671
+      },
+      "genome_background": {
+        "any_reverse_complement_match": 0.002195,
+        "counts": {
+          "cross_strand": 1816,
+          "direct": 6042,
+          "inverted": 1654,
+          "palindromic": 13,
+          "unique": 819453
+        },
+        "direct_repeat": 0.007305,
+        "inverted_partner": 0.002,
+        "palindromic": 1.6e-05,
+        "total": 827149,
+        "unique_both_strands": 0.990696
+      }
+    },
+    {
+      "accession": "GCF_947251945.1",
+      "carrier": {
+        "any_reverse_complement_match": 0.0,
+        "counts": {
+          "cross_strand": 0,
+          "direct": 336,
+          "inverted": 0,
+          "palindromic": 0,
+          "unique": 795
+        },
+        "direct_repeat": 0.297082,
+        "inverted_partner": 0.0,
+        "palindromic": 0.0,
+        "total": 1131,
+        "unique_both_strands": 0.702918
+      },
+      "genome_background": {
+        "any_reverse_complement_match": 0.043307,
+        "counts": {
+          "cross_strand": 51336,
+          "direct": 43531,
+          "inverted": 20509,
+          "palindromic": 8,
+          "unique": 1121351
+        },
+        "direct_repeat": 0.036723,
+        "inverted_partner": 0.017301,
+        "palindromic": 7e-06,
+        "total": 1185391,
+        "unique_both_strands": 0.945976
+      }
+    },
+    {
+      "accession": "GCF_014524565.1",
+      "carrier": {
+        "any_reverse_complement_match": 0.224829,
+        "counts": {
+          "cross_strand": 230,
+          "direct": 686,
+          "inverted": 18,
+          "palindromic": 0,
+          "unique": 319
+        },
+        "direct_repeat": 0.670577,
+        "inverted_partner": 0.017595,
+        "palindromic": 0.0,
+        "total": 1023,
+        "unique_both_strands": 0.311828
+      },
+      "genome_background": {
+        "any_reverse_complement_match": 0.001756,
+        "counts": {
+          "cross_strand": 6986,
+          "direct": 47931,
+          "inverted": 2580,
+          "palindromic": 12,
+          "unique": 3928893
+        },
+        "direct_repeat": 0.012045,
+        "inverted_partner": 0.000648,
+        "palindromic": 3e-06,
+        "total": 3979404,
+        "unique_both_strands": 0.987307
+      }
+    },
+    {
+      "accession": "GCF_001687625.2",
+      "carrier": {
+        "any_reverse_complement_match": 0.214286,
+        "counts": {
+          "cross_strand": 126,
+          "direct": 410,
+          "inverted": 0,
+          "palindromic": 0,
+          "unique": 178
+        },
+        "direct_repeat": 0.697279,
+        "inverted_partner": 0.0,
+        "palindromic": 0.0,
+        "total": 588,
+        "unique_both_strands": 0.302721
+      },
+      "genome_background": {
+        "any_reverse_complement_match": 0.001903,
+        "counts": {
+          "cross_strand": 6136,
+          "direct": 14496,
+          "inverted": 3635,
+          "palindromic": 29,
+          "unique": 3205758
+        },
+        "direct_repeat": 0.004496,
+        "inverted_partner": 0.001128,
+        "palindromic": 9e-06,
+        "total": 3223889,
+        "unique_both_strands": 0.994376
+      }
+    }
+  ],
+  "source_contract_sha256": "dce0e21fb01ad7edcdafe8cdae53a6d7373fe69b5783cf88708792075af42543",
+  "status": "diagnostic"
+}
