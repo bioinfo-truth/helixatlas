@@ -121,7 +121,7 @@ of a failed truth assignment.
 
 ## 7. Freeze-before-outcome quantities
 
-1. `m_bound`: maximum multiplicity the classifier may emit (from carrier
+1. `max multiplicity`: maximum multiplicity the classifier may emit (from carrier
    structure, not outcomes).
 2. Event criterion: a sequence variant requires the window's k-mers to be
    multiplicity 1, plus a replication/quality floor.

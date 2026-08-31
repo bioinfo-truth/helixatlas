@@ -101,13 +101,13 @@ placement product; no upstream rescoring; unlinked abstains; redundant
 information never falsely resolves; asymmetric/symmetric ambiguity preserved;
 equal-conflict preserved; V21w/V21x/V21y regressions exact.
 
-**G8 — resource envelope.** `m_bound` (per-locus max multiplicity, 2 or 3),
-placement-network ≤ `2·reads_per_arm·m_bound + 2` (=18), local space ≤ 128,
+**G8 — resource envelope.** `max multiplicity` (per-locus, 2 or 3),
+placement-network ≤ `2·reads_per_arm·max multiplicity + 2` (=18), local space ≤ 128,
 queue ≤ 128, per-arm ≤ 1.0 s, RSS < 2 GiB.
 
 ## 7. Freeze-before-outcome quantities
 
-1. `m_bound` per locus (from the oriented occurrence index).
+1. `max multiplicity` per locus (from the oriented occurrence index).
 2. event criterion: μ=1 + replication/quality floor.
 3. flow tolerance: depth×length-aware, `2·std(R)` rounding guard, interior-unique
    reference.
