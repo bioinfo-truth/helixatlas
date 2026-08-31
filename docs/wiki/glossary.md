@@ -35,7 +35,7 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 | pathlet | sphere 上连续、有方向、可解码且可被多个 reads 共享引用的路径片段 | canonical 切分粒度仍待设计 |
 | pathlet connection | 两个 pathlets 之间的 sequence-compatible、directly observed 或 paired-fragment 关系 | 必须保留连接类型，不能全部压成普通 edge |
 | path cover | 多个兼容 pathlets 对一个局部路径的有序覆盖 | 不应补造未观察的中间序列 |
-| local path alternative | 同一局部边界内一个可行的序列 walk | 不等同于完整 strain haplotype |
+| alternative path | PathLanguage 中的非 major 可行 walk（同一局部边界内，相对 major path） | 不等同于完整 strain haplotype；代码类名 `LocalPathAlternative` |
 | candidate | 被某一阶段显式比较的路径或身份对象 | V21 后期多次尝试减少 reference candidate 依赖 |
 
 ## 📚 等价与推断术语
@@ -50,7 +50,7 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 | `PathLanguage E0`（简称 E0） | paired refinement 之前的初始 PathLanguage | 各历史版本实现细节有变化，需继续校准 |
 | `PathLanguage E1`（简称 E1） | 插件收缩后的 PathLanguage，预期满足 `E1 ⊆ E0` | paired evidence 不应创建 E0 外成员 |
 | `H1` | 文档中用于表示具备 biological-path / presence 条件的输出状态 | 不能简单等同于 Top-K 第一名 |
-| `PathLanguage` | 不可变的"可行 sphere paths 集合 + 证据约束插件"的符号化局部路径结构；推断的主状态 | 当前定义来自 V21f5f 之后的研究线；其初始/收缩阶段为 E0/E1，其成员含 major path |
+| `PathLanguage` | 不可变的"可行 sphere paths 集合 + 证据约束插件"的符号化局部路径结构；推断的主状态 | 当前定义来自 V21f5f 之后的研究线；其初始/收缩阶段为 E0/E1，其成员含 major path 与 alternative path |
 | opinion / plugin | 针对冻结 PathLanguage 发布 hard、soft 或 neutral 约束的证据模块 | 同一 fragment 派生的插件意见必须联合处理，避免重复计权 |
 | relation | 两个局部变量之间的 sparse compatibility score | 可为 neutral，不必硬删除候选 |
 | factor | 对多个变量或 alternatives 的联合兼容性意见 | V21y fragment factor 采用 max/OR 语义 |
