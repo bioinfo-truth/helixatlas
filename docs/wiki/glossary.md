@@ -27,7 +27,7 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 
 | 术语 | 工作定义 | 边界 |
 | --- | --- | --- |
-| major path / band | 局部共享或主导的序列路径 | 不必等同于完整参考菌株 |
+| major path / band | PathLanguage 中的主导/基底路径（read 对照它测分歧） | 不必等同于完整参考菌株 |
 | branch / bubble | 从共享路径分叉并在局部重汇的 alternate path structure | 单个 bubble 不证明 strain identity |
 | anchor | 用于定位或聚合局部证据的序列结构 | 不同版本的 anchor 定义不同 |
 | identity anchor | 经外部或 catalog challenge 后仍支持 neighborhood identity 的局部结构 | V19 使用冻结 anchor/marker 数据库 |
@@ -42,16 +42,16 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 
 | 术语 | 工作定义 | 边界 |
 | --- | --- | --- |
-| placement | 一条 read 对局部 carrier 的一个坐标解释 | 同一 read 的 placements 不是独立证据 |
+| placement | 一条 read 对局部 PathLanguage 的一个坐标解释（具体到哪个 occurrence） | 同一 read 的 placements 不是独立证据 |
 | placement equivalence | 一条 read 的多个兼容坐标 alternatives | 推断可延迟选择或保留多解释 |
 | path equivalence class | 当前 observations、flow 和插件约束无法区分的一组路径解释 | 表示解释空间，不是共享 topology 的同义词 |
 | hypothesis equivalence class | 对当前数据给出同样解释、且具有同样最简 genome 数量的一组 genome/path combinations | 成员不必全部物化 |
 | resolution block | 由 fragment skeleton 的内部、边界和冲突 observations 定义的局部求解范围 | 无直接 linkage 不等于 blocks 来自不同 genomes |
-| `E0` | paired refinement 之前、由局部 read/path evidence 构造的初始路径语言或成员集合 | 各历史版本实现细节有变化，需继续校准 |
-| `E1` | 插件意见和 merge 后的收缩结果，预期满足 `E1 ⊆ E0` | paired evidence 不应创建 E0 外成员 |
+| `PathLanguage E0`（简称 E0） | paired refinement 之前的初始 PathLanguage | 各历史版本实现细节有变化，需继续校准 |
+| `PathLanguage E1`（简称 E1） | 插件收缩后的 PathLanguage，预期满足 `E1 ⊆ E0` | paired evidence 不应创建 E0 外成员 |
 | `H1` | 文档中用于表示具备 biological-path / presence 条件的输出状态 | 不能简单等同于 Top-K 第一名 |
-| `PathLanguage` | 对可行 sphere paths 及其约束的符号化 carrier | 当前定义来自 V21f5f 之后的研究线 |
-| opinion / plugin | 针对冻结 carrier 发布 hard、soft 或 neutral 约束的证据模块 | 同一 fragment 派生的插件意见必须联合处理，避免重复计权 |
+| `PathLanguage` | 不可变的"可行 sphere paths 集合 + 证据约束插件"的符号化 carrier；推断的主状态 | 当前定义来自 V21f5f 之后的研究线；其初始/收缩阶段为 E0/E1，其成员含 major path |
+| opinion / plugin | 针对冻结 PathLanguage 发布 hard、soft 或 neutral 约束的证据模块 | 同一 fragment 派生的插件意见必须联合处理，避免重复计权 |
 | relation | 两个局部变量之间的 sparse compatibility score | 可为 neutral，不必硬删除候选 |
 | factor | 对多个变量或 alternatives 的联合兼容性意见 | V21y fragment factor 采用 max/OR 语义 |
 | genome hypothesis | 能共同解释一组局部 paths、flow 和 fragment skeletons 的 genome-level 解释 | 可以包含 unresolved bridges，不要求完整 assembly |
