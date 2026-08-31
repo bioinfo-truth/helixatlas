@@ -1,8 +1,8 @@
 """V22 feasibility probe: is V21z.2's major-only "alternate event" actually
 placement multiplicity (coordinate ambiguity) rather than a sequence variant?
 
-For each of the six frozen V21z.2 natural carriers this computes the
-genome-wide multiplicity of every carrier 20-mer, rebuilds the major-only
+For each of the six frozen V21z.2 natural loci this computes the
+genome-wide multiplicity of every PathLanguage 20-mer, rebuilds the major-only
 arm's raw-read factor graph, and checks whether every reported path event
 falls on k-mers of multiplicity >= 2.  It is a diagnostic, not a gate or a
 freeze.
@@ -41,7 +41,7 @@ def genome_multiplicity(contigs: list[str]) -> Counter:
 
 
 def carrier_multiplicity(context: str, counts: Counter) -> list[int]:
-    """Per-position multiplicity of each k-mer in the carrier context."""
+    """Per-position multiplicity of each k-mer in the PathLanguage context."""
     return [
         counts[context[start : start + KMER]]
         for start in range(len(context) - KMER + 1)

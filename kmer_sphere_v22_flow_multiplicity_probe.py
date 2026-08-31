@@ -28,7 +28,7 @@ SEEDS = 5
 
 
 def local_multiplicity(context: str) -> Counter:
-    """distinct k-mer -> number of occurrences within the carrier window."""
+    """distinct k-mer -> number of occurrences within the PathLanguage window."""
     return Counter(context[i : i + KMER] for i in range(len(context) - KMER + 1))
 
 

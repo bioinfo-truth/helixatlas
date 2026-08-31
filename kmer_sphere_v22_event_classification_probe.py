@@ -1,10 +1,10 @@
 """V22 prototype: classify the V21z.2 controlled mutation positions by their
-carrier k-mer multiplicity.
+PathLanguage k-mer multiplicity.
 
 Each informative-arm mutation (e1..e4) is either a resolvable unique-coordinate
 variant (every overlapping k-mer has multiplicity 1) or a multi-coordinate
 variant (some overlapping k-mer has multiplicity >=2).  This is the divergence
-disambiguation of the V22 design, applied to the frozen V21z.2 carriers.
+disambiguation of the V22 design, applied to the frozen V21z.2 loci.
 """
 
 from __future__ import annotations

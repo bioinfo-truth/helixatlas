@@ -1,4 +1,4 @@
-# V22 redundancy-tolerant natural-repeat carrier preregistration
+# V22 redundancy-tolerant natural-repeat PathLanguage preregistration
 
 Issue: <https://github.com/bioinfo-truth/helixatlas/issues/126> (design successor
 to the V21z / V21z.2 line)
@@ -8,20 +8,20 @@ owner and are part of the freeze; no outcome has been generated.
 
 ## 1. Question and inference boundary
 
-Does a redundancy-tolerant carrier/event semantics — an oriented occurrence
+Does a redundancy-tolerant PathLanguage/event semantics — an oriented occurrence
 index, a divergence disambiguation, and flow-based copy number —
 correctly represent and resolve natural exact-repeat loci, including the
 fine-grained k-mer redundancy that defeated V21z.2?
 
 This is a **development mechanism audit**, not a qualification and not
 production. A pass means the representation semantics are sound on natural
-carriers; it does not authorize V23, replace V19, or claim general
+loci; it does not authorize V23, replace V19, or claim general
 copy-number/assembly performance.
 
 ## 2. What V22 replaces and why
 
-V21z.2's four failed gates traced to a carrier-level assumption: an aperiodic
-carrier with unique flanks. Natural carriers are 29-70% k-mer redundant
+V21z.2's four failed gates traced to a PathLanguage-level assumption: an aperiodic
+PathLanguage with unique flanks. Natural loci are 29-70% k-mer redundant
 (max multiplicity 3), so:
 
 | V21z.2 failed gate | V22 replacement |
@@ -31,7 +31,7 @@ carrier with unique flanks. Natural carriers are 29-70% k-mer redundant
 | informative_opposite_geometry_converges | junction-geometry placement LLR (one fragment, decisive) |
 | unique_coordinate_phased_truth_unique | unique replacement must be oriented-unique (μ=1 both strands); else declared data-limited |
 
-The frozen design is `docs/v22-redundancy-tolerant-carrier-design.md`. The four
+The frozen design is `docs/v22-redundancy-tolerant-path-language-design.md`. The four
 prototypes (`results/kmer_sphere_v22_*.json`) establish the evidence for every
 gate value below.
 
@@ -44,14 +44,14 @@ gate value below.
   offset)`; a read's placement domain has size equal to its multiplicity.
 - **divergence disambiguation** per mismatch window:
   1. unique-coordinate sequence variant (all window k-mers μ=1);
-  2. placement ambiguity (read equals carrier at some occurrence, μ≥2);
+  2. placement ambiguity (read equals PathLanguage at some occurrence, μ≥2);
   3. multi-coordinate variant (differs from every occurrence, μ≥2).
 - **sphere flow**: sphere per-distinct-k-mer read-traversal
   count, ratioed to the interior-unique reference.
 
 ## 4. Frozen panel
 
-Reuse the six V21z.2 natural carriers (revealed development material). A
+Reuse the six V21z.2 natural loci (revealed development material). A
 future qualification requires a fresh panel; this audit does not.
 
 ## 5. Frozen data generation
@@ -63,7 +63,7 @@ Two arm families:
   chosen by the occurrence index at freeze time: each controlled event is
   placed at a μ=1 position when one exists, and at a μ≥2 position is
   explicitly declared a case-3 (multi-coordinate) event.
-- **B. Flow arms**: tiled reads at frozen depth 20 over the carrier, for
+- **B. Flow arms**: tiled reads at frozen depth 20 over the PathLanguage, for
   copy-number inference. Depth 5 and 10 are also evaluated to verify the
   abstention boundary, but only depth 20 is gated.
 
@@ -75,7 +75,7 @@ depth-3 tiled arm to test realistic low-depth junction sampling.
 
 ## 6. Frozen gates
 
-**G1 — oriented index correctness.** Every carrier k-mer has both `K` and
+**G1 — oriented index correctness.** Every PathLanguage k-mer has both `K` and
 `RC(K)` recorded; palindromic k-mers are tracked separately.
 
 **G2 — major-only sequence-event count = 0.** With no designed mutation, the
@@ -88,7 +88,7 @@ placement domain of size μ, never "absent".
 
 **G4 — junction placement LLR.** For the informative arm, a single
 junction-spanning fragment resolves placement with insert-geometry LLR
-`(copy2_rel − 100)² / 200 ≥ 20` for all six carriers.
+`(copy2_rel − 100)² / 200 ≥ 20` for all six loci.
 
 **G5 — sphere flow → copy number.** At depth 20, sphere flow recovers the
 local copy number for every segment ≥ 24 bp, using the depth×length-aware
@@ -102,7 +102,7 @@ with no such segment has its unique-coordinate arm declared data-limited, not
 failed.
 
 **G7 — retained invariants.** Per-molecule phase mass ≤ 1; factor/relation
-evaluated exactly once; candidate carrier unchanged; no global hypothesis or
+evaluated exactly once; candidate PathLanguage unchanged; no global hypothesis or
 placement product; no upstream rescoring; unlinked abstains; redundant
 information never falsely resolves; asymmetric/symmetric ambiguity preserved;
 equal-conflict preserved; V21w/V21x/V21y regressions exact.

@@ -1,6 +1,6 @@
 """V22 prototype: how low can paired-link + insert geometry push the depth floor?
 
-For each frozen V21z.2 carrier, quantify the insert-geometry log-likelihood
+For each frozen V21z.2 PathLanguage, quantify the insert-geometry log-likelihood
 ratio (LLR) of a single junction fragment between the correct copy placement
 and the wrong one, plus the depth needed to sample that junction at uniform
 coverage.  This isolates placement/copy-existence evidence (low-depth) from

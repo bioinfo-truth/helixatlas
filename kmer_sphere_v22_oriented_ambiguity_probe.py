@@ -1,11 +1,11 @@
-"""V22 prototype: quantify oriented ambiguity classes on natural carriers.
+"""V22 prototype: quantify oriented ambiguity classes on natural loci.
 
-Classifies every carrier 20-mer into:
+Classifies every PathLanguage 20-mer into:
   - palindromic: K == reverse-complement(K)
   - direct-repeat: forward_count(K) >= 2 (same-strand copy)
   - inverted: K != RC(K) and forward_count(K) == 1 and forward_count(RC(K)) >= 1
     (a reverse-complement copy exists elsewhere)
-and reports the frequency of each, both in the carrier and as genome-wide
+and reports the frequency of each, both in the PathLanguage and as genome-wide
 background.  A 20-mer is long enough that these matches are structural, not
 chance (4^-10 for palindromicity; ~5e-6 for a random RC match in a 5 Mbp genome).
 """
