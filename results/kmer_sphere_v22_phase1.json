@@ -1,0 +1,327 @@
+{
+  "checks": {
+    "controlled_events_classified": true,
+    "major_only_sequence_event_count_zero": true,
+    "unique_replacement_oriented_unique": true
+  },
+  "experiment": "v22_phase1_divergence_disambiguation",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/126",
+  "passed": true,
+  "qualification_claimed": false,
+  "rows": [
+    {
+      "accession": "GCF_030295935.1",
+      "per_jitter": [
+        {
+          "event_classes": {
+            "e1": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e2": {
+              "case": 3,
+              "max_multiplicity": 3
+            },
+            "e3": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e4": {
+              "case": 3,
+              "max_multiplicity": 3
+            }
+          },
+          "major_only_sequence_events": 0,
+          "technical_jitter_bp": 0
+        },
+        {
+          "event_classes": {
+            "e1": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e2": {
+              "case": 3,
+              "max_multiplicity": 3
+            },
+            "e3": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e4": {
+              "case": 3,
+              "max_multiplicity": 3
+            }
+          },
+          "major_only_sequence_events": 0,
+          "technical_jitter_bp": 5
+        }
+      ],
+      "repeat_length": 192,
+      "spacer_length": 468,
+      "unique_replacement_oriented_unique": true
+    },
+    {
+      "accession": "GCF_000022565.1",
+      "per_jitter": [
+        {
+          "event_classes": {
+            "e1": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e2": {
+              "case": 1,
+              "max_multiplicity": 1
+            },
+            "e3": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e4": {
+              "case": 1,
+              "max_multiplicity": 1
+            }
+          },
+          "major_only_sequence_events": 0,
+          "technical_jitter_bp": 0
+        },
+        {
+          "event_classes": {
+            "e1": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e2": {
+              "case": 1,
+              "max_multiplicity": 1
+            },
+            "e3": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e4": {
+              "case": 1,
+              "max_multiplicity": 1
+            }
+          },
+          "major_only_sequence_events": 0,
+          "technical_jitter_bp": 5
+        }
+      ],
+      "repeat_length": 123,
+      "spacer_length": 371,
+      "unique_replacement_oriented_unique": true
+    },
+    {
+      "accession": "GCF_037482225.1",
+      "per_jitter": [
+        {
+          "event_classes": {
+            "e1": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e2": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e3": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e4": {
+              "case": 3,
+              "max_multiplicity": 2
+            }
+          },
+          "major_only_sequence_events": 0,
+          "technical_jitter_bp": 0
+        },
+        {
+          "event_classes": {
+            "e1": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e2": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e3": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e4": {
+              "case": 3,
+              "max_multiplicity": 2
+            }
+          },
+          "major_only_sequence_events": 0,
+          "technical_jitter_bp": 5
+        }
+      ],
+      "repeat_length": 289,
+      "spacer_length": 366,
+      "unique_replacement_oriented_unique": true
+    },
+    {
+      "accession": "GCF_947251945.1",
+      "per_jitter": [
+        {
+          "event_classes": {
+            "e1": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e2": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e3": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e4": {
+              "case": 3,
+              "max_multiplicity": 2
+            }
+          },
+          "major_only_sequence_events": 0,
+          "technical_jitter_bp": 0
+        },
+        {
+          "event_classes": {
+            "e1": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e2": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e3": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e4": {
+              "case": 3,
+              "max_multiplicity": 2
+            }
+          },
+          "major_only_sequence_events": 0,
+          "technical_jitter_bp": 5
+        }
+      ],
+      "repeat_length": 143,
+      "spacer_length": 604,
+      "unique_replacement_oriented_unique": true
+    },
+    {
+      "accession": "GCF_014524565.1",
+      "per_jitter": [
+        {
+          "event_classes": {
+            "e1": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e2": {
+              "case": 1,
+              "max_multiplicity": 1
+            },
+            "e3": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e4": {
+              "case": 3,
+              "max_multiplicity": 3
+            }
+          },
+          "major_only_sequence_events": 0,
+          "technical_jitter_bp": 0
+        },
+        {
+          "event_classes": {
+            "e1": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e2": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e3": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e4": {
+              "case": 3,
+              "max_multiplicity": 3
+            }
+          },
+          "major_only_sequence_events": 0,
+          "technical_jitter_bp": 5
+        }
+      ],
+      "repeat_length": 128,
+      "spacer_length": 526,
+      "unique_replacement_oriented_unique": true
+    },
+    {
+      "accession": "GCF_001687625.2",
+      "per_jitter": [
+        {
+          "event_classes": {
+            "e1": {
+              "case": 3,
+              "max_multiplicity": 3
+            },
+            "e2": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e3": {
+              "case": 3,
+              "max_multiplicity": 3
+            },
+            "e4": {
+              "case": 3,
+              "max_multiplicity": 2
+            }
+          },
+          "major_only_sequence_events": 0,
+          "technical_jitter_bp": 0
+        },
+        {
+          "event_classes": {
+            "e1": {
+              "case": 3,
+              "max_multiplicity": 3
+            },
+            "e2": {
+              "case": 3,
+              "max_multiplicity": 2
+            },
+            "e3": {
+              "case": 3,
+              "max_multiplicity": 3
+            },
+            "e4": {
+              "case": 3,
+              "max_multiplicity": 2
+            }
+          },
+          "major_only_sequence_events": 0,
+          "technical_jitter_bp": 5
+        }
+      ],
+      "repeat_length": 131,
+      "spacer_length": 85,
+      "unique_replacement_oriented_unique": true
+    }
+  ],
+  "source_contract_sha256": "dce0e21fb01ad7edcdafe8cdae53a6d7373fe69b5783cf88708792075af42543",
+  "status": "revealed_development_phase1_complete"
+}
