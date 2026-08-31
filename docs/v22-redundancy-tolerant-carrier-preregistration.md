@@ -3,9 +3,8 @@
 Issue: <https://github.com/bioinfo-truth/helixatlas/issues/126> (design successor
 to the V21z / V21z.2 line)
 
-Status: **draft for owner calibration.** Bracketed values are structural
-defaults derived from the frozen prototypes; the owner should confirm or amend
-them before any outcome is generated.
+Status: **frozen before outcomes.** Structural values were confirmed by the
+owner and are part of the freeze; no outcome has been generated.
 
 ## 1. Question and inference boundary
 
@@ -64,9 +63,15 @@ Two arm families:
   chosen by the occurrence index at freeze time: each controlled event is
   placed at a μ=1 position when one exists, and at a μ≥2 position is
   explicitly declared a case-3 (multi-coordinate) event.
-- **B. Flow-multiplicity arms**: tiled reads at frozen depth 20 over the
-  carrier, for copy-count inference. Depth < 20 is also evaluated to measure
-  the abstention boundary, but only depth 20 is gated.
+- **B. Flow arms**: tiled reads at frozen depth 20 over the carrier, for
+  copy-number inference. Depth 5 and 10 are also evaluated to verify the
+  abstention boundary, but only depth 20 is gated.
+
+The two families run as **two sequential phases**: Phase 1 = family A
+(divergence disambiguation + junction placement + phase); Phase 2 = family B
+(sphere flow → copy number), entered only after Phase 1 passes. Phase 1 uses
+deterministic junction placement (no sampling depth); Phase 2 may include a
+depth-3 tiled arm to test realistic low-depth junction sampling.
 
 ## 6. Frozen gates
 
@@ -85,10 +90,11 @@ placement domain of size μ, never "absent".
 junction-spanning fragment resolves placement with insert-geometry LLR
 `(copy2_rel − 100)² / 200 ≥ 20` for all six carriers.
 
-**G5 — sphere flow.** At depth 20, sphere flow recovers the
-local copy number for every segment ≥ 24 bp, using a depth×length-aware
-tolerance `round only when |R−m| > 2·std(R)`; shorter segments or lower depth
-report a multiplicity range (abstain), never a forced wrong integer.
+**G5 — sphere flow → copy number.** At depth 20, sphere flow recovers the
+local copy number for every segment ≥ 24 bp, using the depth×length-aware
+tolerance `round only when |R−m| > 2·std(R)`. At depth 5 and 10, segments where
+`|R−m| ≤ 2·std(R)` must abstain (report a copy-number range), never force a
+wrong integer.
 
 **G6 — unique replacement oriented-unique.** The unique-coordinate control's
 replacement segment is μ=1 in both strands (verified at freeze time); a locus
@@ -101,9 +107,13 @@ placement product; no upstream rescoring; unlinked abstains; redundant
 information never falsely resolves; asymmetric/symmetric ambiguity preserved;
 equal-conflict preserved; V21w/V21x/V21y regressions exact.
 
-**G8 — resource envelope.** `max multiplicity` (per-locus, 2 or 3),
-placement-network ≤ `2·reads_per_arm·max multiplicity + 2` (=18), local space ≤ 128,
-queue ≤ 128, per-arm ≤ 1.0 s, RSS < 2 GiB.
+**G8 — resource envelope.**
+- placement-network ≤ `2 · reads_per_arm · max multiplicity + 2` (reads_per_arm
+  = 4; max multiplicity 2 or 3 → 18 or 26);
+- local space ≤ `2^(max event count)` (max event count = 4 informative / 2
+  single → 16 / 4);
+- queue ≤ `2 · local space`;
+- safety ceilings (not structural): per-arm ≤ 1.0 s, RSS < 2 GiB.
 
 ## 7. Freeze-before-outcome quantities
 
@@ -111,7 +121,8 @@ queue ≤ 128, per-arm ≤ 1.0 s, RSS < 2 GiB.
 2. event criterion: μ=1 + replication/quality floor.
 3. flow tolerance: depth×length-aware, `2·std(R)` rounding guard, interior-unique
    reference.
-4. junction sampling depth: ≥ 3× (≥ 95% chance of one junction fragment).
+4. junction sampling: Phase 1 deterministic (no depth); Phase 2 optional
+   depth-3 tiled arm (≥ 95% chance of one junction fragment).
 5. local bounds: G8 formulas.
 
 ## 8. Stopping rule and amendment
@@ -126,15 +137,15 @@ replay.
 
 - this preregistration;
 - occurrence-index and divergence-disambiguation classifier implementation;
-- flow-multiplicity inference with depth×length tolerance;
+- sphere-flow → copy-number inference with depth×length tolerance;
 - reproducible runner, machine-readable result, targeted and regression tests;
 - findings report.
 
-## 10. Open decisions for owner calibration
+## 10. Resolved decisions
 
-- resource-envelope numbers in G8 (space/queue/time/RSS) — structural defaults
-  `[128 / 128 / 1.0 s / 2 GiB]`;
-- flow-multiplicity gated depth `[20]`;
-- junction sampling depth `[3]`;
-- whether the flow-multiplicity arms and the minimal-molecule arms run in one
-  audit or as two sequential phases.
+- G8 uses structural formulas (placement `2·reads·max multiplicity+2`, space
+  `2^(max event count)`, queue `2·space`) with 1 s / 2 GiB safety ceilings;
+- flow gated depth 20, with depth 5/10 as the abstention boundary;
+- junction sampling is deterministic in Phase 1; an optional depth-3 arm lives
+  in Phase 2;
+- family A and family B run as two sequential phases.
