@@ -10,7 +10,7 @@ them before any outcome is generated.
 ## 1. Question and inference boundary
 
 Does a redundancy-tolerant carrier/event semantics — an oriented occurrence
-index, a three-way event classification, and flow-based copy multiplicity —
+index, a divergence disambiguation, and flow-based copy multiplicity —
 correctly represent and resolve natural exact-repeat loci, including the
 fine-grained k-mer redundancy that defeated V21z.2?
 
@@ -43,7 +43,7 @@ gate value below.
 - **segment decomposition**: maximal runs of equal multiplicity.
 - **occurrence-lifted placement**: `placement = (pathlet, occurrence_index,
   offset)`; a read's placement domain has size equal to its multiplicity.
-- **three-way classification** per mismatch window:
+- **divergence disambiguation** per mismatch window:
   1. unique-coordinate sequence variant (all window k-mers μ=1);
   2. placement ambiguity (read equals carrier at some occurrence, μ≥2);
   3. multi-coordinate variant (differs from every occurrence, μ≥2).
@@ -125,7 +125,7 @@ replay.
 ## 9. Deliverables
 
 - this preregistration;
-- occurrence-index and three-way classifier implementation;
+- occurrence-index and divergence-disambiguation classifier implementation;
 - flow-multiplicity inference with depth×length tolerance;
 - reproducible runner, machine-readable result, targeted and regression tests;
 - findings report.

@@ -3,8 +3,8 @@ carrier k-mer multiplicity.
 
 Each informative-arm mutation (e1..e4) is either a resolvable unique-coordinate
 variant (every overlapping k-mer has multiplicity 1) or a multi-coordinate
-variant (some overlapping k-mer has multiplicity >=2).  This is the three-way
-classification of the V22 design, applied to the frozen V21z.2 carriers.
+variant (some overlapping k-mer has multiplicity >=2).  This is the divergence
+disambiguation of the V22 design, applied to the frozen V21z.2 carriers.
 """
 
 from __future__ import annotations

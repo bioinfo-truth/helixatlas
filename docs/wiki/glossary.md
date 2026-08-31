@@ -84,3 +84,9 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 | `abstain` | 当前输入、状态或证据不允许给出科学结论 |
 | `negative` | 在受支持条件下没有达到报告证据；不排除报告下限以下的存在 |
 | `non_identifiable` | 观测本身不足以区分多个解释 |
+
+## 🔧 V22 冗余容忍语义
+
+| 术语 | 工作定义 | 边界 |
+| --- | --- | --- |
+| divergence disambiguation | 把 read walk 与 PathLanguage 的分歧窗口定性为三类：case-1 唯一坐标变体（窗口 k-mer μ=1）、case-2 placement 歧义（并非真序列分歧，μ≥2）、case-3 多坐标变体（μ≥2 且不同于所有 occurrence） | 取代旧语义里把 placement 歧义当成序列事件的混同；case-2 不进入事件集合 |

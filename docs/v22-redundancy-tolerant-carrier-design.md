@@ -66,7 +66,7 @@ ratio; they must agree within a frozen, depth-aware tolerance. Prototype:
 spacer) mis-rounds because close occurrences overlap within one read, an edge
 case the tolerance must handle explicitly.
 
-## 3. Algorithm: three-way event classification
+## 3. Algorithm: divergence disambiguation
 
 For a read whose walk is placed against the carrier, find each window where
 its walk differs from the carrier walk, then classify by the window's k-mer
