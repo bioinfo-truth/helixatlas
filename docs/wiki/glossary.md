@@ -16,7 +16,7 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 | k-mer | 长度为 `k` 的序列状态 | k-mer identity 本身不包含基因组坐标 |
 | k-mer sphere | 用隐式 k-mer 状态和合法 shifts 预定义 sequence path space，并用 observed walks 表达 read manifold 的 path-valued embedding | 不等于完整无权重图的 shortest-path geometry |
 | universal sphere | 固定 `k` 下所有理论 states 与合法 shifts | 隐式存在，不物化 `4^k` 图 |
-| sphere node | 当前 V20R/V21 语境中的 oriented k-mer 状态 | 早期 Unitig–Bubble 可用 `(k-1)`-mer node 约定 |
+| sphere node | 当前 V20R/V21 语境中的 oriented k-mer 状态：一个节点 = (序列, 链方向)，正链 `K` 与反链 `RC(K)` 是两个不同状态；direct repeat（同链相同）坍缩为同一节点，inverted repeat（互补链）不坍缩 | 早期 Unitig–Bubble 可用 `(k-1)`-mer node 约定 |
 | sphere edge / shift | 相邻 k-mer 之间的一碱基有向滑动 | 不是 Hamming-distance 替换 |
 | sphere walk | read 或序列对应的有序 k-mer 状态序列 | 顺序是表示的一部分 |
 | observed sphere | 只包含样本实际观察到的 nodes、edges 和支持 | 不物化完整 `4^k` 图 |
