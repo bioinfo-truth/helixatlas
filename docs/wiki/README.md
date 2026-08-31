@@ -4,7 +4,7 @@ _历史证据与项目所有者校准共同维护的工作版知识库，版本 
 
 ---
 
-> ⚠️ **状态说明：** 本 Wiki 用于恢复和统一项目语境。`k-mer sphere`、fragment skeleton、flow multiplicity、等价类与最少 genome 假设的核心语义已由项目所有者校准；历史实验结论仍以 preregistration、findings 和发布文档为准，当前尚未逐项对照代码。
+> ⚠️ **状态说明：** 本 Wiki 用于恢复和统一项目语境。`k-mer sphere`、fragment skeleton、sphere flow、等价类与最少 genome 假设的核心语义已由项目所有者校准；历史实验结论仍以 preregistration、findings 和发布文档为准，当前尚未逐项对照代码。
 
 ## 📋 阅读入口
 

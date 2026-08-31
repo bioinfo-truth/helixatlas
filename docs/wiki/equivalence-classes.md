@@ -55,7 +55,7 @@ flowchart LR
 
 ## 📚 最少 genome 组合
 
-先假设 error model 已不足以解释这些 alternatives、每个 block 的两个 paths 都代表需要解释的真实 template paths，并暂时排除同一 genome 内 copy multiplicity。此时两个局部 blocks 各有两个受到支持的 paths：
+先假设 error model 已不足以解释这些 alternatives、每个 block 的两个 paths 都代表需要解释的真实 template paths，并暂时排除同一 genome 内 copy number。此时两个局部 blocks 各有两个受到支持的 paths：
 
 ```text
 Block 1: A / a
@@ -74,7 +74,7 @@ insert-size constraints、连续 read overlap 和一致的 flow ratios 都可以
 
 ## 📊 Copy 与 genome 等价
 
-局部分叉可能表示两个 genomes，也可能表示同一 genome 内两个有 SNV 的 gene copies。flow 模型同时考虑 genome abundance `α` 与整数 copy multiplicity `c`：
+局部分叉可能表示两个 genomes，也可能表示同一 genome 内两个有 SNV 的 gene copies。flow 模型同时考虑 genome abundance `α` 与整数 copy number `c`：
 
 \[
 y_e\approx\sum_j\alpha_j c_{j,e}+\epsilon_e

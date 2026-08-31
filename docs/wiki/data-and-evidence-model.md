@@ -88,7 +88,7 @@ V20R 是 fidelity-first baseline。项目愿景中的稀疏 sphere 进一步希�
 | paired linkage | 哪些 endpoints 属于同一 physical fragment | 对多个兼容 bridges 重复投票 |
 | insert geometry | 哪些 bridge lengths、orientation 和 placements 更相容 | 与 paired linkage 重复视为独立 fragment evidence |
 | flow density | 哪些 paths 具有连续 abundance 与守恒的分流/汇流 | 把 bias-free equality 当成硬事实 |
-| copy multiplicity | 局部整数 coverage change 是否支持同一 genome 多 copy | 任意增加 copies 吸收所有矛盾 |
+| copy number | 局部整数 coverage change 是否支持同一 genome 多 copy | 任意增加 copies 吸收所有矛盾 |
 | fragment phase | 哪些已有 event alternatives 被同一 fragment 连接 | 再次计算两个 reads 的 sequence evidence |
 | multi-locus aggregation | 局部 identity evidence 是否在多个 anchors 上分散出现 | 把单 locus 强信号当成完整身份 |
 | presence barrier | 当前证据是否允许发出 H1/call | 改写 path identity 或掩盖 abstention |
@@ -102,7 +102,7 @@ V20R 是 fidelity-first baseline。项目愿景中的稀疏 sphere 进一步希�
 - 无直接 linkage 的局部 paths 默认进入同一 genome hypothesis，而不是展开 genome Cartesian product
 - 未观察到的 bridge 保持 symbolic 或 unresolved
 - evidence ownership 必须可审计，避免重复计分
-- flow inference 应同时考虑 genome abundance 与整数 copy multiplicity
+- flow inference 应同时考虑 genome abundance 与整数 copy number
 - 输出应保留 `abstain`、`unresolved`、copy/genome ambiguity 或其他多解释状态
 
 ## 🔍 待代码核对
@@ -115,4 +115,4 @@ V20R 是 fidelity-first baseline。项目愿景中的稀疏 sphere 进一步希�
 - Top-K residual 的完整序列化语义
 - pathlet 的 canonical 切分和共享存储结构
 - skeleton boundary 的 read recruitment 与延展规则
-- flow normalization、copy multiplicity 和 minimum-genome solver
+- flow normalization、copy number 和 minimum-genome solver

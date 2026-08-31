@@ -30,7 +30,7 @@ y_e\approx\sum_{j=1}^{K}\alpha_j c_{j,e}+\epsilon_e
 | --- | --- |
 | `K` | genome hypotheses 数量 |
 | `α_j` | genome `j` 的 latent abundance |
-| `c_{j,e}` | genome `j` 在 `e` 上的整数 copy multiplicity |
+| `c_{j,e}` | genome `j` 在 `e` 上的整数 copy number |
 | `ε_e` | sampling、quality、bias 与 error residual |
 
 推断需要同时解释 topology、flow conservation、fragment skeletons 和局部 multiplicity changes。一个分叉先证明存在不同 template paths；它代表新 genome、同一 genome 的多 copy 还是尚未排除的 error，由整个流形上的密度变化与其他约束共同决定。
@@ -44,7 +44,7 @@ y_e\approx\sum_{j=1}^{K}\alpha_j c_{j,e}+\epsilon_e
 | paired linkage | 约束同一 fragment 的 endpoint/pathlet 组合 |
 | insert size | 评估 bridge 长度、orientation 和 placement geometry |
 | flow density | 比较 abundance、分流、汇流和 path continuity |
-| copy multiplicity | 检验局部整数倍 coverage 结构 |
+| copy number | 检验局部整数倍 coverage 结构 |
 | quality/error | 比较 biological path 与 error explanation |
 | repeat context | 保留或细分 repeat-coordinate equivalence |
 
@@ -55,7 +55,7 @@ y_e\approx\sum_{j=1}^{K}\alpha_j c_{j,e}+\epsilon_e
 ```mermaid
 flowchart TB
     accTitle: Minimum Hypothesis Search
-    accDescr: The solver begins with one genome hypothesis, explains compatible flow, and adds a genome only when coherent residual observations cannot be explained by errors or copy multiplicity
+    accDescr: The solver begins with one genome hypothesis, explains compatible flow, and adds a genome only when coherent residual observations cannot be explained by errors or copy number
 
     one_genome(["Start with one genome"]) --> explain_flow["Explain compatible flow"]
     explain_flow --> residual{"Coherent residual remains?"}
@@ -73,7 +73,7 @@ flowchart TB
 
 ## 📚 Short-read 等价组合
 
-先假设 error model 已不足以解释这些 alternatives、每个 block 的两个 paths 都是真实且需要解释的 template paths，并暂时排除同一 genome 内 copy multiplicity。此时两个局部 blocks 各观察到两个 paths：
+先假设 error model 已不足以解释这些 alternatives、每个 block 的两个 paths 都是真实且需要解释的 template paths，并暂时排除同一 genome 内 copy number。此时两个局部 blocks 各观察到两个 paths：
 
 ```text
 Block 1: A / a
@@ -92,7 +92,7 @@ insert-size likelihood、局部 overlap 和一致的 flow ratios 可以减少成
 
 ## 📚 Genome 与 copy 的竞争解释
 
-一个 genome 的两个 gene copies 可以因 SNV 形成局部分叉。此时最少 genome 原则不能忽略 copy multiplicity：
+一个 genome 的两个 gene copies 可以因 SNV 形成局部分叉。此时最少 genome 原则不能忽略 copy number：
 
 ```text
 one genome, two copies

@@ -1,10 +1,10 @@
-"""V22 prototype: infer copy multiplicity from collapsed-graph flow.
+"""V22 prototype: infer copy number from sphere flow.
 
 Measure read-traversal counts per *distinct* k-mer (the collapsed sequence
 graph view), then group distinct k-mers by their local multiplicity and compare
 mean flow to the unique-k-mer reference.  A locally duplicated k-mer is
-traversed by reads covering either copy, so its flow is the copy multiplicity
-times the unique reference.  This is the flow -> copy multiplicity mechanism;
+traversed by reads covering either copy, so its flow is the copy number
+times the unique reference.  This is the flow -> copy number mechanism;
 coordinate-level coverage is the wrong (lifted) quantity and is not used.
 """
 
@@ -51,7 +51,7 @@ def infer_copy_multiplicity(
     flow: Counter = Counter()
     for start in starts:
         read = context[int(start) : int(start) + READ_LENGTH]
-        # count each distinct k-mer once per read (collapsed-graph traversal),
+        # count each distinct k-mer once per read (sphere traversal),
         # so close occurrences are not double-counted within one read.
         for kmer in set(read[i : i + KMER] for i in range(READ_LENGTH - KMER + 1)):
             flow[kmer] += 1
@@ -130,7 +130,7 @@ def run() -> dict:
         "source_contract_sha256": v21z2.v21z.file_sha256(SOURCE_CONTRACT),
         "rows": rows,
         "conclusion_key": (
-            "copy multiplicity is recovered from collapsed-graph read-traversal "
+            "copy number is recovered from sphere read-traversal "
             "flow, not from per-coordinate coverage"
         ),
     }

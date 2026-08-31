@@ -56,7 +56,7 @@ Copy multiplicity is also a flow fact, measured on the **collapsed sequence
 graph** (per distinct k-mer/edge read-traversal count), not on per-coordinate
 coverage. Two identical copies collapse to one k-mer/edge; its traversal flow
 is the sum over reads covering either copy, so flow(duplicated k-mer) /
-flow(unique k-mer) recovers the copy multiplicity. Per-coordinate coverage is
+flow(unique k-mer) recovers the copy number. Per-coordinate coverage is
 the wrong (lifted) quantity: each copy then carries only the per-copy depth,
 so the ratio is ~1 regardless of copy count.
 
@@ -106,7 +106,7 @@ of a failed truth assignment.
 | occurrence index | O(L) build, O(L·m) memory | m bounded |
 | segment decomposition | O(L) | |
 | event classification | O(reads · read length) | O(1) multiplicity lookup |
-| flow multiplicity | O(local bases) | Kirchhoff on acyclic local path |
+| sphere flow | O(local bases) | Kirchhoff on acyclic local path |
 | local Top-K | bounded by local space | space re-derived as function of m |
 | global flow decomposition | out of scope | fragment-skeleton local boundary isolates it |
 

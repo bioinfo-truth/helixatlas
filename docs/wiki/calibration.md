@@ -6,7 +6,7 @@ _记录项目所有者已确认的语义和仍待讨论的设计边界_
 
 ## 🎯 校准目标
 
-第一轮校准先确认项目的概念中心，再逐步进入表示和算法设计。2026-08-21 已完成 `k-mer sphere`、fragment skeleton、flow multiplicity、等价类和最少 genome 假设的第一轮对齐。
+第一轮校准先确认项目的概念中心，再逐步进入表示和算法设计。2026-08-21 已完成 `k-mer sphere`、fragment skeleton、sphere flow、等价类和最少 genome 假设的第一轮对齐。
 
 ## ✅ 已确认的认识
 
@@ -16,7 +16,7 @@ _记录项目所有者已确认的语义和仍待讨论的设计边界_
 4. fragment skeleton 是单个 paired fragment 的路径存在性声明，并定义局部计算边界
 5. 后续 reads 可细化 skeleton 内部、延展边界或提出冲突 path
 6. 最朴素记录由 pathlets、coverage 和 typed pathlet connections 构成
-7. paired linkage、insert size、flow density、copy multiplicity 和其他 constraints 可采用插件形式
+7. paired linkage、insert size、flow density、copy number 和其他 constraints 可采用插件形式
 8. short reads 不应被要求总有一个 fragment 跨越两个 blocks
 9. hypothesis exploration 采用奥卡姆原则，首先最小化 genome 数量
 10. 一个 genome 可以只因一个可信点突变而成为不同 exact-sequence hypothesis
@@ -79,4 +79,5 @@ _记录项目所有者已确认的语义和仍待讨论的设计边界_
 | 日期 | 页面 | 修订内容 | 状态 |
 | --- | --- | --- | --- |
 | 2026-08-20 | 全部 | 从历史文档生成 Wiki `0.1` | 等待所有者校准 |
-| 2026-08-21 | sphere/inference 主题 | 写入 embedding 起点、fragment skeleton、flow multiplicity、等价类和奥卡姆最少 genome 模型 | 所有者已确认核心语义 |
+| 2026-08-21 | sphere/inference 主题 | 写入 embedding 起点、fragment skeleton、sphere flow、等价类和奥卡姆最少 genome 模型 | 所有者已确认核心语义 |
+| 2026-08 | 术语 | `copy multiplicity` → `copy number`；`flow multiplicity` → `sphere flow`；并新增 V22 冗余容忍语义分节（occurrence index、divergence disambiguation、max multiplicity、max event count、occurrence distance 等） | 所有者逐条确认 |

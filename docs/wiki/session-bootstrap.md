@@ -18,7 +18,7 @@ HelixAtlas 不是单一算法。历史文档包含至少三条相互关联但不
 
 项目所有者确认的核心目标是：
 
-> 将 reads 以有方向 paths 投射到隐式 k-mer sphere，在稀疏 observed flow 上用 fragment skeleton 定义局部、可延展的计算问题，并结合 paired linkage、insert size、flow density、copy multiplicity 等约束，以奥卡姆原则求解能够解释 observations 的最少 genome hypothesis combinations。
+> 将 reads 以有方向 paths 投射到隐式 k-mer sphere，在稀疏 observed flow 上用 fragment skeleton 定义局部、可延展的计算问题，并结合 paired linkage、insert size、flow density、copy number 等约束，以奥卡姆原则求解能够解释 observations 的最少 genome hypothesis combinations。
 
 无法被 short reads 区分的组合保留为等价类；系统不要求先完成全基因组 assembly，也不要求总有跨两个 blocks 的直接 linkage。
 
@@ -30,7 +30,7 @@ HelixAtlas 不是单一算法。历史文档包含至少三条相互关联但不
 | point embedding 与 path-valued embedding | 原始设想将 read 映射为点；k-mer sphere 将 read 表示为有方向 walk |
 | fragment skeleton 与全局聚合图 | skeleton 是单个 paired fragment 定义的局部问题边界，不是全部 reads 的扁平 union |
 | k-mer identity 与基因组坐标 | 相同 k-mer 可出现在多个位置 |
-| template path 与 genome identity | 局部分支先证明不同 sequence paths；genome 与多 copy 解释需结合 flow multiplicity |
+| template path 与 genome identity | 局部分支先证明不同 sequence paths；genome 与多 copy 解释需结合 sphere flow |
 | identity 与 presence | 路径“是什么”和样本中“是否存在”是不同问题 |
 | observable 与 recoverable | 未被 reads 观察到的真值边不能由推断凭空恢复 |
 | development pass 与 qualification | 已揭示开发数据上的机制通过不能视作独立资格 |

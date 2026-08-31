@@ -10,7 +10,7 @@ them before any outcome is generated.
 ## 1. Question and inference boundary
 
 Does a redundancy-tolerant carrier/event semantics — an oriented occurrence
-index, a divergence disambiguation, and flow-based copy multiplicity —
+index, a divergence disambiguation, and flow-based copy number —
 correctly represent and resolve natural exact-repeat loci, including the
 fine-grained k-mer redundancy that defeated V21z.2?
 
@@ -47,7 +47,7 @@ gate value below.
   1. unique-coordinate sequence variant (all window k-mers μ=1);
   2. placement ambiguity (read equals carrier at some occurrence, μ≥2);
   3. multi-coordinate variant (differs from every occurrence, μ≥2).
-- **flow multiplicity**: collapsed-graph per-distinct-k-mer read-traversal
+- **sphere flow**: sphere per-distinct-k-mer read-traversal
   count, ratioed to the interior-unique reference.
 
 ## 4. Frozen panel
@@ -85,8 +85,8 @@ placement domain of size μ, never "absent".
 junction-spanning fragment resolves placement with insert-geometry LLR
 `(copy2_rel − 100)² / 200 ≥ 20` for all six carriers.
 
-**G5 — flow multiplicity.** At depth 20, collapsed-graph flow recovers the
-local copy multiplicity for every segment ≥ 24 bp, using a depth×length-aware
+**G5 — sphere flow.** At depth 20, sphere flow recovers the
+local copy number for every segment ≥ 24 bp, using a depth×length-aware
 tolerance `round only when |R−m| > 2·std(R)`; shorter segments or lower depth
 report a multiplicity range (abstain), never a forced wrong integer.
 

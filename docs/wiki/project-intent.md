@@ -16,7 +16,7 @@ _结合历史文档与 2026-08-21 项目所有者校准的工作性定义_
 
 - 怎样以 paired fragment skeleton 定义局部、可延展的计算边界
 - 怎样让内部 reads 细化路径、边界 reads 延展路径、冲突 reads 提出新路径
-- 怎样用 pathlet coverage、flow conservation 和 copy multiplicity 解释分叉
+- 怎样用 pathlet coverage、flow conservation 和 copy number 解释分叉
 - 怎样以插件形式加入 paired linkage、insert size、quality 和其他约束
 - 怎样按奥卡姆原则求解最少 genome hypothesis combinations
 - 怎样以等价类压缩 short-read 条件下仍不可区分的组合
@@ -31,7 +31,7 @@ _结合历史文档与 2026-08-21 项目所有者校准的工作性定义_
 2. fragment skeleton 是单个 paired fragment 提交的路径存在性声明，并定义局部计算边界
 3. short reads 可以细化 skeleton 内部、延展边界或提出冲突路径
 4. pathlets、coverage 和 typed connections 是最朴素的稀疏表示
-5. flow 被重复观察的数目及其沿 manifold 的变化可用于解释 abundance 与 copy multiplicity
+5. flow 被重复观察的数目及其沿 manifold 的变化可用于解释 abundance 与 copy number
 6. 无直接 linkage 的局部 paths 默认进入同一 genome hypothesis，除非矛盾 observations 迫使分裂
 7. hypothesis exploration 首先最小化 genome 数量，再比较同一数量内的解释
 8. 一个 genome 可以仅因一个可信点突变而与另一个 genome 不同，不要求先观察多个远端差异

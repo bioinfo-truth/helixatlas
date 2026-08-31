@@ -37,10 +37,10 @@ _按证据成熟度整理的工作版状态表_
 - `k-mer sphere` 是 read embedding 愿景的 path-valued realization
 - fragment skeleton 由单个 paired fragment 定义局部、可延展的计算边界
 - pathlets、coverage 和 typed connections 构成最朴素的稀疏表示
-- paired linkage、insert size、flow、copy multiplicity 和其他 constraints 可作为插件
+- paired linkage、insert size、flow、copy number 和其他 constraints 可作为插件
 - hypothesis search 首先最小化 genome 数量
 - short-read 无 linkage 组合以等价类保存，而不是形成 genome 笛卡尔积
-- flow multiplicity changes 可用于比较多 genomes 与单 genome 多 copies
+- sphere flow changes 可用于比较多 genomes 与单 genome 多 copies
 
 完整定义见 [K-mer sphere](kmer-sphere.md) 和[最少假设推断](minimum-hypothesis-inference.md)。
 

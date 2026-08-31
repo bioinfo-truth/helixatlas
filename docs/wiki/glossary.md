@@ -68,7 +68,7 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 | phase | 同一 fragment 或多个 fragments 对跨事件组合的连接信息 | 不能重复计算 read sequence 支持 |
 | disjunctive fragment factor | 一个 fragment 对多个互斥 placement-conditioned terms 的 OR 意见 | 满足多个 terms 也只计一次 fragment weight |
 | quotient | 把多个等价描述视作一个证据单位的运算语义 | 当前最明确实例是 V21y 的 fragment phase quotient |
-| copy multiplicity | 某个 genome path 对一个 collapsed pathlet/edge 的整数重复次数 | 与 genome abundance 共同决定 expected flow |
+| copy number | 某个 genome path 对一个 sphere pathlet/edge 的整数重复次数 | 与 genome abundance 共同决定 expected flow |
 | flow conservation | 分支前后 observed density 在误差范围内满足汇入、分出和重汇关系 | 是 likelihood 约束，不是绝对相等 |
 
 ## ⚠️ 科学与验证术语
@@ -90,6 +90,7 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 | 术语 | 工作定义 | 边界 |
 | --- | --- | --- |
 | divergence disambiguation | 把 read walk 与 PathLanguage 的分歧窗口定性为三类：case-1 唯一坐标变体（窗口 k-mer μ=1）、case-2 placement 歧义（并非真序列分歧，μ≥2）、case-3 多坐标变体（μ≥2 且不同于所有 occurrence） | 取代旧语义里把 placement 歧义当成序列事件的混同；case-2 不进入事件集合 |
-| max multiplicity（最大多重性） | PathLanguage 中单个 20-mer 在正链+反链两方向的最大出现次数（测得） | 不是拷贝数（拷贝数由 flow 推断）；不是全局量 |
+| multiplicity（多重性，μ） | k-mer 在 PathLanguage 中的出现次数（序列层，来自 occurrence index） | 与 copy number（flow 层）区分 |
+| max multiplicity（最大多重性） | PathLanguage 中单个 20-mer 在正链+反链两方向的最大出现次数（测得） | 不是 copy number（copy number 由 sphere flow 推断）；不是全局量 |
 | max event count（最大事件数） | 每 locus 的序列事件（case-1+case-3）数上界 = 受控事件数（无余量） | 不含 case-2 placement 歧义；disambiguation 后超过即失败 |
-| occurrence distance（occurrence 距离） | 同一 pathlet/k-mer 的两个 occurrence 的坐标距离；阈值 = read 长（100bp），低于它时一条 read 可能同时覆盖两个 occurrence，扭曲坍缩图 flow | 坐标空间量；在坍缩后的 sphere 拓扑上不可见 |
+| occurrence distance（occurrence 距离） | 同一 pathlet/k-mer 的两个 occurrence 的坐标距离；阈值 = read 长（100bp），低于它时一条 read 可能同时覆盖两个 occurrence，扭曲 sphere flow | 坐标空间量；在 sphere 拓扑上不可见 |
