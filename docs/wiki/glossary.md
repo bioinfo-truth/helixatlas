@@ -97,3 +97,9 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 | max multiplicity（最大多重性） | PathLanguage 中单个 20-mer 在正链+反链两方向的最大出现次数（测得） | 不是 copy number（copy number 由 sphere flow 推断）；不是全局量 |
 | max event count（最大事件数） | 每 locus 的序列事件（case-1+case-3）数上界 = 受控事件数（无余量） | 不含 case-2 placement 歧义；disambiguation 后超过即失败 |
 | occurrence distance（occurrence 距离） | 同一 pathlet/k-mer 的两个 occurrence 的坐标距离；阈值 = read 长（100bp），低于它时一条 read 可能同时覆盖两个 occurrence，扭曲 sphere flow | 坐标空间量；在 sphere 拓扑上不可见 |
+| junction（交界） | repeat 拷贝与唯一 flank 的边界；一个拷贝有左右两条 | 是 placement 歧义得以被 insert geometry 解析的位置 |
+| junction-spanning fragment（跨交界 fragment） | 一头落在拷贝内、另一头落在唯一 flank 的 paired fragment | 低深度下解析 placement + 证明拷贝存在的决定性证据 |
+| copy2_rel（copy2 相对位置） | copy2 起点相对 path 起点的坐标 | 内部坐标量；与 spacer、occurrence distance 相关 |
+| path revisits（路径重访） | 一条 read 的 path 在 sphere 上重访同一段的次数 = read 内部重复的局部拷贝数 | 只在 occurrence distance < read length 时出现 |
+| depth × segment-length tolerance（深度×段长容差） | copy number 整数化只在 `\|R−m\| > 2·std(R)` 时做，否则 abstain（报区间） | std(R) 随深度 × 段长衰减；短段/低深度须弃权 |
+| structural formula vs safety ceiling（结构公式 vs 安全阀） | 结构公式 = 由载体结构量（max multiplicity / max event count / reads）推的界，随载体变；安全阀 = 固定上限（1s / 2GiB），不随载体变 | 分开以免把 time 误当结构界 |
