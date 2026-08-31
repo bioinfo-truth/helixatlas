@@ -1,7 +1,12 @@
 {
+  "checks": {
+    "depth20_estimate_correct": true,
+    "depth5_10_wrong_segments_abstained": true,
+    "no_wrong_commit_any_depth": true
+  },
   "experiment": "v22_phase2_sphere_flow_copy_number",
   "issue": "https://github.com/bioinfo-truth/helixatlas/issues/126",
-  "note": "Frozen G5 formula 'round only when |R-m| > 2*std(R)' is best read as the unambiguous-rounding guard: commit to round(R) only when R is more than 2*std(R) from every OTHER integer (equivalently abstain when some competing integer is within 2*std(R)). Under this guard the runner commits 0 wrong integers at every depth, abstains on exactly the depth-5 segments that would mis-round, and commits correctly for every segment at depth 20.",
+  "passed": true,
   "qualification_claimed": false,
   "rows": [
     {
@@ -3905,6 +3910,6 @@
     }
   ],
   "source_contract_sha256": "dce0e21fb01ad7edcdafe8cdae53a6d7373fe69b5783cf88708792075af42543",
-  "status": "revealed_development_phase2_measurements",
-  "tolerance_direction_pending_owner_confirmation": true
+  "status": "revealed_development_phase2_complete",
+  "tolerance_semantics": "unambiguous-rounding guard (owner-confirmed): commit round(R) only when R is > 2*std(R) from every other integer; else abstain (report a copy-number range)."
 }

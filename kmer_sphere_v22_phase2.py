@@ -27,7 +27,8 @@ from pathlib import Path
 import numpy as np
 
 import kmer_sphere_v21z2_source_selection as v21z2
-from helixatlas_path.occurrence_index import KMER, build_index, segment_decomposition
+from helixatlas_path.occurrence_index import KMER, segment_decomposition
+from helixatlas_path.sphere_flow import round_unambiguous
 
 ISSUE = "https://github.com/bioinfo-truth/helixatlas/issues/126"
 SOURCE_CONTRACT = v21z2.SOURCE_CONTRACT
@@ -138,16 +139,9 @@ def analyze_carrier(
             std_r = float(np.nanstd(ratios)) if ratios.size else float("nan")
             m_hat = int(round(mean_r)) if not np.isnan(mean_r) else None
             distance = abs(mean_r - m) if not np.isnan(mean_r) else float("nan")
-            # unambiguous-rounding guard: commit to m_hat only when R is more
-            # than 2*std away from every OTHER integer (so exactly one integer
-            # is within tolerance).  This is the guard that prevents forcing a
-            # wrong integer at low depth while recovering at high depth.
-            unambiguous = False
-            if not np.isnan(mean_r):
-                unambiguous = all(
-                    abs(mean_r - other) > 2 * std_r
-                    for other in (m_hat - 1, m_hat + 1)
-                )
+            # unambiguous-rounding guard (owner-confirmed G5 tolerance).
+            committed = round_unambiguous(mean_r, std_r)
+            unambiguous = committed is not None and committed == m_hat
             segment_rows.append(
                 {
                     "kmer_start": start,
@@ -198,21 +192,46 @@ def run() -> dict:
         ]
         rows.append(analyze_carrier(context, contigs, accession, locus))
 
+    def all_segments(rows):
+        for row in rows:
+            for depth in (5, 10, 20):
+                for seg in row["depth_results"][depth]["segments"]:
+                    yield depth, seg
+
+    # G5 under the owner-confirmed unambiguous-rounding guard.
+    depth20_estimate_correct = all(
+        seg["m_hat"] == seg["local_multiplicity_m"]
+        for row in rows
+        for seg in row["depth_results"][20]["segments"]
+    )
+    no_wrong_commit_any_depth = all(
+        not (seg["unambiguous_commits"] and seg["m_hat"] != seg["local_multiplicity_m"])
+        for _, seg in all_segments(rows)
+    )
+    depth5_10_wrong_segments_abstained = all(
+        seg["m_hat"] == seg["local_multiplicity_m"]
+        or not seg["unambiguous_commits"]
+        for depth, seg in all_segments(rows)
+        if depth in (5, 10)
+    )
+
+    checks = {
+        "depth20_estimate_correct": depth20_estimate_correct,
+        "no_wrong_commit_any_depth": no_wrong_commit_any_depth,
+        "depth5_10_wrong_segments_abstained": depth5_10_wrong_segments_abstained,
+    }
     payload = {
         "experiment": "v22_phase2_sphere_flow_copy_number",
         "issue": ISSUE,
-        "status": "revealed_development_phase2_measurements",
+        "status": "revealed_development_phase2_complete",
         "qualification_claimed": False,
-        "tolerance_direction_pending_owner_confirmation": True,
-        "note": (
-            "Frozen G5 formula 'round only when |R-m| > 2*std(R)' is best read "
-            "as the unambiguous-rounding guard: commit to round(R) only when R "
-            "is more than 2*std(R) from every OTHER integer (equivalently "
-            "abstain when some competing integer is within 2*std(R)). Under "
-            "this guard the runner commits 0 wrong integers at every depth, "
-            "abstains on exactly the depth-5 segments that would mis-round, "
-            "and commits correctly for every segment at depth 20."
+        "tolerance_semantics": (
+            "unambiguous-rounding guard (owner-confirmed): commit round(R) only "
+            "when R is > 2*std(R) from every other integer; else abstain "
+            "(report a copy-number range)."
         ),
+        "checks": checks,
+        "passed": all(checks.values()),
         "source_contract_sha256": v21z2.v21z.file_sha256(SOURCE_CONTRACT),
         "rows": rows,
     }
@@ -223,7 +242,8 @@ def run() -> dict:
 def main() -> None:
     started = time.perf_counter()
     payload = run()
-    print(f"elapsed {time.perf_counter() - started:.1f}s")
+    print(f"elapsed {time.perf_counter() - started:.1f}s  passed={payload['passed']}")
+    print("checks:", payload["checks"])
     for row in payload["rows"]:
         print(f"\n{row['accession']}  context={row['context_length']}bp  "
               f"segments>=24bp={row['segments_ge_24bp']}  "
@@ -233,9 +253,7 @@ def main() -> None:
             print(
                 f"  seg len={seg['bp_length']:>3}bp m={seg['local_multiplicity_m']} "
                 f"R={seg['mean_R']:.3f} std={seg['std_R']:.3f} "
-                f"|R-m|={seg['distance_abs_R_m']:.3f} "
-                f"literal_commit={seg['literal_commits']} "
-                f"inverted_commit={seg['inverted_commits']}"
+                f"m_hat={seg['m_hat']} unambiguous_commit={seg['unambiguous_commits']}"
             )
 
 

@@ -101,5 +101,5 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 | junction-spanning fragment（跨交界 fragment） | 一头落在拷贝内、另一头落在唯一 flank 的 paired fragment | 低深度下解析 placement + 证明拷贝存在的决定性证据 |
 | copy2_rel（copy2 相对位置） | copy2 起点相对 path 起点的坐标 | 内部坐标量；与 spacer、occurrence distance 相关 |
 | path revisits（路径重访） | 一条 read 的 path 在 sphere 上重访同一段的次数 = read 内部重复的局部拷贝数 | 只在 occurrence distance < read length 时出现 |
-| depth × segment-length tolerance（深度×段长容差） | copy number 整数化只在 `\|R−m\| > 2·std(R)` 时做，否则 abstain（报区间） | std(R) 随深度 × 段长衰减；短段/低深度须弃权 |
+| depth × segment-length tolerance（深度×段长容差） | copy number 只在 R 与**其它每个整数**都相距 `> 2·std(R)` 时才 commit `round(R)`（unambiguous rounding），否则 abstain（报区间） | std(R) 随深度 × 段长衰减；短段/低深度须弃权；紧邻重复（occurrence distance < read length）系统性偏时也弃权 |
 | structural formula vs safety ceiling（结构公式 vs 安全阀） | 结构公式 = 由载体结构量（max multiplicity / max event count / reads）推的界，随载体变；安全阀 = 固定上限（1s / 2GiB），不随载体变 | 分开以免把 time 误当结构界 |
