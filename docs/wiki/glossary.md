@@ -89,6 +89,9 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 
 | 术语 | 工作定义 | 边界 |
 | --- | --- | --- |
+| occurrence（出现） | pathlet/k-mer 在 PathLanguage 中的一个坐标出现 | 一个 pathlet/k-mer 可有多个 occurrence；≠ copy number（flow 层） |
+| occurrence index（出现索引） | 字面 k-mer → [PathLanguage 位置] 的映射；正链 K 与反链 RC(K) 都查 | O(L) 建、O(L·m) 存；multiplicity / disambiguation / 分段的共同基础 |
+| segment decomposition（分段分解） | 按 k-mer multiplicity 把 PathLanguage 切成最大连续区间 | 反映多重性结构，不是事件结构 |
 | divergence disambiguation | 把 read walk 与 PathLanguage 的分歧窗口定性为三类：case-1 唯一坐标变体（窗口 k-mer μ=1）、case-2 placement 歧义（并非真序列分歧，μ≥2）、case-3 多坐标变体（μ≥2 且不同于所有 occurrence） | 取代旧语义里把 placement 歧义当成序列事件的混同；case-2 不进入事件集合 |
 | multiplicity（多重性，μ） | k-mer 在 PathLanguage 中的出现次数（序列层，来自 occurrence index） | 与 copy number（flow 层）区分 |
 | max multiplicity（最大多重性） | PathLanguage 中单个 20-mer 在正链+反链两方向的最大出现次数（测得） | 不是 copy number（copy number 由 sphere flow 推断）；不是全局量 |
