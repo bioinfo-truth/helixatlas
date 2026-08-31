@@ -92,3 +92,4 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 | divergence disambiguation | 把 read walk 与 PathLanguage 的分歧窗口定性为三类：case-1 唯一坐标变体（窗口 k-mer μ=1）、case-2 placement 歧义（并非真序列分歧，μ≥2）、case-3 多坐标变体（μ≥2 且不同于所有 occurrence） | 取代旧语义里把 placement 歧义当成序列事件的混同；case-2 不进入事件集合 |
 | max multiplicity（最大多重性） | PathLanguage 中单个 20-mer 在正链+反链两方向的最大出现次数（测得） | 不是拷贝数（拷贝数由 flow 推断）；不是全局量 |
 | max event count（最大事件数） | 每 locus 的序列事件（case-1+case-3）数上界 = 受控事件数（无余量） | 不含 case-2 placement 歧义；disambiguation 后超过即失败 |
+| occurrence distance（occurrence 距离） | 同一 pathlet/k-mer 的两个 occurrence 的坐标距离；阈值 = read 长（100bp），低于它时一条 read 可能同时覆盖两个 occurrence，扭曲坍缩图 flow | 坐标空间量；在坍缩后的 sphere 拓扑上不可见 |
