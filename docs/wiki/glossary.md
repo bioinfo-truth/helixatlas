@@ -50,7 +50,7 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 | `PathLanguage E0`（简称 E0） | paired refinement 之前的初始 PathLanguage | 各历史版本实现细节有变化，需继续校准 |
 | `PathLanguage E1`（简称 E1） | 插件收缩后的 PathLanguage，预期满足 `E1 ⊆ E0` | paired evidence 不应创建 E0 外成员 |
 | `H1` | 文档中用于表示具备 biological-path / presence 条件的输出状态 | 不能简单等同于 Top-K 第一名 |
-| `PathLanguage` | 不可变的"可行 sphere paths 集合 + 证据约束插件"的符号化 carrier；推断的主状态 | 当前定义来自 V21f5f 之后的研究线；其初始/收缩阶段为 E0/E1，其成员含 major path |
+| `PathLanguage` | 不可变的"可行 sphere paths 集合 + 证据约束插件"的符号化局部路径结构；推断的主状态 | 当前定义来自 V21f5f 之后的研究线；其初始/收缩阶段为 E0/E1，其成员含 major path |
 | opinion / plugin | 针对冻结 PathLanguage 发布 hard、soft 或 neutral 约束的证据模块 | 同一 fragment 派生的插件意见必须联合处理，避免重复计权 |
 | relation | 两个局部变量之间的 sparse compatibility score | 可为 neutral，不必硬删除候选 |
 | factor | 对多个变量或 alternatives 的联合兼容性意见 | V21y fragment factor 采用 max/OR 语义 |
