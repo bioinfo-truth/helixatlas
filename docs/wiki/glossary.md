@@ -16,7 +16,7 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 | k-mer | 长度为 `k` 的序列状态 | k-mer identity 本身不包含基因组坐标 |
 | k-mer sphere | 用隐式 k-mer 状态和合法 shifts 预定义 sequence path space，并用 observed walks 表达 read manifold 的 path-valued embedding | 不等于完整无权重图的 shortest-path geometry |
 | universal sphere | 固定 `k` 下所有理论 states 与合法 shifts | 隐式存在，不物化 `4^k` 图 |
-| sphere node | 当前 V20R/V21 语境中的 oriented k-mer 状态：一个节点 = (序列, 链方向)，正链 `K` 与反链 `RC(K)` 是两个不同状态；direct repeat（同链相同）坍缩为同一节点，inverted repeat（互补链）不坍缩 | 早期 Unitig–Bubble 可用 `(k-1)`-mer node 约定 |
+| sphere node | 一个 k-mer 字符串节点（read 两端均正向化后取字面，节点不携带链方向标签）；K 与 RC(K) 是不同字符串、因而是不同节点（不做 RC 规范化合并）；direct repeat（相同字符串多处出现）坍缩为同一节点，inverted repeat（K 与 RC(K) 不同字符串）不坍缩 | 早期 Unitig–Bubble 可用 `(k-1)`-mer node 约定 |
 | sphere edge / shift | 相邻 k-mer 之间的一碱基有向滑动 | 不是 Hamming-distance 替换 |
 | sphere walk | read 或序列对应的有序 k-mer 状态序列 | 顺序是表示的一部分 |
 | observed sphere | 只包含样本实际观察到的 nodes、edges 和支持 | 不物化完整 `4^k` 图 |
@@ -90,11 +90,12 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 | 术语 | 工作定义 | 边界 |
 | --- | --- | --- |
 | occurrence（出现） | pathlet/k-mer 在 PathLanguage 中的一个坐标出现 | 一个 pathlet/k-mer 可有多个 occurrence；≠ copy number（flow 层） |
-| occurrence index（出现索引） | 字面 k-mer → [PathLanguage 位置] 的映射；正链 K 与反链 RC(K) 都查 | O(L) 建、O(L·m) 存；multiplicity / disambiguation / 分段的共同基础 |
+| read 正向化（read forward-canonicalization） | paired read 两端都投影到模板正向链：R2 物化时为 RC、walk/索引前再 RC 回正向，故 R1/R2 的字面 k-mer 均在正向 | 单一正向 PathLanguage 的前提；读链方向在该层被丢弃，可留作 read 层 strand 交叉校正 |
+| occurrence index（出现索引） | 字面 k-mer → [PathLanguage 位置] 的映射；键为正向化后的字面 k-mer（read 两端都先正向化）；RC(K) 只是另一字面键，单链组装下正链若无该字面则无记录 | O(L) 建、O(L·m) 存；multiplicity / disambiguation / 分段的共同基础 |
 | segment decomposition（分段分解） | 按 k-mer multiplicity 把 PathLanguage 切成最大连续区间 | 反映多重性结构，不是事件结构 |
 | divergence disambiguation | 把 read walk 与 PathLanguage 的分歧窗口定性为三类：case-1 唯一坐标变体（窗口 k-mer μ=1）、case-2 placement 歧义（并非真序列分歧，μ≥2）、case-3 多坐标变体（μ≥2 且不同于所有 occurrence） | 取代旧语义里把 placement 歧义当成序列事件的混同；case-2 不进入事件集合 |
 | multiplicity（多重性，μ） | k-mer 在 PathLanguage 中的出现次数（序列层，来自 occurrence index） | 与 copy number（flow 层）区分 |
-| max multiplicity（最大多重性） | PathLanguage 中单个 20-mer 在正链+反链两方向的最大出现次数（测得） | 不是 copy number（copy number 由 sphere flow 推断）；不是全局量 |
+| max multiplicity（最大多重性） | PathLanguage 中单个 20-mer 在正向字面（read 经正向化）下的最大出现次数（测得） | 不是 copy number（copy number 由 sphere flow 推断）；不是全局量 |
 | max event count（最大事件数） | 每 locus 的序列事件（case-1+case-3）数上界 = 受控事件数（无余量） | 不含 case-2 placement 歧义；disambiguation 后超过即失败 |
 | occurrence distance（occurrence 距离） | 同一 pathlet/k-mer 的两个 occurrence 的坐标距离；阈值 = read 长（100bp），低于它时一条 read 可能同时覆盖两个 occurrence，扭曲 sphere flow | 坐标空间量；在 sphere 拓扑上不可见 |
 | junction（交界） | repeat 拷贝与唯一 flank 的边界；一个拷贝有左右两条 | 是 placement 歧义得以被 insert geometry 解析的位置 |

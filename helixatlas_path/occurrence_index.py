@@ -1,12 +1,13 @@
 """Oriented occurrence index and segment decomposition for a PathLanguage.
 
 The occurrence index maps a literal k-mer string to how many times it appears
-in the sequence being indexed.  It is oriented in the sense that both the
-forward k-mer and its reverse complement are natural query keys: a read on
-either strand is just a literal string, and its placement multiplicity is the
-forward count of that literal.  A genome-wide forward count already contains
-both orientations because the reverse complement of every forward k-mer also
-appears as a literal forward k-mer at the reverse-complement locus.
+in the sequence being indexed.  Keys are forward-literal k-mers: reads are
+forward-canonicalized first (R2 is reverse-complemented back to the template
+strand), so a read on either strand is queried by its forward literal and its
+placement multiplicity is the forward count of that literal.  ``RC(K)`` is
+just another literal key; on a single-strand assembly it is normally absent
+unless the reverse-complement literal itself occurs on the forward strand
+(inverted repeat / palindrome).
 """
 
 from __future__ import annotations
