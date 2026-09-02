@@ -10,6 +10,7 @@ from helixatlas_path.placement_posterior import (
     local_multiplicity,
     placement_posterior,
     quality_log_likelihood,
+    soft_placement_posterior,
 )
 
 
@@ -73,6 +74,14 @@ class PlacementPosteriorTests(unittest.TestCase):
             quality_log_likelihood("A" * 100, major, 0, 20),
             quality_log_likelihood("C" * 100, major, 0, 20),
         )
+
+    def test_soft_posterior_places_unique_read(self):
+        rng = np.random.default_rng(3)
+        major = "".join(rng.choice(list("ACGT"), 500))
+        read = major[200:300]
+        offsets, masses = soft_placement_posterior(read, major, 40)
+        self.assertEqual(offsets[0], 200)
+        self.assertGreater(masses[0], 0.99)
 
 
 if __name__ == "__main__":

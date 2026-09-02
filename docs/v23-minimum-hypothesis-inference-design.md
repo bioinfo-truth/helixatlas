@@ -1,7 +1,7 @@
 # V23 最少假设推断引擎 — 设计草案
 
-状态：**DRAFT，未冻结**（§7 决策 1/2/3/4/5 已由 owner 确认；τ = Bayes factor
-`top mode / second mode ≥ 20`）。本文件不是 prereg，写 prereg 前不再改动。
+状态：**DRAFT，未冻结**（§7 决策 1/2/3/4/5 已由 owner 确认；commit 规则 =
+posterior probability mass ≥ 0.95，Plan A 统一）。
 
 ## 1. 目标
 
@@ -26,7 +26,7 @@ equivalence classes 组成，不要求先物化完整 assembly。
 ## 3. 目标函数（贝叶斯模型选择）
 
 ```text
-K* = min { K : ∃ H_K,  Fit(D | H_K) ≥ τ }
+K* = min { K : ∃ H_K,  Fit(D | H_K) ≥ fit threshold }
 ```
 
 等价的后验形式：
@@ -107,9 +107,9 @@ factor 按证据通道分成三组（沿用 V22 的三层独立）：
 commit，否则报等价类/区间——这是 G5 unambiguous-rounding guard 在 placement 上的
 推广。
 
-保留：冻结 G4 LLR `(copy2_rel−100)²/200` 作为「满锚点」参考几何的评分，不因
-梯度化而废除；其阈值 `≥ 20` 已定为 placement commit 阈值（Bayes factor 形式，
-见 §7）。
+保留：冻结 G4 log-likelihood ratio `(copy2_rel−100)²/200` 作为「满锚点」参考
+几何的评分，不因梯度化而废除；其阈值在 Plan A 下统一为 posterior probability
+mass ≥ 0.95（见 §7）。
 
 ## 7. 决策状态
 
@@ -117,22 +117,23 @@ commit，否则报等价类/区间——这是 G5 unambiguous-rounding guard 在
 | --- | --- | --- |
 | 1 | 稀疏先验形式 | ✅ **确认**：保留硬阈值 `K*` 为冻结目标；Dirichlet/BIC 仅作理论背书，不改机制 |
 | 2 | 推断算法 | ✅ **确认**：residual 驱动稀疏贪心为默认主算法；BP/变分记为等价实现 |
-| 3 | placement 置信度 | ✅ **确认（简化）**：后验即置信度，**不引入手写打分函数**；唯一剩余阈值 = 报告时 commit/abstain 的后验支配度（Bayes factor ≥ τ） |
+| 3 | placement 置信度 | ✅ **确认（简化）**：后验即置信度，**不引入手写打分函数**；唯一剩余阈值 = 报告时 commit/abstain 的 posterior probability mass ≥ 0.95（Plan A） |
 | 4 | 三层关系 | ✅ **确认**：保持三层独立；因子图作统一框架，不合并 |
 | 5 | 新增术语 | ✅ **确认**：候选术语「稀疏先验」「残差驱动搜索」「后验支配度」逐条报 owner 后才进 glossary |
 
-### τ 已定 + 比较分析
+### commit 阈值已定（Plan A）+ 比较分析
 
-- **τ（placement commit 阈值）**：✅ **确认（owner）**：Bayes factor 形式，
-  top mode / 第二 mode ≥ `20`（复用冻结 G4 阈值，统一全项目常数，避免第二个
-  魔法数）。
-- **比较分析**：实现阶段**同时评估备选形式 2（质量占比 ≥ p）**，报告两者在
-  commit/abstain 判定上的一致性与分歧点。此比较作为 prereg 的一个 side-analysis
-  arm，**不作为冻结 gate**（gate 只认 Bayes factor ≥ 20）。
+- **commit 阈值**：✅ **确认（owner，方案甲）**：posterior probability mass
+  ≥ `0.95`，统一全项目（placement / junction / copy number 三处都写成 95% 置信）。
+  Bayes factor 与 log-likelihood ratio 退为信息项，不再作为 commit 判据。
+- **比较分析**：实现阶段同时评估 Bayes factor ≥ 20（信息项），报告其与
+  posterior probability mass ≥ 0.95 在 copy 层等价；坐标层无真实分歧（见
+  targeted-tests findings 的更正——先前「坐标层 Q∈[14,16] 分歧」是错误 1bp 位移
+  模型的假象，read 平移 1bp 会使全部 100 个碱基错位，不是 1 个）。
 
 ## 8. 交付顺序（DRAFT 之后）
 
-1. ✅ τ 已定（Bayes factor ≥ 20）→ 草案已修订；
-2. 写 V23 prereg（冻结目标函数、因子图、算法、后验/abstain 语义、gate + τ 比较 arm）；
+1. ✅ commit 阈值已定（posterior probability mass ≥ 0.95，Plan A）→ 草案已修订；
+2. 写 V23 prereg（冻结目标函数、因子图、算法、后验/abstain 语义、gate + 比较 arm）；
 3. 实现（在 fresh panel 上跑 gate + 比较 arm）；
 4. 盲样资格认定。

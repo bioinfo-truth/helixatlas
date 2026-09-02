@@ -120,7 +120,7 @@
   "rows": [
     {
       "accession": "GCF_030295935.1",
-      "flow_seconds": 0.0753,
+      "flow_seconds": 0.0754,
       "g1_K": 1,
       "g1_explained": 17,
       "g1_residual": 0,
@@ -150,12 +150,12 @@
         }
       },
       "g4_major_only_sequence_events": 0,
-      "indexing_seconds": 2.1852,
-      "inference_seconds": 0.04816
+      "indexing_seconds": 2.1961,
+      "inference_seconds": 0.0495
     },
     {
       "accession": "GCF_000022565.1",
-      "flow_seconds": 0.0593,
+      "flow_seconds": 0.0598,
       "g1_K": 1,
       "g1_explained": 17,
       "g1_residual": 0,
@@ -185,12 +185,12 @@
         }
       },
       "g4_major_only_sequence_events": 0,
-      "indexing_seconds": 2.4038,
-      "inference_seconds": 0.03997
+      "indexing_seconds": 2.3891,
+      "inference_seconds": 0.0382
     },
     {
       "accession": "GCF_037482225.1",
-      "flow_seconds": 0.0791,
+      "flow_seconds": 0.0815,
       "g1_K": 1,
       "g1_explained": 14,
       "g1_residual": 0,
@@ -220,12 +220,12 @@
         }
       },
       "g4_major_only_sequence_events": 0,
-      "indexing_seconds": 0.4247,
-      "inference_seconds": 0.0395
+      "indexing_seconds": 0.4316,
+      "inference_seconds": 0.03927
     },
     {
       "accession": "GCF_947251945.1",
-      "flow_seconds": 0.0799,
+      "flow_seconds": 0.0804,
       "g1_K": 1,
       "g1_explained": 19,
       "g1_residual": 0,
@@ -255,12 +255,12 @@
         }
       },
       "g4_major_only_sequence_events": 0,
-      "indexing_seconds": 0.6215,
-      "inference_seconds": 0.04609
+      "indexing_seconds": 0.6245,
+      "inference_seconds": 0.04651
     },
     {
       "accession": "GCF_014524565.1",
-      "flow_seconds": 0.0696,
+      "flow_seconds": 0.0712,
       "g1_K": 1,
       "g1_explained": 11,
       "g1_residual": 0,
@@ -290,12 +290,12 @@
         }
       },
       "g4_major_only_sequence_events": 0,
-      "indexing_seconds": 2.2912,
-      "inference_seconds": 0.04661
+      "indexing_seconds": 2.3151,
+      "inference_seconds": 0.04744
     },
     {
       "accession": "GCF_001687625.2",
-      "flow_seconds": 0.0415,
+      "flow_seconds": 0.0424,
       "g1_K": 1,
       "g1_explained": 17,
       "g1_residual": 0,
@@ -325,8 +325,8 @@
         }
       },
       "g4_major_only_sequence_events": 0,
-      "indexing_seconds": 1.8833,
-      "inference_seconds": 0.01757
+      "indexing_seconds": 1.87,
+      "inference_seconds": 0.01843
     }
   ],
   "source_contract_sha256": "dce0e21fb01ad7edcdafe8cdae53a6d7373fe69b5783cf88708792075af42543",

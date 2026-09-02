@@ -113,18 +113,70 @@ class PlacementDecision:
 
 
 def decide_placement(
-    offsets: list[int], masses: list[float], tau: float = 20.0, p: float = 0.95
+    offsets: list[int], masses: list[float], p: float = 0.95, tau: float = 20.0
 ) -> PlacementDecision:
-    """Commit iff a single mode dominates, under both option-1 and option-2 rules."""
+    """Commit iff the top mode's posterior probability mass >= p (Plan A).
+
+    ``tau`` is retained only to report the informational Bayes-factor threshold
+    (``commit_bayes``); the actual commit decision uses ``top mass >= p`` only.
+    """
     if not masses:
         return PlacementDecision((), (), 0.0, 0.0, None, False, False)
     top = masses[0]
     second = masses[1] if len(masses) > 1 else 0.0
     bf = (top / second) if second > 0 else float("inf")
-    commit_bayes = bf >= tau
-    commit_mass = top >= p
-    committed = offsets[0] if (commit_bayes and commit_mass) else None
+    commit_bayes = bf >= tau  # informational only
+    commit_mass = top >= p  # the commit rule (Plan A)
+    committed = offsets[0] if commit_mass else None
     return PlacementDecision(
         tuple(offsets), tuple(round(m, 6) for m in masses), bf, round(top, 6),
         committed, commit_bayes, commit_mass,
     )
+
+
+def soft_placement_posterior(
+    read_literal: str, major: str, quality_phred: float, k: int = 20
+) -> tuple[list[int], list[float]]:
+    """Quality-weighted posterior over ALL offsets of one read (soft matching).
+
+    Mass at offset ``o`` is proportional to ``exp(quality_log_likelihood(o))``.
+    This is the posterior whose coordinate-level (1-base-shift) ambiguity is
+    resolved by the Phred quality, not by copy multiplicity.
+    """
+    lls = {
+        o: quality_log_likelihood(read_literal, major, o, quality_phred)
+        for o in range(len(major) - len(read_literal) + 1)
+    }
+    if not lls:
+        return [], []
+    max_ll = max(lls.values())
+    exps = {o: math.exp(ll - max_ll) for o, ll in lls.items()}
+    total = sum(exps.values())
+    offsets = sorted(exps, key=exps.get, reverse=True)
+    masses = [exps[o] / total for o in offsets]
+    return offsets, masses
+
+
+def soft_fragment_placement_posterior(
+    r1: str,
+    r2: str,
+    separation: int,
+    major: str,
+    quality_phred: float,
+    k: int = 20,
+) -> tuple[list[int], list[float]]:
+    """Quality-weighted posterior over R1 offsets, combining R1 and R2."""
+    max_offset = len(major) - (separation + len(r2))
+    lls = {
+        o: quality_log_likelihood(r1, major, o, quality_phred)
+        + quality_log_likelihood(r2, major, o + separation, quality_phred)
+        for o in range(max_offset + 1)
+    }
+    if not lls:
+        return [], []
+    max_ll = max(lls.values())
+    exps = {o: math.exp(ll - max_ll) for o, ll in lls.items()}
+    total = sum(exps.values())
+    offsets = sorted(exps, key=exps.get, reverse=True)
+    masses = [exps[o] / total for o in offsets]
+    return offsets, masses
