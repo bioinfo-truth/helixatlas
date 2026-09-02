@@ -1,0 +1,1435 @@
+{
+  "experiment": "v23_targeted_tests",
+  "qualification_claimed": false,
+  "spec": "docs/v23-targeted-tests-spec.md",
+  "test_a": {
+    "coordinate_divergence_Q_band": [
+      14,
+      15,
+      16
+    ],
+    "coordinate_level": {
+      "10": {
+        "bayes_commit": false,
+        "coordinate_bayes_factor": 9.0,
+        "coordinate_top_mass": 0.8,
+        "mass_commit": false
+      },
+      "12": {
+        "bayes_commit": false,
+        "coordinate_bayes_factor": 14.85,
+        "coordinate_top_mass": 0.8738,
+        "mass_commit": false
+      },
+      "13": {
+        "bayes_commit": false,
+        "coordinate_bayes_factor": 18.95,
+        "coordinate_top_mass": 0.8998,
+        "mass_commit": false
+      },
+      "14": {
+        "bayes_commit": true,
+        "coordinate_bayes_factor": 24.12,
+        "coordinate_top_mass": 0.9204,
+        "mass_commit": false
+      },
+      "15": {
+        "bayes_commit": true,
+        "coordinate_bayes_factor": 30.62,
+        "coordinate_top_mass": 0.9368,
+        "mass_commit": false
+      },
+      "16": {
+        "bayes_commit": true,
+        "coordinate_bayes_factor": 38.81,
+        "coordinate_top_mass": 0.9498,
+        "mass_commit": false
+      },
+      "17": {
+        "bayes_commit": true,
+        "coordinate_bayes_factor": 49.12,
+        "coordinate_top_mass": 0.9601,
+        "mass_commit": true
+      },
+      "18": {
+        "bayes_commit": true,
+        "coordinate_bayes_factor": 62.1,
+        "coordinate_top_mass": 0.9683,
+        "mass_commit": true
+      },
+      "20": {
+        "bayes_commit": true,
+        "coordinate_bayes_factor": 99.0,
+        "coordinate_top_mass": 0.98,
+        "mass_commit": true
+      },
+      "30": {
+        "bayes_commit": true,
+        "coordinate_bayes_factor": 999.0,
+        "coordinate_top_mass": 0.998,
+        "mass_commit": true
+      },
+      "40": {
+        "bayes_commit": true,
+        "coordinate_bayes_factor": 9999.0,
+        "coordinate_top_mass": 0.9998,
+        "mass_commit": true
+      }
+    },
+    "copy_level_divergence": [],
+    "copy_level_divergence_count": 0,
+    "rows": [
+      {
+        "F": 1,
+        "Q": 10,
+        "bayes_commit": false,
+        "bayes_factor": 9.0,
+        "mass_commit": false,
+        "top_mass": 0.9
+      },
+      {
+        "F": 2,
+        "Q": 10,
+        "bayes_commit": true,
+        "bayes_factor": 81.0,
+        "mass_commit": true,
+        "top_mass": 0.987805
+      },
+      {
+        "F": 3,
+        "Q": 10,
+        "bayes_commit": true,
+        "bayes_factor": 729.0,
+        "mass_commit": true,
+        "top_mass": 0.99863
+      },
+      {
+        "F": 4,
+        "Q": 10,
+        "bayes_commit": true,
+        "bayes_factor": 6561.0,
+        "mass_commit": true,
+        "top_mass": 0.999848
+      },
+      {
+        "F": 5,
+        "Q": 10,
+        "bayes_commit": true,
+        "bayes_factor": 59049.0,
+        "mass_commit": true,
+        "top_mass": 0.999983
+      },
+      {
+        "F": 6,
+        "Q": 10,
+        "bayes_commit": true,
+        "bayes_factor": 531441.0,
+        "mass_commit": true,
+        "top_mass": 0.999998
+      },
+      {
+        "F": 7,
+        "Q": 10,
+        "bayes_commit": true,
+        "bayes_factor": 4782969.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 8,
+        "Q": 10,
+        "bayes_commit": true,
+        "bayes_factor": 43046721.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 9,
+        "Q": 10,
+        "bayes_commit": true,
+        "bayes_factor": 387420489.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 10,
+        "Q": 10,
+        "bayes_commit": true,
+        "bayes_factor": 3486784401.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 11,
+        "Q": 10,
+        "bayes_commit": true,
+        "bayes_factor": 31381059609.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 12,
+        "Q": 10,
+        "bayes_commit": true,
+        "bayes_factor": 282429536481.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 13,
+        "Q": 10,
+        "bayes_commit": true,
+        "bayes_factor": 2541865828329.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 14,
+        "Q": 10,
+        "bayes_commit": true,
+        "bayes_factor": 22876792454961.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 15,
+        "Q": 10,
+        "bayes_commit": true,
+        "bayes_factor": 205891132094649.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 16,
+        "Q": 10,
+        "bayes_commit": true,
+        "bayes_factor": 1853020188851841.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 17,
+        "Q": 10,
+        "bayes_commit": true,
+        "bayes_factor": 1.667718169966657e+16,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 18,
+        "Q": 10,
+        "bayes_commit": true,
+        "bayes_factor": 1.5009463529699914e+17,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 19,
+        "Q": 10,
+        "bayes_commit": true,
+        "bayes_factor": 1.350851717672992e+18,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 20,
+        "Q": 10,
+        "bayes_commit": true,
+        "bayes_factor": 1.2157665459056929e+19,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 1,
+        "Q": 20,
+        "bayes_commit": true,
+        "bayes_factor": 99.0,
+        "mass_commit": true,
+        "top_mass": 0.99
+      },
+      {
+        "F": 2,
+        "Q": 20,
+        "bayes_commit": true,
+        "bayes_factor": 9801.0,
+        "mass_commit": true,
+        "top_mass": 0.999898
+      },
+      {
+        "F": 3,
+        "Q": 20,
+        "bayes_commit": true,
+        "bayes_factor": 970299.0,
+        "mass_commit": true,
+        "top_mass": 0.999999
+      },
+      {
+        "F": 4,
+        "Q": 20,
+        "bayes_commit": true,
+        "bayes_factor": 96059601.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 5,
+        "Q": 20,
+        "bayes_commit": true,
+        "bayes_factor": 9509900499.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 6,
+        "Q": 20,
+        "bayes_commit": true,
+        "bayes_factor": 941480149401.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 7,
+        "Q": 20,
+        "bayes_commit": true,
+        "bayes_factor": 93206534790699.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 8,
+        "Q": 20,
+        "bayes_commit": true,
+        "bayes_factor": 9227446944279202.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 9,
+        "Q": 20,
+        "bayes_commit": true,
+        "bayes_factor": 9.13517247483641e+17,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 10,
+        "Q": 20,
+        "bayes_commit": true,
+        "bayes_factor": 9.043820750088045e+19,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 11,
+        "Q": 20,
+        "bayes_commit": true,
+        "bayes_factor": 8.953382542587165e+21,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 12,
+        "Q": 20,
+        "bayes_commit": true,
+        "bayes_factor": 8.863848717161292e+23,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 13,
+        "Q": 20,
+        "bayes_commit": true,
+        "bayes_factor": 8.77521022998968e+25,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 14,
+        "Q": 20,
+        "bayes_commit": true,
+        "bayes_factor": 8.687458127689783e+27,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 15,
+        "Q": 20,
+        "bayes_commit": true,
+        "bayes_factor": 8.600583546412885e+29,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 16,
+        "Q": 20,
+        "bayes_commit": true,
+        "bayes_factor": 8.514577710948756e+31,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 17,
+        "Q": 20,
+        "bayes_commit": true,
+        "bayes_factor": 8.429431933839269e+33,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 18,
+        "Q": 20,
+        "bayes_commit": true,
+        "bayes_factor": 8.345137614500877e+35,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 19,
+        "Q": 20,
+        "bayes_commit": true,
+        "bayes_factor": 8.261686238355867e+37,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 20,
+        "Q": 20,
+        "bayes_commit": true,
+        "bayes_factor": 8.179069375972309e+39,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 1,
+        "Q": 30,
+        "bayes_commit": true,
+        "bayes_factor": 999.0,
+        "mass_commit": true,
+        "top_mass": 0.999
+      },
+      {
+        "F": 2,
+        "Q": 30,
+        "bayes_commit": true,
+        "bayes_factor": 998001.0,
+        "mass_commit": true,
+        "top_mass": 0.999999
+      },
+      {
+        "F": 3,
+        "Q": 30,
+        "bayes_commit": true,
+        "bayes_factor": 997002999.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 4,
+        "Q": 30,
+        "bayes_commit": true,
+        "bayes_factor": 996005996001.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 5,
+        "Q": 30,
+        "bayes_commit": true,
+        "bayes_factor": 995009990004999.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 6,
+        "Q": 30,
+        "bayes_commit": true,
+        "bayes_factor": 9.94014980014994e+17,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 7,
+        "Q": 30,
+        "bayes_commit": true,
+        "bayes_factor": 9.93020965034979e+20,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 8,
+        "Q": 30,
+        "bayes_commit": true,
+        "bayes_factor": 9.920279440699441e+23,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 9,
+        "Q": 30,
+        "bayes_commit": true,
+        "bayes_factor": 9.910359161258741e+26,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 10,
+        "Q": 30,
+        "bayes_commit": true,
+        "bayes_factor": 9.900448802097483e+29,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 11,
+        "Q": 30,
+        "bayes_commit": true,
+        "bayes_factor": 9.890548353295385e+32,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 12,
+        "Q": 30,
+        "bayes_commit": true,
+        "bayes_factor": 9.88065780494209e+35,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 13,
+        "Q": 30,
+        "bayes_commit": true,
+        "bayes_factor": 9.870777147137147e+38,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 14,
+        "Q": 30,
+        "bayes_commit": true,
+        "bayes_factor": 9.86090636999001e+41,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 15,
+        "Q": 30,
+        "bayes_commit": true,
+        "bayes_factor": 9.85104546362002e+44,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 16,
+        "Q": 30,
+        "bayes_commit": true,
+        "bayes_factor": 9.8411944181564e+47,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 17,
+        "Q": 30,
+        "bayes_commit": true,
+        "bayes_factor": 9.831353223738244e+50,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 18,
+        "Q": 30,
+        "bayes_commit": true,
+        "bayes_factor": 9.821521870514506e+53,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 19,
+        "Q": 30,
+        "bayes_commit": true,
+        "bayes_factor": 9.811700348643992e+56,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 20,
+        "Q": 30,
+        "bayes_commit": true,
+        "bayes_factor": 9.801888648295348e+59,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 1,
+        "Q": 40,
+        "bayes_commit": true,
+        "bayes_factor": 9999.0,
+        "mass_commit": true,
+        "top_mass": 0.9999
+      },
+      {
+        "F": 2,
+        "Q": 40,
+        "bayes_commit": true,
+        "bayes_factor": 99980001.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 3,
+        "Q": 40,
+        "bayes_commit": true,
+        "bayes_factor": 999700029999.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 4,
+        "Q": 40,
+        "bayes_commit": true,
+        "bayes_factor": 9996000599960000.0,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 5,
+        "Q": 40,
+        "bayes_commit": true,
+        "bayes_factor": 9.995000999900004e+19,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 6,
+        "Q": 40,
+        "bayes_commit": true,
+        "bayes_factor": 9.994001499800015e+23,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 7,
+        "Q": 40,
+        "bayes_commit": true,
+        "bayes_factor": 9.993002099650035e+27,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 8,
+        "Q": 40,
+        "bayes_commit": true,
+        "bayes_factor": 9.99200279944007e+31,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 9,
+        "Q": 40,
+        "bayes_commit": true,
+        "bayes_factor": 9.991003599160126e+35,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 10,
+        "Q": 40,
+        "bayes_commit": true,
+        "bayes_factor": 9.99000449880021e+39,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 11,
+        "Q": 40,
+        "bayes_commit": true,
+        "bayes_factor": 9.989005498350329e+43,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 12,
+        "Q": 40,
+        "bayes_commit": true,
+        "bayes_factor": 9.988006597800496e+47,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 13,
+        "Q": 40,
+        "bayes_commit": true,
+        "bayes_factor": 9.987007797140715e+51,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 14,
+        "Q": 40,
+        "bayes_commit": true,
+        "bayes_factor": 9.986009096361e+55,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 15,
+        "Q": 40,
+        "bayes_commit": true,
+        "bayes_factor": 9.985010495451364e+59,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 16,
+        "Q": 40,
+        "bayes_commit": true,
+        "bayes_factor": 9.98401199440182e+63,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 17,
+        "Q": 40,
+        "bayes_commit": true,
+        "bayes_factor": 9.98301359320238e+67,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 18,
+        "Q": 40,
+        "bayes_commit": true,
+        "bayes_factor": 9.982015291843059e+71,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 19,
+        "Q": 40,
+        "bayes_commit": true,
+        "bayes_factor": 9.981017090313875e+75,
+        "mass_commit": true,
+        "top_mass": 1.0
+      },
+      {
+        "F": 20,
+        "Q": 40,
+        "bayes_commit": true,
+        "bayes_factor": 9.980018988604843e+79,
+        "mass_commit": true,
+        "top_mass": 1.0
+      }
+    ]
+  },
+  "test_b": {
+    "distinct_flank_K": 2,
+    "note": "flow ratio R=2 is identical in both loci; only the junction literal (repeat suffix + downstream flank prefix) distinguishes K=1+copy=2 from K=2.",
+    "shared_flank_K": 1
+  },
+  "test_c": {
+    "commit_threshold_flank_bp": 1,
+    "note": "hard posterior is binary at F>=20 bp (one full unique k-mer); the smooth continuum requires the quality-weighted soft posterior (Test A).",
+    "rows": [
+      {
+        "bayes_factor": 0.0,
+        "commit": false,
+        "committed_offset": null,
+        "flank_exposure_bp": 0,
+        "s": 570
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 571,
+        "flank_exposure_bp": 1,
+        "s": 571
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 572,
+        "flank_exposure_bp": 2,
+        "s": 572
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 573,
+        "flank_exposure_bp": 3,
+        "s": 573
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 574,
+        "flank_exposure_bp": 4,
+        "s": 574
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 575,
+        "flank_exposure_bp": 5,
+        "s": 575
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 576,
+        "flank_exposure_bp": 6,
+        "s": 576
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 577,
+        "flank_exposure_bp": 7,
+        "s": 577
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 578,
+        "flank_exposure_bp": 8,
+        "s": 578
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 579,
+        "flank_exposure_bp": 9,
+        "s": 579
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 580,
+        "flank_exposure_bp": 10,
+        "s": 580
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 581,
+        "flank_exposure_bp": 11,
+        "s": 581
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 582,
+        "flank_exposure_bp": 12,
+        "s": 582
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 583,
+        "flank_exposure_bp": 13,
+        "s": 583
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 584,
+        "flank_exposure_bp": 14,
+        "s": 584
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 585,
+        "flank_exposure_bp": 15,
+        "s": 585
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 586,
+        "flank_exposure_bp": 16,
+        "s": 586
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 587,
+        "flank_exposure_bp": 17,
+        "s": 587
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 588,
+        "flank_exposure_bp": 18,
+        "s": 588
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 589,
+        "flank_exposure_bp": 19,
+        "s": 589
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 590,
+        "flank_exposure_bp": 20,
+        "s": 590
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 591,
+        "flank_exposure_bp": 21,
+        "s": 591
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 592,
+        "flank_exposure_bp": 22,
+        "s": 592
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 593,
+        "flank_exposure_bp": 23,
+        "s": 593
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 594,
+        "flank_exposure_bp": 24,
+        "s": 594
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 595,
+        "flank_exposure_bp": 25,
+        "s": 595
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 596,
+        "flank_exposure_bp": 26,
+        "s": 596
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 597,
+        "flank_exposure_bp": 27,
+        "s": 597
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 598,
+        "flank_exposure_bp": 28,
+        "s": 598
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 599,
+        "flank_exposure_bp": 29,
+        "s": 599
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 600,
+        "flank_exposure_bp": 30,
+        "s": 600
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 601,
+        "flank_exposure_bp": 31,
+        "s": 601
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 602,
+        "flank_exposure_bp": 32,
+        "s": 602
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 603,
+        "flank_exposure_bp": 33,
+        "s": 603
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 604,
+        "flank_exposure_bp": 34,
+        "s": 604
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 605,
+        "flank_exposure_bp": 35,
+        "s": 605
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 606,
+        "flank_exposure_bp": 36,
+        "s": 606
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 607,
+        "flank_exposure_bp": 37,
+        "s": 607
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 608,
+        "flank_exposure_bp": 38,
+        "s": 608
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 609,
+        "flank_exposure_bp": 39,
+        "s": 609
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 610,
+        "flank_exposure_bp": 40,
+        "s": 610
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 611,
+        "flank_exposure_bp": 41,
+        "s": 611
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 612,
+        "flank_exposure_bp": 42,
+        "s": 612
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 613,
+        "flank_exposure_bp": 43,
+        "s": 613
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 614,
+        "flank_exposure_bp": 44,
+        "s": 614
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 615,
+        "flank_exposure_bp": 45,
+        "s": 615
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 616,
+        "flank_exposure_bp": 46,
+        "s": 616
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 617,
+        "flank_exposure_bp": 47,
+        "s": 617
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 618,
+        "flank_exposure_bp": 48,
+        "s": 618
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 619,
+        "flank_exposure_bp": 49,
+        "s": 619
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 620,
+        "flank_exposure_bp": 50,
+        "s": 620
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 621,
+        "flank_exposure_bp": 51,
+        "s": 621
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 622,
+        "flank_exposure_bp": 52,
+        "s": 622
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 623,
+        "flank_exposure_bp": 53,
+        "s": 623
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 624,
+        "flank_exposure_bp": 54,
+        "s": 624
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 625,
+        "flank_exposure_bp": 55,
+        "s": 625
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 626,
+        "flank_exposure_bp": 56,
+        "s": 626
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 627,
+        "flank_exposure_bp": 57,
+        "s": 627
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 628,
+        "flank_exposure_bp": 58,
+        "s": 628
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 629,
+        "flank_exposure_bp": 59,
+        "s": 629
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 630,
+        "flank_exposure_bp": 60,
+        "s": 630
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 631,
+        "flank_exposure_bp": 61,
+        "s": 631
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 632,
+        "flank_exposure_bp": 62,
+        "s": 632
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 633,
+        "flank_exposure_bp": 63,
+        "s": 633
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 634,
+        "flank_exposure_bp": 64,
+        "s": 634
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 635,
+        "flank_exposure_bp": 65,
+        "s": 635
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 636,
+        "flank_exposure_bp": 66,
+        "s": 636
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 637,
+        "flank_exposure_bp": 67,
+        "s": 637
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 638,
+        "flank_exposure_bp": 68,
+        "s": 638
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 639,
+        "flank_exposure_bp": 69,
+        "s": 639
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 640,
+        "flank_exposure_bp": 70,
+        "s": 640
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 641,
+        "flank_exposure_bp": 71,
+        "s": 641
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 642,
+        "flank_exposure_bp": 72,
+        "s": 642
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 643,
+        "flank_exposure_bp": 73,
+        "s": 643
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 644,
+        "flank_exposure_bp": 74,
+        "s": 644
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 645,
+        "flank_exposure_bp": 75,
+        "s": 645
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 646,
+        "flank_exposure_bp": 76,
+        "s": 646
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 647,
+        "flank_exposure_bp": 77,
+        "s": 647
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 648,
+        "flank_exposure_bp": 78,
+        "s": 648
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 649,
+        "flank_exposure_bp": 79,
+        "s": 649
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 650,
+        "flank_exposure_bp": 80,
+        "s": 650
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 651,
+        "flank_exposure_bp": 81,
+        "s": 651
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 652,
+        "flank_exposure_bp": 82,
+        "s": 652
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 653,
+        "flank_exposure_bp": 83,
+        "s": 653
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 654,
+        "flank_exposure_bp": 84,
+        "s": 654
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 655,
+        "flank_exposure_bp": 85,
+        "s": 655
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 656,
+        "flank_exposure_bp": 86,
+        "s": 656
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 657,
+        "flank_exposure_bp": 87,
+        "s": 657
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 658,
+        "flank_exposure_bp": 88,
+        "s": 658
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 659,
+        "flank_exposure_bp": 89,
+        "s": 659
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 660,
+        "flank_exposure_bp": 90,
+        "s": 660
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 661,
+        "flank_exposure_bp": 91,
+        "s": 661
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 662,
+        "flank_exposure_bp": 92,
+        "s": 662
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 663,
+        "flank_exposure_bp": 93,
+        "s": 663
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 664,
+        "flank_exposure_bp": 94,
+        "s": 664
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 665,
+        "flank_exposure_bp": 95,
+        "s": 665
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 666,
+        "flank_exposure_bp": 96,
+        "s": 666
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 667,
+        "flank_exposure_bp": 97,
+        "s": 667
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 668,
+        "flank_exposure_bp": 98,
+        "s": 668
+      },
+      {
+        "bayes_factor": Infinity,
+        "commit": true,
+        "committed_offset": 669,
+        "flank_exposure_bp": 99,
+        "s": 669
+      }
+    ]
+  }
+}

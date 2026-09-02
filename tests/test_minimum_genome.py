@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import unittest
 
-from helixatlas_path.minimum_genome import minimum_genome_attribution
+from helixatlas_path.minimum_genome import attribut_by_flank_consistency, minimum_genome_attribution
 from helixatlas_path.sphere_flow import SegmentInference
 
 
@@ -26,6 +26,10 @@ class MinimumGenomeTests(unittest.TestCase):
         self.assertEqual(attr["K"], 1)
         self.assertEqual(attr["coherent_residual_segments"], 0)
         self.assertEqual(attr["abstained_segments"], 1)
+
+    def test_flank_consistency_attribution(self):
+        self.assertEqual(attribut_by_flank_consistency(["AAA", "AAA"]), 1)
+        self.assertEqual(attribut_by_flank_consistency(["AAA", "CCC"]), 2)
 
 
 if __name__ == "__main__":

@@ -31,3 +31,15 @@ def minimum_genome_attribution(segment_inferences: list[SegmentInference]) -> di
         "coherent_residual_segments": len(coherent_residual),
         "abstained_segments": len(abstained),
     }
+
+
+def attribut_by_flank_consistency(junction_sequences: list[str]) -> int:
+    """Attribute genome count from copy downstream-junction consistency.
+
+    ``junction_sequences[i]`` is the junction-spanning literal (repeat suffix +
+    downstream flank prefix) of copy ``i``.  Identical junction literals mean the
+    copies are indistinguishable -> one genome with internal copy number
+    (K=1).  Distinct junction literals mean copy-specific flanks -> two genomes
+    (K=2).  This is the flank discriminator that flow alone cannot provide.
+    """
+    return 1 if len(set(junction_sequences)) == 1 else 2

@@ -16,6 +16,7 @@ guard generalized to placement.
 
 from __future__ import annotations
 
+import math
 from collections import Counter
 from dataclasses import dataclass
 
@@ -78,6 +79,26 @@ def fragment_placement_posterior(
     offsets = sorted(scores, key=scores.get, reverse=True)
     masses = [scores[o] / total for o in offsets]
     return offsets, masses
+
+
+def quality_log_likelihood(
+    read_literal: str, major: str, offset: int, quality_phred: float
+) -> float:
+    """Per-base quality-weighted log-likelihood of a read matching major at offset.
+
+    A matching base contributes log(1-p), a mismatching (or out-of-bounds) base
+    contributes log(p), with p = 10^(-Q/10)."""
+    p = 10.0 ** (-quality_phred / 10.0)
+    log_match = math.log1p(-p)
+    log_mismatch = math.log(p)
+    ll = 0.0
+    for i, base in enumerate(read_literal):
+        j = offset + i
+        if 0 <= j < len(major) and base == major[j]:
+            ll += log_match
+        else:
+            ll += log_mismatch
+    return ll
 
 
 @dataclass(frozen=True)

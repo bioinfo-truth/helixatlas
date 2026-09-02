@@ -9,6 +9,7 @@ from helixatlas_path.placement_posterior import (
     fragment_placement_posterior,
     local_multiplicity,
     placement_posterior,
+    quality_log_likelihood,
 )
 
 
@@ -65,6 +66,13 @@ class PlacementPosteriorTests(unittest.TestCase):
         offsets, masses = placement_posterior(major[480:580], major, local_mu, k=20)
         dec = decide_placement(offsets, masses)
         self.assertEqual(dec.commit_bayes, dec.commit_mass)
+
+    def test_quality_log_likelihood_prefers_match(self):
+        major = "A" * 100
+        self.assertGreater(
+            quality_log_likelihood("A" * 100, major, 0, 20),
+            quality_log_likelihood("C" * 100, major, 0, 20),
+        )
 
 
 if __name__ == "__main__":
