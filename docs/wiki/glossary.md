@@ -16,7 +16,7 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 | k-mer | 长度为 `k` 的序列状态 | k-mer identity 本身不包含基因组坐标 |
 | k-mer sphere | 用隐式 k-mer 状态和合法 shifts 预定义 sequence path space，并用 observed walks 表达 read manifold 的 path-valued embedding | 不等于完整无权重图的 shortest-path geometry |
 | universal sphere | 固定 `k` 下所有理论 states 与合法 shifts | 隐式存在，不物化 `4^k` 图 |
-| sphere node | 一个 k-mer 字符串节点（read 两端均正向化后取字面，节点不携带链方向标签）；K 与 RC(K) 是不同字符串、因而是不同节点（不做 RC 规范化合并）；direct repeat（相同字符串多处出现）坍缩为同一节点，inverted repeat（K 与 RC(K) 不同字符串）不坍缩 | 早期 Unitig–Bubble 可用 `(k-1)`-mer node 约定 |
+| sphere node | 一个 k-mer 字符串节点（read 两端均正向化后取字面，节点不携带链方向标签）；一个 k-mer 与它的 reverse complement 是不同字符串、因而是不同节点（不做 reverse-complement 规范化合并）；direct repeat（相同字符串多处出现）坍缩为同一节点，inverted repeat（k-mer 与它的 reverse complement 不同字符串）不坍缩 | 早期 Unitig–Bubble 可用 `(k-1)`-mer node 约定 |
 | sphere edge / shift | 相邻 k-mer 之间的一碱基有向滑动 | 不是 Hamming-distance 替换 |
 | sphere walk | read 或序列对应的有序 k-mer 状态序列 | 顺序是表示的一部分 |
 | observed sphere | 只包含样本实际观察到的 nodes、edges 和支持 | 不物化完整 `4^k` 图 |
@@ -91,7 +91,7 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 | --- | --- | --- |
 | occurrence（出现） | pathlet/k-mer 在 PathLanguage 中的一个坐标出现 | 一个 pathlet/k-mer 可有多个 occurrence；≠ copy number（flow 层） |
 | read 正向化（read forward-canonicalization） | paired read 两端都投影到模板正向链：R2 物化时为 RC、walk/索引前再 RC 回正向，故 R1/R2 的字面 k-mer 均在正向 | 单一正向 PathLanguage 的前提；读链方向在该层被丢弃，可留作 read 层 strand 交叉校正 |
-| occurrence index（出现索引） | 字面 k-mer → [PathLanguage 位置] 的映射；键为正向化后的字面 k-mer（read 两端都先正向化）；RC(K) 只是另一字面键，单链组装下正链若无该字面则无记录 | O(L) 建、O(L·m) 存；multiplicity / disambiguation / 分段的共同基础 |
+| occurrence index（出现索引） | 字面 k-mer → [PathLanguage 位置] 的映射；键为正向化后的字面 k-mer（read 两端都先正向化）；reverse complement 只是另一字面键，单链组装下正链若无该字面则无记录 | O(L) 建、O(L·m) 存；multiplicity / disambiguation / 分段的共同基础 |
 | segment decomposition（分段分解） | 按 k-mer multiplicity 把 PathLanguage 切成最大连续区间 | 反映多重性结构，不是事件结构 |
 | divergence disambiguation | 把 read walk 与 PathLanguage 的分歧窗口定性为三类：case-1 唯一坐标变体（窗口 k-mer multiplicity = 1）、case-2 placement 歧义（并非真序列分歧，multiplicity ≥ 2）、case-3 多坐标变体（multiplicity ≥ 2 且不同于所有 occurrence） | 取代旧语义里把 placement 歧义当成序列事件的混同；case-2 不进入事件集合 |
 | multiplicity（多重性） | k-mer 在 PathLanguage 中的出现次数（序列层，来自 occurrence index） | 与 copy number（flow 层）区分 |

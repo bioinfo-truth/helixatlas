@@ -18,7 +18,7 @@
         "accession": "GCF_030295935.1",
         "arm": "near",
         "bayes": true,
-        "bf": Infinity,
+        "bf": 9.952112627236716e+191,
         "mass": true,
         "top_mass": 1.0
       },
@@ -26,7 +26,7 @@
         "accession": "GCF_030295935.1",
         "arm": "far",
         "bayes": true,
-        "bf": Infinity,
+        "bf": 9.952112627236716e+191,
         "mass": true,
         "top_mass": 1.0
       },
@@ -34,7 +34,7 @@
         "accession": "GCF_000022565.1",
         "arm": "near",
         "bayes": true,
-        "bf": Infinity,
+        "bf": 9.939182640622622e+243,
         "mass": true,
         "top_mass": 1.0
       },
@@ -42,7 +42,7 @@
         "accession": "GCF_000022565.1",
         "arm": "far",
         "bayes": true,
-        "bf": Infinity,
+        "bf": 9.939182640622622e+243,
         "mass": true,
         "top_mass": 1.0
       },
@@ -50,23 +50,23 @@
         "accession": "GCF_037482225.1",
         "arm": "near",
         "bayes": true,
-        "bf": Infinity,
+        "bf": 9999.000000000766,
         "mass": true,
-        "top_mass": 1.0
+        "top_mass": 0.9999
       },
       {
         "accession": "GCF_037482225.1",
         "arm": "far",
         "bayes": true,
-        "bf": Infinity,
+        "bf": 9999.000000000766,
         "mass": true,
-        "top_mass": 1.0
+        "top_mass": 0.9999
       },
       {
         "accession": "GCF_947251945.1",
         "arm": "near",
         "bayes": true,
-        "bf": Infinity,
+        "bf": 9.995000999900684e+19,
         "mass": true,
         "top_mass": 1.0
       },
@@ -74,7 +74,7 @@
         "accession": "GCF_947251945.1",
         "arm": "far",
         "bayes": true,
-        "bf": Infinity,
+        "bf": 9.995000999900684e+19,
         "mass": true,
         "top_mass": 1.0
       },
@@ -82,7 +82,7 @@
         "accession": "GCF_014524565.1",
         "arm": "near",
         "bayes": true,
-        "bf": Infinity,
+        "bf": 9.942164991864218e+231,
         "mass": true,
         "top_mass": 1.0
       },
@@ -90,7 +90,7 @@
         "accession": "GCF_014524565.1",
         "arm": "far",
         "bayes": true,
-        "bf": Infinity,
+        "bf": 9.942164991864218e+231,
         "mass": true,
         "top_mass": 1.0
       },
@@ -98,7 +98,7 @@
         "accession": "GCF_001687625.2",
         "arm": "near",
         "bayes": true,
-        "bf": Infinity,
+        "bf": 99980001.00000747,
         "mass": true,
         "top_mass": 1.0
       },
@@ -106,7 +106,7 @@
         "accession": "GCF_001687625.2",
         "arm": "far",
         "bayes": true,
-        "bf": Infinity,
+        "bf": 99980001.00000747,
         "mass": true,
         "top_mass": 1.0
       }
@@ -120,13 +120,13 @@
   "rows": [
     {
       "accession": "GCF_030295935.1",
-      "flow_seconds": 0.0754,
+      "flow_seconds": 0.0764,
       "g1_K": 1,
       "g1_explained": 17,
       "g1_residual": 0,
-      "g2_far_bf": Infinity,
+      "g2_far_bf": 9.952112627236716e+191,
       "g2_far_correct": true,
-      "g2_near_bf": Infinity,
+      "g2_near_bf": 9.952112627236716e+191,
       "g2_near_correct": true,
       "g2_zero_wrong": true,
       "g3_depth20_recover": true,
@@ -150,18 +150,18 @@
         }
       },
       "g4_major_only_sequence_events": 0,
-      "indexing_seconds": 2.1961,
-      "inference_seconds": 0.0495
+      "indexing_seconds": 2.3505,
+      "inference_seconds": 0.03816
     },
     {
       "accession": "GCF_000022565.1",
-      "flow_seconds": 0.0598,
+      "flow_seconds": 0.0599,
       "g1_K": 1,
       "g1_explained": 17,
       "g1_residual": 0,
-      "g2_far_bf": Infinity,
+      "g2_far_bf": 9.939182640622622e+243,
       "g2_far_correct": true,
-      "g2_near_bf": Infinity,
+      "g2_near_bf": 9.939182640622622e+243,
       "g2_near_correct": true,
       "g2_zero_wrong": true,
       "g3_depth20_recover": true,
@@ -185,18 +185,18 @@
         }
       },
       "g4_major_only_sequence_events": 0,
-      "indexing_seconds": 2.3891,
-      "inference_seconds": 0.0382
+      "indexing_seconds": 2.595,
+      "inference_seconds": 0.02819
     },
     {
       "accession": "GCF_037482225.1",
-      "flow_seconds": 0.0815,
+      "flow_seconds": 0.0792,
       "g1_K": 1,
       "g1_explained": 14,
       "g1_residual": 0,
-      "g2_far_bf": Infinity,
+      "g2_far_bf": 9999.0,
       "g2_far_correct": true,
-      "g2_near_bf": Infinity,
+      "g2_near_bf": 9999.0,
       "g2_near_correct": true,
       "g2_zero_wrong": true,
       "g3_depth20_recover": true,
@@ -220,18 +220,18 @@
         }
       },
       "g4_major_only_sequence_events": 0,
-      "indexing_seconds": 0.4316,
-      "inference_seconds": 0.03927
+      "indexing_seconds": 0.4581,
+      "inference_seconds": 0.04228
     },
     {
       "accession": "GCF_947251945.1",
-      "flow_seconds": 0.0804,
+      "flow_seconds": 0.0794,
       "g1_K": 1,
       "g1_explained": 19,
       "g1_residual": 0,
-      "g2_far_bf": Infinity,
+      "g2_far_bf": 9.995000999900684e+19,
       "g2_far_correct": true,
-      "g2_near_bf": Infinity,
+      "g2_near_bf": 9.995000999900684e+19,
       "g2_near_correct": true,
       "g2_zero_wrong": true,
       "g3_depth20_recover": true,
@@ -255,18 +255,18 @@
         }
       },
       "g4_major_only_sequence_events": 0,
-      "indexing_seconds": 0.6245,
-      "inference_seconds": 0.04651
+      "indexing_seconds": 0.6458,
+      "inference_seconds": 0.04002
     },
     {
       "accession": "GCF_014524565.1",
-      "flow_seconds": 0.0712,
+      "flow_seconds": 0.0702,
       "g1_K": 1,
       "g1_explained": 11,
       "g1_residual": 0,
-      "g2_far_bf": Infinity,
+      "g2_far_bf": 9.942164991864218e+231,
       "g2_far_correct": true,
-      "g2_near_bf": Infinity,
+      "g2_near_bf": 9.942164991864218e+231,
       "g2_near_correct": true,
       "g2_zero_wrong": true,
       "g3_depth20_recover": true,
@@ -290,18 +290,18 @@
         }
       },
       "g4_major_only_sequence_events": 0,
-      "indexing_seconds": 2.3151,
-      "inference_seconds": 0.04744
+      "indexing_seconds": 2.3896,
+      "inference_seconds": 0.03506
     },
     {
       "accession": "GCF_001687625.2",
-      "flow_seconds": 0.0424,
+      "flow_seconds": 0.0425,
       "g1_K": 1,
       "g1_explained": 17,
       "g1_residual": 0,
-      "g2_far_bf": Infinity,
+      "g2_far_bf": 99980001.0,
       "g2_far_correct": true,
-      "g2_near_bf": Infinity,
+      "g2_near_bf": 99980001.0,
       "g2_near_correct": true,
       "g2_zero_wrong": true,
       "g3_depth20_recover": true,
@@ -325,8 +325,8 @@
         }
       },
       "g4_major_only_sequence_events": 0,
-      "indexing_seconds": 1.87,
-      "inference_seconds": 0.01843
+      "indexing_seconds": 1.97,
+      "inference_seconds": 0.01669
     }
   ],
   "source_contract_sha256": "dce0e21fb01ad7edcdafe8cdae53a6d7373fe69b5783cf88708792075af42543",

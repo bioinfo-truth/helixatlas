@@ -3,7 +3,7 @@
 Wires the three frozen layers and runs the frozen gates on the V21z.2 panel:
 
 - G1 minimum genome: K*=1 (internal copy number, not K>=2);
-- G2 placement posterior + tau (Bayes factor >= 20) commit/abstain;
+- G2 placement posterior + commit threshold (posterior probability mass >= 0.95);
 - G3 copy number (regression, V22 G5);
 - G4 event classification (regression, V22 G2/G3/G6);
 - G5 three-layer independence (re-stated, structural);
@@ -27,8 +27,8 @@ from helixatlas_path.minimum_genome import minimum_genome_attribution
 from helixatlas_path.occurrence_index import KMER, build_index, reverse_complement
 from helixatlas_path.placement_posterior import (
     decide_placement,
-    fragment_placement_posterior,
     local_multiplicity,
+    soft_fragment_placement_posterior,
 )
 from helixatlas_path.sphere_flow import infer_segments, simulate_flow
 
@@ -37,8 +37,9 @@ SOURCE_CONTRACT = v21z2.SOURCE_CONTRACT
 RESULT = Path("results/kmer_sphere_v23.json")
 READ_LENGTH = 100
 SEEDS = list(range(8))
-TAU = 20.0
-P_MASS = 0.95
+TAU = 20.0  # informational Bayes-factor threshold (not a commit criterion)
+P_MASS = 0.95  # the commit rule: posterior probability mass >= 0.95
+Q40 = 40.0  # frozen materializer quality
 SAFETY_SECONDS = 1.0
 
 
@@ -97,11 +98,11 @@ def run() -> dict:
         near = (near_pair.r1, reverse_complement(near_pair.r2))
         far = (far_pair.r1, reverse_complement(far_pair.r2))
         near_dec = decide_placement(
-            *fragment_placement_posterior(near[0], near[1], 110, major, local_mu, KMER),
+            *soft_fragment_placement_posterior(near[0], near[1], 110, major, Q40),
             tau=TAU, p=P_MASS,
         )
         far_dec = decide_placement(
-            *fragment_placement_posterior(far[0], far[1], 110, major, local_mu, KMER),
+            *soft_fragment_placement_posterior(far[0], far[1], 110, major, Q40),
             tau=TAU, p=P_MASS,
         )
         g2_near_correct = near_dec.committed_offset == pos["near_r1"]

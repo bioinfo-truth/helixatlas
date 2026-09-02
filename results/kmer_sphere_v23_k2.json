@@ -1,0 +1,24 @@
+{
+  "experiment": "v23_real_two_genome_material",
+  "note": "flow/copy number is 2 in both scenarios (ambiguous); the flank-consistency discriminator attributes K=1 (shared flank) vs K=2 (distinct flanks) correctly.",
+  "passed": true,
+  "qualification_claimed": false,
+  "rows": [
+    {
+      "attributed_K": 1,
+      "correct": true,
+      "flow_copy_number_2": true,
+      "junction_literals_identical": true,
+      "scenario": "K1_one_genome_two_copies",
+      "true_K": 1
+    },
+    {
+      "attributed_K": 2,
+      "correct": true,
+      "flow_copy_number_2": true,
+      "junction_literals_identical": false,
+      "scenario": "K2_two_genomes_one_copy",
+      "true_K": 2
+    }
+  ]
+}
