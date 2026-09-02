@@ -1,0 +1,335 @@
+{
+  "checks": {
+    "G1_minimum_genome_all_K1": true,
+    "G2_placement_zero_wrong_commits": true,
+    "G3_copy_number_regression": true,
+    "G4_event_classification_regression": true,
+    "G5_three_layer_independence_restated": true,
+    "G6_evidence_ownership_restated": true,
+    "G7_resource_envelope": true
+  },
+  "comparison_arm": {
+    "agreement": 12,
+    "disagreement": 0,
+    "option1_bayes_factor_ge_20": 12,
+    "option2_mass_ge_0p95": 12,
+    "pairs": [
+      {
+        "accession": "GCF_030295935.1",
+        "arm": "near",
+        "bayes": true,
+        "bf": Infinity,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_030295935.1",
+        "arm": "far",
+        "bayes": true,
+        "bf": Infinity,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_000022565.1",
+        "arm": "near",
+        "bayes": true,
+        "bf": Infinity,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_000022565.1",
+        "arm": "far",
+        "bayes": true,
+        "bf": Infinity,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_037482225.1",
+        "arm": "near",
+        "bayes": true,
+        "bf": Infinity,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_037482225.1",
+        "arm": "far",
+        "bayes": true,
+        "bf": Infinity,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_947251945.1",
+        "arm": "near",
+        "bayes": true,
+        "bf": Infinity,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_947251945.1",
+        "arm": "far",
+        "bayes": true,
+        "bf": Infinity,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_014524565.1",
+        "arm": "near",
+        "bayes": true,
+        "bf": Infinity,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_014524565.1",
+        "arm": "far",
+        "bayes": true,
+        "bf": Infinity,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_001687625.2",
+        "arm": "near",
+        "bayes": true,
+        "bf": Infinity,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_001687625.2",
+        "arm": "far",
+        "bayes": true,
+        "bf": Infinity,
+        "mass": true,
+        "top_mass": 1.0
+      }
+    ]
+  },
+  "experiment": "v23_minimum_hypothesis_inference_engine",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/126",
+  "p_mass_comparison": 0.95,
+  "passed": true,
+  "qualification_claimed": false,
+  "rows": [
+    {
+      "accession": "GCF_030295935.1",
+      "flow_seconds": 0.0753,
+      "g1_K": 1,
+      "g1_explained": 17,
+      "g1_residual": 0,
+      "g2_far_bf": Infinity,
+      "g2_far_correct": true,
+      "g2_near_bf": Infinity,
+      "g2_near_correct": true,
+      "g2_zero_wrong": true,
+      "g3_depth20_recover": true,
+      "g3_no_wrong_commit_any_depth": true,
+      "g4_event_classes": {
+        "e1": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e2": {
+          "case": 3,
+          "max_multiplicity": 3
+        },
+        "e3": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e4": {
+          "case": 3,
+          "max_multiplicity": 3
+        }
+      },
+      "g4_major_only_sequence_events": 0,
+      "indexing_seconds": 2.1852,
+      "inference_seconds": 0.04816
+    },
+    {
+      "accession": "GCF_000022565.1",
+      "flow_seconds": 0.0593,
+      "g1_K": 1,
+      "g1_explained": 17,
+      "g1_residual": 0,
+      "g2_far_bf": Infinity,
+      "g2_far_correct": true,
+      "g2_near_bf": Infinity,
+      "g2_near_correct": true,
+      "g2_zero_wrong": true,
+      "g3_depth20_recover": true,
+      "g3_no_wrong_commit_any_depth": true,
+      "g4_event_classes": {
+        "e1": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e2": {
+          "case": 1,
+          "max_multiplicity": 1
+        },
+        "e3": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e4": {
+          "case": 1,
+          "max_multiplicity": 1
+        }
+      },
+      "g4_major_only_sequence_events": 0,
+      "indexing_seconds": 2.4038,
+      "inference_seconds": 0.03997
+    },
+    {
+      "accession": "GCF_037482225.1",
+      "flow_seconds": 0.0791,
+      "g1_K": 1,
+      "g1_explained": 14,
+      "g1_residual": 0,
+      "g2_far_bf": Infinity,
+      "g2_far_correct": true,
+      "g2_near_bf": Infinity,
+      "g2_near_correct": true,
+      "g2_zero_wrong": true,
+      "g3_depth20_recover": true,
+      "g3_no_wrong_commit_any_depth": true,
+      "g4_event_classes": {
+        "e1": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e2": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e3": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e4": {
+          "case": 3,
+          "max_multiplicity": 2
+        }
+      },
+      "g4_major_only_sequence_events": 0,
+      "indexing_seconds": 0.4247,
+      "inference_seconds": 0.0395
+    },
+    {
+      "accession": "GCF_947251945.1",
+      "flow_seconds": 0.0799,
+      "g1_K": 1,
+      "g1_explained": 19,
+      "g1_residual": 0,
+      "g2_far_bf": Infinity,
+      "g2_far_correct": true,
+      "g2_near_bf": Infinity,
+      "g2_near_correct": true,
+      "g2_zero_wrong": true,
+      "g3_depth20_recover": true,
+      "g3_no_wrong_commit_any_depth": true,
+      "g4_event_classes": {
+        "e1": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e2": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e3": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e4": {
+          "case": 3,
+          "max_multiplicity": 2
+        }
+      },
+      "g4_major_only_sequence_events": 0,
+      "indexing_seconds": 0.6215,
+      "inference_seconds": 0.04609
+    },
+    {
+      "accession": "GCF_014524565.1",
+      "flow_seconds": 0.0696,
+      "g1_K": 1,
+      "g1_explained": 11,
+      "g1_residual": 0,
+      "g2_far_bf": Infinity,
+      "g2_far_correct": true,
+      "g2_near_bf": Infinity,
+      "g2_near_correct": true,
+      "g2_zero_wrong": true,
+      "g3_depth20_recover": true,
+      "g3_no_wrong_commit_any_depth": true,
+      "g4_event_classes": {
+        "e1": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e2": {
+          "case": 1,
+          "max_multiplicity": 1
+        },
+        "e3": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e4": {
+          "case": 3,
+          "max_multiplicity": 3
+        }
+      },
+      "g4_major_only_sequence_events": 0,
+      "indexing_seconds": 2.2912,
+      "inference_seconds": 0.04661
+    },
+    {
+      "accession": "GCF_001687625.2",
+      "flow_seconds": 0.0415,
+      "g1_K": 1,
+      "g1_explained": 17,
+      "g1_residual": 0,
+      "g2_far_bf": Infinity,
+      "g2_far_correct": true,
+      "g2_near_bf": Infinity,
+      "g2_near_correct": true,
+      "g2_zero_wrong": true,
+      "g3_depth20_recover": true,
+      "g3_no_wrong_commit_any_depth": true,
+      "g4_event_classes": {
+        "e1": {
+          "case": 3,
+          "max_multiplicity": 3
+        },
+        "e2": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e3": {
+          "case": 3,
+          "max_multiplicity": 3
+        },
+        "e4": {
+          "case": 3,
+          "max_multiplicity": 2
+        }
+      },
+      "g4_major_only_sequence_events": 0,
+      "indexing_seconds": 1.8833,
+      "inference_seconds": 0.01757
+    }
+  ],
+  "source_contract_sha256": "dce0e21fb01ad7edcdafe8cdae53a6d7373fe69b5783cf88708792075af42543",
+  "status": "revealed_development_first_pass_complete",
+  "tau": 20.0
+}
