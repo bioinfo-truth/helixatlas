@@ -20,6 +20,8 @@ Two frozen claims are verified per locus:
 
 ### The loose vs tight junction fragment — recorded, not hidden
 
+![loose vs tight junction windows](../results/kmer_sphere_v22_junction_windows.png)
+
 The runner distinguishes two classes that the frozen wording collapses into
 "junction fragment":
 
