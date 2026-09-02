@@ -1,0 +1,87 @@
+{
+  "checks": {
+    "depth3_junction_crossing_ge_95pct_all_loci": true,
+    "g4_junction_llr_ge_20_all_loci": true
+  },
+  "experiment": "v22_phase3_depth3_junction_arm",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/126",
+  "note": "G4 and the depth-3 >=95% junction-crossing sampling gate pass. The placement-resolving fragment (R1 in copy, R2 in flank) is much rarer at depth 3 than the loose junction-crossing fragment; see 'placement_resolving_expected_fragments' and the findings.",
+  "passed": true,
+  "qualification_claimed": false,
+  "rows": [
+    {
+      "accession": "GCF_030295935.1",
+      "context_length": 1112,
+      "copy2_relative": 760,
+      "fragments_at_depth3": 16,
+      "g4_ge_20": true,
+      "g4_llr": 2178.0,
+      "junction_crossing_ge_95pct": true,
+      "junction_crossing_p_at_least_one": 1.0,
+      "placement_resolving_expected_fragments": 0.4225,
+      "repeat_length": 192
+    },
+    {
+      "accession": "GCF_000022565.1",
+      "context_length": 877,
+      "copy2_relative": 594,
+      "fragments_at_depth3": 13,
+      "g4_ge_20": true,
+      "g4_llr": 1220.18,
+      "junction_crossing_ge_95pct": true,
+      "junction_crossing_p_at_least_one": 1.0,
+      "placement_resolving_expected_fragments": 0.4425,
+      "repeat_length": 123
+    },
+    {
+      "accession": "GCF_037482225.1",
+      "context_length": 1204,
+      "copy2_relative": 755,
+      "fragments_at_depth3": 17,
+      "g4_ge_20": true,
+      "g4_llr": 2145.125,
+      "junction_crossing_ge_95pct": true,
+      "junction_crossing_p_at_least_one": 1.0,
+      "placement_resolving_expected_fragments": 0.355,
+      "repeat_length": 289
+    },
+    {
+      "accession": "GCF_947251945.1",
+      "context_length": 1150,
+      "copy2_relative": 847,
+      "fragments_at_depth3": 16,
+      "g4_ge_20": true,
+      "g4_llr": 2790.045,
+      "junction_crossing_ge_95pct": true,
+      "junction_crossing_p_at_least_one": 1.0,
+      "placement_resolving_expected_fragments": 0.3725,
+      "repeat_length": 143
+    },
+    {
+      "accession": "GCF_014524565.1",
+      "context_length": 1042,
+      "copy2_relative": 754,
+      "fragments_at_depth3": 15,
+      "g4_ge_20": true,
+      "g4_llr": 2138.58,
+      "junction_crossing_ge_95pct": true,
+      "junction_crossing_p_at_least_one": 1.0,
+      "placement_resolving_expected_fragments": 0.395,
+      "repeat_length": 128
+    },
+    {
+      "accession": "GCF_001687625.2",
+      "context_length": 607,
+      "copy2_relative": 316,
+      "fragments_at_depth3": 9,
+      "g4_ge_20": true,
+      "g4_llr": 233.28,
+      "junction_crossing_ge_95pct": true,
+      "junction_crossing_p_at_least_one": 1.0,
+      "placement_resolving_expected_fragments": 0.4375,
+      "repeat_length": 131
+    }
+  ],
+  "source_contract_sha256": "dce0e21fb01ad7edcdafe8cdae53a6d7373fe69b5783cf88708792075af42543",
+  "status": "revealed_development_phase3_complete"
+}

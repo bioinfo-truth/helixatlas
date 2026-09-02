@@ -28,7 +28,14 @@ import numpy as np
 
 import kmer_sphere_v21z2_source_selection as v21z2
 from helixatlas_path.occurrence_index import KMER, segment_decomposition
-from helixatlas_path.sphere_flow import round_unambiguous
+from helixatlas_path.sphere_flow import (
+    genome_multiplicity,
+    interior_unique_kmers,
+    local_multiplicity,
+    reference_flow,
+    round_unambiguous,
+    simulate_flow,
+)
 
 ISSUE = "https://github.com/bioinfo-truth/helixatlas/issues/126"
 SOURCE_CONTRACT = v21z2.SOURCE_CONTRACT
@@ -37,64 +44,6 @@ READ_LENGTH = 100
 MIN_SEGMENT_BP = 24
 DEPTHS = (5, 10, 20)
 SEEDS = 8
-
-
-def local_multiplicity(context: str) -> Counter:
-    """distinct k-mer -> number of occurrences within the PathLanguage window."""
-    return Counter(context[i : i + KMER] for i in range(len(context) - KMER + 1))
-
-
-def genome_multiplicity(contigs: list[str]) -> Counter:
-    counts: Counter = Counter()
-    for contig in contigs:
-        for start in range(len(contig) - KMER + 1):
-            kmer = contig[start : start + KMER]
-            if counts[kmer] < 3:
-                counts[kmer] += 1
-    return counts
-
-
-def simulate_flow(contig: str, cs: int, cl: int, depth: int, seed: int) -> Counter:
-    """Tiled reads at ``depth`` over the PathLanguage window [cs, cs+cl).
-
-    Reads are sampled in contig coordinates with a margin so that every k-mer
-    inside the window (including boundary k-mers) is fully coverable — a
-    boundary k-mer is not under-covered, which would bias its flow ratio.
-    """
-    rng = np.random.default_rng(seed)
-    n_reads = int(depth * cl / READ_LENGTH)
-    lo = cs - (READ_LENGTH - KMER)
-    hi = cs + cl - KMER
-    starts = rng.integers(lo, hi + 1, n_reads)
-    flow: Counter = Counter()
-    for start in starts:
-        read = contig[int(start) : int(start) + READ_LENGTH]
-        # count each distinct k-mer once per read (collapsed traversal); two
-        # close occurrences of the same k-mer within one read must not
-        # double-count.
-        for kmer in set(read[i : i + KMER] for i in range(READ_LENGTH - KMER + 1)):
-            flow[kmer] += 1
-    return flow
-
-
-def interior_unique_kmers(context: str, local_mu: Counter, genome_mu: Counter) -> list[str]:
-    """k-mers that are unique locally AND genome-wide.
-
-    Genome-uniqueness already guarantees the k-mer has no flank copy that
-    could contaminate its flow, so no additional interior-position filter is
-    needed once reads fully cover the window.
-    """
-    return [
-        context[i : i + KMER]
-        for i in range(len(context) - KMER + 1)
-        if local_mu[context[i : i + KMER]] == 1
-        and genome_mu.get(context[i : i + KMER], 0) == 1
-    ]
-
-
-def reference_flow(flow: Counter, reference_kmers: list[str]) -> float:
-    values = [flow.get(kmer, 0) for kmer in reference_kmers]
-    return float(np.mean(values)) if values else 0.0
 
 
 def analyze_carrier(
