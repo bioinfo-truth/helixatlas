@@ -1,0 +1,335 @@
+{
+  "checks": {
+    "G1_minimum_genome_all_K1": true,
+    "G2_placement_zero_wrong_commits": true,
+    "G3_copy_number_regression": true,
+    "G4_event_classification_regression": true,
+    "G5_three_layer_independence_restated": true,
+    "G6_evidence_ownership_restated": true,
+    "G7_resource_envelope": true
+  },
+  "comparison_arm": {
+    "agreement": 12,
+    "disagreement": 0,
+    "option1_bayes_factor_ge_20": 12,
+    "option2_mass_ge_0p95": 12,
+    "pairs": [
+      {
+        "accession": "GCF_002355155.1",
+        "arm": "near",
+        "bayes": true,
+        "bf": 9.975029977009302e+99,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_002355155.1",
+        "arm": "far",
+        "bayes": true,
+        "bf": 9.975029977009302e+99,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_000222485.1",
+        "arm": "near",
+        "bayes": true,
+        "bf": 9.983013593202431e+67,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_000222485.1",
+        "arm": "far",
+        "bayes": true,
+        "bf": 9.983013593202431e+67,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_000012365.1",
+        "arm": "near",
+        "bayes": true,
+        "bf": 999700029999.075,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_000012365.1",
+        "arm": "far",
+        "bayes": true,
+        "bf": 999700029999.075,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_041953405.1",
+        "arm": "near",
+        "bayes": true,
+        "bf": 9.950122304232466e+199,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_041953405.1",
+        "arm": "far",
+        "bayes": true,
+        "bf": 9.950122304232466e+199,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_029277305.1",
+        "arm": "near",
+        "bayes": true,
+        "bf": 9.988006597801357e+47,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_029277305.1",
+        "arm": "far",
+        "bayes": true,
+        "bf": 9.988006597801357e+47,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_027941755.1",
+        "arm": "near",
+        "bayes": true,
+        "bf": 999700029999.075,
+        "mass": true,
+        "top_mass": 1.0
+      },
+      {
+        "accession": "GCF_027941755.1",
+        "arm": "far",
+        "bayes": true,
+        "bf": 999700029999.075,
+        "mass": true,
+        "top_mass": 1.0
+      }
+    ]
+  },
+  "experiment": "v23_minimum_hypothesis_inference_engine",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/126",
+  "p_mass_comparison": 0.95,
+  "passed": true,
+  "qualification_claimed": false,
+  "rows": [
+    {
+      "accession": "GCF_002355155.1",
+      "flow_seconds": 0.0597,
+      "g1_K": 1,
+      "g1_explained": 15,
+      "g1_residual": 0,
+      "g2_far_bf": 9.975029977009302e+99,
+      "g2_far_correct": true,
+      "g2_near_bf": 9.975029977009302e+99,
+      "g2_near_correct": true,
+      "g2_zero_wrong": true,
+      "g3_depth20_recover": true,
+      "g3_no_wrong_commit_any_depth": true,
+      "g4_event_classes": {
+        "e1": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e2": {
+          "case": 1,
+          "max_multiplicity": 1
+        },
+        "e3": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e4": {
+          "case": 1,
+          "max_multiplicity": 1
+        }
+      },
+      "g4_major_only_sequence_events": 0,
+      "indexing_seconds": 2.0305,
+      "inference_seconds": 0.0277
+    },
+    {
+      "accession": "GCF_000222485.1",
+      "flow_seconds": 0.0495,
+      "g1_K": 1,
+      "g1_explained": 11,
+      "g1_residual": 0,
+      "g2_far_bf": 9.983013593202431e+67,
+      "g2_far_correct": true,
+      "g2_near_bf": 9.983013593202431e+67,
+      "g2_near_correct": true,
+      "g2_zero_wrong": true,
+      "g3_depth20_recover": true,
+      "g3_no_wrong_commit_any_depth": true,
+      "g4_event_classes": {
+        "e1": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e2": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e3": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e4": {
+          "case": 3,
+          "max_multiplicity": 2
+        }
+      },
+      "g4_major_only_sequence_events": 0,
+      "indexing_seconds": 3.8636,
+      "inference_seconds": 0.022
+    },
+    {
+      "accession": "GCF_000012365.1",
+      "flow_seconds": 0.0456,
+      "g1_K": 1,
+      "g1_explained": 31,
+      "g1_residual": 0,
+      "g2_far_bf": 999700029999.075,
+      "g2_far_correct": true,
+      "g2_near_bf": 999700029999.075,
+      "g2_near_correct": true,
+      "g2_zero_wrong": true,
+      "g3_depth20_recover": true,
+      "g3_no_wrong_commit_any_depth": true,
+      "g4_event_classes": {
+        "e1": {
+          "case": 3,
+          "max_multiplicity": 3
+        },
+        "e2": {
+          "case": 3,
+          "max_multiplicity": 3
+        },
+        "e3": {
+          "case": 3,
+          "max_multiplicity": 3
+        },
+        "e4": {
+          "case": 3,
+          "max_multiplicity": 3
+        }
+      },
+      "g4_major_only_sequence_events": 0,
+      "indexing_seconds": 4.1465,
+      "inference_seconds": 0.01913
+    },
+    {
+      "accession": "GCF_041953405.1",
+      "flow_seconds": 0.0406,
+      "g1_K": 1,
+      "g1_explained": 9,
+      "g1_residual": 0,
+      "g2_far_bf": 9.950122304232466e+199,
+      "g2_far_correct": true,
+      "g2_near_bf": 9.950122304232466e+199,
+      "g2_near_correct": true,
+      "g2_zero_wrong": true,
+      "g3_depth20_recover": true,
+      "g3_no_wrong_commit_any_depth": true,
+      "g4_event_classes": {
+        "e1": {
+          "case": 3,
+          "max_multiplicity": 3
+        },
+        "e2": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e3": {
+          "case": 3,
+          "max_multiplicity": 3
+        },
+        "e4": {
+          "case": 3,
+          "max_multiplicity": 2
+        }
+      },
+      "g4_major_only_sequence_events": 0,
+      "indexing_seconds": 2.5956,
+      "inference_seconds": 0.01655
+    },
+    {
+      "accession": "GCF_029277305.1",
+      "flow_seconds": 0.0438,
+      "g1_K": 1,
+      "g1_explained": 16,
+      "g1_residual": 0,
+      "g2_far_bf": 9.988006597801357e+47,
+      "g2_far_correct": true,
+      "g2_near_bf": 9.988006597801357e+47,
+      "g2_near_correct": true,
+      "g2_zero_wrong": true,
+      "g3_depth20_recover": true,
+      "g3_no_wrong_commit_any_depth": true,
+      "g4_event_classes": {
+        "e1": {
+          "case": 3,
+          "max_multiplicity": 3
+        },
+        "e2": {
+          "case": 3,
+          "max_multiplicity": 3
+        },
+        "e3": {
+          "case": 3,
+          "max_multiplicity": 3
+        },
+        "e4": {
+          "case": 3,
+          "max_multiplicity": 3
+        }
+      },
+      "g4_major_only_sequence_events": 0,
+      "indexing_seconds": 2.4949,
+      "inference_seconds": 0.0182
+    },
+    {
+      "accession": "GCF_027941755.1",
+      "flow_seconds": 0.0618,
+      "g1_K": 1,
+      "g1_explained": 20,
+      "g1_residual": 0,
+      "g2_far_bf": 999700029999.075,
+      "g2_far_correct": true,
+      "g2_near_bf": 999700029999.075,
+      "g2_near_correct": true,
+      "g2_zero_wrong": true,
+      "g3_depth20_recover": true,
+      "g3_no_wrong_commit_any_depth": true,
+      "g4_event_classes": {
+        "e1": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e2": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e3": {
+          "case": 3,
+          "max_multiplicity": 2
+        },
+        "e4": {
+          "case": 3,
+          "max_multiplicity": 2
+        }
+      },
+      "g4_major_only_sequence_events": 0,
+      "indexing_seconds": 1.6482,
+      "inference_seconds": 0.03049
+    }
+  ],
+  "source_contract_sha256": "fd4aaae2fe89d29aaa8ae3d663d1cc4d523fcce9cd0884d52096ad85ea4da491",
+  "status": "revealed_development_first_pass_complete",
+  "tau": 20.0
+}

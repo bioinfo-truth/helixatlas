@@ -1,0 +1,267 @@
+{
+  "arms": [
+    "asymmetric_single",
+    "symmetric_single",
+    "redundant_same_information",
+    "informative_intersection",
+    "unlinked_intersection",
+    "unique_coordinate_phased",
+    "unique_coordinate_unlinked",
+    "matched_major_only"
+  ],
+  "expected": {
+    "arm_rows": 48,
+    "matched_blocks": 6,
+    "placement_bound_formula": "2 * reads_per_arm * copy_multiplicity + 2 with reads_per_arm=4 and copy_multiplicity=2",
+    "regressions": {
+      "v21w_maximum_phase_margin_gain": 4.0,
+      "v21w_minimum_phase_margin_gain": 1.0,
+      "v21x_deliberately_unrescued_blocks": 24,
+      "v21x_rescued_blocks": 72
+    }
+  },
+  "experiment": "v23_blind2_source_panel",
+  "experimental_unit": "source genome",
+  "fixed": {
+    "geometry_invariant": "realized_insert_210_bp_exact",
+    "insert_mean_bp": 210,
+    "insert_sd_bp": 10,
+    "kmer": 20,
+    "phase_log_weight_per_molecule": 1.0,
+    "phred": 40,
+    "read_length": 100,
+    "read_start_jitter_bp": [
+      0,
+      5
+    ],
+    "symmetric_insert_sd_bp": 1000000000,
+    "top_k": 16
+  },
+  "gates": {
+    "maximum_complete_local_hypothesis_space": 32,
+    "maximum_peak_rss_gib": 2.0,
+    "maximum_phase_mass_per_molecule": 1.000000000001,
+    "maximum_placement_network_assignment_count": 18,
+    "maximum_priority_queue_size": 64,
+    "maximum_runtime_seconds_per_arm": 0.5,
+    "score_tolerance": 1e-09
+  },
+  "inference_class": "genome_disjoint_blind_qualification",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/126",
+  "nesting": "locus, arm, and technical layout are nested within genome",
+  "outcome_visibility": {
+    "independent_confirmation_claimed": false,
+    "parameter_grid_searched": false,
+    "v21z2_development_seen": true,
+    "v21z_development_seen": true,
+    "v23_blind1_outcomes_seen": true,
+    "v23_blind2_read_outcomes_seen": false
+  },
+  "panel": [
+    {
+      "accession": "GCF_002355155.1",
+      "fasta_path": "data/ncbi/v23_blind2_natural_repeat/refseq/bacteria/GCF_002355155.1/GCF_002355155.1_ASM235515v1_genomic.fna.gz",
+      "fasta_sha256": "d631ed991aa90b1bb4e945e2d3d6fdcaeb5966bf23af4f6cb0cc1ab7db65c640",
+      "locus": {
+        "context_length": 869,
+        "context_sha256": "99661f6477618e71895423d0b963179d7c10c6a65843dc42cbdbd7549f4f3a4d",
+        "context_start": 466006,
+        "contig_index": 0,
+        "copy1_start": 466106,
+        "copy2_start": 466499,
+        "copy_count": 2,
+        "entrance_20mer": "TCAACGGTGAGATCATGCAC",
+        "exit_20mer": "GCTGATGTAGATCAGACCTT",
+        "path_end": 809,
+        "path_start": 100,
+        "repeat_length": 216,
+        "repeat_sha256": "35fbd6030ed4effc8499f7dfeff419f2c2a3bfa23562b44adbf954fc2d4347fc",
+        "spacer_20mer": "ACTGATGAAGATCAGACTTT",
+        "spacer_length": 177,
+        "unique_replacement": {
+          "length": 216,
+          "sha256": "85eff7f6a2c2d93a8c12bfde1a0d233d31de8d5482812c4a262b01ac510086ef",
+          "start": 3150681
+        }
+      },
+      "longest_contig_sha256": "e044e25c428015b460752d947df590764a4f19e17f780e34f08104994cf60261",
+      "organism": "Corynebacterium suranareeae",
+      "species_taxid": 2506452,
+      "split": "blind_qualification_2"
+    },
+    {
+      "accession": "GCF_000222485.1",
+      "fasta_path": "data/ncbi/v23_blind2_natural_repeat/refseq/bacteria/GCF_000222485.1/GCF_000222485.1_ASM22248v1_genomic.fna.gz",
+      "fasta_sha256": "320996cf1db6a9a9d9067939f2613ae33bfcc08c4acb89f5edfa33c39968c4cf",
+      "locus": {
+        "context_length": 725,
+        "context_sha256": "f6bb7e84607e2c74fc67ecf837f0710d1b38c4625fa6c69d0128840d4cd4ff73",
+        "context_start": 1482442,
+        "contig_index": 0,
+        "copy1_start": 1482542,
+        "copy2_start": 1482856,
+        "copy_count": 2,
+        "entrance_20mer": "TGAAAAATACATGAATCCCT",
+        "exit_20mer": "ATGGGATTCGGTTTTGTAAA",
+        "path_end": 665,
+        "path_start": 100,
+        "repeat_length": 151,
+        "repeat_sha256": "a51b22a70d311a53c813dd0a3120583cec6dd4b3d4f5b3eb73e6ddd38988b44c",
+        "spacer_20mer": "TTGGGATTCGGTTTTGTAAA",
+        "spacer_length": 163,
+        "unique_replacement": {
+          "length": 151,
+          "sha256": "2881f463ad434e22151351cbb39eb7ae432821afb82ac857b681f51cabde83bb",
+          "start": 5770932
+        }
+      },
+      "longest_contig_sha256": "5e73edbe5415b1d3f57a963f2a381a1e27158d62b21c652dbf9b12cd5152b341",
+      "organism": "Cyclobacterium marinum DSM 745",
+      "species_taxid": 104,
+      "split": "blind_qualification_2"
+    },
+    {
+      "accession": "GCF_000012365.1",
+      "fasta_path": "data/ncbi/v23_blind2_natural_repeat/refseq/bacteria/GCF_000012365.1/GCF_000012365.1_ASM1236v1_genomic.fna.gz",
+      "fasta_sha256": "af2efb57e2cfcef0ddd401dbf73ea1449177cc57bb63b75d4b06a723cc07bad4",
+      "locus": {
+        "context_length": 664,
+        "context_sha256": "6163b55a8679f4d82c9f08a533e61e01d156667f4846084a752fec90cdbf7638",
+        "context_start": 1140270,
+        "contig_index": 1,
+        "copy1_start": 1140370,
+        "copy2_start": 1140637,
+        "copy_count": 2,
+        "entrance_20mer": "GTGGACAGCGAATTGATGCC",
+        "exit_20mer": "TGGTCGATGTGGAAGTCGAC",
+        "path_end": 604,
+        "path_start": 100,
+        "repeat_length": 137,
+        "repeat_sha256": "841125c23b63875341f355b829a3c1f7370d4de2ad822aed94b975c0707ce86f",
+        "spacer_20mer": "CGGTCGACGTGGAAGTCGAA",
+        "spacer_length": 130,
+        "unique_replacement": {
+          "length": 137,
+          "sha256": "9d9201d9949fbec1719b3b32918c62222a639a4a7ea581d714c0fa8e99eadd80",
+          "start": 2686708
+        }
+      },
+      "longest_contig_sha256": "640f4b8dda98a2ff679faed00773fea5ca5f834bdeb3786d11e5a0735ed1539d",
+      "organism": "Burkholderia thailandensis E264",
+      "species_taxid": 57975,
+      "split": "blind_qualification_2"
+    },
+    {
+      "accession": "GCF_041953405.1",
+      "fasta_path": "data/ncbi/v23_blind2_natural_repeat/refseq/bacteria/GCF_041953405.1/GCF_041953405.1_ASM4195340v1_genomic.fna.gz",
+      "fasta_sha256": "cba3f2ce43c62eef2d7fe37c9cab916749dfff3551832d2aae469ed5d6afb39d",
+      "locus": {
+        "context_length": 603,
+        "context_sha256": "81d3587b387ee428ceb27a4955579a34afdd20a8ea0d4dbd713ac38d2fdd2a10",
+        "context_start": 771493,
+        "contig_index": 0,
+        "copy1_start": 771593,
+        "copy2_start": 771794,
+        "copy_count": 2,
+        "entrance_20mer": "GTTGTGGCGGTGTCAGTTGT",
+        "exit_20mer": "TGTGGATGTGATGAAAATTA",
+        "path_end": 543,
+        "path_start": 100,
+        "repeat_length": 142,
+        "repeat_sha256": "f46ca2721b078c35004c87861babc34f7b64b5bbc1eccee247827fbfdfc862bd",
+        "spacer_20mer": "CGTGGATGTGATGAAAATTA",
+        "spacer_length": 59,
+        "unique_replacement": {
+          "length": 142,
+          "sha256": "e3cc68f98205822c0e0add911fb0bce31f0f2e8340aaade4079edb12caf36be2",
+          "start": 1948298
+        }
+      },
+      "longest_contig_sha256": "930c3f021eeac68386ddbb7744ae9573d45db86e77d9bee551099569fed4915f",
+      "organism": "Providencia xihuensis",
+      "species_taxid": 3342830,
+      "split": "blind_qualification_2"
+    },
+    {
+      "accession": "GCF_029277305.1",
+      "fasta_path": "data/ncbi/v23_blind2_natural_repeat/refseq/bacteria/GCF_029277305.1/GCF_029277305.1_ASM2927730v1_genomic.fna.gz",
+      "fasta_sha256": "a31cd05d12e28f81df80d71bc8c0b5d1b54ac86fd850b6ee6f0fe80ced9ff05a",
+      "locus": {
+        "context_length": 643,
+        "context_sha256": "6a71c429fcf257e47eb75c629b925dac5799e81d95887121f31acf085c6b55b3",
+        "context_start": 607892,
+        "contig_index": 0,
+        "copy1_start": 607992,
+        "copy2_start": 608229,
+        "copy_count": 2,
+        "entrance_20mer": "GGGCTCTTCCGCTTTTCTGG",
+        "exit_20mer": "GCTTCAGCATTTCATTCAAA",
+        "path_end": 583,
+        "path_start": 100,
+        "repeat_length": 146,
+        "repeat_sha256": "cbcdeb44c85decd4bb6570925d3b20bcde1b7ef5ca6b66d0f19a79b9757b39aa",
+        "spacer_20mer": "CCTTCAGCATTTCATTCAAA",
+        "spacer_length": 91,
+        "unique_replacement": {
+          "length": 146,
+          "sha256": "2cb1205a54ffaaf4158ed7abe0e927133e5e5edb78088e34b55fe01248f68d24",
+          "start": 1046512
+        }
+      },
+      "longest_contig_sha256": "ca76fe5b0d1d6eb4c9ea7e2eff02854d1c519a3bb315cba413f2d4bfdcd50a92",
+      "organism": "Guptibacillus hwajinpoensis",
+      "species_taxid": 208199,
+      "split": "blind_qualification_2"
+    },
+    {
+      "accession": "GCF_027941755.1",
+      "fasta_path": "data/ncbi/v23_blind2_natural_repeat/refseq/bacteria/GCF_027941755.1/GCF_027941755.1_ASM2794175v1_genomic.fna.gz",
+      "fasta_sha256": "a7d1472ec140acf6af10d2840202270075d6dbebb498cb506762db2baf38fe31",
+      "locus": {
+        "context_length": 919,
+        "context_sha256": "3ee64d82cdd8f105a797fdd39c9c7d805b1e9735f9d31ea77d0f108433a13be8",
+        "context_start": 82539,
+        "contig_index": 0,
+        "copy1_start": 82639,
+        "copy2_start": 83120,
+        "copy_count": 2,
+        "entrance_20mer": "TTTAAAGTAACTATTTTTAG",
+        "exit_20mer": "CTTTTCTTTTTCAATAGCCA",
+        "path_end": 859,
+        "path_start": 100,
+        "repeat_length": 178,
+        "repeat_sha256": "dafbb4fdb0514b55ceba82700bcbb8f34366f2fd8fe8da7e3bf85b0ef52f717f",
+        "spacer_20mer": "TTTTTCTTTTTCAATAGCCA",
+        "spacer_length": 303,
+        "unique_replacement": {
+          "length": 178,
+          "sha256": "156bed107fda65aaa045e88102ecb3ba864279e22948be18dbafd20194c656fb",
+          "start": 1362423
+        }
+      },
+      "longest_contig_sha256": "0892de6bd564ba0e7b332dc68b2cb1931d29beecdb4c74e9bb8ccb59070f86bd",
+      "organism": "Tenacibaculum retecalamus",
+      "species_taxid": 3018315,
+      "split": "blind_qualification_2"
+    }
+  ],
+  "qualification_claimed": false,
+  "schema_version": 1,
+  "seed": 2026090400,
+  "selection_audit_sha256": "04da3faeb2c5e063094c49f2a57ac31c1dd32d80a2020a3539830ec85604779f",
+  "selection_checks": {
+    "all_candidate_fastas_audited": true,
+    "all_historical_fastas_audited": true,
+    "candidate_history_cluster_disjoint": true,
+    "candidate_pair_cluster_disjoint": true,
+    "every_genome_has_natural_repeat": true,
+    "every_locus_layout_frozen": true,
+    "zero_exact_accession_overlap": true
+  },
+  "source_artifact_sha256": {
+    "kmer_sphere_v23_blind2_source_selection.py": "05e7658d0679ece0bf0b58c94a6265c5672a226900096371beae0d184779e229",
+    "results/kmer_sphere_v23_blind2_selection_audit.json": "04da3faeb2c5e063094c49f2a57ac31c1dd32d80a2020a3539830ec85604779f"
+  },
+  "status": "frozen_before_outcomes",
+  "stopping_rule": "freeze accessions, FASTA hashes, loci, seeds, layouts, and all gates before any read outcome; run once and publish every failed gate without changing the panel, pipeline, thresholds, seeds, or exclusions; fixture or audit defects fixed transparently with an amendment before the accepted replay"
+}
