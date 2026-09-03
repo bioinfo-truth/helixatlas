@@ -1,8 +1,8 @@
 {
   "checks": {
-    "G1_minimum_genome_all_K1": false,
+    "G1_minimum_genome_all_K1": true,
     "G2_placement_zero_wrong_commits": true,
-    "G3_copy_number_regression": false,
+    "G3_copy_number_regression": true,
     "G4_event_classification_regression": true,
     "G5_three_layer_independence_restated": true,
     "G6_evidence_ownership_restated": true,
@@ -115,12 +115,12 @@
   "experiment": "v23_minimum_hypothesis_inference_engine",
   "issue": "https://github.com/bioinfo-truth/helixatlas/issues/126",
   "p_mass_comparison": 0.95,
-  "passed": false,
+  "passed": true,
   "qualification_claimed": false,
   "rows": [
     {
       "accession": "GCF_016127855.1",
-      "flow_seconds": 0.0518,
+      "flow_seconds": 0.0527,
       "g1_K": 1,
       "g1_explained": 9,
       "g1_residual": 0,
@@ -150,22 +150,22 @@
         }
       },
       "g4_major_only_sequence_events": 0,
-      "indexing_seconds": 1.7922,
-      "inference_seconds": 0.02403
+      "indexing_seconds": 1.8003,
+      "inference_seconds": 0.02408
     },
     {
       "accession": "GCF_050154735.1",
-      "flow_seconds": 0.0914,
-      "g1_K": 2,
-      "g1_explained": 58,
-      "g1_residual": 3,
+      "flow_seconds": 0.0953,
+      "g1_K": 1,
+      "g1_explained": 61,
+      "g1_residual": 0,
       "g2_far_bf": 9.959081893499003e+163,
       "g2_far_correct": true,
       "g2_near_bf": 9.987007797141898e+51,
       "g2_near_correct": true,
       "g2_zero_wrong": true,
-      "g3_depth20_recover": false,
-      "g3_no_wrong_commit_any_depth": false,
+      "g3_depth20_recover": true,
+      "g3_no_wrong_commit_any_depth": true,
       "g4_event_classes": {
         "e1": {
           "case": 3,
@@ -185,12 +185,12 @@
         }
       },
       "g4_major_only_sequence_events": 0,
-      "indexing_seconds": 2.9865,
-      "inference_seconds": 0.04716
+      "indexing_seconds": 2.9684,
+      "inference_seconds": 0.04686
     },
     {
       "accession": "GCF_003063625.1",
-      "flow_seconds": 0.0527,
+      "flow_seconds": 0.0695,
       "g1_K": 1,
       "g1_explained": 11,
       "g1_residual": 0,
@@ -220,22 +220,22 @@
         }
       },
       "g4_major_only_sequence_events": 0,
-      "indexing_seconds": 3.5155,
-      "inference_seconds": 0.02417
+      "indexing_seconds": 3.5541,
+      "inference_seconds": 0.02449
     },
     {
       "accession": "GCF_009936175.1",
-      "flow_seconds": 0.0519,
-      "g1_K": 2,
-      "g1_explained": 8,
-      "g1_residual": 2,
+      "flow_seconds": 0.053,
+      "g1_K": 1,
+      "g1_explained": 10,
+      "g1_residual": 0,
       "g2_far_bf": 9.951117415972615e+195,
       "g2_far_correct": true,
       "g2_near_bf": 9.951117415972615e+195,
       "g2_near_correct": true,
       "g2_zero_wrong": true,
-      "g3_depth20_recover": false,
-      "g3_no_wrong_commit_any_depth": false,
+      "g3_depth20_recover": true,
+      "g3_no_wrong_commit_any_depth": true,
       "g4_event_classes": {
         "e1": {
           "case": 3,
@@ -255,12 +255,12 @@
         }
       },
       "g4_major_only_sequence_events": 0,
-      "indexing_seconds": 0.8827,
-      "inference_seconds": 0.02449
+      "indexing_seconds": 0.872,
+      "inference_seconds": 0.02442
     },
     {
       "accession": "GCF_043633585.1",
-      "flow_seconds": 0.0604,
+      "flow_seconds": 0.0605,
       "g1_K": 1,
       "g1_explained": 11,
       "g1_residual": 0,
@@ -290,12 +290,12 @@
         }
       },
       "g4_major_only_sequence_events": 0,
-      "indexing_seconds": 2.1544,
-      "inference_seconds": 0.0299
+      "indexing_seconds": 2.1428,
+      "inference_seconds": 0.02999
     },
     {
       "accession": "GCF_055387835.1",
-      "flow_seconds": 0.0578,
+      "flow_seconds": 0.057,
       "g1_K": 1,
       "g1_explained": 13,
       "g1_residual": 0,
@@ -325,8 +325,8 @@
         }
       },
       "g4_major_only_sequence_events": 0,
-      "indexing_seconds": 2.19,
-      "inference_seconds": 0.02631
+      "indexing_seconds": 2.1864,
+      "inference_seconds": 0.02627
     }
   ],
   "source_contract_sha256": "5169ba5895f5539cf724ee2e640a19fc86a191cab8089acfa18a4ab619ce5dd9",

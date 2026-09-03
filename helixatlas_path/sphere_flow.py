@@ -75,8 +75,11 @@ def simulate_flow(
 ) -> Counter:
     """Tiled reads at ``depth`` over the window [cs, cs+cl), in contig coords.
 
-    A read-length margin keeps boundary k-mers fully covered.  Each distinct
-    k-mer is counted once per read (collapsed traversal).
+    A read-length margin keeps boundary k-mers fully covered.  Flow is the
+    **occurrence count** (multiset), not a per-distinct-k-mer dedup: a read that
+    passes two close copies of the same k-mer counts twice, which is what copy
+    number requires.  Only k-mers lying fully within the context are counted, so
+    the flow window matches the ground-truth local-multiplicity window.
     """
     rng = np.random.default_rng(seed)
     n_reads = int(depth * cl / read_length)
@@ -86,8 +89,10 @@ def simulate_flow(
     flow: Counter = Counter()
     for start in starts:
         read = contig[int(start) : int(start) + read_length]
-        for kmer in set(read[i : i + k] for i in range(read_length - k + 1)):
-            flow[kmer] += 1
+        for i in range(read_length - k + 1):
+            pos = int(start) + i
+            if cs <= pos <= cs + cl - k:
+                flow[read[i : i + k]] += 1
     return flow
 
 
@@ -145,12 +150,16 @@ def infer_segments(
     results: list[SegmentInference] = []
     for start, end, m in segments:
         seg_kmers = [context[i : i + k] for i in range(start, end + 1)]
-        ratios = [
-            float(np.mean([flow.get(kmer, 0) for kmer in seg_kmers])) / ref
-            for flow, ref in zip(flows, refs)
-            if ref > 0
+        seg_flows = [
+            float(np.mean([flow.get(kmer, 0) for kmer in seg_kmers])) for flow in flows
         ]
-        mean_r = float(np.mean(ratios)) if ratios else float("nan")
+        # ratio of means (unbiased at low depth), not the mean of per-seed ratios.
+        mean_r = (
+            float(np.mean(seg_flows)) / float(np.mean(refs))
+            if refs and float(np.mean(refs)) > 0
+            else float("nan")
+        )
+        ratios = [sf / rf for sf, rf in zip(seg_flows, refs) if rf > 0]
         std_r = float(np.std(ratios)) if ratios else float("nan")
         m_hat = int(round(mean_r)) if math.isfinite(mean_r) else None
         committed = round_unambiguous(mean_r, std_r, multiplier)

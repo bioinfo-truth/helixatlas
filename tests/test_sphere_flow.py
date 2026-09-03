@@ -49,14 +49,34 @@ class FlowHelpersTests(unittest.TestCase):
         counts = genome_multiplicity([contig], k=2, cap=3)
         self.assertEqual(counts["AA"], 3)
 
-    def test_simulate_flow_is_deterministic_and_collapses(self):
-        contig = "A" * 400  # one distinct 20-mer, collapsed traversal
+    def test_simulate_flow_is_deterministic_and_counts_occurrences(self):
+        contig = "A" * 400
         cs, cl = 100, 200
         f1 = simulate_flow(contig, cs, cl, depth=10, seed=1)
         f2 = simulate_flow(contig, cs, cl, depth=10, seed=1)
         self.assertEqual(f1, f2)
-        # every read contains the single distinct k-mer, so flow == n_reads
-        self.assertEqual(f1["A" * 20], int(10 * cl / 100))
+        # multiset (occurrence count): the homopolymer k-mer is counted once per
+        # in-context occurrence, far above the one-per-read dedup of the old code.
+        self.assertGreater(f1["A" * 20], int(10 * cl / 100))
+
+    def test_simulate_flow_counts_close_copies(self):
+        # a 25bp motif repeated twice, 25bp apart: a read can span both copies.
+        # The multiset flow must count both (ratio ~2), not dedup them (~1).
+        rng = np.random.default_rng(5)
+
+        def rand(n):
+            return "".join(rng.choice(list("ACGT"), n))
+
+        motif = rand(25)
+        contig = rand(120) + motif + rand(25) + motif + rand(120)
+        cs, cl = 100, 200  # motif copies at 120-145 and 170-195, both in-context
+        motif_kmer = motif[:20]
+        ref_kmer = contig[225:245]  # in flank2, unique
+        ratios = []
+        for seed in range(8):
+            f = simulate_flow(contig, cs, cl, depth=20, seed=seed)
+            ratios.append(f[motif_kmer] / max(1, f[ref_kmer]))
+        self.assertGreater(float(np.mean(ratios)), 1.5)
 
     def test_interior_unique_kmers_excludes_genome_wide_repeat(self):
         shared = "A" * 20
