@@ -1,0 +1,37 @@
+{
+  "arms": {
+    "r1": {
+      "attributed": "ambiguous_or_K1_copy",
+      "expected_ratio": 1,
+      "measured_ratio": 1.423,
+      "per_seed_ratios": [
+        0.923,
+        1.875,
+        0.8,
+        0.571,
+        1.5,
+        4.0,
+        1.0,
+        0.714
+      ]
+    },
+    "r3": {
+      "attributed": "K=2",
+      "expected_ratio": 3,
+      "measured_ratio": 3.321,
+      "per_seed_ratios": [
+        2.571,
+        4.75,
+        1.571,
+        1.444,
+        2.333,
+        6.5,
+        6.0,
+        1.4
+      ]
+    }
+  },
+  "experiment": "v23_k2_two_genome_mixture",
+  "note": "abundance-ratio discriminator: K=2 (two genomes) recovers the mix ratio r; K=1+copy=2 always gives 1:1. r=3 recovers ~3 => K=2; r=1 is the irreducible ambiguity (K=2 at 1:1 equals K=1+copy).",
+  "qualification_claimed": false
+}
