@@ -37,8 +37,20 @@ class WeightedSphere:
         return self.short[kmer] | self.long[kmer]
 
     def loop_weight(self, kmer: str) -> int:
-        """Copy number of the loop this k-mer sits on = its occurrence count."""
+        """Occurrence count of a k-mer (copy number only from a reference walk)."""
         return self.weight[kmer]
+
+    def flow_ratio(self, query_kmer: str, reference_kmer: str) -> float:
+        """Copy number = occurrence-flow ratio to a unique (1x) reference k-mer.
+
+        Built from reads, each k-mer's weight is ``coverage x genome count``;
+        the ratio to a unique reference k-mer cancels coverage and leaves the
+        local copy number.
+        """
+        ref = self.weight[reference_kmer]
+        if ref == 0:
+            return float("nan")
+        return self.weight[query_kmer] / ref
 
     def node_count(self) -> int:
         return len(self.weight)

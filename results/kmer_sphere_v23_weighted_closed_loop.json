@@ -1,0 +1,89 @@
+{
+  "accumulation": {
+    "1": {
+      "committed": false,
+      "mean_flow_ratio": NaN,
+      "rounded_copy_number": null,
+      "std_flow_ratio": NaN,
+      "top_posterior_copy": null,
+      "top_posterior_mass": 0.0,
+      "unambiguous_rounding": null
+    },
+    "2": {
+      "committed": false,
+      "mean_flow_ratio": 3.803931651012462,
+      "rounded_copy_number": 4,
+      "std_flow_ratio": 3.3445567317022826,
+      "top_posterior_copy": 3,
+      "top_posterior_mass": 0.3825141088588856,
+      "unambiguous_rounding": null
+    },
+    "4": {
+      "committed": false,
+      "mean_flow_ratio": 2.1109405145942235,
+      "rounded_copy_number": 2,
+      "std_flow_ratio": 0.9875427703131467,
+      "top_posterior_copy": 2,
+      "top_posterior_mass": 0.4534081433829565,
+      "unambiguous_rounding": null
+    },
+    "8": {
+      "committed": false,
+      "mean_flow_ratio": 1.9730344563412623,
+      "rounded_copy_number": 2,
+      "std_flow_ratio": 0.5325438885473973,
+      "top_posterior_copy": 2,
+      "top_posterior_mass": 0.7437148981630951,
+      "unambiguous_rounding": null
+    },
+    "16": {
+      "committed": false,
+      "mean_flow_ratio": 1.9376913994006177,
+      "rounded_copy_number": 2,
+      "std_flow_ratio": 0.38150785489708844,
+      "top_posterior_copy": 2,
+      "top_posterior_mass": 0.9342064804442948,
+      "unambiguous_rounding": 2
+    },
+    "32": {
+      "committed": true,
+      "mean_flow_ratio": 2.04970130838771,
+      "rounded_copy_number": 2,
+      "std_flow_ratio": 0.19119509983167535,
+      "top_posterior_copy": 2,
+      "top_posterior_mass": 0.9999952356926765,
+      "unambiguous_rounding": 2
+    }
+  },
+  "checks": {
+    "G1_graph_built_from_reads": true,
+    "G2_collapse_converges_to_true_copy_number": true,
+    "G3_long_edges_cross_both_boundaries": true,
+    "G4_singles_alone_cannot_cross_boundaries": true,
+    "G5_full_depth_commits": true
+  },
+  "commit_threshold_mass": 0.95,
+  "experiment": "v23_weighted_sphere_closed_loop",
+  "fragment_insert": 210,
+  "full_depth_long_edge_count": 84,
+  "full_depth_node_count": 446,
+  "full_depth_short_edge_count": 446,
+  "genome_length": 600,
+  "paired_long_edges": {
+    "left_boundary": 21,
+    "other": 26,
+    "repeat_interior": 29,
+    "right_boundary": 8
+  },
+  "passed": true,
+  "qualification_claimed": false,
+  "read_length": 100,
+  "repeat_length": 150,
+  "singles_only_long_edges": {
+    "left_boundary": 0,
+    "other": 0,
+    "repeat_interior": 0,
+    "right_boundary": 0
+  },
+  "true_copy_number": 2
+}
