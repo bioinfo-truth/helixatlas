@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "G1_graph_built": true,
+    "G3_loop_weight_is_copy_number": true,
+    "G6_linear_size": true
+  },
+  "experiment": "v23_weighted_sphere",
+  "genome_length": 500,
+  "long_edge_count": 1,
+  "loop_weight": 2,
+  "node_count": 350,
+  "passed": true,
+  "qualification_claimed": false,
+  "short_edge_count": 350
+}
