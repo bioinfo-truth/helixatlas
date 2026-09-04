@@ -105,3 +105,12 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 | depth × segment-length tolerance（深度×段长容差） | copy number 只在 flow ratio 与**其它每个整数**都相距 `> 2× standard deviation` 时才 commit `round(flow ratio)`（unambiguous rounding），否则 abstain（报区间） | standard deviation 随深度 × 段长衰减；短段/低深度须弃权；紧邻重复（occurrence distance < read length）系统性偏时也弃权 |
 | structural formula vs safety ceiling（结构公式 vs 安全阀） | 结构公式 = 由载体结构量（max multiplicity / max event count / reads）推的界，随载体变；安全阀 = 固定上限（1s / 2GiB），不随载体变 | 分开以免把 time 误当结构界 |
 | commit threshold（commit 阈值） | posterior probability mass ≥ 0.95：top mode 占后验 ≥ 95% 才 commit，否则 abstain（报等价类/区间）；全项目统一（placement / junction / copy number） | Bayes factor 与 log-likelihood ratio 退为信息项；与 unambiguous rounding（2× standard deviation）近似等价；copy 层 commit ⟺ flank exposure × Phred quality ≥ ~13 |
+
+## 🔧 V23 带权 sphere 语义
+
+| 术语 | 工作定义 | 边界 |
+| --- | --- | --- |
+| 带权 sphere 图（weighted sphere） | 一张图 `G = (V, E_s, E_l, w)`：节点 = 不同 k-mer 字面（坍缩）；短边 = 1bp 邻接；长边 = paired 110bp 跳；权 = 节点出现计数（= 圈数 = 拷贝数）。坍缩 = 加边 + 加权（不是投票） | 从 reads 建图时原始权 = coverage × 拷贝数，拷贝数须取 flow ratio（对唯一 reference） |
+| 短边（short edge） | `k-mer_i → k-mer_{i+1}`：相邻 k-mer 之间的一碱基有向滑动，来自 read 的 walk | 与 sphere edge/shift 同一概念；在带权图中是 `E_s` |
+| 长边（long edge） | `k-mer_i → k-mer_{i+110}`：paired fragment 两端 R1↔R2 的单条 110bp 跳；insert 210 是推论 | 单条长边不能独立给出坐标，须与唯一端 anchor 的短边链联合传播坐标 |
+| 惰性 occurrence-lift（lazy occurrence-lift） | 全局保持坍缩（每个不同 k-mer 一个节点，故有圈）；只在消歧时、局部临时把圈里的 k-mer 展开成 `(k-mer, occurrence)`，用短边+长边+权把一条 read 定到某个 occurrence；用完即弃，不物化全局 occurrence 图 | 展开是瞬时的局部对象；圈的内部顺序（k-mer → unit 内 offset）来自短边链 walk，不在本原语内重建 |

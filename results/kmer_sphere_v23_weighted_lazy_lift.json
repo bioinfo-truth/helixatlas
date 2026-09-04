@@ -1,0 +1,44 @@
+{
+  "backward_placement": {
+    "kind": "repeat",
+    "occurrence": 1,
+    "resolved": true
+  },
+  "checks": {
+    "G1_cycle_detected": true,
+    "G2_copy_number_from_flow": true,
+    "G3_backward_anchor_places_last_copy": true,
+    "G4_forward_anchor_places_first_copy": true,
+    "G5_lone_repeat_read_abstains": true,
+    "G6_unique_flank_read_resolved": true
+  },
+  "copy_number": 2,
+  "detected_cycle_kmer_count": 133,
+  "detected_on_repeat_count": 131,
+  "experiment": "v23_weighted_sphere_lazy_lift",
+  "flank_placement": {
+    "kind": "flank",
+    "occurrence": null,
+    "resolved": true
+  },
+  "flow_ratio": 2.111473616442467,
+  "forward_placement": {
+    "kind": "repeat",
+    "occurrence": 0,
+    "resolved": true
+  },
+  "genome_length": 600,
+  "graph_unchanged": {
+    "long_edge_count": 84,
+    "node_count": 446,
+    "short_edge_count": 446
+  },
+  "lone_placement": {
+    "kind": "repeat",
+    "occurrence": null,
+    "resolved": false
+  },
+  "passed": true,
+  "qualification_claimed": false,
+  "repeat_length": 150
+}
