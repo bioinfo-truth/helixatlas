@@ -60,7 +60,7 @@ multiplicity 过滤**：
 
 ## 6. 交付顺序推进
 
-§8.1–8.3 已毕（确认 + prereg + 实现含 lazy lift）；本步 = §8.4 的自然 repeat 半环。剩余：
+§8.1–8.3 已毕（确认 + prereg + 实现含 lazy lift）；本步 = §8.4 的自然 repeat 半环。
+K≥2 mixture 半环另见 `v23-weighted-sphere-k2-mixture.md`（已毕）。剩余：
 
-- §8.4 的 K≥2 mixture 半环（weighted-sphere 版，现有 `kmer_sphere_v23_k2_mixture.py` 是旧引擎）；
 - §8.5 新 panel 盲样（生产资格鉴定的真正门槛，仍含「真实宏基因组 mix + 完整 factor graph」）。

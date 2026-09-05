@@ -1,0 +1,43 @@
+{
+  "arms": {
+    "r1": {
+      "attribution": "ambiguous_or_K1_copy",
+      "expected_ratio": 1,
+      "measured_ratio": 1.423,
+      "per_seed_ratios": [
+        0.923,
+        1.875,
+        0.8,
+        0.571,
+        1.5,
+        4.0,
+        1.0,
+        0.714
+      ]
+    },
+    "r3": {
+      "attribution": "K=2",
+      "expected_ratio": 3,
+      "measured_ratio": 3.321,
+      "per_seed_ratios": [
+        2.571,
+        4.75,
+        1.571,
+        1.444,
+        2.333,
+        6.5,
+        6.0,
+        1.4
+      ]
+    }
+  },
+  "checks": {
+    "G1_r3_recovers_ratio_is_K2": true,
+    "G2_r1_discriminator_abstains": true
+  },
+  "experiment": "v23_weighted_sphere_k2_mixture",
+  "frozen_spec": "docs/v23-k2-mixture-spec.md",
+  "note": "abundance-ratio discriminator read off WeightedSphere weights: K=2 recovers mix ratio r; K=1+copy=2 is stuck at 1:1.",
+  "passed": true,
+  "qualification_claimed": false
+}
