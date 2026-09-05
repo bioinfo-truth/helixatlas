@@ -9,9 +9,8 @@ from helixatlas_path.lazy_lift import LazyOccurrenceLift, detect_cycle
 def _lift() -> LazyOccurrenceLift:
     return LazyOccurrenceLift(
         cycle_offset={"X40": 40, "X0": 0},
-        copy_number=2,
+        copy_starts=[150, 300],
         repeat_length=150,
-        left_boundary=150,
         left_anchor_pos={"L1": 40},
         right_anchor_pos={"R2": 450},
     )
@@ -61,6 +60,24 @@ class LazyOccurrenceLiftTests(unittest.TestCase):
         lift.place("X40", "R2", partner_offset=+110)
         lift.place("X40")
         self.assertEqual(set(lift.__dict__), before)
+
+    def test_spaced_copies_place_across_spacer(self):
+        # natural-repeat layout: flank1(100) + X(123) + spacer(371) + X(123) + flank2
+        lift = LazyOccurrenceLift(
+            cycle_offset={"X40": 40, "X10": 10},
+            copy_starts=[100, 594],
+            repeat_length=123,
+            left_anchor_pos={"L0": 0},
+            right_anchor_pos={"R2": 744},
+        )
+        # X40 in copy 2 sits at 594 + 40 = 634; R2 at 744 propagates -110
+        p = lift.place("X40", "R2", partner_offset=+110)
+        self.assertTrue(p.resolved)
+        self.assertEqual(p.occurrence, 1)
+        # X10 in copy 1 sits at 100 + 10 = 110; L0 at 0 propagates +110
+        q = lift.place("X10", "L0", partner_offset=-110)
+        self.assertTrue(q.resolved)
+        self.assertEqual(q.occurrence, 0)
 
     def test_detect_cycle_by_flow_ratio(self):
         weight = Counter({"unique": 10, "repeat": 21, "borderline": 11})

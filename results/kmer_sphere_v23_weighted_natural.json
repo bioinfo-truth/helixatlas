@@ -1,0 +1,94 @@
+{
+  "accession": "GCF_000022565.1",
+  "accumulation": {
+    "1": {
+      "committed": false,
+      "mean_flow_ratio": 1.5248835770308324,
+      "rounded_copy_number": 2,
+      "std_flow_ratio": 1.253858711048049,
+      "top_posterior_copy": 2,
+      "top_posterior_mass": 0.3964929859754591
+    },
+    "2": {
+      "committed": false,
+      "mean_flow_ratio": 1.751544872213112,
+      "rounded_copy_number": 2,
+      "std_flow_ratio": 0.9359169258984529,
+      "top_posterior_copy": 2,
+      "top_posterior_mass": 0.4595806524623321
+    },
+    "4": {
+      "committed": false,
+      "mean_flow_ratio": 1.6886491881045138,
+      "rounded_copy_number": 2,
+      "std_flow_ratio": 0.44110516835697966,
+      "top_posterior_copy": 2,
+      "top_posterior_mass": 0.7169963261206166
+    },
+    "8": {
+      "committed": false,
+      "mean_flow_ratio": 1.7380477623929835,
+      "rounded_copy_number": 2,
+      "std_flow_ratio": 0.5146250538016464,
+      "top_posterior_copy": 2,
+      "top_posterior_mass": 0.6833668591397833
+    },
+    "16": {
+      "committed": false,
+      "mean_flow_ratio": 1.9254705123062656,
+      "rounded_copy_number": 2,
+      "std_flow_ratio": 0.47025586425850646,
+      "top_posterior_copy": 2,
+      "top_posterior_mass": 0.8193736069616954
+    },
+    "32": {
+      "committed": true,
+      "mean_flow_ratio": 2.080547495591831,
+      "rounded_copy_number": 2,
+      "std_flow_ratio": 0.2289795505839245,
+      "top_posterior_copy": 2,
+      "top_posterior_mass": 0.999649122662025
+    }
+  },
+  "backward_placement": {
+    "kind": "repeat",
+    "occurrence": 1,
+    "resolved": true
+  },
+  "checks": {
+    "G1_natural_repeat_is_exact": true,
+    "G2_collapse_converges_to_true_copy_number": true,
+    "G3_backward_anchor_places_copy2": true,
+    "G4_forward_anchor_places_copy1": true,
+    "G5_lone_repeat_read_abstains": true,
+    "G6_full_depth_commits": true
+  },
+  "context_length": 877,
+  "context_start": 4472,
+  "contig": 0,
+  "copy_starts_relative": [
+    100,
+    594
+  ],
+  "experiment": "v23_weighted_sphere_natural",
+  "forward_placement": {
+    "kind": "repeat",
+    "occurrence": 0,
+    "resolved": true
+  },
+  "lone_placement": {
+    "kind": "repeat",
+    "occurrence": null,
+    "resolved": false
+  },
+  "passed": true,
+  "qualification_claimed": false,
+  "repeat_length": 123,
+  "spacer_length": 371,
+  "spacer_overlaps_repeat": true,
+  "true_copy_number": 2,
+  "x_kmer_multiplicity_distribution": {
+    "2": 47,
+    "3": 57
+  }
+}

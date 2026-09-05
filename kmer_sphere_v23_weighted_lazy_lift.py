@@ -91,9 +91,8 @@ def run() -> dict:
     }
     lift = LazyOccurrenceLift(
         cycle_offset=cycle_offset,
-        copy_number=copy_number,
+        copy_starts=[LEFT_BOUNDARY + c * REPEAT_LEN for c in range(copy_number)],
         repeat_length=REPEAT_LEN,
-        left_boundary=LEFT_BOUNDARY,
         left_anchor_pos=left_anchor_pos,
         right_anchor_pos=right_anchor_pos,
     )

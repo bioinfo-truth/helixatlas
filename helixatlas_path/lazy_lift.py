@@ -40,32 +40,33 @@ class LazyOccurrenceLift:
 
     - ``cycle_offset``: cycle k-mer -> offset (bp) of that k-mer within the
       repeat unit;
-    - ``left_boundary`` / ``right_boundary``: local coordinates where the
-      repeat starts / ends (right - left = copy_number * repeat_length);
+    - ``copy_starts``: local coordinate where each copy begins (tandem copies
+      are equally spaced; spaced copies carry the spacer in the gap);
+    - ``repeat_length``: length of one repeat unit in bp;
     - ``left_anchor_pos`` / ``right_anchor_pos``: unique flank k-mer -> local
       coordinate (the anchors whose coordinates are already known).
     """
 
     cycle_offset: dict[str, int]
-    copy_number: int
+    copy_starts: list[int]
     repeat_length: int
-    left_boundary: int
     left_anchor_pos: dict[str, int] = field(default_factory=dict)
     right_anchor_pos: dict[str, int] = field(default_factory=dict)
+
+    @property
+    def copy_number(self) -> int:
+        return len(self.copy_starts)
 
     def occurrences(self, kmer: str) -> list[int]:
         """Lift one cycle k-mer into its per-copy local positions (transient).
 
-        Returns the ``copy_number`` local coordinates where ``kmer`` sits, one
-        per copy.  An empty list means the k-mer is not on this cycle.
+        Returns one local coordinate per copy where ``kmer`` sits.  An empty
+        list means the k-mer is not on this cycle.
         """
         offset = self.cycle_offset.get(kmer)
         if offset is None:
             return []
-        return [
-            self.left_boundary + c * self.repeat_length + offset
-            for c in range(self.copy_number)
-        ]
+        return [start + offset for start in self.copy_starts]
 
     def place(
         self,
@@ -96,10 +97,9 @@ class LazyOccurrenceLift:
         if partner_pos is None:
             return Placement("repeat", None, False)
         kmer_pos = partner_pos - partner_offset
-        occ = (kmer_pos - self.left_boundary) // self.repeat_length
-        if 0 <= occ < self.copy_number and kmer_pos in occurrences:
-            return Placement("repeat", occ, True)
-        return Placement("repeat", None, False)
+        if kmer_pos not in occurrences:
+            return Placement("repeat", None, False)
+        return Placement("repeat", occurrences.index(kmer_pos), True)
 
 
 def detect_cycle(weight, reference_kmer: str, threshold: float = 1.5) -> set[str]:
