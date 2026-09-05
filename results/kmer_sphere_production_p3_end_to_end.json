@@ -1,0 +1,258 @@
+{
+  "arms": {
+    "r1.0": {
+      "avg_k2_mass": 0.0,
+      "avg_n_A_reads": 820.2,
+      "avg_n_B_reads": 799.5,
+      "committed_K2_any_seed": false,
+      "expected_ratio": 1.0,
+      "per_seed": [
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 834,
+          "n_B_reads": 793,
+          "node_count": 191524,
+          "seed": 2026090600,
+          "short_edge_count": 191804
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 835,
+          "n_B_reads": 779,
+          "node_count": 191524,
+          "seed": 2026091600,
+          "short_edge_count": 191810
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 798,
+          "n_B_reads": 799,
+          "node_count": 191567,
+          "seed": 2026092600,
+          "short_edge_count": 191848
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 809,
+          "n_B_reads": 741,
+          "node_count": 191166,
+          "seed": 2026093600,
+          "short_edge_count": 191438
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 824,
+          "n_B_reads": 833,
+          "node_count": 191147,
+          "seed": 2026094600,
+          "short_edge_count": 191423
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 798,
+          "n_B_reads": 828,
+          "node_count": 190976,
+          "seed": 2026095600,
+          "short_edge_count": 191230
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 836,
+          "n_B_reads": 815,
+          "node_count": 191672,
+          "seed": 2026096600,
+          "short_edge_count": 191962
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 828,
+          "n_B_reads": 808,
+          "node_count": 191501,
+          "seed": 2026097600,
+          "short_edge_count": 191778
+        }
+      ]
+    },
+    "r1.2": {
+      "avg_k2_mass": 0.0,
+      "avg_n_A_reads": 888.5,
+      "avg_n_B_reads": 731.8,
+      "committed_K2_any_seed": false,
+      "expected_ratio": 1.2,
+      "per_seed": [
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 896,
+          "n_B_reads": 737,
+          "node_count": 191524,
+          "seed": 2026090600,
+          "short_edge_count": 191804
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 888,
+          "n_B_reads": 727,
+          "node_count": 191524,
+          "seed": 2026091600,
+          "short_edge_count": 191810
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 867,
+          "n_B_reads": 724,
+          "node_count": 191567,
+          "seed": 2026092600,
+          "short_edge_count": 191848
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 876,
+          "n_B_reads": 668,
+          "node_count": 191166,
+          "seed": 2026093600,
+          "short_edge_count": 191438
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 906,
+          "n_B_reads": 752,
+          "node_count": 191146,
+          "seed": 2026094600,
+          "short_edge_count": 191422
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 877,
+          "n_B_reads": 757,
+          "node_count": 190976,
+          "seed": 2026095600,
+          "short_edge_count": 191230
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 893,
+          "n_B_reads": 755,
+          "node_count": 191672,
+          "seed": 2026096600,
+          "short_edge_count": 191962
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 905,
+          "n_B_reads": 734,
+          "node_count": 191500,
+          "seed": 2026097600,
+          "short_edge_count": 191777
+        }
+      ]
+    },
+    "r3.0": {
+      "avg_k2_mass": 1.0,
+      "avg_n_A_reads": 1207.9,
+      "avg_n_B_reads": 419.4,
+      "committed_K2_any_seed": true,
+      "expected_ratio": 3.0,
+      "per_seed": [
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1237,
+          "n_B_reads": 417,
+          "node_count": 191462,
+          "seed": 2026090600,
+          "short_edge_count": 191739
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1224,
+          "n_B_reads": 401,
+          "node_count": 191462,
+          "seed": 2026091600,
+          "short_edge_count": 191746
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1186,
+          "n_B_reads": 417,
+          "node_count": 191541,
+          "seed": 2026092600,
+          "short_edge_count": 191819
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1145,
+          "n_B_reads": 402,
+          "node_count": 191141,
+          "seed": 2026093600,
+          "short_edge_count": 191412
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1222,
+          "n_B_reads": 435,
+          "node_count": 191089,
+          "seed": 2026094600,
+          "short_edge_count": 191362
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1180,
+          "n_B_reads": 436,
+          "node_count": 190915,
+          "seed": 2026095600,
+          "short_edge_count": 191166
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1253,
+          "n_B_reads": 413,
+          "node_count": 191624,
+          "seed": 2026096600,
+          "short_edge_count": 191912
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1216,
+          "n_B_reads": 434,
+          "node_count": 191472,
+          "seed": 2026097600,
+          "short_edge_count": 191746
+        }
+      ]
+    }
+  },
+  "checks": {
+    "G1_posterior_normalized": true,
+    "G2_r1_abstains": true,
+    "G3_r1_2_abstains_weak_signal": true,
+    "G4_r3_commits_K2": true,
+    "G5_end_to_end_graph_built": true
+  },
+  "commit_mass": 0.95,
+  "experiment": "production_p3_end_to_end",
+  "passed": true,
+  "qualification_claimed": false
+}

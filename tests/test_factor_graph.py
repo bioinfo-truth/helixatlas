@@ -41,6 +41,20 @@ class FactorGraphTests(unittest.TestCase):
     def test_empty_observation(self):
         self.assertEqual(abundance_factor_graph(0, 0, 50, 50), [])
 
+    def test_read_count_model_commits_k2_at_r3(self):
+        # read-count observation (n_A=n_B=1 -> p = r/(r+1))
+        hyps = abundance_factor_graph(1200, 400, 1, 1)
+        mass, committed = decide_K2(hyps, 0.95)
+        self.assertGreaterEqual(mass, 0.95)
+        self.assertTrue(committed)
+
+    def test_read_count_model_abstains_at_weak_signal(self):
+        # ratio ~1.2 is too close to 1:1 -> abstain on K=2
+        hyps = abundance_factor_graph(880, 720, 1, 1)
+        mass, committed = decide_K2(hyps, 0.95)
+        self.assertLess(mass, 0.95)
+        self.assertFalse(committed)
+
 
 if __name__ == "__main__":
     unittest.main()
