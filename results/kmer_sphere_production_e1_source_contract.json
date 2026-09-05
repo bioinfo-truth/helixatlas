@@ -1,0 +1,36 @@
+{
+  "experiment": "production_e1_panel",
+  "genomes": [
+    {
+      "accession": "GCF_000266885.1",
+      "fasta_path": "data/ncbi/production_e1_heldout/refseq/bacteria/GCF_000266885.1/GCF_000266885.1_ASM26688v1_genomic.fna.gz",
+      "fasta_sha256": "d497447ab3b8ea8900bf7426142a2d025d5f948c77463a5fb334d67e911ae7ca",
+      "genus": "Turneriella",
+      "organism": "Turneriella parva DSM 21527"
+    },
+    {
+      "accession": "GCF_000767685.1",
+      "fasta_path": "data/ncbi/production_e1_heldout/refseq/bacteria/GCF_000767685.1/GCF_000767685.1_ASM76768v1_genomic.fna.gz",
+      "fasta_sha256": "d630b48fcd1a563930c9031621543c13f2e07c7acc41d02e0382ac6c4a241409",
+      "genus": "Corynebacterium",
+      "organism": "Corynebacterium ramonii"
+    },
+    {
+      "accession": "GCF_051307165.1",
+      "fasta_path": "data/ncbi/production_e1_heldout/refseq/bacteria/GCF_051307165.1/GCF_051307165.1_ASM5130716v1_genomic.fna.gz",
+      "fasta_sha256": "3c9246a0afd6be655d72a830cc55c60520082b2c4142b0567ebae6ac3e12dd1f",
+      "genus": "Paenibacillus",
+      "organism": "Paenibacillus salivarius"
+    }
+  ],
+  "qualification_claimed": false,
+  "schema_version": 1,
+  "seed": 2026090900,
+  "selection_audit_sha256": "5fa4b7024a0181ff1917ed4a01272261086cbc9129c749eb09f58a896cb9d9a6",
+  "selection_checks": {
+    "distinct_genera": true,
+    "three_genomes": true,
+    "zero_exact_accession_overlap": true
+  },
+  "status": "frozen_before_outcomes"
+}

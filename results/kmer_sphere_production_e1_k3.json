@@ -1,0 +1,341 @@
+{
+  "arms": {
+    "three_genome": {
+      "avg_top_mass": 1.0,
+      "committed_any_seed": true,
+      "fractions": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "majority_K": 3,
+      "per_seed": [
+        {
+          "committed": true,
+          "counts": [
+            817,
+            761,
+            785
+          ],
+          "node_count": 302408,
+          "seed": 2026091000,
+          "short_edge_count": 302813,
+          "top_K": 3,
+          "top_fractions": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.333333333
+          ],
+          "top_mass": 1.0
+        },
+        {
+          "committed": true,
+          "counts": [
+            788,
+            809,
+            809
+          ],
+          "node_count": 303151,
+          "seed": 2026092000,
+          "short_edge_count": 303589,
+          "top_K": 3,
+          "top_fractions": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.333333333
+          ],
+          "top_mass": 1.0
+        },
+        {
+          "committed": true,
+          "counts": [
+            802,
+            832,
+            772
+          ],
+          "node_count": 302505,
+          "seed": 2026093000,
+          "short_edge_count": 302891,
+          "top_K": 3,
+          "top_fractions": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.333333333
+          ],
+          "top_mass": 1.0
+        },
+        {
+          "committed": true,
+          "counts": [
+            816,
+            820,
+            787
+          ],
+          "node_count": 302151,
+          "seed": 2026094000,
+          "short_edge_count": 302539,
+          "top_K": 3,
+          "top_fractions": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.333333333
+          ],
+          "top_mass": 1.0
+        },
+        {
+          "committed": true,
+          "counts": [
+            782,
+            862,
+            798
+          ],
+          "node_count": 303550,
+          "seed": 2026095000,
+          "short_edge_count": 303991,
+          "top_K": 3,
+          "top_fractions": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.333333333
+          ],
+          "top_mass": 1.0
+        },
+        {
+          "committed": true,
+          "counts": [
+            835,
+            793,
+            814
+          ],
+          "node_count": 302664,
+          "seed": 2026096000,
+          "short_edge_count": 303069,
+          "top_K": 3,
+          "top_fractions": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.333333333
+          ],
+          "top_mass": 1.0
+        },
+        {
+          "committed": true,
+          "counts": [
+            817,
+            755,
+            820
+          ],
+          "node_count": 302915,
+          "seed": 2026097000,
+          "short_edge_count": 303344,
+          "top_K": 3,
+          "top_fractions": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.333333333
+          ],
+          "top_mass": 1.0
+        },
+        {
+          "committed": true,
+          "counts": [
+            790,
+            852,
+            767
+          ],
+          "node_count": 302213,
+          "seed": 2026098000,
+          "short_edge_count": 302610,
+          "top_K": 3,
+          "top_fractions": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.333333333
+          ],
+          "top_mass": 1.0
+        }
+      ]
+    },
+    "two_genome_subset": {
+      "avg_top_mass": 1.0,
+      "committed_any_seed": true,
+      "fractions": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "majority_K": 2,
+      "per_seed": [
+        {
+          "committed": true,
+          "counts": [
+            1196,
+            1177,
+            0
+          ],
+          "node_count": 207582,
+          "seed": 2026091000,
+          "short_edge_count": 207967,
+          "top_K": 2,
+          "top_fractions": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "top_mass": 1.0
+        },
+        {
+          "committed": true,
+          "counts": [
+            1188,
+            1230,
+            0
+          ],
+          "node_count": 208305,
+          "seed": 2026092000,
+          "short_edge_count": 208722,
+          "top_K": 2,
+          "top_fractions": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "top_mass": 1.0
+        },
+        {
+          "committed": true,
+          "counts": [
+            1245,
+            1185,
+            0
+          ],
+          "node_count": 207649,
+          "seed": 2026093000,
+          "short_edge_count": 208014,
+          "top_K": 2,
+          "top_fractions": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "top_mass": 1.0
+        },
+        {
+          "committed": true,
+          "counts": [
+            1234,
+            1203,
+            0
+          ],
+          "node_count": 207299,
+          "seed": 2026094000,
+          "short_edge_count": 207666,
+          "top_K": 2,
+          "top_fractions": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "top_mass": 1.0
+        },
+        {
+          "committed": true,
+          "counts": [
+            1242,
+            1235,
+            0
+          ],
+          "node_count": 208705,
+          "seed": 2026095000,
+          "short_edge_count": 209125,
+          "top_K": 2,
+          "top_fractions": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "top_mass": 1.0
+        },
+        {
+          "committed": true,
+          "counts": [
+            1241,
+            1217,
+            0
+          ],
+          "node_count": 207819,
+          "seed": 2026096000,
+          "short_edge_count": 208203,
+          "top_K": 2,
+          "top_fractions": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "top_mass": 1.0
+        },
+        {
+          "committed": true,
+          "counts": [
+            1196,
+            1217,
+            0
+          ],
+          "node_count": 208073,
+          "seed": 2026097000,
+          "short_edge_count": 208481,
+          "top_K": 2,
+          "top_fractions": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "top_mass": 1.0
+        },
+        {
+          "committed": true,
+          "counts": [
+            1230,
+            1187,
+            0
+          ],
+          "node_count": 207367,
+          "seed": 2026098000,
+          "short_edge_count": 207743,
+          "top_K": 2,
+          "top_fractions": [
+            0.5,
+            0.5,
+            0.0
+          ],
+          "top_mass": 1.0
+        }
+      ]
+    }
+  },
+  "checks": {
+    "G1_three_genome_K3": true,
+    "G2_two_genome_subset_K2": true,
+    "G3_posterior_normalized": true,
+    "G4_end_to_end_graph_built": true
+  },
+  "commit_mass": 0.95,
+  "experiment": "production_e1_k3",
+  "genomes": [
+    {
+      "accession": "GCF_000266885.1",
+      "organism": "Turneriella parva DSM 21527"
+    },
+    {
+      "accession": "GCF_000767685.1",
+      "organism": "Corynebacterium ramonii"
+    },
+    {
+      "accession": "GCF_051307165.1",
+      "organism": "Paenibacillus salivarius"
+    }
+  ],
+  "grid_size": 13,
+  "passed": true,
+  "qualification_claimed": false
+}

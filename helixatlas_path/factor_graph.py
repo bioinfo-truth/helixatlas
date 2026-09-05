@@ -75,6 +75,82 @@ def abundance_factor_graph(
     )
 
 
+@dataclass(frozen=True)
+class MultinomialHypothesis:
+    fractions: tuple[float, ...]
+    K: int
+    mass: float
+
+
+def simplex_grid(
+    n_genomes: int,
+    values: tuple[float, ...] = (0.0, 1 / 3, 1 / 2, 2 / 3, 1.0),
+    tol: float = 1e-9,
+) -> list[tuple[float, ...]]:
+    """All length-``n_genomes`` vectors of ``values`` summing to 1."""
+    out: list[tuple[float, ...]] = []
+
+    def rec(prefix: list[float], remaining: float, depth: int) -> None:
+        if depth == n_genomes - 1:
+            if any(abs(remaining - v) < tol for v in values):
+                out.append(tuple(prefix) + (round(remaining, 9),))
+            return
+        for v in values:
+            if v <= remaining + tol:
+                rec(prefix + [v], remaining - v, depth + 1)
+
+    rec([], 1.0, 0)
+    return out
+
+
+def multinomial_factor_graph(
+    counts: list[int],
+    grid: list[tuple[float, ...]],
+) -> list[MultinomialHypothesis]:
+    """Ranked posterior over abundance vectors (Multinomial likelihood).
+
+    ``counts`` is the per-genome read count of species-unique k-mers; ``grid`` is
+    a list of abundance vectors (each summing to 1).  ``K`` of a hypothesis is the
+    number of non-zero components (the minimum genome count it implies).
+    """
+    total = sum(counts)
+    if total <= 0 or not grid:
+        return []
+    log_masses: list[float] = []
+    for f in grid:
+        if len(f) != len(counts):
+            log_masses.append(-math.inf)
+            continue
+        ll = math.lgamma(total + 1) - sum(math.lgamma(n + 1) for n in counts)
+        for n, f_i in zip(counts, f):
+            if f_i > 0:
+                ll += n * math.log(f_i)
+            elif n > 0:
+                ll = -math.inf
+                break
+        log_masses.append(ll)
+    mx = max(log_masses)
+    masses = [math.exp(lm - mx) if lm != -math.inf else 0.0 for lm in log_masses]
+    norm = sum(masses) or 1.0
+    return sorted(
+        (
+            MultinomialHypothesis(fractions=f, K=sum(1 for x in f if x > 0), mass=m / norm)
+            for f, m in zip(grid, masses)
+        ),
+        key=lambda h: -h.mass,
+    )
+
+
+def decide_K(
+    hypotheses: list[MultinomialHypothesis], threshold: float = 0.95
+) -> tuple[int | None, float, bool]:
+    """Minimum genome count from the top hypothesis + its mass."""
+    if not hypotheses:
+        return None, 0.0, False
+    top = hypotheses[0]
+    return top.K, top.mass, top.mass >= threshold
+
+
 def decide(hypotheses: list[AbundanceHypothesis], threshold: float = 0.95) -> tuple[AbundanceHypothesis | None, bool]:
     """Top hypothesis and whether it commits at the given posterior mass."""
     if not hypotheses:

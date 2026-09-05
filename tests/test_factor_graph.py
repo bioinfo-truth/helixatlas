@@ -5,8 +5,11 @@ import unittest
 from helixatlas_path.factor_graph import (
     abundance_factor_graph,
     decide,
+    decide_K,
     decide_K2,
     k2_mass,
+    multinomial_factor_graph,
+    simplex_grid,
 )
 
 
@@ -54,6 +57,30 @@ class FactorGraphTests(unittest.TestCase):
         mass, committed = decide_K2(hyps, 0.95)
         self.assertLess(mass, 0.95)
         self.assertFalse(committed)
+
+    def test_multinomial_three_genome(self):
+        grid = simplex_grid(3)
+        self.assertEqual(len(grid), 13)
+        hyps = multinomial_factor_graph([500, 500, 500], grid)
+        self.assertAlmostEqual(sum(h.mass for h in hyps), 1.0, places=9)
+        top = hyps[0]
+        self.assertEqual(top.K, 3)
+        for got, want in zip(top.fractions, (1 / 3, 1 / 3, 1 / 3)):
+            self.assertAlmostEqual(got, want, places=6)
+        K, mass, committed = decide_K(hyps, 0.95)
+        self.assertEqual(K, 3)
+        self.assertTrue(committed)
+
+    def test_multinomial_two_genome_subset(self):
+        grid = simplex_grid(3)
+        hyps = multinomial_factor_graph([750, 750, 0], grid)
+        top = hyps[0]
+        self.assertEqual(top.K, 2)
+        for got, want in zip(top.fractions, (0.5, 0.5, 0.0)):
+            self.assertAlmostEqual(got, want, places=6)
+        K, _, committed = decide_K(hyps, 0.95)
+        self.assertEqual(K, 2)
+        self.assertTrue(committed)
 
 
 if __name__ == "__main__":
