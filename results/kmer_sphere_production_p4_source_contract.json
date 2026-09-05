@@ -1,0 +1,33 @@
+{
+  "experiment": "production_p4_heldout_panel",
+  "genomes": [
+    {
+      "accession": "GCF_002005405.1",
+      "fasta_path": "data/ncbi/production_p4_heldout/refseq/bacteria/GCF_002005405.1/GCF_002005405.1_ASM200540v1_genomic.fna.gz",
+      "fasta_sha256": "7cb8293d7cc4465a3fdab26e670c43d4a9cb34a5ce7afe28427523d8229f7b15",
+      "genus": "Jeotgalibaca",
+      "organism": "Jeotgalibaca dankookensis"
+    },
+    {
+      "accession": "GCF_041200005.1",
+      "fasta_path": "data/ncbi/production_p4_heldout/refseq/bacteria/GCF_041200005.1/GCF_041200005.1_ASM4120000v1_genomic.fna.gz",
+      "fasta_sha256": "8cd8d58ca64c04b7ab626c794baf77f764e630e5741a296862f1ce1f59490641",
+      "genus": "Leptotrichia",
+      "organism": "Leptotrichia rugosa"
+    }
+  ],
+  "heldout_arms": [
+    2.0,
+    0.5
+  ],
+  "qualification_claimed": false,
+  "schema_version": 1,
+  "seed": 2026090700,
+  "selection_audit_sha256": "8e1067df419478a00c38b7a66220aaa12400cd5e875a51ea3bfd5c7b544fd164",
+  "selection_checks": {
+    "distinct_genera": true,
+    "two_genomes": true,
+    "zero_exact_accession_overlap": true
+  },
+  "status": "frozen_before_outcomes"
+}

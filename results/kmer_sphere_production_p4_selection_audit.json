@@ -1,0 +1,30 @@
+{
+  "assembly_summary": {
+    "rows_after_filter": 6636,
+    "sha256": "4f58c172e36dc72ecac4f7d1297f93d1891c3d1017ddd092c92b9888ee56b0cf",
+    "url": "https://ftp.ncbi.nlm.nih.gov/genomes/refseq/bacteria/assembly_summary.txt"
+  },
+  "candidate_accessions": [
+    "GCF_002005405.1",
+    "GCF_041200005.1"
+  ],
+  "checks": {
+    "distinct_genera": true,
+    "two_genomes": true,
+    "zero_exact_accession_overlap": true
+  },
+  "examined_candidates": 4,
+  "experiment": "production_p4_selection_audit",
+  "historical_accession_count": 376,
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/126",
+  "passed": true,
+  "rejected_candidates": {
+    "GCF_000024865.1": [
+      "history ANI hit 84.95"
+    ],
+    "GCF_029909795.1": [
+      "history ANI hit 79.55"
+    ]
+  },
+  "seed": 2026090700
+}

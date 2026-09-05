@@ -1,0 +1,377 @@
+{
+  "arms": {
+    "r0.5": {
+      "avg_k2_mass": 1.0,
+      "committed_K2_any_seed": true,
+      "expected_ratio": 0.5,
+      "majority_top_r": 0.5,
+      "per_seed": [
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 544,
+          "n_B_reads": 1110,
+          "node_count": 206962,
+          "seed": 2026090800,
+          "short_edge_count": 207241,
+          "top_r": 0.5
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 533,
+          "n_B_reads": 1076,
+          "node_count": 206321,
+          "seed": 2026091800,
+          "short_edge_count": 206576,
+          "top_r": 0.5
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 543,
+          "n_B_reads": 1126,
+          "node_count": 206579,
+          "seed": 2026092800,
+          "short_edge_count": 206843,
+          "top_r": 0.5
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 534,
+          "n_B_reads": 1143,
+          "node_count": 207078,
+          "seed": 2026093800,
+          "short_edge_count": 207363,
+          "top_r": 0.5
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 526,
+          "n_B_reads": 1141,
+          "node_count": 207173,
+          "seed": 2026094800,
+          "short_edge_count": 207469,
+          "top_r": 0.5
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 538,
+          "n_B_reads": 1121,
+          "node_count": 206065,
+          "seed": 2026095800,
+          "short_edge_count": 206300,
+          "top_r": 0.5
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 563,
+          "n_B_reads": 1134,
+          "node_count": 205863,
+          "seed": 2026096800,
+          "short_edge_count": 206096,
+          "top_r": 0.5
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 505,
+          "n_B_reads": 1120,
+          "node_count": 206512,
+          "seed": 2026097800,
+          "short_edge_count": 206771,
+          "top_r": 0.5
+        }
+      ]
+    },
+    "r1.0": {
+      "avg_k2_mass": 0.0,
+      "committed_K2_any_seed": false,
+      "expected_ratio": 1.0,
+      "majority_top_r": 1.0,
+      "per_seed": [
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 813,
+          "n_B_reads": 841,
+          "node_count": 206952,
+          "seed": 2026090800,
+          "short_edge_count": 207232,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 808,
+          "n_B_reads": 801,
+          "node_count": 206331,
+          "seed": 2026091800,
+          "short_edge_count": 206587,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 798,
+          "n_B_reads": 871,
+          "node_count": 206579,
+          "seed": 2026092800,
+          "short_edge_count": 206843,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 806,
+          "n_B_reads": 871,
+          "node_count": 207089,
+          "seed": 2026093800,
+          "short_edge_count": 207374,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 810,
+          "n_B_reads": 857,
+          "node_count": 207173,
+          "seed": 2026094800,
+          "short_edge_count": 207469,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 803,
+          "n_B_reads": 856,
+          "node_count": 206065,
+          "seed": 2026095800,
+          "short_edge_count": 206300,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 856,
+          "n_B_reads": 841,
+          "node_count": 205877,
+          "seed": 2026096800,
+          "short_edge_count": 206110,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 792,
+          "n_B_reads": 833,
+          "node_count": 206515,
+          "seed": 2026097800,
+          "short_edge_count": 206775,
+          "top_r": 1.0
+        }
+      ]
+    },
+    "r2.0": {
+      "avg_k2_mass": 1.0,
+      "committed_K2_any_seed": true,
+      "expected_ratio": 2.0,
+      "majority_top_r": 2.0,
+      "per_seed": [
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1114,
+          "n_B_reads": 540,
+          "node_count": 206965,
+          "seed": 2026090800,
+          "short_edge_count": 207245,
+          "top_r": 2.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1061,
+          "n_B_reads": 548,
+          "node_count": 206322,
+          "seed": 2026091800,
+          "short_edge_count": 206578,
+          "top_r": 2.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1086,
+          "n_B_reads": 583,
+          "node_count": 206563,
+          "seed": 2026092800,
+          "short_edge_count": 206827,
+          "top_r": 2.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1109,
+          "n_B_reads": 568,
+          "node_count": 207080,
+          "seed": 2026093800,
+          "short_edge_count": 207365,
+          "top_r": 2.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1081,
+          "n_B_reads": 586,
+          "node_count": 207173,
+          "seed": 2026094800,
+          "short_edge_count": 207469,
+          "top_r": 2.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1081,
+          "n_B_reads": 578,
+          "node_count": 206073,
+          "seed": 2026095800,
+          "short_edge_count": 206307,
+          "top_r": 2.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1147,
+          "n_B_reads": 550,
+          "node_count": 205872,
+          "seed": 2026096800,
+          "short_edge_count": 206105,
+          "top_r": 2.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1074,
+          "n_B_reads": 551,
+          "node_count": 206515,
+          "seed": 2026097800,
+          "short_edge_count": 206775,
+          "top_r": 2.0
+        }
+      ]
+    },
+    "r3.0": {
+      "avg_k2_mass": 1.0,
+      "committed_K2_any_seed": true,
+      "expected_ratio": 3.0,
+      "majority_top_r": 3.0,
+      "per_seed": [
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1249,
+          "n_B_reads": 405,
+          "node_count": 206957,
+          "seed": 2026090800,
+          "short_edge_count": 207236,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1192,
+          "n_B_reads": 417,
+          "node_count": 206264,
+          "seed": 2026091800,
+          "short_edge_count": 206516,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1223,
+          "n_B_reads": 446,
+          "node_count": 206550,
+          "seed": 2026092800,
+          "short_edge_count": 206811,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1255,
+          "n_B_reads": 422,
+          "node_count": 207063,
+          "seed": 2026093800,
+          "short_edge_count": 207345,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1227,
+          "n_B_reads": 440,
+          "node_count": 207152,
+          "seed": 2026094800,
+          "short_edge_count": 207445,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1223,
+          "n_B_reads": 436,
+          "node_count": 206034,
+          "seed": 2026095800,
+          "short_edge_count": 206264,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1294,
+          "n_B_reads": 403,
+          "node_count": 205862,
+          "seed": 2026096800,
+          "short_edge_count": 206095,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 1210,
+          "n_B_reads": 415,
+          "node_count": 206459,
+          "seed": 2026097800,
+          "short_edge_count": 206714,
+          "top_r": 3.0
+        }
+      ]
+    }
+  },
+  "checks": {
+    "G1_r2_commits_K2_top_2": true,
+    "G2_r0_5_commits_K2_top_0_5": true,
+    "G3_end_to_end_graph_built": true,
+    "G4_regression_r1_abstains_r3_commits": true
+  },
+  "commit_mass": 0.95,
+  "envelope": "simulated two-genome real-bacteria mixture, 100kbp window, Q40 substitution",
+  "experiment": "production_p4_blind",
+  "genomes": [
+    {
+      "accession": "GCF_002005405.1",
+      "organism": "Jeotgalibaca dankookensis"
+    },
+    {
+      "accession": "GCF_041200005.1",
+      "organism": "Leptotrichia rugosa"
+    }
+  ],
+  "passed": true,
+  "qualification_claimed": true
+}
