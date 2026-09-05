@@ -1,0 +1,142 @@
+{
+  "a_unique_kmer_count": 50,
+  "arms": {
+    "r1": {
+      "expected_ratio": 1,
+      "measured_ratio": 1.005,
+      "per_seed": [
+        {
+          "flow_a": 844,
+          "flow_b": 853,
+          "ratio": 0.9894,
+          "seed": 2026090600
+        },
+        {
+          "flow_a": 1010,
+          "flow_b": 711,
+          "ratio": 1.4205,
+          "seed": 2026091600
+        },
+        {
+          "flow_a": 851,
+          "flow_b": 882,
+          "ratio": 0.9649,
+          "seed": 2026092600
+        },
+        {
+          "flow_a": 639,
+          "flow_b": 507,
+          "ratio": 1.2604,
+          "seed": 2026093600
+        },
+        {
+          "flow_a": 924,
+          "flow_b": 1168,
+          "ratio": 0.7911,
+          "seed": 2026094600
+        },
+        {
+          "flow_a": 638,
+          "flow_b": 682,
+          "ratio": 0.9355,
+          "seed": 2026095600
+        },
+        {
+          "flow_a": 773,
+          "flow_b": 889,
+          "ratio": 0.8695,
+          "seed": 2026096600
+        },
+        {
+          "flow_a": 735,
+          "flow_b": 909,
+          "ratio": 0.8086,
+          "seed": 2026097600
+        }
+      ]
+    },
+    "r3": {
+      "expected_ratio": 3,
+      "measured_ratio": 2.8815,
+      "per_seed": [
+        {
+          "flow_a": 1325,
+          "flow_b": 372,
+          "ratio": 3.5618,
+          "seed": 2026090600
+        },
+        {
+          "flow_a": 1392,
+          "flow_b": 329,
+          "ratio": 4.231,
+          "seed": 2026091600
+        },
+        {
+          "flow_a": 1268,
+          "flow_b": 465,
+          "ratio": 2.7269,
+          "seed": 2026092600
+        },
+        {
+          "flow_a": 815,
+          "flow_b": 331,
+          "ratio": 2.4622,
+          "seed": 2026093600
+        },
+        {
+          "flow_a": 1470,
+          "flow_b": 622,
+          "ratio": 2.3633,
+          "seed": 2026094600
+        },
+        {
+          "flow_a": 962,
+          "flow_b": 358,
+          "ratio": 2.6872,
+          "seed": 2026095600
+        },
+        {
+          "flow_a": 1193,
+          "flow_b": 469,
+          "ratio": 2.5437,
+          "seed": 2026096600
+        },
+        {
+          "flow_a": 1171,
+          "flow_b": 473,
+          "ratio": 2.4757,
+          "seed": 2026097600
+        }
+      ]
+    }
+  },
+  "b_unique_kmer_count": 50,
+  "depth": 20,
+  "error_model": {
+    "error_rate": 0.0001,
+    "q": 40,
+    "type": "substitution_only"
+  },
+  "experiment": "production_p1_material",
+  "genomes": {
+    "A": {
+      "accession": "GCF_000022565.1",
+      "path": "data/ncbi/v21z2_natural_repeat/refseq/bacteria/GCF_000022565.1/GCF_000022565.1_ASM2256v1_genomic.fna.gz",
+      "sha256": "c17f8d7a20c62262abfa62f2fe4a1660e208bc8c200b647c8f7aadf40d1cbe75"
+    },
+    "B": {
+      "accession": "GCF_001687625.2",
+      "path": "data/ncbi/v21z2_natural_repeat/refseq/bacteria/GCF_001687625.2/GCF_001687625.2_ASM168762v2_genomic.fna.gz",
+      "sha256": "225defcab37cfcbe3ceca5457295890000e37a1e6bc74aaf700ed03b4f028b28"
+    }
+  },
+  "insert": 210,
+  "material_seed": 2026090600,
+  "qualification_claimed": false,
+  "read_length": 100,
+  "sanity": {
+    "r1_ratio_within_log2_0_5": true,
+    "r3_ratio_within_log2_0_5": true
+  },
+  "window_bp": 100000
+}
