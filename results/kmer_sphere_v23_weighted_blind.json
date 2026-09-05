@@ -1,0 +1,149 @@
+{
+  "experiment": "v23_weighted_sphere_blind",
+  "inference_class": "genome_disjoint_blind_qualification",
+  "panel_size": 6,
+  "passed": true,
+  "qualification_claimed": false,
+  "rows": [
+    {
+      "accession": "GCF_026651045.1",
+      "backward_occurrence": 1,
+      "checks": {
+        "G1_graph_built": true,
+        "G2_copy_number_rounds_to_2": true,
+        "G3_commits_at_mass_0_95": true,
+        "G4_placement_both_copies": true,
+        "G5_lone_read_abstains": true,
+        "G6_linear_size": true
+      },
+      "context_length": 852,
+      "exact_repeat": true,
+      "flow_ratio": 2.0267,
+      "flow_ratio_std": 0.1647,
+      "forward_occurrence": 0,
+      "graph_size": 1202,
+      "passed": true,
+      "repeat_length": 247,
+      "rounded_copy_number": 2,
+      "spacer_length": 98,
+      "top_posterior_mass": 1.0
+    },
+    {
+      "accession": "GCF_030252425.1",
+      "backward_occurrence": 1,
+      "checks": {
+        "G1_graph_built": true,
+        "G2_copy_number_rounds_to_2": true,
+        "G3_commits_at_mass_0_95": true,
+        "G4_placement_both_copies": true,
+        "G5_lone_read_abstains": true,
+        "G6_linear_size": true
+      },
+      "context_length": 1225,
+      "exact_repeat": true,
+      "flow_ratio": 2.0791,
+      "flow_ratio_std": 0.124,
+      "forward_occurrence": 0,
+      "graph_size": 1995,
+      "passed": true,
+      "repeat_length": 194,
+      "rounded_copy_number": 2,
+      "spacer_length": 577,
+      "top_posterior_mass": 1.0
+    },
+    {
+      "accession": "GCF_014297575.1",
+      "backward_occurrence": 1,
+      "checks": {
+        "G1_graph_built": true,
+        "G2_copy_number_rounds_to_2": true,
+        "G3_commits_at_mass_0_95": true,
+        "G4_placement_both_copies": true,
+        "G5_lone_read_abstains": true,
+        "G6_linear_size": true
+      },
+      "context_length": 709,
+      "exact_repeat": true,
+      "flow_ratio": 2.0214,
+      "flow_ratio_std": 0.1182,
+      "forward_occurrence": 0,
+      "graph_size": 1077,
+      "passed": true,
+      "repeat_length": 175,
+      "rounded_copy_number": 2,
+      "spacer_length": 99,
+      "top_posterior_mass": 1.0
+    },
+    {
+      "accession": "GCF_019297855.1",
+      "backward_occurrence": 1,
+      "checks": {
+        "G1_graph_built": true,
+        "G2_copy_number_rounds_to_2": true,
+        "G3_commits_at_mass_0_95": true,
+        "G4_placement_both_copies": true,
+        "G5_lone_read_abstains": true,
+        "G6_linear_size": true
+      },
+      "context_length": 684,
+      "exact_repeat": true,
+      "flow_ratio": 2.0282,
+      "flow_ratio_std": 0.1641,
+      "forward_occurrence": 0,
+      "graph_size": 1201,
+      "passed": true,
+      "repeat_length": 125,
+      "rounded_copy_number": 2,
+      "spacer_length": 174,
+      "top_posterior_mass": 1.0
+    },
+    {
+      "accession": "GCF_030503675.1",
+      "backward_occurrence": 1,
+      "checks": {
+        "G1_graph_built": true,
+        "G2_copy_number_rounds_to_2": true,
+        "G3_commits_at_mass_0_95": true,
+        "G4_placement_both_copies": true,
+        "G5_lone_read_abstains": true,
+        "G6_linear_size": true
+      },
+      "context_length": 1150,
+      "exact_repeat": true,
+      "flow_ratio": 2.0965,
+      "flow_ratio_std": 0.1404,
+      "forward_occurrence": 0,
+      "graph_size": 1819,
+      "passed": true,
+      "repeat_length": 185,
+      "rounded_copy_number": 2,
+      "spacer_length": 520,
+      "top_posterior_mass": 1.0
+    },
+    {
+      "accession": "GCF_019343125.1",
+      "backward_occurrence": 1,
+      "checks": {
+        "G1_graph_built": true,
+        "G2_copy_number_rounds_to_2": true,
+        "G3_commits_at_mass_0_95": true,
+        "G4_placement_both_copies": true,
+        "G5_lone_read_abstains": true,
+        "G6_linear_size": true
+      },
+      "context_length": 1153,
+      "exact_repeat": true,
+      "flow_ratio": 2.0755,
+      "flow_ratio_std": 0.1134,
+      "forward_occurrence": 0,
+      "graph_size": 1739,
+      "passed": true,
+      "repeat_length": 161,
+      "rounded_copy_number": 2,
+      "spacer_length": 571,
+      "top_posterior_mass": 1.0
+    }
+  ],
+  "seed": 2026090501,
+  "source_contract_sha256": "77b528aeaeb8cde24314cd1bad702bfe5aec748b16c386d770bcd5498923e1b9"
+}

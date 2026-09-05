@@ -1,0 +1,268 @@
+{
+  "arms": [
+    "asymmetric_single",
+    "symmetric_single",
+    "redundant_same_information",
+    "informative_intersection",
+    "unlinked_intersection",
+    "unique_coordinate_phased",
+    "unique_coordinate_unlinked",
+    "matched_major_only"
+  ],
+  "expected": {
+    "arm_rows": 48,
+    "matched_blocks": 6,
+    "placement_bound_formula": "2 * reads_per_arm * copy_multiplicity + 2 with reads_per_arm=4 and copy_multiplicity=2",
+    "regressions": {
+      "v21w_maximum_phase_margin_gain": 4.0,
+      "v21w_minimum_phase_margin_gain": 1.0,
+      "v21x_deliberately_unrescued_blocks": 24,
+      "v21x_rescued_blocks": 72
+    }
+  },
+  "experiment": "v23_blind3_source_panel",
+  "experimental_unit": "source genome",
+  "fixed": {
+    "geometry_invariant": "realized_insert_210_bp_exact",
+    "insert_mean_bp": 210,
+    "insert_sd_bp": 10,
+    "kmer": 20,
+    "phase_log_weight_per_molecule": 1.0,
+    "phred": 40,
+    "read_length": 100,
+    "read_start_jitter_bp": [
+      0,
+      5
+    ],
+    "symmetric_insert_sd_bp": 1000000000,
+    "top_k": 16
+  },
+  "gates": {
+    "maximum_complete_local_hypothesis_space": 32,
+    "maximum_peak_rss_gib": 2.0,
+    "maximum_phase_mass_per_molecule": 1.000000000001,
+    "maximum_placement_network_assignment_count": 18,
+    "maximum_priority_queue_size": 64,
+    "maximum_runtime_seconds_per_arm": 0.5,
+    "score_tolerance": 1e-09
+  },
+  "inference_class": "genome_disjoint_blind_qualification",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/126",
+  "nesting": "locus, arm, and technical layout are nested within genome",
+  "outcome_visibility": {
+    "independent_confirmation_claimed": false,
+    "parameter_grid_searched": false,
+    "v21z2_development_seen": true,
+    "v21z_development_seen": true,
+    "v23_blind1_outcomes_seen": true,
+    "v23_blind2_outcomes_seen": true,
+    "v23_blind3_read_outcomes_seen": false
+  },
+  "panel": [
+    {
+      "accession": "GCF_026651045.1",
+      "fasta_path": "data/ncbi/v23_blind3_natural_repeat/refseq/bacteria/GCF_026651045.1/GCF_026651045.1_ASM2665104v1_genomic.fna.gz",
+      "fasta_sha256": "c5070214621b16a62fb700eb7491f3b697ba6807ec0457d5c57646c55e83d3a3",
+      "locus": {
+        "context_length": 852,
+        "context_sha256": "a9f3dc9584f508610374130cc8f4e50e6579ec5164ceeea70b06b81f572cbd1c",
+        "context_start": 1820507,
+        "contig_index": 0,
+        "copy1_start": 1820607,
+        "copy2_start": 1820952,
+        "copy_count": 2,
+        "entrance_20mer": "AATAAAGTGACAACGACTAT",
+        "exit_20mer": "ATTTTTGCTAGCATGGCTCA",
+        "path_end": 792,
+        "path_start": 100,
+        "repeat_length": 247,
+        "repeat_sha256": "bb493b13a396e19ead00f14bd217254b4f3bf5a590a8d0fa897c70f5ca4ce60c",
+        "spacer_20mer": "TTTTATTAGCTAGCATGGCT",
+        "spacer_length": 98,
+        "unique_replacement": {
+          "length": 247,
+          "sha256": "1942c6d9d7982c24b193f5e8decc7943ab9b050e7242994233c734505d2bbb30",
+          "start": 4184339
+        }
+      },
+      "longest_contig_sha256": "6803602e1e1f4ec20f3b1ca2f8912e4ede01e5b24cd604e7478fa39b0ee6ca9b",
+      "organism": "Clostridium estertheticum",
+      "species_taxid": 238834,
+      "split": "blind_qualification_3"
+    },
+    {
+      "accession": "GCF_030252425.1",
+      "fasta_path": "data/ncbi/v23_blind3_natural_repeat/refseq/bacteria/GCF_030252425.1/GCF_030252425.1_ASM3025242v1_genomic.fna.gz",
+      "fasta_sha256": "a30d83da9a49d464c165cf7828168cb6dde16278af7b727e0c9f2bcd3b818ee1",
+      "locus": {
+        "context_length": 1225,
+        "context_sha256": "86cbc19e89a1612894c8d3127a6be0b77236e7045c13d3bab82dd02137485299",
+        "context_start": 2742125,
+        "contig_index": 0,
+        "copy1_start": 2742225,
+        "copy2_start": 2742996,
+        "copy_count": 2,
+        "entrance_20mer": "ATTTCTACGCGGGAGGAGAC",
+        "exit_20mer": "CGAAAGCTCAACTCGCATAC",
+        "path_end": 1165,
+        "path_start": 100,
+        "repeat_length": 194,
+        "repeat_sha256": "6de18dcbd6427c8ee7f8d3d64ef63b74b8e3efb5e6f8e82bbe6e96655e574840",
+        "spacer_20mer": "TGAAAGCTCAACTCGCATAC",
+        "spacer_length": 577,
+        "unique_replacement": {
+          "length": 194,
+          "sha256": "8a5764c329875cf4c7c009d6c9dddb0c55bc9730ff25693d2171bd7be3d47678",
+          "start": 4144510
+        }
+      },
+      "longest_contig_sha256": "95bbd91d0964780f7673764da4db468966e42daeb37f6b21569b0358bc4e7544",
+      "organism": "Acidisoma cladoniae",
+      "species_taxid": 3040935,
+      "split": "blind_qualification_3"
+    },
+    {
+      "accession": "GCF_014297575.1",
+      "fasta_path": "data/ncbi/v23_blind3_natural_repeat/refseq/bacteria/GCF_014297575.1/GCF_014297575.1_ASM1429757v1_genomic.fna.gz",
+      "fasta_sha256": "e55d09e81f7386910f45ccf893b73316d57160ef8e5c69f38734fd2d001e4013",
+      "locus": {
+        "context_length": 709,
+        "context_sha256": "f4b84d7d601399d95ae004c9b610ca92b12ef75b1f74ccb884328d41a3704a6a",
+        "context_start": 2772545,
+        "contig_index": 0,
+        "copy1_start": 2772645,
+        "copy2_start": 2772919,
+        "copy_count": 2,
+        "entrance_20mer": "AGTAAGCGCCGGTCCTCTGC",
+        "exit_20mer": "AATCAAGGCCACCAGCCGTG",
+        "path_end": 649,
+        "path_start": 100,
+        "repeat_length": 175,
+        "repeat_sha256": "bbd78aeeb0e0691a2d534a21afdb4ba83939468e3e48c0cc97e10d6a3f7eb2bd",
+        "spacer_20mer": "GATCAAGGCCACCAGCCGTG",
+        "spacer_length": 99,
+        "unique_replacement": {
+          "length": 175,
+          "sha256": "ef3e0ab3f0fe20ac6a321972b2056908a1c941afadcb1ff6f8f1b661775e16fa",
+          "start": 2818341
+        }
+      },
+      "longest_contig_sha256": "8260f54f9c41f3ff0cea238c9727fef31176e0caff2411edfa6b563ed9246dc0",
+      "organism": "Dyella telluris",
+      "species_taxid": 2763498,
+      "split": "blind_qualification_3"
+    },
+    {
+      "accession": "GCF_019297855.1",
+      "fasta_path": "data/ncbi/v23_blind3_natural_repeat/refseq/bacteria/GCF_019297855.1/GCF_019297855.1_ASM1929785v1_genomic.fna.gz",
+      "fasta_sha256": "af9c217e3d85ebaac3a3b103ca6ad203e9e2ce973ec82be55a11540dc11d232c",
+      "locus": {
+        "context_length": 684,
+        "context_sha256": "dc1e1ea6b575f0b1ce7a27773cbd8e8b872964a1dea465bedd585ed61cd841ad",
+        "context_start": 2310736,
+        "contig_index": 0,
+        "copy1_start": 2310836,
+        "copy2_start": 2311135,
+        "copy_count": 2,
+        "entrance_20mer": "CCTTGAAACCTGAGGGAGGG",
+        "exit_20mer": "TGTGATGCATGCTAAATCGC",
+        "path_end": 624,
+        "path_start": 100,
+        "repeat_length": 125,
+        "repeat_sha256": "c5783696608acbb644bd5befbd445ed522d63b5c790a5140db642954a0833786",
+        "spacer_20mer": "GGAAACTGAGGGTTTTTCGG",
+        "spacer_length": 174,
+        "unique_replacement": {
+          "length": 125,
+          "sha256": "9b352ee2555c5568de67854b6aa52dbe3d149e2b9de96511767948fdbe704ab7",
+          "start": 2488721
+        }
+      },
+      "longest_contig_sha256": "adc5820709838de79cea3acaa7da05f6546edcee51f8ae0af455d7ce101c646d",
+      "organism": "Gymnodinialimonas ceratoperidinii",
+      "species_taxid": 2856823,
+      "split": "blind_qualification_3"
+    },
+    {
+      "accession": "GCF_030503675.1",
+      "fasta_path": "data/ncbi/v23_blind3_natural_repeat/refseq/bacteria/GCF_030503675.1/GCF_030503675.1_ASM3050367v1_genomic.fna.gz",
+      "fasta_sha256": "82038ae1fc2867d5d87d6125467a0e5d8af3eb1e68d81d1ef7f7ae4f3aab82e2",
+      "locus": {
+        "context_length": 1150,
+        "context_sha256": "ac7c94f7b2e5e1e96a5d81f608fcd152397a255d972646f7e5d7aba9c2fd4604",
+        "context_start": 967130,
+        "contig_index": 0,
+        "copy1_start": 967230,
+        "copy2_start": 967935,
+        "copy_count": 2,
+        "entrance_20mer": "TGTTGAGTAAAGGATGGTCC",
+        "exit_20mer": "GGATAATGTTTCAAATGAAT",
+        "path_end": 1090,
+        "path_start": 100,
+        "repeat_length": 185,
+        "repeat_sha256": "149b99f2095842c58e1a78f6374878be15a960ef11109f1a7ddab162ee9e9c1f",
+        "spacer_20mer": "AGATAATGTTTCAAATGAAT",
+        "spacer_length": 520,
+        "unique_replacement": {
+          "length": 185,
+          "sha256": "358d1437ce3692d2d2ee39211a4ab287bd365aeafac7c3af9a76cf44ab464907",
+          "start": 1801593
+        }
+      },
+      "longest_contig_sha256": "ad848e3a5e3b097cf8ebbd00b8e669ea9697410976f66dfe5dc9b1c18900f79e",
+      "organism": "Lutimonas zeaxanthinifaciens",
+      "species_taxid": 3060215,
+      "split": "blind_qualification_3"
+    },
+    {
+      "accession": "GCF_019343125.1",
+      "fasta_path": "data/ncbi/v23_blind3_natural_repeat/refseq/bacteria/GCF_019343125.1/GCF_019343125.1_ASM1934312v1_genomic.fna.gz",
+      "fasta_sha256": "3faa2cb2058a21af577f364882fe30e45ac942bae2d5ede59003e2ed5925371a",
+      "locus": {
+        "context_length": 1153,
+        "context_sha256": "6f62578b42e6e27987c811e2709e633f1fd8b9b01f392b114e8ac2ab4499b499",
+        "context_start": 2364263,
+        "contig_index": 0,
+        "copy1_start": 2364363,
+        "copy2_start": 2365095,
+        "copy_count": 2,
+        "entrance_20mer": "ACCAACGGGCCAATAAAATA",
+        "exit_20mer": "GGCGGTTCCGACGGGAATCG",
+        "path_end": 1093,
+        "path_start": 100,
+        "repeat_length": 161,
+        "repeat_sha256": "b6ef920e2fc2f20db1b8614830134d8b90b1b9a45b517265aff611e1a5a0dea8",
+        "spacer_20mer": "AATGGCGCGGGACAGAATCG",
+        "spacer_length": 571,
+        "unique_replacement": {
+          "length": 161,
+          "sha256": "a1c0b7ad8add7a9d6ee8fe421ffcef1e0d76b1ad0d7cbe54fe777a04c57bf533",
+          "start": 2518930
+        }
+      },
+      "longest_contig_sha256": "19a26070e551e8cd9811f6bd3df2bd835d3a910e81f900cd27d186e4a3126821",
+      "organism": "Enterococcus lactis",
+      "species_taxid": 357441,
+      "split": "blind_qualification_3"
+    }
+  ],
+  "qualification_claimed": false,
+  "schema_version": 1,
+  "seed": 2026090501,
+  "selection_audit_sha256": "77b528aeaeb8cde24314cd1bad702bfe5aec748b16c386d770bcd5498923e1b9",
+  "selection_checks": {
+    "all_candidate_fastas_audited": true,
+    "all_historical_fastas_audited": true,
+    "candidate_history_cluster_disjoint": true,
+    "candidate_pair_cluster_disjoint": true,
+    "every_genome_has_natural_repeat": true,
+    "every_locus_layout_frozen": true,
+    "zero_exact_accession_overlap": true
+  },
+  "source_artifact_sha256": {
+    "kmer_sphere_v23_blind3_source_selection.py": "9e8aeafc39e53340bd3dc98c5e285c434269d3a97669347d8ce0bd647102dc3a",
+    "results/kmer_sphere_v23_blind3_selection_audit.json": "77b528aeaeb8cde24314cd1bad702bfe5aec748b16c386d770bcd5498923e1b9"
+  },
+  "status": "frozen_before_outcomes",
+  "stopping_rule": "freeze accessions, FASTA hashes, loci, seeds, layouts, and all gates before any read outcome; run once and publish every failed gate without changing the panel, pipeline, thresholds, seeds, or exclusions; fixture or audit defects fixed transparently with an amendment before the accepted replay"
+}
