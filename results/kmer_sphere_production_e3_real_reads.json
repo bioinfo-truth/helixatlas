@@ -1,0 +1,31 @@
+{
+  "checks": {
+    "G1_positive_genome_seen": true,
+    "G2_negative_genome_absent_in_segatella": true,
+    "G3_segatella_absent_in_sarscov2": true,
+    "G4_real_quality_variable": true
+  },
+  "cross_organism_negative": "SRR14935755 (SARS-CoV-2)",
+  "experiment": "production_e3_real_reads",
+  "negative_genome": "GCF_041200005.1 (Leptotrichia rugosa)",
+  "passed": true,
+  "phred_distribution": {
+    "distinct_values": 4,
+    "max": 37,
+    "mean": 36.21,
+    "min": 2
+  },
+  "positive_genome": "GCF_025151535.1 (Segatella copri DSM 18205)",
+  "qualification_claimed": false,
+  "sarscov2_scan": {
+    "reads": 251504,
+    "segatella_kmer_hits": 0
+  },
+  "segatella_run": "SRR15171190",
+  "segatella_scan": {
+    "neg_hits": 0,
+    "pos_hits": 7228,
+    "reads": 4166487
+  },
+  "unique_kmer_count": 100
+}
