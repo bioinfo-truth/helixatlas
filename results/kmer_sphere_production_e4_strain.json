@@ -1,0 +1,195 @@
+{
+  "a_specific_probe_count": 500,
+  "arms": {
+    "r1.0": {
+      "avg_k2_mass": 0.0,
+      "committed_K2_any_seed": false,
+      "expected_ratio": 1.0,
+      "majority_top_r": 1.0,
+      "per_seed": [
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 2152,
+          "n_B_reads": 2027,
+          "node_count": 206386,
+          "seed": 2026091200,
+          "short_edge_count": 206641,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 2111,
+          "n_B_reads": 2116,
+          "node_count": 206534,
+          "seed": 2026092200,
+          "short_edge_count": 206790,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 2235,
+          "n_B_reads": 2073,
+          "node_count": 206247,
+          "seed": 2026093200,
+          "short_edge_count": 206487,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 2229,
+          "n_B_reads": 2148,
+          "node_count": 206722,
+          "seed": 2026094200,
+          "short_edge_count": 206997,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 2249,
+          "n_B_reads": 2160,
+          "node_count": 206844,
+          "seed": 2026095200,
+          "short_edge_count": 207108,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 2264,
+          "n_B_reads": 2075,
+          "node_count": 206539,
+          "seed": 2026096200,
+          "short_edge_count": 206794,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 2192,
+          "n_B_reads": 2089,
+          "node_count": 207000,
+          "seed": 2026097200,
+          "short_edge_count": 207276,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.0,
+          "n_A_reads": 2107,
+          "n_B_reads": 2078,
+          "node_count": 205781,
+          "seed": 2026098200,
+          "short_edge_count": 206010,
+          "top_r": 1.0
+        }
+      ]
+    },
+    "r3.0": {
+      "avg_k2_mass": 1.0,
+      "committed_K2_any_seed": true,
+      "expected_ratio": 3.0,
+      "majority_top_r": 3.0,
+      "per_seed": [
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 3197,
+          "n_B_reads": 1070,
+          "node_count": 206359,
+          "seed": 2026091200,
+          "short_edge_count": 206609,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 3282,
+          "n_B_reads": 1041,
+          "node_count": 206511,
+          "seed": 2026092200,
+          "short_edge_count": 206767,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 3374,
+          "n_B_reads": 1037,
+          "node_count": 206192,
+          "seed": 2026093200,
+          "short_edge_count": 206429,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 3317,
+          "n_B_reads": 1117,
+          "node_count": 206684,
+          "seed": 2026094200,
+          "short_edge_count": 206955,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 3371,
+          "n_B_reads": 1083,
+          "node_count": 206818,
+          "seed": 2026095200,
+          "short_edge_count": 207080,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 3401,
+          "n_B_reads": 1026,
+          "node_count": 206523,
+          "seed": 2026096200,
+          "short_edge_count": 206777,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 3297,
+          "n_B_reads": 1052,
+          "node_count": 206931,
+          "seed": 2026097200,
+          "short_edge_count": 207204,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 1.0,
+          "n_A_reads": 3229,
+          "n_B_reads": 1016,
+          "node_count": 205737,
+          "seed": 2026098200,
+          "short_edge_count": 205963,
+          "top_r": 3.0
+        }
+      ]
+    }
+  },
+  "b_specific_probe_count": 500,
+  "checks": {
+    "G1_closely_related": true,
+    "G2_specific_probes_exist": true,
+    "G3_r3_commits_K2": true,
+    "G4_r1_abstains": true
+  },
+  "commit_mass": 0.95,
+  "experiment": "production_e4_strain",
+  "passed": true,
+  "qualification_claimed": false,
+  "shared_kmer_fraction": 0.7545,
+  "strain_a": "Escherichia coli K-12 MG1655 (GCF_000005845.2)",
+  "strain_b": "Escherichia coli RM9387 (GCF_000801165.1)"
+}
