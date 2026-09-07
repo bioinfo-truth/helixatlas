@@ -1,0 +1,171 @@
+{
+  "a_cross_o157": 5,
+  "a_hits_k12": 729,
+  "arms": {
+    "r1.0": {
+      "avg_k2_mass": 0.295841,
+      "committed_K2_any_seed": false,
+      "expected_ratio": 1.0,
+      "majority_top_r": 1.0,
+      "per_seed": [
+        {
+          "committed_K2": false,
+          "k2_mass": 0.295841,
+          "n_A": 14,
+          "n_B": 15,
+          "seed": 2026091300,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.295841,
+          "n_A": 14,
+          "n_B": 15,
+          "seed": 2026092300,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.295841,
+          "n_A": 14,
+          "n_B": 15,
+          "seed": 2026093300,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.295841,
+          "n_A": 14,
+          "n_B": 15,
+          "seed": 2026094300,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.295841,
+          "n_A": 14,
+          "n_B": 15,
+          "seed": 2026095300,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.295841,
+          "n_A": 14,
+          "n_B": 15,
+          "seed": 2026096300,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.295841,
+          "n_A": 14,
+          "n_B": 15,
+          "seed": 2026097300,
+          "top_r": 1.0
+        },
+        {
+          "committed_K2": false,
+          "k2_mass": 0.295841,
+          "n_A": 14,
+          "n_B": 15,
+          "seed": 2026098300,
+          "top_r": 1.0
+        }
+      ]
+    },
+    "r3.0": {
+      "avg_k2_mass": 0.985096,
+      "committed_K2_any_seed": true,
+      "expected_ratio": 3.0,
+      "majority_top_r": 3.0,
+      "per_seed": [
+        {
+          "committed_K2": true,
+          "k2_mass": 0.984515,
+          "n_A": 21,
+          "n_B": 7,
+          "seed": 2026091300,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 0.989161,
+          "n_A": 22,
+          "n_B": 7,
+          "seed": 2026092300,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 0.984515,
+          "n_A": 21,
+          "n_B": 7,
+          "seed": 2026093300,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 0.984515,
+          "n_A": 21,
+          "n_B": 7,
+          "seed": 2026094300,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 0.984515,
+          "n_A": 21,
+          "n_B": 7,
+          "seed": 2026095300,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 0.984515,
+          "n_A": 21,
+          "n_B": 7,
+          "seed": 2026096300,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 0.984515,
+          "n_A": 21,
+          "n_B": 7,
+          "seed": 2026097300,
+          "top_r": 3.0
+        },
+        {
+          "committed_K2": true,
+          "k2_mass": 0.984515,
+          "n_A": 21,
+          "n_B": 7,
+          "seed": 2026098300,
+          "top_r": 3.0
+        }
+      ]
+    }
+  },
+  "b_cross_k12": 464,
+  "b_hits_o157": 313,
+  "checks": {
+    "G1_closely_related": true,
+    "G2_real_reads_have_signal": true,
+    "G3_r3_commits_K2": true,
+    "G4_r1_abstains": true,
+    "G5_cross_signal_below_true_signal": true
+  },
+  "commit_mass": 0.95,
+  "cross_signal": 469,
+  "cross_to_true_ratio": 0.4501,
+  "experiment": "production_e5_real_multi_strain",
+  "k12_reads_scanned": 500000,
+  "o157_reads_scanned": 200877,
+  "passed": true,
+  "qualification_claimed": false,
+  "shared_kmer_fraction": 0.6451,
+  "strain_a": "Escherichia coli K-12 MG1655 (SRR13921545)",
+  "strain_b": "Escherichia coli O157:H7 EDL933 (SRR1509643)",
+  "true_signal": 1042
+}
