@@ -22,7 +22,7 @@ from helixatlas_path.occurrence_index import reverse_complement
 RESULT = Path("results/kmer_sphere_production_f2_mock.json")
 
 KMER = 20
-N_KMERS_PER_REF = 100_000
+N_KMERS_PER_REF = 500_000
 SAMPLE_READS = 200_000
 
 # 8 Zymo bacterial members: name -> accession
