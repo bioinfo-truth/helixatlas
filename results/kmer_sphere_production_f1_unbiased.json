@@ -1,0 +1,27 @@
+{
+  "arms": {
+    "r1.0": {
+      "expected": 1.0,
+      "recovered_ratio": 1.0
+    },
+    "r3.0": {
+      "expected": 3.0,
+      "recovered_ratio": 3.0
+    }
+  },
+  "calibration": {
+    "eps_AB": 0.0005139,
+    "eps_BA": 0.0006961,
+    "epsilon_base_A": 0.01018,
+    "epsilon_base_B": 0.00575,
+    "p_A": 0.0022449,
+    "p_B": 0.0098656
+  },
+  "experiment": "production_f1_unbiased",
+  "n_probes": 200,
+  "qualification_claimed": false,
+  "reads_sampled": {
+    "k12": 147893,
+    "o157": 149408
+  }
+}
