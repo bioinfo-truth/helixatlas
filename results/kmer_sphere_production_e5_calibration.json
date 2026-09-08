@@ -1,0 +1,33 @@
+{
+  "actual_a_probes": 200,
+  "actual_b_probes": 200,
+  "bridgable_fraction": {
+    "A_to_B": 0.335,
+    "B_to_A": 0.405
+  },
+  "cross_rate_measured": {
+    "eps_AB": 0.0005427,
+    "eps_BA": 0.0008142
+  },
+  "epsilon_base_backed_out": {
+    "consistent": true,
+    "from_AB": 0.37594,
+    "from_BA": 0.55763
+  },
+  "experiment": "production_e5_calibration",
+  "genome_sizes": {
+    "k12": 4641652,
+    "o157": 5547323
+  },
+  "n_probes": 200,
+  "probe_efficiency": {
+    "p_A_empirical": 0.0023428,
+    "p_A_geometric": 0.004308810742382238,
+    "p_B_empirical": 0.0102381,
+    "p_B_geometric": 0.003605342613004507,
+    "p_ratio_empirical": 0.2288,
+    "p_ratio_geometric": 1.1951
+  },
+  "qualification_claimed": false,
+  "read_length": 119
+}
