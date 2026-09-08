@@ -1,24 +1,25 @@
-"""Strain-level abundance calibration — reusable cross-contamination correction.
+"""Strain-level abundance calibration — measured, not analytic.
 
-The strain discriminator's raw read counts are contaminated: a read from strain A
-can, via a single sequencing error, hit a strain-B-specific k-mer.  The
-correction is decomposed into *reusable* pieces rather than black-box constants:
+The strain discriminator's raw read counts are contaminated two ways: (1) a read
+on the reverse strand must be forward-canonicalized to match the reference; (2) a
+single sequencing error can turn a strain-A read into a strain-B-specific k-mer
+(cross-contamination).  Both are handled by MEASURING calibration quantities on
+pure-strain reference reads, not by deriving them from a model:
 
-- ``epsilon_base``: per-base sequencing error rate — a single platform constant
-  (Illumina ~1%), calibrated once and reused across strain pairs;
-- ``bridgable_fraction``: fraction of a strain's specific k-mers that are one
-  substitution away from the other genome — computed from the two reference
-  genomes, not measured;
-- ``probe_efficiency``: geometric hit rate of a probe set — computed from probe
-  count, read length and genome size.
+- ``epsilon_base``: per-base sequencing error, from the strand-aware k-mer match
+  rate of a run's reads against its own reference;
+- ``p``: probe efficiency, the measured fraction of reads hitting the probes;
+- ``eps_AB`` / ``eps_BA``: cross rate, the measured fraction of one strain's reads
+  hitting the other strain's probes.
 
-Then ``epsilon_AB = epsilon_base * bridgable_fraction * probe_efficiency`` and the
-observed counts are corrected before the abundance ratio is taken.
+All six are empirical; none is a hand-set threshold.  ``StrainCalibration.correct``
+removes the cross terms and normalizes by probe efficiency to recover the
+abundance ratio.
 """
 
 from __future__ import annotations
 
-from collections import Counter
+from dataclasses import dataclass
 
 from .occurrence_index import reverse_complement
 
@@ -34,18 +35,17 @@ def _encode(kmer: str) -> int:
     return v
 
 
-def _kmer_set(genome: str, k: int = KMER) -> set[int]:
-    return {_encode(genome[i : i + k]) for i in range(len(genome) - k + 1)}
+def _reference_kmer_set(genome: str, k: int = KMER) -> set[int]:
+    return {
+        _encode(genome[i : i + k])
+        for i in range(len(genome) - k + 1)
+        if set(genome[i : i + k]) <= set(BASES)
+    }
 
 
 def uniform_probes(genome: str, other_genome: str, n: int, k: int = KMER) -> list[str]:
-    """``n`` strain-specific k-mers sampled uniformly across the whole genome.
-
-    Collects every strain-specific k-mer (present in ``genome``, absent from
-    ``other_genome``) in position order, then takes ``n`` evenly spaced ones, so
-    the probes span the full genome rather than a dense window.
-    """
-    other = _kmer_set(other_genome, k)
+    """``n`` strain-specific k-mers sampled uniformly across the whole genome."""
+    other = _reference_kmer_set(other_genome, k)
     specific: list[str] = []
     seen: set[int] = set()
     for i in range(len(genome) - k + 1):
@@ -61,12 +61,7 @@ def uniform_probes(genome: str, other_genome: str, n: int, k: int = KMER) -> lis
 
 
 def read_hits(seq: str, probes: set[str], k: int = KMER) -> bool:
-    """Whether ``seq`` contains any probe k-mer on EITHER strand.
-
-    Reads are double-stranded: a reverse-strand read matches a forward-literal
-    probe only through its reverse complement (forward-canonicalization, per
-    ``occurrence_index``).  A single read is one observation either way.
-    """
+    """Whether ``seq`` contains any probe k-mer on EITHER strand."""
     fwd = [seq[i : i + k] for i in range(len(seq) - k + 1)]
     if any(km in probes for km in fwd):
         return True
@@ -74,68 +69,86 @@ def read_hits(seq: str, probes: set[str], k: int = KMER) -> bool:
     return any(rc[i : i + k] in probes for i in range(len(rc) - k + 1))
 
 
-def probe_efficiency(n_probes: int, read_length: int, k: int, genome_size: int) -> float:
-    """Geometric fraction of reads expected to hit any of ``n_probes``."""
-    return (n_probes * (read_length - k + 1)) / genome_size
+def measure_epsilon_base(reads: list[str], reference: str, k: int = KMER) -> float:
+    """Per-base sequencing error from the strand-aware match rate to the reference.
 
-
-def bridgable_fraction(probes: list[str], other_genome: str, k: int = KMER) -> float:
-    """Fraction of ``probes`` one substitution away from ``other_genome``.
-
-    A probe one substitution away from the other genome can be produced by a
-    single sequencing error (rate ``epsilon_base``); a probe two substitutions
-    away needs two independent errors and is neglected.
+    Each read is on one strand, so its match rate is the better of its forward
+    and reverse-complement orientations (not their sum).
     """
-    if not probes:
-        return 0.0
-    bridgable = 0
-    for probe in probes:
-        for pos in range(k):
-            for alt in BASES:
-                if alt != probe[pos]:
-                    neighbor = probe[:pos] + alt + probe[pos + 1 :]
-                    if neighbor in other_genome:
-                        bridgable += 1
-                        break
-            else:
-                continue
-            break
-    return bridgable / len(probes)
+    ref_set = _reference_kmer_set(reference, k)
 
+    def _matches(s: str) -> int:
+        return sum(
+            1
+            for i in range(len(s) - k + 1)
+            if set(s[i : i + k]) <= set(BASES) and _encode(s[i : i + k]) in ref_set
+        )
 
-def cross_rate(
-    probes: list[str],
-    other_genome: str,
-    epsilon_base: float,
-    n_probes: int,
-    read_length: int,
-    genome_size: int,
-    k: int = KMER,
-) -> float:
-    """epsilon_AB = epsilon_base * bridgable_fraction * probe_efficiency."""
-    return (
-        epsilon_base
-        * bridgable_fraction(probes, other_genome, k)
-        * probe_efficiency(n_probes, read_length, k, genome_size)
-    )
-
-
-def correct_abundance(
-    n_A_obs: float,
-    n_B_obs: float,
-    n_A_reads: float,
-    n_B_reads: float,
-    p_A: float,
-    p_B: float,
-    eps_AB: float,
-    eps_BA: float,
-) -> float:
-    """Correct observed hits for cross-contamination, then normalize by efficiency.
-
-    Returns the abundance ratio r = (A reads) / (B reads).
-    """
-    n_A_true = n_A_obs - n_B_reads * eps_BA
-    n_B_true = n_B_obs - n_A_reads * eps_AB
-    if n_B_true <= 0 or p_B <= 0:
+    total = match = 0
+    for seq in reads:
+        n = len(seq) - k + 1
+        rc = reverse_complement(seq)
+        total += n
+        match += max(_matches(seq), _matches(rc))
+    rate = match / total if total else 0.0
+    if rate <= 0:
         return float("nan")
-    return (n_A_true / p_A) / (n_B_true / p_B)
+    return 1.0 - rate ** (1.0 / k)
+
+
+def measure_hit_fraction(reads: list[str], probes: set[str], k: int = KMER) -> float:
+    """Measured fraction of reads hitting any probe (strand-aware)."""
+    if not reads:
+        return 0.0
+    return sum(1 for seq in reads if read_hits(seq, probes, k)) / len(reads)
+
+
+@dataclass(frozen=True)
+class StrainCalibration:
+    """Six measured calibration quantities for a strain pair (A, B)."""
+
+    epsilon_base_A: float
+    epsilon_base_B: float
+    p_A: float  # A reads hitting A-specific probes
+    p_B: float  # B reads hitting B-specific probes
+    eps_AB: float  # A reads hitting B-specific probes (cross)
+    eps_BA: float  # B reads hitting A-specific probes (cross)
+
+    def correct(
+        self,
+        n_A_obs: float,
+        n_B_obs: float,
+        n_A_reads: float,
+        n_B_reads: float,
+    ) -> float:
+        """Correct observed mixture hits -> abundance ratio r = A/B.
+
+        ``n_A_obs`` / ``n_B_obs`` are the strand-aware hit counts in the mixture;
+        ``n_A_reads`` / ``n_B_reads`` the number of reads in the mixture from each
+        strain.  Removes the cross term, then normalizes by probe efficiency.
+        """
+        n_A_true = n_A_obs - n_B_reads * self.eps_BA
+        n_B_true = n_B_obs - n_A_reads * self.eps_AB
+        if n_A_true <= 0 or n_B_true <= 0 or self.p_A <= 0 or self.p_B <= 0:
+            return float("nan")
+        return (n_A_true / self.p_A) / (n_B_true / self.p_B)
+
+
+def calibrate(
+    ref_A: str,
+    ref_B: str,
+    reads_A: list[str],
+    reads_B: list[str],
+    probes_A: set[str],
+    probes_B: set[str],
+    k: int = KMER,
+) -> StrainCalibration:
+    """Measure all six quantities on pure-strain reference reads."""
+    return StrainCalibration(
+        epsilon_base_A=measure_epsilon_base(reads_A, ref_A, k),
+        epsilon_base_B=measure_epsilon_base(reads_B, ref_B, k),
+        p_A=measure_hit_fraction(reads_A, probes_A, k),
+        p_B=measure_hit_fraction(reads_B, probes_B, k),
+        eps_AB=measure_hit_fraction(reads_A, probes_B, k),
+        eps_BA=measure_hit_fraction(reads_B, probes_A, k),
+    )

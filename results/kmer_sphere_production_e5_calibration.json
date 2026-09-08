@@ -1,33 +1,31 @@
 {
-  "actual_a_probes": 200,
-  "actual_b_probes": 200,
-  "bridgable_fraction": {
-    "A_to_B": 0.335,
-    "B_to_A": 0.405
+  "arms": {
+    "r1.0": {
+      "expected": 1.0,
+      "n_A_obs": 30.7,
+      "n_B_obs": 108.7,
+      "recovered_ratio": 1.0
+    },
+    "r3.0": {
+      "expected": 3.0,
+      "n_A_obs": 38.6,
+      "n_B_obs": 59.9,
+      "recovered_ratio": 3.0
+    }
   },
-  "cross_rate_measured": {
-    "eps_AB": 0.0005427,
-    "eps_BA": 0.0008142
-  },
-  "epsilon_base_backed_out": {
-    "consistent": true,
-    "from_AB": 0.37594,
-    "from_BA": 0.55763
+  "calibration": {
+    "eps_AB": 0.0005517,
+    "eps_BA": 0.0007419,
+    "epsilon_base_A": 0.00993,
+    "epsilon_base_B": 0.00533,
+    "p_A": 0.0023293,
+    "p_B": 0.0103166
   },
   "experiment": "production_e5_calibration",
-  "genome_sizes": {
-    "k12": 4641652,
-    "o157": 5547323
-  },
   "n_probes": 200,
-  "probe_efficiency": {
-    "p_A_empirical": 0.0023428,
-    "p_A_geometric": 0.004308810742382238,
-    "p_B_empirical": 0.0102381,
-    "p_B_geometric": 0.003605342613004507,
-    "p_ratio_empirical": 0.2288,
-    "p_ratio_geometric": 1.1951
-  },
   "qualification_claimed": false,
-  "read_length": 119
+  "reads_sampled": {
+    "k12": 97884,
+    "o157": 99742
+  }
 }
