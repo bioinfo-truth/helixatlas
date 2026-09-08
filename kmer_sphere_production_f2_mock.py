@@ -37,7 +37,7 @@ MEMBERS = [
     ("Enterococcus faecalis", "GCF_000415325.2"),
 ]
 
-MOCK_R1 = Path("data/ncbi/production_f2_mock/mock_R1.fastq.gz")
+MOCK_R1 = Path("data/ncbi/production_f2_mock/zymo_R1.fastq.gz")
 
 _ENC = {"A": 0, "C": 1, "G": 2, "T": 3}
 
