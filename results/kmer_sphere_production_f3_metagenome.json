@@ -1,0 +1,111 @@
+{
+  "attributed": 31544,
+  "experiment": "production_f3_metagenome",
+  "panel_genomes": 200,
+  "qualification_claimed": false,
+  "reads_sampled": 200000,
+  "top_organisms": [
+    {
+      "accession": "GCF_000005845.2",
+      "fraction": 0.3571,
+      "reads": 11264
+    },
+    {
+      "accession": "GCF_000801165.1",
+      "fraction": 0.2459,
+      "reads": 7758
+    },
+    {
+      "accession": "GCF_000732965.1",
+      "fraction": 0.1856,
+      "reads": 5856
+    },
+    {
+      "accession": "GCF_039623705.1",
+      "fraction": 0.0143,
+      "reads": 450
+    },
+    {
+      "accession": "GCF_008151785.1",
+      "fraction": 0.0119,
+      "reads": 376
+    },
+    {
+      "accession": "GCF_000006945.2",
+      "fraction": 0.0101,
+      "reads": 319
+    },
+    {
+      "accession": "GCF_041200005.1",
+      "fraction": 0.0068,
+      "reads": 213
+    },
+    {
+      "accession": "GCF_000240185.1",
+      "fraction": 0.0062,
+      "reads": 197
+    },
+    {
+      "accession": "GCF_002005405.1",
+      "fraction": 0.004,
+      "reads": 125
+    },
+    {
+      "accession": "GCF_027941755.1",
+      "fraction": 0.0034,
+      "reads": 107
+    },
+    {
+      "accession": "GCF_051861805.1",
+      "fraction": 0.0032,
+      "reads": 101
+    },
+    {
+      "accession": "GCF_000187705.1",
+      "fraction": 0.0031,
+      "reads": 97
+    },
+    {
+      "accession": "GCF_051803255.1",
+      "fraction": 0.0029,
+      "reads": 93
+    },
+    {
+      "accession": "GCF_050209195.1",
+      "fraction": 0.0029,
+      "reads": 93
+    },
+    {
+      "accession": "GCF_026015765.1",
+      "fraction": 0.0029,
+      "reads": 92
+    },
+    {
+      "accession": "GCF_000026745.1",
+      "fraction": 0.0021,
+      "reads": 65
+    },
+    {
+      "accession": "GCF_029277305.1",
+      "fraction": 0.002,
+      "reads": 64
+    },
+    {
+      "accession": "GCF_054890165.1",
+      "fraction": 0.0018,
+      "reads": 58
+    },
+    {
+      "accession": "GCF_009495355.1",
+      "fraction": 0.0018,
+      "reads": 56
+    },
+    {
+      "accession": "GCF_032451715.1",
+      "fraction": 0.0016,
+      "reads": 52
+    }
+  ],
+  "unattributed": 168456,
+  "unattributed_fraction": 0.8423
+}

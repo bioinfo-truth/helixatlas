@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import gzip
 import json
+import re
 from collections import Counter
 from pathlib import Path
 
@@ -58,6 +59,11 @@ def _load(path: Path) -> str:
     return "".join(seqs)
 
 
+def _accession(name: str) -> str:
+    m = re.match(r"(GC[AF]_\d+\.\d+)", name)
+    return m.group(1) if m else name
+
+
 def _panel_genomes() -> list[Path]:
     paths = sorted(
         p
@@ -69,7 +75,7 @@ def _panel_genomes() -> list[Path]:
     seen = set()
     out = []
     for p in paths:
-        acc = p.name.split("_")[0]
+        acc = _accession(p.name)
         if acc not in seen:
             seen.add(acc)
             out.append(p)
@@ -105,7 +111,7 @@ def run() -> dict:
     panel = _panel_genomes()
     # build combined k-mer -> genome index (last-wins for cross-species shared)
     index: dict[int, int] = {}
-    names = [p.name.split("_")[0] for p in panel]
+    names = [_accession(p.name) for p in panel]
     for gi, path in enumerate(panel):
         genome = _load(path)
         stride = max(1, (len(genome) - KMER + 1) // N_KMERS_PER_REF)
