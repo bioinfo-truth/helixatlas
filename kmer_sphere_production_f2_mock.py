@@ -35,6 +35,8 @@ MEMBERS = [
     ("Listeria monocytogenes", "GCF_000196035.1"),
     ("Limosilactobacillus fermentum", "GCF_001742205.1"),
     ("Enterococcus faecalis", "GCF_000415325.2"),
+    ("Saccharomyces cerevisiae", "GCF_000146045.2"),
+    ("Cryptococcus neoformans", "GCF_000091045.1"),
 ]
 
 MOCK_R1 = Path("data/ncbi/production_f2_mock/zymo_R1.fastq.gz")

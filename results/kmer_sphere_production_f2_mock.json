@@ -1,42 +1,50 @@
 {
   "abundances": {
     "Bacillus subtilis": {
-      "fraction": 0.0187,
+      "fraction": 0.0185,
       "reads": 3041
     },
+    "Cryptococcus neoformans": {
+      "fraction": 0.0005,
+      "reads": 88
+    },
     "Enterococcus faecalis": {
-      "fraction": 0.112,
+      "fraction": 0.1108,
       "reads": 18212
     },
     "Escherichia coli": {
-      "fraction": 0.3061,
+      "fraction": 0.303,
       "reads": 49789
     },
     "Limosilactobacillus fermentum": {
-      "fraction": 0.0092,
+      "fraction": 0.0091,
       "reads": 1501
     },
     "Listeria monocytogenes": {
-      "fraction": 0.0191,
-      "reads": 3110
+      "fraction": 0.0189,
+      "reads": 3109
     },
     "Pseudomonas aeruginosa": {
-      "fraction": 0.1928,
+      "fraction": 0.1909,
       "reads": 31364
     },
+    "Saccharomyces cerevisiae": {
+      "fraction": 0.0097,
+      "reads": 1594
+    },
     "Salmonella enterica": {
-      "fraction": 0.2849,
+      "fraction": 0.282,
       "reads": 46342
     },
     "Staphylococcus aureus": {
-      "fraction": 0.0571,
-      "reads": 9284
+      "fraction": 0.0565,
+      "reads": 9282
     }
   },
-  "attributed": 162643,
+  "attributed": 164322,
   "experiment": "production_f2_mock",
   "qualification_claimed": false,
   "reads_sampled": 200000,
   "theoretical_fraction": 0.125,
-  "unattributed": 37357
+  "unattributed": 35678
 }
