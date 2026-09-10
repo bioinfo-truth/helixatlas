@@ -11,6 +11,7 @@ from helixatlas_path.strain_connectivity import (
     estimate_abundance,
     estimate_abundance_unphased,
     phase_haplotypes,
+    phase_haplotypes_fragments,
 )
 
 K = 8
@@ -86,6 +87,56 @@ class TestPhaseAndAbundance(unittest.TestCase):
             r = estimate_abundance_unphased(sites)
             fold = r if r >= 1 else 1.0 / r
             self.assertAlmostEqual(fold, ratio, delta=0.5, msg=f"ratio={ratio}")
+
+
+class TestPairedEndPhasing(unittest.TestCase):
+    def test_paired_end_links_variants_single_end_cannot(self):
+        # SNPs 30bp apart; 20bp single-end reads cannot span two, but a 50bp-insert
+        # fragment does -> long-edge connectivity phases what short-edge cannot.
+        K, READ, INSERT = 12, 20, 50
+        n = 660
+        snps = tuple(range(30, 30 + 20 * 30, 30))  # 20 SNPs, 30bp apart
+        rng = np.random.default_rng(3)
+        bases = np.array(list("ACGT"))
+        h1 = "".join(rng.choice(bases, size=n))
+        chars = list(h1)
+        truth = {}
+        for p in snps:
+            other = [b for b in "ACGT" if b != chars[p]]
+            alt = str(rng.choice(np.array(other)))
+            truth[h1[p - K : p]] = (p, chars[p], alt)
+            chars[p] = alt
+        h2 = "".join(chars)
+
+        frags, singles = [], []
+        for h, seed in ((h1, 7), (h2, 8)):
+            r = np.random.default_rng(seed)
+            for _ in range(300):
+                s = int(r.integers(0, n - INSERT + 1))
+                r1 = h[s : s + READ]
+                r2f = h[s + INSERT - READ : s + INSERT]
+                frags.append((r1, r2f))
+                singles.append(r1)
+                singles.append(r2f)
+
+        sites = detect_variant_sites(singles, k=K, min_support=2)
+        flip_se = phase_haplotypes(sites, singles, k=K)
+        flip_pe = phase_haplotypes_fragments(sites, frags, k=K)
+
+        def accuracy(flip):
+            agree = mapped = 0
+            for (left, a, _b, _ca, _cb), f in zip(sites, flip):
+                if left not in truth:
+                    continue
+                p, h1b, _h2b = truth[left]
+                h1_idx = 0 if a[-1] == h1b else 1
+                mapped += 1
+                agree += 1 if f == h1_idx else 0
+            return max(agree, mapped - agree) / mapped if mapped else 0.0
+
+        # single-end: no two variants co-observed on one read -> trivial (all 0)
+        self.assertEqual(set(flip_se), {0}, "single-end should be disconnected")
+        self.assertGreaterEqual(accuracy(flip_pe), 0.9, "paired-end should phase")
 
 
 if __name__ == "__main__":

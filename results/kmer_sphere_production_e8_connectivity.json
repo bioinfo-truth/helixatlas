@@ -1,0 +1,34 @@
+{
+  "arms": {
+    "r=1": {
+      "n_detected_sites": 133,
+      "n_fragments": 8000,
+      "n_mapped_to_true_snp": 133,
+      "paired_end_phasing_accuracy": 1.0,
+      "phased_abundance_ratio": 1.005,
+      "single_end_phasing_trivial": true,
+      "true_ratio": 1.0,
+      "unphased_abundance_ratio": 1.1864,
+      "variant_recall": 1.0
+    },
+    "r=3": {
+      "n_detected_sites": 133,
+      "n_fragments": 8000,
+      "n_mapped_to_true_snp": 133,
+      "paired_end_phasing_accuracy": 1.0,
+      "phased_abundance_ratio": 2.9386,
+      "single_end_phasing_trivial": true,
+      "true_ratio": 3.0,
+      "unphased_abundance_ratio": 2.9386,
+      "variant_recall": 1.0
+    }
+  },
+  "coverage": 20,
+  "experiment": "production_e8_connectivity",
+  "haplotype_length": 20000,
+  "insert": 210,
+  "n_snps": 133,
+  "qualification_claimed": false,
+  "read_length": 100,
+  "snp_spacing": 150
+}

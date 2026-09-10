@@ -72,36 +72,29 @@ def _read_walk(
     return walk
 
 
-def phase_haplotypes(sites: list, reads: list[str], k: int = KMER) -> list[int]:
-    """Phase ``sites`` into two haplotypes; returns a flip bit per site.
-
-    ``flip[j] = 0`` means site j's ``allele_a`` belongs to haplotype 0;
-    ``flip[j] = 1`` means ``allele_a`` belongs to haplotype 1.  The global
-    haplotype labelling is arbitrary (up to a single overall flip).
-    """
-    n = len(sites)
+def _build_index(sites: list) -> tuple[dict[str, int], dict[str, tuple[int, int]]]:
     site_by_left: dict[str, int] = {}
     allele_to_site_ai: dict[str, tuple[int, int]] = {}
     for j, (left, a, b, _ca, _cb) in enumerate(sites):
         site_by_left[left] = j
         allele_to_site_ai[a] = (j, 0)
         allele_to_site_ai[b] = (j, 1)
+    return site_by_left, allele_to_site_ai
 
-    # co-occurrence counts for each unordered pair of sites
+
+def _phase_from_walks(walks: list[list[tuple[int, int]]], n: int) -> list[int]:
+    """Phase ``n`` sites from per-molecule variant walks (co-occurrence + BFS)."""
     cooc: dict[tuple[int, int], list[list[int]]] = defaultdict(lambda: [[0, 0], [0, 0]])
-    for read in reads:
-        walk = _read_walk(read, site_by_left, allele_to_site_ai, k)
+    for walk in walks:
         for (si, ai), (sj, aj) in zip(walk, walk[1:]):
             if si == sj:
                 continue
             key = (si, sj) if si < sj else (sj, si)
-            # orient so ai/aj refer to the keyed order
             if si < sj:
                 cooc[key][ai][aj] += 1
             else:
                 cooc[key][aj][ai] += 1
 
-    # adjacency with relative phase (+1 in-phase, -1 anti-phase) and confidence
     adj: dict[int, list[tuple[int, int, int]]] = defaultdict(list)
     for (i, j), m in cooc.items():
         diag = m[0][0] + m[1][1]
@@ -124,6 +117,38 @@ def phase_haplotypes(sites: list, reads: list[str], k: int = KMER) -> list[int]:
                     flip[j] = flip[i] if rel == 1 else 1 - flip[i]
                     stack.append(j)
     return [f if f is not None else 0 for f in flip]
+
+
+def phase_haplotypes(sites: list, reads: list[str], k: int = KMER) -> list[int]:
+    """Phase ``sites`` into two haplotypes from single-end reads (short-edge).
+
+    ``flip[j] = 0`` means site j's ``allele_a`` belongs to haplotype 0;
+    ``flip[j] = 1`` means ``allele_a`` belongs to haplotype 1.  The global
+    haplotype labelling is arbitrary (up to a single overall flip).  Only
+    variants co-observed on ONE read are linked.
+    """
+    site_by_left, allele_to_site_ai = _build_index(sites)
+    walks = [_read_walk(r, site_by_left, allele_to_site_ai, k) for r in reads]
+    return _phase_from_walks(walks, len(sites))
+
+
+def phase_haplotypes_fragments(
+    sites: list, fragments: list[tuple[str, str]], k: int = KMER
+) -> list[int]:
+    """Phase ``sites`` from paired fragments (long-edge connectivity).
+
+    ``fragments`` is a list of ``(r1, r2_forward)`` where ``r2_forward`` is the
+    mate already reverse-complemented back to the template strand.  A fragment
+    links any two variants across its ~insert length, so variants farther apart
+    than a single read are still co-observed on one molecule and can be phased.
+    """
+    site_by_left, allele_to_site_ai = _build_index(sites)
+    walks: list[list[tuple[int, int]]] = []
+    for r1, r2 in fragments:
+        w = _read_walk(r1, site_by_left, allele_to_site_ai, k)
+        w += _read_walk(r2, site_by_left, allele_to_site_ai, k)
+        walks.append(w)
+    return _phase_from_walks(walks, len(sites))
 
 
 def estimate_abundance(sites: list, flip: list[int]) -> float:
