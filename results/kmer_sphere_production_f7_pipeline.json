@@ -1,0 +1,667 @@
+{
+  "bins": [
+    {
+      "cluster": 0,
+      "fraction": 0.1467,
+      "mean_gc": 0.4042,
+      "naming": {
+        "ecoli_strains_in_top": [
+          "GCF_000732965.1",
+          "GCF_000801165.1",
+          "GCF_000005845.2"
+        ],
+        "matched_kmer_instances": 19,
+        "top_is_ecoli": true,
+        "top_matches": [
+          {
+            "genome": "GCF_000732965.1",
+            "support": 0.8421
+          },
+          {
+            "genome": "GCF_000801165.1",
+            "support": 0.8421
+          },
+          {
+            "genome": "GCF_000005845.2",
+            "support": 0.8421
+          }
+        ]
+      },
+      "size": 29346
+    },
+    {
+      "cluster": 1,
+      "fraction": 0.0918,
+      "mean_gc": 0.6283,
+      "naming": {
+        "ecoli_strains_in_top": [
+          "GCF_000732965.1",
+          "GCF_000801165.1",
+          "GCF_000005845.2"
+        ],
+        "matched_kmer_instances": 39,
+        "top_is_ecoli": true,
+        "top_matches": [
+          {
+            "genome": "GCF_000732965.1",
+            "support": 0.6667
+          },
+          {
+            "genome": "GCF_000801165.1",
+            "support": 0.641
+          },
+          {
+            "genome": "GCF_000005845.2",
+            "support": 0.641
+          },
+          {
+            "genome": "GCF_000240185.1",
+            "support": 0.0769
+          },
+          {
+            "genome": "GCF_000006945.2",
+            "support": 0.0513
+          }
+        ]
+      },
+      "size": 18368
+    },
+    {
+      "cluster": 2,
+      "fraction": 0.1085,
+      "mean_gc": 0.5232,
+      "naming": {
+        "ecoli_strains_in_top": [
+          "GCF_000801165.1",
+          "GCF_000005845.2",
+          "GCF_000732965.1"
+        ],
+        "matched_kmer_instances": 25,
+        "top_is_ecoli": true,
+        "top_matches": [
+          {
+            "genome": "GCF_000801165.1",
+            "support": 0.76
+          },
+          {
+            "genome": "GCF_000005845.2",
+            "support": 0.72
+          },
+          {
+            "genome": "GCF_000732965.1",
+            "support": 0.68
+          },
+          {
+            "genome": "GCF_000266885.1",
+            "support": 0.04
+          },
+          {
+            "genome": "GCF_000022565.1",
+            "support": 0.04
+          }
+        ]
+      },
+      "size": 21695
+    },
+    {
+      "cluster": 3,
+      "fraction": 0.0699,
+      "mean_gc": 0.2957,
+      "naming": {
+        "ecoli_strains_in_top": [
+          "GCF_000005845.2",
+          "GCF_000801165.1",
+          "GCF_000732965.1"
+        ],
+        "matched_kmer_instances": 17,
+        "top_is_ecoli": true,
+        "top_matches": [
+          {
+            "genome": "GCF_000005845.2",
+            "support": 0.4706
+          },
+          {
+            "genome": "GCF_000801165.1",
+            "support": 0.2353
+          },
+          {
+            "genome": "GCF_000732965.1",
+            "support": 0.2353
+          },
+          {
+            "genome": "GCF_008151785.1",
+            "support": 0.1765
+          },
+          {
+            "genome": "GCF_000512735.1",
+            "support": 0.0588
+          }
+        ]
+      },
+      "size": 13982
+    },
+    {
+      "cluster": 4,
+      "fraction": 0.0916,
+      "mean_gc": 0.4269,
+      "naming": {
+        "ecoli_strains_in_top": [
+          "GCF_000005845.2",
+          "GCF_000801165.1",
+          "GCF_000732965.1"
+        ],
+        "matched_kmer_instances": 79,
+        "top_is_ecoli": true,
+        "top_matches": [
+          {
+            "genome": "GCF_000005845.2",
+            "support": 0.8228
+          },
+          {
+            "genome": "GCF_000801165.1",
+            "support": 0.7342
+          },
+          {
+            "genome": "GCF_000732965.1",
+            "support": 0.6709
+          },
+          {
+            "genome": "GCF_000006945.2",
+            "support": 0.0886
+          },
+          {
+            "genome": "GCF_000240185.1",
+            "support": 0.0633
+          }
+        ]
+      },
+      "size": 18320
+    },
+    {
+      "cluster": 5,
+      "fraction": 0.15,
+      "mean_gc": 0.5142,
+      "naming": {
+        "ecoli_strains_in_top": [
+          "GCF_000005845.2",
+          "GCF_000801165.1",
+          "GCF_000732965.1"
+        ],
+        "matched_kmer_instances": 102,
+        "top_is_ecoli": true,
+        "top_matches": [
+          {
+            "genome": "GCF_000005845.2",
+            "support": 0.8725
+          },
+          {
+            "genome": "GCF_000801165.1",
+            "support": 0.8039
+          },
+          {
+            "genome": "GCF_000732965.1",
+            "support": 0.7353
+          },
+          {
+            "genome": "GCF_000006945.2",
+            "support": 0.0588
+          },
+          {
+            "genome": "GCF_051803255.1",
+            "support": 0.0294
+          }
+        ]
+      },
+      "size": 30008
+    },
+    {
+      "cluster": 6,
+      "fraction": 0.1101,
+      "mean_gc": 0.5072,
+      "naming": {
+        "ecoli_strains_in_top": [
+          "GCF_000732965.1",
+          "GCF_000801165.1",
+          "GCF_000005845.2"
+        ],
+        "matched_kmer_instances": 33,
+        "top_is_ecoli": true,
+        "top_matches": [
+          {
+            "genome": "GCF_000732965.1",
+            "support": 0.6364
+          },
+          {
+            "genome": "GCF_000801165.1",
+            "support": 0.6364
+          },
+          {
+            "genome": "GCF_000005845.2",
+            "support": 0.5758
+          },
+          {
+            "genome": "GCF_000006945.2",
+            "support": 0.0909
+          },
+          {
+            "genome": "GCF_000240185.1",
+            "support": 0.0909
+          }
+        ]
+      },
+      "size": 22029
+    },
+    {
+      "cluster": 7,
+      "fraction": 0.1024,
+      "mean_gc": 0.4032,
+      "naming": {
+        "ecoli_strains_in_top": [
+          "GCF_000801165.1",
+          "GCF_000005845.2",
+          "GCF_000732965.1"
+        ],
+        "matched_kmer_instances": 32,
+        "top_is_ecoli": true,
+        "top_matches": [
+          {
+            "genome": "GCF_000801165.1",
+            "support": 0.8125
+          },
+          {
+            "genome": "GCF_000005845.2",
+            "support": 0.75
+          },
+          {
+            "genome": "GCF_000732965.1",
+            "support": 0.4375
+          },
+          {
+            "genome": "GCF_015074785.1",
+            "support": 0.0625
+          },
+          {
+            "genome": "GCF_019249805.2",
+            "support": 0.0625
+          }
+        ]
+      },
+      "size": 20478
+    },
+    {
+      "cluster": 8,
+      "fraction": 0.0472,
+      "mean_gc": 0.2718,
+      "naming": {
+        "ecoli_strains_in_top": [
+          "GCF_000732965.1",
+          "GCF_000801165.1",
+          "GCF_000005845.2"
+        ],
+        "matched_kmer_instances": 18,
+        "top_is_ecoli": true,
+        "top_matches": [
+          {
+            "genome": "GCF_000732965.1",
+            "support": 0.2778
+          },
+          {
+            "genome": "GCF_000801165.1",
+            "support": 0.2778
+          },
+          {
+            "genome": "GCF_000005845.2",
+            "support": 0.2778
+          },
+          {
+            "genome": "GCF_026015285.1",
+            "support": 0.1667
+          },
+          {
+            "genome": "GCF_026015485.1",
+            "support": 0.1667
+          }
+        ]
+      },
+      "size": 9434
+    },
+    {
+      "cluster": 9,
+      "fraction": 0.0817,
+      "mean_gc": 0.5834,
+      "naming": {
+        "ecoli_strains_in_top": [
+          "GCF_000801165.1",
+          "GCF_000005845.2",
+          "GCF_000732965.1"
+        ],
+        "matched_kmer_instances": 72,
+        "top_is_ecoli": true,
+        "top_matches": [
+          {
+            "genome": "GCF_000801165.1",
+            "support": 0.8472
+          },
+          {
+            "genome": "GCF_000005845.2",
+            "support": 0.8194
+          },
+          {
+            "genome": "GCF_000732965.1",
+            "support": 0.6389
+          },
+          {
+            "genome": "GCF_000187705.1",
+            "support": 0.0556
+          },
+          {
+            "genome": "GCF_000006945.2",
+            "support": 0.0556
+          }
+        ]
+      },
+      "size": 16340
+    }
+  ],
+  "controlled_arm": {
+    "bins": [
+      {
+        "cluster": 0,
+        "is_ecoli_bin": true,
+        "size": 4478,
+        "species_mix": {
+          "ecoli": 2878,
+          "segatella": 1600
+        },
+        "top_matches": [
+          {
+            "genome": "GCF_000801165.1",
+            "support": 0.4358
+          },
+          {
+            "genome": "GCF_000005845.2",
+            "support": 0.4299
+          },
+          {
+            "genome": "GCF_000732965.1",
+            "support": 0.4246
+          },
+          {
+            "genome": "GCF_002224675.1",
+            "support": 0.3848
+          }
+        ]
+      },
+      {
+        "cluster": 1,
+        "is_ecoli_bin": true,
+        "size": 7522,
+        "species_mix": {
+          "ecoli": 6122,
+          "segatella": 1400
+        },
+        "top_matches": [
+          {
+            "genome": "GCF_000732965.1",
+            "support": 0.5937
+          },
+          {
+            "genome": "GCF_000801165.1",
+            "support": 0.5866
+          },
+          {
+            "genome": "GCF_000005845.2",
+            "support": 0.5665
+          },
+          {
+            "genome": "GCF_002224675.1",
+            "support": 0.2259
+          }
+        ]
+      }
+    ],
+    "ecoli_bin_count": 2,
+    "n_reads": 12000
+  },
+  "ecoli_bin_count": 10,
+  "ecoli_bins": [
+    {
+      "cluster": 0,
+      "ecoli_strains_in_top": [
+        "GCF_000732965.1",
+        "GCF_000801165.1",
+        "GCF_000005845.2"
+      ],
+      "fraction": 0.1467,
+      "top_matches": [
+        {
+          "genome": "GCF_000732965.1",
+          "support": 0.8421
+        },
+        {
+          "genome": "GCF_000801165.1",
+          "support": 0.8421
+        },
+        {
+          "genome": "GCF_000005845.2",
+          "support": 0.8421
+        }
+      ]
+    },
+    {
+      "cluster": 1,
+      "ecoli_strains_in_top": [
+        "GCF_000732965.1",
+        "GCF_000801165.1",
+        "GCF_000005845.2"
+      ],
+      "fraction": 0.0918,
+      "top_matches": [
+        {
+          "genome": "GCF_000732965.1",
+          "support": 0.6667
+        },
+        {
+          "genome": "GCF_000801165.1",
+          "support": 0.641
+        },
+        {
+          "genome": "GCF_000005845.2",
+          "support": 0.641
+        }
+      ]
+    },
+    {
+      "cluster": 2,
+      "ecoli_strains_in_top": [
+        "GCF_000801165.1",
+        "GCF_000005845.2",
+        "GCF_000732965.1"
+      ],
+      "fraction": 0.1085,
+      "top_matches": [
+        {
+          "genome": "GCF_000801165.1",
+          "support": 0.76
+        },
+        {
+          "genome": "GCF_000005845.2",
+          "support": 0.72
+        },
+        {
+          "genome": "GCF_000732965.1",
+          "support": 0.68
+        }
+      ]
+    },
+    {
+      "cluster": 3,
+      "ecoli_strains_in_top": [
+        "GCF_000005845.2",
+        "GCF_000801165.1",
+        "GCF_000732965.1"
+      ],
+      "fraction": 0.0699,
+      "top_matches": [
+        {
+          "genome": "GCF_000005845.2",
+          "support": 0.4706
+        },
+        {
+          "genome": "GCF_000801165.1",
+          "support": 0.2353
+        },
+        {
+          "genome": "GCF_000732965.1",
+          "support": 0.2353
+        }
+      ]
+    },
+    {
+      "cluster": 4,
+      "ecoli_strains_in_top": [
+        "GCF_000005845.2",
+        "GCF_000801165.1",
+        "GCF_000732965.1"
+      ],
+      "fraction": 0.0916,
+      "top_matches": [
+        {
+          "genome": "GCF_000005845.2",
+          "support": 0.8228
+        },
+        {
+          "genome": "GCF_000801165.1",
+          "support": 0.7342
+        },
+        {
+          "genome": "GCF_000732965.1",
+          "support": 0.6709
+        }
+      ]
+    },
+    {
+      "cluster": 5,
+      "ecoli_strains_in_top": [
+        "GCF_000005845.2",
+        "GCF_000801165.1",
+        "GCF_000732965.1"
+      ],
+      "fraction": 0.15,
+      "top_matches": [
+        {
+          "genome": "GCF_000005845.2",
+          "support": 0.8725
+        },
+        {
+          "genome": "GCF_000801165.1",
+          "support": 0.8039
+        },
+        {
+          "genome": "GCF_000732965.1",
+          "support": 0.7353
+        }
+      ]
+    },
+    {
+      "cluster": 6,
+      "ecoli_strains_in_top": [
+        "GCF_000732965.1",
+        "GCF_000801165.1",
+        "GCF_000005845.2"
+      ],
+      "fraction": 0.1101,
+      "top_matches": [
+        {
+          "genome": "GCF_000732965.1",
+          "support": 0.6364
+        },
+        {
+          "genome": "GCF_000801165.1",
+          "support": 0.6364
+        },
+        {
+          "genome": "GCF_000005845.2",
+          "support": 0.5758
+        }
+      ]
+    },
+    {
+      "cluster": 7,
+      "ecoli_strains_in_top": [
+        "GCF_000801165.1",
+        "GCF_000005845.2",
+        "GCF_000732965.1"
+      ],
+      "fraction": 0.1024,
+      "top_matches": [
+        {
+          "genome": "GCF_000801165.1",
+          "support": 0.8125
+        },
+        {
+          "genome": "GCF_000005845.2",
+          "support": 0.75
+        },
+        {
+          "genome": "GCF_000732965.1",
+          "support": 0.4375
+        }
+      ]
+    },
+    {
+      "cluster": 8,
+      "ecoli_strains_in_top": [
+        "GCF_000732965.1",
+        "GCF_000801165.1",
+        "GCF_000005845.2"
+      ],
+      "fraction": 0.0472,
+      "top_matches": [
+        {
+          "genome": "GCF_000732965.1",
+          "support": 0.2778
+        },
+        {
+          "genome": "GCF_000801165.1",
+          "support": 0.2778
+        },
+        {
+          "genome": "GCF_000005845.2",
+          "support": 0.2778
+        }
+      ]
+    },
+    {
+      "cluster": 9,
+      "ecoli_strains_in_top": [
+        "GCF_000801165.1",
+        "GCF_000005845.2",
+        "GCF_000732965.1"
+      ],
+      "fraction": 0.0817,
+      "top_matches": [
+        {
+          "genome": "GCF_000801165.1",
+          "support": 0.8472
+        },
+        {
+          "genome": "GCF_000005845.2",
+          "support": 0.8194
+        },
+        {
+          "genome": "GCF_000732965.1",
+          "support": 0.6389
+        }
+      ]
+    }
+  ],
+  "experiment": "production_f7_pipeline",
+  "mean_inter_bin_distance": 0.07951,
+  "mean_intra_bin_distance": 0.114559,
+  "n_clusters": 10,
+  "nontrivial_bins": 10,
+  "qualification_claimed": false,
+  "reads_clustered": 200000,
+  "reads_sampled": 200000
+}

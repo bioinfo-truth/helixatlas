@@ -84,20 +84,32 @@ class ReferenceSphere:
         return enc in self._owners
 
     def add_genome(self, genome: str, name: str, stride: int) -> int:
-        """Index ``genome``; return its genome index.  Value-based sampling."""
+        """Index ``genome``; return its genome index.  Value-based sampling.
+
+        Uses a rolling 2-bit encode (one shift/mask per base) so a whole genome
+        is indexed in O(length) without materializing every k-mer string.
+        """
         gi = len(self.names)
         self.names.append(name)
         k = self.k
         owners = self._owners
-        for i in range(len(genome) - k + 1):
-            enc = _encode_or_none(genome[i : i + k])
-            if enc is None or enc % stride != 0:
+        mask = (1 << (2 * k)) - 1
+        enc = 0
+        valid = 0  # consecutive valid (ACGT) bases in the current window
+        for b in genome:
+            c = _BASES_ENCODE.get(b)
+            if c is None:  # ambiguous base (N): reset the window
+                enc = 0
+                valid = 0
                 continue
-            lst = owners.get(enc)
-            if lst is None:
-                owners[enc] = [gi]
-            elif lst[-1] != gi:  # dedupe repeats within one genome
-                lst.append(gi)
+            enc = ((enc << 2) | c) & mask
+            valid = min(valid + 1, k)
+            if valid == k and enc % stride == 0:
+                lst = owners.get(enc)
+                if lst is None:
+                    owners[enc] = [gi]
+                elif lst[-1] != gi:  # dedupe repeats within one genome
+                    lst.append(gi)
         return gi
 
     def owners(self, enc: int) -> tuple[int, ...]:

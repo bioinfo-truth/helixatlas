@@ -124,7 +124,7 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 | 值基采样（value-based sampling） | 收录判据只看 k-mer 值：`encode(kmer) % stride == 0`；genome-independent，故共享 k-mer 在每个拥有者里要么都收、要么都不收 | 重数方向严格无偏；对比「按位置 stride」采样会因各基因组取不同位置而把共享 k-mer 拆成「唯一」 |
 | 重叠簇（overlap cluster） | 一条 read 的 support≥0.95 拥有者集合 >1 时的输出：读落在全保守区（无唯一 k-mer），老实报「与 X,Y 重叠」而不硬贴某株 | 诚实歧义，不是错误；真源始终在集合内（下界健全） |
 | overlap-aware 注释 | 用 multi-owner 索引 + 单一阈值（support = 命中 k-mer 中拥有者含 g 的比例 ≥ 0.95）给 read 命名；singleton → 精确指认，>1 → 重叠簇，空 → 未归属 | support≥0.95 与全项目 commit threshold 同源；不用严格交集（严格交集会被单个 cross-k-mer 击穿） |
-| 四联体频率（tetranucleotide frequency / TNF） | 链对称的 4-mer 频率向量（`min(word, RC(word))` 坍缩，136 维），L1 归一后取欧氏距离；是 reference-free 的「基因组签名」，与测序深度无关 | composition 半边（MetaBAT2/CONCOCT）；分离**物种**，不分离近缘**菌株**（菌株须连通性）；100bp read 上单条 TNF 噪声大，分群靠簇质心 |
+| 四联体频率（tetranucleotide frequency / TNF） | 链对称的 4-mer 频率向量（`min(word, RC(word))` 坍缩，136 维），L1 归一后取欧氏距离；是 reference-free 的「基因组签名」，与测序深度无关 | composition 半边（MetaBAT2/CONCOCT）；分离**物种**，不分离近缘**菌株**（菌株须连通性）；**100bp read 上噪声大到连物种都分不干净（F7），须 contig 级（≥1–2kb）窗口**（F6 2kb 时 Segatella 分离 99%） |
 | 连通性（connectivity） | 变体等位基因在**同一条分子**（read / fragment）上如何共现——「SNP A 的哪个等位与 SNP B 的哪个等位同现」把散点 SNP 连成单倍型 | coverage/composition 都到不了菌株级；相位必须有一条同分子跨两个变体，故可相位距离 ≤ read 长（短边）或 ≤ insert 长（长边） |
 | 长边相位（long-edge phasing） | 用 paired-end 长边（~110bp 跳）把同一 fragment 两端连起来，使**相距超过单 read 长、但在 insert 长内**的变体可相位（`phase_haplotypes_fragments`） | 把可相位距离从 ~read 长延到 ~insert 长；**不突破 insert 长度**——更远的变体短读无法全局相位（组装给 consensus 而非单分子链） |
 | 共现相位（co-occurrence phasing） | 对相邻变位点统计 2×2 等位共现，对角（同现=同单倍型）定相对相位，BFS 传播成 K=2 单倍型；reference-free | 是 connectivity 的最小实现；标签全局任意（整体翻转不影响） |
