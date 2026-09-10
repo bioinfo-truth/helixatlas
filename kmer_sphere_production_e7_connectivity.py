@@ -26,6 +26,7 @@ from helixatlas_path.read_errors import apply_read_errors
 from helixatlas_path.strain_connectivity import (
     detect_variant_sites,
     estimate_abundance,
+    estimate_abundance_unphased,
     phase_haplotypes,
 )
 
@@ -136,6 +137,13 @@ def run() -> dict:
         score = _score(reads, h1, truth)
         score["true_ratio"] = r
         score["n_reads"] = len(reads)
+        # phasing-free (assembly-free) abundance: per-site major/minor counts,
+        # with a lower support threshold so the minor strain is not dropped.
+        unphased_sites = detect_variant_sites(reads, k=KMER, min_support=2)
+        score["phasing_free_abundance"] = {
+            "n_sites_min_support_2": len(unphased_sites),
+            "abundance_ratio": round(estimate_abundance_unphased(unphased_sites), 4),
+        }
         arms[label] = score
 
     tnf_acc = _tnf_accuracy(h1, h2)

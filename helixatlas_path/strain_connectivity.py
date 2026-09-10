@@ -133,3 +133,30 @@ def estimate_abundance(sites: list, flip: list[int]) -> float:
         cov[f] += ca
         cov[1 - f] += cb
     return cov[0] / cov[1] if cov[1] else float("inf")
+
+
+def estimate_abundance_unphased(sites: list) -> float:
+    """Abundance ratio from per-site major/minor allele counts — no phasing.
+
+    At every variant site the two alleles' counts already carry the strain
+    ratio; ranking each site into major/minor (the same strain is the major one
+    at every site) and summing gives the ratio without ever linking sites.  This
+    is the phasing-free (hence assembly-free) abundance baseline.
+
+    Caveat: ranking noisy counts into major/minor is a selection on the noise,
+    so this estimator is biased *upward* near a balanced ratio (r ≈ 1) — the
+    max of two equal Poisson counts exceeds their mean.  It is reliable when one
+    strain genuinely dominates (r ≳ 2).  For balanced mixtures, phase first or
+    use a symmetric likelihood; this function is the cheap baseline, not a
+    production estimator.
+    """
+    major = 0.0
+    minor = 0.0
+    for (_left, _a, _b, ca, cb) in sites:
+        if ca >= cb:
+            major += ca
+            minor += cb
+        else:
+            major += cb
+            minor += ca
+    return major / minor if minor else float("inf")

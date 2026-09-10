@@ -6,6 +6,10 @@
       "n_mapped_to_true_snp": 497,
       "n_reads": 8000,
       "phasing_accuracy": 1.0,
+      "phasing_free_abundance": {
+        "abundance_ratio": 1.3468,
+        "n_sites_min_support_2": 499
+      },
       "recovered_abundance_ratio": 1.0015,
       "true_ratio": 1.0,
       "variant_recall": 0.994
@@ -16,6 +20,10 @@
       "n_mapped_to_true_snp": 446,
       "n_reads": 8000,
       "phasing_accuracy": 1.0,
+      "phasing_free_abundance": {
+        "abundance_ratio": 2.9807,
+        "n_sites_min_support_2": 495
+      },
       "recovered_abundance_ratio": 2.8055,
       "true_ratio": 3.0,
       "variant_recall": 0.892

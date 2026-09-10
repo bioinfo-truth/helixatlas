@@ -9,6 +9,7 @@ import numpy as np
 from helixatlas_path.strain_connectivity import (
     detect_variant_sites,
     estimate_abundance,
+    estimate_abundance_unphased,
     phase_haplotypes,
 )
 
@@ -73,6 +74,16 @@ class TestPhaseAndAbundance(unittest.TestCase):
             flip = phase_haplotypes(sites, reads, k=K)
             r = estimate_abundance(sites, flip)
             # labels are arbitrary -> normalize fold-change to >= 1
+            fold = r if r >= 1 else 1.0 / r
+            self.assertAlmostEqual(fold, ratio, delta=0.5, msg=f"ratio={ratio}")
+
+    def test_unphased_abundance_matches(self):
+        # phasing-free baseline should recover the same ratio (major/minor counts)
+        h1, h2 = _haplotypes()
+        for ratio, n1, n2 in [(1.0, 300, 300), (3.0, 450, 150)]:
+            reads = _reads(h1, n1, READ_LEN, 21) + _reads(h2, n2, READ_LEN, 22)
+            sites = detect_variant_sites(reads, k=K, min_support=2)
+            r = estimate_abundance_unphased(sites)
             fold = r if r >= 1 else 1.0 / r
             self.assertAlmostEqual(fold, ratio, delta=0.5, msg=f"ratio={ratio}")
 
