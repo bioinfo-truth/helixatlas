@@ -1,0 +1,181 @@
+{
+  "annotation_rate": 0.3077,
+  "distinct_kmers": 33649146,
+  "experiment": "production_f4_strain_resolution",
+  "n_candidate_strains": 13,
+  "qualification_claimed": false,
+  "reads_sampled": 200000,
+  "reference_free_abundance": [
+    {
+      "kmer_count": 21691004,
+      "kmer_fraction": 0.6446,
+      "log2_coverage": 0
+    },
+    {
+      "kmer_count": 10441895,
+      "kmer_fraction": 0.3103,
+      "log2_coverage": 1
+    },
+    {
+      "kmer_count": 1459876,
+      "kmer_fraction": 0.0434,
+      "log2_coverage": 2
+    },
+    {
+      "kmer_count": 47949,
+      "kmer_fraction": 0.0014,
+      "log2_coverage": 3
+    },
+    {
+      "kmer_count": 7360,
+      "kmer_fraction": 0.0002,
+      "log2_coverage": 4
+    },
+    {
+      "kmer_count": 754,
+      "kmer_fraction": 0.0,
+      "log2_coverage": 5
+    },
+    {
+      "kmer_count": 92,
+      "kmer_fraction": 0.0,
+      "log2_coverage": 6
+    },
+    {
+      "kmer_count": 36,
+      "kmer_fraction": 0.0,
+      "log2_coverage": 7
+    },
+    {
+      "kmer_count": 72,
+      "kmer_fraction": 0.0,
+      "log2_coverage": 8
+    },
+    {
+      "kmer_count": 48,
+      "kmer_fraction": 0.0,
+      "log2_coverage": 9
+    },
+    {
+      "kmer_count": 30,
+      "kmer_fraction": 0.0,
+      "log2_coverage": 10
+    },
+    {
+      "kmer_count": 28,
+      "kmer_fraction": 0.0,
+      "log2_coverage": 11
+    },
+    {
+      "kmer_count": 2,
+      "kmer_fraction": 0.0,
+      "log2_coverage": 12
+    }
+  ],
+  "strains": [
+    {
+      "annotated": false,
+      "annotation_quality": 0.0,
+      "coverage_range": "1-1x",
+      "kmer_count": 21691004,
+      "log2_coverage": 0,
+      "top_reference": null
+    },
+    {
+      "annotated": true,
+      "annotation_quality": 0.002,
+      "coverage_range": "2-3x",
+      "kmer_count": 10441895,
+      "log2_coverage": 1,
+      "top_reference": "GCF_000801165.1"
+    },
+    {
+      "annotated": false,
+      "annotation_quality": 0.0,
+      "coverage_range": "4-7x",
+      "kmer_count": 1459876,
+      "log2_coverage": 2,
+      "top_reference": null
+    },
+    {
+      "annotated": false,
+      "annotation_quality": 0.0,
+      "coverage_range": "8-15x",
+      "kmer_count": 47949,
+      "log2_coverage": 3,
+      "top_reference": null
+    },
+    {
+      "annotated": true,
+      "annotation_quality": 0.002,
+      "coverage_range": "16-31x",
+      "kmer_count": 7360,
+      "log2_coverage": 4,
+      "top_reference": "GCF_050209195.1"
+    },
+    {
+      "annotated": true,
+      "annotation_quality": 0.016,
+      "coverage_range": "32-63x",
+      "kmer_count": 754,
+      "log2_coverage": 5,
+      "top_reference": "GCF_029277305.1"
+    },
+    {
+      "annotated": false,
+      "annotation_quality": 0.0,
+      "coverage_range": "64-127x",
+      "kmer_count": 92,
+      "log2_coverage": 6,
+      "top_reference": null
+    },
+    {
+      "annotated": false,
+      "annotation_quality": 0.0,
+      "coverage_range": "128-255x",
+      "kmer_count": 36,
+      "log2_coverage": 7,
+      "top_reference": null
+    },
+    {
+      "annotated": false,
+      "annotation_quality": 0.0,
+      "coverage_range": "256-511x",
+      "kmer_count": 72,
+      "log2_coverage": 8,
+      "top_reference": null
+    },
+    {
+      "annotated": false,
+      "annotation_quality": 0.0,
+      "coverage_range": "512-1023x",
+      "kmer_count": 48,
+      "log2_coverage": 9,
+      "top_reference": null
+    },
+    {
+      "annotated": false,
+      "annotation_quality": 0.0,
+      "coverage_range": "1024-2047x",
+      "kmer_count": 30,
+      "log2_coverage": 10,
+      "top_reference": null
+    },
+    {
+      "annotated": false,
+      "annotation_quality": 0.0,
+      "coverage_range": "2048-4095x",
+      "kmer_count": 28,
+      "log2_coverage": 11,
+      "top_reference": null
+    },
+    {
+      "annotated": true,
+      "annotation_quality": 1.0,
+      "coverage_range": "4096-8191x",
+      "kmer_count": 2,
+      "log2_coverage": 12,
+      "top_reference": "GCF_039623705.1"
+    }
+  ]
+}
