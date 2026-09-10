@@ -1,0 +1,86 @@
+{
+  "controlled": {
+    "between_species_distance": 0.03655,
+    "contig_length": 2000,
+    "contigs_per_genome": 2000,
+    "mean_intra_strain_spread": 0.040048,
+    "nearest_centroid_accuracy": {
+      "overall": 0.5182,
+      "per_genome": {
+        "K-12": 0.4595,
+        "O157:H7": 0.35,
+        "RM9387": 0.282,
+        "Segatella": 0.9908
+      }
+    },
+    "pairwise_centroid_distance": {
+      "K-12|O157:H7": 0.004247,
+      "K-12|RM9387": 0.002369,
+      "K-12|Segatella": 0.037287,
+      "O157:H7|Segatella": 0.035553,
+      "RM9387|O157:H7": 0.003264,
+      "RM9387|Segatella": 0.03681
+    },
+    "ratio_between_over_within": 11.0983,
+    "ratio_within_over_intra": 0.0822,
+    "within_species_distance": 0.003293
+  },
+  "experiment": "production_f6_composition",
+  "qualification_claimed": false,
+  "real": {
+    "clusters": [
+      {
+        "cluster": 0,
+        "fraction": 0.0993,
+        "mean_gc": 0.5688,
+        "size": 4964
+      },
+      {
+        "cluster": 1,
+        "fraction": 0.1382,
+        "mean_gc": 0.412,
+        "size": 6912
+      },
+      {
+        "cluster": 2,
+        "fraction": 0.1869,
+        "mean_gc": 0.5165,
+        "size": 9345
+      },
+      {
+        "cluster": 3,
+        "fraction": 0.1091,
+        "mean_gc": 0.6248,
+        "size": 5457
+      },
+      {
+        "cluster": 4,
+        "fraction": 0.188,
+        "mean_gc": 0.4145,
+        "size": 9399
+      },
+      {
+        "cluster": 5,
+        "fraction": 0.0492,
+        "mean_gc": 0.2736,
+        "size": 2459
+      },
+      {
+        "cluster": 6,
+        "fraction": 0.1485,
+        "mean_gc": 0.505,
+        "size": 7426
+      },
+      {
+        "cluster": 7,
+        "fraction": 0.0808,
+        "mean_gc": 0.3066,
+        "size": 4038
+      }
+    ],
+    "n_clusters": 8,
+    "nontrivial_clusters": 8,
+    "reads_clustered": 50000,
+    "reads_sampled": 50000
+  }
+}

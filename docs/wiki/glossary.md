@@ -124,3 +124,4 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 | 值基采样（value-based sampling） | 收录判据只看 k-mer 值：`encode(kmer) % stride == 0`；genome-independent，故共享 k-mer 在每个拥有者里要么都收、要么都不收 | 重数方向严格无偏；对比「按位置 stride」采样会因各基因组取不同位置而把共享 k-mer 拆成「唯一」 |
 | 重叠簇（overlap cluster） | 一条 read 的 support≥0.95 拥有者集合 >1 时的输出：读落在全保守区（无唯一 k-mer），老实报「与 X,Y 重叠」而不硬贴某株 | 诚实歧义，不是错误；真源始终在集合内（下界健全） |
 | overlap-aware 注释 | 用 multi-owner 索引 + 单一阈值（support = 命中 k-mer 中拥有者含 g 的比例 ≥ 0.95）给 read 命名；singleton → 精确指认，>1 → 重叠簇，空 → 未归属 | support≥0.95 与全项目 commit threshold 同源；不用严格交集（严格交集会被单个 cross-k-mer 击穿） |
+| 四联体频率（tetranucleotide frequency / TNF） | 链对称的 4-mer 频率向量（`min(word, RC(word))` 坍缩，136 维），L1 归一后取欧氏距离；是 reference-free 的「基因组签名」，与测序深度无关 | composition 半边（MetaBAT2/CONCOCT）；分离**物种**，不分离近缘**菌株**（菌株须连通性）；100bp read 上单条 TNF 噪声大，分群靠簇质心 |
