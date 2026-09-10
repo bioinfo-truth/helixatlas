@@ -114,3 +114,13 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 | 短边（short edge） | `k-mer_i → k-mer_{i+1}`：相邻 k-mer 之间的一碱基有向滑动，来自 read 的 walk | 与 sphere edge/shift 同一概念；在带权图中是 `E_s` |
 | 长边（long edge） | `k-mer_i → k-mer_{i+110}`：paired fragment 两端 R1↔R2 的单条 110bp 跳；insert 210 是推论 | 单条长边不能独立给出坐标，须与唯一端 anchor 的短边链联合传播坐标 |
 | 惰性 occurrence-lift（lazy occurrence-lift） | 全局保持坍缩（每个不同 k-mer 一个节点，故有圈）；只在消歧时、局部临时把圈里的 k-mer 展开成 `(k-mer, occurrence)`，用短边+长边+权把一条 read 定到某个 occurrence；用完即弃，不物化全局 occurrence 图 | 展开是瞬时的局部对象；圈的内部顺序（k-mer → unit 内 offset）来自短边链 walk，不在本原语内重建 |
+
+## 🏷️ F5 multiplicity-aware reference sphere（带重数参考 sphere）
+
+| 术语 | 工作定义 | 边界 |
+| --- | --- | --- |
+| last-wins 索引（last-wins index） | `k-mer → 单个基因组` 的注释索引；共享 k-mer 被后加入的基因组静默覆盖，只保留一个拥有者 | F3/F4 的命名损失来源；它把「共享」压成「属于最后那株」，不携带重叠信息 |
+| multi-owner 索引 / reference sphere | `k-mer → 拥有者基因组元组`：一个 k-mer 记录**全部**含它的基因组，重叠被保留 | 命名（matching reference）专用结构；与菌株解析（resolution）算法正交，是 owner 架构拆分「解析 vs 命名」的落点 |
+| 值基采样（value-based sampling） | 收录判据只看 k-mer 值：`encode(kmer) % stride == 0`；genome-independent，故共享 k-mer 在每个拥有者里要么都收、要么都不收 | 重数方向严格无偏；对比「按位置 stride」采样会因各基因组取不同位置而把共享 k-mer 拆成「唯一」 |
+| 重叠簇（overlap cluster） | 一条 read 的 support≥0.95 拥有者集合 >1 时的输出：读落在全保守区（无唯一 k-mer），老实报「与 X,Y 重叠」而不硬贴某株 | 诚实歧义，不是错误；真源始终在集合内（下界健全） |
+| overlap-aware 注释 | 用 multi-owner 索引 + 单一阈值（support = 命中 k-mer 中拥有者含 g 的比例 ≥ 0.95）给 read 命名；singleton → 精确指认，>1 → 重叠簇，空 → 未归属 | support≥0.95 与全项目 commit threshold 同源；不用严格交集（严格交集会被单个 cross-k-mer 击穿） |

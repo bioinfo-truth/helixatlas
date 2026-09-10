@@ -1,0 +1,96 @@
+{
+  "controlled_naming": {
+    "K-12": {
+      "last_wins": {
+        "correct": 278,
+        "misnamed": 1722,
+        "unattributed": 0
+      },
+      "multi_owner": {
+        "honest_cluster_containing_source": 1134,
+        "no_match": 0,
+        "pinned_to_true_source": 866,
+        "wrong_singleton_or_exclusion": 0
+      },
+      "n_reads": 2000,
+      "truth": "K-12"
+    },
+    "O157:H7": {
+      "last_wins": {
+        "correct": 2000,
+        "misnamed": 0,
+        "unattributed": 0
+      },
+      "multi_owner": {
+        "honest_cluster_containing_source": 705,
+        "no_match": 0,
+        "pinned_to_true_source": 1295,
+        "wrong_singleton_or_exclusion": 0
+      },
+      "n_reads": 2000,
+      "truth": "O157:H7"
+    },
+    "RM9387": {
+      "last_wins": {
+        "correct": 726,
+        "misnamed": 1274,
+        "unattributed": 0
+      },
+      "multi_owner": {
+        "honest_cluster_containing_source": 1027,
+        "no_match": 1,
+        "pinned_to_true_source": 972,
+        "wrong_singleton_or_exclusion": 0
+      },
+      "n_reads": 2000,
+      "truth": "RM9387"
+    }
+  },
+  "experiment": "production_f5_reference_sphere",
+  "metagenome_reannotation": {
+    "ecoli_overlap_cluster": 3330,
+    "ecoli_pinned_singleton": 3408,
+    "ecoli_total_fraction": 0.1348,
+    "other": 355,
+    "overlap_set_size_distribution": {
+      "1": 3763,
+      "2": 2074,
+      "3": 1251,
+      "4": 5
+    },
+    "reads_sampled": 50000,
+    "unattributed": 42907,
+    "unattributed_fraction": 0.8581
+  },
+  "qualification_claimed": false,
+  "stride": 3,
+  "structure": {
+    "genome_kmer_sizes": {
+      "K-12": 1521918,
+      "O157:H7": 1786191,
+      "RM9387": 1634488,
+      "Segatella": 1276152
+    },
+    "multiplicity_distribution": {
+      "1": 2624778,
+      "2": 511442,
+      "3": 856929,
+      "4": 75
+    },
+    "pairwise_jaccard": {
+      "K-12|O157:H7": 0.4163,
+      "K-12|RM9387": 0.563,
+      "K-12|Segatella": 0.0,
+      "O157:H7|Segatella": 0.0,
+      "RM9387|O157:H7": 0.3976,
+      "RM9387|Segatella": 0.0
+    },
+    "segatella_shared_fraction_with_e_coli": {
+      "K-12": 0.0001,
+      "O157:H7": 0.0001,
+      "RM9387": 0.0001
+    },
+    "total_indexed_kmers": 3993224
+  },
+  "support_threshold": 0.95
+}
