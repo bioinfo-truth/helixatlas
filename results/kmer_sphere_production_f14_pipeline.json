@@ -1,0 +1,12 @@
+{
+  "bins": [],
+  "experiment": "production_f14_pipeline",
+  "max_unitig_length": 366,
+  "median_unitig_length": 56,
+  "n_clusters": 0,
+  "n_raw_unitigs": 11644,
+  "n_unitigs_ge_500": 0,
+  "qualification_claimed": false,
+  "reads_sampled": 30000,
+  "status": "no_contigs_ge_500bp_at_this_depth"
+}
