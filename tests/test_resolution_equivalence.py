@@ -13,6 +13,7 @@ from helixatlas_path import (
     refine_resolution_with_paired_links,
     resolution_accepts_sequence,
 )
+from helixatlas_path.resolution_equivalence import coordinate_consensus
 from pilot import reverse_complement
 
 
@@ -98,6 +99,10 @@ class ResolutionEquivalenceTests(unittest.TestCase):
         )
         self.assertEqual(len(repeated.nodes), 2)
         self.assertEqual({node.kmer for node in repeated.nodes}, {"ATA"})
+
+    def test_coordinate_consensus_matches_major(self) -> None:
+        consensus = coordinate_consensus(self.resolution)
+        self.assertEqual(consensus, self.major)
 
     def test_paired_opinions_refine_but_never_change_the_carrier(self) -> None:
         result = refine_resolution_with_paired_links(

@@ -1,0 +1,18 @@
+{
+  "coordinate_consensus": {
+    "gap_bases": 0,
+    "k12_follow": 1.0,
+    "length": 10000
+  },
+  "experiment": "production_f10_repeat_aware",
+  "greedy_major_paths": {
+    "k12_follow": 0.4997
+  },
+  "qualification_claimed": false,
+  "resolution_audit": {
+    "lifted_node_count": 23767,
+    "lifted_walk_count": 13963,
+    "status": "resolution_e0_built"
+  },
+  "window": 10000
+}

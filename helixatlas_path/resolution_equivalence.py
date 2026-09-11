@@ -147,6 +147,33 @@ class LateBoundResolutionResult:
     audit: dict
 
 
+def coordinate_consensus(equivalence: ResolutionPathEquivalence) -> str:
+    """Per-coordinate majority k-mer path -> decoded consensus sequence.
+
+    The coordinate lift already resolved repeats into distinct
+    ``(position, k-mer)`` states, so a k-mer that occurs at two loci votes at
+    two coordinates and the consensus is repeat-aware.  Positions with no
+    support decode as ``'N'`` (a gap).
+    """
+    support: dict[int, Counter] = defaultdict(Counter)
+    for occurrence in equivalence.lifted_walks:
+        for node in occurrence.nodes:
+            support[node.position][node.kmer] += occurrence.support
+    walk: list[str | None] = []
+    for position in range(equivalence.path_node_count):
+        votes = support.get(position)
+        walk.append(votes.most_common(1)[0][0] if votes else None)
+    seq: list[str] = []
+    for index, kmer in enumerate(walk):
+        if kmer is None:
+            seq.append("N")
+        elif index == 0:
+            seq.append(kmer)
+        else:
+            seq.append(kmer[-1])
+    return "".join(seq)
+
+
 def _sequence_resolution_edges(
     sequence: str, equivalence: ResolutionPathEquivalence
 ) -> tuple[ResolutionEdge, ...]:
