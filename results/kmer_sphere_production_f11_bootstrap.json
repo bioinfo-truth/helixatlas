@@ -1,0 +1,20 @@
+{
+  "bootstrap": {
+    "bootstrap_k12_follow": 0.4997,
+    "bootstrap_length": 19994,
+    "longest_contig": 10000,
+    "n_greedy_contigs": 2
+  },
+  "bootstrapped_consensus": {
+    "gap_bases": 19975,
+    "k12_follow": NaN,
+    "length": 19975
+  },
+  "experiment": "production_f11_bootstrap",
+  "qualification_claimed": false,
+  "resolution_audit": {
+    "lifted_walk_count": 0,
+    "status": "resolution_e0_built"
+  },
+  "window": 10000
+}
