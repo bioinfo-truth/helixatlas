@@ -1,0 +1,17 @@
+{
+  "experiment": "production_f9_consensus",
+  "k12_follow_accessory_lt_1kb": 0.0,
+  "k12_follow_core_ge_1kb": 0.5944,
+  "k12_follow_fraction": 0.3783,
+  "label_counts": {
+    "ecoli": 132,
+    "mixed": 0,
+    "segatella": 74
+  },
+  "median_contig_length": 889.0,
+  "n_consensus_contigs": 155,
+  "n_contigs_ge_1kb": 72,
+  "n_windows": 206,
+  "qualification_claimed": false,
+  "species_separation_accuracy": 0.9806
+}

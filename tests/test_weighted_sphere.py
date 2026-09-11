@@ -4,7 +4,7 @@ import unittest
 
 import numpy as np
 
-from helixatlas_path.weighted_sphere import WeightedSphere, unique_path, unitigs
+from helixatlas_path.weighted_sphere import WeightedSphere, major_paths, unique_path, unitigs
 
 
 def _tandem_genome(seed: int = 7) -> tuple[str, str]:
@@ -66,6 +66,23 @@ class UnitigTests(unittest.TestCase):
         g.add_walk(["AAAA", "AAAC", "AACC"])  # support 2
         g.add_walk(["TTTT"])  # singleton, should be dropped
         self.assertEqual(unitigs(g, min_support=2), ["AAAACC"])
+
+
+class MajorPathTests(unittest.TestCase):
+    def test_follows_heavier_branch(self):
+        g = WeightedSphere(k=4)
+        g.add_walk(["AAAA", "AAAC", "AACC", "ACCC"])
+        g.add_walk(["AAAA", "AAAC", "AACC", "ACCC"])  # major branch (weight 2)
+        g.add_walk(["AAAA", "AAAG", "AAGG", "AGGG"])  # minor branch (weight 1)
+        contigs = major_paths(g, min_support=1, min_len=0)
+        # major walk AAAA->AAAC->AACC->ACCC decodes to "AAAACCC"
+        self.assertIn("AAAACCC", contigs)
+
+    def test_linear_path_single_contig(self):
+        g = WeightedSphere(k=4)
+        g.add_walk(["AAAA", "AAAC", "AACC", "ACCC"])
+        contigs = major_paths(g, min_support=1, min_len=0)
+        self.assertEqual(contigs, ["AAAACCC"])
 
 
 if __name__ == "__main__":

@@ -104,6 +104,59 @@ def unitigs(graph: WeightedSphere, min_support: int = 1) -> list[str]:
     return seqs
 
 
+def major_paths(graph: WeightedSphere, min_support: int = 1, min_len: int = 500) -> list[str]:
+    """Greedy major-flow consensus contigs — merge unitigs through bubbles.
+
+    The sphere-native "merge through a bubble": walk the short edges and, at a
+    branch, follow the highest-weight (major) successor instead of stopping, so
+    the path continues THROUGH SNP bubbles.  Visited nodes end a walk (guards
+    cycles/repeats).  This is the V23 collapse + flow + major-path idea, not a
+    separate assembler.  Sequences shorter than ``min_len`` are dropped.
+    """
+    nodes = {k for k, w in graph.weight.items() if w >= min_support}
+    succ: dict[str, set[str]] = {
+        k: {s for s in graph.short[k] if s in nodes} for k in nodes
+    }
+    pred: dict[str, set[str]] = {k: set() for k in nodes}
+    for k in nodes:
+        for s in succ[k]:
+            pred[s].add(k)
+    order = sorted(nodes, key=lambda k: -graph.weight[k])
+    visited: set[str] = set()
+    seqs: list[str] = []
+    for seed in order:
+        if seed in visited:
+            continue
+        visited.add(seed)
+        # extend forward through major successors
+        fwd: list[str] = []
+        cur = seed
+        while True:
+            nxts = [s for s in succ[cur] if s not in visited]
+            if not nxts:
+                break
+            nxt = max(nxts, key=lambda s: graph.weight[s])
+            fwd.append(nxt)
+            visited.add(nxt)
+            cur = nxt
+        # extend backward through major predecessors
+        bwd: list[str] = []
+        cur = seed
+        while True:
+            prevs = [p for p in pred[cur] if p not in visited]
+            if not prevs:
+                break
+            prv = max(prevs, key=lambda s: graph.weight[s])
+            bwd.append(prv)
+            visited.add(prv)
+            cur = prv
+        path = list(reversed(bwd)) + [seed] + fwd
+        seq = path[0] + "".join(p[-1] for p in path[1:])
+        if len(seq) >= min_len:
+            seqs.append(seq)
+    return seqs
+
+
 def unique_path(graph: WeightedSphere, start: str, end: str) -> tuple[list[str] | None, int]:
     """Return (path, count) for simple mixed paths from ``start`` to ``end``.
 
