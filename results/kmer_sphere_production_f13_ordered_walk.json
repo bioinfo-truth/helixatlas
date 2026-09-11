@@ -1,0 +1,19 @@
+{
+  "experiment": "production_f13_ordered_walk",
+  "n_reads": 4000,
+  "qualification_claimed": false,
+  "read_length": 100,
+  "repeat_length": 80,
+  "single_1_copy_control": {
+    "flow_ratio": 0.931,
+    "reads_with_revisit": 0,
+    "revisit_fraction": 0.0,
+    "total_reads": 4000
+  },
+  "tandem_2_copies": {
+    "flow_ratio": 1.964,
+    "reads_with_revisit": 218,
+    "revisit_fraction": 0.0545,
+    "total_reads": 4000
+  }
+}
