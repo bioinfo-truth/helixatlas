@@ -62,6 +62,48 @@ class WeightedSphere:
         return sum(len(s) for s in self.long.values())
 
 
+def unitigs(graph: WeightedSphere, min_support: int = 1) -> list[str]:
+    """Extract unitigs — the sphere's contigs — as decoded sequences.
+
+    A unitig is a maximal non-branching path over the SHORT edges: every internal
+    node has in-degree == out-degree == 1.  This is the de Bruijn-graph analogue
+    of a contig, i.e. the canonical pathlet granularity.  Nodes with
+    ``weight < min_support`` (sequencing-error singletons) are dropped first.
+    """
+    nodes = {k for k, w in graph.weight.items() if w >= min_support}
+    succ: dict[str, set[str]] = {
+        k: {s for s in graph.short[k] if s in nodes} for k in nodes
+    }
+    pred: dict[str, set[str]] = {k: set() for k in nodes}
+    for k in nodes:
+        for s in succ[k]:
+            pred[s].add(k)
+    indeg = {k: len(pred[k]) for k in nodes}
+    outdeg = {k: len(succ[k]) for k in nodes}
+
+    def _internal(k: str) -> bool:
+        return indeg[k] == 1 and outdeg[k] == 1
+
+    visited_edges: set[tuple[str, str]] = set()
+    seqs: list[str] = []
+    for u in nodes:
+        if _internal(u):
+            continue
+        for v in sorted(succ[u]):
+            if (u, v) in visited_edges:
+                continue
+            path = [u, v]
+            visited_edges.add((u, v))
+            cur = v
+            while _internal(cur):
+                nxt = next(iter(succ[cur]))  # out-degree == 1
+                path.append(nxt)
+                visited_edges.add((cur, nxt))
+                cur = nxt
+            seqs.append(path[0] + "".join(p[-1] for p in path[1:]))
+    return seqs
+
+
 def unique_path(graph: WeightedSphere, start: str, end: str) -> tuple[list[str] | None, int]:
     """Return (path, count) for simple mixed paths from ``start`` to ``end``.
 

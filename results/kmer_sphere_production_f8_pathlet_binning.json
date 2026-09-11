@@ -1,0 +1,15 @@
+{
+  "ecoli_strains_in_one_cluster": true,
+  "experiment": "production_f8_pathlet_binning",
+  "label_counts": {
+    "ecoli": 72,
+    "mixed": 0,
+    "segatella": 55
+  },
+  "median_pathlet_length": 2000.0,
+  "n_pathlets": 127,
+  "n_pathlets_ge_500": 127,
+  "n_unitigs_raw": 2884,
+  "qualification_claimed": false,
+  "species_separation_accuracy": 0.9764
+}

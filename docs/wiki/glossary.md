@@ -32,7 +32,8 @@ _统一词汇；核心 sphere 与 inference 语义已于 2026-08-21 校准_
 | anchor | 用于定位或聚合局部证据的序列结构 | 不同版本的 anchor 定义不同 |
 | identity anchor | 经外部或 catalog challenge 后仍支持 neighborhood identity 的局部结构 | V19 使用冻结 anchor/marker 数据库 |
 | marker island | anchor 内成组出现的特异 marker 区段 | 用于支持局部 identity，而非全局 assembly |
-| pathlet | sphere 上连续、有方向、可解码且可被多个 reads 共享引用的路径片段 | canonical 切分粒度仍待设计 |
+| pathlet | sphere 上连续、有方向、可解码且可被多个 reads 共享引用的路径片段 | canonical 切分粒度 = unitig 档（最大非分支路径，`unitigs()` 提取；长度由 SNP 间距决定，菌株混合物 ~340bp）；更长 contig 需「穿 bubble 合并」（对 bubble 取 consensus），不是 unitig 一档 |
+| unitig | 短边图上最大非分支路径（内部节点 in-degree=out-degree=1）；即 de Bruijn 图里的最小 contig 单位 | 在菌株混合物里被每个 SNP bubble 切开（~20bp 分支 + 保守区 ~340bp）；**不等于组装 contig**（contig 还要穿过 bubble 合并） |
 | pathlet connection | 两个 pathlets 之间的 sequence-compatible、directly observed 或 paired-fragment 关系 | 必须保留连接类型，不能全部压成普通 edge |
 | path cover | 多个兼容 pathlets 对一个局部路径的有序覆盖 | 不应补造未观察的中间序列 |
 | alternative path | PathLanguage 中的非 major 可行 walk（同一局部边界内，相对 major path） | 不等同于完整 strain haplotype；代码类名 `LocalPathAlternative` |

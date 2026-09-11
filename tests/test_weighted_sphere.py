@@ -4,7 +4,7 @@ import unittest
 
 import numpy as np
 
-from helixatlas_path.weighted_sphere import WeightedSphere, unique_path
+from helixatlas_path.weighted_sphere import WeightedSphere, unique_path, unitigs
 
 
 def _tandem_genome(seed: int = 7) -> tuple[str, str]:
@@ -46,6 +46,26 @@ class WeightedSphereTests(unittest.TestCase):
         path2, count2 = unique_path(g, "a", "c")
         self.assertIsNone(path2)
         self.assertEqual(count2, 2)
+
+
+class UnitigTests(unittest.TestCase):
+    def test_linear_path_is_one_unitig(self):
+        g = WeightedSphere(k=4)
+        g.add_walk(["AAAA", "AAAC", "AACC"])
+        self.assertEqual(unitigs(g), ["AAAACC"])
+
+    def test_branch_splits_into_two_unitigs(self):
+        g = WeightedSphere(k=4)
+        g.add_walk(["AAAA", "AAAC", "AACC"])  # branch 1
+        g.add_walk(["AAAA", "AAAG", "AAGG"])  # branch 2
+        self.assertEqual(sorted(unitigs(g)), ["AAAACC", "AAAAGG"])
+
+    def test_min_support_filters_singleton(self):
+        g = WeightedSphere(k=4)
+        g.add_walk(["AAAA", "AAAC", "AACC"])
+        g.add_walk(["AAAA", "AAAC", "AACC"])  # support 2
+        g.add_walk(["TTTT"])  # singleton, should be dropped
+        self.assertEqual(unitigs(g, min_support=2), ["AAAACC"])
 
 
 if __name__ == "__main__":
