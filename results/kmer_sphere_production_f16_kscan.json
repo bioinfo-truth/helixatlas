@@ -1,0 +1,30 @@
+{
+  "arms": {
+    "20": {
+      "max_unitig_length": 2042,
+      "median_unitig_length": 563,
+      "n_unique_unitigs_ge_500": 135,
+      "reads": 200000,
+      "seconds": 306.3
+    },
+    "25": {
+      "max_unitig_length": 2351,
+      "median_unitig_length": 562,
+      "n_unique_unitigs_ge_500": 107,
+      "reads": 200000,
+      "seconds": 309.0
+    },
+    "31": {
+      "max_unitig_length": 1727,
+      "median_unitig_length": 569,
+      "n_unique_unitigs_ge_500": 83,
+      "reads": 200000,
+      "seconds": 288.5
+    }
+  },
+  "experiment": "production_f16_kscan",
+  "min_support": 2,
+  "min_unitig": 500,
+  "qualification_claimed": false,
+  "sample_reads": 200000
+}

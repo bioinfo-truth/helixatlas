@@ -40,14 +40,33 @@ def _add_sequence(seq: str, k: int, succ: dict, weight: Counter) -> None:
             weight[enc] += 1
 
 
+def dedup_unitigs(seqs: list[str]) -> list[str]:
+    """Deduplicate forward / reverse-complement unitig pairs (keep canonical).
+
+    ``int_unitigs`` emits each locus twice (a forward unitig and its reverse
+    complement).  This keeps one representative per locus via
+    ``min(seq, reverse_complement(seq))``, so downstream counts are unique loci.
+    """
+    seen: set[str] = set()
+    out: list[str] = []
+    for s in seqs:
+        rc = reverse_complement(s)
+        canon = s if s <= rc else rc
+        if canon not in seen:
+            seen.add(canon)
+            out.append(canon)
+    return out
+
+
 def int_unitigs(
-    reads: list[str], k: int = 20, min_support: int = 2, min_len: int = 0
+    reads: list[str], k: int = 20, min_support: int = 2, min_len: int = 0,
 ) -> list[str]:
     """Int-keyed unitigs (maximal non-branching paths), decoded to sequences.
 
-    Strand-aware: each read is added forward and reverse-complemented.  Reuses
-    the exact unitig definition of ``WeightedSphere.unitigs`` but with 2-bit
-    packed int keys.  Sequences shorter than ``min_len`` are dropped.
+    Strand-aware: each read is added forward and reverse-complemented (so each
+    locus appears as a forward unitig and its reverse complement).  Reuses the
+    exact unitig definition of ``WeightedSphere.unitigs`` but with 2-bit packed
+    int keys.  Sequences shorter than ``min_len`` are dropped.
     """
     succ: dict[int, set[int]] = defaultdict(set)
     weight: Counter[int] = Counter()
