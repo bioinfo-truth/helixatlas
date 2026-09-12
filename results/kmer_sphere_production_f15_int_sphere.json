@@ -1,0 +1,23 @@
+{
+  "arms": {
+    "100000": {
+      "max_unitig_length": 816,
+      "median_unitig_length": 571,
+      "n_unitigs_ge_500": 14,
+      "reads": 100000,
+      "seconds": 76.2
+    },
+    "300000": {
+      "max_unitig_length": 2114,
+      "median_unitig_length": 595,
+      "n_unitigs_ge_500": 1907,
+      "reads": 300000,
+      "seconds": 957.9
+    }
+  },
+  "experiment": "production_f15_int_sphere",
+  "kmer": 20,
+  "min_support": 2,
+  "min_unitig": 500,
+  "qualification_claimed": false
+}
