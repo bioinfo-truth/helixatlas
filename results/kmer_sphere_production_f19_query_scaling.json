@@ -1,0 +1,31 @@
+{
+  "arms": {
+    "100": {
+      "build_seconds": 101.62,
+      "n_genomes": 100,
+      "node_count": 13322821,
+      "query_seconds_795_contigs": 2.179
+    },
+    "13": {
+      "build_seconds": 15.39,
+      "n_genomes": 13,
+      "node_count": 6645004,
+      "query_seconds_795_contigs": 2.039
+    },
+    "200": {
+      "build_seconds": 226.82,
+      "n_genomes": 200,
+      "node_count": 53205692,
+      "query_seconds_795_contigs": 2.161
+    },
+    "50": {
+      "build_seconds": 50.7,
+      "n_genomes": 50,
+      "node_count": 10352501,
+      "query_seconds_795_contigs": 2.12
+    }
+  },
+  "experiment": "production_f19_query_scaling",
+  "qualification_claimed": false,
+  "stride": 7
+}
