@@ -54,3 +54,22 @@ data/v23_blind/
 
 # V23 blind2 assembly summary snapshot
 data/v23_blind2/
+
+# data subdirs migrated to external drive (/Volumes/Data/helixatlas_data) — symlinks
+data/ncbi
+data/v9
+data/v10
+data/v11
+data/v12a3
+data/v12b
+data/v13a2
+data/v13a5
+data/v13a6
+data/v15a
+data/v16
+data/v18
+data/v20r
+data/v21z
+data/v21z2
+data/v23_blind
+data/v23_blind2
