@@ -1,0 +1,122 @@
+{
+  "bins": [
+    {
+      "cluster": 0,
+      "is_ecoli": true,
+      "mean_gc": 0.5159,
+      "n_unitigs": 92,
+      "top_matches": [
+        {
+          "genome": "GCF_000005845.2",
+          "support": 1.0
+        },
+        {
+          "genome": "GCF_000732965.1",
+          "support": 0.6667
+        }
+      ]
+    },
+    {
+      "cluster": 1,
+      "is_ecoli": false,
+      "mean_gc": 0.4185,
+      "n_unitigs": 115,
+      "top_matches": [
+        {
+          "genome": "GCF_002224675.1",
+          "support": 1.0
+        }
+      ]
+    },
+    {
+      "cluster": 2,
+      "is_ecoli": true,
+      "mean_gc": 0.6523,
+      "n_unitigs": 65,
+      "top_matches": [
+        {
+          "genome": "GCF_000005845.2",
+          "support": 1.0
+        },
+        {
+          "genome": "GCF_000801165.1",
+          "support": 1.0
+        }
+      ]
+    },
+    {
+      "cluster": 3,
+      "is_ecoli": true,
+      "mean_gc": 0.4116,
+      "n_unitigs": 123,
+      "top_matches": [
+        {
+          "genome": "GCF_000005845.2",
+          "support": 0.6667
+        },
+        {
+          "genome": "GCF_000801165.1",
+          "support": 0.6667
+        }
+      ]
+    },
+    {
+      "cluster": 4,
+      "is_ecoli": true,
+      "mean_gc": 0.5179,
+      "n_unitigs": 124,
+      "top_matches": [
+        {
+          "genome": "GCF_000005845.2",
+          "support": 1.0
+        }
+      ]
+    },
+    {
+      "cluster": 5,
+      "is_ecoli": true,
+      "mean_gc": 0.6136,
+      "n_unitigs": 77,
+      "top_matches": [
+        {
+          "genome": "GCF_000801165.1",
+          "support": 1.0
+        },
+        {
+          "genome": "GCF_000005845.2",
+          "support": 0.75
+        }
+      ]
+    },
+    {
+      "cluster": 6,
+      "is_ecoli": false,
+      "mean_gc": 0.3463,
+      "n_unitigs": 95,
+      "top_matches": [
+        {
+          "genome": "GCF_002224675.1",
+          "support": 1.0
+        }
+      ]
+    },
+    {
+      "cluster": 7,
+      "is_ecoli": false,
+      "mean_gc": 0.6148,
+      "n_unitigs": 104,
+      "top_matches": []
+    }
+  ],
+  "cluster_gc_spread": {
+    "max": 0.6523,
+    "min": 0.3463
+  },
+  "ecoli_cluster_count": 5,
+  "experiment": "production_f17_composition",
+  "n_clusters": 8,
+  "n_unitigs_ge_500": 795,
+  "nontrivial_clusters": 8,
+  "qualification_claimed": false,
+  "reads_sampled": 300000
+}
