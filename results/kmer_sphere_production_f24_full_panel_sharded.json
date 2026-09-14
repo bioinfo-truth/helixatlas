@@ -1,0 +1,34 @@
+{
+  "attributed_fraction_ge1": 0.9912,
+  "build_query_seconds": 2375.0,
+  "experiment": "production_f24_full_panel_sharded",
+  "matched_ge_1": 788,
+  "n_shards": 12,
+  "n_unitigs": 795,
+  "overlap_cluster": 7,
+  "overlap_cluster_sizes": {
+    "2": 5,
+    "3": 1,
+    "5": 1
+  },
+  "panel_genomes": 3331,
+  "peak_rss_mb": 9310.9,
+  "pinned": 336,
+  "qualification_claimed": false,
+  "shard_size": 300,
+  "stride": 13,
+  "support_distribution": {
+    "0.1": 5,
+    "0.2": 41,
+    "0.3": 36,
+    "0.4": 25,
+    "0.5": 55,
+    "0.6": 41,
+    "0.7": 59,
+    "0.8": 87,
+    "0.9": 115,
+    "1.0": 324,
+    "no_match": 7
+  },
+  "unattributed": 452
+}
