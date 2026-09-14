@@ -1,0 +1,43 @@
+{
+  "experiment": "production_f23_full_gut_panel",
+  "part_a_full_gut_panel": {
+    "attributed_fraction_ge1": 0.8503,
+    "build_peak_rss_mb": 7405.9,
+    "matched_ge_1": 676,
+    "n_unitigs": 795,
+    "node_count": 65687628,
+    "overlap_cluster": 11,
+    "overlap_cluster_sizes": {
+      "2": 10,
+      "5": 1
+    },
+    "panel_genomes": 300,
+    "pinned": 115,
+    "stride": 13,
+    "support_distribution": {
+      "0.2": 3,
+      "0.3": 10,
+      "0.4": 5,
+      "0.5": 59,
+      "0.6": 55,
+      "0.7": 70,
+      "0.8": 100,
+      "0.9": 63,
+      "1.0": 311,
+      "no_match": 119
+    },
+    "unattributed": 669
+  },
+  "part_b_reframed_mock_tpr": {
+    "artifact_fraction": 0.873,
+    "clean_pin_rate_on_nameable": 1.0,
+    "min_matched": 10,
+    "misattributed": 0,
+    "n_unitigs": 63,
+    "nameable": 8,
+    "pinned": 8,
+    "stride": 7,
+    "support_threshold": 0.95
+  },
+  "qualification_claimed": false
+}

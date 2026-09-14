@@ -52,16 +52,18 @@ unitig 组装结果与之一致，方向可信。）
 
 把「可命名」（matched ≥ 1）当作分母，重算：
 
-- 可命名 unitig：12 条。
-  - 实心（matched ≥ 11）：9 条。其中 8 条 100% 命中单一真源、全部正确 pin
-    （E.coli×4、Salmonella×2、Enterococcus×2）；1 条（u24）E.coli/Salmonella 混叠
-    （Enterobacteriaceae 共享 20-mer）→ 诚实报 ambiguous，而非错 pin。
-  - 边缘（matched 1–2）：3 条，其中 2 条以 1 个共享 k-mer 伪 pin 到 Bacillus。
+- 命中 >0 的 unitig：12 条。
+  - 实心（matched ≥ 40）：8 条，全部 100% 命中单一真源、正确 pin
+    （E.coli×4、Salmonella×2、Enterococcus×2）。
+  - 边缘（matched 7）：1 条（u24）E.coli/Salmonella 混叠（Enterobacteriaceae 共享
+    20-mer）→ 诚实报 unattributed，而非错 pin。
+  - 伪 pin（matched 1–2）：3 条，其中 2 条以 1 个共享 k-mer 伪 pin 到 Bacillus。
 - 误归属（把 X 命成 Y）：0。
 
-**naming 在可命名 unitig 上 TPR = 100%（8/8 实心），无误归属；真正要修的是两件与
-阈值无关的事：(1) 加 `min_matched` 下限，剔除 1–2 个 k-mer 的伪 pin；(2) mock 组装
-提高覆盖度（更多 reads），把伪影占比压下去。** 这两项进 F23。
+**naming 在可命名 unitig 上无误归属；真正要修的是两件与阈值无关的事：
+(1) 加 `min_matched` 下限（如 10）剔除 matched≤2 的伪 pin（F23 Part B 验证后
+clean-pin 率 = 1.0）；(2) mock 组装提高覆盖度（更多 reads），把伪影占比压下去。**
+这两项进 F23。
 
 ## 诚实边界
 
