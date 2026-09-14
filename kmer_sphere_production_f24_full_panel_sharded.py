@@ -98,10 +98,14 @@ def _classify(matched: int, support: Counter, names: list[str]) -> tuple[str, li
     return "overlap_cluster", [names[g] for g in ov]
 
 
-def run() -> dict:
-    manifest = json.loads(MANIFEST.read_text())
+def run(
+    manifest_path: Path = MANIFEST,
+    contigs_path: Path = GUT_CACHE,
+    shard_size: int = SHARD_SIZE,
+) -> dict:
+    manifest = json.loads(manifest_path.read_text())
     labels = _labels(manifest)
-    contigs = json.loads(GUT_CACHE.read_text())
+    contigs = json.loads(contigs_path.read_text())
     n = len(contigs)
 
     fwd = [_encs(u) for u in contigs]
@@ -111,7 +115,7 @@ def run() -> dict:
     fwd_sup: list[Counter] = [Counter() for _ in range(n)]
     rc_sup: list[Counter] = [Counter() for _ in range(n)]
 
-    shards = _chunks(manifest, SHARD_SIZE)
+    shards = _chunks(manifest, shard_size)
     base = 0
     t0 = time.time()
     for si, chunk in enumerate(shards, 1):
@@ -168,7 +172,7 @@ def run() -> dict:
         "stride": STRIDE,
         "panel_genomes": len(manifest),
         "n_shards": len(shards),
-        "shard_size": SHARD_SIZE,
+        "shard_size": shard_size,
         "build_query_seconds": round(time.time() - t0, 1),
         "peak_rss_mb": _peak_rss_mb(),
         "n_unitigs": n,
@@ -183,8 +187,17 @@ def run() -> dict:
 
 
 def main() -> None:
-    payload = run()
-    RESULT.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
+    import argparse
+
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--manifest", type=Path, default=MANIFEST)
+    ap.add_argument("--contigs", type=Path, default=GUT_CACHE)
+    ap.add_argument("--result", type=Path, default=RESULT)
+    ap.add_argument("--shard-size", type=int, default=SHARD_SIZE)
+    args = ap.parse_args()
+
+    payload = run(args.manifest, args.contigs, args.shard_size)
+    args.result.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
     print(json.dumps(payload, indent=2, sort_keys=True))
 
 
