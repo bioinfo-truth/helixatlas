@@ -1,0 +1,161 @@
+{
+  "bins": [
+    {
+      "cluster": 0,
+      "mean_gc": 0.5159,
+      "n_unitigs": 92,
+      "top_matches": [
+        {
+          "genome": "Roseburia_hominis",
+          "support": 0.9535
+        },
+        {
+          "genome": "Faecalibacterium_prausnitzii",
+          "support": 0.0266
+        },
+        {
+          "genome": "Roseburia_inulinivorans",
+          "support": 0.0255
+        }
+      ]
+    },
+    {
+      "cluster": 1,
+      "mean_gc": 0.4185,
+      "n_unitigs": 115,
+      "top_matches": [
+        {
+          "genome": "Roseburia_hominis",
+          "support": 0.4958
+        },
+        {
+          "genome": "Bacteroides_fragilis",
+          "support": 0.2497
+        },
+        {
+          "genome": "Eubacterium_rectale",
+          "support": 0.22
+        }
+      ]
+    },
+    {
+      "cluster": 2,
+      "mean_gc": 0.6523,
+      "n_unitigs": 65,
+      "top_matches": [
+        {
+          "genome": "Faecalibacterium_prausnitzii",
+          "support": 0.9418
+        },
+        {
+          "genome": "Bifidobacterium_longum",
+          "support": 0.0159
+        },
+        {
+          "genome": "Prevotella_buccae",
+          "support": 0.0106
+        }
+      ]
+    },
+    {
+      "cluster": 3,
+      "mean_gc": 0.4116,
+      "n_unitigs": 123,
+      "top_matches": [
+        {
+          "genome": "Roseburia_hominis",
+          "support": 0.9578
+        },
+        {
+          "genome": "Roseburia_intestinalis",
+          "support": 0.1847
+        },
+        {
+          "genome": "Roseburia_inulinivorans",
+          "support": 0.066
+        }
+      ]
+    },
+    {
+      "cluster": 4,
+      "mean_gc": 0.5179,
+      "n_unitigs": 124,
+      "top_matches": [
+        {
+          "genome": "Roseburia_hominis",
+          "support": 0.8982
+        },
+        {
+          "genome": "Faecalibacterium_prausnitzii",
+          "support": 0.0525
+        },
+        {
+          "genome": "Roseburia_inulinivorans",
+          "support": 0.0343
+        }
+      ]
+    },
+    {
+      "cluster": 5,
+      "mean_gc": 0.6136,
+      "n_unitigs": 77,
+      "top_matches": [
+        {
+          "genome": "Faecalibacterium_prausnitzii",
+          "support": 0.9138
+        },
+        {
+          "genome": "Roseburia_inulinivorans",
+          "support": 0.0569
+        },
+        {
+          "genome": "Bifidobacterium_bifidum",
+          "support": 0.0098
+        }
+      ]
+    },
+    {
+      "cluster": 6,
+      "mean_gc": 0.3463,
+      "n_unitigs": 95,
+      "top_matches": [
+        {
+          "genome": "Roseburia_hominis",
+          "support": 0.7309
+        },
+        {
+          "genome": "Bacteroides_fragilis",
+          "support": 0.1322
+        },
+        {
+          "genome": "Roseburia_inulinivorans",
+          "support": 0.1226
+        }
+      ]
+    },
+    {
+      "cluster": 7,
+      "mean_gc": 0.6148,
+      "n_unitigs": 104,
+      "top_matches": [
+        {
+          "genome": "Faecalibacterium_prausnitzii",
+          "support": 0.9641
+        },
+        {
+          "genome": "Prevotella_buccae",
+          "support": 0.0069
+        },
+        {
+          "genome": "Blautia_obeum",
+          "support": 0.0055
+        }
+      ]
+    }
+  ],
+  "experiment": "production_f20_species_naming",
+  "n_clusters": 8,
+  "n_unitigs_ge_500": 795,
+  "panel_genomes": 46,
+  "qualification_claimed": false
+}
