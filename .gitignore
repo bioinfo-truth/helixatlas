@@ -57,6 +57,7 @@ data/v23_blind2/
 
 # Local caches (derived unitig sets, rebuildable)
 data/mock_unitigs_cache.json
+data/mock_unitigs_1m_cache.json
 data/uhgg_v2_metadata.tsv
 data/production_f24_manifest_local.json
 
