@@ -55,6 +55,10 @@ data/v23_blind/
 # V23 blind2 assembly summary snapshot
 data/v23_blind2/
 
+# Local caches (derived unitig sets, rebuildable)
+data/mock_unitigs_cache.json
+data/uhgg_v2_metadata.tsv
+
 # data subdirs migrated to external drive (/Volumes/Data/helixatlas_data) — symlinks
 data/ncbi
 data/v9

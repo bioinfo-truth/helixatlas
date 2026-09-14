@@ -1,0 +1,49 @@
+{
+  "experiment": "production_f22_threshold_sweep",
+  "n_unitigs_ge_500": 63,
+  "qualification_claimed": false,
+  "sweep": {
+    "0.5": {
+      "ambiguous": 1,
+      "members_detected": 4,
+      "pinned": 11,
+      "pinned_fraction": 0.1746,
+      "unattributed": 51
+    },
+    "0.6": {
+      "ambiguous": 1,
+      "members_detected": 4,
+      "pinned": 11,
+      "pinned_fraction": 0.1746,
+      "unattributed": 51
+    },
+    "0.7": {
+      "ambiguous": 1,
+      "members_detected": 4,
+      "pinned": 11,
+      "pinned_fraction": 0.1746,
+      "unattributed": 51
+    },
+    "0.8": {
+      "ambiguous": 0,
+      "members_detected": 4,
+      "pinned": 12,
+      "pinned_fraction": 0.1905,
+      "unattributed": 51
+    },
+    "0.9": {
+      "ambiguous": 0,
+      "members_detected": 4,
+      "pinned": 11,
+      "pinned_fraction": 0.1746,
+      "unattributed": 52
+    },
+    "0.95": {
+      "ambiguous": 0,
+      "members_detected": 4,
+      "pinned": 11,
+      "pinned_fraction": 0.1746,
+      "unattributed": 52
+    }
+  }
+}
