@@ -1,0 +1,118 @@
+{
+  "experiment": "production_f21_trustworthy_naming",
+  "part_b_overlap_naming": {
+    "bins": [
+      {
+        "ambiguous_overlap_unitigs": 1,
+        "cluster": 0,
+        "mean_gc": 0.5159,
+        "n_unitigs": 92,
+        "pinned_to": {
+          "Faecalibacterium_prausnitzii": 2,
+          "Roseburia_hominis": 77,
+          "Roseburia_inulinivorans": 1
+        },
+        "unattributed_unitigs": 10
+      },
+      {
+        "ambiguous_overlap_unitigs": 3,
+        "cluster": 1,
+        "mean_gc": 0.4185,
+        "n_unitigs": 115,
+        "pinned_to": {
+          "Bacteroides_fragilis": 3,
+          "Faecalibacterium_prausnitzii": 2,
+          "Roseburia_hominis": 8
+        },
+        "unattributed_unitigs": 83
+      },
+      {
+        "ambiguous_overlap_unitigs": 2,
+        "cluster": 2,
+        "mean_gc": 0.6523,
+        "n_unitigs": 65,
+        "pinned_to": {
+          "Alistipes_putredinis": 1,
+          "Bifidobacterium_longum": 1,
+          "Faecalibacterium_prausnitzii": 32
+        },
+        "unattributed_unitigs": 27
+      },
+      {
+        "ambiguous_overlap_unitigs": 3,
+        "cluster": 3,
+        "mean_gc": 0.4116,
+        "n_unitigs": 123,
+        "pinned_to": {
+          "Blautia_hydrogenotrophica": 2,
+          "Coprococcus_comes": 2,
+          "Roseburia_hominis": 3
+        },
+        "unattributed_unitigs": 106
+      },
+      {
+        "ambiguous_overlap_unitigs": 0,
+        "cluster": 4,
+        "mean_gc": 0.5179,
+        "n_unitigs": 124,
+        "pinned_to": {
+          "Bacteroides_fragilis": 3,
+          "Faecalibacterium_prausnitzii": 16,
+          "Roseburia_hominis": 80
+        },
+        "unattributed_unitigs": 21
+      },
+      {
+        "ambiguous_overlap_unitigs": 0,
+        "cluster": 5,
+        "mean_gc": 0.6136,
+        "n_unitigs": 77,
+        "pinned_to": {
+          "Alistipes_finegoldii": 1,
+          "Bifidobacterium_longum": 1,
+          "Faecalibacterium_prausnitzii": 41
+        },
+        "unattributed_unitigs": 31
+      },
+      {
+        "ambiguous_overlap_unitigs": 0,
+        "cluster": 6,
+        "mean_gc": 0.3463,
+        "n_unitigs": 95,
+        "pinned_to": {
+          "Bacteroides_caccae": 3,
+          "Bacteroides_fragilis": 2,
+          "Roseburia_hominis": 6
+        },
+        "unattributed_unitigs": 75
+      },
+      {
+        "ambiguous_overlap_unitigs": 1,
+        "cluster": 7,
+        "mean_gc": 0.6148,
+        "n_unitigs": 104,
+        "pinned_to": {
+          "Faecalibacterium_prausnitzii": 67,
+          "Phocaeicola_vulgatus": 1
+        },
+        "unattributed_unitigs": 35
+      }
+    ],
+    "n_clusters": 8
+  },
+  "part_c_zymo_calibration": {
+    "ambiguous_overlap": 0,
+    "n_unitigs_ge_500": 63,
+    "pinned_fraction": 0.1746,
+    "pinned_member_distribution": {
+      "Bacillus_subtilis": 2,
+      "Enterococcus_faecalis": 2,
+      "Escherichia_coli": 5,
+      "Salmonella_enterica": 2
+    },
+    "pinned_singleton": 11,
+    "unattributed": 52
+  },
+  "qualification_claimed": false,
+  "support_threshold": 0.95
+}
