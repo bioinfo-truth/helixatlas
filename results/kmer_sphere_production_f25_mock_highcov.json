@@ -1,0 +1,30 @@
+{
+  "artifact_fraction": 0.1023,
+  "assemble_seconds": 6511.1,
+  "clean_pin_rate_on_nameable": 0.9989,
+  "experiment": "production_f25_mock_highcov",
+  "members_with_any_unitig": 10,
+  "min_matched": 10,
+  "misattributed": 0,
+  "n_unitigs_ge_500": 5863,
+  "nameable": 5263,
+  "overlap_cluster": 0,
+  "overlap_cluster_sizes": {},
+  "peak_rss_mb": 5884.0,
+  "per_reference_unitig_overlap": {
+    "Bacillus_subtilis": 24,
+    "Cryptococcus_neoformans": 13,
+    "Enterococcus_faecalis": 840,
+    "Escherichia_coli": 2840,
+    "Limosilactobacillus_fermentum": 10,
+    "Listeria_monocytogenes": 32,
+    "Pseudomonas_aeruginosa": 168,
+    "Saccharomyces_cerevisiae": 17,
+    "Salmonella_enterica": 2919,
+    "Staphylococcus_aureus": 38
+  },
+  "pinned": 5257,
+  "qualification_claimed": false,
+  "reads_sampled": 1000000,
+  "unattributed": 606
+}
