@@ -1,0 +1,203 @@
+{
+  "assemble_seconds": 21132.3,
+  "baseline_f27": {
+    "exact_species": 68,
+    "n_unitigs": 4097
+  },
+  "distinct_exact_species": 106,
+  "exact_abundance_top20": [
+    {
+      "bases": 1804657,
+      "genome_size": 3389503,
+      "normalized": 0.532425,
+      "species": "Faecalibacterium prausnitzii_E",
+      "unitigs": 1424
+    },
+    {
+      "bases": 1828588,
+      "genome_size": 5116282,
+      "normalized": 0.357406,
+      "species": "Bacteroides fragilis",
+      "unitigs": 2232
+    },
+    {
+      "bases": 176422,
+      "genome_size": 2094981,
+      "normalized": 0.084212,
+      "species": "Veillonella rogosae",
+      "unitigs": 123
+    },
+    {
+      "bases": 100424,
+      "genome_size": 2514029,
+      "normalized": 0.039945,
+      "species": "Fusobacterium animalis",
+      "unitigs": 155
+    },
+    {
+      "bases": 40022,
+      "genome_size": 3237417,
+      "normalized": 0.012362,
+      "species": "Lachnospira eligens_A",
+      "unitigs": 23
+    },
+    {
+      "bases": 23505,
+      "genome_size": 2033596,
+      "normalized": 0.011558,
+      "species": "Prevotella brunnea",
+      "unitigs": 36
+    },
+    {
+      "bases": 59204,
+      "genome_size": 5355248,
+      "normalized": 0.011055,
+      "species": "Bacteroides fragilis_A",
+      "unitigs": 75
+    },
+    {
+      "bases": 10883,
+      "genome_size": 1968193,
+      "normalized": 0.005529,
+      "species": "Limosilactobacillus fermentum",
+      "unitigs": 13
+    },
+    {
+      "bases": 8873,
+      "genome_size": 2119735,
+      "normalized": 0.004186,
+      "species": "Veillonella dispar [MGYG000003902]",
+      "unitigs": 8
+    },
+    {
+      "bases": 5667,
+      "genome_size": 1913729,
+      "normalized": 0.002961,
+      "species": "Veillonella sp900550175",
+      "unitigs": 5
+    },
+    {
+      "bases": 5641,
+      "genome_size": 2412445,
+      "normalized": 0.002338,
+      "species": "AM51-8 sp900546435",
+      "unitigs": 3
+    },
+    {
+      "bases": 6022,
+      "genome_size": 2830308,
+      "normalized": 0.002128,
+      "species": "Faecalibacterium prausnitzii_D",
+      "unitigs": 6
+    },
+    {
+      "bases": 5550,
+      "genome_size": 3063217,
+      "normalized": 0.001812,
+      "species": "Faecalibacterium prausnitzii_C",
+      "unitigs": 5
+    },
+    {
+      "bases": 6969,
+      "genome_size": 4145911,
+      "normalized": 0.001681,
+      "species": "Roseburia sp003470905",
+      "unitigs": 6
+    },
+    {
+      "bases": 3757,
+      "genome_size": 2382499,
+      "normalized": 0.001577,
+      "species": "Prevotella intermedia",
+      "unitigs": 5
+    },
+    {
+      "bases": 3448,
+      "genome_size": 2268272,
+      "normalized": 0.00152,
+      "species": "Fusobacterium vincentii",
+      "unitigs": 6
+    },
+    {
+      "bases": 4163,
+      "genome_size": 2802641,
+      "normalized": 0.001485,
+      "species": "Prevotella disiens",
+      "unitigs": 7
+    },
+    {
+      "bases": 3952,
+      "genome_size": 2745360,
+      "normalized": 0.00144,
+      "species": "Faecalibacterium prausnitzii_I",
+      "unitigs": 5
+    },
+    {
+      "bases": 4019,
+      "genome_size": 3012248,
+      "normalized": 0.001334,
+      "species": "Gemmiger formicilis",
+      "unitigs": 5
+    },
+    {
+      "bases": 5336,
+      "genome_size": 4009104,
+      "normalized": 0.001331,
+      "species": "Roseburia sp900552665",
+      "unitigs": 7
+    }
+  ],
+  "experiment": "production_f29_more_reads",
+  "n_unitigs_ge_500": 9456,
+  "name_seconds": 2559.4,
+  "near_genus_bases_top10": [
+    {
+      "bases": 1690929,
+      "genus": "Veillonella"
+    },
+    {
+      "bases": 246753,
+      "genus": "Faecalibacterium"
+    },
+    {
+      "bases": 169531,
+      "genus": "Fusobacterium"
+    },
+    {
+      "bases": 125119,
+      "genus": "Bacteroides"
+    },
+    {
+      "bases": 34997,
+      "genus": "Roseburia"
+    },
+    {
+      "bases": 30566,
+      "genus": "Citrobacter"
+    },
+    {
+      "bases": 20338,
+      "genus": "Prevotella"
+    },
+    {
+      "bases": 19554,
+      "genus": "ER4"
+    },
+    {
+      "bases": 17493,
+      "genus": "Citrobacter_A"
+    },
+    {
+      "bases": 17091,
+      "genus": "Agathobacter"
+    }
+  ],
+  "peak_rss_mb": 9886.4,
+  "qualification_claimed": false,
+  "reads_sampled": 1000000,
+  "tier_counts": {
+    "exact": 4378,
+    "near": 1835,
+    "unknown": 3243
+  }
+}

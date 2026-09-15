@@ -51,9 +51,11 @@ def _parse_genus(lineage: str) -> str:
     return "unknown_genus"
 
 
-def _name() -> tuple[list[str], list[tuple[int, str, list[str]]]]:
+def _name(
+    unitig_cache: Path = UNITIG_CACHE,
+) -> tuple[list[str], list[tuple[int, str, list[str]]]]:
     """Re-run sharded naming; return (unitigs, [(len, tier, candidates)])."""
-    contigs = json.loads(UNITIG_CACHE.read_text())
+    contigs = json.loads(unitig_cache.read_text())
     manifest = json.loads(MANIFEST.read_text())
     labels = _labels(manifest)
     n = len(contigs)
