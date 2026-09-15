@@ -1,0 +1,199 @@
+{
+  "exact_abundance_top20": [
+    {
+      "bases": 764565,
+      "genome_size": 3389503,
+      "normalized": 0.225568,
+      "species": "Faecalibacterium prausnitzii_E",
+      "unitigs": 887
+    },
+    {
+      "bases": 185424,
+      "genome_size": 2094981,
+      "normalized": 0.088509,
+      "species": "Veillonella rogosae",
+      "unitigs": 227
+    },
+    {
+      "bases": 128178,
+      "genome_size": 5116282,
+      "normalized": 0.025053,
+      "species": "Bacteroides fragilis",
+      "unitigs": 206
+    },
+    {
+      "bases": 6771,
+      "genome_size": 1874743,
+      "normalized": 0.003612,
+      "species": "Veillonella sp900552715",
+      "unitigs": 10
+    },
+    {
+      "bases": 4618,
+      "genome_size": 1998872,
+      "normalized": 0.00231,
+      "species": "Veillonella dispar [MGYG000003188]",
+      "unitigs": 6
+    },
+    {
+      "bases": 7438,
+      "genome_size": 3237417,
+      "normalized": 0.002298,
+      "species": "Lachnospira eligens_A",
+      "unitigs": 10
+    },
+    {
+      "bases": 4242,
+      "genome_size": 1913729,
+      "normalized": 0.002217,
+      "species": "Veillonella sp900550175",
+      "unitigs": 6
+    },
+    {
+      "bases": 3186,
+      "genome_size": 1957289,
+      "normalized": 0.001628,
+      "species": "Veillonella dispar_A [MGYG000002645]",
+      "unitigs": 4
+    },
+    {
+      "bases": 3297,
+      "genome_size": 2029595,
+      "normalized": 0.001624,
+      "species": "Veillonella sp900552445",
+      "unitigs": 5
+    },
+    {
+      "bases": 2829,
+      "genome_size": 2119735,
+      "normalized": 0.001335,
+      "species": "Veillonella dispar [MGYG000003902]",
+      "unitigs": 4
+    },
+    {
+      "bases": 2409,
+      "genome_size": 1968193,
+      "normalized": 0.001224,
+      "species": "Limosilactobacillus fermentum",
+      "unitigs": 4
+    },
+    {
+      "bases": 3631,
+      "genome_size": 3063217,
+      "normalized": 0.001185,
+      "species": "Faecalibacterium prausnitzii_C",
+      "unitigs": 5
+    },
+    {
+      "bases": 2285,
+      "genome_size": 1971073,
+      "normalized": 0.001159,
+      "species": "Veillonella tobetsuensis",
+      "unitigs": 2
+    },
+    {
+      "bases": 2629,
+      "genome_size": 2412445,
+      "normalized": 0.00109,
+      "species": "AM51-8 sp900546435",
+      "unitigs": 4
+    },
+    {
+      "bases": 2204,
+      "genome_size": 2514029,
+      "normalized": 0.000877,
+      "species": "Fusobacterium animalis",
+      "unitigs": 4
+    },
+    {
+      "bases": 1962,
+      "genome_size": 2890107,
+      "normalized": 0.000679,
+      "species": "UBA9502 sp900770535",
+      "unitigs": 2
+    },
+    {
+      "bases": 1151,
+      "genome_size": 1739566,
+      "normalized": 0.000662,
+      "species": "Peptoniphilus_A phoceensis",
+      "unitigs": 2
+    },
+    {
+      "bases": 1822,
+      "genome_size": 2830308,
+      "normalized": 0.000644,
+      "species": "Faecalibacterium prausnitzii_D",
+      "unitigs": 3
+    },
+    {
+      "bases": 2040,
+      "genome_size": 3368907,
+      "normalized": 0.000606,
+      "species": "ER4 sp000765235",
+      "unitigs": 3
+    },
+    {
+      "bases": 1150,
+      "genome_size": 2032895,
+      "normalized": 0.000566,
+      "species": "Veillonella sp900757715",
+      "unitigs": 2
+    }
+  ],
+  "experiment": "production_f28_normalized_abundance",
+  "n_unitigs": 4097,
+  "near_genus_bases_top10": [
+    {
+      "bases": 822176,
+      "genus": "Veillonella"
+    },
+    {
+      "bases": 86050,
+      "genus": "Faecalibacterium"
+    },
+    {
+      "bases": 9365,
+      "genus": "Bacteroides"
+    },
+    {
+      "bases": 9000,
+      "genus": "Roseburia"
+    },
+    {
+      "bases": 5079,
+      "genus": "CAG-95"
+    },
+    {
+      "bases": 4803,
+      "genus": "ER4"
+    },
+    {
+      "bases": 4628,
+      "genus": "Lawsonibacter"
+    },
+    {
+      "bases": 3863,
+      "genus": "CAG-83"
+    },
+    {
+      "bases": 3822,
+      "genus": "Fusobacterium"
+    },
+    {
+      "bases": 2595,
+      "genus": "Mediterraneibacter_A"
+    }
+  ],
+  "qualification_claimed": false,
+  "tier_counts": {
+    "exact": 1527,
+    "near": 1218,
+    "unknown": 1352
+  },
+  "total_bases": {
+    "exact": 1172895,
+    "near": 1011158,
+    "unknown": 1004559
+  }
+}
