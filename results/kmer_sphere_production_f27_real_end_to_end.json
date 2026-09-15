@@ -1,0 +1,171 @@
+{
+  "assemble_seconds": 3621.2,
+  "attributed": 2745,
+  "attributed_fraction_of_nameable": 0.9071,
+  "experiment": "production_f27_real_end_to_end",
+  "n_unitigs_ge_500": 4097,
+  "name_seconds": 2468.1,
+  "nameable": 3026,
+  "panel_genomes": 3331,
+  "peak_rss_mb": 9479.5,
+  "qualification_claimed": false,
+  "reads_sampled": 500000,
+  "sample": {
+    "exact": [
+      {
+        "cands": [
+          "Veillonella rogosae"
+        ],
+        "len": 679,
+        "matched": 37
+      },
+      {
+        "cands": [
+          "Veillonella rogosae"
+        ],
+        "len": 795,
+        "matched": 65
+      },
+      {
+        "cands": [
+          "Veillonella rogosae"
+        ],
+        "len": 719,
+        "matched": 42
+      }
+    ],
+    "near": [
+      {
+        "cands": [
+          "Veillonella rogosae",
+          "Veillonella sp900552445"
+        ],
+        "len": 1098,
+        "matched": 60
+      },
+      {
+        "cands": [
+          "UBA7182 sp003481535",
+          "CAG-81 sp900066785",
+          "Oribacterium sinus",
+          "Eisenbergiella sp900066775",
+          "Acetatifactor sp900066565"
+        ],
+        "len": 1834,
+        "matched": 86
+      },
+      {
+        "cands": [
+          "Veillonella rogosae",
+          "Veillonella sp900552445"
+        ],
+        "len": 638,
+        "matched": 32
+      }
+    ],
+    "unknown": [
+      {
+        "cands": [],
+        "len": 572,
+        "matched": 2
+      },
+      {
+        "cands": [],
+        "len": 592,
+        "matched": 4
+      },
+      {
+        "cands": [],
+        "len": 631,
+        "matched": 3
+      }
+    ]
+  },
+  "tier_counts": {
+    "exact": 1527,
+    "near": 1218,
+    "unknown": 1352
+  },
+  "top_abundance": [
+    {
+      "species": "Faecalibacterium prausnitzii_E",
+      "unitigs": 977
+    },
+    {
+      "species": "Veillonella rogosae",
+      "unitigs": 884
+    },
+    {
+      "species": "Veillonella sp900552445",
+      "unitigs": 330
+    },
+    {
+      "species": "Bacteroides fragilis",
+      "unitigs": 218
+    },
+    {
+      "species": "Veillonella dispar [MGYG000003188]",
+      "unitigs": 127
+    },
+    {
+      "species": "Veillonella dispar_A [MGYG000000214]",
+      "unitigs": 123
+    },
+    {
+      "species": "Veillonella dispar_A [MGYG000002645]",
+      "unitigs": 110
+    },
+    {
+      "species": "Veillonella sp003463825",
+      "unitigs": 95
+    },
+    {
+      "species": "Veillonella sp900550175",
+      "unitigs": 93
+    },
+    {
+      "species": "Veillonella dispar [MGYG000003902]",
+      "unitigs": 83
+    },
+    {
+      "species": "Veillonella sp900552715",
+      "unitigs": 70
+    },
+    {
+      "species": "MGYG000002642",
+      "unitigs": 63
+    },
+    {
+      "species": "Veillonella dispar [MGYG000001288]",
+      "unitigs": 59
+    },
+    {
+      "species": "Veillonella sp900538355",
+      "unitigs": 56
+    },
+    {
+      "species": "Veillonella sp900545205",
+      "unitigs": 54
+    },
+    {
+      "species": "Roseburia intestinalis",
+      "unitigs": 32
+    },
+    {
+      "species": "Veillonella tobetsuensis",
+      "unitigs": 32
+    },
+    {
+      "species": "Veillonella parvula_A",
+      "unitigs": 23
+    },
+    {
+      "species": "Lachnospira rogosae_A",
+      "unitigs": 20
+    },
+    {
+      "species": "Veillonella sp900757715",
+      "unitigs": 19
+    }
+  ]
+}
