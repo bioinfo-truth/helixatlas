@@ -182,6 +182,27 @@ class ReferenceSphere:
         rc = _orient(reverse_complement(seq))
         return fwd if len(fwd) >= len(rc) else rc
 
+    def support_profile(self, contig: str) -> tuple[int, dict[str, float]]:
+        """Threshold-free support profile of ``contig``.
+
+        Returns ``(matched, profile)`` where ``matched`` is the number of contig
+        positions (occurrences) whose k-mer is present in this sphere (better
+        orientation, as :meth:`matched_encodings`), and ``profile`` maps each
+        owning genome *name* to its support fraction (occurrences owned /
+        matched).  No threshold is applied — callers decide
+        (``helixatlas_path.naming.classify_tiers``).
+        """
+        encodings = self.matched_encodings(contig)
+        if not encodings:
+            return 0, {}
+        support: Counter = Counter()
+        owners = self._owners
+        for enc in encodings:
+            for g in owners[enc]:
+                support[g] += 1
+        n = len(encodings)
+        return n, {self.names[g]: c / n for g, c in support.items()}
+
     def annotate(
         self, encodings: list[int], support_threshold: float = 0.95
     ) -> tuple[int, ...]:

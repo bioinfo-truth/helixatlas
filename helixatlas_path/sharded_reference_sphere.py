@@ -59,6 +59,47 @@ class ShardedReferenceSphere:
                 out.append(enc)
         return out
 
+    def support_profile(self, contig: str) -> tuple[int, dict[str, float]]:
+        """Threshold-free support profile of ``contig`` across all shards.
+
+        Returns ``(matched, profile)`` with union semantics: ``matched`` counts
+        each contig position whose k-mer is in >=1 shard once (cross-shard shared
+        k-mers credit both owners but do not double-count the occurrence);
+        ``profile`` maps each global genome name to its support fraction.
+        """
+        fwd = self._encodings(contig)
+        rc = self._encodings(reverse_complement(contig))
+
+        def _hits(encs: list[int]) -> int:
+            total = 0
+            for sphere in self.shards:
+                owners = sphere._owners
+                for enc in encs:
+                    if enc in owners:
+                        total += 1
+            return total
+
+        encs = fwd if _hits(fwd) >= _hits(rc) else rc
+
+        matched = 0
+        support: Counter = Counter()
+        for enc in encs:
+            found = False
+            for si, sphere in enumerate(self.shards):
+                lst = sphere._owners.get(enc)
+                if lst is None:
+                    continue
+                found = True
+                base = self._offset[si]
+                for gi in lst:
+                    support[base + gi] += 1
+            if found:
+                matched += 1
+
+        if matched == 0:
+            return 0, {}
+        return matched, {self.names[g]: c / matched for g, c in support.items()}
+
     def annotate(
         self, contig: str, support_threshold: float = 0.95, min_matched: int = 10
     ) -> tuple[int, Counter, list[str]]:
