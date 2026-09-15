@@ -1,0 +1,87 @@
+{
+  "experiment": "production_f26_threshold",
+  "part_a_mock_sweep": {
+    "n_unitigs": 5863,
+    "sweep": {
+      "0.3": {
+        "misattributed": 0,
+        "overlap": 1,
+        "pin_rate_on_nameable": 0.9998,
+        "pinned": 5262,
+        "unattributed": 600
+      },
+      "0.5": {
+        "misattributed": 0,
+        "overlap": 0,
+        "pin_rate_on_nameable": 1.0,
+        "pinned": 5263,
+        "unattributed": 600
+      },
+      "0.7": {
+        "misattributed": 0,
+        "overlap": 0,
+        "pin_rate_on_nameable": 0.9998,
+        "pinned": 5262,
+        "unattributed": 601
+      },
+      "0.8": {
+        "misattributed": 0,
+        "overlap": 0,
+        "pin_rate_on_nameable": 0.9998,
+        "pinned": 5262,
+        "unattributed": 601
+      },
+      "0.9": {
+        "misattributed": 0,
+        "overlap": 0,
+        "pin_rate_on_nameable": 0.9998,
+        "pinned": 5262,
+        "unattributed": 601
+      },
+      "0.95": {
+        "misattributed": 0,
+        "overlap": 0,
+        "pin_rate_on_nameable": 0.9989,
+        "pinned": 5257,
+        "unattributed": 606
+      }
+    }
+  },
+  "part_b_panel_noise_floor": {
+    "max_cross_species_jaccard": 0.1797,
+    "max_pair": [
+      "Collinsella sp002232035 [MGYG000000207]",
+      "Collinsella sp003469205 [MGYG000000260]"
+    ],
+    "node_count": 65687628,
+    "panel_genomes": 300,
+    "top5_pairs": [
+      {
+        "a": "Collinsella sp002232035 [MGYG000000207]",
+        "b": "Collinsella sp003469205 [MGYG000000260]",
+        "jaccard": 0.1797
+      },
+      {
+        "a": "Collinsella sp002232035 [MGYG000000167]",
+        "b": "Collinsella sp902364645",
+        "jaccard": 0.1736
+      },
+      {
+        "a": "Collinsella sp002232035 [MGYG000000156]",
+        "b": "Collinsella sp002232035 [MGYG000000207]",
+        "jaccard": 0.1732
+      },
+      {
+        "a": "Collinsella sp002232035 [MGYG000000167]",
+        "b": "Collinsella sp003437035",
+        "jaccard": 0.1678
+      },
+      {
+        "a": "Streptococcus parasanguinis",
+        "b": "Streptococcus parasanguinis_B",
+        "jaccard": 0.164
+      }
+    ]
+  },
+  "qualification_claimed": false
+}
