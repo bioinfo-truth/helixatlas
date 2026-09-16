@@ -75,13 +75,23 @@ def int_unitigs(
         _add_sequence(reverse_complement(read), k, succ, weight)
 
     nodes = {x for x, w in weight.items() if w >= min_support}
-    pred: dict[int, set[int]] = {x: set() for x in nodes}
+
+    # Single pass over the surviving edges: materialize the FILTERED successor
+    # lists (for the traversal) and the in/out DEGREE COUNTS.  The predecessor
+    # SETS are never used downstream (only their sizes are), so do not build
+    # them — the old `pred` set-of-sets + `outdeg` list-comprehension allocated
+    # ~18M sets and ~18M lists and scanned edges twice (F29 diagnostic: 76% of
+    # wall time).  Counter increments are O(edges), no per-node set/list churn.
+    succ_in: dict[int, list[int]] = {x: [] for x in nodes}
+    indeg: Counter[int] = Counter()
+    outdeg: Counter[int] = Counter()
     for x in nodes:
+        sx = succ_in[x]
         for y in succ[x]:
             if y in nodes:
-                pred[y].add(x)
-    indeg = {x: len(pred[x]) for x in nodes}
-    outdeg = {x: len([y for y in succ[x] if y in nodes]) for x in nodes}
+                sx.append(y)
+                indeg[y] += 1
+                outdeg[x] += 1
 
     def internal(x: int) -> bool:
         return indeg[x] == 1 and outdeg[x] == 1
@@ -91,14 +101,14 @@ def int_unitigs(
     for u in nodes:
         if internal(u):
             continue
-        for v in sorted(succ[u]):
-            if v not in nodes or (u, v) in visited:
+        for v in sorted(succ_in[u]):
+            if (u, v) in visited:
                 continue
             path = [u, v]
             visited.add((u, v))
             cur = v
             while internal(cur):
-                nxt = next(iter(y for y in succ[cur] if y in nodes))
+                nxt = succ_in[cur][0]  # outdeg == 1 => exactly one successor
                 path.append(nxt)
                 visited.add((cur, nxt))
                 cur = nxt
