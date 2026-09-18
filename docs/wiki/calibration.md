@@ -81,3 +81,4 @@ _记录项目所有者已确认的语义和仍待讨论的设计边界_
 | 2026-08-20 | 全部 | 从历史文档生成 Wiki `0.1` | 等待所有者校准 |
 | 2026-08-21 | sphere/inference 主题 | 写入 embedding 起点、fragment skeleton、sphere flow、等价类和奥卡姆最少 genome 模型 | 所有者已确认核心语义 |
 | 2026-08 | 术语 | `copy multiplicity` → `copy number`；`flow multiplicity` → `sphere flow`；并新增 V22 冗余容忍语义分节（occurrence index、divergence disambiguation、max multiplicity、max event count、occurrence distance 等） | 所有者逐条确认 |
+| 2026-09-16 | claims/history/session-bootstrap/source-map | 回写生产包络 F27–F30 进展（端到端归因、归一丰度、低丰度恢复、组装优化），并标注仍为 revealed development | 待所有者复核 |

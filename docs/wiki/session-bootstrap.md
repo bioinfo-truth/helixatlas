@@ -6,13 +6,14 @@ _用于新会话快速恢复最低限度的共同语境_
 
 ## 📋 首先记住
 
-HelixAtlas 不是单一算法。历史文档包含至少三条相互关联但不能混同的线：
+HelixAtlas 不是单一算法。历史文档包含至少四条相互关联但不能混同的线：
 
 1. 从 alignment-free read embedding 出发的早期探索
 2. 已通过受控发布门槛的 HDE04/HDE06 neighborhood caller
 3. 从 V20R 开始的无损 sphere-flow 和 V21 局部路径研究
+4. 生产包络 F-ladder（真实宏基因组组装→命名→丰度，E/P/F 系列；截至 F30 为 revealed development）
 
-当前发布基线仍是 `strain-caller-v1.0.0`。V21y 没有替代它。
+当前发布基线仍是 `strain-caller-v1.0.0`。V21y 没有替代它；F-ladder 也未完成独立资格验证。
 
 ## 📚 工作性项目模型
 
@@ -47,6 +48,7 @@ HelixAtlas 不是单一算法。历史文档包含至少三条相互关联但不
 - V21w–V21x：验证 phase margin 及 misranking rescue
 - V21y：修复多坐标 fragment phase 的重复计票缺陷
 - V21z.2：6 个新基因组 + 正确几何 + 重新推的门仍失败 4/26——天然 carrier 内部歧义（major-only alternate events、truth 缺失、unique 非唯一）；非资格验证
+- F-ladder（生产包络）：F27 把真实样本 ERR16080110 端到端跑通（500k reads → 4097 unitig，90.7% of nameable 归因）；F28 做 genome-size 归一丰度；F29 1M reads 恢复低丰度种（68→106 exact）；F30 优化 int_unitigs 2.16×。全部 revealed development，资格只覆盖 P4 包络，超线性未消除
 
 ## 🔗 新会话阅读顺序
 

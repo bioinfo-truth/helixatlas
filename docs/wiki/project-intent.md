@@ -85,6 +85,8 @@ flowchart TB
     class qualification warning_style
 ```
 
+> 补充（2026-09-16）：除上述两条线外，还存在「生产包络」这条以真实宏基因组为对象的组装→命名→丰度工作线（E/P/F 系列）。它使用与 V19/V21 不同的承载组件（`int_unitigs` 组装 + UHGG v2 面板命名），截至 F30 已把 F3 验收端到端跑通，但仍为 revealed development、资格只覆盖 P4 双基因组包络。
+
 ## ⚠️ 文档明确不支持的强解释
 
 - 完整、无权重的 universal k-mer graph 是有用的全局生物距离

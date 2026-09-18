@@ -29,6 +29,7 @@ _按证据成熟度整理的工作版状态表_
 | paired FASTQ 可无损编码为 oriented sphere observations | mechanism validated | [V20R](../kmer-sphere-v20r-sphere-flow-findings.md) |
 | paired evidence 可以改善局部 path-combination ranking | mechanism validated | [V21x](../kmer-sphere-v21x-misranking-rescue-findings.md) |
 | 在 V21y placement-conditioned carrier 的受控双拷贝 fixtures 中，同一 fragment 的多坐标 phase terms 必须合并为一个 max/OR opinion | development passed | [V21y](../kmer-sphere-v21y-multicoordinate-phase-findings.md) |
+| 真实宏基因组 reads 的组装→命名→丰度端到端归因（revealed development，资格仍只覆盖 P4 双基因组包络） | development passed | [F27](../production-f27-real-end-to-end-findings.md)–[F30](../production-f30-assembly-optimization-findings.md) |
 
 ## 🎯 已确认但待验证的设计目标
 
@@ -74,7 +75,35 @@ V19 当前生产契约为：
 
 完整定义见 [release specification](../kmer-sphere-v19-production-release-spec.md) 和 [operator runbook](../operations/strain-caller-v1-runbook.md)。
 
+## 📦 生产包络（F-ladder：组装 → 命名 → 丰度）
+
+与 V19 neighborhood caller 平行的第二条生产工作线：真实宏基因组 reads 经 `int_unitigs`
+组装、UHGG v2 面板命名、三档丰度估计。截至 2026-09-16，F27 首次把立项时的 F3 验收
+（真实未知组成样本端到端）跑通。以下全部为 **revealed development**，`qualification_claimed`
+仍只覆盖 P4 双基因组包络：
+
+| 结论 | 成熟度 | 主要来源 |
+| --- | --- | --- |
+| 真实未知组成样本 ERR16080110 端到端归因：500k reads → 4097 unitig，3331 面板，nameable 的 90.7% 归因 | development passed | [F27](../production-f27-real-end-to-end-findings.md) |
+| genome-size 归一化修正 F27 的 unitig-count 丰度偏倚 | development passed | [F28](../production-f28-normalized-abundance-findings.md) |
+| 1M reads 恢复低丰度种：exact 种 68→106，纠正 Bacteroides fragilis 低估；同时暴露 int_unitigs 超线性（2× reads → 6× 时间） | development passed | [F29](../production-f29-more-reads-findings.md) |
+| int_unitigs degrees 阶段优化 2.16×（pred 集合 + outdeg 列表推导 → 单遍 Counter 计数），产物逐位一致 | development passed | [F30](../production-f30-assembly-optimization-findings.md) |
+
+### 包络边界
+
+- 「90.7% of nameable」是命名层归因率，不是样本全归因（低丰度种浅覆盖下不可组装，不在分母）
+- 丰度先以 unitig 数计（F27），后做 genome-size 归一（F28），仍是「可组装覆盖度代理」
+- `int_unitigs` 超线性未消除：F30 是常数因子优化，根因是错误 k-mer 在 `min_support=2` 下二次增长
+- Veillonella 属是 near 档主体（近缘种共享 k-mer，种级难拆，诚实报多候选）
+- 参考面板 = UHGG v2 的 3331 合格子集
+
+### 下一步
+
+覆盖自适应 `min_support` 或 flow-based tip 剪枝（会触及低丰度种灵敏度，须单独 gate 验证）。
+
 ## 🧪 当前研究边界
+
+以下仅追踪 V21 研究线边界；F-ladder 生产包络的当前状态见上一节。
 
 最新文档状态是：
 
@@ -93,3 +122,5 @@ V19 当前生产契约为：
 3. local path score 可能被错误解释为 strain presence
 4. development mechanism fixtures 与自然基因组泛化之间仍有差距
 5. Wiki 核心语义虽已校准，但尚未逐项完成代码核验与全部历史 claim 复核
+6. F-ladder：`int_unitigs` 超线性使更大 reads 不可行（F30 仅常数因子优化，根因未除）
+7. F-ladder：丰度仍是「可组装覆盖度代理」，浅覆盖低丰度种被系统性低估

@@ -98,6 +98,22 @@ V21 的子版本很多，第一版 Wiki 按问题分组：
 | persistent fragment phase | V21u–V21x | scaffold、phase margin 和 misranking rescue 机制通过 |
 | multi-coordinate quotient | V21y | 修复同一 fragment 多坐标 terms 的 additive double counting |
 
+## 📚 阶段六：生产包络 F-ladder（真实宏基因组组装 → 命名 → 丰度）
+
+与 V21 研究线并行、以真实宏基因组为对象的第二条生产工作线。E/P 系列先做校准与双基因组盲测包络，F 系列随后推进真实样本端到端：
+
+| 版本 | 主要结论 |
+| --- | --- |
+| E1–E8 | 无偏 full-run reads 实测校准；`ε_base ≈ 0.6–1.0%`，`p_geo` 几何假设不成立、以实测 p 为准 |
+| P1–P4 | 材质 / factor graph / 端到端 / 盲测双基因组包络（当前资格唯一覆盖范围） |
+| F1–F16 | 无偏 reads、mock、reference sphere、int-keyed sphere、k scan、unitig dedup（canonical-read collapse 修正） |
+| F17–F21 | 组成、gut 命名库（修正 F17 E. coli 偏倚）、O(L) 查询缩放、46 基因组种级命名、trustworthy naming |
+| F22–F26 | 阈值扫描（阈值不是杠杆；81% mock unitig 是低覆盖伪影）、300/3331 UHGG v2 面板、sharded 精确索引、高覆盖 mock 重组装 + TPR 校准、阈值 knowability |
+| F27 | 真实样本 ERR16080110 端到端跑通（F3 验收）：500k reads → 4097 unitig，90.7% of nameable 归因 |
+| F28–F30 | genome-size 归一化丰度；1M reads 恢复低丰度种（68→106 exact）并纠正 B. fragilis 低估；int_unitigs degrees 阶段优化 2.16× |
+
+截至 F30，整条线仍是 revealed development；`int_unitigs` 超线性（错误 k-mer 在 `min_support=2` 下二次增长）未消除。
+
 ## ⚠️ 历史阅读原则
 
 - “通过”只对应当时冻结的 gates 和 claim

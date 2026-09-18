@@ -40,6 +40,20 @@ _第一版主题索引，不替代 `docs/` 中的完整历史记录_
 | release contract | [V19 specification](../kmer-sphere-v19-production-release-spec.md) |
 | operations | [V1 runbook](../operations/strain-caller-v1-runbook.md) |
 
+## 🔗 生产包络（F-ladder）来源
+
+| 主题 | 主要文档 |
+| --- | --- |
+| 无偏真实 reads 实测校准 | [E1](../production-e1-k3-findings.md)、[E2](../production-e2-error-model-findings.md)、[E5](../production-e5-calibration-findings.md) |
+| 双基因组盲测包络（当前资格唯一覆盖范围） | [P4](../production-qualification-p4-blind-findings.md) |
+| int-keyed sphere 组装（int_unitigs） | [F15](../production-f15-int-sphere-findings.md)、[F16](../production-f16-kscan-findings.md) |
+| gut 命名库与 trustworthy naming | [F18](../production-f18-gut-naming-findings.md)、[F21](../production-f21-trustworthy-naming-findings.md) |
+| 全 gut 面板命名（3331 UHGG v2） | [F23](../production-f23-full-gut-panel-findings.md)、[F24](../production-f24-full-panel-findings.md) |
+| 真实样本端到端归因（F3 验收） | [F27](../production-f27-real-end-to-end-findings.md) |
+| genome-size 归一丰度 | [F28](../production-f28-normalized-abundance-findings.md) |
+| 低丰度恢复 + 超线性暴露 | [F29](../production-f29-more-reads-findings.md) |
+| 组装优化（degrees 阶段） | [F30](../production-f30-assembly-optimization-findings.md) |
+
 ## 🔗 Sphere-flow 与路径推断来源
 
 | 主题 | 主要文档 |
