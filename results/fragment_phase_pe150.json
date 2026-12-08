@@ -1,0 +1,2301 @@
+{
+  "ambiguous_repeat_depth": [
+    {
+      "expanded_layouts": 28,
+      "index_seconds": 0.002271750010550022,
+      "overlap_checks": 477,
+      "placement_scenarios": 4,
+      "recognition_operations": 17490,
+      "recognize_seconds": 0.009136458043940365,
+      "repeat_molecules": 2,
+      "solve_seconds": 0.001966250012628734,
+      "status": "bounded_complete"
+    },
+    {
+      "expanded_layouts": 112,
+      "index_seconds": 0.002465749974362552,
+      "overlap_checks": 477,
+      "placement_scenarios": 256,
+      "recognition_operations": 20226,
+      "recognize_seconds": 0.013100708019919693,
+      "repeat_molecules": 8,
+      "solve_seconds": 0.00985999999102205,
+      "status": "bounded_complete"
+    },
+    {
+      "expanded_layouts": 224,
+      "index_seconds": 0.002190291997976601,
+      "overlap_checks": 477,
+      "placement_scenarios": 0,
+      "recognition_operations": 23874,
+      "recognize_seconds": 0.01621566608082503,
+      "repeat_molecules": 16,
+      "solve_seconds": 0.3989997919416055,
+      "status": "resource_unresolved"
+    }
+  ],
+  "audits": {
+    "13001": {
+      "link_proofs": [
+        {
+          "anchors": [
+            {
+              "mate": 1,
+              "molecule": "backbone_00",
+              "overlap": [
+                -290,
+                -200
+              ],
+              "starts": [
+                -350,
+                -324
+              ]
+            },
+            {
+              "mate": 2,
+              "molecule": "backbone_12",
+              "overlap": [
+                119,
+                214
+              ],
+              "starts": [
+                41,
+                64
+              ]
+            }
+          ],
+          "depth": 7
+        }
+      ],
+      "link_starts": [
+        -290,
+        119
+      ],
+      "with_link": {
+        "boundary_transitions": 14,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.0021773750195279717,
+        "molecules": 29,
+        "overlap_checks": 494,
+        "peak_boundary_states": 2,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ]
+        ],
+        "placement_phase_assignments": 2,
+        "placement_scenarios": 2,
+        "recognition_operations": 18477,
+        "recognize_seconds": 0.00982433301396668,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 29,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.0017749170074239373,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -290,
+                119
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 5,
+              "G": 3
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                -290,
+                119
+              ],
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 6,
+              "G": 3
+            }
+          }
+        }
+      },
+      "without_link": {
+        "boundary_transitions": 10,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.001994707970879972,
+        "molecules": 28,
+        "overlap_checks": 477,
+        "peak_boundary_states": 1,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ],
+          [
+            "AG",
+            "GA"
+          ]
+        ],
+        "placement_phase_assignments": 4,
+        "placement_scenarios": 2,
+        "recognition_operations": 17034,
+        "recognize_seconds": 0.009246625006198883,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 28,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.0017766249366104603,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 5,
+              "G": 2
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 6,
+              "G": 2
+            }
+          }
+        }
+      }
+    },
+    "13002": {
+      "link_proofs": [
+        {
+          "anchors": [
+            {
+              "mate": 1,
+              "molecule": "backbone_00",
+              "overlap": [
+                -290,
+                -200
+              ],
+              "starts": [
+                -350,
+                -324
+              ]
+            },
+            {
+              "mate": 2,
+              "molecule": "backbone_12",
+              "overlap": [
+                119,
+                214
+              ],
+              "starts": [
+                41,
+                64
+              ]
+            }
+          ],
+          "depth": 7
+        }
+      ],
+      "link_starts": [
+        -290,
+        119
+      ],
+      "with_link": {
+        "boundary_transitions": 14,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.0018776250071823597,
+        "molecules": 29,
+        "overlap_checks": 494,
+        "peak_boundary_states": 2,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ]
+        ],
+        "placement_phase_assignments": 2,
+        "placement_scenarios": 2,
+        "recognition_operations": 18477,
+        "recognize_seconds": 0.009762625093571842,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 29,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.0017512500053271651,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -290,
+                119
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 5,
+              "G": 3
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                -290,
+                119
+              ],
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 6,
+              "G": 3
+            }
+          }
+        }
+      },
+      "without_link": {
+        "boundary_transitions": 10,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.0018287079874426126,
+        "molecules": 28,
+        "overlap_checks": 477,
+        "peak_boundary_states": 1,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ],
+          [
+            "AG",
+            "GA"
+          ]
+        ],
+        "placement_phase_assignments": 4,
+        "placement_scenarios": 2,
+        "recognition_operations": 17034,
+        "recognize_seconds": 0.009462625021114945,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 28,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.001626624958589673,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 5,
+              "G": 2
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 6,
+              "G": 2
+            }
+          }
+        }
+      }
+    },
+    "13003": {
+      "link_proofs": [
+        {
+          "anchors": [
+            {
+              "mate": 1,
+              "molecule": "backbone_00",
+              "overlap": [
+                -290,
+                -200
+              ],
+              "starts": [
+                -350,
+                -324
+              ]
+            },
+            {
+              "mate": 2,
+              "molecule": "backbone_12",
+              "overlap": [
+                119,
+                214
+              ],
+              "starts": [
+                41,
+                64
+              ]
+            }
+          ],
+          "depth": 7
+        }
+      ],
+      "link_starts": [
+        -290,
+        119
+      ],
+      "with_link": {
+        "boundary_transitions": 14,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.0018012910149991512,
+        "molecules": 29,
+        "overlap_checks": 494,
+        "peak_boundary_states": 2,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ]
+        ],
+        "placement_phase_assignments": 2,
+        "placement_scenarios": 2,
+        "recognition_operations": 18477,
+        "recognize_seconds": 0.009682959062047303,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 29,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.0021691659931093454,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -290,
+                119
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 5,
+              "G": 3
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                -290,
+                119
+              ],
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 6,
+              "G": 3
+            }
+          }
+        }
+      },
+      "without_link": {
+        "boundary_transitions": 10,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.0018158749444410205,
+        "molecules": 28,
+        "overlap_checks": 477,
+        "peak_boundary_states": 1,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ],
+          [
+            "AG",
+            "GA"
+          ]
+        ],
+        "placement_phase_assignments": 4,
+        "placement_scenarios": 2,
+        "recognition_operations": 17034,
+        "recognize_seconds": 0.00929108401760459,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 28,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.00162025005556643,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 5,
+              "G": 2
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 6,
+              "G": 2
+            }
+          }
+        }
+      }
+    },
+    "13004": {
+      "link_proofs": [
+        {
+          "anchors": [
+            {
+              "mate": 1,
+              "molecule": "backbone_00",
+              "overlap": [
+                -290,
+                -200
+              ],
+              "starts": [
+                -350,
+                -324
+              ]
+            },
+            {
+              "mate": 2,
+              "molecule": "backbone_12",
+              "overlap": [
+                119,
+                214
+              ],
+              "starts": [
+                41,
+                64
+              ]
+            }
+          ],
+          "depth": 7
+        }
+      ],
+      "link_starts": [
+        -290,
+        119
+      ],
+      "with_link": {
+        "boundary_transitions": 14,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.001976708066649735,
+        "molecules": 29,
+        "overlap_checks": 494,
+        "peak_boundary_states": 2,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ]
+        ],
+        "placement_phase_assignments": 2,
+        "placement_scenarios": 2,
+        "recognition_operations": 18477,
+        "recognize_seconds": 0.010163625003769994,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 29,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.06440870894584805,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -290,
+                119
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 5,
+              "G": 3
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                -290,
+                119
+              ],
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 6,
+              "G": 3
+            }
+          }
+        }
+      },
+      "without_link": {
+        "boundary_transitions": 10,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.0018440830754116178,
+        "molecules": 28,
+        "overlap_checks": 477,
+        "peak_boundary_states": 1,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ],
+          [
+            "AG",
+            "GA"
+          ]
+        ],
+        "placement_phase_assignments": 4,
+        "placement_scenarios": 2,
+        "recognition_operations": 17034,
+        "recognize_seconds": 0.009375875000841916,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 28,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.0016692919889464974,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 5,
+              "G": 2
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 6,
+              "G": 2
+            }
+          }
+        }
+      }
+    },
+    "13005": {
+      "link_proofs": [
+        {
+          "anchors": [
+            {
+              "mate": 1,
+              "molecule": "backbone_00",
+              "overlap": [
+                -290,
+                -200
+              ],
+              "starts": [
+                -350,
+                -324
+              ]
+            },
+            {
+              "mate": 2,
+              "molecule": "backbone_12",
+              "overlap": [
+                119,
+                214
+              ],
+              "starts": [
+                41,
+                64
+              ]
+            }
+          ],
+          "depth": 7
+        }
+      ],
+      "link_starts": [
+        -290,
+        119
+      ],
+      "with_link": {
+        "boundary_transitions": 14,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.0018676669569686055,
+        "molecules": 29,
+        "overlap_checks": 494,
+        "peak_boundary_states": 2,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ]
+        ],
+        "placement_phase_assignments": 2,
+        "placement_scenarios": 2,
+        "recognition_operations": 18477,
+        "recognize_seconds": 0.010197499999776483,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 29,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.0018060000147670507,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -290,
+                119
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 5,
+              "G": 3
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                -290,
+                119
+              ],
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 6,
+              "G": 3
+            }
+          }
+        }
+      },
+      "without_link": {
+        "boundary_transitions": 10,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.0018505000043660402,
+        "molecules": 28,
+        "overlap_checks": 477,
+        "peak_boundary_states": 1,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ],
+          [
+            "AG",
+            "GA"
+          ]
+        ],
+        "placement_phase_assignments": 4,
+        "placement_scenarios": 2,
+        "recognition_operations": 17034,
+        "recognize_seconds": 0.009175667073577642,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 28,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.0016401249449700117,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 5,
+              "G": 2
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 6,
+              "G": 2
+            }
+          }
+        }
+      }
+    },
+    "13006": {
+      "link_proofs": [
+        {
+          "anchors": [
+            {
+              "mate": 1,
+              "molecule": "backbone_00",
+              "overlap": [
+                -290,
+                -200
+              ],
+              "starts": [
+                -350,
+                -324
+              ]
+            },
+            {
+              "mate": 2,
+              "molecule": "backbone_12",
+              "overlap": [
+                119,
+                214
+              ],
+              "starts": [
+                41,
+                64
+              ]
+            }
+          ],
+          "depth": 7
+        }
+      ],
+      "link_starts": [
+        -290,
+        119
+      ],
+      "with_link": {
+        "boundary_transitions": 14,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.0018793749623000622,
+        "molecules": 29,
+        "overlap_checks": 494,
+        "peak_boundary_states": 2,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ]
+        ],
+        "placement_phase_assignments": 2,
+        "placement_scenarios": 2,
+        "recognition_operations": 18477,
+        "recognize_seconds": 0.010064625064842403,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 29,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.001799291931092739,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -290,
+                119
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 5,
+              "G": 3
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                -290,
+                119
+              ],
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 6,
+              "G": 3
+            }
+          }
+        }
+      },
+      "without_link": {
+        "boundary_transitions": 10,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.0018517919816076756,
+        "molecules": 28,
+        "overlap_checks": 477,
+        "peak_boundary_states": 1,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ],
+          [
+            "AG",
+            "GA"
+          ]
+        ],
+        "placement_phase_assignments": 4,
+        "placement_scenarios": 2,
+        "recognition_operations": 17034,
+        "recognize_seconds": 0.009133749990724027,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 28,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.0016414161073043942,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 5,
+              "G": 2
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 6,
+              "G": 2
+            }
+          }
+        }
+      }
+    }
+  },
+  "broader_search_control": {
+    "expanded_layouts": 192,
+    "recognition_operations": 300000,
+    "status": "resource_unresolved"
+  },
+  "budget_control": "resource_unresolved",
+  "depth": {
+    "13001": [
+      {
+        "boundary_transitions": 14,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.0031941250199452043,
+        "molecules": 2000,
+        "overlap_checks": 844,
+        "peak_boundary_states": 2,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ]
+        ],
+        "placement_phase_assignments": 2,
+        "placement_scenarios": 2,
+        "recognition_operations": 31370,
+        "recognize_seconds": 0.0170409589773044,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 41,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.002191583043895662,
+        "start_signatures_in_dense_input": 12,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -290,
+                119
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 991,
+              "G": 3
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                -290,
+                119
+              ],
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 991,
+              "G": 3
+            }
+          }
+        }
+      },
+      {
+        "boundary_transitions": 14,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.008547374978661537,
+        "molecules": 20000,
+        "overlap_checks": 844,
+        "peak_boundary_states": 2,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ]
+        ],
+        "placement_phase_assignments": 2,
+        "placement_scenarios": 2,
+        "recognition_operations": 31370,
+        "recognize_seconds": 0.015951291075907648,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 41,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.0021045419853180647,
+        "start_signatures_in_dense_input": 12,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -290,
+                119
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 9991,
+              "G": 3
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                -290,
+                119
+              ],
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 9991,
+              "G": 3
+            }
+          }
+        }
+      },
+      {
+        "boundary_transitions": 14,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.07407912495546043,
+        "molecules": 200000,
+        "overlap_checks": 844,
+        "peak_boundary_states": 2,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ]
+        ],
+        "placement_phase_assignments": 2,
+        "placement_scenarios": 2,
+        "recognition_operations": 31370,
+        "recognize_seconds": 0.023910957970656455,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 41,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.002235917025245726,
+        "start_signatures_in_dense_input": 12,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -290,
+                119
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 99991,
+              "G": 3
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                -290,
+                119
+              ],
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 99991,
+              "G": 3
+            }
+          }
+        }
+      }
+    ],
+    "13002": [
+      {
+        "boundary_transitions": 14,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.0031631250167265534,
+        "molecules": 2000,
+        "overlap_checks": 844,
+        "peak_boundary_states": 2,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ]
+        ],
+        "placement_phase_assignments": 2,
+        "placement_scenarios": 2,
+        "recognition_operations": 31370,
+        "recognize_seconds": 0.017106082988902926,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 41,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.002280042041093111,
+        "start_signatures_in_dense_input": 12,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -290,
+                119
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 991,
+              "G": 3
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                -290,
+                119
+              ],
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 991,
+              "G": 3
+            }
+          }
+        }
+      },
+      {
+        "boundary_transitions": 14,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.008605167036876082,
+        "molecules": 20000,
+        "overlap_checks": 844,
+        "peak_boundary_states": 2,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ]
+        ],
+        "placement_phase_assignments": 2,
+        "placement_scenarios": 2,
+        "recognition_operations": 31370,
+        "recognize_seconds": 0.016422957996837795,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 41,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.003322083968669176,
+        "start_signatures_in_dense_input": 12,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -290,
+                119
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 9991,
+              "G": 3
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                -290,
+                119
+              ],
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 9991,
+              "G": 3
+            }
+          }
+        }
+      },
+      {
+        "boundary_transitions": 14,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.07237066701054573,
+        "molecules": 200000,
+        "overlap_checks": 844,
+        "peak_boundary_states": 2,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ]
+        ],
+        "placement_phase_assignments": 2,
+        "placement_scenarios": 2,
+        "recognition_operations": 31370,
+        "recognize_seconds": 0.02238687500357628,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 41,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.002104290993884206,
+        "start_signatures_in_dense_input": 12,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -290,
+                119
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 99991,
+              "G": 3
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                -290,
+                119
+              ],
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 99991,
+              "G": 3
+            }
+          }
+        }
+      }
+    ],
+    "13003": [
+      {
+        "boundary_transitions": 14,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.0030570829985663295,
+        "molecules": 2000,
+        "overlap_checks": 844,
+        "peak_boundary_states": 2,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ]
+        ],
+        "placement_phase_assignments": 2,
+        "placement_scenarios": 2,
+        "recognition_operations": 31370,
+        "recognize_seconds": 0.016403666930273175,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 41,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.00210920802783221,
+        "start_signatures_in_dense_input": 12,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -290,
+                119
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 991,
+              "G": 3
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                -290,
+                119
+              ],
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 991,
+              "G": 3
+            }
+          }
+        }
+      },
+      {
+        "boundary_transitions": 14,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.00748279201798141,
+        "molecules": 20000,
+        "overlap_checks": 844,
+        "peak_boundary_states": 2,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ]
+        ],
+        "placement_phase_assignments": 2,
+        "placement_scenarios": 2,
+        "recognition_operations": 31370,
+        "recognize_seconds": 0.01595250004902482,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 41,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.0020004999823868275,
+        "start_signatures_in_dense_input": 12,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -290,
+                119
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 9991,
+              "G": 3
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                -290,
+                119
+              ],
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 9991,
+              "G": 3
+            }
+          }
+        }
+      },
+      {
+        "boundary_transitions": 14,
+        "distinct_boundary_fits": 1,
+        "expanded_layouts": 14,
+        "index_seconds": 0.06118612491991371,
+        "molecules": 200000,
+        "overlap_checks": 844,
+        "peak_boundary_states": 2,
+        "phase_classes": [
+          [
+            "AA",
+            "GG"
+          ]
+        ],
+        "placement_phase_assignments": 2,
+        "placement_scenarios": 2,
+        "recognition_operations": 31370,
+        "recognize_seconds": 0.02104808297008276,
+        "repeat_placements": [
+          [
+            -405,
+            -397
+          ],
+          [
+            350,
+            358
+          ]
+        ],
+        "representatives": 41,
+        "sites": [
+          -170,
+          239
+        ],
+        "solve_seconds": 0.00219241704326123,
+        "start_signatures_in_dense_input": 12,
+        "support": {
+          "-170": {
+            "g_starts": [
+              [
+                -290,
+                -148
+              ],
+              [
+                -290,
+                119
+              ],
+              [
+                -286,
+                -143
+              ]
+            ],
+            "physical_counts": {
+              "A": 99991,
+              "G": 3
+            }
+          },
+          "239": {
+            "g_starts": [
+              [
+                -290,
+                119
+              ],
+              [
+                119,
+                261
+              ],
+              [
+                123,
+                266
+              ]
+            ],
+            "physical_counts": {
+              "A": 99991,
+              "G": 3
+            }
+          }
+        }
+      }
+    ]
+  },
+  "read_length": 150,
+  "start_diversity": {
+    "2": {
+      "boundary_transitions": 10,
+      "distinct_boundary_fits": 1,
+      "expanded_layouts": 14,
+      "index_seconds": 0.0023713329574093223,
+      "molecules": 2000,
+      "overlap_checks": 540,
+      "peak_boundary_states": 1,
+      "phase_classes": [
+        [
+          "AA",
+          "GG"
+        ],
+        [
+          "AG",
+          "GA"
+        ]
+      ],
+      "placement_phase_assignments": 4,
+      "placement_scenarios": 2,
+      "recognition_operations": 18908,
+      "recognize_seconds": 0.010032542049884796,
+      "repeat_placements": [
+        [
+          -405,
+          -397
+        ],
+        [
+          350,
+          358
+        ]
+      ],
+      "representatives": 30,
+      "sites": [
+        -170,
+        239
+      ],
+      "solve_seconds": 0.0016871249536052346,
+      "start_signatures_in_dense_input": 2,
+      "support": {
+        "-170": {
+          "g_starts": [
+            [
+              -290,
+              -148
+            ],
+            [
+              -286,
+              -143
+            ]
+          ],
+          "physical_counts": {
+            "A": 991,
+            "G": 2
+          }
+        },
+        "239": {
+          "g_starts": [
+            [
+              119,
+              261
+            ],
+            [
+              123,
+              266
+            ]
+          ],
+          "physical_counts": {
+            "A": 992,
+            "G": 2
+          }
+        }
+      }
+    },
+    "6": {
+      "boundary_transitions": 10,
+      "distinct_boundary_fits": 1,
+      "expanded_layouts": 14,
+      "index_seconds": 0.002518374938517809,
+      "molecules": 2000,
+      "overlap_checks": 652,
+      "peak_boundary_states": 1,
+      "phase_classes": [
+        [
+          "AA",
+          "GG"
+        ],
+        [
+          "AG",
+          "GA"
+        ]
+      ],
+      "placement_phase_assignments": 4,
+      "placement_scenarios": 2,
+      "recognition_operations": 22529,
+      "recognize_seconds": 0.011251916992478073,
+      "repeat_placements": [
+        [
+          -405,
+          -397
+        ],
+        [
+          350,
+          358
+        ]
+      ],
+      "representatives": 34,
+      "sites": [
+        -170,
+        239
+      ],
+      "solve_seconds": 0.002232791972346604,
+      "start_signatures_in_dense_input": 6,
+      "support": {
+        "-170": {
+          "g_starts": [
+            [
+              -290,
+              -148
+            ],
+            [
+              -286,
+              -143
+            ]
+          ],
+          "physical_counts": {
+            "A": 991,
+            "G": 2
+          }
+        },
+        "239": {
+          "g_starts": [
+            [
+              119,
+              261
+            ],
+            [
+              123,
+              266
+            ]
+          ],
+          "physical_counts": {
+            "A": 992,
+            "G": 2
+          }
+        }
+      }
+    },
+    "12": {
+      "boundary_transitions": 10,
+      "distinct_boundary_fits": 1,
+      "expanded_layouts": 14,
+      "index_seconds": 0.0028852500254288316,
+      "molecules": 2000,
+      "overlap_checks": 827,
+      "peak_boundary_states": 1,
+      "phase_classes": [
+        [
+          "AA",
+          "GG"
+        ],
+        [
+          "AG",
+          "GA"
+        ]
+      ],
+      "placement_phase_assignments": 4,
+      "placement_scenarios": 2,
+      "recognition_operations": 27893,
+      "recognize_seconds": 0.014586499892175198,
+      "repeat_placements": [
+        [
+          -405,
+          -397
+        ],
+        [
+          350,
+          358
+        ]
+      ],
+      "representatives": 40,
+      "sites": [
+        -170,
+        239
+      ],
+      "solve_seconds": 0.0019545420072972775,
+      "start_signatures_in_dense_input": 12,
+      "support": {
+        "-170": {
+          "g_starts": [
+            [
+              -290,
+              -148
+            ],
+            [
+              -286,
+              -143
+            ]
+          ],
+          "physical_counts": {
+            "A": 991,
+            "G": 2
+          }
+        },
+        "239": {
+          "g_starts": [
+            [
+              119,
+              261
+            ],
+            [
+              123,
+              266
+            ]
+          ],
+          "physical_counts": {
+            "A": 992,
+            "G": 2
+          }
+        }
+      }
+    }
+  },
+  "structure": {
+    "one_branch": {
+      "boundary_transitions": 6,
+      "distinct_boundary_fits": 1,
+      "expanded_layouts": 14,
+      "index_seconds": 0.0028164159739390016,
+      "molecules": 2000,
+      "overlap_checks": 747,
+      "peak_boundary_states": 1,
+      "phase_classes": [
+        [
+          "A",
+          "G"
+        ]
+      ],
+      "placement_phase_assignments": 2,
+      "placement_scenarios": 2,
+      "recognition_operations": 23237,
+      "recognize_seconds": 0.012898792047053576,
+      "repeat_placements": [
+        [
+          -405,
+          -397
+        ],
+        [
+          350,
+          358
+        ]
+      ],
+      "representatives": 38,
+      "sites": [
+        -170
+      ],
+      "solve_seconds": 0.002044582972303033,
+      "start_signatures_in_dense_input": 12,
+      "support": {
+        "-170": {
+          "g_starts": [
+            [
+              -290,
+              -148
+            ],
+            [
+              -286,
+              -143
+            ]
+          ],
+          "physical_counts": {
+            "A": 992,
+            "G": 2
+          }
+        }
+      }
+    },
+    "one_repeat_occurrence": {
+      "boundary_transitions": 10,
+      "distinct_boundary_fits": 1,
+      "expanded_layouts": 0,
+      "index_seconds": 0.003170041018165648,
+      "molecules": 2000,
+      "overlap_checks": 808,
+      "peak_boundary_states": 1,
+      "phase_classes": [
+        [
+          "AA",
+          "GG"
+        ],
+        [
+          "AG",
+          "GA"
+        ]
+      ],
+      "placement_phase_assignments": 2,
+      "placement_scenarios": 1,
+      "recognition_operations": 27099,
+      "recognize_seconds": 0.014888625009916723,
+      "repeat_placements": [
+        [
+          -405,
+          -397
+        ]
+      ],
+      "representatives": 40,
+      "sites": [
+        -170,
+        239
+      ],
+      "solve_seconds": 0.0020032089669257402,
+      "start_signatures_in_dense_input": 12,
+      "support": {
+        "-170": {
+          "g_starts": [
+            [
+              -290,
+              -148
+            ],
+            [
+              -286,
+              -143
+            ]
+          ],
+          "physical_counts": {
+            "A": 991,
+            "G": 2
+          }
+        },
+        "239": {
+          "g_starts": [
+            [
+              119,
+              261
+            ],
+            [
+              123,
+              266
+            ]
+          ],
+          "physical_counts": {
+            "A": 992,
+            "G": 2
+          }
+        }
+      }
+    },
+    "two_branches_two_repeat_occurrences": {
+      "boundary_transitions": 10,
+      "distinct_boundary_fits": 1,
+      "expanded_layouts": 14,
+      "index_seconds": 0.0029118750244379044,
+      "molecules": 2000,
+      "overlap_checks": 827,
+      "peak_boundary_states": 1,
+      "phase_classes": [
+        [
+          "AA",
+          "GG"
+        ],
+        [
+          "AG",
+          "GA"
+        ]
+      ],
+      "placement_phase_assignments": 4,
+      "placement_scenarios": 2,
+      "recognition_operations": 27893,
+      "recognize_seconds": 0.06214229192119092,
+      "repeat_placements": [
+        [
+          -405,
+          -397
+        ],
+        [
+          350,
+          358
+        ]
+      ],
+      "representatives": 40,
+      "sites": [
+        -170,
+        239
+      ],
+      "solve_seconds": 0.0020334580913186073,
+      "start_signatures_in_dense_input": 12,
+      "support": {
+        "-170": {
+          "g_starts": [
+            [
+              -290,
+              -148
+            ],
+            [
+              -286,
+              -143
+            ]
+          ],
+          "physical_counts": {
+            "A": 991,
+            "G": 2
+          }
+        },
+        "239": {
+          "g_starts": [
+            [
+              119,
+              261
+            ],
+            [
+              123,
+              266
+            ]
+          ],
+          "physical_counts": {
+            "A": 992,
+            "G": 2
+          }
+        }
+      }
+    }
+  }
+}

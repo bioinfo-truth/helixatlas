@@ -1,0 +1,509 @@
+{
+  "branches": [
+    {
+      "branch_sites": 3,
+      "calibration_seconds": 0.0,
+      "discovery_operations": 15247,
+      "discovery_seconds": 0.09220987488515675,
+      "evidence_operations": 3032,
+      "genome_operations": 0,
+      "genome_seconds": 0.0,
+      "index_seconds": 0.007877791067585349,
+      "join_operations": 138,
+      "join_seconds": 0.0010100000072270632,
+      "local_overlap_checks": 3733,
+      "minimum_local_paths": 3,
+      "physical_molecules": 2000,
+      "repeated_positions": 2,
+      "sequence_groups": 21,
+      "unrecruited": 0
+    },
+    {
+      "branch_sites": 4,
+      "calibration_seconds": 0.0,
+      "discovery_operations": 15927,
+      "discovery_seconds": 0.09631350007839501,
+      "evidence_operations": 3184,
+      "genome_operations": 0,
+      "genome_seconds": 0.0,
+      "index_seconds": 0.007826582994312048,
+      "join_operations": 144,
+      "join_seconds": 0.0011967919999733567,
+      "local_overlap_checks": 3949,
+      "minimum_local_paths": 3,
+      "physical_molecules": 2000,
+      "repeated_positions": 2,
+      "sequence_groups": 22,
+      "unrecruited": 0
+    }
+  ],
+  "depth": [
+    {
+      "calibration_seconds": 0.00020925002172589302,
+      "discovery_operations": 15334,
+      "discovery_seconds": 0.09991712495684624,
+      "evidence_operations": 3184,
+      "genome_operations": 64542,
+      "genome_seconds": 0.05549154197797179,
+      "index_seconds": 0.008182334015145898,
+      "join_operations": 144,
+      "join_seconds": 0.0007803329499438405,
+      "local_overlap_checks": 4077,
+      "physical_molecules": 2000,
+      "sequence_groups": 24,
+      "unrecruited": 492
+    },
+    {
+      "calibration_seconds": 0.0018775409553200006,
+      "discovery_operations": 15334,
+      "discovery_seconds": 0.10055191710125655,
+      "evidence_operations": 3184,
+      "genome_operations": 64542,
+      "genome_seconds": 0.05625070899259299,
+      "index_seconds": 0.1323625409277156,
+      "join_operations": 144,
+      "join_seconds": 0.000787624972872436,
+      "local_overlap_checks": 4077,
+      "physical_molecules": 20000,
+      "sequence_groups": 24,
+      "unrecruited": 4992
+    },
+    {
+      "calibration_seconds": 0.018672041944228113,
+      "discovery_operations": 15334,
+      "discovery_seconds": 0.10394783283118159,
+      "evidence_operations": 3184,
+      "genome_operations": 64542,
+      "genome_seconds": 0.06938829203136265,
+      "index_seconds": 1.0033340422669426,
+      "join_operations": 144,
+      "join_seconds": 0.0008005830459296703,
+      "local_overlap_checks": 4077,
+      "physical_molecules": 200000,
+      "sequence_groups": 24,
+      "unrecruited": 49992
+    }
+  ],
+  "repeat_only_control": {
+    "genome_copy_unresolved": true,
+    "repeat_only_translation_kept_conditional": 38
+  },
+  "repeats": [
+    {
+      "branch_sites": 2,
+      "calibration_seconds": 0.0,
+      "discovery_operations": 14489,
+      "discovery_seconds": 0.08501200110185891,
+      "evidence_operations": 2880,
+      "genome_operations": 0,
+      "genome_seconds": 0.0,
+      "index_seconds": 0.007441665977239609,
+      "join_operations": 132,
+      "join_seconds": 0.0007070000283420086,
+      "local_overlap_checks": 3512,
+      "minimum_local_paths": 2,
+      "physical_molecules": 2000,
+      "repeated_positions": 2,
+      "sequence_groups": 20,
+      "unrecruited": 0
+    },
+    {
+      "branch_sites": 2,
+      "calibration_seconds": 0.0,
+      "discovery_operations": 18451,
+      "discovery_seconds": 0.15400795883033425,
+      "evidence_operations": 3808,
+      "genome_operations": 0,
+      "genome_seconds": 0.0,
+      "index_seconds": 0.007326000253669918,
+      "join_operations": 182,
+      "join_seconds": 0.0009828750044107437,
+      "local_overlap_checks": 5210,
+      "minimum_local_paths": 2,
+      "physical_molecules": 2000,
+      "repeated_positions": 3,
+      "sequence_groups": 25,
+      "unrecruited": 0
+    },
+    {
+      "branch_sites": 2,
+      "calibration_seconds": 0.0,
+      "discovery_operations": 22407,
+      "discovery_seconds": 0.26077191601507366,
+      "evidence_operations": 4736,
+      "genome_operations": 0,
+      "genome_seconds": 0.0,
+      "index_seconds": 0.007690166938118637,
+      "join_operations": 236,
+      "join_seconds": 0.0014529170002788305,
+      "local_overlap_checks": 7206,
+      "minimum_local_paths": 2,
+      "physical_molecules": 2000,
+      "repeated_positions": 4,
+      "sequence_groups": 30,
+      "unrecruited": 0
+    }
+  ],
+  "small": {
+    "12401": {
+      "both": {
+        "derived_captured_molecules": 16,
+        "equivalent_profiles": 28,
+        "genome_counts": [
+          1,
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 1,
+        "repeat_decoy_partial_mates": 2
+      },
+      "both_linked": {
+        "derived_captured_molecules": 16,
+        "equivalent_profiles": 22,
+        "genome_counts": [
+          1,
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 1,
+        "repeat_decoy_partial_mates": 2
+      },
+      "one": {
+        "derived_captured_molecules": 8,
+        "equivalent_profiles": 2,
+        "genome_counts": [
+          1
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 1,
+        "repeat_decoy_partial_mates": 2
+      },
+      "two": {
+        "derived_captured_molecules": 10,
+        "equivalent_profiles": 2,
+        "genome_counts": [
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "library_conflict_rejected": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 2,
+        "placement_role_ambiguity_retained": true,
+        "repeat_decoy_partial_mates": 2,
+        "replay_and_order": true,
+        "resource_controls": 3,
+        "unplaced_measured_ID_retained": true,
+        "without_library_tags": true
+      },
+      "two_linked": {
+        "derived_captured_molecules": 10,
+        "equivalent_profiles": 1,
+        "genome_counts": [
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 2,
+        "repeat_decoy_partial_mates": 2
+      }
+    },
+    "12402": {
+      "both": {
+        "derived_captured_molecules": 16,
+        "equivalent_profiles": 28,
+        "genome_counts": [
+          1,
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 1,
+        "repeat_decoy_partial_mates": 2
+      },
+      "both_linked": {
+        "derived_captured_molecules": 16,
+        "equivalent_profiles": 22,
+        "genome_counts": [
+          1,
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 1,
+        "repeat_decoy_partial_mates": 2
+      },
+      "one": {
+        "derived_captured_molecules": 8,
+        "equivalent_profiles": 2,
+        "genome_counts": [
+          1
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 1,
+        "repeat_decoy_partial_mates": 2
+      },
+      "two": {
+        "derived_captured_molecules": 10,
+        "equivalent_profiles": 2,
+        "genome_counts": [
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 2,
+        "repeat_decoy_partial_mates": 2
+      },
+      "two_linked": {
+        "derived_captured_molecules": 10,
+        "equivalent_profiles": 1,
+        "genome_counts": [
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 2,
+        "repeat_decoy_partial_mates": 2
+      }
+    },
+    "12403": {
+      "both": {
+        "derived_captured_molecules": 16,
+        "equivalent_profiles": 28,
+        "genome_counts": [
+          1,
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 1,
+        "repeat_decoy_partial_mates": 2
+      },
+      "both_linked": {
+        "derived_captured_molecules": 16,
+        "equivalent_profiles": 22,
+        "genome_counts": [
+          1,
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 1,
+        "repeat_decoy_partial_mates": 2
+      },
+      "one": {
+        "derived_captured_molecules": 8,
+        "equivalent_profiles": 2,
+        "genome_counts": [
+          1
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 1,
+        "repeat_decoy_partial_mates": 2
+      },
+      "two": {
+        "derived_captured_molecules": 10,
+        "equivalent_profiles": 2,
+        "genome_counts": [
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 2,
+        "repeat_decoy_partial_mates": 2
+      },
+      "two_linked": {
+        "derived_captured_molecules": 10,
+        "equivalent_profiles": 1,
+        "genome_counts": [
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 2,
+        "repeat_decoy_partial_mates": 2
+      }
+    },
+    "12404": {
+      "both": {
+        "derived_captured_molecules": 16,
+        "equivalent_profiles": 28,
+        "genome_counts": [
+          1,
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 1,
+        "repeat_decoy_partial_mates": 2
+      },
+      "both_linked": {
+        "derived_captured_molecules": 16,
+        "equivalent_profiles": 22,
+        "genome_counts": [
+          1,
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 1,
+        "repeat_decoy_partial_mates": 2
+      },
+      "one": {
+        "derived_captured_molecules": 8,
+        "equivalent_profiles": 2,
+        "genome_counts": [
+          1
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 1,
+        "repeat_decoy_partial_mates": 2
+      },
+      "two": {
+        "derived_captured_molecules": 10,
+        "equivalent_profiles": 2,
+        "genome_counts": [
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 2,
+        "repeat_decoy_partial_mates": 2
+      },
+      "two_linked": {
+        "derived_captured_molecules": 10,
+        "equivalent_profiles": 1,
+        "genome_counts": [
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 2,
+        "repeat_decoy_partial_mates": 2
+      }
+    },
+    "12405": {
+      "both": {
+        "derived_captured_molecules": 16,
+        "equivalent_profiles": 28,
+        "genome_counts": [
+          1,
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 1,
+        "repeat_decoy_partial_mates": 2
+      },
+      "both_linked": {
+        "derived_captured_molecules": 16,
+        "equivalent_profiles": 22,
+        "genome_counts": [
+          1,
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 1,
+        "repeat_decoy_partial_mates": 2
+      },
+      "one": {
+        "derived_captured_molecules": 8,
+        "equivalent_profiles": 2,
+        "genome_counts": [
+          1
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 1,
+        "repeat_decoy_partial_mates": 2
+      },
+      "two": {
+        "derived_captured_molecules": 10,
+        "equivalent_profiles": 2,
+        "genome_counts": [
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 2,
+        "repeat_decoy_partial_mates": 2
+      },
+      "two_linked": {
+        "derived_captured_molecules": 10,
+        "equivalent_profiles": 1,
+        "genome_counts": [
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 2,
+        "repeat_decoy_partial_mates": 2
+      }
+    },
+    "12406": {
+      "both": {
+        "derived_captured_molecules": 16,
+        "equivalent_profiles": 28,
+        "genome_counts": [
+          1,
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 1,
+        "repeat_decoy_partial_mates": 2
+      },
+      "both_linked": {
+        "derived_captured_molecules": 16,
+        "equivalent_profiles": 22,
+        "genome_counts": [
+          1,
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 1,
+        "repeat_decoy_partial_mates": 2
+      },
+      "one": {
+        "derived_captured_molecules": 8,
+        "equivalent_profiles": 2,
+        "genome_counts": [
+          1
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 1,
+        "repeat_decoy_partial_mates": 2
+      },
+      "two": {
+        "derived_captured_molecules": 10,
+        "equivalent_profiles": 2,
+        "genome_counts": [
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 2,
+        "repeat_decoy_partial_mates": 2
+      },
+      "two_linked": {
+        "derived_captured_molecules": 10,
+        "equivalent_profiles": 1,
+        "genome_counts": [
+          2
+        ],
+        "isolated_pair_outside_windows": true,
+        "local_paths_equal": true,
+        "minimum_genomes": 2,
+        "repeat_decoy_partial_mates": 2
+      }
+    }
+  }
+}

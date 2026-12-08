@@ -1,0 +1,280 @@
+{
+  "ambiguous_depth": [
+    {
+      "ambiguous_molecules": 2000,
+      "anchor_operations": 121,
+      "compact_count_vectors": 2001,
+      "count_vectors_after_link": 2000,
+      "group_layouts": 2,
+      "index_seconds": 0.0005800420185551047,
+      "overlap_checks": 9,
+      "physical_molecules": 2000,
+      "query_augmentations": [
+        2,
+        3
+      ],
+      "solve_seconds": 7.42500415071845e-05,
+      "verify_seconds": 0.0002122910227626562
+    },
+    {
+      "ambiguous_molecules": 20000,
+      "anchor_operations": 121,
+      "compact_count_vectors": 20001,
+      "count_vectors_after_link": 20000,
+      "group_layouts": 2,
+      "index_seconds": 0.004804542055353522,
+      "overlap_checks": 9,
+      "physical_molecules": 20000,
+      "query_augmentations": [
+        2,
+        3
+      ],
+      "solve_seconds": 9.341700933873653e-05,
+      "verify_seconds": 0.00022224988788366318
+    },
+    {
+      "ambiguous_molecules": 200000,
+      "anchor_operations": 121,
+      "compact_count_vectors": 200001,
+      "count_vectors_after_link": 200000,
+      "group_layouts": 2,
+      "index_seconds": 0.05458854208700359,
+      "overlap_checks": 9,
+      "physical_molecules": 200000,
+      "query_augmentations": [
+        2,
+        3
+      ],
+      "solve_seconds": 8.208293002098799e-05,
+      "verify_seconds": 0.00022204092238098383
+    }
+  ],
+  "joint_capacity_control": {
+    "cannot_double_spend": true,
+    "random_exact_queries": 622,
+    "rerouting": [
+      [
+        "a",
+        20,
+        1
+      ],
+      [
+        "b",
+        10,
+        1
+      ]
+    ]
+  },
+  "repeat_structure": [
+    {
+      "compact_count_vectors": 2001,
+      "group_layouts": 2,
+      "overlap_checks": 9,
+      "positions": 2,
+      "query_augmentations": 2
+    },
+    {
+      "compact_count_vectors": 1337337001,
+      "group_layouts": 4,
+      "overlap_checks": 17,
+      "positions": 4,
+      "query_augmentations": 4
+    },
+    {
+      "compact_count_vectors": 25754431629802490901,
+      "group_layouts": 8,
+      "overlap_checks": 33,
+      "positions": 8,
+      "query_augmentations": 8
+    },
+    {
+      "compact_count_vectors": 26603632290318802594993084030871458651,
+      "group_layouts": 16,
+      "overlap_checks": 65,
+      "positions": 16,
+      "query_augmentations": 16
+    }
+  ],
+  "small": {
+    "11901": {
+      "conditional_fallback_keeps_both": true,
+      "linked": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "resource": true,
+      "same_ID_replay": true,
+      "two_distinct_ids": true,
+      "unlinked": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "11902": {
+      "conditional_fallback_keeps_both": true,
+      "linked": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "resource": true,
+      "same_ID_replay": true,
+      "two_distinct_ids": true,
+      "unlinked": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "11903": {
+      "conditional_fallback_keeps_both": true,
+      "linked": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "resource": true,
+      "same_ID_replay": true,
+      "two_distinct_ids": true,
+      "unlinked": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "11904": {
+      "conditional_fallback_keeps_both": true,
+      "linked": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "resource": true,
+      "same_ID_replay": true,
+      "two_distinct_ids": true,
+      "unlinked": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "11905": {
+      "conditional_fallback_keeps_both": true,
+      "linked": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "resource": true,
+      "same_ID_replay": true,
+      "two_distinct_ids": true,
+      "unlinked": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "11906": {
+      "conditional_fallback_keeps_both": true,
+      "linked": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "resource": true,
+      "same_ID_replay": true,
+      "two_distinct_ids": true,
+      "unlinked": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    }
+  }
+}

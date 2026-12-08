@@ -1,0 +1,1413 @@
+{
+  "branch_structure": [
+    {
+      "added_start_groups": 0,
+      "branch_sites": 3,
+      "coordinate_operations": 256,
+      "genome_operations": 0,
+      "genome_seconds": 2.625049091875553e-06,
+      "index_seconds": 0.00854387495201081,
+      "local_solve_seconds": 0.014497834024950862,
+      "molecules": 2000,
+      "overlap_checks": 3509,
+      "recognition_seconds": 0.1201182910008356,
+      "search_operations": 247861,
+      "sequence_groups": 24
+    },
+    {
+      "added_start_groups": 0,
+      "branch_sites": 4,
+      "coordinate_operations": 271,
+      "genome_operations": 0,
+      "genome_seconds": 2.7079368010163307e-06,
+      "index_seconds": 0.008708375040441751,
+      "local_solve_seconds": 0.015691790962591767,
+      "molecules": 2000,
+      "overlap_checks": 3710,
+      "recognition_seconds": 0.12321308394894004,
+      "search_operations": 256964,
+      "sequence_groups": 25
+    }
+  ],
+  "depth": [
+    {
+      "added_start_groups": 0,
+      "branch_sites": 2,
+      "coordinate_operations": 254,
+      "genome_operations": 64655,
+      "genome_seconds": 0.06646129209548235,
+      "index_seconds": 0.008524500066414475,
+      "local_solve_seconds": 0.014272207976318896,
+      "molecules": 2000,
+      "overlap_checks": 3383,
+      "recognition_seconds": 0.12083699996583164,
+      "search_operations": 240259,
+      "sequence_groups": 23
+    },
+    {
+      "added_start_groups": 0,
+      "branch_sites": 2,
+      "coordinate_operations": 254,
+      "genome_operations": 64655,
+      "genome_seconds": 0.06964200001675636,
+      "index_seconds": 0.13859624997712672,
+      "local_solve_seconds": 0.013673458946868777,
+      "molecules": 20000,
+      "overlap_checks": 3383,
+      "recognition_seconds": 0.1176565830828622,
+      "search_operations": 240259,
+      "sequence_groups": 23
+    },
+    {
+      "added_start_groups": 0,
+      "branch_sites": 2,
+      "coordinate_operations": 254,
+      "genome_operations": 64655,
+      "genome_seconds": 0.1355980000225827,
+      "index_seconds": 0.7877814579987898,
+      "local_solve_seconds": 0.013793834019452333,
+      "molecules": 200000,
+      "overlap_checks": 3383,
+      "recognition_seconds": 0.19577508291695267,
+      "search_operations": 240259,
+      "sequence_groups": 23
+    }
+  ],
+  "read_length": 150,
+  "repeat_only": {
+    "conditional_shift": 152,
+    "status": "frame_evidence_unresolved"
+  },
+  "small": {
+    "12601": {
+      "both": {
+        "extra_controls": false,
+        "genome_copy_combinations": 28,
+        "genome_numbers": [
+          1,
+          2
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 1,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "near_right",
+            false,
+            1128
+          ],
+          [
+            "right",
+            true,
+            1320
+          ]
+        ]
+      },
+      "both_linked": {
+        "extra_controls": false,
+        "genome_copy_combinations": 22,
+        "genome_numbers": [
+          1,
+          2
+        ],
+        "local_combinations": 1,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 1,
+        "poses": [
+          [
+            "left",
+            true,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "near_right",
+            false,
+            1128
+          ],
+          [
+            "right",
+            true,
+            1320
+          ]
+        ]
+      },
+      "mixed": {
+        "extra_controls": false,
+        "genome_copy_combinations": 2,
+        "genome_numbers": [
+          2
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          1,
+          4
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 2,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      },
+      "one": {
+        "extra_controls": false,
+        "genome_copy_combinations": 2,
+        "genome_numbers": [
+          1
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          1,
+          1
+        ],
+        "marker_counts": [
+          1
+        ],
+        "minimum_genomes": 1,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      },
+      "two": {
+        "extra_controls": true,
+        "genome_copy_combinations": 2,
+        "genome_numbers": [
+          2
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 2,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      },
+      "two_linked": {
+        "extra_controls": false,
+        "genome_copy_combinations": 1,
+        "genome_numbers": [
+          2
+        ],
+        "local_combinations": 1,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 2,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      }
+    },
+    "12602": {
+      "both": {
+        "extra_controls": false,
+        "genome_copy_combinations": 28,
+        "genome_numbers": [
+          1,
+          2
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 1,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "near_right",
+            false,
+            1128
+          ],
+          [
+            "right",
+            true,
+            1320
+          ]
+        ]
+      },
+      "both_linked": {
+        "extra_controls": false,
+        "genome_copy_combinations": 22,
+        "genome_numbers": [
+          1,
+          2
+        ],
+        "local_combinations": 1,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 1,
+        "poses": [
+          [
+            "left",
+            true,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "near_right",
+            false,
+            1128
+          ],
+          [
+            "right",
+            true,
+            1320
+          ]
+        ]
+      },
+      "mixed": {
+        "extra_controls": false,
+        "genome_copy_combinations": 2,
+        "genome_numbers": [
+          2
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          1,
+          4
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 2,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      },
+      "one": {
+        "extra_controls": false,
+        "genome_copy_combinations": 2,
+        "genome_numbers": [
+          1
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          1,
+          1
+        ],
+        "marker_counts": [
+          1
+        ],
+        "minimum_genomes": 1,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      },
+      "two": {
+        "extra_controls": false,
+        "genome_copy_combinations": 2,
+        "genome_numbers": [
+          2
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 2,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      },
+      "two_linked": {
+        "extra_controls": false,
+        "genome_copy_combinations": 1,
+        "genome_numbers": [
+          2
+        ],
+        "local_combinations": 1,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 2,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      }
+    },
+    "12603": {
+      "both": {
+        "extra_controls": false,
+        "genome_copy_combinations": 28,
+        "genome_numbers": [
+          1,
+          2
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 1,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "near_right",
+            false,
+            1128
+          ],
+          [
+            "right",
+            true,
+            1320
+          ]
+        ]
+      },
+      "both_linked": {
+        "extra_controls": false,
+        "genome_copy_combinations": 22,
+        "genome_numbers": [
+          1,
+          2
+        ],
+        "local_combinations": 1,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 1,
+        "poses": [
+          [
+            "left",
+            true,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "near_right",
+            false,
+            1128
+          ],
+          [
+            "right",
+            true,
+            1320
+          ]
+        ]
+      },
+      "mixed": {
+        "extra_controls": false,
+        "genome_copy_combinations": 2,
+        "genome_numbers": [
+          2
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          1,
+          4
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 2,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      },
+      "one": {
+        "extra_controls": false,
+        "genome_copy_combinations": 2,
+        "genome_numbers": [
+          1
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          1,
+          1
+        ],
+        "marker_counts": [
+          1
+        ],
+        "minimum_genomes": 1,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      },
+      "two": {
+        "extra_controls": false,
+        "genome_copy_combinations": 2,
+        "genome_numbers": [
+          2
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 2,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      },
+      "two_linked": {
+        "extra_controls": false,
+        "genome_copy_combinations": 1,
+        "genome_numbers": [
+          2
+        ],
+        "local_combinations": 1,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 2,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      }
+    },
+    "12604": {
+      "both": {
+        "extra_controls": false,
+        "genome_copy_combinations": 28,
+        "genome_numbers": [
+          1,
+          2
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 1,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "near_right",
+            false,
+            1128
+          ],
+          [
+            "right",
+            true,
+            1320
+          ]
+        ]
+      },
+      "both_linked": {
+        "extra_controls": false,
+        "genome_copy_combinations": 22,
+        "genome_numbers": [
+          1,
+          2
+        ],
+        "local_combinations": 1,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 1,
+        "poses": [
+          [
+            "left",
+            true,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "near_right",
+            false,
+            1128
+          ],
+          [
+            "right",
+            true,
+            1320
+          ]
+        ]
+      },
+      "mixed": {
+        "extra_controls": false,
+        "genome_copy_combinations": 2,
+        "genome_numbers": [
+          2
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          1,
+          4
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 2,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      },
+      "one": {
+        "extra_controls": false,
+        "genome_copy_combinations": 2,
+        "genome_numbers": [
+          1
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          1,
+          1
+        ],
+        "marker_counts": [
+          1
+        ],
+        "minimum_genomes": 1,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      },
+      "two": {
+        "extra_controls": false,
+        "genome_copy_combinations": 2,
+        "genome_numbers": [
+          2
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 2,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      },
+      "two_linked": {
+        "extra_controls": false,
+        "genome_copy_combinations": 1,
+        "genome_numbers": [
+          2
+        ],
+        "local_combinations": 1,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 2,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      }
+    },
+    "12605": {
+      "both": {
+        "extra_controls": false,
+        "genome_copy_combinations": 28,
+        "genome_numbers": [
+          1,
+          2
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 1,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "near_right",
+            false,
+            1128
+          ],
+          [
+            "right",
+            true,
+            1320
+          ]
+        ]
+      },
+      "both_linked": {
+        "extra_controls": false,
+        "genome_copy_combinations": 22,
+        "genome_numbers": [
+          1,
+          2
+        ],
+        "local_combinations": 1,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 1,
+        "poses": [
+          [
+            "left",
+            true,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "near_right",
+            false,
+            1128
+          ],
+          [
+            "right",
+            true,
+            1320
+          ]
+        ]
+      },
+      "mixed": {
+        "extra_controls": false,
+        "genome_copy_combinations": 2,
+        "genome_numbers": [
+          2
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          1,
+          4
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 2,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      },
+      "one": {
+        "extra_controls": false,
+        "genome_copy_combinations": 2,
+        "genome_numbers": [
+          1
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          1,
+          1
+        ],
+        "marker_counts": [
+          1
+        ],
+        "minimum_genomes": 1,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      },
+      "two": {
+        "extra_controls": false,
+        "genome_copy_combinations": 2,
+        "genome_numbers": [
+          2
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 2,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      },
+      "two_linked": {
+        "extra_controls": false,
+        "genome_copy_combinations": 1,
+        "genome_numbers": [
+          2
+        ],
+        "local_combinations": 1,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 2,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      }
+    },
+    "12606": {
+      "both": {
+        "extra_controls": false,
+        "genome_copy_combinations": 28,
+        "genome_numbers": [
+          1,
+          2
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 1,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "near_right",
+            false,
+            1128
+          ],
+          [
+            "right",
+            true,
+            1320
+          ]
+        ]
+      },
+      "both_linked": {
+        "extra_controls": false,
+        "genome_copy_combinations": 22,
+        "genome_numbers": [
+          1,
+          2
+        ],
+        "local_combinations": 1,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 1,
+        "poses": [
+          [
+            "left",
+            true,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "near_right",
+            false,
+            1128
+          ],
+          [
+            "right",
+            true,
+            1320
+          ]
+        ]
+      },
+      "mixed": {
+        "extra_controls": false,
+        "genome_copy_combinations": 2,
+        "genome_numbers": [
+          2
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          1,
+          4
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 2,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      },
+      "one": {
+        "extra_controls": false,
+        "genome_copy_combinations": 2,
+        "genome_numbers": [
+          1
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          1,
+          1
+        ],
+        "marker_counts": [
+          1
+        ],
+        "minimum_genomes": 1,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      },
+      "two": {
+        "extra_controls": false,
+        "genome_copy_combinations": 2,
+        "genome_numbers": [
+          2
+        ],
+        "local_combinations": 2,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 2,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      },
+      "two_linked": {
+        "extra_controls": false,
+        "genome_copy_combinations": 1,
+        "genome_numbers": [
+          2
+        ],
+        "local_combinations": 1,
+        "marker_bounds": [
+          2,
+          2
+        ],
+        "marker_counts": [
+          2
+        ],
+        "minimum_genomes": 2,
+        "poses": [
+          [
+            "left",
+            false,
+            0
+          ],
+          [
+            "middle",
+            true,
+            648
+          ],
+          [
+            "right",
+            false,
+            1320
+          ]
+        ]
+      }
+    }
+  },
+  "start_diversity": [
+    {
+      "added_start_groups": 1,
+      "branch_sites": 2,
+      "coordinate_operations": 256,
+      "genome_operations": 0,
+      "genome_seconds": 3.5419361665844917e-06,
+      "index_seconds": 0.008828833000734448,
+      "local_solve_seconds": 0.013921541976742446,
+      "molecules": 2000,
+      "overlap_checks": 3459,
+      "recognition_seconds": 0.1180602500680834,
+      "search_operations": 244572,
+      "sequence_groups": 24
+    },
+    {
+      "added_start_groups": 4,
+      "branch_sites": 2,
+      "coordinate_operations": 262,
+      "genome_operations": 0,
+      "genome_seconds": 2.750079147517681e-06,
+      "index_seconds": 0.008743416983634233,
+      "local_solve_seconds": 0.014620292000472546,
+      "molecules": 2000,
+      "overlap_checks": 3735,
+      "recognition_seconds": 0.12532787502277642,
+      "search_operations": 259877,
+      "sequence_groups": 27
+    },
+    {
+      "added_start_groups": 8,
+      "branch_sites": 2,
+      "coordinate_operations": 270,
+      "genome_operations": 0,
+      "genome_seconds": 2.6669586077332497e-06,
+      "index_seconds": 0.00906433304771781,
+      "local_solve_seconds": 0.015021792030893266,
+      "molecules": 2000,
+      "overlap_checks": 4215,
+      "recognition_seconds": 0.1374271250097081,
+      "search_operations": 286019,
+      "sequence_groups": 31
+    },
+    {
+      "added_start_groups": 16,
+      "branch_sites": 2,
+      "coordinate_operations": 286,
+      "genome_operations": 0,
+      "genome_seconds": 2.7909409254789352e-06,
+      "index_seconds": 0.00962525000795722,
+      "local_solve_seconds": 0.01638129202183336,
+      "molecules": 2000,
+      "overlap_checks": 5625,
+      "recognition_seconds": 0.17235145799349993,
+      "search_operations": 358485,
+      "sequence_groups": 39
+    }
+  ]
+}

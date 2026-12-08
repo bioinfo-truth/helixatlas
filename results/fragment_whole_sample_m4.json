@@ -1,0 +1,397 @@
+{
+  "milestone": "production M4 complete paired FASTQ run on previously revealed ERR14788594",
+  "accepted": true,
+  "checks": {
+    "physical_id_expansion": true,
+    "input_to_eof": true,
+    "enumerated_all_groups": true,
+    "cold_equal_and_within_resource_bounds": true,
+    "interrupted_primary_reused_first_three": true,
+    "batch_rejects_stale_or_corrupt": true,
+    "actual_kill_and_recovery": true,
+    "both_scaling_axes_and_oracles": true,
+    "verified_ordinary_reciprocal_join": true,
+    "graded_all_proposals": true,
+    "historical_cases_reviewed": true
+  },
+  "host": {
+    "architecture": "arm64",
+    "cpu": "Apple M1",
+    "logical_cpus": 8,
+    "machine": "Macmini9,1",
+    "memory_bytes": 17179869184,
+    "os": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "physical_cores": 8,
+    "python": "3.13.13 | packaged by conda-forge | (main, Apr  8 2026, 02:29:07) [Clang 19.1.7 ]",
+    "runs": "A and B ran concurrently; each measured its own process tree, disk and active wall time"
+  },
+  "raw_counts": {
+    "analysis_ready": 7768854,
+    "calibration_hash": 1113486,
+    "included_with_lowercase_prefix": 0,
+    "input_pairs": 26675679,
+    "pe150_pairs": 8914855,
+    "postings": 228563326,
+    "sequence_groups": 7633728,
+    "short_pairs": 17760824,
+    "uncallable_after_hash_filter": 32515,
+    "unsupported_length": 0
+  },
+  "input_sha256": [
+    "efdace3f38a8698980afc2de602ca7294be4bc4042e02c9b2885b52dec3b2870",
+    "20c1cc16d21410f2cf9141f167adfe5103f311e3cb893423efb3b6799d811075"
+  ],
+  "science_sha256": "f6b4a452296fe7714e6fe999643be79da6174044381463f4ea14a55e59fe7544",
+  "enrollment": {
+    "eligible_groups": 3218675,
+    "eligible_members": 3309930,
+    "groups_enumerated": 7633728,
+    "membership_ledger": "nominations.jsonl.gz",
+    "morphology_status": {
+      "deferred_morphology_budget": 233,
+      "deferred_structure_partition": 3217945,
+      "deferred_structure_representative": 305,
+      "examined_no_corridor": 89,
+      "not_examined": 4415053,
+      "observed_morphology": 99,
+      "resource_unresolved": 4
+    },
+    "nomination_status": {
+      "eligible": 3218675,
+      "ineligible": 4415053
+    },
+    "physical_members": 7768854,
+    "scheduled_seeds": 192,
+    "selected_structures": {
+      "morphology": 96,
+      "ordinary": 96
+    }
+  },
+  "windows": {
+    "bounded_complete": 299,
+    "no_local_evidence": 31,
+    "resource_unresolved": 62
+  },
+  "windows_by_nomination": {
+    "ordinary": {
+      "resource_unresolved": 23,
+      "no_local_evidence": 18,
+      "bounded_complete": 55
+    },
+    "morphology": {
+      "bounded_complete": 67,
+      "resource_unresolved": 23,
+      "no_local_evidence": 6
+    },
+    "secondary": {
+      "bounded_complete": 177,
+      "resource_unresolved": 16,
+      "no_local_evidence": 7
+    }
+  },
+  "resource_reasons_across_windows": {
+    "global matches exceed limit": 53,
+    "paired_layout_proofs": 4,
+    "quality-class budget": 1,
+    "local_paths_or_allocations": 3,
+    "deterministic structural Python-call budget": 1
+  },
+  "physical_evidence": {
+    "supported_physical_ids": 6157,
+    "supported_summed_over_windows": 10594
+  },
+  "joins": {
+    "ambiguous_context": 25,
+    "joined": 111,
+    "local_incomplete": 27,
+    "unresolved": 37
+  },
+  "postgrade": {
+    "analysis_ready": 7768854,
+    "historical_coverage": {
+      "old_distant_exact_pairs_nominated": 0,
+      "old_distant_pairs": 18,
+      "old_distant_pairs_retested_and_kept_distant": 0,
+      "old_distant_pairs_with_both_regions_in_complete_windows": 0,
+      "old_phase_loci": 6,
+      "old_phase_loci_measured_in_complete_window": 0,
+      "old_phase_loci_near_primary": 0,
+      "old_phase_loci_with_new_concordant_joint_phase": 0
+    },
+    "input_pairs": 26675679,
+    "known_seed_frame_insert_or_promotion_errors": [],
+    "pair_grades": {
+      "correct": 104,
+      "distant_unjoined": 31,
+      "near_unresolved": 30,
+      "reference_unresolved": 35
+    },
+    "promoted_placement_counts": {},
+    "query_physical_ids": 6198,
+    "raw_queries_sha256": {
+      "queries-1.fastq": "afb40ac6433f7687f2fbbe4fe3145a42acd74e1d5b0ad28190ba2fba70e86610",
+      "queries-2.fastq": "d5eb8dee944bf3ccd523682168b2e01b543fe3be1ff35998157b153becde1077"
+    },
+    "reference_scorable": 165,
+    "reported_phase_counts": {
+      "all_reported_bridges_reference_supported": 7,
+      "contradicted_physical_witness": 17561,
+      "equivalent_phases_retained": 421,
+      "no_compatible_phase": 4969,
+      "no_reference_supported_bridge": 256,
+      "partially_reference_supported": 17
+    },
+    "sample": "ERR14788594",
+    "scope": "postgrade diagnostic on the same revealed library; no new raw ablation",
+    "sealed": {
+      "batch_receipt_sha256": "2079368b570a6293091d04b13f013dec4422298d5d564c7d1054c187246a9cfd",
+      "grader_sha256": "90128593e9409b75c20b47e8556558c276d76607741be03e2d45a838c7e5693d",
+      "minimap_sha256": "c9336d46fba9707b0f47b8e897a94e90697a0900f90518f1a64999f08732f910",
+      "natural_distant_sha256": "e9e298ce9196906ea6c9cf7fa98e296b25ff71afa0ffb011a86184c2bf7da55f",
+      "reference_sha256": "fe5cff803a72728386b27f2f35639a14c0b9084b5eaf14278f84a33ac4a7bbb7",
+      "report_sha256": "6ee3276e7a3ab63536d28aafecd887d32b7686564f7ebb7c36eebe48edfd16a5",
+      "scientific_sha256": "f6b4a452296fe7714e6fe999643be79da6174044381463f4ea14a55e59fe7544",
+      "stage4_evaluate_sha256": "333688c5ebead81311073b92173612d111ef2197cbe0a6f042ada7fc3ddb3d34",
+      "strict_cases_sha256": "a2d05780f4d8e5c1d6868165165669f9ffc40a95d0c90106e8c0fda7d1c182ff"
+    },
+    "strictly_mapped_physical_ids": 5880,
+    "surviving_phase_counts": {
+      "0": 4969,
+      "1": 17841,
+      "2": 421
+    },
+    "total_join_pairs": 200,
+    "unresolved_physical_ids": 318,
+    "unresolved_reasons": {
+      "insert_outside_150_900": 172,
+      "mapq_below_30": 152,
+      "mates_on_different_contigs": 5,
+      "not_proper_pair": 99,
+      "not_two_full_150M": 270,
+      "unmapped_mate": 85
+    }
+  },
+  "verified_ordinary_pairs": 49,
+  "first_verified_ordinary_pair": [
+    "ERR14788594.1027308",
+    "ERR14788594.4828115"
+  ],
+  "complete_distant_pairs": 24,
+  "phase_provenance": {
+    "against_physical_id_sets_per_source_type": {
+      "different_reference_member": 16,
+      "same_member_different_contig": 41
+    },
+    "distinct_good_reference_both_mate_start_combinations": 73,
+    "distinct_misplaced_reference_both_mate_start_combinations": 57,
+    "other_agreeing_physical_bridge_records": {
+      "no_other_correct_bridge": 371,
+      "other_correct_bridge": 17190
+    },
+    "other_agreeing_physical_bridge_unique": {
+      "no_other_correct_bridge": {
+        "allocations": 3,
+        "correctly_supported_ids": 0,
+        "misplaced_physical_ids": 22,
+        "reference_single_sites": 180,
+        "reference_site_pairs": 371,
+        "window_pairs": 3
+      },
+      "other_correct_bridge": {
+        "allocations": 4,
+        "correctly_supported_ids": 77,
+        "misplaced_physical_ids": 57,
+        "reference_single_sites": 318,
+        "reference_site_pairs": 17190,
+        "window_pairs": 4
+      }
+    },
+    "reason_combinations_per_site_pair": {
+      "calls_support_surviving_paths,physical_placement_disagrees": 12985,
+      "calls_support_surviving_paths,physical_placement_disagrees,unresolved_reference": 4205,
+      "physical_placement_disagrees": 220,
+      "physical_placement_disagrees,unresolved_reference": 151
+    },
+    "same_id_credited_correctly_elsewhere_and_misplaced": 0,
+    "source_mixture_by_observed_haplotypes": {
+      "neither_surviving_path_observed": 371,
+      "one_surviving_path_observed": 17190
+    }
+  },
+  "resources": {
+    "resumed": {
+      "disk_peak_bytes": 34969112576,
+      "tree_peak_bytes": 2905161728,
+      "wall_seconds": 3106.9354757079855
+    },
+    "independent": {
+      "disk_peak_bytes": 34969112576,
+      "tree_peak_bytes": 2904981504,
+      "wall_seconds": 4861.6156723338645
+    }
+  },
+  "stage_compute": {
+    "primary": {
+      "index": {
+        "adapter": {
+          "peak_rss_bytes": 132136960,
+          "rss_definition": "maximum individual process RSS reported by system time",
+          "wall_seconds": 179.35468216706067
+        },
+        "index": {
+          "classify_ingest_seconds": 173.146302,
+          "peak_rss_bytes": 1388806144,
+          "posting_sort_seconds": 14.805701,
+          "rss_definition": "maximum individual process RSS reported by system time",
+          "wall_seconds": 187.99472137494013
+        },
+        "prefix": {
+          "peak_rss_bytes": 183549952,
+          "rss_definition": "maximum individual process RSS reported by system time",
+          "wall_seconds": 139.49666554201394
+        },
+        "seal": {
+          "wall_seconds": 17.202990166842937
+        }
+      },
+      "stages": {
+        "index": {
+          "limits": {},
+          "maximum_sampled_worker_tree_bytes": 1460355072,
+          "tasks": 1,
+          "worker_wall_seconds": 586.4579262500629
+        },
+        "join": {
+          "limits": {},
+          "maximum_sampled_worker_tree_bytes": 1409990656,
+          "tasks": 200,
+          "worker_wall_seconds": 925.1759261279367
+        },
+        "nominate": {
+          "limits": {},
+          "maximum_sampled_worker_tree_bytes": 2819899392,
+          "tasks": 1,
+          "worker_wall_seconds": 493.49765208386816
+        },
+        "seed": {
+          "limits": {},
+          "maximum_sampled_worker_tree_bytes": 1051688960,
+          "tasks": 392,
+          "worker_wall_seconds": 3024.4516095055733
+        }
+      },
+      "local_stage_seconds": {
+        "search_seconds": 240.2105543713551,
+        "solve_seconds": 39.50845195748843,
+        "total_seconds": 1306.0741572913248,
+        "verify_seconds": 700.7464589574374
+      },
+      "report_wall_seconds": 9.064387083053589
+    },
+    "independent": {
+      "index": {
+        "adapter": {
+          "peak_rss_bytes": 130662400,
+          "rss_definition": "maximum individual process RSS reported by system time",
+          "wall_seconds": 179.82236737478524
+        },
+        "index": {
+          "classify_ingest_seconds": 172.998499,
+          "peak_rss_bytes": 1366769664,
+          "posting_sort_seconds": 14.696037,
+          "rss_definition": "maximum individual process RSS reported by system time",
+          "wall_seconds": 187.72050645807758
+        },
+        "prefix": {
+          "peak_rss_bytes": 171917312,
+          "rss_definition": "maximum individual process RSS reported by system time",
+          "wall_seconds": 139.48984858300537
+        },
+        "seal": {
+          "wall_seconds": 17.202450416982174
+        }
+      },
+      "stages": {
+        "index": {
+          "limits": {},
+          "maximum_sampled_worker_tree_bytes": 1426456576,
+          "tasks": 1,
+          "worker_wall_seconds": 586.1317680408247
+        },
+        "join": {
+          "limits": {},
+          "maximum_sampled_worker_tree_bytes": 1395064832,
+          "tasks": 200,
+          "worker_wall_seconds": 792.6861854251474
+        },
+        "nominate": {
+          "limits": {},
+          "maximum_sampled_worker_tree_bytes": 2823733248,
+          "tasks": 1,
+          "worker_wall_seconds": 493.03079087496735
+        },
+        "seed": {
+          "limits": {},
+          "maximum_sampled_worker_tree_bytes": 1046609920,
+          "tasks": 392,
+          "worker_wall_seconds": 2967.9810060875025
+        }
+      },
+      "local_stage_seconds": {
+        "search_seconds": 226.32702416437678,
+        "solve_seconds": 37.574641692917794,
+        "total_seconds": 1304.2284831388388,
+        "verify_seconds": 664.8438370951917
+      },
+      "report_wall_seconds": 8.475802666973323
+    }
+  },
+  "identical_index_columns": 12,
+  "identical_scientific_units": {
+    "join": 200,
+    "nominate": 1,
+    "seed": 392
+  },
+  "controls": {
+    "pass_checks": {
+      "one_runtime_source_set": true,
+      "all_receipts_bind_exact_raw_and_index": true,
+      "all_scientific_and_physical_checks": true,
+      "fixed_structure_invariant_both_seed_windows_and_join": true,
+      "fixed_depth_structure_increases_path_transitions": true,
+      "fixed_depth_phase_counts_track_branch_pairs": true,
+      "preregistration_verified": true
+    },
+    "cases": 10,
+    "source": "88d627e9b489450f3ff6a3ecf3b9823b33258b22281638830978d63a0c658fc8"
+  },
+  "artifacts": {
+    "full-a-v2/ERR14788594/report.json": "6ee3276e7a3ab63536d28aafecd887d32b7686564f7ebb7c36eebe48edfd16a5",
+    "full-b-v2/ERR14788594/report.json": "6ee3276e7a3ab63536d28aafecd887d32b7686564f7ebb7c36eebe48edfd16a5",
+    "full-a-v2/ERR14788594/resources.json": "d1f28bd728fb5d28d799985526c6a9e0f81fd2b5c3cb08574720608152b77e04",
+    "full-b-v2/ERR14788594/resources.json": "729d023b492f555d5a6e1b7662f51487390857872004f588bc9af99800b0cd79",
+    "full-a-v2/ERR14788594/nominate/all/nominations.jsonl.gz": "37c1f57b3501cecb728d137ceec31f41ca0233f037609f8d838892ef4bced593",
+    "acceptance/round2/full-a-reference-v3/grade.json": "7dcbde355ce718bf77674147b396359799ca051949d36407d2abd7098ddec8e9",
+    "acceptance/round2/full-a-reference-v3/scored-pairs.json": "3abd704e2260bfa7904bc27a03818239c477d41eb39f8ebcc1545b257f9eace1",
+    "acceptance/round2/full-a-reference-v3/historical-coverage.json": "f398e59a60afd6fbf9b27df7580a99f61298bc2a80f75a46c9479489e441fbd8",
+    "acceptance/round2/execution-freeze-v2.json": "ff2d2028c84a90e2397778bc8b4f490a1bfc8cb4aa59941be546871666b62b8a",
+    "acceptance/round2/protocol-v1.md": "db0427bc2c4ad8c6b5504d9b40d273cdbebabebd6ab66095db65dcbc707d6903",
+    "acceptance/round2/independent-manifest.json": "f0496416152a33a557e84b2f5cab5c2540c4dd83b466b682cdab4878bc5e3072",
+    "acceptance/round2/cold-comparison.json": "1090e12b6d2bd37a42a62e36ccde820787ef188175ccee658f7654c8e6574596",
+    "acceptance/round2/engineering-checks.json": "792587a96efdf7aef291e0a7837b53efe8e3a1d817260cdfe09086f41ffc2c16",
+    "acceptance/crash-recovery-v2/result.json": "350134cc409c6c0c8fb0b3906dceabe0c39300bcd92c5390c69ea32fe459f984",
+    "acceptance/round2/primary-resume.json": "3051192d8a21979ae825d329ff55f02e64bae3635b009237a18670dbbb6083d6",
+    "controls/acceptance-final-summary.json": "296f948764870d70767bad2802a160621056e32bc420b1cbc4b5fd68e23026a0",
+    "acceptance/round2/independent-index-identity.json": "5c5401afdf35e7c74e4d686d36982fc3d4add103da831025b97558e2eac8b936",
+    "acceptance/round2/regression-final.log": "e69f11f8a72b58565612baaabbd949070138b734a3437e3b5565bbcc199985ef",
+    "acceptance/round2/physical-id-expansion.json": "e85e29140bc7c89fc415474141cb505e541ea81a4cb4b1f9c18a4d9e10a21e77",
+    "acceptance/round2/phase-source-audit-v1/audit.json": "e0049dc0de988f6d474faf32d01641aa12784cd3773cc1b73478d86615cfa5ee",
+    "acceptance/ideal-replay.json": "ca3566713909d32569b899cca9053c28e8ee2a8a9f05632ad1521b2c989ce478"
+  },
+  "external_root": "/Volumes/Data/helixatlas_data/production_m4_594_v1",
+  "limits": [
+    "Revealed whole-library engineering replay with bounded seed scheduling. The search pool persists all included physical fragments. Other seed problems remain unexamined.",
+    "Seed density-axis controls repeat existing paired start, sequence and quality types. No proof of constant cost when structural choices or start/quality types increase.",
+    "Short-read placements remain conditional where genomes or physical copies are observationally equivalent. No independently blinded production prevalence or recall claims."
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "additional_direct_arm_checks": 3084,
+  "archive_root": "/Volumes/Data/helixatlas_data/shape_search_594_v1",
+  "candidate_local_seconds": 721.4076182499994,
+  "coordinates": {
+    "offset_filter.calls": 16650,
+    "offset_filter.candidate_offsets": 11840,
+    "offset_filter.exact_passes": 9808,
+    "offset_filter.original_offsets": 3746250,
+    "offset_filter.pruned_offsets": 3734410,
+    "paired_filter.cartesian_points": 298605,
+    "paired_filter.fallback_points": 298605,
+    "trunk_pair_filter.cartesian_points": 12685,
+    "trunk_pair_filter.fallback_points": 12685
+  },
+  "evidence_sha256": {
+    "controls/qualification-binding.json": "86b4eeab5763386d43519c7f50ab310957860cd1400c7c6a5008fe2d87e80962",
+    "historical-grade.json": "f336f31046eeacc464e2b804620df090245317e07f5ca1e4b67daf17f8d726a0",
+    "independent/qualify-v1/comparison.json": "81b22bb9d1340f9e1f57c4fbb47b8e165be1599cb29dca0f3bc6607c1eaf53f1",
+    "independent/qualify-v1/reference/qualification.json": "d1e0fb2626e029d924a444e74392ceb1469f05160e238d20e9a154689e5741be",
+    "independent/qualify-v1/resource-diagnosis.json": "ba552dc5dd5cb6d1fcb287db0a25027ba4269409357b39902fb86d8ed383c31e",
+    "paired-grade.json": "c25abc6a7e2681e7cbe62685d452b5a1f2d4d83ab901f6aab4d5b551dfa56546",
+    "protocol/acceptance.txt": "99fcc9f10dae61a751e5037f7ae621e4c40da2937e184ef6d3ce1398ace00acc",
+    "protocol/ideal-pe150.json": "420fd4a356198eed8c4aaef293604704b4578d9ebaa2ee57a5238ff658397963"
+  },
+  "fraction_saved_historical": 0.4295431017661189,
+  "fraction_saved_matched": 0.46363907128813653,
+  "historical_seconds": 1264.6137166251428,
+  "independent": {
+    "aborted_on_second_38mer_query": 13,
+    "comparison": {
+      "local": {
+        "shape-search": {
+          "joins": 3,
+          "mode": "shape-search",
+          "wall_seconds": 146.72286287508905,
+          "windows": 195,
+          "workers": 2
+        },
+        "shared": {
+          "joins": 3,
+          "mode": "shared",
+          "wall_seconds": 166.09655699995346,
+          "windows": 195,
+          "workers": 2
+        }
+      },
+      "local_saved_seconds": 19.373694124864414,
+      "local_savings_fraction": 0.116641154246622,
+      "qualification_sha256": "d1e0fb2626e029d924a444e74392ceb1469f05160e238d20e9a154689e5741be",
+      "scientific_differences": {
+        "pairs": 0,
+        "windows": 0
+      },
+      "status": "complete"
+    },
+    "reference_sites": {
+      "assayed": 62,
+      "shape-search": 0,
+      "shared": 0
+    },
+    "sample": "ERR14788630",
+    "scorable_seed_windows": 136,
+    "sparse_seed_windows": 13,
+    "status": "performance and parity measured; independent branch recall failed"
+  },
+  "joins": 200,
+  "matched_baseline_seconds": 1345.0040441658348,
+  "primary_accepted": true,
+  "raw_overlap_requests": [
+    141336094,
+    4593844
+  ],
+  "runtime_sha256": "e161e95b00904215a72bb38c604978dd89448f12533cc5f42a43e2d30ebc7ddb",
+  "sample": "ERR14788594",
+  "science": {
+    "all_pairs_have_origin": true,
+    "changed_legacy_pair_records": true,
+    "changed_origin_annotations": true,
+    "changes_to_window_evidence": true,
+    "enrollment": true,
+    "extra_pairs": true,
+    "extra_windows": true,
+    "logical_work": true,
+    "missing_pairs": true,
+    "missing_windows": true,
+    "molecule_count": true,
+    "projection": true,
+    "same_workload": true
+  },
+  "shape": {
+    "shape.proof_layouts_routed": 17856,
+    "shape.proof_pairs_confined_to_corridor": 392,
+    "shape.proof_pairs_reusing_positioned_route": 4801251,
+    "shape.proof_span_pairs": 4819499,
+    "shape.reused_positioned_routes": 42188,
+    "shape.route_junction_options": 113377,
+    "shape.route_junctions_excluded_by_flanks": 111535,
+    "shape.route_junctions_raw_verified": 1703,
+    "shape.route_raw_arm_checks": 3084
+  },
+  "target_fraction": 0.2,
+  "windows": 392,
+  "workers": 2
+}

@@ -1,0 +1,174 @@
+{
+  "ablation": {
+    "checked": 195,
+    "common_complete_differences": {},
+    "common_complete_matching_fields": {
+      "all_nonempty_oriented_path_placements": 176,
+      "allele_and_flank_owners": 176,
+      "base_coordinates": 176,
+      "directed_steps": 176,
+      "first_group_ids": 176,
+      "first_paired_sources": 176,
+      "frames": 176,
+      "layouts_by_physical_group": 176,
+      "quality_source_handles": 176,
+      "residual_remote_queries": 176,
+      "second_group_ids": 176,
+      "seed_skeleton": 176
+    },
+    "partitioned_seconds": 150.7026608339511,
+    "states": [
+      {
+        "count": 176,
+        "partitioned": "bounded_complete",
+        "unpartitioned": "bounded_complete"
+      },
+      {
+        "count": 19,
+        "partitioned": "resource_unresolved",
+        "unpartitioned": "resource_unresolved"
+      }
+    ],
+    "unpartitioned_seconds": 170.91706316685304
+  },
+  "all_calibrated": {
+    "candidate": 35,
+    "conditional": 8,
+    "reference_verified_both": 8,
+    "reference_verified_minor": 8
+  },
+  "all_original": {
+    "candidate": 37,
+    "conditional": 8,
+    "reference_verified_both": 8,
+    "reference_verified_minor": 8
+  },
+  "analysis_ready": 18780124,
+  "archive_root": "/Volumes/Data/helixatlas_data/retrieval_cloud_630_v1",
+  "calibrated_n": 60,
+  "complete": 176,
+  "conditional_branch_evidence": {
+    "contradicted": 231,
+    "reference_unresolved": 25,
+    "verified": 8
+  },
+  "evidence_sha256": {
+    "controls/qualification-v3-binding.json": "c97316d12280472e7ab8b0f0c0a40d8118cbe5f02f7be5302a9729f61d30d9e4",
+    "controls/qualification-v3-findings.md": "fe49a8dd8f7be9ef3a0c46ecc7053f248a7396af42586e30d7795bd00e742755",
+    "grade/findings-v3.md": "6fa0a974746233beb00af9b3199a61534896a90bf4aa5beaaf597b1f51758b43",
+    "grade/frozen/manifest.json": "c61428de07558d18f8f0277345ce095a4e79797dd4d33d8b591b9f33beed8c21",
+    "grade/run-v3-flank-origins.json": "069e979f13b1240c7bb09bfd0b127b7fc7c02dfbb1cb3afc9afffd6883b2d965",
+    "grade/run-v3-flanks/summary.json": "e78f8956b5dcd84a9f51eb0f68820da5a036de6a45eef56043def0b0bd519e62",
+    "grade/run-v3-lost-true-flanks.json": "5b5cae340df6d258f20e3a8b0b947bc5abea3cf1da982094d44726552396d3c2",
+    "grade/run-v3-seed-reach.json": "f3c928c99b630d51c01c5ccb0086478bafe1e169d5cde40d095a18f7c5fd53d4",
+    "grade/run-v3/summary.json": "1d5b099d752de29a33e74e243d55cc4a6170f61953a5da89c4d910bcb87f8949",
+    "partition-ablation.json": "c9d38d2f863a7e9eccfdaaa6b1ee0bcfd2095154154639b9af990153caec9543",
+    "protocol/acceptance.txt": "14081157dd72f3d65c570984569b2634abe2ad3f1dc4dc64523bade2737043a0",
+    "protocol/enrollment.json": "ac9f67350af3fd732fad0fd2189f26eb3ea712e546102de5c6fc16185cbe611f",
+    "protocol/paired-flank-policy.md": "a25da91346ed87e6fb641f5689e810e27d326a6044eeb5a2335a09aa65f20a6c",
+    "runtime-v3/implementation.json": "9340f14ecf3506b62ccad8ca97d16367023c4a08f032213ecee9e68cf63508f5"
+  },
+  "false_two_sided": {
+    "cross_contig_distance": "unknown",
+    "n_seed_windows": 1,
+    "n_sites": 7,
+    "n_wrong_physical": 22,
+    "other_reference_contigs": [
+      12,
+      10
+    ]
+  },
+  "first_run": {
+    "candidate": 34,
+    "conditional": 8,
+    "reference_verified_both": 8,
+    "reference_verified_minor": 8
+  },
+  "input_pairs": 21499978,
+  "original_n": 62,
+  "previous_verified_original": 0,
+  "primary": 192,
+  "reach": {
+    "all_62": {
+      "beyond_physical_seed_span": 46,
+      "inside_R1_only": 4,
+      "inside_R2_only": 3,
+      "inside_both_reads": 9
+    },
+    "calibrated_60": {
+      "beyond_physical_seed_span": 44,
+      "inside_R1_only": 4,
+      "inside_R2_only": 3,
+      "inside_both_reads": 9
+    },
+    "conditional_verified": {
+      "beyond_physical_seed_span": 1,
+      "inside_R1_only": 2,
+      "inside_both_reads": 5
+    },
+    "two_sided_verified": {
+      "inside_R1_only": 2,
+      "inside_both_reads": 1
+    }
+  },
+  "residual_retrieval_calibrated": {
+    "returned_but_not_correctly_registered": 21,
+    "second_scope_under_two_true_starts_per_allele": 31
+  },
+  "resource_unresolved": 19,
+  "sample": "ERR14788630",
+  "scope": "Previously revealed development library, reference adjudication after predictions; two-scope local conditional search. No global source, strain or genome qualification.",
+  "sequence_groups": 18205286,
+  "surveyable_windows": 136,
+  "target_windows": 13,
+  "target_windows_complete": 13,
+  "two_sided": {
+    "all_sites": {
+      "contradicted_physical_support": 7,
+      "not_qualified": 248,
+      "reference_unresolved": 6,
+      "verified": 3
+    },
+    "calibrated": {
+      "not_qualified": 57,
+      "verified": 3
+    },
+    "original": {
+      "not_qualified": 59,
+      "verified": 3
+    },
+    "transitions": [
+      {
+        "after": "contradicted_physical_support",
+        "before": "contradicted_support_for_biallelic_registration",
+        "sites": 7
+      },
+      {
+        "after": "not_qualified",
+        "before": "contradicted_support_for_biallelic_registration",
+        "sites": 224
+      },
+      {
+        "after": "not_qualified",
+        "before": "unresolved_with_possible_sufficient_unscorable_starts",
+        "sites": 19
+      },
+      {
+        "after": "reference_unresolved",
+        "before": "unresolved_with_possible_sufficient_unscorable_starts",
+        "sites": 6
+      },
+      {
+        "after": "not_qualified",
+        "before": "verified_at_least_two_alleles",
+        "sites": 5
+      },
+      {
+        "after": "verified",
+        "before": "verified_at_least_two_alleles",
+        "sites": 3
+      }
+    ]
+  },
+  "windows": 195
+}
