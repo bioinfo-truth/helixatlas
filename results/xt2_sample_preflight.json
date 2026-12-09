@@ -1,0 +1,35 @@
+{
+  "checks": [
+    {
+      "exit": 0,
+      "read_length": 150,
+      "seeds": 6
+    },
+    {
+      "exit": 0,
+      "passed": 29
+    },
+    {
+      "exit": 0,
+      "fixture_seed": 150137,
+      "passed": 6,
+      "sealed_fixture_scoring_read_only": true
+    },
+    {
+      "exit": 0,
+      "frozen_sample_count": 11
+    }
+  ],
+  "formal_measurement_runs": 0,
+  "formal_prediction_runs": 0,
+  "formal_reference_and_scoring_runs": 0,
+  "input_manifest_sha256": "2ba43559d7fa09f4022ead41182884ff2273dbae31b63a323209c811005a702a",
+  "raw_receipts": {
+    "fragment_ideal_validation.json": "03837a4cc2a4710ffc17543d9b4355231b350c678fcf835f31c7d38e7924b5f5",
+    "freeze-verify.json": "ef14b00bc28c7215e01c89516dd1abfc2f9493bef0e411a8433f76da3e366db4",
+    "prototype-pytest.txt": "f5e5644a57cca84028046d0424c8fe63f585ffadc77000e28c61d89a2f00de4e",
+    "sample-pytest-before-provenance-remap.txt": "96005411e8502bdffc3f1601d0f73692117f0c99d018ce97a8caf94d378cd4a7",
+    "sample-pytest.txt": "5024951361a4ed91999b0e369e58ff76e5d7d64ce09e84331b7cc11517576f30"
+  },
+  "scoring_commitment_sha256": "59bfc5b68b86d6f52950ff5e86ee910d6ea0631bdc67508e93373f6e56d8e509"
+}

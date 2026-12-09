@@ -1,0 +1,70 @@
+{
+  "delivery_pe150_mainline_regression": {
+    "exit_code": 0,
+    "read_length": 150,
+    "seeds": [
+      "12601",
+      "12602",
+      "12603",
+      "12604",
+      "12605",
+      "12606"
+    ],
+    "stderr_bytes": 0,
+    "stdout_bytes": 26977,
+    "stdout_sha256": "b7714df9a118b9b08d8710f85ff2823ea431cf2b32f1957ef9a6952b3829cd9e",
+    "wall_s": 13.07
+  },
+  "delivery_readonly_recheck": {
+    "exit_code": 0,
+    "external_wall_s": 4.255765601992607,
+    "prediction_and_measurement_invocations": 0,
+    "reference_and_stop_review_s": [
+      3.165951122995466,
+      0.03577766474336386,
+      0.03729593101888895,
+      0.0694308690726757,
+      0.021193173248320818,
+      0.08692875690758228,
+      0.08495706459507346,
+      0.024868037085980177,
+      0.02467495296150446,
+      0.11165589839220047,
+      0.0823446768335998
+    ],
+    "scorer_invocations": 1,
+    "scoring_seconds": 3.7576004518195987,
+    "stable_sha256": "7e296f26c71bced80eee8a1229aeb811d59eeaed23200979d76069b73e7288fa",
+    "stderr_bytes": 0,
+    "stdout_bytes": 394554,
+    "stdout_sha256": "f64fb5c76bad0c8616c4b377e2be4e1a09620bf7f6ba3e3107a909ab48459485"
+  },
+  "independent_formal_score": {
+    "exit_code": 0,
+    "external_wall_s": 4.2485170578584075,
+    "invocations": 1,
+    "reference_and_stop_review_s": [
+      3.1628956589847803,
+      0.03524717502295971,
+      0.0368432248942554,
+      0.06838352559134364,
+      0.020971301943063736,
+      0.08518090192228556,
+      0.08328409492969513,
+      0.024595843628048897,
+      0.0245326180011034,
+      0.10808971896767616,
+      0.08138190396130085
+    ],
+    "scoring_seconds": 3.743835562840104,
+    "stable_sha256": "7e296f26c71bced80eee8a1229aeb811d59eeaed23200979d76069b73e7288fa",
+    "stderr_bytes": 0,
+    "stdout_bytes": 394554,
+    "stdout_sha256": "109468d5209d2836001acbb1885942b6c0e8007b6e9592fc5df9b48db9d04051"
+  },
+  "issue": 141,
+  "original_score_sha256": "109468d5209d2836001acbb1885942b6c0e8007b6e9592fc5df9b48db9d04051",
+  "public_score_sha256": "b4c9939f29f770e01d0360b872161ef3f6b0c07cf5412289fe25a35d6d299c16",
+  "reference_source_sha256": "e17f714a164fc0c379decd2675d03618017fd76382d0b388ac264d0429819867",
+  "score_source_sha256": "f96a7c59b145470f78eca672398d4325860a1578527da3e1f00e207dce403f7d"
+}
