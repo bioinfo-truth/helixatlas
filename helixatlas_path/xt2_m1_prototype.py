@@ -1521,6 +1521,12 @@ def port_centroids_from_replay(
     }
 
 
+def _morphology_margin(ranked: Sequence[tuple[str, float]]) -> float | None:
+    if len(ranked) < 2:
+        return None
+    return (ranked[1][1] - ranked[0][1]) / max(1e-9, ranked[1][1])
+
+
 def predict_morphology_from_replay(
     target: Mapping[str, object],
     base: Prediction,
@@ -1528,28 +1534,61 @@ def predict_morphology_from_replay(
     centroids: dict[int, np.ndarray],
     config: PrototypeConfig,
 ) -> Prediction:
-    """D-only morphology on top of the same frozen base prediction."""
+    """D-only morphology on top of the same frozen base prediction.
+
+    Morphology can rank every candidate the common service returned.  It never
+    turns an unverified path into an assertion.  For a complete replay with one
+    verified class it can withhold that assertion when its own shape evidence
+    strongly prefers a candidate the common verification excluded; the verified
+    class and its placements are still reported, so the result is unresolved
+    rather than a competing assertion.  For a multi-class equivalence set it
+    records the shape preference but keeps every verified class and placement:
+    shape cannot remove an observationally equivalent alternative.
+    """
     target_base = target.get("base") or {}
     fragment = fragment_from_replay_target(target)
-    paths = {key: segments for key, segments in target_base.get("path_segments", {}).items()
-             if key in base.classes}
+    all_paths = {
+        key: segments for key, segments in target_base.get("path_segments", {}).items()
+        if segments
+    }
+    paths = {key: segments for key, segments in all_paths.items() if key in base.classes}
     trend, neighbors = cloud.paired_trend(fragment)
     ranked = _morphology_ranking(fragment, tuple(paths), paths, cloud, centroids, trend)
+    ranked_all = _morphology_ranking(
+        fragment, tuple(all_paths), all_paths, cloud, centroids, trend
+    )
     detail: dict[str, object] = {
         "ranking": [{"path": key, "port_distance": round(value, 6)} for key, value in ranked],
+        "ranking_all_candidates": [
+            {"path": key, "port_distance": round(value, 6)} for key, value in ranked_all
+        ],
         "paired_neighbor_fragments": neighbors,
         "paired_mean_vector": [round(float(value), 8) for value in trend],
     }
+    margin = _morphology_margin(ranked)
     preferred = None
     if ranked:
-        margin = ((ranked[1][1] - ranked[0][1]) / max(1e-9, ranked[1][1])
-                  if len(ranked) >= 2 else None)
         detail["preferred"] = ranked[0][0]
         detail["margin"] = round(margin, 6) if margin is not None else None
-        detail["preference_passes_margin"] = margin is not None and margin >= config.morphology_margin
+        detail["preference_passes_margin"] = (
+            margin is not None and margin >= config.morphology_margin
+        )
         if margin is None or detail["preference_passes_margin"]:
             preferred = ranked[0][0]
-    # Shape selects a proposed singleton. The frozen evidence adjudicates it:
+
+    margin_all = _morphology_margin(ranked_all)
+    shape_preferred_all = ranked_all[0][0] if ranked_all else None
+    shape_preference_passes = (
+        margin_all is not None and margin_all >= config.morphology_margin
+    )
+    detail["shape_preference"] = {
+        "preferred_candidate": shape_preferred_all,
+        "margin": round(margin_all, 6) if margin_all is not None else None,
+        "preference_passes_margin": shape_preference_passes,
+        "verified": shape_preferred_all in base.classes if shape_preferred_all else None,
+    }
+
+    # Shape selects a proposed singleton.  The frozen evidence adjudicates it:
     # a proposal is accepted only if it exactly accounts for the complete class.
     if preferred is None:
         verdict = "no_admissible_shape_proposal"
@@ -1557,19 +1596,215 @@ def predict_morphology_from_replay(
         verdict = "shape_proposal_corroborated"
     else:
         verdict = "shape_proposal_would_remove_compatible_paths"
+
+    # A unique verified class is the one case where shape has something to
+    # contradict: if its strongest preference is an unverified candidate, D
+    # withholds the assertion but keeps the verified class and placement.  This
+    # is a status decision, not a class replacement.
+    shape_conflict = bool(
+        len(base.classes) == 1
+        and preferred is not None
+        and shape_preferred_all is not None
+        and shape_preferred_all not in base.classes
+        and shape_preference_passes
+    )
+    if shape_conflict:
+        verdict = "shape_preference_outside_verified_class"
+    elif verdict == "shape_proposal_corroborated" and base.status != "asserted":
+        # A singleton in an incomplete or otherwise unresolved base does not
+        # license an assertion merely because shape agrees with it.
+        verdict = "verified_class_not_asserted"
+
+    corroborated = verdict == "shape_proposal_corroborated"
+    final_class = (
+        list(base.classes) if shape_conflict
+        else ([preferred] if corroborated else list(base.classes))
+    )
+    final_status = (
+        "unresolved" if shape_conflict
+        else ("asserted" if corroborated else base.status)
+    )
+    final_reason = (
+        "shape_preference_outside_verified_class" if shape_conflict
+        else (None if corroborated else base.unresolved_reason)
+    )
     detail["decision"] = {
         "proposed_class": [preferred] if preferred else [],
         "verified_class": list(base.classes),
         "verdict": verdict,
-        "final_class": [preferred] if verdict == "shape_proposal_corroborated" else list(base.classes),
-        "final_status": "asserted" if verdict == "shape_proposal_corroborated" else base.status,
+        "final_class": final_class,
+        "final_status": final_status,
+        "final_reason": final_reason,
+        "shape_preferred_candidate": shape_preferred_all,
+        "shape_conflict": shape_conflict,
         "asserted_on_morphology_alone": False,
     }
     resource = dict(base.resource)
     resource["morphology_candidates"] = len(ranked)
-    return Prediction(base.fragment_id, "D", detail["decision"]["final_status"],
-                      tuple(detail["decision"]["final_class"]), base.placements,
-                      base.local_segments, base.unresolved_reason, resource, detail)
+    resource["morphology_candidates_all"] = len(ranked_all)
+    return Prediction(base.fragment_id, "D", final_status, tuple(final_class),
+                      base.placements, base.local_segments, final_reason, resource, detail)
+
+
+def _control_ports(
+    path_segments: Mapping[str, Sequence[int]],
+    classes: Sequence[str],
+    centroids: Mapping[int, np.ndarray],
+) -> dict[str, int]:
+    """Pick one discovered discriminating port per class for a D-only swap."""
+    ports: dict[str, int] = {}
+    for key in classes:
+        segments = path_segments.get(key) or ()
+        discriminating = [
+            index for index in segments
+            if any(index not in (path_segments.get(other) or ()) for other in classes)
+        ]
+        available = [index for index in discriminating if index in centroids]
+        if available:
+            ports[key] = available[-1]
+    return ports
+
+
+def _control_decision(prediction: Prediction) -> dict[str, object]:
+    morphology = prediction.morphology or {}
+    return {
+        "status": prediction.status,
+        "class": list(prediction.classes),
+        "unresolved_reason": prediction.unresolved_reason,
+        "decision": morphology.get("decision"),
+        "shape_preference": morphology.get("shape_preference"),
+        "placements_sha256": canonical_sha256(
+            {key: [list(row) for row in rows] for key, rows in prediction.placements.items()}
+        ),
+    }
+
+
+def morphology_input_controls_from_replay(
+    targets: Sequence[Mapping[str, object]],
+    cloud: PointCloud,
+    centroids: dict[int, np.ndarray],
+    config: PrototypeConfig,
+) -> dict[str, object]:
+    """Positive and negative D-only shape-input controls on one frozen replay.
+
+    Both controls change only D's port coordinates and re-enter the same
+    ``predict_morphology_from_replay`` decision.  The positive case is a
+    complete replay with one verified class: one coordinate swap makes shape
+    prefer an unverified candidate, so D withholds its assertion while C keeps
+    the verified response.  The negative case is a verified equivalence set:
+    a strong shape preference flips under the same swap, but D keeps every
+    class and placement.  Neither control writes a label, truth or test switch.
+    """
+    positive = None
+    negative = None
+    for target in targets:
+        target_base = target.get("base") or {}
+        if target_base.get("status") != "ok":
+            continue
+        if not (target.get("response") or {}).get("complete"):
+            continue
+        path_segments = {
+            str(key): tuple(int(index) for index in segments)
+            for key, segments in (target_base.get("path_segments") or {}).items()
+        }
+        base = prediction_from_replay(target, "D", config)
+        before = predict_morphology_from_replay(target, base, cloud, centroids, config)
+
+        if positive is None and base.status == "asserted" and len(base.classes) == 1:
+            verified = base.classes[0]
+            ranking = (before.morphology or {}).get("ranking_all_candidates") or []
+            alternatives = [
+                str(row["path"]) for row in ranking
+                if str(row["path"]) != verified and str(row["path"]) in path_segments
+            ]
+            if before.status == "asserted" and alternatives:
+                alternative = alternatives[0]
+                pair_ports = _control_ports(
+                    path_segments, (verified, alternative), centroids
+                )
+                left = pair_ports.get(verified)
+                right = pair_ports.get(alternative)
+                if left is not None and right is not None and left != right:
+                    swapped = dict(centroids)
+                    swapped[left], swapped[right] = centroids[right], centroids[left]
+                    after = predict_morphology_from_replay(
+                        target, base, cloud, swapped, config
+                    )
+                    c_before = prediction_from_replay(target, "C", config).as_dict()
+                    c_after = prediction_from_replay(target, "C", config).as_dict()
+                    if (
+                        after.status == "unresolved"
+                        and after.classes == before.classes
+                        and after.morphology
+                        and after.morphology["shape_preference"]["preferred_candidate"] == alternative
+                    ):
+                        positive = {
+                            "target_id": str(target["target_id"]),
+                            "verified_class": list(base.classes),
+                            "alternative_candidate": alternative,
+                            "swapped_ports": [left, right],
+                            "before": _control_decision(before),
+                            "after": _control_decision(after),
+                            "d_status_changed": before.status != after.status,
+                            "d_class_unchanged": before.classes == after.classes,
+                            "d_placements_unchanged": (
+                                _control_decision(before)["placements_sha256"]
+                                == _control_decision(after)["placements_sha256"]
+                            ),
+                            "c_status_unchanged": c_before["status"] == c_after["status"],
+                            "c_prediction_sha256_before": canonical_sha256(c_before),
+                            "c_prediction_sha256_after": canonical_sha256(c_after),
+                            "c_prediction_unchanged": c_before == c_after,
+                        }
+
+        if negative is None and base.status == "set_asserted" and len(base.classes) >= 2:
+            classes = base.classes
+            ports = _control_ports(path_segments, classes, centroids)
+            available = [key for key in classes if key in ports]
+            if len(available) >= 2:
+                left, right = available[0], available[1]
+                if ports[left] != ports[right]:
+                    swapped = dict(centroids)
+                    swapped[ports[left]], swapped[ports[right]] = (
+                        centroids[ports[right]], centroids[ports[left]]
+                    )
+                    after = predict_morphology_from_replay(
+                        target, base, cloud, swapped, config
+                    )
+                    c_before = prediction_from_replay(target, "C", config).as_dict()
+                    c_after = prediction_from_replay(target, "C", config).as_dict()
+                    before_preference = (before.morphology or {}).get("shape_preference") or {}
+                    after_preference = (after.morphology or {}).get("shape_preference") or {}
+                    if (
+                        before_preference.get("preference_passes_margin")
+                        and after_preference.get("preference_passes_margin")
+                        and before_preference.get("preferred_candidate")
+                        != after_preference.get("preferred_candidate")
+                        and before.classes == after.classes == base.classes
+                        and before.status == after.status == base.status
+                        and _control_decision(before)["placements_sha256"]
+                        == _control_decision(after)["placements_sha256"]
+                    ):
+                        negative = {
+                            "target_id": str(target["target_id"]),
+                            "verified_class": list(base.classes),
+                            "swapped_ports": [ports[left], ports[right]],
+                            "before": _control_decision(before),
+                            "after": _control_decision(after),
+                            "d_status_unchanged": before.status == after.status,
+                            "d_class_unchanged": before.classes == after.classes,
+                            "d_placements_unchanged": (
+                                _control_decision(before)["placements_sha256"]
+                                == _control_decision(after)["placements_sha256"]
+                            ),
+                            "c_status_unchanged": c_before["status"] == c_after["status"],
+                            "c_prediction_sha256_before": canonical_sha256(c_before),
+                            "c_prediction_sha256_after": canonical_sha256(c_after),
+                            "c_prediction_unchanged": c_before == c_after,
+                        }
+        if positive is not None and negative is not None:
+            break
+    return {"positive": positive, "negative": negative}
 
 
 def coordinate_swap_control_from_replay(
@@ -1801,17 +2036,9 @@ def oracle_projection(reference: dict[str, tuple[str, ...]], graph: SegmentGraph
         "|".join(str(index) for index in group): sum(arms[index] for index in group)
         for group in groups
     }
-    values = sorted(grouped.values(), reverse=True)
-    pairings = []
-    if len(values) == 4:
-        pairings = [
-            {"A": values[0] + values[2], "B": values[1] + values[3]},
-            {"A": values[0] + values[3], "B": values[1] + values[2]},
-        ]
     return {
         "arm_counts": dict(sorted(arms.items())),
         "physical_arm_counts": grouped,
-        "pairings": pairings,
         "corridor": corridor,
         "note": (
             "the coupling between the two left and two right arms is not observed by any "

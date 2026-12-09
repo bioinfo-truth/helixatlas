@@ -48,6 +48,7 @@ from helixatlas_path.xt2_m1_prototype import (
     coordinate_swap_control_from_replay,
     fragment_from_replay_target,
     identifiability,
+    morphology_input_controls_from_replay,
     oracle_projection,
     port_centroids_from_replay,
     predict_morphology_from_replay,
@@ -216,6 +217,9 @@ def run_arm(replay_path: Path, view: str, out: Path, config: PrototypeConfig) ->
         payload["shape_config"] = config.shape_dict()
         payload["coordinate_swap_control"] = coordinate_swap_control_from_replay(
             targets, base_predictions, cloud, centroids
+        )
+        payload["morphology_input_controls"] = morphology_input_controls_from_replay(
+            targets, cloud, centroids, config
         )
     _json_write(out, payload)
     return payload
@@ -846,6 +850,7 @@ def run(
         )),
         "morphology_counterfactual": counterfactual,
         "coordinate_swap_control": control,
+        "morphology_input_controls": by_view["D"][0].get("morphology_input_controls", {}),
         "ambiguity_examples": ambiguity,
         "package_opens": sorted({
             path for wrapper in replay_wrappers
@@ -901,6 +906,36 @@ def _report(receipt: dict[str, object], summary: dict[str, object],
     checks = summary["checks"]
     replay = summary["replay"]
     shared = summary["shared_preprocessing"]
+    morphology_controls = summary.get("morphology_input_controls") or {}
+    positive_control = morphology_controls.get("positive")
+    negative_control = morphology_controls.get("negative")
+    if positive_control:
+        positive_text = (
+            f"单例端口交换诊断 `{positive_control['target_id']}`：交换 D 端口 "
+            f"{positive_control['swapped_ports']} 后，D 状态 "
+            f"{positive_control['before']['status']} → {positive_control['after']['status']}，"
+            f"类别与放置不变 {positive_control['d_class_unchanged']}/"
+            f"{positive_control['d_placements_unchanged']}，C 预测不变 "
+            f"{positive_control['c_prediction_unchanged']}。"
+        )
+    else:
+        positive_text = (
+            "本开发回放没有唯一验证类目标，单例端口交换诊断不适用；"
+            "无生物来源玩具回放的正常入口回归与接口诊断见 "
+            "`scripts/xt2_m1_attribution_control.py`。"
+        )
+    if negative_control:
+        negative_text = (
+            f"观测等价交换反例 `{negative_control['target_id']}`：交换端口 "
+            f"{negative_control['swapped_ports']} 前后形态首选 "
+            f"{negative_control['before']['shape_preference']['preferred_candidate']} → "
+            f"{negative_control['after']['shape_preference']['preferred_candidate']}，"
+            f"两次偏好均过阈值；D 保留全部 {len(negative_control['verified_class'])} 个类别与放置 "
+            f"{negative_control['d_class_unchanged']}/{negative_control['d_placements_unchanged']}，"
+            f"C 预测不变 {negative_control['c_prediction_unchanged']}。"
+        )
+    else:
+        negative_text = "本回放未找到可交换的观测等价反例。"
     rows = []
     for view in ("C", "D"):
         row = scores[view]
@@ -932,7 +967,12 @@ def _report(receipt: dict[str, object], summary: dict[str, object],
         f"- R1 `{receipt['inputs']['files']['synthetic/input/R1.fastq']['sha256']}`",
         f"- R2 `{receipt['inputs']['files']['synthetic/input/R2.fastq']['sha256']}`",
         f"- 版本：Python {receipt['versions']['python']}、numpy {receipt['versions']['numpy']}、"
-        f"提交 `{receipt['versions']['git_commit'][:12]}`；全部参数见 `{name}_input_receipt.json`",
+        f"HEAD `{receipt['versions']['git_commit'][:12]}`；工作树源码 "
+        + "、".join(
+            f"`{Path(key).name}` `{value[:12]}`"
+            for key, value in receipt['versions']['source_sha256'].items()
+        )
+        + f"；全部参数见 `{name}_input_receipt.json`",
         f"- 观测结构：{summary['structure']['segments']} 个非分支段、{summary['structure']['paths']} 条候选局部路径；"
         f"插入长度实测 {summary['geometry']['observed_min']}（{summary['geometry']['fragments_with_estimate']} 个片段），"
         f"冻结区间 {summary['geometry']['frozen_interval']}",
@@ -952,12 +992,11 @@ def _report(receipt: dict[str, object], summary: dict[str, object],
         "本包没有唯一可辨对象：每个可判片段只确定一条臂，另一侧仍自由。",
         "",
         "物理臂计数 " + "/".join(str(value) for value in projection["physical_arm_counts"].values())
-        + "；两种左右臂配对的模板计数为 "
-        + "、".join(f"{pair['A']}/{pair['B']}" for pair in projection["pairings"])
         + f"。包 README 公布的 {published['published']['A_unique']}/{published['published']['B_unique']}/"
-        f"{published['published']['both']} 与其中一种配对完全吻合，也与参考侧的 "
-        f"{published['reference']['observable_arm']}/{published['reference']['corridor']} 相比较。"
-        "这说明聚合数本身携带了生成侧的臂耦合，而读段没有。",
+        f"{published['published']['both']} 来自生成侧已知臂耦合的聚合投影，"
+        "不能由匿名读段恢复；参考侧的可判/走廊计数为 "
+        f"{published['reference']['observable_arm']}/{published['reference']['corridor']}。"
+        "该聚合数不进入逐对象评分。",
         "",
         f"D 在共享基础回放之上增加固定二维点云、局部切向与 `R1→R2` 向量趋势；"
         f"参考重建在 k=25 下得到 {summary['structure']['reference_paths']} 条路径，到算法图的映射覆盖 "
@@ -1036,6 +1075,11 @@ def _report(receipt: dict[str, object], summary: dict[str, object],
         f"D 的最终类别是否保持为 {summary['coordinate_swap_control'].get('d_class_unchanged')}。",
         f"- D 将形态首选作为收缩提议，按冻结核验中的完整相容集审查。逐目标 `morphology.decision` "
         f"记录拟议类别、完整核验类别、拒绝或采纳原因及最终状态。决定计数 {summary['shape_decisions']}。",
+        f"- {positive_text}",
+        f"- {negative_text}",
+        "- 判决边界：完整共同回放给出多个相容类时，形态只记录偏好，不能删除任一已核验类别或放置；"
+        "唯一验证类若被形态的强首选未验证候选反驳，D 保留该类与放置但把状态改为未决。"
+        "因此形态可以改变 D 的状态，但不会用形态单独制造类别断言。",
         f"- 无守卫的形态偏好：{summary['morphology_counterfactual']['preferred']}/{summary['objects']} 个对象出现超过阈值的偏好，"
         f"其中走廊内 {summary['morphology_counterfactual']['over_assert_opaque']} 个、集合可辨处 "
         f"{summary['morphology_counterfactual']['over_narrow_set']} 个；若直接断言即有 "
@@ -1094,8 +1138,12 @@ def _report(receipt: dict[str, object], summary: dict[str, object],
         f"- 按冻结目标层级，可判对象 {published['reference']['observable_arm']}/{summary['objects']}。"
         f"{published['reference']['corridor']} 个走廊对象保留相容等价类。",
         "- 源归属 A/B 在本包中不可匿名评分；包 README 的 347/332 是臂耦合已知时的投影。",
-        "- 这批数据上的完整核验已经确定相容类边界，形态无法凭投影消去仍相容的候选。"
-        "该开发样例只报告一个结构案例。",
+        "- 这批数据上的完整核验已经确定相容类边界；1200 个对象全部是多类等价集，"
+        "形态不能凭投影消去仍相容的候选，故 D 的类别/状态与 C 相同。零增益由观测等价和"
+        "判决边界共同决定，不是由「只在单例时采纳」的实现分支锁死。该开发样例只报告一个结构案例。",
+        "- 多类相容时，若某个判别段被该片段唯一观测到，另一类就不会通过精确放置核验；"
+        "因此形态删除多类中的任一类都会破坏观测等价。可安全展示的形态判决差异是唯一验证类"
+        "被未验证首选反驳时的状态撤回；单例状态边界由无生物来源玩具回放提供，开发回放记录等价反例。",
         "- 共享回放只含请求、响应与基础视图，不含 D 坐标；D 坐标只在 D 进程内计算。",
         "- 推断按 seed fragment 的两端锚点在共享段索引上扩展。窗口遇到未查邻接或超限时保留未决。"
         "独立搜索只比较同一局部候选空间的提议顺序，预算适用于送核的候选，局部目录另受路径上限约束。",

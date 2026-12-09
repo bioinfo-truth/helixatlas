@@ -22,8 +22,12 @@ from helixatlas_path.xt2_m1_prototype import (
     ReplayLimits,
     SegmentGraph,
     build_base_replay,
+    canonical_sha256,
     coordinate_swap_control,
+    fragment_from_replay_target,
     identifiability,
+    morphology_input_controls_from_replay,
+    port_centroids_from_replay,
     predict_common,
     predict_morphology,
     prediction_from_replay,
@@ -34,6 +38,12 @@ from helixatlas_path.xt2_m1_prototype import (
     summarize_transfer,
     verify_inputs,
     verify_replay,
+)
+from scripts.xt2_m1_attribution_control import (
+    EXPECTED_BATCH_TRANSITIONS,
+    TOY_CASE_ID,
+    build_toy_package,
+    run_normal_entry_regression,
 )
 
 
@@ -142,7 +152,7 @@ class ToyCase(unittest.TestCase):
                   for fragment in self.case.fragments[:20]]
         self.assertEqual(json.dumps(first, sort_keys=True), json.dumps(second, sort_keys=True))
 
-    def test_morphology_never_asserts_without_a_unique_class(self):
+    def test_morphology_keeps_a_multi_class_set_on_the_toy(self):
         cloud = PointCloud(self.case.fragments, self.config)
         centroids = cloud.port_centroids(self.graph, self.case.fragments)
         for fragment in self.case.fragments[:30]:
@@ -219,6 +229,150 @@ class ToyCase(unittest.TestCase):
             self.assertTrue(control["morphology_flipped"])
             self.assertTrue(control["d_class_unchanged"])
             self.assertEqual(control["c_prediction_sha256_before"], control["c_prediction_sha256_after"])
+
+
+class MorphologyAttributionControls(unittest.TestCase):
+    """Positive and negative D-only shape-input controls on one frozen replay."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.directory = tempfile.TemporaryDirectory()
+        cls.config = PrototypeConfig()
+        cls.package = build_toy_package(Path(cls.directory.name))
+        cls.case = verify_inputs(cls.package, cls.config)
+        cls.replay = build_base_replay(cls.case, cls.config)
+        verify_replay(cls.replay)
+        cls.targets = replay_projection(cls.replay, "D")["targets"]
+        cls.fragments = tuple(fragment_from_replay_target(target) for target in cls.targets)
+        cls.cloud = PointCloud(cls.fragments, cls.config)
+        cls.centroids = port_centroids_from_replay(cls.targets, cls.cloud)
+        cls.controls = morphology_input_controls_from_replay(
+            cls.targets, cls.cloud, cls.centroids, cls.config
+        )
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.directory.cleanup()
+
+    def test_positive_shape_swap_changes_only_d_status(self):
+        positive = self.controls["positive"]
+        self.assertIsNotNone(positive)
+        self.assertTrue(positive["d_status_changed"])
+        self.assertEqual(positive["before"]["status"], "asserted")
+        self.assertEqual(positive["after"]["status"], "unresolved")
+        self.assertTrue(positive["d_class_unchanged"])
+        self.assertTrue(positive["d_placements_unchanged"])
+        self.assertTrue(positive["c_prediction_unchanged"])
+        self.assertEqual(
+            positive["c_prediction_sha256_before"],
+            positive["c_prediction_sha256_after"],
+        )
+        self.assertEqual(
+            positive["after"]["decision"]["verdict"],
+            "shape_preference_outside_verified_class",
+        )
+        self.assertTrue(positive["after"]["decision"]["shape_conflict"])
+        self.assertFalse(
+            positive["after"]["decision"]["asserted_on_morphology_alone"]
+        )
+
+    def test_negative_strong_preference_keeps_every_class_and_placement(self):
+        negative = self.controls["negative"]
+        self.assertIsNotNone(negative)
+        before = negative["before"]["shape_preference"]
+        after = negative["after"]["shape_preference"]
+        self.assertTrue(before["preference_passes_margin"])
+        self.assertTrue(after["preference_passes_margin"])
+        self.assertNotEqual(before["preferred_candidate"], after["preferred_candidate"])
+        self.assertTrue(negative["d_status_unchanged"])
+        self.assertTrue(negative["d_class_unchanged"])
+        self.assertTrue(negative["d_placements_unchanged"])
+        self.assertTrue(negative["c_prediction_unchanged"])
+        self.assertEqual(len(negative["verified_class"]), 2)
+        self.assertEqual(
+            negative["after"]["decision"]["final_class"],
+            negative["verified_class"],
+        )
+
+    def test_controls_are_deterministic(self):
+        second = morphology_input_controls_from_replay(
+            self.targets, self.cloud, self.centroids, self.config
+        )
+        self.assertEqual(canonical_sha256(self.controls), canonical_sha256(second))
+        replay_again = build_base_replay(self.case, self.config)
+        self.assertEqual(
+            replay_again["hashes"]["replay_sha256"],
+            self.replay["hashes"]["replay_sha256"],
+        )
+
+
+class NormalEntryRegression(unittest.TestCase):
+    """The same frozen toy replay, consumed by both normal arms on raw coordinates."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.directory = tempfile.TemporaryDirectory()
+        cls.config = PrototypeConfig()
+        cls.package = build_toy_package(Path(cls.directory.name), seed=11)
+        cls.case = verify_inputs(cls.package, cls.config)
+        cls.replay = build_base_replay(cls.case, cls.config, case_id=TOY_CASE_ID)
+        cls.result = run_normal_entry_regression(cls.case, cls.replay, cls.config)
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.directory.cleanup()
+
+    def test_batch_transitions_match_the_frozen_160_targets(self):
+        batch = self.result["batch"]
+        self.assertEqual(batch["targets"], 160)
+        self.assertEqual(batch["transitions"], EXPECTED_BATCH_TRANSITIONS)
+        self.assertEqual(batch["C"]["status"], {"asserted": 64, "set_asserted": 96})
+        self.assertEqual(batch["D"]["status"],
+                         {"asserted": 46, "set_asserted": 96, "unresolved": 18})
+        self.assertTrue(batch["transitions_match"])
+
+    def test_example_is_scored_from_the_read_level_reference(self):
+        example = self.result["example"]
+        self.assertEqual(example["target_id"], "pair00002")
+        self.assertEqual(example["reference"]["class"], ["P0.2"])
+        self.assertEqual(example["reference"]["placements"], {"P0.2": [[211, 411, 350]]})
+        self.assertFalse(example["reference"]["request_truncated"])
+        self.assertTrue(example["reference"]["response_complete"])
+        enumeration = example["reference"]["read_enumeration"]
+        self.assertEqual(enumeration["P0.2"]["r1_offsets"], [211])
+        self.assertEqual(enumeration["P0.2"]["r2rc_offsets"], [411])
+        self.assertEqual(enumeration["P1.2"]["r1_offsets"], [])
+        self.assertEqual(enumeration["P1.2"]["r2rc_offsets"], [411])
+        self.assertEqual(example["C"]["status"], "asserted")
+        self.assertEqual(example["C"]["outcome"], "correct")
+        self.assertEqual(example["D"]["status"], "unresolved")
+        self.assertEqual(example["D"]["class"], ["P0.2"])
+        self.assertEqual(example["D"]["outcome"], "unresolved")
+        self.assertEqual(example["denominators"], {"C": 1, "D": 1})
+        self.assertEqual(example["transfer"]["lost_correct"], 1)
+        self.assertEqual(example["transfer"]["regressed_to_unresolved"], 1)
+        self.assertEqual(example["transfer"]["newly_correct"], 0)
+        self.assertEqual(example["transfer"]["introduced_errors"], 0)
+
+    def test_replay_case_and_verification_hashes_are_bound(self):
+        checks = self.result["checks"]
+        self.assertEqual(self.result["case_id"], TOY_CASE_ID)
+        self.assertEqual(self.replay["case_id"], TOY_CASE_ID)
+        self.assertEqual(checks["replay_sha256"], self.replay["hashes"]["replay_sha256"])
+        self.assertEqual(checks["request_sha256"], self.replay["hashes"]["request_sha256"])
+        self.assertEqual(checks["response_sha256"], self.replay["hashes"]["response_sha256"])
+        self.assertTrue(checks["targets_aligned"])
+        self.assertTrue(checks["case_id_aligned"])
+        self.assertTrue(checks["verification_hashes_match"])
+        self.assertTrue(checks["batch_class_and_placements_match"])
+        self.assertTrue(checks["class_and_placements_match"])
+        self.assertIn("no swap", self.result["coordinates"])
+
+    def test_normal_entry_is_deterministic_across_replays(self):
+        second_replay = build_base_replay(self.case, self.config, case_id=TOY_CASE_ID)
+        second = run_normal_entry_regression(self.case, second_replay, self.config)
+        self.assertEqual(canonical_sha256(self.result["batch"]), canonical_sha256(second["batch"]))
+        self.assertEqual(canonical_sha256(self.result["example"]), canonical_sha256(second["example"]))
 
 
 class InputVerification(unittest.TestCase):
