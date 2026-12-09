@@ -39,7 +39,7 @@ jobs:
         with:
           enable-cache: true
           cache-dependency-glob: uv.lock
-          python-version: "3.13"
+          python-version: "3.13.15"
 
       - name: Install locked dependencies
         run: uv sync --frozen
