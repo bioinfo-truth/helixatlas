@@ -1,0 +1,263 @@
+{
+  "case_id": "xt2-mvp-dev-v1",
+  "common_candidate_replay": {
+    "backend": {
+      "name": "fragment-local-segment-index",
+      "replaceable": true,
+      "temporary": true,
+      "version": "2"
+    },
+    "cache": {
+      "hit": false,
+      "key": null,
+      "mode": "disabled",
+      "semantics": "No cache: every cold-start replay generation computes each candidate request and verification response once from the frozen inputs. Nothing is reused across repeats or processes. The replay artifact is the only shared object; these fields make cache use explicit instead of implicit."
+    },
+    "limits": {
+      "max_candidates_per_target": 64,
+      "max_placements_per_candidate": 64
+    },
+    "replay_sha256": "28d76f8d78a3fe99a854086be6b1075634fbf3d6a1250a72b6411fbdc185def0",
+    "request_sha256": "d7491a4b9fb85e493f34d3b9951ad8d28ed620fb287cf41aafecb22abdcb5ee6",
+    "response_sha256": "e99ac03ca2534ada203677efac4dfc6ceee21dadacf85a1294d422f273a96544",
+    "schema": "xt2-m1-base-replay-v2",
+    "seed": 20261209,
+    "summary": {
+      "candidate_count": 4800,
+      "candidate_requests": 4800,
+      "complete_responses": 1200,
+      "failed_candidates": 0,
+      "incomplete_reasons": {},
+      "incomplete_responses": 0,
+      "missing_candidates": 0,
+      "targets": 1200,
+      "truncated_placements": 0,
+      "truncated_requests": 0,
+      "verified_placements": 3442
+    },
+    "target_order_sha256": "d0aa2cbe510a6ab808ca087c84f088c534254bfc54466bacc06c412cb41fe69d",
+    "targets": 1200
+  },
+  "config": {
+    "embedding_dim": 8192,
+    "embedding_kmer": 15,
+    "extension_segments": 2,
+    "insert_center": 350,
+    "insertion_tolerance": 25,
+    "k": 31,
+    "max_hypotheses": 64,
+    "max_paths": 64,
+    "morphology_margin": 0.05,
+    "neighbours": 10,
+    "projection_seed": 20261209,
+    "read_length": 150
+  },
+  "evaluator_read": false,
+  "geometry": {
+    "fragments_with_estimate": 983,
+    "frozen_interval": [
+      325,
+      375
+    ],
+    "method": "insert lengths observed inside single non-branching segments",
+    "observed_max": 350,
+    "observed_min": 350,
+    "observed_values": [
+      350
+    ],
+    "orientation": "R1 upstream, R2 reverse-complemented downstream",
+    "tolerance": 25
+  },
+  "inputs": {
+    "files": {
+      "synthetic/input/R1.fastq": {
+        "bytes": 380400,
+        "sha256": "3597f73b7c6efffc82c68d7443db2b5848f43f8915550e6cab42ad97c02a4477"
+      },
+      "synthetic/input/R2.fastq": {
+        "bytes": 380400,
+        "sha256": "ac2e9526845ab50cb2e7f8fb7595d5f326952c01129de413985e8ba973fd895c"
+      }
+    },
+    "fragment_count": 1200,
+    "fragment_id_policy": "opaque identifier as delivered; order preserved",
+    "identical_pair_replays": 0,
+    "pairing": "one R1 and one R2 per fragment identifier, mate suffixes verified",
+    "quality_characters": "I",
+    "quality_encoding": "Sanger/Phred+33",
+    "read_lengths": [
+      150
+    ]
+  },
+  "measured_compatibility": {
+    "fragment_count": 1000,
+    "note": "no inference, no classification and no labelling of measured reads",
+    "read_lengths": [
+      [
+        134,
+        143
+      ],
+      [
+        139,
+        150
+      ],
+      [
+        140,
+        143
+      ],
+      [
+        141,
+        146
+      ],
+      [
+        141,
+        150
+      ],
+      [
+        142,
+        146
+      ],
+      [
+        143,
+        144
+      ],
+      [
+        143,
+        146
+      ],
+      [
+        143,
+        150
+      ],
+      [
+        144,
+        137
+      ],
+      [
+        145,
+        116
+      ],
+      [
+        145,
+        139
+      ],
+      [
+        146,
+        150
+      ],
+      [
+        150,
+        50
+      ],
+      [
+        150,
+        104
+      ],
+      [
+        150,
+        113
+      ],
+      [
+        150,
+        118
+      ],
+      [
+        150,
+        120
+      ],
+      [
+        150,
+        123
+      ],
+      [
+        150,
+        129
+      ],
+      [
+        150,
+        130
+      ],
+      [
+        150,
+        131
+      ],
+      [
+        150,
+        132
+      ],
+      [
+        150,
+        133
+      ],
+      [
+        150,
+        134
+      ],
+      [
+        150,
+        135
+      ],
+      [
+        150,
+        137
+      ],
+      [
+        150,
+        138
+      ],
+      [
+        150,
+        139
+      ],
+      [
+        150,
+        140
+      ],
+      [
+        150,
+        141
+      ],
+      [
+        150,
+        142
+      ],
+      [
+        150,
+        143
+      ],
+      [
+        150,
+        144
+      ],
+      [
+        150,
+        145
+      ],
+      [
+        150,
+        146
+      ],
+      [
+        150,
+        149
+      ],
+      [
+        150,
+        150
+      ]
+    ],
+    "status": "compatibility-only"
+  },
+  "note": "inference consumes only synthetic/input; one finite, shape-independent candidate request and complete verification response are frozen per cold-start replay before either arm decides. Both arms consume that same replay. The reference below is reconstructed from the same reads and cross-checked against the aggregate counts published in the package README.",
+  "package": "mvp-dev-v1",
+  "versions": {
+    "git_commit": "fb7025a730cea519238c8c94309e8ccd96209b83",
+    "numpy": "2.4.6",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "python": "3.13.15",
+    "source_sha256": {
+      "helixatlas_path/xt2_m1_prototype.py": "9f1e5f7d56c48454921d2dbb1cfbbfab6d58c35fc6f300e08f9d3f158cd8055c",
+      "scripts/xt2_m1_dev_prototype.py": "4afb2aace17c9ab454bf5d07ee0c18f2094198a31cee1326fdb1d2fe03741c39"
+    }
+  }
+}
