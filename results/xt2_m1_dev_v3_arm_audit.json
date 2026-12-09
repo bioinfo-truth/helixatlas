@@ -1,0 +1,28 @@
+{
+  "C": {
+    "package_opens": [],
+    "unexpected": []
+  },
+  "D": {
+    "package_opens": [],
+    "unexpected": []
+  },
+  "replay": {
+    "repeat1": {
+      "package_opens": [
+        "SHA256SUMS",
+        "synthetic/input/R1.fastq",
+        "synthetic/input/R2.fastq"
+      ],
+      "unexpected": []
+    },
+    "repeat2": {
+      "package_opens": [
+        "SHA256SUMS",
+        "synthetic/input/R1.fastq",
+        "synthetic/input/R2.fastq"
+      ],
+      "unexpected": []
+    }
+  }
+}

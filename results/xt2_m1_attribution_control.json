@@ -1,0 +1,949 @@
+{
+  "C_D_status_or_class_differences": [
+    {
+      "C": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "asserted"
+      },
+      "D": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "unresolved"
+      },
+      "target_id": "pair00002"
+    },
+    {
+      "C": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "asserted"
+      },
+      "D": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "unresolved"
+      },
+      "target_id": "pair00008"
+    },
+    {
+      "C": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "asserted"
+      },
+      "D": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "unresolved"
+      },
+      "target_id": "pair00009"
+    },
+    {
+      "C": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "asserted"
+      },
+      "D": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "unresolved"
+      },
+      "target_id": "pair00010"
+    },
+    {
+      "C": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "asserted"
+      },
+      "D": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "unresolved"
+      },
+      "target_id": "pair00011"
+    },
+    {
+      "C": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "asserted"
+      },
+      "D": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "unresolved"
+      },
+      "target_id": "pair00013"
+    },
+    {
+      "C": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "asserted"
+      },
+      "D": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "unresolved"
+      },
+      "target_id": "pair00020"
+    },
+    {
+      "C": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "asserted"
+      },
+      "D": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "unresolved"
+      },
+      "target_id": "pair00023"
+    },
+    {
+      "C": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "asserted"
+      },
+      "D": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "unresolved"
+      },
+      "target_id": "pair00025"
+    },
+    {
+      "C": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "asserted"
+      },
+      "D": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "unresolved"
+      },
+      "target_id": "pair00033"
+    },
+    {
+      "C": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "asserted"
+      },
+      "D": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "unresolved"
+      },
+      "target_id": "pair00038"
+    },
+    {
+      "C": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "asserted"
+      },
+      "D": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "unresolved"
+      },
+      "target_id": "pair00046"
+    },
+    {
+      "C": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "asserted"
+      },
+      "D": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "unresolved"
+      },
+      "target_id": "pair00051"
+    },
+    {
+      "C": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "asserted"
+      },
+      "D": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "unresolved"
+      },
+      "target_id": "pair00059"
+    },
+    {
+      "C": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "asserted"
+      },
+      "D": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "unresolved"
+      },
+      "target_id": "pair00070"
+    },
+    {
+      "C": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "asserted"
+      },
+      "D": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "unresolved"
+      },
+      "target_id": "pair00071"
+    },
+    {
+      "C": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "asserted"
+      },
+      "D": {
+        "class": [
+          "P0.2"
+        ],
+        "status": "unresolved"
+      },
+      "target_id": "pair00078"
+    },
+    {
+      "C": {
+        "class": [
+          "P1.2"
+        ],
+        "status": "asserted"
+      },
+      "D": {
+        "class": [
+          "P1.2"
+        ],
+        "status": "unresolved"
+      },
+      "target_id": "pair00115"
+    }
+  ],
+  "case_id": "xt2-m1-attribution-toy-v1",
+  "config": {
+    "embedding_dim": 8192,
+    "embedding_kmer": 15,
+    "extension_segments": 2,
+    "insert_center": 350,
+    "insertion_tolerance": 25,
+    "k": 31,
+    "max_hypotheses": 64,
+    "max_paths": 64,
+    "morphology_margin": 0.05,
+    "neighbours": 10,
+    "projection_seed": 20261209,
+    "read_length": 150
+  },
+  "control_summary": {
+    "negative": {
+      "after_preference": {
+        "margin": 0.310812,
+        "preference_passes_margin": true,
+        "preferred_candidate": "P0.2",
+        "verified": true
+      },
+      "before_preference": {
+        "margin": 0.310812,
+        "preference_passes_margin": true,
+        "preferred_candidate": "P1.2",
+        "verified": true
+      },
+      "c_prediction_unchanged": true,
+      "d_class_unchanged": true,
+      "d_placements_unchanged": true,
+      "d_status_unchanged": true,
+      "target_id": "pair00003",
+      "verified_class": [
+        "P0.2",
+        "P1.2"
+      ]
+    },
+    "negative_present": true,
+    "positive": {
+      "after_status": "unresolved",
+      "c_prediction_unchanged": true,
+      "d_class_unchanged": true,
+      "d_placements_unchanged": true,
+      "d_status_changed": true,
+      "target_id": "pair00001",
+      "verified_class": [
+        "P0.2"
+      ]
+    },
+    "positive_present": true
+  },
+  "controls": {
+    "negative": {
+      "after": {
+        "class": [
+          "P0.2",
+          "P1.2"
+        ],
+        "decision": {
+          "asserted_on_morphology_alone": false,
+          "final_class": [
+            "P0.2",
+            "P1.2"
+          ],
+          "final_reason": "multiple_observed_compatible_paths",
+          "final_status": "set_asserted",
+          "proposed_class": [
+            "P0.2"
+          ],
+          "shape_conflict": false,
+          "shape_preferred_candidate": "P0.2",
+          "verdict": "shape_proposal_would_remove_compatible_paths",
+          "verified_class": [
+            "P0.2",
+            "P1.2"
+          ]
+        },
+        "placements_sha256": "e0659f423787977188176ba74acd7d52f2738c9446327bf52712ba7aaf88a822",
+        "shape_preference": {
+          "margin": 0.310812,
+          "preference_passes_margin": true,
+          "preferred_candidate": "P0.2",
+          "verified": true
+        },
+        "status": "set_asserted",
+        "unresolved_reason": "multiple_observed_compatible_paths"
+      },
+      "before": {
+        "class": [
+          "P0.2",
+          "P1.2"
+        ],
+        "decision": {
+          "asserted_on_morphology_alone": false,
+          "final_class": [
+            "P0.2",
+            "P1.2"
+          ],
+          "final_reason": "multiple_observed_compatible_paths",
+          "final_status": "set_asserted",
+          "proposed_class": [
+            "P1.2"
+          ],
+          "shape_conflict": false,
+          "shape_preferred_candidate": "P1.2",
+          "verdict": "shape_proposal_would_remove_compatible_paths",
+          "verified_class": [
+            "P0.2",
+            "P1.2"
+          ]
+        },
+        "placements_sha256": "e0659f423787977188176ba74acd7d52f2738c9446327bf52712ba7aaf88a822",
+        "shape_preference": {
+          "margin": 0.310812,
+          "preference_passes_margin": true,
+          "preferred_candidate": "P1.2",
+          "verified": true
+        },
+        "status": "set_asserted",
+        "unresolved_reason": "multiple_observed_compatible_paths"
+      },
+      "c_prediction_sha256_after": "fddee60f9a636c84e82796c822d93426836970239f3816d32859880d3ac6004e",
+      "c_prediction_sha256_before": "fddee60f9a636c84e82796c822d93426836970239f3816d32859880d3ac6004e",
+      "c_prediction_unchanged": true,
+      "c_status_unchanged": true,
+      "d_class_unchanged": true,
+      "d_placements_unchanged": true,
+      "d_status_unchanged": true,
+      "swapped_ports": [
+        0,
+        1
+      ],
+      "target_id": "pair00003",
+      "verified_class": [
+        "P0.2",
+        "P1.2"
+      ]
+    },
+    "positive": {
+      "after": {
+        "class": [
+          "P0.2"
+        ],
+        "decision": {
+          "asserted_on_morphology_alone": false,
+          "final_class": [
+            "P0.2"
+          ],
+          "final_reason": "shape_preference_outside_verified_class",
+          "final_status": "unresolved",
+          "proposed_class": [
+            "P0.2"
+          ],
+          "shape_conflict": true,
+          "shape_preferred_candidate": "P1.2",
+          "verdict": "shape_preference_outside_verified_class",
+          "verified_class": [
+            "P0.2"
+          ]
+        },
+        "placements_sha256": "1976e6f69f386a6974c5683d0de9d1ef67f5255af634fa2378cde931e6a78ab7",
+        "shape_preference": {
+          "margin": 0.639603,
+          "preference_passes_margin": true,
+          "preferred_candidate": "P1.2",
+          "verified": false
+        },
+        "status": "unresolved",
+        "unresolved_reason": "shape_preference_outside_verified_class"
+      },
+      "alternative_candidate": "P1.2",
+      "before": {
+        "class": [
+          "P0.2"
+        ],
+        "decision": {
+          "asserted_on_morphology_alone": false,
+          "final_class": [
+            "P0.2"
+          ],
+          "final_reason": null,
+          "final_status": "asserted",
+          "proposed_class": [
+            "P0.2"
+          ],
+          "shape_conflict": false,
+          "shape_preferred_candidate": "P0.2",
+          "verdict": "shape_proposal_corroborated",
+          "verified_class": [
+            "P0.2"
+          ]
+        },
+        "placements_sha256": "1976e6f69f386a6974c5683d0de9d1ef67f5255af634fa2378cde931e6a78ab7",
+        "shape_preference": {
+          "margin": 0.639603,
+          "preference_passes_margin": true,
+          "preferred_candidate": "P0.2",
+          "verified": true
+        },
+        "status": "asserted",
+        "unresolved_reason": null
+      },
+      "c_prediction_sha256_after": "769943ab98a322a147109668a55b88b6be8d04b1094417cd0f90176d68ab34b6",
+      "c_prediction_sha256_before": "769943ab98a322a147109668a55b88b6be8d04b1094417cd0f90176d68ab34b6",
+      "c_prediction_unchanged": true,
+      "c_status_unchanged": true,
+      "d_class_unchanged": true,
+      "d_placements_unchanged": true,
+      "d_status_changed": true,
+      "swapped_ports": [
+        0,
+        1
+      ],
+      "target_id": "pair00001",
+      "verified_class": [
+        "P0.2"
+      ]
+    }
+  },
+  "counts": {
+    "C": {
+      "class_sizes": {
+        "1": 64,
+        "2": 96
+      },
+      "status": {
+        "asserted": 64,
+        "set_asserted": 96
+      },
+      "targets": 160
+    },
+    "D": {
+      "class_sizes": {
+        "1": 64,
+        "2": 96
+      },
+      "status": {
+        "asserted": 46,
+        "set_asserted": 96,
+        "unresolved": 18
+      },
+      "targets": 160
+    }
+  },
+  "determinism": {
+    "C_prediction_hash_equal": true,
+    "D_prediction_hash_equal": true,
+    "cold_starts": 2,
+    "control_hash_equal": true,
+    "control_sha256_values": [
+      "a4dcedfde8426e31cdf70e23fb1a9106db2bd929ae36a2952e5f157c0381a06c",
+      "a4dcedfde8426e31cdf70e23fb1a9106db2bd929ae36a2952e5f157c0381a06c"
+    ],
+    "prediction_sha256_values": [
+      {
+        "C": "ed1740d815089a781055232f1c2ec7db89833ea194eb473518d9dcaaf0f21ea1",
+        "D": "c3ff44ef28674c02b7a202cf50c0c70714119d405ac11171a9d9a4d6a22d1e25"
+      },
+      {
+        "C": "ed1740d815089a781055232f1c2ec7db89833ea194eb473518d9dcaaf0f21ea1",
+        "D": "c3ff44ef28674c02b7a202cf50c0c70714119d405ac11171a9d9a4d6a22d1e25"
+      }
+    ],
+    "replay_hash_equal": true,
+    "replay_sha256_values": [
+      "d261aeb79ba26e758ba75c57366fcc32d06826f7612c93eca1be754313cb2b40",
+      "d261aeb79ba26e758ba75c57366fcc32d06826f7612c93eca1be754313cb2b40"
+    ]
+  },
+  "normal_entry": {
+    "batch": {
+      "C": {
+        "class_sizes": {
+          "1": 64,
+          "2": 96
+        },
+        "status": {
+          "asserted": 64,
+          "set_asserted": 96
+        },
+        "targets": 160
+      },
+      "D": {
+        "class_sizes": {
+          "1": 64,
+          "2": 96
+        },
+        "status": {
+          "asserted": 46,
+          "set_asserted": 96,
+          "unresolved": 18
+        },
+        "targets": 160
+      },
+      "expected_transitions": {
+        "asserted:1->asserted:1": 46,
+        "asserted:1->unresolved:1": 18,
+        "set_asserted:2->set_asserted:2": 96
+      },
+      "targets": 160,
+      "transitions": {
+        "asserted:1->asserted:1": 46,
+        "asserted:1->unresolved:1": 18,
+        "set_asserted:2->set_asserted:2": 96
+      },
+      "transitions_match": true
+    },
+    "case_id": "xt2-m1-attribution-toy-v1",
+    "checks": {
+      "C_consumed_sha256": "4aaac110c794c6189f8eee6ae7af201cd68f306e418539524d56781d100db862",
+      "C_prediction_sha256": "920b3a50ba1d6e5b4283aa0ca65a25638f6c64782459477a62136c75b6c941aa",
+      "D_consumed_sha256": "aa5dbe1410a469da7dcfd60853a899d709b7bf14f688202711dceb9cf54c7751",
+      "D_prediction_sha256": "f79024b469cd04544f03fc3e3fda68f1deb7d30460825c114a8583884929480a",
+      "batch_class_and_placements_match": true,
+      "case_id_aligned": true,
+      "class_and_placements_match": true,
+      "example_verification_sha256": "b8fd8751914f2daaf0ea015c1afe93fca4189c1d5fe374e4b3e43349081b9934",
+      "replay_sha256": "d261aeb79ba26e758ba75c57366fcc32d06826f7612c93eca1be754313cb2b40",
+      "request_sha256": "b544cdfc1bf365f16c720b95fbc1ca69f8a942deb09aeb49f30205c98b535445",
+      "response_sha256": "a250c1a3e4124016e483939f97065af6b38f5b47a535d79b307f5dd48a32696c",
+      "targets_aligned": true,
+      "verification_hashes_match": true
+    },
+    "coordinates": "original coordinates; no swap, no mock, no threshold change",
+    "determinism": {
+      "batch_hash_equal": true,
+      "batch_sha256_values": [
+        "0da642738ccb4c3076998a97d97bd5ae21fda2ec9d2b2b3b0f46750ea519f56e",
+        "0da642738ccb4c3076998a97d97bd5ae21fda2ec9d2b2b3b0f46750ea519f56e"
+      ],
+      "example_hash_equal": true,
+      "example_sha256_values": [
+        "24d71b659113169707acf6bdc125301cddf458b5eb7d9039c2bffe4c48dbdec5",
+        "24d71b659113169707acf6bdc125301cddf458b5eb7d9039c2bffe4c48dbdec5"
+      ],
+      "replays": 2
+    },
+    "diagnostics_excluded_from_scoring": "run_arm also emits its standard coordinate-swap controls as diagnostics; they are not used to build, select or modify the scored predictions",
+    "entry": "scripts.xt2_m1_dev_prototype.run_arm for both C and D; replay written to disk and read back",
+    "example": {
+      "C": {
+        "class": [
+          "P0.2"
+        ],
+        "outcome": "correct",
+        "placements": {
+          "P0.2": [
+            {
+              "insert": 350,
+              "r1_offset": 211,
+              "r2_offset": 411
+            }
+          ]
+        },
+        "status": "asserted"
+      },
+      "D": {
+        "asserted_on_morphology_alone": false,
+        "class": [
+          "P0.2"
+        ],
+        "outcome": "unresolved",
+        "placements": {
+          "P0.2": [
+            {
+              "insert": 350,
+              "r1_offset": 211,
+              "r2_offset": 411
+            }
+          ]
+        },
+        "shape_preferred_candidate": "P1.2",
+        "status": "unresolved",
+        "verdict": "shape_preference_outside_verified_class"
+      },
+      "denominators": {
+        "C": 1,
+        "D": 1
+      },
+      "reference": {
+        "case_id": "xt2-m1-attribution-toy-v1",
+        "class": [
+          "P0.2"
+        ],
+        "label": "unique",
+        "placements": {
+          "P0.2": [
+            [
+              211,
+              411,
+              350
+            ]
+          ]
+        },
+        "policy": "exact substring search inside the frozen request window; R1 upstream of the R2 reverse complement; insert inside the frozen interval",
+        "read_enumeration": {
+          "P0.2": {
+            "legal_placements": [
+              [
+                211,
+                411,
+                350
+              ]
+            ],
+            "r1_offsets": [
+              211
+            ],
+            "r2rc_offsets": [
+              411
+            ]
+          },
+          "P1.2": {
+            "legal_placements": [],
+            "r1_offsets": [],
+            "r2rc_offsets": [
+              411
+            ]
+          }
+        },
+        "request_truncated": false,
+        "response_complete": true
+      },
+      "scores": {
+        "C": {
+          "accuracy": 1.0,
+          "breakdown": {
+            "abstained_opaque": 0,
+            "correct_set": 0,
+            "correct_unique": 1,
+            "unresolved_duplicate_prediction": 0,
+            "unresolved_empty_answer": 0,
+            "unresolved_missing_prediction": 0,
+            "unresolved_not_converged": 0,
+            "unresolved_resource_limit": 0,
+            "wrong_class": 0,
+            "wrong_over_assertion": 0,
+            "wrong_unique": 0
+          },
+          "by_label": {
+            "unique": {
+              "correct": 1,
+              "objects": 1,
+              "unresolved": 0,
+              "wrong": 0
+            }
+          },
+          "correct": 1,
+          "denominator": 1,
+          "errors": [],
+          "id_checks": {
+            "duplicate": [],
+            "foreign_case": [],
+            "ledger_targets": 1,
+            "matched": 1,
+            "missing": [],
+            "ok": true,
+            "prediction_rows": 1,
+            "unknown": []
+          },
+          "insufficient": 0,
+          "insufficient_denominator": 0,
+          "insufficient_objects": [],
+          "outcomes": {
+            "pair00002": "correct"
+          },
+          "scorable_accuracy": 1.0,
+          "scorable_denominator": 1,
+          "unresolved": 0,
+          "unresolved_objects": [],
+          "wrong": 0
+        },
+        "D": {
+          "accuracy": 0.0,
+          "breakdown": {
+            "abstained_opaque": 0,
+            "correct_set": 0,
+            "correct_unique": 0,
+            "unresolved_duplicate_prediction": 0,
+            "unresolved_empty_answer": 0,
+            "unresolved_missing_prediction": 0,
+            "unresolved_not_converged": 1,
+            "unresolved_resource_limit": 0,
+            "wrong_class": 0,
+            "wrong_over_assertion": 0,
+            "wrong_unique": 0
+          },
+          "by_label": {
+            "unique": {
+              "correct": 0,
+              "objects": 1,
+              "unresolved": 1,
+              "wrong": 0
+            }
+          },
+          "correct": 0,
+          "denominator": 1,
+          "errors": [],
+          "id_checks": {
+            "duplicate": [],
+            "foreign_case": [],
+            "ledger_targets": 1,
+            "matched": 1,
+            "missing": [],
+            "ok": true,
+            "prediction_rows": 1,
+            "unknown": []
+          },
+          "insufficient": 0,
+          "insufficient_denominator": 0,
+          "insufficient_objects": [],
+          "outcomes": {
+            "pair00002": "unresolved"
+          },
+          "scorable_accuracy": 0.0,
+          "scorable_denominator": 1,
+          "unresolved": 1,
+          "unresolved_objects": [
+            {
+              "fragment_id": "pair00002",
+              "kind": "unresolved_not_converged",
+              "predicted": [
+                "P0.2"
+              ],
+              "reason": "shape_preference_outside_verified_class",
+              "reference": [
+                "P0.2"
+              ],
+              "status": "unresolved"
+            }
+          ],
+          "wrong": 0
+        }
+      },
+      "target_id": "pair00002",
+      "transfer": {
+        "introduced_error_ids": [],
+        "introduced_errors": 0,
+        "lost_correct": 1,
+        "lost_correct_ids": [
+          "pair00002"
+        ],
+        "newly_correct": 0,
+        "newly_correct_ids": [],
+        "regressed_to_unresolved": 1,
+        "regressed_to_unresolved_ids": [
+          "pair00002"
+        ],
+        "transitions": {
+          "correct->unresolved": 1
+        }
+      }
+    },
+    "schema": "xt2-m1-attribution-normal-entry-v1"
+  },
+  "replay": {
+    "consumption": {
+      "C": {
+        "fields": [
+          "schema",
+          "case_id",
+          "seed",
+          "config",
+          "target_id",
+          "request.status",
+          "request.local_segments",
+          "request.error.type",
+          "response.status",
+          "response.complete",
+          "response.classes",
+          "response.examined",
+          "response.verified_placements",
+          "response.truncated",
+          "response.incomplete_reasons",
+          "response.candidates.path",
+          "response.candidates.status",
+          "response.candidates.placements"
+        ],
+        "sha256": "4aaac110c794c6189f8eee6ae7af201cd68f306e418539524d56781d100db862"
+      },
+      "D": {
+        "fields": [
+          "schema",
+          "case_id",
+          "seed",
+          "config",
+          "target_id",
+          "request.status",
+          "request.local_segments",
+          "request.error.type",
+          "response.status",
+          "response.complete",
+          "response.classes",
+          "response.examined",
+          "response.verified_placements",
+          "response.truncated",
+          "response.incomplete_reasons",
+          "response.candidates.path",
+          "response.candidates.status",
+          "response.candidates.placements",
+          "fragment.r1",
+          "fragment.r2",
+          "base.status",
+          "base.path_segments",
+          "base.read_segments",
+          "base.error"
+        ],
+        "sha256": "aa5dbe1410a469da7dcfd60853a899d709b7bf14f688202711dceb9cf54c7751"
+      }
+    },
+    "replay_sha256": "d261aeb79ba26e758ba75c57366fcc32d06826f7612c93eca1be754313cb2b40",
+    "request_sha256": "b544cdfc1bf365f16c720b95fbc1ca69f8a942deb09aeb49f30205c98b535445",
+    "response_sha256": "a250c1a3e4124016e483939f97065af6b38f5b47a535d79b307f5dd48a32696c",
+    "schema": "xt2-m1-base-replay-v2",
+    "seed": 20261209,
+    "summary": {
+      "candidate_count": 320,
+      "candidate_requests": 320,
+      "complete_responses": 160,
+      "failed_candidates": 0,
+      "incomplete_reasons": {},
+      "incomplete_responses": 0,
+      "missing_candidates": 0,
+      "targets": 160,
+      "truncated_placements": 0,
+      "truncated_requests": 0,
+      "verified_placements": 256
+    },
+    "targets": 160
+  },
+  "schema": "xt2-m1-attribution-control-v1",
+  "scope": "deterministic non-biological toy package; inference reads only synthetic/input and SHA256SUMS; no evaluator, measured read, template, generator or source label is opened",
+  "toy": {
+    "fragments": 160,
+    "fragments_per_template": 80,
+    "inputs": {
+      "files": {
+        "synthetic/input/R1.fastq": {
+          "bytes": 50720,
+          "sha256": "80c6387e68aa966c20ed5a4646e2673f8832583bd25027148690e0aed341c4c7"
+        },
+        "synthetic/input/R2.fastq": {
+          "bytes": 50720,
+          "sha256": "08b034d0a3b897053ca824b08d6c9facb7f8241ed4747a9e2727ff9b0a781357"
+        }
+      },
+      "fragment_count": 160,
+      "fragment_id_policy": "opaque identifier as delivered; order preserved",
+      "identical_pair_replays": 0,
+      "pairing": "one R1 and one R2 per fragment identifier, mate suffixes verified",
+      "quality_characters": "I",
+      "quality_encoding": "Sanger/Phred+33",
+      "read_lengths": [
+        150
+      ]
+    },
+    "insert_bp": 350,
+    "left_arm_bp": 320,
+    "read_length": 150,
+    "right_arm_bp": 320,
+    "seed": 11,
+    "shared_corridor_bp": 600,
+    "templates": 2
+  },
+  "versions": {
+    "git_commit": "753dab096332dda4b2f492a3d315783d9cf408ec",
+    "numpy": "2.4.6",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "python": "3.13.15",
+    "source_sha256": {
+      "helixatlas_path/xt2_m1_prototype.py": "da1cb90a41e39b741234f85afbfccb2ede4af678c5e72ec05ca4f27ed7bf5285",
+      "scripts/xt2_m1_attribution_control.py": "6570660a009bd48c7559d9873f452ba3a87bb3c985d70bc90c5c573621d1576b"
+    }
+  }
+}
