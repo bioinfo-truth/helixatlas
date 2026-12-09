@@ -1,0 +1,64 @@
+{
+  "artifact_verification": {
+    "abort": null,
+    "attempted": 66,
+    "attempted_by_arm": {
+      "C": 33,
+      "D": 33
+    },
+    "batch_elapsed_s": 514.372802737169,
+    "failed_attempts": {},
+    "failure_positions": [],
+    "load_end": [
+      1.5146484375,
+      1.64453125,
+      1.4052734375
+    ],
+    "max_attempt_peak_rss_kib": 380020,
+    "max_attempt_wall_s": 8.324422737117857,
+    "method_resource_unresolved_positions": [],
+    "nonempty_stderr": 0,
+    "phases": {
+      "parsed": 66
+    },
+    "planned": 66,
+    "samples": 11,
+    "seal_sha256": "23e60a46cae8476dfc7ac0f1457bcd69565413c44805d8a1ac927cd191ac5f60",
+    "sealed_bytes_including_seal": 18641512,
+    "sealed_files_including_seal": 200,
+    "unstarted": 0,
+    "verified_artifacts": "pass"
+  },
+  "formal_run": {
+    "exit_code": 0,
+    "invocations": 1,
+    "registered_structural_families": 4,
+    "scoring_invocations": 0,
+    "scoring_package_opened": false
+  },
+  "independent_pre_run_review": {
+    "status": "pass"
+  },
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/141",
+  "measurement": {
+    "cache_and_load": "fresh worker per attempt, shared OS page cache, recorded host load, one fixed logical CPU and one compute thread",
+    "limits": {
+      "batch_wall_s": 2100,
+      "case_wall_s": 30,
+      "process_tree_rss_kib": 1048576
+    },
+    "rss": "procfs process-tree samples at approximately 10 ms, with worker high-water mark; short peaks may be missed and shared pages may be counted multiple times",
+    "total_elapsed_boundary": "batch clock origin after output mkdir through final seal construction before seal fsync",
+    "wall_boundary": "dispatch through persisted worker stdout and stderr; excludes later hash verification and scoring",
+    "wall_clock": "perf_counter via CLOCK_MONOTONIC; nominal 1 ns reported resolution"
+  },
+  "pe150_mainline_regression": {
+    "exit_code": 0,
+    "read_length": 150,
+    "seed_count": 6,
+    "status": "pass",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout_sha256": "9bdcca1f4b50afb9156fbab1a0320fbef86cb59ab7ca4d312401aac50a503d64",
+    "wall_s": 13.05341146280989
+  }
+}

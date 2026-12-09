@@ -1,0 +1,37 @@
+{
+  "anonymous_samples": 11,
+  "bound_sources": 20,
+  "execution_log_sha256": {
+    "fixture-comparison.json": "1db42ad9a93b94954c5b3d5f5491c32626d861accd1e76a10d10873380d31f8f",
+    "fragment-ideal-validation.json": "c6a0781988f14a07d87eca4577d9bd684c930bf20fb3f33b6a11bf7170c4a708",
+    "fragment-ideal-validation.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "freeze-verify.json": "2ae00cd99d9c0f05a60af1645273a41c2fb1530453c6e4fa3e4df2ff0804aaf4",
+    "prototype-pytest.txt": "35b0a318bf1996fa2277833ebae7402996d09fbdd1c8b1a04f5535384df9cc6c",
+    "revision-verification.txt": "8c9dfadbe67c426374fd353add0308570b225d9507febf22ee9b91afcbed061d",
+    "sample-pytest.txt": "cf87ff89785f6d6fcfec049fd26f8eaa0b344a3ff99a964709653b75fae46465"
+  },
+  "formal_measurement_runs": 0,
+  "formal_prediction_runs": 0,
+  "formal_reference_and_scoring_runs": 0,
+  "input_manifest_sha256": "2ba43559d7fa09f4022ead41182884ff2273dbae31b63a323209c811005a702a",
+  "nonformal_fixture_seed": 150137,
+  "scoring_commitment_sha256": "59bfc5b68b86d6f52950ff5e86ee910d6ea0631bdc67508e93373f6e56d8e509",
+  "verification": [
+    {
+      "exit": 0,
+      "passed": 64
+    },
+    {
+      "exit": 0,
+      "passed": 29
+    },
+    {
+      "exit": 0,
+      "pe_read_length": 150,
+      "seeds": 6
+    },
+    {
+      "exit": 0
+    }
+  ]
+}

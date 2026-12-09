@@ -1,0 +1,50 @@
+{
+  "benchmarks/xt2-sample-v1/freeze.json": {
+    "original_sha256": "e9219558029d35f8550d7b32f5562e1e753d33ed31b3edfbd4554ad6d94a657d",
+    "public_sha256": "2eb0cf4ac0dab4342bb4725629f2f3f0f74c37a6ddab3812352df8d8fd10b5fd"
+  },
+  "docs/xt2-sample-m1b-findings.md": {
+    "original_sha256": "7d8daabdccd2d29363e2a7d108b78711e87092a83cf2365bb3287638475fa7bf",
+    "public_sha256": "335e7555771807b2d08418f6cf99ec9141c784887231d111d83c81ab986a2b66"
+  },
+  "docs/xt2-sample-m1b-preregistration.md": {
+    "original_sha256": "c4d0cfd3fdbaeb135e5f985aa8eda037445e1aa76728cfd2d1d647bebb3100cd",
+    "public_sha256": "4bd539e2eed8efa4240cec417009aaa54731622db7402e63d3bc7e99ce81d278"
+  },
+  "results/xt2-sample-v1-run/run.json": {
+    "original_sha256": "b687da87f3c93c3fcd5278e686461e4eb791b61589cbe9c95c4ff529eb4d2552",
+    "public_sha256": "f66be49c51766108df6aa222d6d84ba103367fd3ebe841849339810dce575b7f"
+  },
+  "results/xt2-sample-v1-run/seal.json": {
+    "original_sha256": "99da7ac667c8e3702bbde84291ccf41b927a328385fa953d980b93817fc5f7c9",
+    "public_sha256": "23e60a46cae8476dfc7ac0f1457bcd69565413c44805d8a1ac927cd191ac5f60"
+  },
+  "results/xt2_sample_formal_execution_receipt.json": {
+    "original_sha256": "c3ec3f4c66f433743cdf408435bac861e257241b9f6a89f536cbecf5278823f6",
+    "public_sha256": "e617b70327242cbd480fb1172bf38f2cb7d07d175a58bc777c6c810aea5be491"
+  },
+  "results/xt2_sample_independent_review.md": {
+    "original_sha256": "26aa352964c824854535a8a8fd5b1898f690c8b4c85fe82b3bd4ca3ff8d525af",
+    "public_sha256": "375d901ddceb90db7e76248f8fc450403fa94346f022817f904ed98f41c5b7f0"
+  },
+  "results/xt2_sample_independent_score_receipt.json": {
+    "original_sha256": "624bf7f47907ceb4a12bf91250f2df0400c69aed09c9772472397a50ff50a908",
+    "public_sha256": "589b1db3f31d526f6cd1dc940cdcde991beac457c92bd5fee05034aa3ddf145d"
+  },
+  "results/xt2_sample_independent_scores.json": {
+    "original_sha256": "109468d5209d2836001acbb1885942b6c0e8007b6e9592fc5df9b48db9d04051",
+    "public_sha256": "b4c9939f29f770e01d0360b872161ef3f6b0c07cf5412289fe25a35d6d299c16"
+  },
+  "results/xt2_sample_preflight.json": {
+    "original_sha256": "99208036eeb9e79c50f0513d8368e2e60b2907a74f700187eb30d3e66db04176",
+    "public_sha256": "85fb5bf068b5e044330a5c1c563bb08b734fe2b9c8eec824a3cdc6e6eb2ac3f2"
+  },
+  "results/xt2_sample_preflight_final_revision.json": {
+    "original_sha256": "ea344fd10234ea44f793c9288a5e01e434a84f0efdbf4bc81b1bab506840e1c6",
+    "public_sha256": "52b4f1bce22eef669a51d9a1cdb9df2b03fd69e18c30814d9daa874b41341b1f"
+  },
+  "results/xt2_sample_preflight_revision.json": {
+    "original_sha256": "a3347699968d32a328a6c8f304dd7537c162af03c75130fc9003615f5101971e",
+    "public_sha256": "4a188430569cdfb8d8d8ee99be52e5587454195a4f3ce0257e9147f76e9b8b8a"
+  }
+}
