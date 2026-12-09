@@ -1,0 +1,25 @@
+{
+  "bwrap": "bubblewrap 0.11.1",
+  "commit": "60fa7d7f9b9603d8d7fb1ec827a18034554ff8f5",
+  "cpu_model": "13th Gen Intel(R) Core(TM) i9-13900HK",
+  "logical_cpu": 8,
+  "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+  "python": "3.13.15",
+  "sibling_cpus": "8-9",
+  "sources": {
+    "helixatlas_path/xt2_m1_prototype.py": "da1cb90a41e39b741234f85afbfccb2ede4af678c5e72ec05ca4f27ed7bf5285",
+    "pilot.py": "280e5997401a7ab7b87950f42d755b7af745230c9ac2e5655f39f397ba4360ba",
+    "scripts/xt2_m1_dev_prototype.py": "7e347059e3c5fa414b0fdcd2af7db3a35d8f3a7412a7442640a4fc0608e28dfb",
+    "uv.lock": "d31c8cc09bec1e7e9dc62381cad2242b3f95552f1c6917cf8be9d23cdb9ffb19",
+    "vectorizers.py": "b511533ae95af614ea074d6c915295e68a8b516e6e981b0106ff7e42529ef730"
+  },
+  "versions": {
+    "biopython": "1.87",
+    "matplotlib": "3.11.1",
+    "numba": "0.66.0",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.9.0",
+    "scipy": "1.18.0",
+    "umap-learn": "0.5.12"
+  }
+}
