@@ -10,6 +10,8 @@ import gzip
 import json
 from pathlib import Path
 
+from helixatlas_sphere.sampling_capacity import SamplingCapacity
+
 from .repeat_loop_reference import COMPLEMENT, _pairs_for_case, _score
 
 
@@ -41,12 +43,31 @@ def _connected(intervals: tuple, fragments: list, seed: str) -> bool:
     return len(reached) == len(fragments)
 
 
-def _exhaust(paths: list, pairs: dict, case: dict) -> dict:
+def _fits(options: dict, capacity: SamplingCapacity) -> bool:
+    if capacity == SamplingCapacity.UNLIMITED:
+        return all(options.values())
+    return _injective(options)
+
+
+def _joint_conflict(options: dict) -> dict:
+    """Reduce an infeasible unit-capacity assignment to a conflicting subset."""
+    remaining = options.copy()
+    for fragment in sorted(options):
+        subset = {key: slots for key, slots in remaining.items() if key != fragment}
+        if not _injective(subset):
+            remaining = subset
+    return {"fragment_ids": sorted(remaining),
+            "slots": sorted(set().union(*remaining.values()))}
+
+
+def _exhaust(paths: list, pairs: dict, case: dict, capacity: SamplingCapacity, *,
+             explain: bool) -> dict:
     all_joint = {f: set() for f in pairs}
     intervals = {f: set() for f in pairs}
     marginal = [{f: set() for f in pairs} for _ in range(2)]
+    pair_evidence = {f: [] for f in pairs}
     layout = case.get("assay_starts")
-    for seq, copies in paths:
+    for path_index, (seq, copies) in enumerate(sorted(paths)):
         for fragment, reads in pairs.items():
             constraint = case["fragments"][fragment]
             score = _score(seq, reads, constraint)
@@ -54,10 +75,20 @@ def _exhaust(paths: list, pairs: dict, case: dict) -> dict:
             for first, second, _ in score["accepted"]:
                 a, b = left[first][1], right[second][1]
                 if layout is not None and [a, b] not in layout:
+                    if explain:
+                        pair_evidence[fragment].append({
+                            "path_index": path_index, "mates": [left[first], right[second]],
+                            "span_bp": b - a + 150, "exclusions": ["unregistered_sampling_slot"],
+                        })
                     continue
                 intervals[fragment].add((min(a, b), max(a, b) + 150))
                 if layout is not None:
-                    all_joint[fragment].update((seq, copy, a, b) for copy in range(copies))
+                    all_joint[fragment].update((path_index, copy, a, b) for copy in range(copies))
+            if explain:
+                pair_evidence[fragment].extend({
+                    "path_index": path_index, "mates": [left[i], right[j]],
+                    "span_bp": span, "exclusions": reasons,
+                } for i, j, span, reasons in score["rejected"])
             for a, b in layout or ():
                 if any(bounds is not None and not bounds[0] <= b - a + 150 <= bounds[1]
                        for bounds in (constraint["library_span_bp"], constraint["observed_span_bp"])):
@@ -65,16 +96,39 @@ def _exhaust(paths: list, pairs: dict, case: dict) -> dict:
                 for mate, (place, hits) in enumerate(((("+", a, a + 150), left),
                                                      (("-", b, b + 150), right))):
                     if place in hits:
-                        marginal[mate][fragment].update((seq, copy, a, b) for copy in range(copies))
+                        marginal[mate][fragment].update((path_index, copy, a, b) for copy in range(copies))
     connected = any(_connected(row, list(intervals), case["seed_fragment_id"])
                     for row in product(*intervals.values()))
-    base = connected and (layout is None or all(_injective(mate) for mate in marginal))
-    full = connected and (layout is None or _injective(all_joint))
-    return {"base": base, "legal": full,
-            "compatible_outer_intervals": {f: sorted(rows) for f, rows in intervals.items()}}
+    failed_mates = [
+        i for i, options in enumerate(marginal, 1) if not _fits(options, capacity)
+    ] if layout is not None else []
+    base = connected and not failed_mates
+    full = base and (layout is None or _fits(all_joint, capacity))
+    result = {"base": base, "legal": full,
+              "compatible_outer_intervals": {f: sorted(rows) for f, rows in intervals.items()}}
+    if explain:
+        missing = sorted(f for f, choices in intervals.items() if not choices)
+        base_exclusions = []
+        if missing:
+            base_exclusions.append("missing_compatible_pair")
+        elif not connected:
+            base_exclusions.append("no_connected_assignment")
+        if failed_mates:
+            base_exclusions.append("local_mate_coverage_capacity")
+        joint_exclusions = ["cross_region_trace_capacity"] if base and not full else []
+        result |= {
+            "exclusions": {"C": base_exclusions, "D": base_exclusions + joint_exclusions},
+            "missing_pair_fragment_ids": missing,
+            "rejected_pair_placements": {f: pair_evidence[f] for f in missing},
+            "failed_mates": failed_mates,
+        }
+        if joint_exclusions:
+            result["joint_conflict"] = _joint_conflict(all_joint)
+    return result
 
 
-def _regenerate(directory: Path, case: dict, hidden: dict, pairs: dict, ordinals: dict) -> dict:
+def _regenerate(directory: Path, case: dict, hidden: dict, pairs: dict, ordinals: dict,
+                capacity: SamplingCapacity) -> dict:
     paths = {sha256(seq.encode()).hexdigest(): (seq, copies) for seq, copies in hidden["paths"]}
     if hidden["origins"].keys() != pairs.keys():
         raise ValueError("generation sources must cover exactly the physical fragment IDs")
@@ -84,7 +138,7 @@ def _regenerate(directory: Path, case: dict, hidden: dict, pairs: dict, ordinals
         sequence, copies = paths[origin["path_sha256"]]
         a, b = origin["starts"]
         slot = (origin["path_sha256"], origin["copy"], a, b)
-        if not 0 <= origin["copy"] < copies or slot in used:
+        if not 0 <= origin["copy"] < copies or (capacity == SamplingCapacity.ONE_PER_SLOT and slot in used):
             raise ValueError("hidden origins exceed the registered sampling capacity")
         used.add(slot)
         if "assay_starts" in case and [a, b] not in case["assay_starts"]:
@@ -129,37 +183,59 @@ def _grade(prediction: dict, legal: set, catalog: set) -> dict:
             "retained_legal_count": len(kept & legal), "legal_count": len(legal)}
 
 
-def score_panel(panel: Path, generation: Path, predictions: dict | None = None) -> dict:
+def score_panel(panel: Path, generation: Path, predictions: dict | None = None, *,
+                sampling_capacity: SamplingCapacity | str | None = None, case_id: str | None = None) -> dict:
+    capacity = SamplingCapacity.ONE_PER_SLOT if sampling_capacity is None else SamplingCapacity(sampling_capacity)
+    explain = sampling_capacity is not None
     frozen = json.loads(generation.read_text())["cases"]
-    registered = json.loads(panel.read_text())["cases"]
+    panel_bytes = panel.read_bytes()
+    config = json.loads(panel_bytes)
+    registered, budget = config["cases"], config["max_candidates"]
     if set(registered) != frozen.keys():
         raise ValueError("generation and anonymous panel case IDs differ")
+    if type(budget) is not int or not 1 <= budget <= 64:
+        raise ValueError("invalid candidate budget")
+    if case_id is not None:
+        if case_id not in registered:
+            raise ValueError(f"unknown case: {case_id}")
+        registered = [case_id]
     cases = {}
     for case_id in registered:
         spec = frozen[case_id]
+        count = len(spec["catalog"])
+        if count > budget:
+            cases[case_id] = {"status": "resource_unresolved", "limit": "candidate_budget",
+                              "registered_candidates": count}
+            continue
         case = json.loads(panel.with_name(f"{case_id}.json").read_text())
         for name, digest in spec["anonymous_sha256"].items():
             if sha256(panel.with_name(name).read_bytes()).hexdigest() != digest:
                 raise ValueError(f"frozen observation bytes changed: {name}")
         pairs, ordinals = _pairs_for_case(case, panel.parent)
-        labels = [_regenerate(panel.parent, case, hidden, pairs, ordinals) for hidden in spec["hidden"]]
+        labels = [_regenerate(panel.parent, case, hidden, pairs, ordinals, capacity)
+                  for hidden in spec["hidden"]]
         if len({row["hidden_structure"] for row in labels}) != len(labels):
             raise ValueError("hidden alternatives must differ structurally")
-        checked = {_id(paths): _exhaust(paths, pairs, case) for paths in spec["catalog"]}
+        checked = {_id(paths): _exhaust(paths, pairs, case, capacity, explain=explain)
+                   for paths in spec["catalog"]}
         legal = {key for key, row in checked.items() if row["legal"]}
         base = {key for key, row in checked.items() if row["base"]}
-        if (not legal or set(spec["registered_legal"]) != legal or set(spec["registered_C"]) != base
-                or not {label["hidden_structure"] for label in labels} <= legal
-                or len(checked) != len(spec["catalog"])):
+        if (not legal or not {label["hidden_structure"] for label in labels} <= legal or len(checked) != count
+                or (capacity == SamplingCapacity.ONE_PER_SLOT
+                    and (set(spec["registered_legal"]) != legal or set(spec["registered_C"]) != base))):
             raise ValueError(f"exhaustive scoring disagrees with frozen registration for {case_id}")
         result = {"candidates": checked, "base_compatible": sorted(base), "legal": sorted(legal),
                   "hidden_replays": labels}
+        if explain:
+            result |= {"anonymous_sha256": spec["anonymous_sha256"], "input_ordinals": ordinals}
         if predictions is not None:
             paired = predictions[case_id]
             grades = {arm: _grade(paired[arm], legal, set(checked)) for arm in ("C", "D")}
             expected = {"C": base, "D": legal}
             failures = []
             for arm, row in paired.items():
+                if row.get("sampling_capacity", SamplingCapacity.ONE_PER_SLOT) != capacity:
+                    failures.append({"arm": arm, "reason": "sampling_capacity_mismatch"})
                 if row["status"] == "resource_unresolved":
                     continue
                 kept = set(row["retained"])
@@ -192,15 +268,18 @@ def score_panel(panel: Path, generation: Path, predictions: dict | None = None) 
         cases[case_id] = result
 
     report = {"cases": cases}
+    if explain:
+        report |= {"sampling_capacity": capacity.value, "panel_sha256": sha256(panel_bytes).hexdigest()}
     if predictions is not None:
         report["counts_by_arm"] = {
-            arm: dict(Counter(case["grades"][arm]["outcome"] for case in cases.values()))
+            arm: dict(Counter(case["grades"][arm]["outcome"] if "grades" in case else case["status"]
+                              for case in cases.values()))
             for arm in ("C", "D")
         }
         report["stop_promotion"] = any(
             case["counterexamples"]
             or any(g["outcome"] == "incorrect" or g["false_exclusions"] for g in case["grades"].values())
-            for case in cases.values()
+            for case in cases.values() if "grades" in case
         )
     return report
 
@@ -210,13 +289,17 @@ def main() -> None:
     parser.add_argument("panel", type=Path)
     parser.add_argument("generation", type=Path)
     parser.add_argument("--predictions", type=Path)
+    parser.add_argument("--case", help="score one registered case")
+    parser.add_argument("--sampling-capacity", choices=list(SamplingCapacity),
+                        help="molecules per registered path/copy/start slot (default: one-per-slot)")
     args = parser.parse_args()
     predictions = None
     if args.predictions:
         opener = gzip.open if args.predictions.suffix == ".gz" else open
         with opener(args.predictions, "rt") as stream:
             predictions = json.load(stream)
-    report = score_panel(args.panel, args.generation, predictions)
+    report = score_panel(args.panel, args.generation, predictions,
+                         sampling_capacity=args.sampling_capacity, case_id=args.case)
     print(json.dumps(report, indent=2, sort_keys=True))
     if report.get("stop_promotion"):
         raise SystemExit(1)

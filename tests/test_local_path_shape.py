@@ -162,6 +162,10 @@ class LocalPathShapeTests(unittest.TestCase):
             (copy / "panel.json").write_text(json.dumps(config))
             (copy / "q17.json").write_bytes(PANEL.with_name("q17.json").read_bytes())
             result = predict(copy / "panel.json", "q17", True)
+            reference = score_panel(copy / "panel.json", GENERATION, sampling_capacity="unlimited", case_id="q17")
+        self.assertEqual(reference["cases"]["q17"], {
+            "status": "resource_unresolved", "limit": "candidate_budget", "registered_candidates": 4,
+        })
         self.assertEqual(result["status"], "resource_unresolved")
         self.assertEqual(result["limit"], "candidate_budget")
         self.assertEqual(result["registered_candidates"], 4)

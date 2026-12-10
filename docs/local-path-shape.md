@@ -77,3 +77,42 @@ sha256sum -c "$fixture/SHA256SUMS"
 原正式记录使用 `.venv/bin/python -m scripts.measure_local_path_shape "$panel" "$out"`，累计已采满每臂每例三次。修复复验对三个输入各运行 C、D 的不计时预测，并用这六份功能输出及冻结输入重跑独立评分。
 
 [冻结匿名面板](../tests/fixtures/local_path_shape/anonymous/panel.json)、[独立生成和评分登记](../tests/fixtures/local_path_shape/scoring/generation.json)、[修复版逐例功能预测](../results/issue-157-predictions.json.gz)、[修复版独立评分报告](../results/issue-157-scoring.json)、[18 次历史资源读数及输出哈希](../results/issue-157-resources.json)。任务工作树的 `results/issue-157-local-path-shape/repair/` 保存同 SHA 的六份功能输出、修复反例和复验日志。#154、#155 测试和定向入口均复验，#155 预测与固定回执逐字节一致。受信全量检查中一项因缺既有 V21z FASTA 跳过。固定基线缺 `scripts.fragment_ideal_validation`，该入口不适用。
+
+## #161 采样容量对照
+
+预测与独立评分均接受 `--sampling-capacity one-per-slot`（K）和 `--sampling-capacity unlimited`（R）。前者要求每个路径、拷贝、双端起点组合的槽由至多一个物理分子占用。后者允许不同分子共用槽，每个分子仍需相容的放置。省略参数保留历史策略与回执格式。显式指定时回执写入策略。独立评分仍使用冻结目录、逐端字面量扫描和独立分配核验。K 校验历史登记的合法集合，R 从相同观测重新计算合法集合。预测的 C/D 都核验逐端容量，只有 `--morphology`（D）另做跨区轨迹联合核验。没有采样网格的 q43 沿用文库几何核验。 [Issue #161](https://github.com/bioinfo-truth/helixatlas/issues/161) · [固定预注册草稿 §1–2](https://github.com/bioinfo-truth/helixatlas/blob/498f86c7e8ad5660e7acd898999e1fbae1f8b933/docs/m1-4-independent-families-preregistration.md#1-预测对象和可见证据)
+
+| 用例 | K 的 C / D | R 的 C / D | 功能验证 |
+| --- | --- | --- | --- |
+| q17，4 候选 | {1,2} / {2} | {1,2} / {1,2} | 通过。x=0、3 缺少完整同路径配对。K 的 D 额外因 125/335 槽冲突排除 x=1。R 的两臂保留独立参考的全部合法候选。 |
+| q29，4 候选 | {1,2} / {1,2} | {1,2} / {1,2} | 通过。x=0、3 缺少完整同路径配对。两种隐藏接法重建逐字节相同的 FASTQ，两个解释均保留。 |
+| q43，6 候选 | {2/A} / {2/A} | {2/A} / {2/A} | 通过。分子 `fb575cd82` 要求 869 bp 外跨度及 FR。1/A 和 3/A 的跨度为 640 和 1098 bp。2/B 同为 869 bp、方向为 FF。1/B 和 3/B 同时违反跨度及方向。 |
+| q17 物理分子重放 | 同 q17 | 同 q17 | 通过。 `faf206590` 的零基输入序号为 1、12。13 条配对记录产生 12 枚物理分子、24 条 mate 记录，两端各只给重放分子分配一次。x=1 的 10 枚跨区分子按物理 ID 计覆盖，四种轨迹分别来自 3、2、2、3 枚分子，每种都只有两组独立起点。 |
+
+q17 在 K 下有两组可单独复核的最小冲突。预测报告 `f6c127040` 和 `fc9da2aab`，独立参考找到 `fcad45e18` 和 `fcb71468e`。两组分别争用各自候选路径上的同一个 125/335 槽，组内都只有一个可用拷贝。R 的 D 回执保留两组原始分子、端区间、所有备选槽及可共槽的分配见证。三个用例的保留集合均符合对照预期。
+
+以下命令在 Linux 上每例启动一个受限 worker，顺序执行两种策略的 C/D 预测及独立评分。每例最多 64 候选、15 秒墙钟和 1 GiB 地址空间，由监督器检查同一 worker 的峰值 RSS。触限记为 `resource_unresolved`。D 附加的证据与预测、独立评分原始回执都在各例的 `comparison.json` 中，`receipt.json` 保存退出码、限额状态与输出哈希。任务工作树的最终复验路径为 `results/issue-161-validation/`。
+
+```sh
+uv_exec="$HOME/.local/bin/uv"
+fixture=tests/fixtures/local_path_shape
+panel="$fixture/anonymous/panel.json"
+(
+  set -e
+  output=$(mktemp -d results/issue-161-rerun.XXXXXX)
+  sha256sum -c "$fixture/SHA256SUMS"
+  for case_id in q17 q29 q43; do
+    "$uv_exec" run --frozen python -m scripts.check_local_path_shape_capacity "$case_id" "$output/$case_id"
+  done
+  printf '%s\n' "$output"
+)
+```
+
+预测单臂与独立评分的直接入口如下。移除 `--morphology` 即运行 C。回归核对显式 K 去掉新增容量标记后的预测与 #157 六份归档一致，并逐项比较 K/R 的原始 read、候选、网格槽备选、种子窗口与配对几何。冻结输入的 SHA-256 与独立重建核对详见评分回执。
+
+```sh
+"$uv_exec" run --frozen python -m helixatlas_sphere.local_path_shape "$panel" q17 \
+  --sampling-capacity unlimited --morphology
+"$uv_exec" run --frozen python -m scripts.local_path_shape_reference "$panel" \
+  "$fixture/scoring/generation.json" --case q17 --sampling-capacity unlimited
+```

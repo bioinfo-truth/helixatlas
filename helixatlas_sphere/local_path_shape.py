@@ -21,6 +21,7 @@ from .repeat_loop import (
     _validate_loop,
 )
 from .replay import BASES, _read_pairs
+from .sampling_capacity import SamplingCapacity
 from .schema import validate_k
 
 
@@ -88,11 +89,24 @@ def _assign_distinct(options: dict, work: Counter, work_key: str) -> dict:
     return {"witness": {fragment: slot for slot, fragment in sorted(owners.items())}}
 
 
+def _assign_slots(options: dict, work: Counter, work_key: str, capacity: SamplingCapacity) -> dict:
+    if capacity == SamplingCapacity.ONE_PER_SLOT:
+        return _assign_distinct(options, work, work_key)
+    witness = {}
+    for fragment, slots in sorted(options.items()):
+        if not slots:
+            return {"deficiency": {"fragment_ids": [fragment], "slots": []}}
+        witness[fragment] = min(slots)
+        work[work_key] += 1
+    return {"witness": witness}
+
+
 def _covers(interval: list[int], region: tuple[int, int]) -> bool:
     return interval[0] <= region[0] and region[1] <= interval[1]
 
 
-def _shape(paths: list, fragments: list, pair_slots: dict, regions: list, work: Counter) -> dict:
+def _shape(paths: list, fragments: list, pair_slots: dict, regions: list, work: Counter,
+           capacity: SamplingCapacity) -> dict:
     options, support = {}, defaultdict(list)
     for row in fragments:
         fragment = row["fragment_id"]
@@ -140,11 +154,11 @@ def _shape(paths: list, fragments: list, pair_slots: dict, regions: list, work: 
         })
     return {"support": all_support,
             "slot_options": {f: sorted(slots) for f, slots in options.items()},
-            **_assign_distinct(options, work, "shape_slot_edges_examined")}
+            **_assign_slots(options, work, "shape_slot_edges_examined", capacity)}
 
 
 def _base(paths: list, obs: dict, sources: dict, pairs: dict, k: int,
-          work: Counter) -> tuple[dict, dict]:
+          work: Counter, capacity: SamplingCapacity) -> tuple[dict, dict]:
     fragments = {f: {"fragment_id": f, "mate_placements": [[], []], "placement_pairs": []}
                  for f in sorted(pairs)}
     assay = "assay_starts" in obs
@@ -204,7 +218,7 @@ def _base(paths: list, obs: dict, sources: dict, pairs: dict, k: int,
     work["window_assignments"] += sum(len(row["alternatives"]) for row in window["initial_windows"])
     local_flow = [
         {"slot_options": {f: sorted(slots) for f, slots in choices.items()},
-         **_assign_distinct(choices, work, "local_slot_edges_examined")}
+         **_assign_slots(choices, work, "local_slot_edges_examined", capacity)}
         for choices in slots_by_start
     ] if assay else []
     exclusions = window["exclusions"].copy()
@@ -290,11 +304,15 @@ def _inputs(panel: Path, case_id: str) -> tuple[dict, int, int]:
     return obs, k, budget
 
 
-def predict(panel: Path, case_id: str, morphology: bool = False) -> dict:
+def predict(panel: Path, case_id: str, morphology: bool = False, *,
+            sampling_capacity: SamplingCapacity | str | None = None) -> dict:
+    capacity = SamplingCapacity.ONE_PER_SLOT if sampling_capacity is None else SamplingCapacity(sampling_capacity)
     obs, k, budget = _inputs(panel, case_id)
     count, catalog, regions = _catalog(obs, k, budget)
     report = {"case": case_id, "morphology": morphology, "candidate_budget": budget,
               "registered_candidates": count, "regions": regions}
+    if sampling_capacity is not None:
+        report["sampling_capacity"] = capacity.value
     work = Counter(dict.fromkeys((
         "candidates_expanded", "expanded_path_states", "mate_prefix_checks", "exact_mate_placements",
         "pair_geometry_checks", "window_assignments", "seed_windows", "local_slot_checks",
@@ -350,8 +368,8 @@ def predict(panel: Path, case_id: str, morphology: bool = False) -> dict:
         paths.sort()
         identity = _candidate_id(paths)
         work["candidates_expanded"] += 1
-        base, slots = _base(paths, obs, sources, pairs, k, work)
-        shape = _shape(paths, base["fragments"], slots, regions, work) if (
+        base, slots = _base(paths, obs, sources, pairs, k, work, capacity)
+        shape = _shape(paths, base["fragments"], slots, regions, work, capacity) if (
             morphology and regions and not base["exclusions"]
         ) else None
         exclusions = base["exclusions"].copy()
@@ -379,9 +397,11 @@ def main() -> None:
     parser.add_argument("panel", type=Path)
     parser.add_argument("case")
     parser.add_argument("--morphology", action="store_true")
+    parser.add_argument("--sampling-capacity", choices=list(SamplingCapacity),
+                        help="molecules per registered path/copy/start slot (default: one-per-slot)")
     args = parser.parse_args()
     try:
-        result = predict(args.panel, args.case, args.morphology)
+        result = predict(args.panel, args.case, args.morphology, sampling_capacity=args.sampling_capacity)
     except (SphereFlowError, ValueError, OSError, EOFError, KeyError, TypeError) as error:
         parser.error(str(error))
     json.dump(result, sys.stdout, separators=(",", ":"))
