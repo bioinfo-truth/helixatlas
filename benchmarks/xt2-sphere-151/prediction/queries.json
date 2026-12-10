@@ -1,0 +1,85 @@
+{
+  "cases": [
+    {
+      "case_id": "d67af3a550ed",
+      "fragments": [
+        "19e6c9db3df7",
+        "9bf6801a399e",
+        "cd73867b8c48",
+        "f0fa87223763"
+      ],
+      "pair_id": "16dbc80b1974",
+      "seed_fragment": "f0fa87223763",
+      "source": {
+        "fragment": "f0fa87223763",
+        "mate": 1,
+        "raw_offset": 119
+      },
+      "target": {
+        "fragment": "19e6c9db3df7",
+        "mate": 1,
+        "raw_offset": 0
+      },
+      "window_length": 502
+    },
+    {
+      "case_id": "bed5d844d01f",
+      "fragments": [
+        "1b1d5f18770e",
+        "237c58ac4e2a",
+        "37ed128590fe",
+        "864ed4cc7097",
+        "901c40b34a87",
+        "f394f60f57d9",
+        "ff9a57c4e312"
+      ],
+      "pair_id": "599a657d8d55",
+      "seed_fragment": "37ed128590fe",
+      "source": {
+        "fragment": "37ed128590fe",
+        "mate": 1,
+        "raw_offset": 119
+      },
+      "target": {
+        "fragment": "864ed4cc7097",
+        "mate": 1,
+        "raw_offset": 0
+      },
+      "window_length": 652
+    },
+    {
+      "case_id": "ff28c4391e06",
+      "fragments": [
+        "a3f2127a0c8a",
+        "bd29505a3690"
+      ],
+      "pair_id": "76dd3fe2a317",
+      "seed_fragment": "a3f2127a0c8a",
+      "source": {
+        "fragment": "a3f2127a0c8a",
+        "mate": 1,
+        "raw_offset": 119
+      },
+      "target": {
+        "fragment": "bd29505a3690",
+        "mate": 1,
+        "raw_offset": 0
+      },
+      "window_length": 704
+    }
+  ],
+  "constraints": {
+    "anchor_k": 31,
+    "directed_shift_range": [
+      1,
+      33
+    ],
+    "domain": "one linear walk of window_length, 0-based half-open coordinates; exact full mates",
+    "insert_bp": 350,
+    "library_orientation": "FR",
+    "origin": "seed R1 at offset 0 on the forward local walk",
+    "read_length": 150,
+    "version": "xt2-sphere-151-local-domain-v1"
+  },
+  "schema": "xt2-sphere-151-queries-v1"
+}

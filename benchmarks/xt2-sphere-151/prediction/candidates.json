@@ -1,0 +1,346 @@
+{
+  "cases": [
+    {
+      "case_id": "d67af3a550ed",
+      "pair": {
+        "euclidean_distance_from_serialized_xy": 0.020190448053504034,
+        "id": "16dbc80b1974",
+        "other_points": 7,
+        "source": {
+          "direction": "+",
+          "fragment": "f0fa87223763",
+          "mate": 1,
+          "raw_offset": 119,
+          "xy": [
+            -0.001677757254,
+            0.000439416693
+          ]
+        },
+        "strict_neighbour_rank": 5,
+        "target": {
+          "direction": "+",
+          "fragment": "19e6c9db3df7",
+          "mate": 1,
+          "raw_offset": 0,
+          "xy": [
+            0.016151241158,
+            -0.009035867378
+          ]
+        }
+      },
+      "points": [
+        {
+          "fragment": "19e6c9db3df7",
+          "mate": 1,
+          "xy": [
+            0.016151241158,
+            -0.009035867378
+          ]
+        },
+        {
+          "fragment": "19e6c9db3df7",
+          "mate": 2,
+          "xy": [
+            0.012267386422,
+            -0.02198293679
+          ]
+        },
+        {
+          "fragment": "9bf6801a399e",
+          "mate": 1,
+          "xy": [
+            0.015754127131,
+            -0.009924304219
+          ]
+        },
+        {
+          "fragment": "9bf6801a399e",
+          "mate": 2,
+          "xy": [
+            0.003276435039,
+            -0.005078969309
+          ]
+        },
+        {
+          "fragment": "cd73867b8c48",
+          "mate": 1,
+          "xy": [
+            0.011417021506,
+            0.001574348725
+          ]
+        },
+        {
+          "fragment": "cd73867b8c48",
+          "mate": 2,
+          "xy": [
+            0.01045477671,
+            0.003371823216
+          ]
+        },
+        {
+          "fragment": "f0fa87223763",
+          "mate": 1,
+          "xy": [
+            -0.001677757254,
+            0.000439416693
+          ]
+        },
+        {
+          "fragment": "f0fa87223763",
+          "mate": 2,
+          "xy": [
+            0.002977426555,
+            0.003378939738
+          ]
+        }
+      ],
+      "seed_fragment": "f0fa87223763",
+      "window_length": 502
+    },
+    {
+      "case_id": "bed5d844d01f",
+      "pair": {
+        "euclidean_distance_from_serialized_xy": 0.00589922185126533,
+        "id": "599a657d8d55",
+        "other_points": 13,
+        "source": {
+          "direction": "+",
+          "fragment": "37ed128590fe",
+          "mate": 1,
+          "raw_offset": 119,
+          "xy": [
+            -0.02433715379,
+            0.00375163151
+          ]
+        },
+        "strict_neighbour_rank": 3,
+        "target": {
+          "direction": "+",
+          "fragment": "864ed4cc7097",
+          "mate": 1,
+          "raw_offset": 0,
+          "xy": [
+            -0.020592048755,
+            0.008309592318
+          ]
+        }
+      },
+      "points": [
+        {
+          "fragment": "1b1d5f18770e",
+          "mate": 1,
+          "xy": [
+            -0.019480512066,
+            0.004523207829
+          ]
+        },
+        {
+          "fragment": "1b1d5f18770e",
+          "mate": 2,
+          "xy": [
+            -0.023989244279,
+            0.010759275741
+          ]
+        },
+        {
+          "fragment": "237c58ac4e2a",
+          "mate": 1,
+          "xy": [
+            -0.018266774046,
+            0.02614026748
+          ]
+        },
+        {
+          "fragment": "237c58ac4e2a",
+          "mate": 2,
+          "xy": [
+            0.009052963703,
+            0.002289127445
+          ]
+        },
+        {
+          "fragment": "37ed128590fe",
+          "mate": 1,
+          "xy": [
+            -0.02433715379,
+            0.00375163151
+          ]
+        },
+        {
+          "fragment": "37ed128590fe",
+          "mate": 2,
+          "xy": [
+            -0.019597454034,
+            0.02615624672
+          ]
+        },
+        {
+          "fragment": "864ed4cc7097",
+          "mate": 1,
+          "xy": [
+            -0.020592048755,
+            0.008309592318
+          ]
+        },
+        {
+          "fragment": "864ed4cc7097",
+          "mate": 2,
+          "xy": [
+            -0.011139059996,
+            -0.000798658947
+          ]
+        },
+        {
+          "fragment": "901c40b34a87",
+          "mate": 1,
+          "xy": [
+            -0.001843012285,
+            0.019148606332
+          ]
+        },
+        {
+          "fragment": "901c40b34a87",
+          "mate": 2,
+          "xy": [
+            -0.016472499404,
+            0.007359068038
+          ]
+        },
+        {
+          "fragment": "f394f60f57d9",
+          "mate": 1,
+          "xy": [
+            -0.019518600022,
+            0.006836222231
+          ]
+        },
+        {
+          "fragment": "f394f60f57d9",
+          "mate": 2,
+          "xy": [
+            -0.010949136931,
+            -0.001341164243
+          ]
+        },
+        {
+          "fragment": "ff9a57c4e312",
+          "mate": 1,
+          "xy": [
+            -0.009070084892,
+            0.011993570295
+          ]
+        },
+        {
+          "fragment": "ff9a57c4e312",
+          "mate": 2,
+          "xy": [
+            0.003723775745,
+            -0.006221313934
+          ]
+        }
+      ],
+      "seed_fragment": "37ed128590fe",
+      "window_length": 652
+    },
+    {
+      "case_id": "ff28c4391e06",
+      "pair": {
+        "euclidean_distance_from_serialized_xy": 0.019855244227426603,
+        "id": "76dd3fe2a317",
+        "other_points": 3,
+        "source": {
+          "direction": "+",
+          "fragment": "a3f2127a0c8a",
+          "mate": 1,
+          "raw_offset": 119,
+          "xy": [
+            0.000698217973,
+            -0.014864191674
+          ]
+        },
+        "strict_neighbour_rank": 2,
+        "target": {
+          "direction": "+",
+          "fragment": "bd29505a3690",
+          "mate": 1,
+          "raw_offset": 0,
+          "xy": [
+            0.010798078536,
+            0.002230355408
+          ]
+        }
+      },
+      "points": [
+        {
+          "fragment": "a3f2127a0c8a",
+          "mate": 1,
+          "xy": [
+            0.000698217973,
+            -0.014864191674
+          ]
+        },
+        {
+          "fragment": "a3f2127a0c8a",
+          "mate": 2,
+          "xy": [
+            0.015121020285,
+            0.009698486585
+          ]
+        },
+        {
+          "fragment": "bd29505a3690",
+          "mate": 1,
+          "xy": [
+            0.010798078536,
+            0.002230355408
+          ]
+        },
+        {
+          "fragment": "bd29505a3690",
+          "mate": 2,
+          "xy": [
+            -0.018794536827,
+            -0.015343007466
+          ]
+        }
+      ],
+      "seed_fragment": "a3f2127a0c8a",
+      "window_length": 704
+    }
+  ],
+  "constraints": {
+    "anchor_k": 31,
+    "directed_shift_range": [
+      1,
+      33
+    ],
+    "domain": "one linear walk of window_length, 0-based half-open coordinates; exact full mates",
+    "insert_bp": 350,
+    "library_orientation": "FR",
+    "origin": "seed R1 at offset 0 on the forward local walk",
+    "read_length": 150,
+    "version": "xt2-sphere-151-local-domain-v1"
+  },
+  "denominator": {
+    "cases": 3,
+    "directed_pairs": 3,
+    "fragments": 13,
+    "reads": 26
+  },
+  "input_files_sha256": {
+    "R1.fastq": "57485cd98434377d47eb55af4719c02b3065fa08a903401b7c69217d60e36ac8",
+    "R2.fastq": "57c9fb1b41794d45e69e2f6fd0745b218e225cc7be428bf6a63842aecdf87ee0",
+    "queries.json": "e4ec9496ad3bcf3c85941d98a588e9296983a87e2d196ceb6a8c92030e8d84b2"
+  },
+  "input_sha256": "d2c92205f7367288f13f1068c396a582c79676960a6c1f92b2d9ab123db719a9",
+  "map": {
+    "coordinate_decimal_places": 12,
+    "embedding_dim": 8192,
+    "embedding_kmer": 15,
+    "projection_seed": 20261209,
+    "source_commit": "60fa7d7f9b9603d8d7fb1ec827a18034554ff8f5",
+    "source_entry": "helixatlas_path/xt2_m1_prototype.py:_sketch,PointCloud.__init__",
+    "version": "xt2-single-read-map-v1"
+  },
+  "schema": "xt2-sphere-151-candidates-v1"
+}
