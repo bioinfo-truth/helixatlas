@@ -1,0 +1,137 @@
+{
+  "r1": "q17.R1.fastq",
+  "r2": "q17.R2.fastq",
+  "seed_fragment_id": "faf206590",
+  "fragments": {
+    "f1bfe8cbf": {
+      "orientation": "FR",
+      "library_span_bp": [
+        190,
+        380
+      ],
+      "observed_span_bp": null
+    },
+    "f2dd085ff": {
+      "orientation": "FR",
+      "library_span_bp": [
+        190,
+        380
+      ],
+      "observed_span_bp": null
+    },
+    "f48ee4109": {
+      "orientation": "FR",
+      "library_span_bp": [
+        190,
+        380
+      ],
+      "observed_span_bp": null
+    },
+    "f6c127040": {
+      "orientation": "FR",
+      "library_span_bp": [
+        190,
+        380
+      ],
+      "observed_span_bp": null
+    },
+    "f94ae9b20": {
+      "orientation": "FR",
+      "library_span_bp": [
+        190,
+        380
+      ],
+      "observed_span_bp": null
+    },
+    "f9ed3fc2e": {
+      "orientation": "FR",
+      "library_span_bp": [
+        190,
+        380
+      ],
+      "observed_span_bp": null
+    },
+    "faf206590": {
+      "orientation": "FR",
+      "library_span_bp": [
+        190,
+        380
+      ],
+      "observed_span_bp": null
+    },
+    "fc9da2aab": {
+      "orientation": "FR",
+      "library_span_bp": [
+        190,
+        380
+      ],
+      "observed_span_bp": null
+    },
+    "fcad45e18": {
+      "orientation": "FR",
+      "library_span_bp": [
+        190,
+        380
+      ],
+      "observed_span_bp": null
+    },
+    "fcb71468e": {
+      "orientation": "FR",
+      "library_span_bp": [
+        190,
+        380
+      ],
+      "observed_span_bp": null
+    },
+    "fd0fa46e5": {
+      "orientation": "FR",
+      "library_span_bp": [
+        190,
+        380
+      ],
+      "observed_span_bp": null
+    },
+    "ffe3bd982": {
+      "orientation": "FR",
+      "library_span_bp": [
+        190,
+        380
+      ],
+      "observed_span_bp": null
+    }
+  },
+  "forks": {
+    "prefix": "CTTCAGTTAAAAGTGCGAACTCGAGGACAGGTCGTACTGGATCGAGAAGCTGCCAGATAGTAATCGTACCCTCTACGCAGACACCCATAAACGGACAGCTTTACCCTGTCCCCATGATCCCAGGCGCTAGCCCGGGTAATGGTCACCTGTGAATTGGGTA",
+    "branches": [
+      [
+        "AGGACTGATGAGCCATAAGCCAGCATCA",
+        "TCTGATGGAGAGTTTCAAAGTAGCAAAC"
+      ],
+      [
+        "CTCGAATGTCCCTGAAGGCTTCAGGACG",
+        "TTTGTCAACTGGGACCGTAGTAGACTCC"
+      ]
+    ],
+    "middle": "GTCTGCCTAGTACGTCCACCATCCTTTACTTGCACTTACTGTTACTCGTGAACAACGCATATTCTTTCTTACCCCTATCTTAGAGGTAGGTTAGTGTAGTGAAATATCGCAGCCCGCTGTCCCGAGCGATGGGAACTCTAGGACGCTTCACGCTAGCGACTTAGTCGCACGCGACGCATCGCCACAACGGATACATCTTG",
+    "suffix": "CCCCACGTTTGATACACGCTTTCGGGGCCCCGACGAACTACTCTCCTTGGCTCCGAGAAGCGCATCTGTATAATTTAAATAGGTCGCCTCTACTGGTCAAGAGACTACTGTTCTGCCTAGTCAGAAGCACTACACACAAATAGAGTCTGAGGAGCTAATGTTAATAGATAAGGGGATGTA",
+    "marginal_copies": 3
+  },
+  "assay_starts": [
+    [
+      35,
+      82
+    ],
+    [
+      125,
+      335
+    ],
+    [
+      131,
+      342
+    ],
+    [
+      310,
+      410
+    ]
+  ]
+}

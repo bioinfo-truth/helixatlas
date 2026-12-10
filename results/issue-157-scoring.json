@@ -1,0 +1,689 @@
+{
+  "cases": {
+    "q17": {
+      "base_compatible": [
+        "1468813ee88fe139128d8e5c08b0eb9ab5f04e060cacf26ea958e2cb553693c0",
+        "19d774a5ec54161c345bb55d99d9e9abe04c6d1696677e61363850d55bdf9cf1"
+      ],
+      "candidates": {
+        "1468813ee88fe139128d8e5c08b0eb9ab5f04e060cacf26ea958e2cb553693c0": {
+          "base": true,
+          "compatible_outer_intervals": {
+            "f1bfe8cbf": [
+              [
+                310,
+                560
+              ]
+            ],
+            "f2dd085ff": [
+              [
+                131,
+                492
+              ]
+            ],
+            "f48ee4109": [
+              [
+                125,
+                485
+              ]
+            ],
+            "f6c127040": [
+              [
+                125,
+                485
+              ]
+            ],
+            "f94ae9b20": [
+              [
+                131,
+                492
+              ]
+            ],
+            "f9ed3fc2e": [
+              [
+                131,
+                492
+              ]
+            ],
+            "faf206590": [
+              [
+                35,
+                232
+              ]
+            ],
+            "fc9da2aab": [
+              [
+                125,
+                485
+              ]
+            ],
+            "fcad45e18": [
+              [
+                125,
+                485
+              ]
+            ],
+            "fcb71468e": [
+              [
+                125,
+                485
+              ]
+            ],
+            "fd0fa46e5": [
+              [
+                125,
+                485
+              ]
+            ],
+            "ffe3bd982": [
+              [
+                131,
+                492
+              ]
+            ]
+          },
+          "legal": true
+        },
+        "190e5f3d7c421fe83894fe188194de9898eb149fc2a8294747acbac2d2ed307a": {
+          "base": false,
+          "compatible_outer_intervals": {
+            "f1bfe8cbf": [
+              [
+                310,
+                560
+              ]
+            ],
+            "f2dd085ff": [
+              [
+                131,
+                492
+              ]
+            ],
+            "f48ee4109": [],
+            "f6c127040": [
+              [
+                125,
+                485
+              ]
+            ],
+            "f94ae9b20": [],
+            "f9ed3fc2e": [],
+            "faf206590": [
+              [
+                35,
+                232
+              ]
+            ],
+            "fc9da2aab": [
+              [
+                125,
+                485
+              ]
+            ],
+            "fcad45e18": [
+              [
+                125,
+                485
+              ]
+            ],
+            "fcb71468e": [
+              [
+                125,
+                485
+              ]
+            ],
+            "fd0fa46e5": [],
+            "ffe3bd982": [
+              [
+                131,
+                492
+              ]
+            ]
+          },
+          "legal": false
+        },
+        "19d774a5ec54161c345bb55d99d9e9abe04c6d1696677e61363850d55bdf9cf1": {
+          "base": true,
+          "compatible_outer_intervals": {
+            "f1bfe8cbf": [
+              [
+                310,
+                560
+              ]
+            ],
+            "f2dd085ff": [
+              [
+                131,
+                492
+              ]
+            ],
+            "f48ee4109": [
+              [
+                125,
+                485
+              ]
+            ],
+            "f6c127040": [
+              [
+                125,
+                485
+              ]
+            ],
+            "f94ae9b20": [
+              [
+                131,
+                492
+              ]
+            ],
+            "f9ed3fc2e": [
+              [
+                131,
+                492
+              ]
+            ],
+            "faf206590": [
+              [
+                35,
+                232
+              ]
+            ],
+            "fc9da2aab": [
+              [
+                125,
+                485
+              ]
+            ],
+            "fcad45e18": [
+              [
+                125,
+                485
+              ]
+            ],
+            "fcb71468e": [
+              [
+                125,
+                485
+              ]
+            ],
+            "fd0fa46e5": [
+              [
+                125,
+                485
+              ]
+            ],
+            "ffe3bd982": [
+              [
+                131,
+                492
+              ]
+            ]
+          },
+          "legal": false
+        },
+        "3f279344fd72311a7d5f14f94effb9023d25b4dd05cd5901b531a7466b9c9874": {
+          "base": false,
+          "compatible_outer_intervals": {
+            "f1bfe8cbf": [
+              [
+                310,
+                560
+              ]
+            ],
+            "f2dd085ff": [],
+            "f48ee4109": [
+              [
+                125,
+                485
+              ]
+            ],
+            "f6c127040": [],
+            "f94ae9b20": [
+              [
+                131,
+                492
+              ]
+            ],
+            "f9ed3fc2e": [
+              [
+                131,
+                492
+              ]
+            ],
+            "faf206590": [
+              [
+                35,
+                232
+              ]
+            ],
+            "fc9da2aab": [],
+            "fcad45e18": [],
+            "fcb71468e": [],
+            "fd0fa46e5": [
+              [
+                125,
+                485
+              ]
+            ],
+            "ffe3bd982": []
+          },
+          "legal": false
+        }
+      },
+      "counterexamples": [],
+      "equal_quality_and_coverage": false,
+      "grades": {
+        "C": {
+          "excluded": [
+            "190e5f3d7c421fe83894fe188194de9898eb149fc2a8294747acbac2d2ed307a",
+            "3f279344fd72311a7d5f14f94effb9023d25b4dd05cd5901b531a7466b9c9874"
+          ],
+          "extra_explanations": [
+            "19d774a5ec54161c345bb55d99d9e9abe04c6d1696677e61363850d55bdf9cf1"
+          ],
+          "false_exclusions": [],
+          "legal_count": 1,
+          "outcome": "evidence_unresolved",
+          "retained": [
+            "1468813ee88fe139128d8e5c08b0eb9ab5f04e060cacf26ea958e2cb553693c0",
+            "19d774a5ec54161c345bb55d99d9e9abe04c6d1696677e61363850d55bdf9cf1"
+          ],
+          "retained_legal_count": 1,
+          "unevaluated": []
+        },
+        "D": {
+          "excluded": [
+            "190e5f3d7c421fe83894fe188194de9898eb149fc2a8294747acbac2d2ed307a",
+            "19d774a5ec54161c345bb55d99d9e9abe04c6d1696677e61363850d55bdf9cf1",
+            "3f279344fd72311a7d5f14f94effb9023d25b4dd05cd5901b531a7466b9c9874"
+          ],
+          "extra_explanations": [],
+          "false_exclusions": [],
+          "legal_count": 1,
+          "outcome": "correct",
+          "retained": [
+            "1468813ee88fe139128d8e5c08b0eb9ab5f04e060cacf26ea958e2cb553693c0"
+          ],
+          "retained_legal_count": 1,
+          "unevaluated": []
+        }
+      },
+      "hidden_replays": [
+        {
+          "hidden_structure": "1468813ee88fe139128d8e5c08b0eb9ab5f04e060cacf26ea958e2cb553693c0",
+          "reconstructed_fastq_sha256": {
+            "q17.R1.fastq": "d4a6781050f6414e16cc87ee8ed1f59a1d733deb2bd74020bd5070db787b9072",
+            "q17.R2.fastq": "3f0e71777c204b359829bc5ea5df5907a1c9d8f2e5fb1b89c3e2f8d69bf7259f"
+          }
+        }
+      ],
+      "legal": [
+        "1468813ee88fe139128d8e5c08b0eb9ab5f04e060cacf26ea958e2cb553693c0"
+      ]
+    },
+    "q29": {
+      "base_compatible": [
+        "1468813ee88fe139128d8e5c08b0eb9ab5f04e060cacf26ea958e2cb553693c0",
+        "19d774a5ec54161c345bb55d99d9e9abe04c6d1696677e61363850d55bdf9cf1"
+      ],
+      "candidates": {
+        "1468813ee88fe139128d8e5c08b0eb9ab5f04e060cacf26ea958e2cb553693c0": {
+          "base": true,
+          "compatible_outer_intervals": {
+            "f03833cb7": [
+              [
+                310,
+                560
+              ]
+            ],
+            "f36303963": [
+              [
+                125,
+                485
+              ]
+            ],
+            "f4f2fe680": [
+              [
+                125,
+                485
+              ]
+            ],
+            "f68e0f57c": [
+              [
+                125,
+                485
+              ]
+            ],
+            "f86c72468": [
+              [
+                125,
+                485
+              ]
+            ],
+            "fb140b96f": [
+              [
+                35,
+                232
+              ]
+            ]
+          },
+          "legal": true
+        },
+        "190e5f3d7c421fe83894fe188194de9898eb149fc2a8294747acbac2d2ed307a": {
+          "base": false,
+          "compatible_outer_intervals": {
+            "f03833cb7": [
+              [
+                310,
+                560
+              ]
+            ],
+            "f36303963": [
+              [
+                125,
+                485
+              ]
+            ],
+            "f4f2fe680": [],
+            "f68e0f57c": [
+              [
+                125,
+                485
+              ]
+            ],
+            "f86c72468": [],
+            "fb140b96f": [
+              [
+                35,
+                232
+              ]
+            ]
+          },
+          "legal": false
+        },
+        "19d774a5ec54161c345bb55d99d9e9abe04c6d1696677e61363850d55bdf9cf1": {
+          "base": true,
+          "compatible_outer_intervals": {
+            "f03833cb7": [
+              [
+                310,
+                560
+              ]
+            ],
+            "f36303963": [
+              [
+                125,
+                485
+              ]
+            ],
+            "f4f2fe680": [
+              [
+                125,
+                485
+              ]
+            ],
+            "f68e0f57c": [
+              [
+                125,
+                485
+              ]
+            ],
+            "f86c72468": [
+              [
+                125,
+                485
+              ]
+            ],
+            "fb140b96f": [
+              [
+                35,
+                232
+              ]
+            ]
+          },
+          "legal": true
+        },
+        "3f279344fd72311a7d5f14f94effb9023d25b4dd05cd5901b531a7466b9c9874": {
+          "base": false,
+          "compatible_outer_intervals": {
+            "f03833cb7": [
+              [
+                310,
+                560
+              ]
+            ],
+            "f36303963": [],
+            "f4f2fe680": [
+              [
+                125,
+                485
+              ]
+            ],
+            "f68e0f57c": [],
+            "f86c72468": [
+              [
+                125,
+                485
+              ]
+            ],
+            "fb140b96f": [
+              [
+                35,
+                232
+              ]
+            ]
+          },
+          "legal": false
+        }
+      },
+      "counterexamples": [],
+      "equal_quality_and_coverage": true,
+      "grades": {
+        "C": {
+          "excluded": [
+            "190e5f3d7c421fe83894fe188194de9898eb149fc2a8294747acbac2d2ed307a",
+            "3f279344fd72311a7d5f14f94effb9023d25b4dd05cd5901b531a7466b9c9874"
+          ],
+          "extra_explanations": [],
+          "false_exclusions": [],
+          "legal_count": 2,
+          "outcome": "evidence_unresolved",
+          "retained": [
+            "1468813ee88fe139128d8e5c08b0eb9ab5f04e060cacf26ea958e2cb553693c0",
+            "19d774a5ec54161c345bb55d99d9e9abe04c6d1696677e61363850d55bdf9cf1"
+          ],
+          "retained_legal_count": 2,
+          "unevaluated": []
+        },
+        "D": {
+          "excluded": [
+            "190e5f3d7c421fe83894fe188194de9898eb149fc2a8294747acbac2d2ed307a",
+            "3f279344fd72311a7d5f14f94effb9023d25b4dd05cd5901b531a7466b9c9874"
+          ],
+          "extra_explanations": [],
+          "false_exclusions": [],
+          "legal_count": 2,
+          "outcome": "evidence_unresolved",
+          "retained": [
+            "1468813ee88fe139128d8e5c08b0eb9ab5f04e060cacf26ea958e2cb553693c0",
+            "19d774a5ec54161c345bb55d99d9e9abe04c6d1696677e61363850d55bdf9cf1"
+          ],
+          "retained_legal_count": 2,
+          "unevaluated": []
+        }
+      },
+      "hidden_replays": [
+        {
+          "hidden_structure": "19d774a5ec54161c345bb55d99d9e9abe04c6d1696677e61363850d55bdf9cf1",
+          "reconstructed_fastq_sha256": {
+            "q29.R1.fastq": "66bd2a6fff868a1494b61dc59779a7b4a601ab430175150d16c6bc46df95e972",
+            "q29.R2.fastq": "269686894c0177a02c30365b4a4527c8ada68601c16b097111ca63db616197b7"
+          }
+        },
+        {
+          "hidden_structure": "1468813ee88fe139128d8e5c08b0eb9ab5f04e060cacf26ea958e2cb553693c0",
+          "reconstructed_fastq_sha256": {
+            "q29.R1.fastq": "66bd2a6fff868a1494b61dc59779a7b4a601ab430175150d16c6bc46df95e972",
+            "q29.R2.fastq": "269686894c0177a02c30365b4a4527c8ada68601c16b097111ca63db616197b7"
+          }
+        }
+      ],
+      "legal": [
+        "1468813ee88fe139128d8e5c08b0eb9ab5f04e060cacf26ea958e2cb553693c0",
+        "19d774a5ec54161c345bb55d99d9e9abe04c6d1696677e61363850d55bdf9cf1"
+      ]
+    },
+    "q43": {
+      "base_compatible": [
+        "2c4969887dae585115f51a9ded09546a811e32e41d86138280d7f8f35fc9202a"
+      ],
+      "candidates": {
+        "245bd2389cc0ab26ee6ae34b3439d5749f6b031c2255d6c0a203e5a4339c331a": {
+          "base": false,
+          "compatible_outer_intervals": {
+            "fa05bc608": [
+              [
+                107,
+                299
+              ]
+            ],
+            "fb575cd82": []
+          },
+          "legal": false
+        },
+        "2c4969887dae585115f51a9ded09546a811e32e41d86138280d7f8f35fc9202a": {
+          "base": true,
+          "compatible_outer_intervals": {
+            "fa05bc608": [
+              [
+                107,
+                299
+              ]
+            ],
+            "fb575cd82": [
+              [
+                39,
+                908
+              ]
+            ]
+          },
+          "legal": true
+        },
+        "769a124beb04dc0019831d269418de092ce24c09001769f2fd96248928df5c84": {
+          "base": false,
+          "compatible_outer_intervals": {
+            "fa05bc608": [
+              [
+                107,
+                299
+              ]
+            ],
+            "fb575cd82": []
+          },
+          "legal": false
+        },
+        "800788cf3d400b380e1aa7ad6f07297e7b5b9d95c3a48142a6aaa5768d3b6f21": {
+          "base": false,
+          "compatible_outer_intervals": {
+            "fa05bc608": [
+              [
+                107,
+                299
+              ]
+            ],
+            "fb575cd82": []
+          },
+          "legal": false
+        },
+        "a14f0dbf2c2db4d70cfd89aaf2e25d38441c90837286a568d5b672b9822c7766": {
+          "base": false,
+          "compatible_outer_intervals": {
+            "fa05bc608": [
+              [
+                107,
+                299
+              ]
+            ],
+            "fb575cd82": []
+          },
+          "legal": false
+        },
+        "d54cf19660e82fb17dc831fa63ec91f0ee9769f140ea0561b3a291dc510f00cc": {
+          "base": false,
+          "compatible_outer_intervals": {
+            "fa05bc608": [
+              [
+                107,
+                299
+              ]
+            ],
+            "fb575cd82": []
+          },
+          "legal": false
+        }
+      },
+      "counterexamples": [],
+      "equal_quality_and_coverage": true,
+      "grades": {
+        "C": {
+          "excluded": [
+            "245bd2389cc0ab26ee6ae34b3439d5749f6b031c2255d6c0a203e5a4339c331a",
+            "769a124beb04dc0019831d269418de092ce24c09001769f2fd96248928df5c84",
+            "800788cf3d400b380e1aa7ad6f07297e7b5b9d95c3a48142a6aaa5768d3b6f21",
+            "a14f0dbf2c2db4d70cfd89aaf2e25d38441c90837286a568d5b672b9822c7766",
+            "d54cf19660e82fb17dc831fa63ec91f0ee9769f140ea0561b3a291dc510f00cc"
+          ],
+          "extra_explanations": [],
+          "false_exclusions": [],
+          "legal_count": 1,
+          "outcome": "correct",
+          "retained": [
+            "2c4969887dae585115f51a9ded09546a811e32e41d86138280d7f8f35fc9202a"
+          ],
+          "retained_legal_count": 1,
+          "unevaluated": []
+        },
+        "D": {
+          "excluded": [
+            "245bd2389cc0ab26ee6ae34b3439d5749f6b031c2255d6c0a203e5a4339c331a",
+            "769a124beb04dc0019831d269418de092ce24c09001769f2fd96248928df5c84",
+            "800788cf3d400b380e1aa7ad6f07297e7b5b9d95c3a48142a6aaa5768d3b6f21",
+            "a14f0dbf2c2db4d70cfd89aaf2e25d38441c90837286a568d5b672b9822c7766",
+            "d54cf19660e82fb17dc831fa63ec91f0ee9769f140ea0561b3a291dc510f00cc"
+          ],
+          "extra_explanations": [],
+          "false_exclusions": [],
+          "legal_count": 1,
+          "outcome": "correct",
+          "retained": [
+            "2c4969887dae585115f51a9ded09546a811e32e41d86138280d7f8f35fc9202a"
+          ],
+          "retained_legal_count": 1,
+          "unevaluated": []
+        }
+      },
+      "hidden_replays": [
+        {
+          "hidden_structure": "2c4969887dae585115f51a9ded09546a811e32e41d86138280d7f8f35fc9202a",
+          "reconstructed_fastq_sha256": {
+            "q43.R1.fastq": "6eefc6d817da1f848926b5772f6942919666179f2078d9f17a0e9cb82a04e30d",
+            "q43.R2.fastq": "ece2d746160fc6ec34b2a37dc444949431a881822ebcf2ecb0d1fee85f9147ce"
+          }
+        }
+      ],
+      "legal": [
+        "2c4969887dae585115f51a9ded09546a811e32e41d86138280d7f8f35fc9202a"
+      ]
+    }
+  },
+  "counts_by_arm": {
+    "C": {
+      "correct": 1,
+      "evidence_unresolved": 2
+    },
+    "D": {
+      "correct": 2,
+      "evidence_unresolved": 1
+    }
+  },
+  "stop_promotion": false
+}
