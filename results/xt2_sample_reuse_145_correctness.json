@@ -1,0 +1,3132 @@
+{
+  "cases": [
+    {
+      "arm": "C",
+      "baseline_work": {
+        "advanced_pair_checks": 16,
+        "budget_used": 43,
+        "emitted_pair_placements": 19,
+        "exact_pair_slices": 0,
+        "expanded_objects": 10,
+        "input_pair_overlap_checks": 8,
+        "light_structure_checks": 17,
+        "pending_pair_obligations": 0,
+        "prototype_calls": 16,
+        "reused_molecule_checks": 0,
+        "reused_shape_tracks": 0,
+        "unverified_open_families": 1,
+        "unverified_pair_obligations": 8
+      },
+      "budget_limit": 4800,
+      "derivations": [
+        {
+          "coordinate_reuse": {
+            "anchor": "AATGTATGTCTACCAATAGTGCACGTTGGCT",
+            "anchor_probes": 1,
+            "offsets": [
+              0,
+              772
+            ],
+            "orientation": "FR",
+            "source_path": "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              0,
+              130,
+              280
+            ],
+            [
+              772,
+              902,
+              280
+            ]
+          ],
+          "skeleton": "e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+          "witness_molecules": [
+            "abbe3f5391ecb8c6b86fcb3152800d38"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "GCACACAAGCAACACATCATCACGTCCCAAC",
+            "anchor_probes": 1,
+            "offsets": [
+              0,
+              772
+            ],
+            "orientation": "FR",
+            "source_path": "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              64,
+              194,
+              280
+            ],
+            [
+              836,
+              966,
+              280
+            ]
+          ],
+          "skeleton": "e9883de894a5d4d0eff33b713d13c9e64329d4b06154fcedd7c9d9efe2c621ba",
+          "witness_molecules": [
+            "504367e3ef675729db43a5930d453a89"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "TGGTAATGCCAAGCGCTGATATTTGTCACAG",
+            "anchor_probes": 1,
+            "offsets": [
+              0,
+              772
+            ],
+            "orientation": "FR",
+            "source_path": "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              33,
+              163,
+              280
+            ],
+            [
+              805,
+              935,
+              280
+            ]
+          ],
+          "skeleton": "9f86be15f715dbd273eff94727150e0c9968ea262c66b53710731db75563db7f",
+          "witness_molecules": [
+            "c492739121c1e553e4ad7adf60caa1a7"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "ACCCCCAAGCGCTATAGTATACAAATGTTAT",
+            "anchor_probes": 1,
+            "offsets": [
+              384
+            ],
+            "orientation": "FR",
+            "source_path": "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              452,
+              582,
+              280
+            ]
+          ],
+          "skeleton": "06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+          "witness_molecules": [
+            "634ed4e41473d90468f332dcbbf73dc2"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "AGCGCACCAGTCACGGACTATATAGATACAA",
+            "anchor_probes": 1,
+            "offsets": [
+              384
+            ],
+            "orientation": "FR",
+            "source_path": "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              390,
+              520,
+              280
+            ]
+          ],
+          "skeleton": "76193791362289aa4903492baa38bb5e1df788942bda7792559d15387ca06098",
+          "witness_molecules": [
+            "2e144dfedb3cae5bc34692cf4d20074d"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "ATACAATACTTGTCCAACCATCCAGCACGTC",
+            "anchor_probes": 1,
+            "offsets": [
+              384
+            ],
+            "orientation": "FR",
+            "source_path": "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              415,
+              545,
+              280
+            ]
+          ],
+          "skeleton": "9dad7430a83fdd8483715bdcbeeea62f2b56a475c1ddbe36eaf601874050cea6",
+          "witness_molecules": [
+            "5012c6d52d130edf44569bb28fae2c94"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "CTTGTCCAACCATCCAGCACGTCGTTCCCAC",
+            "anchor_probes": 1,
+            "offsets": [
+              384
+            ],
+            "orientation": "FR",
+            "source_path": "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              423,
+              553,
+              280
+            ]
+          ],
+          "skeleton": "9fd9b9e8c94c269411f2c5574b5bc12096a7279be3685318ebcdeb3806c20cce",
+          "witness_molecules": [
+            "7a47e7364d833ee29668d085ff16f2a5"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "TATGGAAGCGCACCAGTCACGGACTATATAG",
+            "anchor_probes": 1,
+            "offsets": [
+              384
+            ],
+            "orientation": "FR",
+            "source_path": "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              384,
+              514,
+              280
+            ]
+          ],
+          "skeleton": "f627135ec0bb2eba5a2ee825e4456aeefebc2892a22256d584071816a54758dd",
+          "witness_molecules": [
+            "9ec2705f93b81212233189f273e1fabd"
+          ]
+        }
+      ],
+      "geometry": {
+        "insert_bp": 280,
+        "orientation": "FR",
+        "read_bp": 150
+      },
+      "hypotheses": [
+        [
+          "one_with_repeat"
+        ],
+        [
+          "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+          "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b"
+        ]
+      ],
+      "input_sha256": "b14f5fd0a94f2d3ff9fab03722213831c1ade53ce1da49a34bcdb0c66167670c",
+      "molecules": [
+        {
+          "domain": [
+            [
+              "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+              0,
+              130,
+              280
+            ],
+            [
+              "one_with_repeat",
+              0,
+              130,
+              280
+            ],
+            [
+              "one_with_repeat",
+              772,
+              902,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [
+              [
+                0,
+                130,
+                280
+              ]
+            ],
+            "one_with_repeat": [
+              [
+                0,
+                130,
+                280
+              ],
+              [
+                772,
+                902,
+                280
+              ]
+            ]
+          },
+          "molecule": "abbe3f5391ecb8c6b86fcb3152800d38",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              0,
+              130,
+              280
+            ],
+            [
+              772,
+              902,
+              280
+            ]
+          ],
+          "skeleton": "e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b"
+        },
+        {
+          "domain": [
+            [
+              "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+              68,
+              198,
+              280
+            ],
+            [
+              "one_with_repeat",
+              452,
+              582,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+              [
+                68,
+                198,
+                280
+              ]
+            ],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [],
+            "one_with_repeat": [
+              [
+                452,
+                582,
+                280
+              ]
+            ]
+          },
+          "molecule": "634ed4e41473d90468f332dcbbf73dc2",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              452,
+              582,
+              280
+            ]
+          ],
+          "skeleton": "06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+        },
+        {
+          "domain": [
+            [
+              "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+              6,
+              136,
+              280
+            ],
+            [
+              "one_with_repeat",
+              390,
+              520,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+              [
+                6,
+                136,
+                280
+              ]
+            ],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [],
+            "one_with_repeat": [
+              [
+                390,
+                520,
+                280
+              ]
+            ]
+          },
+          "molecule": "2e144dfedb3cae5bc34692cf4d20074d",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              390,
+              520,
+              280
+            ]
+          ],
+          "skeleton": "76193791362289aa4903492baa38bb5e1df788942bda7792559d15387ca06098"
+        },
+        {
+          "domain": [
+            [
+              "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+              31,
+              161,
+              280
+            ],
+            [
+              "one_with_repeat",
+              415,
+              545,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+              [
+                31,
+                161,
+                280
+              ]
+            ],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [],
+            "one_with_repeat": [
+              [
+                415,
+                545,
+                280
+              ]
+            ]
+          },
+          "molecule": "5012c6d52d130edf44569bb28fae2c94",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              415,
+              545,
+              280
+            ]
+          ],
+          "skeleton": "9dad7430a83fdd8483715bdcbeeea62f2b56a475c1ddbe36eaf601874050cea6"
+        },
+        {
+          "domain": [
+            [
+              "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+              39,
+              169,
+              280
+            ],
+            [
+              "one_with_repeat",
+              423,
+              553,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+              [
+                39,
+                169,
+                280
+              ]
+            ],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [],
+            "one_with_repeat": [
+              [
+                423,
+                553,
+                280
+              ]
+            ]
+          },
+          "molecule": "7a47e7364d833ee29668d085ff16f2a5",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              423,
+              553,
+              280
+            ]
+          ],
+          "skeleton": "9fd9b9e8c94c269411f2c5574b5bc12096a7279be3685318ebcdeb3806c20cce"
+        },
+        {
+          "domain": [
+            [
+              "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+              64,
+              194,
+              280
+            ],
+            [
+              "one_with_repeat",
+              64,
+              194,
+              280
+            ],
+            [
+              "one_with_repeat",
+              836,
+              966,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [
+              [
+                64,
+                194,
+                280
+              ]
+            ],
+            "one_with_repeat": [
+              [
+                64,
+                194,
+                280
+              ],
+              [
+                836,
+                966,
+                280
+              ]
+            ]
+          },
+          "molecule": "504367e3ef675729db43a5930d453a89",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              64,
+              194,
+              280
+            ],
+            [
+              836,
+              966,
+              280
+            ]
+          ],
+          "skeleton": "e9883de894a5d4d0eff33b713d13c9e64329d4b06154fcedd7c9d9efe2c621ba"
+        },
+        {
+          "domain": [
+            [
+              "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+              0,
+              130,
+              280
+            ],
+            [
+              "one_with_repeat",
+              384,
+              514,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+              [
+                0,
+                130,
+                280
+              ]
+            ],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [],
+            "one_with_repeat": [
+              [
+                384,
+                514,
+                280
+              ]
+            ]
+          },
+          "molecule": "9ec2705f93b81212233189f273e1fabd",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              384,
+              514,
+              280
+            ]
+          ],
+          "skeleton": "f627135ec0bb2eba5a2ee825e4456aeefebc2892a22256d584071816a54758dd"
+        },
+        {
+          "domain": [
+            [
+              "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+              33,
+              163,
+              280
+            ],
+            [
+              "one_with_repeat",
+              33,
+              163,
+              280
+            ],
+            [
+              "one_with_repeat",
+              805,
+              935,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [
+              [
+                33,
+                163,
+                280
+              ]
+            ],
+            "one_with_repeat": [
+              [
+                33,
+                163,
+                280
+              ],
+              [
+                805,
+                935,
+                280
+              ]
+            ]
+          },
+          "molecule": "c492739121c1e553e4ad7adf60caa1a7",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              33,
+              163,
+              280
+            ],
+            [
+              805,
+              935,
+              280
+            ]
+          ],
+          "skeleton": "9f86be15f715dbd273eff94727150e0c9968ea262c66b53710731db75563db7f"
+        }
+      ],
+      "observed_starts": {
+        "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+          [
+            0,
+            130
+          ],
+          [
+            6,
+            136
+          ],
+          [
+            31,
+            161
+          ],
+          [
+            39,
+            169
+          ],
+          [
+            68,
+            198
+          ]
+        ],
+        "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [
+          [
+            0,
+            130
+          ],
+          [
+            33,
+            163
+          ],
+          [
+            64,
+            194
+          ]
+        ]
+      },
+      "paths": {
+        "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": {
+          "length": 348,
+          "observed_repeat_copies": {},
+          "origin": 0,
+          "sha256": "18096d5824f5e5e5d2f904ab1098df61b300c39cc2e47b37daa5b8a4ee7c151f"
+        },
+        "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": {
+          "length": 344,
+          "observed_repeat_copies": {},
+          "origin": 0,
+          "sha256": "baf32372cd2c04e2a9d527aaa050fbd64032ebd6026d35c7d418557f060ac67f"
+        },
+        "one_with_repeat": {
+          "hypothetical_bridges": [
+            [
+              344,
+              384
+            ],
+            [
+              732,
+              772
+            ]
+          ],
+          "hypothetical_copy": {
+            "path": "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+            "start": 772
+          },
+          "length": 1116,
+          "observed_repeat_copies": {},
+          "origin": 0,
+          "sha256": "a2efb029be18552c701349d113dbbe7d3a62f9375d0860fed491a9bbfca05ec7"
+        }
+      },
+      "placement_limit": 64,
+      "reason": "both_compositions_feasible",
+      "reuse_work": {
+        "advanced_pair_checks": 8,
+        "budget_used": 43,
+        "coordinate_derivations": 8,
+        "emitted_pair_placements": 19,
+        "exact_pair_slices": 0,
+        "expanded_objects": 10,
+        "input_pair_overlap_checks": 8,
+        "light_structure_checks": 17,
+        "other_island_anchor_probes": 8,
+        "pending_pair_obligations": 0,
+        "prototype_calls": 8,
+        "reused_molecule_checks": 0,
+        "reused_shape_tracks": 0,
+        "unverified_open_families": 1,
+        "unverified_pair_obligations": 8,
+        "witness_scan_fallbacks": 0
+      },
+      "sample": 7,
+      "source_ledger": {
+        "06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+          "634ed4e41473d90468f332dcbbf73dc2"
+        ],
+        "76193791362289aa4903492baa38bb5e1df788942bda7792559d15387ca06098": [
+          "2e144dfedb3cae5bc34692cf4d20074d"
+        ],
+        "9dad7430a83fdd8483715bdcbeeea62f2b56a475c1ddbe36eaf601874050cea6": [
+          "5012c6d52d130edf44569bb28fae2c94"
+        ],
+        "9f86be15f715dbd273eff94727150e0c9968ea262c66b53710731db75563db7f": [
+          "c492739121c1e553e4ad7adf60caa1a7"
+        ],
+        "9fd9b9e8c94c269411f2c5574b5bc12096a7279be3685318ebcdeb3806c20cce": [
+          "7a47e7364d833ee29668d085ff16f2a5"
+        ],
+        "e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [
+          "abbe3f5391ecb8c6b86fcb3152800d38"
+        ],
+        "e9883de894a5d4d0eff33b713d13c9e64329d4b06154fcedd7c9d9efe2c621ba": [
+          "504367e3ef675729db43a5930d453a89"
+        ],
+        "f627135ec0bb2eba5a2ee825e4456aeefebc2892a22256d584071816a54758dd": [
+          "9ec2705f93b81212233189f273e1fabd"
+        ]
+      },
+      "status": "unresolved"
+    },
+    {
+      "arm": "D",
+      "baseline_work": {
+        "advanced_pair_checks": 16,
+        "budget_used": 43,
+        "emitted_pair_placements": 19,
+        "exact_pair_slices": 0,
+        "expanded_objects": 10,
+        "input_pair_overlap_checks": 8,
+        "light_structure_checks": 17,
+        "pending_pair_obligations": 0,
+        "prototype_calls": 16,
+        "reused_molecule_checks": 0,
+        "reused_shape_tracks": 2,
+        "unverified_open_families": 1,
+        "unverified_pair_obligations": 8
+      },
+      "budget_limit": 4800,
+      "derivations": [
+        {
+          "coordinate_reuse": {
+            "anchor": "ACCCCCAAGCGCTATAGTATACAAATGTTAT",
+            "anchor_probes": 1,
+            "offsets": [
+              384
+            ],
+            "orientation": "FR",
+            "source_path": "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              452,
+              582,
+              280
+            ]
+          ],
+          "skeleton": "06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+          "witness_molecules": [
+            "634ed4e41473d90468f332dcbbf73dc2"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "AGCGCACCAGTCACGGACTATATAGATACAA",
+            "anchor_probes": 1,
+            "offsets": [
+              384
+            ],
+            "orientation": "FR",
+            "source_path": "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              390,
+              520,
+              280
+            ]
+          ],
+          "skeleton": "76193791362289aa4903492baa38bb5e1df788942bda7792559d15387ca06098",
+          "witness_molecules": [
+            "2e144dfedb3cae5bc34692cf4d20074d"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "ATACAATACTTGTCCAACCATCCAGCACGTC",
+            "anchor_probes": 1,
+            "offsets": [
+              384
+            ],
+            "orientation": "FR",
+            "source_path": "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              415,
+              545,
+              280
+            ]
+          ],
+          "skeleton": "9dad7430a83fdd8483715bdcbeeea62f2b56a475c1ddbe36eaf601874050cea6",
+          "witness_molecules": [
+            "5012c6d52d130edf44569bb28fae2c94"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "CTTGTCCAACCATCCAGCACGTCGTTCCCAC",
+            "anchor_probes": 1,
+            "offsets": [
+              384
+            ],
+            "orientation": "FR",
+            "source_path": "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              423,
+              553,
+              280
+            ]
+          ],
+          "skeleton": "9fd9b9e8c94c269411f2c5574b5bc12096a7279be3685318ebcdeb3806c20cce",
+          "witness_molecules": [
+            "7a47e7364d833ee29668d085ff16f2a5"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "TATGGAAGCGCACCAGTCACGGACTATATAG",
+            "anchor_probes": 1,
+            "offsets": [
+              384
+            ],
+            "orientation": "FR",
+            "source_path": "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              384,
+              514,
+              280
+            ]
+          ],
+          "skeleton": "f627135ec0bb2eba5a2ee825e4456aeefebc2892a22256d584071816a54758dd",
+          "witness_molecules": [
+            "9ec2705f93b81212233189f273e1fabd"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "AATGTATGTCTACCAATAGTGCACGTTGGCT",
+            "anchor_probes": 1,
+            "offsets": [
+              0,
+              772
+            ],
+            "orientation": "FR",
+            "source_path": "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              0,
+              130,
+              280
+            ],
+            [
+              772,
+              902,
+              280
+            ]
+          ],
+          "skeleton": "e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+          "witness_molecules": [
+            "abbe3f5391ecb8c6b86fcb3152800d38"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "GCACACAAGCAACACATCATCACGTCCCAAC",
+            "anchor_probes": 1,
+            "offsets": [
+              0,
+              772
+            ],
+            "orientation": "FR",
+            "source_path": "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              64,
+              194,
+              280
+            ],
+            [
+              836,
+              966,
+              280
+            ]
+          ],
+          "skeleton": "e9883de894a5d4d0eff33b713d13c9e64329d4b06154fcedd7c9d9efe2c621ba",
+          "witness_molecules": [
+            "504367e3ef675729db43a5930d453a89"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "TGGTAATGCCAAGCGCTGATATTTGTCACAG",
+            "anchor_probes": 1,
+            "offsets": [
+              0,
+              772
+            ],
+            "orientation": "FR",
+            "source_path": "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              33,
+              163,
+              280
+            ],
+            [
+              805,
+              935,
+              280
+            ]
+          ],
+          "skeleton": "9f86be15f715dbd273eff94727150e0c9968ea262c66b53710731db75563db7f",
+          "witness_molecules": [
+            "c492739121c1e553e4ad7adf60caa1a7"
+          ]
+        }
+      ],
+      "geometry": {
+        "insert_bp": 280,
+        "orientation": "FR",
+        "read_bp": 150
+      },
+      "hypotheses": [
+        [
+          "one_with_repeat"
+        ],
+        [
+          "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+          "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b"
+        ]
+      ],
+      "input_sha256": "b14f5fd0a94f2d3ff9fab03722213831c1ade53ce1da49a34bcdb0c66167670c",
+      "molecules": [
+        {
+          "domain": [
+            [
+              "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+              0,
+              130,
+              280
+            ],
+            [
+              "one_with_repeat",
+              0,
+              130,
+              280
+            ],
+            [
+              "one_with_repeat",
+              772,
+              902,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [
+              [
+                0,
+                130,
+                280
+              ]
+            ],
+            "one_with_repeat": [
+              [
+                0,
+                130,
+                280
+              ],
+              [
+                772,
+                902,
+                280
+              ]
+            ]
+          },
+          "molecule": "abbe3f5391ecb8c6b86fcb3152800d38",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              0,
+              130,
+              280
+            ],
+            [
+              772,
+              902,
+              280
+            ]
+          ],
+          "skeleton": "e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b"
+        },
+        {
+          "domain": [
+            [
+              "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+              68,
+              198,
+              280
+            ],
+            [
+              "one_with_repeat",
+              452,
+              582,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+              [
+                68,
+                198,
+                280
+              ]
+            ],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [],
+            "one_with_repeat": [
+              [
+                452,
+                582,
+                280
+              ]
+            ]
+          },
+          "molecule": "634ed4e41473d90468f332dcbbf73dc2",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              452,
+              582,
+              280
+            ]
+          ],
+          "skeleton": "06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+        },
+        {
+          "domain": [
+            [
+              "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+              6,
+              136,
+              280
+            ],
+            [
+              "one_with_repeat",
+              390,
+              520,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+              [
+                6,
+                136,
+                280
+              ]
+            ],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [],
+            "one_with_repeat": [
+              [
+                390,
+                520,
+                280
+              ]
+            ]
+          },
+          "molecule": "2e144dfedb3cae5bc34692cf4d20074d",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              390,
+              520,
+              280
+            ]
+          ],
+          "skeleton": "76193791362289aa4903492baa38bb5e1df788942bda7792559d15387ca06098"
+        },
+        {
+          "domain": [
+            [
+              "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+              31,
+              161,
+              280
+            ],
+            [
+              "one_with_repeat",
+              415,
+              545,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+              [
+                31,
+                161,
+                280
+              ]
+            ],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [],
+            "one_with_repeat": [
+              [
+                415,
+                545,
+                280
+              ]
+            ]
+          },
+          "molecule": "5012c6d52d130edf44569bb28fae2c94",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              415,
+              545,
+              280
+            ]
+          ],
+          "skeleton": "9dad7430a83fdd8483715bdcbeeea62f2b56a475c1ddbe36eaf601874050cea6"
+        },
+        {
+          "domain": [
+            [
+              "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+              39,
+              169,
+              280
+            ],
+            [
+              "one_with_repeat",
+              423,
+              553,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+              [
+                39,
+                169,
+                280
+              ]
+            ],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [],
+            "one_with_repeat": [
+              [
+                423,
+                553,
+                280
+              ]
+            ]
+          },
+          "molecule": "7a47e7364d833ee29668d085ff16f2a5",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              423,
+              553,
+              280
+            ]
+          ],
+          "skeleton": "9fd9b9e8c94c269411f2c5574b5bc12096a7279be3685318ebcdeb3806c20cce"
+        },
+        {
+          "domain": [
+            [
+              "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+              64,
+              194,
+              280
+            ],
+            [
+              "one_with_repeat",
+              64,
+              194,
+              280
+            ],
+            [
+              "one_with_repeat",
+              836,
+              966,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [
+              [
+                64,
+                194,
+                280
+              ]
+            ],
+            "one_with_repeat": [
+              [
+                64,
+                194,
+                280
+              ],
+              [
+                836,
+                966,
+                280
+              ]
+            ]
+          },
+          "molecule": "504367e3ef675729db43a5930d453a89",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              64,
+              194,
+              280
+            ],
+            [
+              836,
+              966,
+              280
+            ]
+          ],
+          "skeleton": "e9883de894a5d4d0eff33b713d13c9e64329d4b06154fcedd7c9d9efe2c621ba"
+        },
+        {
+          "domain": [
+            [
+              "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+              0,
+              130,
+              280
+            ],
+            [
+              "one_with_repeat",
+              384,
+              514,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+              [
+                0,
+                130,
+                280
+              ]
+            ],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [],
+            "one_with_repeat": [
+              [
+                384,
+                514,
+                280
+              ]
+            ]
+          },
+          "molecule": "9ec2705f93b81212233189f273e1fabd",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              384,
+              514,
+              280
+            ]
+          ],
+          "skeleton": "f627135ec0bb2eba5a2ee825e4456aeefebc2892a22256d584071816a54758dd"
+        },
+        {
+          "domain": [
+            [
+              "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+              33,
+              163,
+              280
+            ],
+            [
+              "one_with_repeat",
+              33,
+              163,
+              280
+            ],
+            [
+              "one_with_repeat",
+              805,
+              935,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [
+              [
+                33,
+                163,
+                280
+              ]
+            ],
+            "one_with_repeat": [
+              [
+                33,
+                163,
+                280
+              ],
+              [
+                805,
+                935,
+                280
+              ]
+            ]
+          },
+          "molecule": "c492739121c1e553e4ad7adf60caa1a7",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              33,
+              163,
+              280
+            ],
+            [
+              805,
+              935,
+              280
+            ]
+          ],
+          "skeleton": "9f86be15f715dbd273eff94727150e0c9968ea262c66b53710731db75563db7f"
+        }
+      ],
+      "observed_starts": {
+        "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+          [
+            0,
+            130
+          ],
+          [
+            6,
+            136
+          ],
+          [
+            31,
+            161
+          ],
+          [
+            39,
+            169
+          ],
+          [
+            68,
+            198
+          ]
+        ],
+        "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [
+          [
+            0,
+            130
+          ],
+          [
+            33,
+            163
+          ],
+          [
+            64,
+            194
+          ]
+        ]
+      },
+      "paths": {
+        "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": {
+          "length": 348,
+          "observed_repeat_copies": {},
+          "origin": 0,
+          "sha256": "18096d5824f5e5e5d2f904ab1098df61b300c39cc2e47b37daa5b8a4ee7c151f"
+        },
+        "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": {
+          "length": 344,
+          "observed_repeat_copies": {},
+          "origin": 0,
+          "sha256": "baf32372cd2c04e2a9d527aaa050fbd64032ebd6026d35c7d418557f060ac67f"
+        },
+        "one_with_repeat": {
+          "hypothetical_bridges": [
+            [
+              344,
+              384
+            ],
+            [
+              732,
+              772
+            ]
+          ],
+          "hypothetical_copy": {
+            "path": "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+            "start": 772
+          },
+          "length": 1116,
+          "observed_repeat_copies": {},
+          "origin": 0,
+          "sha256": "a2efb029be18552c701349d113dbbe7d3a62f9375d0860fed491a9bbfca05ec7"
+        }
+      },
+      "placement_limit": 64,
+      "reason": "both_compositions_feasible",
+      "reuse_work": {
+        "advanced_pair_checks": 8,
+        "budget_used": 43,
+        "coordinate_derivations": 8,
+        "emitted_pair_placements": 19,
+        "exact_pair_slices": 0,
+        "expanded_objects": 10,
+        "input_pair_overlap_checks": 8,
+        "light_structure_checks": 17,
+        "other_island_anchor_probes": 8,
+        "pending_pair_obligations": 0,
+        "prototype_calls": 8,
+        "reused_molecule_checks": 0,
+        "reused_shape_tracks": 2,
+        "unverified_open_families": 1,
+        "unverified_pair_obligations": 8,
+        "witness_scan_fallbacks": 0
+      },
+      "sample": 7,
+      "source_ledger": {
+        "06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+          "634ed4e41473d90468f332dcbbf73dc2"
+        ],
+        "76193791362289aa4903492baa38bb5e1df788942bda7792559d15387ca06098": [
+          "2e144dfedb3cae5bc34692cf4d20074d"
+        ],
+        "9dad7430a83fdd8483715bdcbeeea62f2b56a475c1ddbe36eaf601874050cea6": [
+          "5012c6d52d130edf44569bb28fae2c94"
+        ],
+        "9f86be15f715dbd273eff94727150e0c9968ea262c66b53710731db75563db7f": [
+          "c492739121c1e553e4ad7adf60caa1a7"
+        ],
+        "9fd9b9e8c94c269411f2c5574b5bc12096a7279be3685318ebcdeb3806c20cce": [
+          "7a47e7364d833ee29668d085ff16f2a5"
+        ],
+        "e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [
+          "abbe3f5391ecb8c6b86fcb3152800d38"
+        ],
+        "e9883de894a5d4d0eff33b713d13c9e64329d4b06154fcedd7c9d9efe2c621ba": [
+          "504367e3ef675729db43a5930d453a89"
+        ],
+        "f627135ec0bb2eba5a2ee825e4456aeefebc2892a22256d584071816a54758dd": [
+          "9ec2705f93b81212233189f273e1fabd"
+        ]
+      },
+      "status": "unresolved"
+    },
+    {
+      "arm": "C",
+      "baseline_work": {
+        "advanced_pair_checks": 16,
+        "budget_used": 43,
+        "emitted_pair_placements": 19,
+        "exact_pair_slices": 0,
+        "expanded_objects": 10,
+        "input_pair_overlap_checks": 8,
+        "light_structure_checks": 17,
+        "pending_pair_obligations": 0,
+        "prototype_calls": 16,
+        "reused_molecule_checks": 0,
+        "reused_shape_tracks": 0,
+        "unverified_open_families": 1,
+        "unverified_pair_obligations": 8
+      },
+      "budget_limit": 4800,
+      "derivations": [
+        {
+          "coordinate_reuse": {
+            "anchor": "AATGTATGTCTACCAATAGTGCACGTTGGCT",
+            "anchor_probes": 1,
+            "offsets": [
+              0,
+              772
+            ],
+            "orientation": "FR",
+            "source_path": "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              0,
+              130,
+              280
+            ],
+            [
+              772,
+              902,
+              280
+            ]
+          ],
+          "skeleton": "e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+          "witness_molecules": [
+            "d70c155709b28a56e853274364350b30"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "GCACACAAGCAACACATCATCACGTCCCAAC",
+            "anchor_probes": 1,
+            "offsets": [
+              0,
+              772
+            ],
+            "orientation": "FR",
+            "source_path": "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              64,
+              194,
+              280
+            ],
+            [
+              836,
+              966,
+              280
+            ]
+          ],
+          "skeleton": "e9883de894a5d4d0eff33b713d13c9e64329d4b06154fcedd7c9d9efe2c621ba",
+          "witness_molecules": [
+            "4054ffa0ca5adc0f61ce5d30bea35f7b"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "TGGTAATGCCAAGCGCTGATATTTGTCACAG",
+            "anchor_probes": 1,
+            "offsets": [
+              0,
+              772
+            ],
+            "orientation": "FR",
+            "source_path": "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              33,
+              163,
+              280
+            ],
+            [
+              805,
+              935,
+              280
+            ]
+          ],
+          "skeleton": "9f86be15f715dbd273eff94727150e0c9968ea262c66b53710731db75563db7f",
+          "witness_molecules": [
+            "707e925e2e8ccd4f3704926e696f3293"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "ACCCCCAAGCGCTATAGTATACAAATGTTAT",
+            "anchor_probes": 1,
+            "offsets": [
+              384
+            ],
+            "orientation": "FR",
+            "source_path": "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              452,
+              582,
+              280
+            ]
+          ],
+          "skeleton": "06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+          "witness_molecules": [
+            "664e748722f3f78973848551d7b4bb13"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "AGCGCACCAGTCACGGACTATATAGATACAA",
+            "anchor_probes": 1,
+            "offsets": [
+              384
+            ],
+            "orientation": "FR",
+            "source_path": "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              390,
+              520,
+              280
+            ]
+          ],
+          "skeleton": "76193791362289aa4903492baa38bb5e1df788942bda7792559d15387ca06098",
+          "witness_molecules": [
+            "3606bf5b491ddb31dd40c66e0f59ce11"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "ATACAATACTTGTCCAACCATCCAGCACGTC",
+            "anchor_probes": 1,
+            "offsets": [
+              384
+            ],
+            "orientation": "FR",
+            "source_path": "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              415,
+              545,
+              280
+            ]
+          ],
+          "skeleton": "9dad7430a83fdd8483715bdcbeeea62f2b56a475c1ddbe36eaf601874050cea6",
+          "witness_molecules": [
+            "fe2e75562b4d1ff3a0daa3377a72e7af"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "CTTGTCCAACCATCCAGCACGTCGTTCCCAC",
+            "anchor_probes": 1,
+            "offsets": [
+              384
+            ],
+            "orientation": "FR",
+            "source_path": "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              423,
+              553,
+              280
+            ]
+          ],
+          "skeleton": "9fd9b9e8c94c269411f2c5574b5bc12096a7279be3685318ebcdeb3806c20cce",
+          "witness_molecules": [
+            "d5cfda32e7f33db0179365ea11b269e4"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "TATGGAAGCGCACCAGTCACGGACTATATAG",
+            "anchor_probes": 1,
+            "offsets": [
+              384
+            ],
+            "orientation": "FR",
+            "source_path": "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              384,
+              514,
+              280
+            ]
+          ],
+          "skeleton": "f627135ec0bb2eba5a2ee825e4456aeefebc2892a22256d584071816a54758dd",
+          "witness_molecules": [
+            "897738a7b2383e1dcbfa96087c2f53c3"
+          ]
+        }
+      ],
+      "geometry": {
+        "insert_bp": 280,
+        "orientation": "FR",
+        "read_bp": 150
+      },
+      "hypotheses": [
+        [
+          "one_with_repeat"
+        ],
+        [
+          "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+          "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b"
+        ]
+      ],
+      "input_sha256": "5235fe1506f9f89e735e75b7b58113b74a38c7a1da13b41ffa338ab30adcdfc1",
+      "molecules": [
+        {
+          "domain": [
+            [
+              "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+              0,
+              130,
+              280
+            ],
+            [
+              "one_with_repeat",
+              0,
+              130,
+              280
+            ],
+            [
+              "one_with_repeat",
+              772,
+              902,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [
+              [
+                0,
+                130,
+                280
+              ]
+            ],
+            "one_with_repeat": [
+              [
+                0,
+                130,
+                280
+              ],
+              [
+                772,
+                902,
+                280
+              ]
+            ]
+          },
+          "molecule": "d70c155709b28a56e853274364350b30",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              0,
+              130,
+              280
+            ],
+            [
+              772,
+              902,
+              280
+            ]
+          ],
+          "skeleton": "e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b"
+        },
+        {
+          "domain": [
+            [
+              "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+              68,
+              198,
+              280
+            ],
+            [
+              "one_with_repeat",
+              452,
+              582,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+              [
+                68,
+                198,
+                280
+              ]
+            ],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [],
+            "one_with_repeat": [
+              [
+                452,
+                582,
+                280
+              ]
+            ]
+          },
+          "molecule": "664e748722f3f78973848551d7b4bb13",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              452,
+              582,
+              280
+            ]
+          ],
+          "skeleton": "06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+        },
+        {
+          "domain": [
+            [
+              "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+              6,
+              136,
+              280
+            ],
+            [
+              "one_with_repeat",
+              390,
+              520,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+              [
+                6,
+                136,
+                280
+              ]
+            ],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [],
+            "one_with_repeat": [
+              [
+                390,
+                520,
+                280
+              ]
+            ]
+          },
+          "molecule": "3606bf5b491ddb31dd40c66e0f59ce11",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              390,
+              520,
+              280
+            ]
+          ],
+          "skeleton": "76193791362289aa4903492baa38bb5e1df788942bda7792559d15387ca06098"
+        },
+        {
+          "domain": [
+            [
+              "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+              31,
+              161,
+              280
+            ],
+            [
+              "one_with_repeat",
+              415,
+              545,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+              [
+                31,
+                161,
+                280
+              ]
+            ],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [],
+            "one_with_repeat": [
+              [
+                415,
+                545,
+                280
+              ]
+            ]
+          },
+          "molecule": "fe2e75562b4d1ff3a0daa3377a72e7af",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              415,
+              545,
+              280
+            ]
+          ],
+          "skeleton": "9dad7430a83fdd8483715bdcbeeea62f2b56a475c1ddbe36eaf601874050cea6"
+        },
+        {
+          "domain": [
+            [
+              "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+              39,
+              169,
+              280
+            ],
+            [
+              "one_with_repeat",
+              423,
+              553,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+              [
+                39,
+                169,
+                280
+              ]
+            ],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [],
+            "one_with_repeat": [
+              [
+                423,
+                553,
+                280
+              ]
+            ]
+          },
+          "molecule": "d5cfda32e7f33db0179365ea11b269e4",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              423,
+              553,
+              280
+            ]
+          ],
+          "skeleton": "9fd9b9e8c94c269411f2c5574b5bc12096a7279be3685318ebcdeb3806c20cce"
+        },
+        {
+          "domain": [
+            [
+              "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+              64,
+              194,
+              280
+            ],
+            [
+              "one_with_repeat",
+              64,
+              194,
+              280
+            ],
+            [
+              "one_with_repeat",
+              836,
+              966,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [
+              [
+                64,
+                194,
+                280
+              ]
+            ],
+            "one_with_repeat": [
+              [
+                64,
+                194,
+                280
+              ],
+              [
+                836,
+                966,
+                280
+              ]
+            ]
+          },
+          "molecule": "4054ffa0ca5adc0f61ce5d30bea35f7b",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              64,
+              194,
+              280
+            ],
+            [
+              836,
+              966,
+              280
+            ]
+          ],
+          "skeleton": "e9883de894a5d4d0eff33b713d13c9e64329d4b06154fcedd7c9d9efe2c621ba"
+        },
+        {
+          "domain": [
+            [
+              "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+              0,
+              130,
+              280
+            ],
+            [
+              "one_with_repeat",
+              384,
+              514,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+              [
+                0,
+                130,
+                280
+              ]
+            ],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [],
+            "one_with_repeat": [
+              [
+                384,
+                514,
+                280
+              ]
+            ]
+          },
+          "molecule": "897738a7b2383e1dcbfa96087c2f53c3",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              384,
+              514,
+              280
+            ]
+          ],
+          "skeleton": "f627135ec0bb2eba5a2ee825e4456aeefebc2892a22256d584071816a54758dd"
+        },
+        {
+          "domain": [
+            [
+              "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+              33,
+              163,
+              280
+            ],
+            [
+              "one_with_repeat",
+              33,
+              163,
+              280
+            ],
+            [
+              "one_with_repeat",
+              805,
+              935,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [
+              [
+                33,
+                163,
+                280
+              ]
+            ],
+            "one_with_repeat": [
+              [
+                33,
+                163,
+                280
+              ],
+              [
+                805,
+                935,
+                280
+              ]
+            ]
+          },
+          "molecule": "707e925e2e8ccd4f3704926e696f3293",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              33,
+              163,
+              280
+            ],
+            [
+              805,
+              935,
+              280
+            ]
+          ],
+          "skeleton": "9f86be15f715dbd273eff94727150e0c9968ea262c66b53710731db75563db7f"
+        }
+      ],
+      "observed_starts": {
+        "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+          [
+            0,
+            130
+          ],
+          [
+            6,
+            136
+          ],
+          [
+            31,
+            161
+          ],
+          [
+            39,
+            169
+          ],
+          [
+            68,
+            198
+          ]
+        ],
+        "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [
+          [
+            0,
+            130
+          ],
+          [
+            33,
+            163
+          ],
+          [
+            64,
+            194
+          ]
+        ]
+      },
+      "paths": {
+        "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": {
+          "length": 348,
+          "observed_repeat_copies": {},
+          "origin": 0,
+          "sha256": "18096d5824f5e5e5d2f904ab1098df61b300c39cc2e47b37daa5b8a4ee7c151f"
+        },
+        "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": {
+          "length": 344,
+          "observed_repeat_copies": {},
+          "origin": 0,
+          "sha256": "baf32372cd2c04e2a9d527aaa050fbd64032ebd6026d35c7d418557f060ac67f"
+        },
+        "one_with_repeat": {
+          "hypothetical_bridges": [
+            [
+              344,
+              384
+            ],
+            [
+              732,
+              772
+            ]
+          ],
+          "hypothetical_copy": {
+            "path": "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+            "start": 772
+          },
+          "length": 1116,
+          "observed_repeat_copies": {},
+          "origin": 0,
+          "sha256": "a2efb029be18552c701349d113dbbe7d3a62f9375d0860fed491a9bbfca05ec7"
+        }
+      },
+      "placement_limit": 64,
+      "reason": "both_compositions_feasible",
+      "reuse_work": {
+        "advanced_pair_checks": 8,
+        "budget_used": 43,
+        "coordinate_derivations": 8,
+        "emitted_pair_placements": 19,
+        "exact_pair_slices": 0,
+        "expanded_objects": 10,
+        "input_pair_overlap_checks": 8,
+        "light_structure_checks": 17,
+        "other_island_anchor_probes": 8,
+        "pending_pair_obligations": 0,
+        "prototype_calls": 8,
+        "reused_molecule_checks": 0,
+        "reused_shape_tracks": 0,
+        "unverified_open_families": 1,
+        "unverified_pair_obligations": 8,
+        "witness_scan_fallbacks": 0
+      },
+      "sample": 8,
+      "source_ledger": {
+        "06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+          "664e748722f3f78973848551d7b4bb13"
+        ],
+        "76193791362289aa4903492baa38bb5e1df788942bda7792559d15387ca06098": [
+          "3606bf5b491ddb31dd40c66e0f59ce11"
+        ],
+        "9dad7430a83fdd8483715bdcbeeea62f2b56a475c1ddbe36eaf601874050cea6": [
+          "fe2e75562b4d1ff3a0daa3377a72e7af"
+        ],
+        "9f86be15f715dbd273eff94727150e0c9968ea262c66b53710731db75563db7f": [
+          "707e925e2e8ccd4f3704926e696f3293"
+        ],
+        "9fd9b9e8c94c269411f2c5574b5bc12096a7279be3685318ebcdeb3806c20cce": [
+          "d5cfda32e7f33db0179365ea11b269e4"
+        ],
+        "e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [
+          "d70c155709b28a56e853274364350b30"
+        ],
+        "e9883de894a5d4d0eff33b713d13c9e64329d4b06154fcedd7c9d9efe2c621ba": [
+          "4054ffa0ca5adc0f61ce5d30bea35f7b"
+        ],
+        "f627135ec0bb2eba5a2ee825e4456aeefebc2892a22256d584071816a54758dd": [
+          "897738a7b2383e1dcbfa96087c2f53c3"
+        ]
+      },
+      "status": "unresolved"
+    },
+    {
+      "arm": "D",
+      "baseline_work": {
+        "advanced_pair_checks": 16,
+        "budget_used": 43,
+        "emitted_pair_placements": 19,
+        "exact_pair_slices": 0,
+        "expanded_objects": 10,
+        "input_pair_overlap_checks": 8,
+        "light_structure_checks": 17,
+        "pending_pair_obligations": 0,
+        "prototype_calls": 16,
+        "reused_molecule_checks": 0,
+        "reused_shape_tracks": 2,
+        "unverified_open_families": 1,
+        "unverified_pair_obligations": 8
+      },
+      "budget_limit": 4800,
+      "derivations": [
+        {
+          "coordinate_reuse": {
+            "anchor": "ACCCCCAAGCGCTATAGTATACAAATGTTAT",
+            "anchor_probes": 1,
+            "offsets": [
+              384
+            ],
+            "orientation": "FR",
+            "source_path": "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              452,
+              582,
+              280
+            ]
+          ],
+          "skeleton": "06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+          "witness_molecules": [
+            "664e748722f3f78973848551d7b4bb13"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "AGCGCACCAGTCACGGACTATATAGATACAA",
+            "anchor_probes": 1,
+            "offsets": [
+              384
+            ],
+            "orientation": "FR",
+            "source_path": "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              390,
+              520,
+              280
+            ]
+          ],
+          "skeleton": "76193791362289aa4903492baa38bb5e1df788942bda7792559d15387ca06098",
+          "witness_molecules": [
+            "3606bf5b491ddb31dd40c66e0f59ce11"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "ATACAATACTTGTCCAACCATCCAGCACGTC",
+            "anchor_probes": 1,
+            "offsets": [
+              384
+            ],
+            "orientation": "FR",
+            "source_path": "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              415,
+              545,
+              280
+            ]
+          ],
+          "skeleton": "9dad7430a83fdd8483715bdcbeeea62f2b56a475c1ddbe36eaf601874050cea6",
+          "witness_molecules": [
+            "fe2e75562b4d1ff3a0daa3377a72e7af"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "CTTGTCCAACCATCCAGCACGTCGTTCCCAC",
+            "anchor_probes": 1,
+            "offsets": [
+              384
+            ],
+            "orientation": "FR",
+            "source_path": "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              423,
+              553,
+              280
+            ]
+          ],
+          "skeleton": "9fd9b9e8c94c269411f2c5574b5bc12096a7279be3685318ebcdeb3806c20cce",
+          "witness_molecules": [
+            "d5cfda32e7f33db0179365ea11b269e4"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "TATGGAAGCGCACCAGTCACGGACTATATAG",
+            "anchor_probes": 1,
+            "offsets": [
+              384
+            ],
+            "orientation": "FR",
+            "source_path": "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              384,
+              514,
+              280
+            ]
+          ],
+          "skeleton": "f627135ec0bb2eba5a2ee825e4456aeefebc2892a22256d584071816a54758dd",
+          "witness_molecules": [
+            "897738a7b2383e1dcbfa96087c2f53c3"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "AATGTATGTCTACCAATAGTGCACGTTGGCT",
+            "anchor_probes": 1,
+            "offsets": [
+              0,
+              772
+            ],
+            "orientation": "FR",
+            "source_path": "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              0,
+              130,
+              280
+            ],
+            [
+              772,
+              902,
+              280
+            ]
+          ],
+          "skeleton": "e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+          "witness_molecules": [
+            "d70c155709b28a56e853274364350b30"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "GCACACAAGCAACACATCATCACGTCCCAAC",
+            "anchor_probes": 1,
+            "offsets": [
+              0,
+              772
+            ],
+            "orientation": "FR",
+            "source_path": "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              64,
+              194,
+              280
+            ],
+            [
+              836,
+              966,
+              280
+            ]
+          ],
+          "skeleton": "e9883de894a5d4d0eff33b713d13c9e64329d4b06154fcedd7c9d9efe2c621ba",
+          "witness_molecules": [
+            "4054ffa0ca5adc0f61ce5d30bea35f7b"
+          ]
+        },
+        {
+          "coordinate_reuse": {
+            "anchor": "TGGTAATGCCAAGCGCTGATATTTGTCACAG",
+            "anchor_probes": 1,
+            "offsets": [
+              0,
+              772
+            ],
+            "orientation": "FR",
+            "source_path": "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b"
+          },
+          "method": "island_coordinates",
+          "overflow": false,
+          "path": "one_with_repeat",
+          "placements": [
+            [
+              33,
+              163,
+              280
+            ],
+            [
+              805,
+              935,
+              280
+            ]
+          ],
+          "skeleton": "9f86be15f715dbd273eff94727150e0c9968ea262c66b53710731db75563db7f",
+          "witness_molecules": [
+            "707e925e2e8ccd4f3704926e696f3293"
+          ]
+        }
+      ],
+      "geometry": {
+        "insert_bp": 280,
+        "orientation": "FR",
+        "read_bp": 150
+      },
+      "hypotheses": [
+        [
+          "one_with_repeat"
+        ],
+        [
+          "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+          "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b"
+        ]
+      ],
+      "input_sha256": "5235fe1506f9f89e735e75b7b58113b74a38c7a1da13b41ffa338ab30adcdfc1",
+      "molecules": [
+        {
+          "domain": [
+            [
+              "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+              0,
+              130,
+              280
+            ],
+            [
+              "one_with_repeat",
+              0,
+              130,
+              280
+            ],
+            [
+              "one_with_repeat",
+              772,
+              902,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [
+              [
+                0,
+                130,
+                280
+              ]
+            ],
+            "one_with_repeat": [
+              [
+                0,
+                130,
+                280
+              ],
+              [
+                772,
+                902,
+                280
+              ]
+            ]
+          },
+          "molecule": "d70c155709b28a56e853274364350b30",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              0,
+              130,
+              280
+            ],
+            [
+              772,
+              902,
+              280
+            ]
+          ],
+          "skeleton": "e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b"
+        },
+        {
+          "domain": [
+            [
+              "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+              68,
+              198,
+              280
+            ],
+            [
+              "one_with_repeat",
+              452,
+              582,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+              [
+                68,
+                198,
+                280
+              ]
+            ],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [],
+            "one_with_repeat": [
+              [
+                452,
+                582,
+                280
+              ]
+            ]
+          },
+          "molecule": "664e748722f3f78973848551d7b4bb13",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              452,
+              582,
+              280
+            ]
+          ],
+          "skeleton": "06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0"
+        },
+        {
+          "domain": [
+            [
+              "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+              6,
+              136,
+              280
+            ],
+            [
+              "one_with_repeat",
+              390,
+              520,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+              [
+                6,
+                136,
+                280
+              ]
+            ],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [],
+            "one_with_repeat": [
+              [
+                390,
+                520,
+                280
+              ]
+            ]
+          },
+          "molecule": "3606bf5b491ddb31dd40c66e0f59ce11",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              390,
+              520,
+              280
+            ]
+          ],
+          "skeleton": "76193791362289aa4903492baa38bb5e1df788942bda7792559d15387ca06098"
+        },
+        {
+          "domain": [
+            [
+              "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+              31,
+              161,
+              280
+            ],
+            [
+              "one_with_repeat",
+              415,
+              545,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+              [
+                31,
+                161,
+                280
+              ]
+            ],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [],
+            "one_with_repeat": [
+              [
+                415,
+                545,
+                280
+              ]
+            ]
+          },
+          "molecule": "fe2e75562b4d1ff3a0daa3377a72e7af",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              415,
+              545,
+              280
+            ]
+          ],
+          "skeleton": "9dad7430a83fdd8483715bdcbeeea62f2b56a475c1ddbe36eaf601874050cea6"
+        },
+        {
+          "domain": [
+            [
+              "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+              39,
+              169,
+              280
+            ],
+            [
+              "one_with_repeat",
+              423,
+              553,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+              [
+                39,
+                169,
+                280
+              ]
+            ],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [],
+            "one_with_repeat": [
+              [
+                423,
+                553,
+                280
+              ]
+            ]
+          },
+          "molecule": "d5cfda32e7f33db0179365ea11b269e4",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              423,
+              553,
+              280
+            ]
+          ],
+          "skeleton": "9fd9b9e8c94c269411f2c5574b5bc12096a7279be3685318ebcdeb3806c20cce"
+        },
+        {
+          "domain": [
+            [
+              "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+              64,
+              194,
+              280
+            ],
+            [
+              "one_with_repeat",
+              64,
+              194,
+              280
+            ],
+            [
+              "one_with_repeat",
+              836,
+              966,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [
+              [
+                64,
+                194,
+                280
+              ]
+            ],
+            "one_with_repeat": [
+              [
+                64,
+                194,
+                280
+              ],
+              [
+                836,
+                966,
+                280
+              ]
+            ]
+          },
+          "molecule": "4054ffa0ca5adc0f61ce5d30bea35f7b",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              64,
+              194,
+              280
+            ],
+            [
+              836,
+              966,
+              280
+            ]
+          ],
+          "skeleton": "e9883de894a5d4d0eff33b713d13c9e64329d4b06154fcedd7c9d9efe2c621ba"
+        },
+        {
+          "domain": [
+            [
+              "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0",
+              0,
+              130,
+              280
+            ],
+            [
+              "one_with_repeat",
+              384,
+              514,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+              [
+                0,
+                130,
+                280
+              ]
+            ],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [],
+            "one_with_repeat": [
+              [
+                384,
+                514,
+                280
+              ]
+            ]
+          },
+          "molecule": "897738a7b2383e1dcbfa96087c2f53c3",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              384,
+              514,
+              280
+            ]
+          ],
+          "skeleton": "f627135ec0bb2eba5a2ee825e4456aeefebc2892a22256d584071816a54758dd"
+        },
+        {
+          "domain": [
+            [
+              "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+              33,
+              163,
+              280
+            ],
+            [
+              "one_with_repeat",
+              33,
+              163,
+              280
+            ],
+            [
+              "one_with_repeat",
+              805,
+              935,
+              280
+            ]
+          ],
+          "exhaustive_scan": {
+            "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [],
+            "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [
+              [
+                33,
+                163,
+                280
+              ]
+            ],
+            "one_with_repeat": [
+              [
+                33,
+                163,
+                280
+              ],
+              [
+                805,
+                935,
+                280
+              ]
+            ]
+          },
+          "molecule": "707e925e2e8ccd4f3704926e696f3293",
+          "orientation": "FR",
+          "overflow": false,
+          "replayed_witness": [
+            [
+              33,
+              163,
+              280
+            ],
+            [
+              805,
+              935,
+              280
+            ]
+          ],
+          "skeleton": "9f86be15f715dbd273eff94727150e0c9968ea262c66b53710731db75563db7f"
+        }
+      ],
+      "observed_starts": {
+        "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+          [
+            0,
+            130
+          ],
+          [
+            6,
+            136
+          ],
+          [
+            31,
+            161
+          ],
+          [
+            39,
+            169
+          ],
+          [
+            68,
+            198
+          ]
+        ],
+        "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [
+          [
+            0,
+            130
+          ],
+          [
+            33,
+            163
+          ],
+          [
+            64,
+            194
+          ]
+        ]
+      },
+      "paths": {
+        "island_06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": {
+          "length": 348,
+          "observed_repeat_copies": {},
+          "origin": 0,
+          "sha256": "18096d5824f5e5e5d2f904ab1098df61b300c39cc2e47b37daa5b8a4ee7c151f"
+        },
+        "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": {
+          "length": 344,
+          "observed_repeat_copies": {},
+          "origin": 0,
+          "sha256": "baf32372cd2c04e2a9d527aaa050fbd64032ebd6026d35c7d418557f060ac67f"
+        },
+        "one_with_repeat": {
+          "hypothetical_bridges": [
+            [
+              344,
+              384
+            ],
+            [
+              732,
+              772
+            ]
+          ],
+          "hypothetical_copy": {
+            "path": "island_e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+            "start": 772
+          },
+          "length": 1116,
+          "observed_repeat_copies": {},
+          "origin": 0,
+          "sha256": "a2efb029be18552c701349d113dbbe7d3a62f9375d0860fed491a9bbfca05ec7"
+        }
+      },
+      "placement_limit": 64,
+      "reason": "both_compositions_feasible",
+      "reuse_work": {
+        "advanced_pair_checks": 8,
+        "budget_used": 43,
+        "coordinate_derivations": 8,
+        "emitted_pair_placements": 19,
+        "exact_pair_slices": 0,
+        "expanded_objects": 10,
+        "input_pair_overlap_checks": 8,
+        "light_structure_checks": 17,
+        "other_island_anchor_probes": 8,
+        "pending_pair_obligations": 0,
+        "prototype_calls": 8,
+        "reused_molecule_checks": 0,
+        "reused_shape_tracks": 2,
+        "unverified_open_families": 1,
+        "unverified_pair_obligations": 8,
+        "witness_scan_fallbacks": 0
+      },
+      "sample": 8,
+      "source_ledger": {
+        "06f358ad76915ea16d015df8f96115c3748e6e158a354a787066d47a817bc2b0": [
+          "664e748722f3f78973848551d7b4bb13"
+        ],
+        "76193791362289aa4903492baa38bb5e1df788942bda7792559d15387ca06098": [
+          "3606bf5b491ddb31dd40c66e0f59ce11"
+        ],
+        "9dad7430a83fdd8483715bdcbeeea62f2b56a475c1ddbe36eaf601874050cea6": [
+          "fe2e75562b4d1ff3a0daa3377a72e7af"
+        ],
+        "9f86be15f715dbd273eff94727150e0c9968ea262c66b53710731db75563db7f": [
+          "707e925e2e8ccd4f3704926e696f3293"
+        ],
+        "9fd9b9e8c94c269411f2c5574b5bc12096a7279be3685318ebcdeb3806c20cce": [
+          "d5cfda32e7f33db0179365ea11b269e4"
+        ],
+        "e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b": [
+          "d70c155709b28a56e853274364350b30"
+        ],
+        "e9883de894a5d4d0eff33b713d13c9e64329d4b06154fcedd7c9d9efe2c621ba": [
+          "4054ffa0ca5adc0f61ce5d30bea35f7b"
+        ],
+        "f627135ec0bb2eba5a2ee825e4456aeefebc2892a22256d584071816a54758dd": [
+          "897738a7b2383e1dcbfa96087c2f53c3"
+        ]
+      },
+      "status": "unresolved"
+    }
+  ],
+  "issue": 145,
+  "method_sha256": {
+    "helixatlas_path/xt2_m1_prototype.py": "da1cb90a41e39b741234f85afbfccb2ede4af678c5e72ec05ca4f27ed7bf5285",
+    "helixatlas_path/xt2_sample.py": "e405682eb4034d3722f54a23526de07ceb10b91ecca15c6bd088f7cceab40770",
+    "helixatlas_sphere/__init__.py": "791f43df6a93576e4bce9fcfafc9215d6745073783aa09b8ca10b42cafb0f659",
+    "helixatlas_sphere/cli.py": "98ade3bf80ec0ffd238f2de9368a01efafee374e14ef7cdc540f5a641e4dc851",
+    "helixatlas_sphere/codec.py": "e721aebcd25d530dae0dc03970c33721e24c0a1ca9d7dbff830670d6ced30352",
+    "helixatlas_sphere/errors.py": "8ad71034492777ccd2e44f997282675e45c37a39e1cd3d094861e7b497c47683",
+    "helixatlas_sphere/fastq.py": "0a280f820436a359f2792f4604f138ccdefd83bc3e2c866df384171a158d6a15",
+    "helixatlas_sphere/flow.py": "d2c5c38bf08ac0dc0a76d7fc5f466c8a021202ef582164ed42647b6e3788e56f",
+    "helixatlas_sphere/schema.py": "621e28491efae376fb790bfe6c15c0c06af11292b75675ecafea069420a4d64d",
+    "helixatlas_sphere/store.py": "5f7b499c9caaac0548ebd647a1e8c1b3ba67cf2b23c821585e58b69922127b3c",
+    "pilot.py": "280e5997401a7ab7b87950f42d755b7af745230c9ac2e5655f39f397ba4360ba",
+    "scripts/xt2_sample_contract.py": "0ffb12a130a2f023bfa49c67fb74d85867ba4690a4e302d195f869d740dad94f",
+    "scripts/xt2_sample_reference.py": "e17f714a164fc0c379decd2675d03618017fd76382d0b388ac264d0429819867",
+    "scripts/xt2_sample_reuse_audit.py": "1b0214ec439a678a9f207437605c4bec33081a619655280cb6d011ff783fc68c",
+    "scripts/xt2_sample_reuse_timing.py": "7e368056daa13fa36db1bf45e8dd1d0d30ebc01858ae1bec1b64f4b47b35e08c",
+    "scripts/xt2_sample_run.py": "13d8fad31716eed83ba7d5fb85fcb648c9e3f92f992ae769f09ccf43f232d594",
+    "scripts/xt2_sample_worker.py": "1b81a206de0f7f4623c6d974df45beec391f566d0fe7399a735c1e494c65b168",
+    "uv.lock": "d31c8cc09bec1e7e9dc62381cad2242b3f95552f1c6917cf8be9d23cdb9ffb19",
+    "vectorizers.py": "b511533ae95af614ea074d6c915295e68a8b516e6e981b0106ff7e42529ef730"
+  },
+  "passed": true,
+  "plan_sha256": "6f94b6cd53e3db8492cbda741c79c612cb7846de027b2e076a98f006775b0990"
+}

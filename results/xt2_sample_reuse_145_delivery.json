@@ -1,0 +1,227 @@
+{
+  "correctness_sha256": "cddc9ccf0638f7a43d2dad1e115e17fd28f10263520d58b1e6bf8decff4a7105",
+  "delivery": {
+    "changed_from_raw": [
+      "run.json",
+      "seal.json"
+    ],
+    "directory": "results/xt2-sample-reuse-145-evidence",
+    "sha256": {
+      "run.json": "47c3753f2d484eda84432d933c63063a7277a1618e4f102cd010e7695d11ce39",
+      "seal.json": "22199a059082d080f1c2ceba4b201503e94140a81e85c78ca9951313acdf6a1b",
+      "summary.json": "72ac2aa516442fc15fa7a59b110f04fad75fee39bd1f730168e2e6401bb5c1a5"
+    }
+  },
+  "issue": 145,
+  "measurement_commit": "5079cabd646a43931bc48dcfdbfa90f8b07ed1bd",
+  "paired_audit": [
+    {
+      "arm": "C",
+      "correctness_case_canonical_sha256": "c06b3264063f83ed30c8a1a4dda2c2457296b7ffc355624acc23d1d42f8a71b3",
+      "input_sha256": "b14f5fd0a94f2d3ff9fab03722213831c1ade53ce1da49a34bcdb0c66167670c",
+      "molecules": 8,
+      "prediction_sha256": {
+        "reuse": "d4376464dab00e9e6499d3f8c20747668c18eda35bc894a4243f5f5e39e67ceb",
+        "scan": "047f5dd954b0b2265c489f09b76bac3db9c3fba47ab5af672e19e10535042dc0"
+      },
+      "repeat": 0,
+      "sample": 7,
+      "status": "passed"
+    },
+    {
+      "arm": "C",
+      "correctness_case_canonical_sha256": "c06b3264063f83ed30c8a1a4dda2c2457296b7ffc355624acc23d1d42f8a71b3",
+      "input_sha256": "b14f5fd0a94f2d3ff9fab03722213831c1ade53ce1da49a34bcdb0c66167670c",
+      "molecules": 8,
+      "prediction_sha256": {
+        "reuse": "d4376464dab00e9e6499d3f8c20747668c18eda35bc894a4243f5f5e39e67ceb",
+        "scan": "047f5dd954b0b2265c489f09b76bac3db9c3fba47ab5af672e19e10535042dc0"
+      },
+      "repeat": 1,
+      "sample": 7,
+      "status": "passed"
+    },
+    {
+      "arm": "C",
+      "correctness_case_canonical_sha256": "c06b3264063f83ed30c8a1a4dda2c2457296b7ffc355624acc23d1d42f8a71b3",
+      "input_sha256": "b14f5fd0a94f2d3ff9fab03722213831c1ade53ce1da49a34bcdb0c66167670c",
+      "molecules": 8,
+      "prediction_sha256": {
+        "reuse": "d4376464dab00e9e6499d3f8c20747668c18eda35bc894a4243f5f5e39e67ceb",
+        "scan": "047f5dd954b0b2265c489f09b76bac3db9c3fba47ab5af672e19e10535042dc0"
+      },
+      "repeat": 2,
+      "sample": 7,
+      "status": "passed"
+    },
+    {
+      "arm": "D",
+      "correctness_case_canonical_sha256": "9ebe5834fccae3307bb288aaeaeb459df8acb2536e85b7b348230cbac30f9d64",
+      "input_sha256": "b14f5fd0a94f2d3ff9fab03722213831c1ade53ce1da49a34bcdb0c66167670c",
+      "molecules": 8,
+      "prediction_sha256": {
+        "reuse": "2af04a9ad5a00c3a7333e16d477b4ac452a778eef83a57331cd217595cf64c33",
+        "scan": "797ec1a2d86f99e8290456149263f354f23131b0e699c8861775ccf29f84aa7f"
+      },
+      "repeat": 0,
+      "sample": 7,
+      "status": "passed"
+    },
+    {
+      "arm": "D",
+      "correctness_case_canonical_sha256": "9ebe5834fccae3307bb288aaeaeb459df8acb2536e85b7b348230cbac30f9d64",
+      "input_sha256": "b14f5fd0a94f2d3ff9fab03722213831c1ade53ce1da49a34bcdb0c66167670c",
+      "molecules": 8,
+      "prediction_sha256": {
+        "reuse": "2af04a9ad5a00c3a7333e16d477b4ac452a778eef83a57331cd217595cf64c33",
+        "scan": "797ec1a2d86f99e8290456149263f354f23131b0e699c8861775ccf29f84aa7f"
+      },
+      "repeat": 1,
+      "sample": 7,
+      "status": "passed"
+    },
+    {
+      "arm": "D",
+      "correctness_case_canonical_sha256": "9ebe5834fccae3307bb288aaeaeb459df8acb2536e85b7b348230cbac30f9d64",
+      "input_sha256": "b14f5fd0a94f2d3ff9fab03722213831c1ade53ce1da49a34bcdb0c66167670c",
+      "molecules": 8,
+      "prediction_sha256": {
+        "reuse": "2af04a9ad5a00c3a7333e16d477b4ac452a778eef83a57331cd217595cf64c33",
+        "scan": "797ec1a2d86f99e8290456149263f354f23131b0e699c8861775ccf29f84aa7f"
+      },
+      "repeat": 2,
+      "sample": 7,
+      "status": "passed"
+    },
+    {
+      "arm": "C",
+      "correctness_case_canonical_sha256": "9de66d8c4d5b72658fa9adaaf1515cc262eaab3995e65b9aef5497b57e3793fe",
+      "input_sha256": "5235fe1506f9f89e735e75b7b58113b74a38c7a1da13b41ffa338ab30adcdfc1",
+      "molecules": 8,
+      "prediction_sha256": {
+        "reuse": "a51b929661e714244f1dc8052994dee87580b3b07ff501387bc54129a936f1bd",
+        "scan": "643ebce16ae9adfc1509d429ceee675765a09f65b8a75c82fa20552d8174e429"
+      },
+      "repeat": 0,
+      "sample": 8,
+      "status": "passed"
+    },
+    {
+      "arm": "C",
+      "correctness_case_canonical_sha256": "9de66d8c4d5b72658fa9adaaf1515cc262eaab3995e65b9aef5497b57e3793fe",
+      "input_sha256": "5235fe1506f9f89e735e75b7b58113b74a38c7a1da13b41ffa338ab30adcdfc1",
+      "molecules": 8,
+      "prediction_sha256": {
+        "reuse": "a51b929661e714244f1dc8052994dee87580b3b07ff501387bc54129a936f1bd",
+        "scan": "643ebce16ae9adfc1509d429ceee675765a09f65b8a75c82fa20552d8174e429"
+      },
+      "repeat": 1,
+      "sample": 8,
+      "status": "passed"
+    },
+    {
+      "arm": "C",
+      "correctness_case_canonical_sha256": "9de66d8c4d5b72658fa9adaaf1515cc262eaab3995e65b9aef5497b57e3793fe",
+      "input_sha256": "5235fe1506f9f89e735e75b7b58113b74a38c7a1da13b41ffa338ab30adcdfc1",
+      "molecules": 8,
+      "prediction_sha256": {
+        "reuse": "a51b929661e714244f1dc8052994dee87580b3b07ff501387bc54129a936f1bd",
+        "scan": "643ebce16ae9adfc1509d429ceee675765a09f65b8a75c82fa20552d8174e429"
+      },
+      "repeat": 2,
+      "sample": 8,
+      "status": "passed"
+    },
+    {
+      "arm": "D",
+      "correctness_case_canonical_sha256": "63d23d294e561f7fb8c984427d03c03f5c903afb2bda33308b15ed9f70361952",
+      "input_sha256": "5235fe1506f9f89e735e75b7b58113b74a38c7a1da13b41ffa338ab30adcdfc1",
+      "molecules": 8,
+      "prediction_sha256": {
+        "reuse": "05efca6ce8f6c96261927a4c92e094d9b763922e6011d3ac0494123020fd804f",
+        "scan": "dbbaf6f10ef8af46c72726d7c488876b56b5ce5b7bc82cb94c46ed4876cdf366"
+      },
+      "repeat": 0,
+      "sample": 8,
+      "status": "passed"
+    },
+    {
+      "arm": "D",
+      "correctness_case_canonical_sha256": "63d23d294e561f7fb8c984427d03c03f5c903afb2bda33308b15ed9f70361952",
+      "input_sha256": "5235fe1506f9f89e735e75b7b58113b74a38c7a1da13b41ffa338ab30adcdfc1",
+      "molecules": 8,
+      "prediction_sha256": {
+        "reuse": "05efca6ce8f6c96261927a4c92e094d9b763922e6011d3ac0494123020fd804f",
+        "scan": "dbbaf6f10ef8af46c72726d7c488876b56b5ce5b7bc82cb94c46ed4876cdf366"
+      },
+      "repeat": 1,
+      "sample": 8,
+      "status": "passed"
+    },
+    {
+      "arm": "D",
+      "correctness_case_canonical_sha256": "63d23d294e561f7fb8c984427d03c03f5c903afb2bda33308b15ed9f70361952",
+      "input_sha256": "5235fe1506f9f89e735e75b7b58113b74a38c7a1da13b41ffa338ab30adcdfc1",
+      "molecules": 8,
+      "prediction_sha256": {
+        "reuse": "05efca6ce8f6c96261927a4c92e094d9b763922e6011d3ac0494123020fd804f",
+        "scan": "dbbaf6f10ef8af46c72726d7c488876b56b5ce5b7bc82cb94c46ed4876cdf366"
+      },
+      "repeat": 2,
+      "sample": 8,
+      "status": "passed"
+    }
+  ],
+  "plan_sha256": "6f94b6cd53e3db8492cbda741c79c612cb7846de027b2e076a98f006775b0990",
+  "post_batch_checks": {
+    "fragment-ideal": {
+      "command": ".venv/bin/python -m scripts.fragment_ideal_validation",
+      "exit": 0,
+      "sha256": "fb77b2f28eb4ef23de7b9525fd67867fab23b96523ba66f109e481ea7aec0c77"
+    },
+    "strict-frozen": {
+      "command": ".venv/bin/python -B -m scripts.xt2_sample_reuse_frozen",
+      "exit": 0,
+      "sha256": "5d8753804b29eb475515201216e53532cdd74bf2fce9bc181e7003c9aaec51c2"
+    },
+    "unittest": {
+      "command": "$HOME/.local/bin/uv run --frozen python -m unittest discover -s tests -v",
+      "exit": 0,
+      "sha256": "46d6185e678d4db623b3c888812bdf9982405f2c9b0b72f1532e65a9923744b1"
+    },
+    "xt2-reuse": {
+      "command": ".venv/bin/python -B -m unittest discover -s tests -p test_xt2_sample_reuse.py -v",
+      "exit": 0,
+      "sha256": "67b880b94338a4c8852b9689d6c4a264ce238bac9092ea4e0dfe6b64449ff199"
+    },
+    "xt2-sample": {
+      "command": "PYTHONPATH=.venv/xt2-145-pytest .venv/bin/python -m pytest tests/xt2_sample_test.py",
+      "exit": 0,
+      "sha256": "68040a716cc1e8dea2b5b035bdb2985ea0821bda8e95a62e333e703b582e21e3"
+    }
+  },
+  "raw": {
+    "sha256": {
+      "run.json": "0ef6dfef297623868642429f51d6299515afa4f687513fb91aad7bd2c5cc6f3e",
+      "seal.json": "8fd7c4b161c49fed2e6b2260dcc44591617626888a2495f770be95fa02e07811",
+      "summary.json": "72ac2aa516442fc15fa7a59b110f04fad75fee39bd1f730168e2e6401bb5c1a5"
+    }
+  },
+  "test_summary": {
+    "frozen_receipts_verified": 66,
+    "stable_frozen_score_sha256": "d6803f370ca05691b8c2b9580ed1539a95d1a207beb5780b959cc2c32d4b7756",
+    "unittest": {
+      "passed": 908,
+      "skip": "V21z FASTA panel missing all 6 files",
+      "skipped": 1
+    },
+    "xt2_reuse_passed": 13,
+    "xt2_sample_passed": 64
+  },
+  "verified": {
+    "first_difference": null,
+    "planned_attempts": 24,
+    "scientific_pairs": 12,
+    "verified_receipts": 24
+  }
+}
