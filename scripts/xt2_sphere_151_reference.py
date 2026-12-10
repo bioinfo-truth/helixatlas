@@ -29,8 +29,38 @@ CONSTRAINTS = {
 }
 
 
-def opaque(kind: str, key: str) -> str:
-    return sha256(f"xt2-sphere-151-v1/{kind}/{key}".encode("ascii")).hexdigest()[:12]
+# Case, pair and physical-fragment IDs were drawn once with secrets.token_hex(12).
+# Keep the assignment here so generation can replay the published anonymous inputs.
+FROZEN_IDENTIFIERS = {
+    "fold": (
+        "aed19dcc6948cd804491a9f0", "27011c2a496f3518ae19cd5b",
+        {
+            0: "bdf54255e1885e58628e1bfb",
+            53: "5e3f92a477af6d6b6247ed66",
+            109: "7312263117960eedc829dec8",
+            166: "756e84f5bf45b633ab437416",
+            226: "7cc2b6dee1a634c3571eee15",
+            274: "964aa5ab126f6e9ecf67cd09",
+            302: "00cbcd8294bfa8b24500b972",
+        },
+    ),
+    "bridge": (
+        "5c95142260e0d19b1f74e151", "bdb2afe71e1ad0ed0d33c8d5",
+        {
+            0: "bac423e324cfeb884d667c74",
+            53: "5103cda0244d961a3d0d8df2",
+            71: "05d0cd5f2394a83a37cc2bd9",
+            152: "6ad4fe8a70b5ec15a121d98d",
+        },
+    ),
+    "gap": (
+        "c9b9e9f54ad0f5af0fd7bd1f", "1b588f9914f9212fb7cf31e1",
+        {
+            0: "8464746d5fe3a2156d4bd779",
+            152: "23b55162ca9f61c5fe5ad785",
+        },
+    ),
+}
 
 
 def random_dna(key: str, length: int) -> str:
@@ -44,17 +74,16 @@ def panel() -> tuple[dict, dict[str, tuple[str, str]], dict]:
     returning = returning[:72] + {"A": "C", "C": "G", "G": "T", "T": "A"}[returning[72]] + returning[73:]
     definitions = (
         ("fold", arm + random_dna("turn", 152) + returning + random_dna("tail", 200),
-         [0, 53, 109, 166, 226, 274, 302], 302, 652),
-        ("bridge", random_dna("bridge", 502), [0, 53, 71, 152], 152, 502),
-        ("gap", random_dna("gap", 704), [0, 152], 152, 704),
+         302, 652),
+        ("bridge", random_dna("bridge", 502), 152, 502),
+        ("gap", random_dna("gap", 704), 152, 704),
     )
     query = {"schema": "xt2-sphere-151-queries-v1", "constraints": CONSTRAINTS, "cases": []}
     reads, generation = {}, {}
-    for key, template, starts, target, window in definitions:
-        pair_id = opaque("pair", key)
-        fragments = {start: opaque("fragment", f"{key}/{start}") for start in starts}
+    for key, template, target, window in definitions:
+        case_id, pair_id, fragments = FROZEN_IDENTIFIERS[key]
         query["cases"].append({
-            "case_id": opaque("case", key), "pair_id": pair_id, "seed_fragment": fragments[0],
+            "case_id": case_id, "pair_id": pair_id, "seed_fragment": fragments[0],
             "fragments": sorted(fragments.values()), "window_length": window,
             "source": {"fragment": fragments[0], "mate": 1, "raw_offset": READ_LENGTH - K},
             "target": {"fragment": fragments[target], "mate": 1, "raw_offset": 0},
