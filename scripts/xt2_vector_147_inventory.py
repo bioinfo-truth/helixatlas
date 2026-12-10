@@ -57,14 +57,19 @@ def short_series_witnesses(graph, domains, fragments, covers):
     return witnesses
 
 
-def older_case(archive, name, directory):
+def public_case(archive, name, directory, config):
+    """Read only the allowlisted FASTQ pair and its checksum manifest."""
     for relative in ("SHA256SUMS", "synthetic/input/R1.fastq", "synthetic/input/R2.fastq"):
         target = directory / relative
         target.parent.mkdir(parents=True, exist_ok=True)
         with archive.extractfile(f"packages/{name}/{relative}") as source:
             target.write_bytes(source.read())
+    return verify_inputs(directory, config)
+
+
+def older_case(archive, name, directory):
     config = PrototypeConfig()
-    inputs = verify_inputs(directory, config)
+    inputs = public_case(archive, name, directory, config)
     graph = SegmentGraph.build(inputs.fragments, config)
     domains, open_seeds = {}, set()
     for fragment in sorted(inputs.fragments, key=lambda row: row.fragment_id):

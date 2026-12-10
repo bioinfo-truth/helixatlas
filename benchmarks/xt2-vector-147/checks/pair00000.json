@@ -1,0 +1,108 @@
+{
+  "complete": true,
+  "entry": "morphology_input_controls_from_replay",
+  "fragment": "pair00000",
+  "guard": {
+    "after": {
+      "class": [
+        "P1.9.5",
+        "P2.9.5"
+      ],
+      "decision": {
+        "asserted_on_morphology_alone": false,
+        "final_class": [
+          "P1.9.5",
+          "P2.9.5"
+        ],
+        "final_reason": "multiple_observed_compatible_paths",
+        "final_status": "set_asserted",
+        "proposed_class": [
+          "P1.9.5"
+        ],
+        "shape_conflict": false,
+        "shape_preferred_candidate": "P1.9.5",
+        "verdict": "shape_proposal_would_remove_compatible_paths",
+        "verified_class": [
+          "P1.9.5",
+          "P2.9.5"
+        ]
+      },
+      "placements_sha256": "90eb3232927a2aa2fb9fb6a6a4d2f8f47a24b6911a10d0bca29509c6fc3c09f8",
+      "shape_preference": {
+        "margin": 0.110857,
+        "preference_passes_margin": true,
+        "preferred_candidate": "P1.9.5",
+        "verified": true
+      },
+      "status": "set_asserted",
+      "unresolved_reason": "multiple_observed_compatible_paths"
+    },
+    "before": {
+      "class": [
+        "P1.9.5",
+        "P2.9.5"
+      ],
+      "decision": {
+        "asserted_on_morphology_alone": false,
+        "final_class": [
+          "P1.9.5",
+          "P2.9.5"
+        ],
+        "final_reason": "multiple_observed_compatible_paths",
+        "final_status": "set_asserted",
+        "proposed_class": [
+          "P2.9.5"
+        ],
+        "shape_conflict": false,
+        "shape_preferred_candidate": "P2.9.5",
+        "verdict": "shape_proposal_would_remove_compatible_paths",
+        "verified_class": [
+          "P1.9.5",
+          "P2.9.5"
+        ]
+      },
+      "placements_sha256": "90eb3232927a2aa2fb9fb6a6a4d2f8f47a24b6911a10d0bca29509c6fc3c09f8",
+      "shape_preference": {
+        "margin": 0.110857,
+        "preference_passes_margin": true,
+        "preferred_candidate": "P2.9.5",
+        "verified": true
+      },
+      "status": "set_asserted",
+      "unresolved_reason": "multiple_observed_compatible_paths"
+    },
+    "c_prediction_sha256_after": "e3d90f9409b0bc0b47c5079351c863a3aab1169312f33a744c28c2f22c0980c2",
+    "c_prediction_sha256_before": "e3d90f9409b0bc0b47c5079351c863a3aab1169312f33a744c28c2f22c0980c2",
+    "c_prediction_unchanged": true,
+    "c_status_unchanged": true,
+    "d_class_unchanged": true,
+    "d_placements_unchanged": true,
+    "d_status_unchanged": true,
+    "swapped_ports": [
+      1,
+      2
+    ],
+    "target_id": "pair00000",
+    "verified_class": [
+      "P1.9.5",
+      "P2.9.5"
+    ]
+  },
+  "placements": {
+    "P1.9.5": [
+      [
+        2930,
+        3130,
+        350
+      ]
+    ],
+    "P2.9.5": [
+      [
+        2974,
+        3174,
+        350
+      ]
+    ]
+  },
+  "status": "set_asserted"
+}
