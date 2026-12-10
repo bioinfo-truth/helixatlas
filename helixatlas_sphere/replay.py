@@ -39,6 +39,17 @@ def _original_start(length: int, offset: int, width: int, strand: str) -> int:
     return offset if strand == "+" else length - offset - width
 
 
+def exact_segment_starts(
+    literal: str, starts: dict[str, list[Start]], sequences: list[str], k: int
+) -> list[Start]:
+    """Return every oriented occurrence using a k-mer prefix index."""
+    return [
+        (row, offset)
+        for row, offset in starts.get(literal[:k], ())
+        if sequences[row].startswith(literal, offset)
+    ]
+
+
 def _segment_occurrences(
     starts: dict[str, list[Start]], sequences: list[str], k: int, queries: set[str]
 ) -> dict[str, list[Start]]:
@@ -61,11 +72,7 @@ def _segment_occurrences(
                 pending.append((extended, placements))
 
     for literal in queries - segments.keys():
-        segments[literal] = [
-            (read, offset)
-            for read, offset in starts.get(literal[:k], ())
-            if sequences[read].startswith(literal, offset)
-        ]
+        segments[literal] = exact_segment_starts(literal, starts, sequences, k)
     return segments
 
 
