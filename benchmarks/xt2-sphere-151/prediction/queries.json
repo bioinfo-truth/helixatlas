@@ -1,0 +1,85 @@
+{
+  "cases": [
+    {
+      "case_id": "c9b9e9f54ad0f5af0fd7bd1f",
+      "fragments": [
+        "23b55162ca9f61c5fe5ad785",
+        "8464746d5fe3a2156d4bd779"
+      ],
+      "pair_id": "1b588f9914f9212fb7cf31e1",
+      "seed_fragment": "8464746d5fe3a2156d4bd779",
+      "source": {
+        "fragment": "8464746d5fe3a2156d4bd779",
+        "mate": 1,
+        "raw_offset": 119
+      },
+      "target": {
+        "fragment": "23b55162ca9f61c5fe5ad785",
+        "mate": 1,
+        "raw_offset": 0
+      },
+      "window_length": 704
+    },
+    {
+      "case_id": "aed19dcc6948cd804491a9f0",
+      "fragments": [
+        "00cbcd8294bfa8b24500b972",
+        "5e3f92a477af6d6b6247ed66",
+        "7312263117960eedc829dec8",
+        "756e84f5bf45b633ab437416",
+        "7cc2b6dee1a634c3571eee15",
+        "964aa5ab126f6e9ecf67cd09",
+        "bdf54255e1885e58628e1bfb"
+      ],
+      "pair_id": "27011c2a496f3518ae19cd5b",
+      "seed_fragment": "bdf54255e1885e58628e1bfb",
+      "source": {
+        "fragment": "bdf54255e1885e58628e1bfb",
+        "mate": 1,
+        "raw_offset": 119
+      },
+      "target": {
+        "fragment": "00cbcd8294bfa8b24500b972",
+        "mate": 1,
+        "raw_offset": 0
+      },
+      "window_length": 652
+    },
+    {
+      "case_id": "5c95142260e0d19b1f74e151",
+      "fragments": [
+        "05d0cd5f2394a83a37cc2bd9",
+        "5103cda0244d961a3d0d8df2",
+        "6ad4fe8a70b5ec15a121d98d",
+        "bac423e324cfeb884d667c74"
+      ],
+      "pair_id": "bdb2afe71e1ad0ed0d33c8d5",
+      "seed_fragment": "bac423e324cfeb884d667c74",
+      "source": {
+        "fragment": "bac423e324cfeb884d667c74",
+        "mate": 1,
+        "raw_offset": 119
+      },
+      "target": {
+        "fragment": "6ad4fe8a70b5ec15a121d98d",
+        "mate": 1,
+        "raw_offset": 0
+      },
+      "window_length": 502
+    }
+  ],
+  "constraints": {
+    "anchor_k": 31,
+    "directed_shift_range": [
+      1,
+      33
+    ],
+    "domain": "one linear walk of window_length, 0-based half-open coordinates; exact full mates",
+    "insert_bp": 350,
+    "library_orientation": "FR",
+    "origin": "seed R1 at offset 0 on the forward local walk",
+    "read_length": 150,
+    "version": "xt2-sphere-151-local-domain-v1"
+  },
+  "schema": "xt2-sphere-151-queries-v1"
+}
