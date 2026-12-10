@@ -1,0 +1,837 @@
+{
+  "issue_140": [
+    {
+      "case": "baseline",
+      "closed_two_placement_shortlist": 0,
+      "first_seed": null,
+      "fragments": 1200,
+      "inputs": {
+        "synthetic/input/R1.fastq": "3597f73b7c6efffc82c68d7443db2b5848f43f8915550e6cab42ad97c02a4477",
+        "synthetic/input/R2.fastq": "ac2e9526845ab50cb2e7f8fb7595d5f326952c01129de413985e8ba973fd895c"
+      },
+      "minimum_covers": [
+        [
+          "P0.7.3",
+          "P1.9.5",
+          "P2.9.6",
+          "P8.7.4"
+        ],
+        [
+          "P0.7.3",
+          "P1.9.6",
+          "P2.9.5",
+          "P8.7.4"
+        ],
+        [
+          "P0.7.4",
+          "P1.9.5",
+          "P2.9.6",
+          "P8.7.3"
+        ],
+        [
+          "P0.7.4",
+          "P1.9.6",
+          "P2.9.5",
+          "P8.7.3"
+        ]
+      ],
+      "multicandidate_narrowed_in_minimum_covers": 0,
+      "paths": {
+        "P0.7.3": 3753,
+        "P0.7.4": 3766,
+        "P1.9.5": 3752,
+        "P1.9.6": 3754,
+        "P2.9.5": 3796,
+        "P2.9.6": 3798,
+        "P8.7.3": 3777,
+        "P8.7.4": 3790
+      },
+      "placement_domain_counts": [
+        {
+          "fragments": 679,
+          "paths": 2,
+          "window_open": false
+        },
+        {
+          "fragments": 521,
+          "paths": 4,
+          "window_open": false
+        }
+      ]
+    },
+    {
+      "case": "parallel-1-600",
+      "closed_two_placement_shortlist": 0,
+      "first_seed": null,
+      "fragments": 600,
+      "inputs": {
+        "synthetic/input/R1.fastq": "4859e675f4528820c998ca69dca9f55e6492a2c4b5df43cedd97104475483e98",
+        "synthetic/input/R2.fastq": "1a6d1ab31a1e4b7e2ceb75a35284b62b3cacfd6908fe1b24999753c6fad4c9d8"
+      },
+      "minimum_covers": [
+        [
+          "P3.1.0",
+          "P3.2.0"
+        ]
+      ],
+      "multicandidate_narrowed_in_minimum_covers": 0,
+      "paths": {
+        "P3.1.0": 1020,
+        "P3.2.0": 1020
+      },
+      "placement_domain_counts": [
+        {
+          "fragments": 475,
+          "paths": 1,
+          "window_open": false
+        },
+        {
+          "fragments": 125,
+          "paths": 2,
+          "window_open": false
+        }
+      ]
+    },
+    {
+      "case": "parallel-2-600",
+      "closed_two_placement_shortlist": 0,
+      "first_seed": null,
+      "fragments": 600,
+      "inputs": {
+        "synthetic/input/R1.fastq": "d628d7ca25aa1405f512e8d62f5a8b12f2fd269bc53d20cda461af79840f23fa",
+        "synthetic/input/R2.fastq": "a37bc999e824c4be0aa291c17ecd2d37cbbb1a45a616281e519ca73b4dc0e35e"
+      },
+      "minimum_covers": [
+        [
+          "P4.1.0",
+          "P4.2.0",
+          "P4.3.0"
+        ]
+      ],
+      "multicandidate_narrowed_in_minimum_covers": 0,
+      "paths": {
+        "P4.1.0": 1020,
+        "P4.2.0": 1020,
+        "P4.3.0": 1020
+      },
+      "placement_domain_counts": [
+        {
+          "fragments": 476,
+          "paths": 1,
+          "window_open": false
+        },
+        {
+          "fragments": 124,
+          "paths": 3,
+          "window_open": false
+        }
+      ]
+    },
+    {
+      "case": "parallel-2-1200",
+      "closed_two_placement_shortlist": 0,
+      "first_seed": null,
+      "fragments": 1200,
+      "inputs": {
+        "synthetic/input/R1.fastq": "6ee04c872210755e2da161e9bdb09eac9a0100539071f00bf5824022a4caee71",
+        "synthetic/input/R2.fastq": "de594a3784d8777c48361c5ddccdede29b5831598a4bd63268e126f3f69e0d70"
+      },
+      "minimum_covers": [
+        [
+          "P4.1.0",
+          "P4.2.0",
+          "P4.3.0"
+        ]
+      ],
+      "multicandidate_narrowed_in_minimum_covers": 0,
+      "paths": {
+        "P4.1.0": 1020,
+        "P4.2.0": 1020,
+        "P4.3.0": 1020
+      },
+      "placement_domain_counts": [
+        {
+          "fragments": 963,
+          "paths": 1,
+          "window_open": false
+        },
+        {
+          "fragments": 237,
+          "paths": 3,
+          "window_open": false
+        }
+      ]
+    },
+    {
+      "bridge_witnesses": {
+        "P4.2.6.0.5": [
+          {
+            "fragment": "fragment00003",
+            "placement": [
+              415,
+              615,
+              350
+            ]
+          },
+          {
+            "fragment": "fragment00005",
+            "placement": [
+              386,
+              586,
+              350
+            ]
+          }
+        ],
+        "P4.3.6.1.5": [
+          {
+            "fragment": "fragment00018",
+            "placement": [
+              504,
+              704,
+              350
+            ]
+          },
+          {
+            "fragment": "fragment00032",
+            "placement": [
+              385,
+              585,
+              350
+            ]
+          }
+        ]
+      },
+      "case": "short_series-1-600",
+      "closed_two_placement_shortlist": 35,
+      "first_seed": {
+        "fragment": "fragment00014",
+        "placements": {
+          "P4.2.6.0.5": [
+            [
+              603,
+              803,
+              350
+            ]
+          ],
+          "P4.3.6.0.5": [
+            [
+              603,
+              803,
+              350
+            ]
+          ]
+        }
+      },
+      "fragments": 600,
+      "graph_segments": {
+        "0": {
+          "length": 235,
+          "successors": [
+            5
+          ]
+        },
+        "1": {
+          "length": 235,
+          "successors": [
+            5
+          ]
+        },
+        "2": {
+          "length": 235,
+          "successors": [
+            6
+          ]
+        },
+        "3": {
+          "length": 235,
+          "successors": [
+            6
+          ]
+        },
+        "4": {
+          "length": 420,
+          "successors": [
+            2,
+            3
+          ]
+        },
+        "5": {
+          "length": 420,
+          "successors": []
+        },
+        "6": {
+          "length": 72,
+          "successors": [
+            0,
+            1
+          ]
+        }
+      },
+      "inputs": {
+        "synthetic/input/R1.fastq": "c149ea9cf408e1dad408cf2602dc34bdbe303b0b2b7755f8a5477dd9e0f96ad4",
+        "synthetic/input/R2.fastq": "4005e208f99cd828e8c26aa052af809a748806d96af6a9c7845ff34e8c52d8ca"
+      },
+      "minimum_covers": [
+        [
+          "P4.2.6.0.5",
+          "P4.3.6.1.5"
+        ]
+      ],
+      "multicandidate_narrowed_in_minimum_covers": 319,
+      "paths": {
+        "P4.2.6.0.5": 1262,
+        "P4.2.6.1.5": 1262,
+        "P4.3.6.0.5": 1262,
+        "P4.3.6.1.5": 1262
+      },
+      "placement_domain_counts": [
+        {
+          "fragments": 158,
+          "paths": 1,
+          "window_open": false
+        },
+        {
+          "fragments": 35,
+          "paths": 2,
+          "window_open": false
+        },
+        {
+          "fragments": 8,
+          "paths": 1,
+          "window_open": true
+        },
+        {
+          "fragments": 284,
+          "paths": 2,
+          "window_open": true
+        },
+        {
+          "fragments": 115,
+          "paths": 4,
+          "window_open": true
+        }
+      ],
+      "seed_anchors": [
+        0,
+        5,
+        6
+      ],
+      "seed_window": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "case": "short_series-2-600",
+      "closed_two_placement_shortlist": 36,
+      "first_seed": {
+        "fragment": "fragment00007",
+        "placements": {
+          "P4.2.9.0.7.5.8": [
+            [
+              597,
+              797,
+              350
+            ]
+          ],
+          "P4.3.9.0.7.5.8": [
+            [
+              597,
+              797,
+              350
+            ]
+          ]
+        }
+      },
+      "fragments": 600,
+      "inputs": {
+        "synthetic/input/R1.fastq": "57cdfa35220da87cb5b4d0852368b9b55da46a25f59bf7a746f4db9ed1a513be",
+        "synthetic/input/R2.fastq": "df9b4011f5d5d8fc7e1c039477bc7da2325e580b1390a5278999992dee75b840"
+      },
+      "minimum_covers": [
+        [
+          "P4.2.9.0.7.5.8",
+          "P4.3.9.1.7.6.8"
+        ]
+      ],
+      "multicandidate_narrowed_in_minimum_covers": 504,
+      "paths": {
+        "P4.2.9.0.7.5.8": 1509,
+        "P4.2.9.0.7.6.8": 1509,
+        "P4.2.9.1.7.5.8": 1509,
+        "P4.2.9.1.7.6.8": 1509,
+        "P4.3.9.0.7.5.8": 1509,
+        "P4.3.9.0.7.6.8": 1509,
+        "P4.3.9.1.7.5.8": 1509,
+        "P4.3.9.1.7.6.8": 1509
+      },
+      "placement_domain_counts": [
+        {
+          "fragments": 4,
+          "paths": 1,
+          "window_open": false
+        },
+        {
+          "fragments": 36,
+          "paths": 2,
+          "window_open": false
+        },
+        {
+          "fragments": 6,
+          "paths": 1,
+          "window_open": true
+        },
+        {
+          "fragments": 210,
+          "paths": 2,
+          "window_open": true
+        },
+        {
+          "fragments": 258,
+          "paths": 4,
+          "window_open": true
+        },
+        {
+          "fragments": 86,
+          "paths": 8,
+          "window_open": true
+        }
+      ]
+    },
+    {
+      "case": "short_series-2-1200",
+      "closed_two_placement_shortlist": 77,
+      "first_seed": {
+        "fragment": "fragment00002",
+        "placements": {
+          "P4.2.9.0.7.5.8": [
+            [
+              559,
+              759,
+              350
+            ]
+          ],
+          "P4.2.9.0.7.6.8": [
+            [
+              559,
+              759,
+              350
+            ]
+          ]
+        }
+      },
+      "fragments": 1200,
+      "inputs": {
+        "synthetic/input/R1.fastq": "f53ffb5304cc6ca7cc9df9a0ad49c60101f2ac70baaf18014531d01e694f14c1",
+        "synthetic/input/R2.fastq": "1827eed2b5b73ec313d8bfac10764622b590fee2107c7b8e4913895c35e77628"
+      },
+      "minimum_covers": [
+        [
+          "P4.2.9.0.7.5.8",
+          "P4.3.9.1.7.6.8"
+        ]
+      ],
+      "multicandidate_narrowed_in_minimum_covers": 1013,
+      "paths": {
+        "P4.2.9.0.7.5.8": 1509,
+        "P4.2.9.0.7.6.8": 1509,
+        "P4.2.9.1.7.5.8": 1509,
+        "P4.2.9.1.7.6.8": 1509,
+        "P4.3.9.0.7.5.8": 1509,
+        "P4.3.9.0.7.6.8": 1509,
+        "P4.3.9.1.7.5.8": 1509,
+        "P4.3.9.1.7.6.8": 1509
+      },
+      "placement_domain_counts": [
+        {
+          "fragments": 8,
+          "paths": 1,
+          "window_open": false
+        },
+        {
+          "fragments": 77,
+          "paths": 2,
+          "window_open": false
+        },
+        {
+          "fragments": 17,
+          "paths": 1,
+          "window_open": true
+        },
+        {
+          "fragments": 423,
+          "paths": 2,
+          "window_open": true
+        },
+        {
+          "fragments": 513,
+          "paths": 4,
+          "window_open": true
+        },
+        {
+          "fragments": 162,
+          "paths": 8,
+          "window_open": true
+        }
+      ]
+    },
+    {
+      "case": "long_corridor-1-600",
+      "closed_two_placement_shortlist": 0,
+      "first_seed": null,
+      "fragments": 600,
+      "inputs": {
+        "synthetic/input/R1.fastq": "ae1ed95c661f1a1a027028e694d0004f417b27930d4952094a98b9105c1123fc",
+        "synthetic/input/R2.fastq": "433bcc75ccbac08fbbb5aa43b446e4c91d4226f3fb11969dc02e49388b7bc72f"
+      },
+      "minimum_covers": [
+        [
+          "P5.3.2.0.6",
+          "P5.4.2.1.6"
+        ],
+        [
+          "P5.3.2.1.6",
+          "P5.4.2.0.6"
+        ]
+      ],
+      "multicandidate_narrowed_in_minimum_covers": 0,
+      "paths": {
+        "P5.3.2.0.6": 1700,
+        "P5.3.2.1.6": 1700,
+        "P5.4.2.0.6": 1700,
+        "P5.4.2.1.6": 1700
+      },
+      "placement_domain_counts": [
+        {
+          "fragments": 252,
+          "paths": 2,
+          "window_open": false
+        },
+        {
+          "fragments": 84,
+          "paths": 4,
+          "window_open": false
+        },
+        {
+          "fragments": 199,
+          "paths": 2,
+          "window_open": true
+        },
+        {
+          "fragments": 65,
+          "paths": 4,
+          "window_open": true
+        }
+      ]
+    },
+    {
+      "case": "long_corridor-2-600",
+      "closed_two_placement_shortlist": 0,
+      "first_seed": null,
+      "fragments": 600,
+      "inputs": {
+        "synthetic/input/R1.fastq": "4fc224364de5094e840d948ab9187207befc9293f566bf4caa002660e4911962",
+        "synthetic/input/R2.fastq": "06fa732bae3b2b8c311fd59a2c6f346dbafea15389209dcaeeb2b897b71c6d3f"
+      },
+      "minimum_covers": [
+        [
+          "P7.4.3.0.8",
+          "P7.5.3.1.8",
+          "P7.6.3.2.8"
+        ],
+        [
+          "P7.4.3.0.8",
+          "P7.5.3.2.8",
+          "P7.6.3.1.8"
+        ],
+        [
+          "P7.4.3.1.8",
+          "P7.5.3.0.8",
+          "P7.6.3.2.8"
+        ],
+        [
+          "P7.4.3.1.8",
+          "P7.5.3.2.8",
+          "P7.6.3.0.8"
+        ],
+        [
+          "P7.4.3.2.8",
+          "P7.5.3.0.8",
+          "P7.6.3.1.8"
+        ],
+        [
+          "P7.4.3.2.8",
+          "P7.5.3.1.8",
+          "P7.6.3.0.8"
+        ]
+      ],
+      "multicandidate_narrowed_in_minimum_covers": 0,
+      "paths": {
+        "P7.4.3.0.8": 1700,
+        "P7.4.3.1.8": 1700,
+        "P7.4.3.2.8": 1700,
+        "P7.5.3.0.8": 1700,
+        "P7.5.3.1.8": 1700,
+        "P7.5.3.2.8": 1700,
+        "P7.6.3.0.8": 1700,
+        "P7.6.3.1.8": 1700,
+        "P7.6.3.2.8": 1700
+      },
+      "placement_domain_counts": [
+        {
+          "fragments": 277,
+          "paths": 3,
+          "window_open": false
+        },
+        {
+          "fragments": 73,
+          "paths": 9,
+          "window_open": false
+        },
+        {
+          "fragments": 177,
+          "paths": 3,
+          "window_open": true
+        },
+        {
+          "fragments": 73,
+          "paths": 9,
+          "window_open": true
+        }
+      ]
+    },
+    {
+      "case": "long_corridor-2-1200",
+      "closed_two_placement_shortlist": 0,
+      "first_seed": null,
+      "fragments": 1200,
+      "inputs": {
+        "synthetic/input/R1.fastq": "0629d9acd030c59c9eff22f4ac207fa3d97d7b8bfe92c9f793977b6eec573046",
+        "synthetic/input/R2.fastq": "6771aa4b0ac263380fec42f5118512c9b10a8425cb2fd14db23bb55be0058355"
+      },
+      "minimum_covers": [
+        [
+          "P7.4.3.0.8",
+          "P7.5.3.1.8",
+          "P7.6.3.2.8"
+        ],
+        [
+          "P7.4.3.0.8",
+          "P7.5.3.2.8",
+          "P7.6.3.1.8"
+        ],
+        [
+          "P7.4.3.1.8",
+          "P7.5.3.0.8",
+          "P7.6.3.2.8"
+        ],
+        [
+          "P7.4.3.1.8",
+          "P7.5.3.2.8",
+          "P7.6.3.0.8"
+        ],
+        [
+          "P7.4.3.2.8",
+          "P7.5.3.0.8",
+          "P7.6.3.1.8"
+        ],
+        [
+          "P7.4.3.2.8",
+          "P7.5.3.1.8",
+          "P7.6.3.0.8"
+        ]
+      ],
+      "multicandidate_narrowed_in_minimum_covers": 0,
+      "paths": {
+        "P7.4.3.0.8": 1700,
+        "P7.4.3.1.8": 1700,
+        "P7.4.3.2.8": 1700,
+        "P7.5.3.0.8": 1700,
+        "P7.5.3.1.8": 1700,
+        "P7.5.3.2.8": 1700,
+        "P7.6.3.0.8": 1700,
+        "P7.6.3.1.8": 1700,
+        "P7.6.3.2.8": 1700
+      },
+      "placement_domain_counts": [
+        {
+          "fragments": 531,
+          "paths": 3,
+          "window_open": false
+        },
+        {
+          "fragments": 142,
+          "paths": 9,
+          "window_open": false
+        },
+        {
+          "fragments": 387,
+          "paths": 3,
+          "window_open": true
+        },
+        {
+          "fragments": 140,
+          "paths": 9,
+          "window_open": true
+        }
+      ]
+    }
+  ],
+  "issue_141": [
+    {
+      "distinct_paired_cores": 1,
+      "fragments": 5,
+      "input_sha256": "c22c815e18d38904370da5ca1eac64e02bd333ac4c8cc1667ff355853b8e6411",
+      "observation_bag_sha256": "8dd5e2da5d2a93401a28c842f57dc2b30769831d845c896beebbf9c166e2ec34",
+      "sample": 0,
+      "skeletons": 5
+    },
+    {
+      "distinct_paired_cores": 1,
+      "fragments": 20,
+      "input_sha256": "29d19c058a363e8f9cd27fc7eab903e07ed166a6a4e6603b5763eb32b078f377",
+      "observation_bag_sha256": "8e0a202acf49ed05f5d3ead69aaa0b6519aaf0f46c6e867354cf990a8307e2e9",
+      "sample": 1,
+      "skeletons": 5
+    },
+    {
+      "distinct_paired_cores": 1,
+      "fragments": 20,
+      "input_sha256": "952fd2b82dac17eefb6529ab016ffcf5516cdae46258161d85358ae0c4dbcddd",
+      "observation_bag_sha256": "c7c5d465634f46ea0c86068067dc92de4888ad06ed5d794b0b23c615582d6dfe",
+      "sample": 2,
+      "skeletons": 20
+    },
+    {
+      "distinct_paired_cores": 1,
+      "fragments": 40,
+      "input_sha256": "d01d9a3a5fc8df63955fb7cf430ab5d4f8695860d551b0cb8cdcc10c083aa1cc",
+      "observation_bag_sha256": "44fb114eb56bb19a29a18171a7d308a9dc3f5651c3142589645ae19d4def930e",
+      "sample": 3,
+      "skeletons": 40
+    },
+    {
+      "distinct_paired_cores": 1,
+      "fragments": 10,
+      "input_sha256": "ea473e4a35c87434bb1f47ebcf8061c84a6f72cafff7df750ba97e9ba6f79665",
+      "observation_bag_sha256": "143333a742eb541ed145f1050761c34608706f21714dfc87a8aa23e68c427d7f",
+      "sample": 4,
+      "skeletons": 10
+    },
+    {
+      "distinct_paired_cores": 3,
+      "fragments": 48,
+      "input_sha256": "51b0b29d54b52c062fb0a4f210cf1bfb59795c1030f604936c335fe9d6499d0f",
+      "observation_bag_sha256": "27d4603c561a4e50e159084af92dacd183f8659c6e119c172bf7795674bb6573",
+      "sample": 5,
+      "skeletons": 48
+    },
+    {
+      "distinct_paired_cores": 2,
+      "fragments": 48,
+      "input_sha256": "559357ae021a4d3b3d2afe088429b53a47fce258bb5f1cca9b88700014582be8",
+      "observation_bag_sha256": "8743321c92f99cd444aa416ed248c6fb41ffa8e029c96e8766af28848e5a64bb",
+      "sample": 6,
+      "skeletons": 48
+    },
+    {
+      "fragments": 8,
+      "input_sha256": "b14f5fd0a94f2d3ff9fab03722213831c1ade53ce1da49a34bcdb0c66167670c",
+      "island_lengths": [
+        344,
+        348
+      ],
+      "island_seed_placements": [
+        [
+          [
+            0,
+            130,
+            280
+          ]
+        ],
+        []
+      ],
+      "observation_bag_sha256": "ea2b63a9b00ff385a84c85ac02cc369882a35c74a07e28f36967bb466603125b",
+      "repeat_witness_seed_placements": [
+        [
+          0,
+          130,
+          280
+        ],
+        [
+          772,
+          902,
+          280
+        ]
+      ],
+      "sample": 7,
+      "seed_fragment": "abbe3f5391ecb8c6b86fcb3152800d38",
+      "seed_span_sha256": "e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+      "skeletons": 8,
+      "skeletons_per_island": [
+        3,
+        5
+      ]
+    },
+    {
+      "fragments": 8,
+      "input_sha256": "5235fe1506f9f89e735e75b7b58113b74a38c7a1da13b41ffa338ab30adcdfc1",
+      "island_lengths": [
+        344,
+        348
+      ],
+      "island_seed_placements": [
+        [
+          [
+            0,
+            130,
+            280
+          ]
+        ],
+        []
+      ],
+      "observation_bag_sha256": "ea2b63a9b00ff385a84c85ac02cc369882a35c74a07e28f36967bb466603125b",
+      "repeat_witness_seed_placements": [
+        [
+          0,
+          130,
+          280
+        ],
+        [
+          772,
+          902,
+          280
+        ]
+      ],
+      "sample": 8,
+      "seed_fragment": "d70c155709b28a56e853274364350b30",
+      "seed_span_sha256": "e78fc0c1dcbe9d9057ca025d24052057734eca8947f964328b833dff97a6ea9b",
+      "skeletons": 8,
+      "skeletons_per_island": [
+        3,
+        5
+      ]
+    },
+    {
+      "distinct_paired_cores": 2,
+      "fragments": 64,
+      "input_sha256": "708a0018d43253a5efef77a46c678c7851cece161d57cc2161415dd3fc38f1bf",
+      "observation_bag_sha256": "b1b34a00cad5023a2135d714a53bbf66ca35e876ef02d09f4ca894dff98ab790",
+      "sample": 9,
+      "skeletons": 52
+    },
+    {
+      "distinct_paired_cores": 1,
+      "fragments": 48,
+      "input_sha256": "c2f29aabf31cb7c0fca14316a967b785dfb8e3346d927aa9e7adbef653ebfa6f",
+      "observation_bag_sha256": "a7fa9f3359d6db95fc61474b7e00b0fdff52eede561a362557c378e36c7ced64",
+      "sample": 10,
+      "skeletons": 48
+    }
+  ]
+}
