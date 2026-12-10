@@ -240,6 +240,87 @@
           ]
         }
       }
+    },
+    {
+      "id": "swapped_seed",
+      "r1": "window_R1.fastq",
+      "r2": "window_R2.fastq",
+      "seed_fragment_id": "flank",
+      "max_traversals": 3,
+      "fragments": {
+        "short": {
+          "orientation": "FR",
+          "library_span_bp": [175, 250],
+          "observed_span_bp": [192, 192]
+        },
+        "flank": {
+          "orientation": "FR",
+          "library_span_bp": [300, 1200],
+          "observed_span_bp": [869, 869]
+        }
+      }
+    },
+    {
+      "id": "disconnected_fragment",
+      "r1": "window_R1.fastq",
+      "r2": "window_R2.fastq",
+      "seed_fragment_id": "short",
+      "max_traversals": 3,
+      "fragments": {
+        "short": {
+          "orientation": "FR",
+          "library_span_bp": [175, 250],
+          "observed_span_bp": [192, 192]
+        },
+        "multi": {
+          "orientation": "any",
+          "library_span_bp": null,
+          "observed_span_bp": [345, 345]
+        }
+      }
+    },
+    {
+      "id": "bridged_fragment",
+      "r1": "window_R1.fastq",
+      "r2": "window_R2.fastq",
+      "seed_fragment_id": "short",
+      "max_traversals": 3,
+      "fragments": {
+        "short": {
+          "orientation": "FR",
+          "library_span_bp": [175, 250],
+          "observed_span_bp": [192, 192]
+        },
+        "flank": {
+          "orientation": "FR",
+          "library_span_bp": [300, 1200],
+          "observed_span_bp": [869, 869]
+        },
+        "multi": {
+          "orientation": "any",
+          "library_span_bp": null,
+          "observed_span_bp": [345, 345]
+        }
+      }
+    },
+    {
+      "id": "multiple_seed_windows",
+      "r1": "window_R1.fastq",
+      "r2": "window_R2.fastq",
+      "seed_fragment_id": "multi",
+      "max_traversals": 3,
+      "fragments": {
+        "short": {
+          "orientation": "FR",
+          "library_span_bp": [175, 250],
+          "observed_span_bp": [192, 192]
+        },
+        "multi": {
+          "orientation": "FR",
+          "library_span_bp": [180, 420],
+          "observed_span_bp": [184, 413]
+        }
+      }
     }
   ]
 }

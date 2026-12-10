@@ -127,6 +127,83 @@ def _fragment_explanation(fragment_id: str, placements: dict, constraint: dict, 
     }
 
 
+def _relation_to_seed(interval: list[int], seed_interval: list[int]) -> str:
+    start, end = interval
+    seed_start, seed_end = seed_interval
+    if end <= seed_start or seed_end <= start:
+        return "disjoint"
+    if start < seed_start and end > seed_end:
+        return "extends_both"
+    if start < seed_start:
+        return "extends_left"
+    if end > seed_end:
+        return "extends_right"
+    return "within"
+
+
+def _seed_component(assignment: dict, seed: str) -> tuple[list[int], set[str]]:
+    """Sweep the selected intervals and return the overlap component containing the seed."""
+    connected = set()
+    start = end = 0
+    for fragment, (left, right) in sorted(assignment.items(), key=lambda row: row[1]):
+        if left >= end:
+            if seed in connected:
+                break
+            connected.clear()
+            start, end = left, right
+        else:
+            end = max(end, right)
+        connected.add(fragment)
+    return [start, end], connected
+
+
+def _query_window(fragments: list[dict], seed: str) -> tuple[dict, set[str]]:
+    accepted = {
+        row["fragment_id"]: [pair for pair in row["placement_pairs"] if not pair["exclusions"]]
+        for row in fragments
+    }
+    missing = [fragment for fragment, choices in accepted.items() if not choices]
+    others = [fragment for fragment, choices in accepted.items() if fragment != seed and choices]
+    windows, supporting = [], set()
+    exclusions = ["seed_no_compatible_placement_pair"]
+    if accepted[seed]:
+        exclusions = ["no_connected_assignment"]
+    for seed_pair in accepted[seed]:
+        initial = seed_pair["outer_path_interval"]
+        alternatives = []
+        for choices in product(*(accepted[fragment] for fragment in others)):
+            selected = dict(zip(others, choices, strict=True))
+            intervals = {fragment: pair["outer_path_interval"] for fragment, pair in selected.items()}
+            reachable, connected = _seed_component({seed: initial, **intervals}, seed)
+            unlinked = [fragment for fragment in others if fragment not in connected]
+            compatible = not missing and not unlinked
+            if compatible:
+                exclusions = []
+            supporting.update(connected)
+            alternatives.append({
+                "fragment_placement_indices": {
+                    fragment: pair["placement_indices"] for fragment, pair in selected.items()
+                },
+                "relations_to_seed": {
+                    fragment: _relation_to_seed(interval, initial) for fragment, interval in intervals.items()
+                },
+                "reachable_path_interval": reachable,
+                "unlinked_fragment_ids": unlinked,
+                "compatible": compatible,
+            })
+        windows.append({
+            "seed_placement_indices": seed_pair["placement_indices"],
+            "initial_path_interval": initial,
+            "alternatives": alternatives,
+        })
+    return {
+        "seed_fragment_id": seed,
+        "initial_windows": windows,
+        "missing_pair_fragment_ids": missing,
+        "exclusions": exclusions,
+    }, supporting
+
+
 def _transition_evidence(views: dict, transitions: set[str]) -> dict:
     observed, unobserved = {}, []
     for literal in sorted(transitions):
@@ -173,16 +250,19 @@ def _analyze_case(case: dict, loop: dict, k: int, directory: Path) -> dict:
     transitions = set()
     work = dict.fromkeys((
         "candidate_states", "prefix_hits_checked", "exact_mate_placements", "placement_pairs",
+        "seed_windows", "window_assignments",
     ), 0)
     for traversals, exit_id in product(range(first, min(cap, last) + 1), sorted(exits)):
         sequence = prefix + cycle * traversals + exits[exit_id]
         exit_offset = entry_offset + traversals * len(cycle)
         placements, prefix_checks = _placements(sequence, k, sources, pairs)
         fragments = [_fragment_explanation(f, placements, constraints[f], k) for f in pairs]
-        supporting = [row["fragment_id"] for row in fragments if row["compatible"]]
-        excluded = [f for f in pairs if f not in supporting]
+        window, anchored = _query_window(fragments, seed)
+        supporting = [fragment for fragment in pairs if fragment in anchored]
+        excluded = [fragment for fragment in pairs if fragment not in anchored]
+        candidate_compatible = not window["exclusions"]
         identity = {"traversals": traversals, "exit_id": exit_id}
-        if not excluded:
+        if candidate_compatible:
             compatible.append(identity)
         explanations.append({
             **identity,
@@ -191,15 +271,18 @@ def _analyze_case(case: dict, loop: dict, k: int, directory: Path) -> dict:
             "exit_offset": exit_offset,
             "path_steps": len(sequence) - k,
             "fragments": fragments,
+            "window": window,
             "supporting_fragment_ids": supporting,
             "fragment_support_count": len(supporting),
             "excluded_fragment_ids": excluded,
-            "compatible": not excluded,
+            "compatible": candidate_compatible,
         })
         work["candidate_states"] += len(sequence) - k + 1
         work["prefix_hits_checked"] += prefix_checks
         work["exact_mate_placements"] += sum(len(rows) for rows in placements.values())
         work["placement_pairs"] += sum(len(row["placement_pairs"]) for row in fragments)
+        work["seed_windows"] += len(window["initial_windows"])
+        work["window_assignments"] += sum(len(row["alternatives"]) for row in window["initial_windows"])
         transitions.update(sequence[i : i + k + 1] for i in range(len(sequence) - k))
 
     registered_count = (last - first + 1) * len(exits)
@@ -252,7 +335,7 @@ def analyze(manifest: Path) -> dict:
     if not cases or len({case["id"] for case in cases}) != len(cases):
         raise ValidationError("case IDs must be nonempty as a collection and unique")
     return {
-        "schema": "helixatlas.repeat-loop/1.0",
+        "schema": "helixatlas.repeat-loop/1.1",
         "k": k,
         "mate_length": MATE_LENGTH,
         "scope": "registered_local_repeat_loop",

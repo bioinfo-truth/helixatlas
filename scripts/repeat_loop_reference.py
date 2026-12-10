@@ -10,6 +10,7 @@ import argparse
 import json
 import sys
 from collections import defaultdict
+from itertools import product
 from pathlib import Path
 
 COMPLEMENT = str.maketrans("ACGT", "TGCA")
@@ -29,7 +30,7 @@ def _records(path: Path, mate: int) -> list[tuple[str, str, str]]:
     return reads
 
 
-def _window(case: dict, directory: Path) -> tuple[dict, dict]:
+def _pairs_for_case(case: dict, directory: Path) -> tuple[dict, dict]:
     pairs, ordinals = {}, defaultdict(list)
     for ordinal, (first, second) in enumerate(zip(
         _records(directory / case["r1"], 1), _records(directory / case["r2"], 2), strict=True,
@@ -79,6 +80,80 @@ def _score(path: str, pair: tuple, contract: dict) -> dict:
     return {"mates": [left, right], "accepted": accepted, "rejected": rejected}
 
 
+def _window_reference(seed: str, scores: dict) -> tuple[dict, list[str]]:
+    # Derive intervals from the separately scanned mate coordinates.
+    choices = {}
+    for fragment, score in scores.items():
+        first, second = score["mates"]
+        choices[fragment] = {
+            (i, j): (min(first[i][1], second[j][1]), max(first[i][2], second[j][2]))
+            for i, j, _ in score["accepted"]
+        }
+
+    missing = [fragment for fragment in choices if not choices[fragment]]
+    others = [fragment for fragment in choices if fragment != seed and choices[fragment]]
+    windows, supported = [], set()
+    for seed_indices, (start, end) in choices[seed].items():
+        alternatives = []
+        for indices in product(*(choices[fragment] for fragment in others)):
+            positions = dict(zip(others, indices, strict=True))
+            intervals = {fragment: choices[fragment][pair] for fragment, pair in positions.items()}
+            intervals[seed] = (start, end)
+
+            # Find the seed's component by graph traversal on pairwise interval intersections.
+            reached = {seed}
+            pending = [seed]
+            while pending:
+                left, right = intervals[pending.pop()]
+                for fragment, (low, high) in intervals.items():
+                    if fragment not in reached and max(left, low) < min(right, high):
+                        reached.add(fragment)
+                        pending.append(fragment)
+            supported.update(reached)
+            unlinked = [fragment for fragment in others if fragment not in reached]
+
+            relations = {}
+            for fragment in others:
+                low, high = intervals[fragment]
+                if max(start, low) >= min(end, high):
+                    relations[fragment] = "disjoint"
+                else:
+                    relations[fragment] = {
+                        (False, False): "within",
+                        (True, False): "extends_left",
+                        (False, True): "extends_right",
+                        (True, True): "extends_both",
+                    }[low < start, high > end]
+            alternatives.append({
+                "fragment_placement_indices": {
+                    fragment: list(pair) for fragment, pair in positions.items()
+                },
+                "relations_to_seed": relations,
+                "reachable_path_interval": [
+                    min(intervals[fragment][0] for fragment in reached),
+                    max(intervals[fragment][1] for fragment in reached),
+                ],
+                "unlinked_fragment_ids": unlinked,
+                "compatible": not (missing or unlinked),
+            })
+        windows.append({
+            "seed_placement_indices": list(seed_indices),
+            "initial_path_interval": [start, end],
+            "alternatives": alternatives,
+        })
+    exclusions = []
+    if not windows:
+        exclusions.append("seed_no_compatible_placement_pair")
+    elif not any(alternative["compatible"] for window in windows for alternative in window["alternatives"]):
+        exclusions.append("no_connected_assignment")
+    return {
+        "seed_fragment_id": seed,
+        "initial_windows": windows,
+        "missing_pair_fragment_ids": missing,
+        "exclusions": exclusions,
+    }, [fragment for fragment in choices if fragment in supported]
+
+
 def _transitions(paths: list[str], pairs: dict, k: int) -> dict:
     legal = {path[i : i + k + 1] for path in paths for i in range(len(path) - k)}
     evidence = defaultdict(list)
@@ -114,8 +189,12 @@ def exhaust(manifest: Path, fasta: Path) -> dict:
 
     cases = {}
     for case in config["cases"]:
-        pairs, ordinals = _window(case, manifest.parent)
+        pairs, ordinals = _pairs_for_case(case, manifest.parent)
+        seed = case["seed_fragment_id"]
+        if seed not in pairs:
+            raise ValueError("reference requires a registered seed fragment")
         all_scores, full, bounded, attempted = {}, [], [], []
+        windows, supporting_ids = {}, {}
         for name, candidate in registered.items():
             path = candidate["sequence"]
             scores = {
@@ -123,7 +202,8 @@ def exhaust(manifest: Path, fasta: Path) -> dict:
                 for fragment, pair in pairs.items()
             }
             all_scores[name] = scores
-            valid = all(row["accepted"] for row in scores.values())
+            windows[name], supporting_ids[name] = _window_reference(seed, scores)
+            valid = not windows[name]["exclusions"]
             in_budget = candidate["traversals"] <= case["max_traversals"]
             if valid:
                 full.append(name)
@@ -133,6 +213,8 @@ def exhaust(manifest: Path, fasta: Path) -> dict:
                     bounded.append(name)
         cases[case["id"]] = {
             "scores": all_scores,
+            "windows": windows,
+            "supporting_fragment_ids": supporting_ids,
             "compatible_full": full,
             "compatible_within_budget": bounded,
             "input_ordinals": ordinals,
