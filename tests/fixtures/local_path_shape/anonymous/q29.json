@@ -1,0 +1,89 @@
+{
+  "r1": "q29.R1.fastq",
+  "r2": "q29.R2.fastq",
+  "seed_fragment_id": "fb140b96f",
+  "fragments": {
+    "f03833cb7": {
+      "orientation": "FR",
+      "library_span_bp": [
+        190,
+        380
+      ],
+      "observed_span_bp": null
+    },
+    "f36303963": {
+      "orientation": "FR",
+      "library_span_bp": [
+        190,
+        380
+      ],
+      "observed_span_bp": null
+    },
+    "f4f2fe680": {
+      "orientation": "FR",
+      "library_span_bp": [
+        190,
+        380
+      ],
+      "observed_span_bp": null
+    },
+    "f68e0f57c": {
+      "orientation": "FR",
+      "library_span_bp": [
+        190,
+        380
+      ],
+      "observed_span_bp": null
+    },
+    "f86c72468": {
+      "orientation": "FR",
+      "library_span_bp": [
+        190,
+        380
+      ],
+      "observed_span_bp": null
+    },
+    "fb140b96f": {
+      "orientation": "FR",
+      "library_span_bp": [
+        190,
+        380
+      ],
+      "observed_span_bp": null
+    }
+  },
+  "forks": {
+    "prefix": "CTTCAGTTAAAAGTGCGAACTCGAGGACAGGTCGTACTGGATCGAGAAGCTGCCAGATAGTAATCGTACCCTCTACGCAGACACCCATAAACGGACAGCTTTACCCTGTCCCCATGATCCCAGGCGCTAGCCCGGGTAATGGTCACCTGTGAATTGGGTA",
+    "branches": [
+      [
+        "AGGACTGATGAGCCATAAGCCAGCATCA",
+        "TCTGATGGAGAGTTTCAAAGTAGCAAAC"
+      ],
+      [
+        "CTCGAATGTCCCTGAAGGCTTCAGGACG",
+        "TTTGTCAACTGGGACCGTAGTAGACTCC"
+      ]
+    ],
+    "middle": "GTCTGCCTAGTACGTCCACCATCCTTTACTTGCACTTACTGTTACTCGTGAACAACGCATATTCTTTCTTACCCCTATCTTAGAGGTAGGTTAGTGTAGTGAAATATCGCAGCCCGCTGTCCCGAGCGATGGGAACTCTAGGACGCTTCACGCTAGCGACTTAGTCGCACGCGACGCATCGCCACAACGGATACATCTTG",
+    "suffix": "CCCCACGTTTGATACACGCTTTCGGGGCCCCGACGAACTACTCTCCTTGGCTCCGAGAAGCGCATCTGTATAATTTAAATAGGTCGCCTCTACTGGTCAAGAGACTACTGTTCTGCCTAGTCAGAAGCACTACACACAAATAGAGTCTGAGGAGCTAATGTTAATAGATAAGGGGATGTA",
+    "marginal_copies": 3
+  },
+  "assay_starts": [
+    [
+      35,
+      82
+    ],
+    [
+      125,
+      335
+    ],
+    [
+      131,
+      342
+    ],
+    [
+      310,
+      410
+    ]
+  ]
+}

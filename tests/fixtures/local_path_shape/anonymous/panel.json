@@ -1,0 +1,10 @@
+{
+  "k": 31,
+  "mate_length": 150,
+  "max_candidates": 64,
+  "cases": [
+    "q17",
+    "q29",
+    "q43"
+  ]
+}
