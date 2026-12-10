@@ -1,0 +1,326 @@
+{
+  "k": 31,
+  "loop": {
+    "prefix": "GGTTTCGTGCATAAGAAGTGTGCGAGGACTGTCGCAGCAAGTACCCTCGACGCGGAGGAAAACGCACCCACCATAGCGCCGTTGGTGAAGCCTCCCTCTCACCTGGTATCTGTTTTTTATTTGTCCCCCATACGGTTTAGGTATTAACAAGCTCGCGACCCCGTACCTCAGGCATTGGACGTTCCTCCCCAGCGCACCGAGCCCTCTGGCTGCTAGTTATTAAGTGCGCGATTACAGCAGCGCCGGCTCTTCAGCGGCCTTGC",
+    "cycle": "ATATTTATCCCATCTCTTAGGTACTAGGAGATCGGTTCTCACACAGAATCAAAATGCGGCGCAACAGTAGCAGTTTGGTTCGCTACATCTCAGACGTGGGGTTAACGCCCAGACATTCTGCGTCTTAGGCGTGCCGGGGAGGAGACAAGTCGTAGAGGTACTCTTGGGCGTCGTAGGTCGTCTATGTTCGAGCATTTATACAGCAGCGCCGGCTCTTCAGCGGCCTTGC",
+    "exits": {
+      "A": "CGGGCTGGGACCGGGCCTATGCTACGGTGTATATAGCCTGTTGGGCTGTTCACCCAAGAAGACCGGGCGATATCCCCGCTTGATATGTCTACCGTAGAAAGCGCGAGTTGCATCGGCCCCGCATTCGTACCTCGGCTTATGTCATTACGACAGTTGTGAGCTCAAGGAGGGAGCCGATCTAAATTCTCTAATGGCTGCTTATAAGTGCCAGTAAAATTGTGTAGGAACATAGCTTATTCGCGTCTTTTTG",
+      "B": "GGCAACCGGAAGTCAGATTTTAGGATTGCGAATTGAAAGAATTTAGATCGGCTCCCTCCTTGAGCTCACAACTGTCGTAATGACATAAGCCGAGGTACGAATGCGGGGCCGATGCAACTCGCGCTTTCTACGGTAGACATATCAAGCGGGGATATCGCCCGGTCTTCTTGGGTGAACAGCCCAACAGCGTACATTCGTGACTGACTTGGGAACACGGAGAGTTACGCCATCACCATAAGAGAAGAGTTAA"
+    },
+    "traversal_range": [
+      1,
+      3
+    ]
+  },
+  "cases": [
+    {
+      "id": "direction_and_span",
+      "r1": "window_R1.fastq",
+      "r2": "window_R2.fastq",
+      "seed_fragment_id": "short",
+      "max_traversals": 3,
+      "fragments": {
+        "short": {
+          "orientation": "FR",
+          "library_span_bp": [
+            175,
+            250
+          ],
+          "observed_span_bp": [
+            192,
+            192
+          ]
+        },
+        "flank": {
+          "orientation": "FR",
+          "library_span_bp": [
+            300,
+            1200
+          ],
+          "observed_span_bp": [
+            869,
+            869
+          ]
+        }
+      }
+    },
+    {
+      "id": "orientation_only",
+      "r1": "window_R1.fastq",
+      "r2": "window_R2.fastq",
+      "seed_fragment_id": "short",
+      "max_traversals": 3,
+      "fragments": {
+        "short": {
+          "orientation": "FR",
+          "library_span_bp": [
+            175,
+            250
+          ],
+          "observed_span_bp": [
+            192,
+            192
+          ]
+        },
+        "flank": {
+          "orientation": "FR",
+          "library_span_bp": null,
+          "observed_span_bp": null
+        }
+      }
+    },
+    {
+      "id": "span_only",
+      "r1": "window_R1.fastq",
+      "r2": "window_R2.fastq",
+      "seed_fragment_id": "short",
+      "max_traversals": 3,
+      "fragments": {
+        "short": {
+          "orientation": "FR",
+          "library_span_bp": [
+            175,
+            250
+          ],
+          "observed_span_bp": [
+            192,
+            192
+          ]
+        },
+        "flank": {
+          "orientation": "any",
+          "library_span_bp": [
+            300,
+            1200
+          ],
+          "observed_span_bp": [
+            869,
+            869
+          ]
+        }
+      }
+    },
+    {
+      "id": "no_flank_geometry",
+      "r1": "window_R1.fastq",
+      "r2": "window_R2.fastq",
+      "seed_fragment_id": "short",
+      "max_traversals": 3,
+      "fragments": {
+        "short": {
+          "orientation": "FR",
+          "library_span_bp": [
+            175,
+            250
+          ],
+          "observed_span_bp": [
+            192,
+            192
+          ]
+        },
+        "flank": {
+          "orientation": "any",
+          "library_span_bp": null,
+          "observed_span_bp": null
+        }
+      }
+    },
+    {
+      "id": "short_span",
+      "r1": "window_R1.fastq",
+      "r2": "window_R2.fastq",
+      "seed_fragment_id": "short",
+      "max_traversals": 3,
+      "fragments": {
+        "short": {
+          "orientation": "FR",
+          "library_span_bp": [
+            175,
+            250
+          ],
+          "observed_span_bp": [
+            192,
+            192
+          ]
+        }
+      }
+    },
+    {
+      "id": "multiple_placements",
+      "r1": "window_R1.fastq",
+      "r2": "window_R2.fastq",
+      "seed_fragment_id": "multi",
+      "max_traversals": 3,
+      "fragments": {
+        "multi": {
+          "orientation": "FR",
+          "library_span_bp": [
+            180,
+            420
+          ],
+          "observed_span_bp": [
+            184,
+            413
+          ]
+        }
+      }
+    },
+    {
+      "id": "replayed",
+      "r1": "replay_R1.fastq",
+      "r2": "replay_R2.fastq",
+      "seed_fragment_id": "short",
+      "max_traversals": 3,
+      "fragments": {
+        "short": {
+          "orientation": "FR",
+          "library_span_bp": [
+            175,
+            250
+          ],
+          "observed_span_bp": [
+            192,
+            192
+          ]
+        },
+        "flank": {
+          "orientation": "FR",
+          "library_span_bp": [
+            300,
+            1200
+          ],
+          "observed_span_bp": [
+            869,
+            869
+          ]
+        }
+      }
+    },
+    {
+      "id": "resource_limit",
+      "r1": "window_R1.fastq",
+      "r2": "window_R2.fastq",
+      "seed_fragment_id": "short",
+      "max_traversals": 1,
+      "fragments": {
+        "short": {
+          "orientation": "FR",
+          "library_span_bp": [
+            175,
+            250
+          ],
+          "observed_span_bp": [
+            192,
+            192
+          ]
+        },
+        "flank": {
+          "orientation": "FR",
+          "library_span_bp": null,
+          "observed_span_bp": null
+        }
+      }
+    },
+    {
+      "id": "span_conflict",
+      "r1": "window_R1.fastq",
+      "r2": "window_R2.fastq",
+      "seed_fragment_id": "short",
+      "max_traversals": 3,
+      "fragments": {
+        "short": {
+          "orientation": "FR",
+          "library_span_bp": [
+            175,
+            250
+          ],
+          "observed_span_bp": [
+            193,
+            193
+          ]
+        }
+      }
+    },
+    {
+      "id": "swapped_seed",
+      "r1": "window_R1.fastq",
+      "r2": "window_R2.fastq",
+      "seed_fragment_id": "flank",
+      "max_traversals": 3,
+      "fragments": {
+        "short": {
+          "orientation": "FR",
+          "library_span_bp": [175, 250],
+          "observed_span_bp": [192, 192]
+        },
+        "flank": {
+          "orientation": "FR",
+          "library_span_bp": [300, 1200],
+          "observed_span_bp": [869, 869]
+        }
+      }
+    },
+    {
+      "id": "disconnected_fragment",
+      "r1": "window_R1.fastq",
+      "r2": "window_R2.fastq",
+      "seed_fragment_id": "short",
+      "max_traversals": 3,
+      "fragments": {
+        "short": {
+          "orientation": "FR",
+          "library_span_bp": [175, 250],
+          "observed_span_bp": [192, 192]
+        },
+        "multi": {
+          "orientation": "any",
+          "library_span_bp": null,
+          "observed_span_bp": [345, 345]
+        }
+      }
+    },
+    {
+      "id": "bridged_fragment",
+      "r1": "window_R1.fastq",
+      "r2": "window_R2.fastq",
+      "seed_fragment_id": "short",
+      "max_traversals": 3,
+      "fragments": {
+        "short": {
+          "orientation": "FR",
+          "library_span_bp": [175, 250],
+          "observed_span_bp": [192, 192]
+        },
+        "flank": {
+          "orientation": "FR",
+          "library_span_bp": [300, 1200],
+          "observed_span_bp": [869, 869]
+        },
+        "multi": {
+          "orientation": "any",
+          "library_span_bp": null,
+          "observed_span_bp": [345, 345]
+        }
+      }
+    },
+    {
+      "id": "multiple_seed_windows",
+      "r1": "window_R1.fastq",
+      "r2": "window_R2.fastq",
+      "seed_fragment_id": "multi",
+      "max_traversals": 3,
+      "fragments": {
+        "short": {
+          "orientation": "FR",
+          "library_span_bp": [175, 250],
+          "observed_span_bp": [192, 192]
+        },
+        "multi": {
+          "orientation": "FR",
+          "library_span_bp": [180, 420],
+          "observed_span_bp": [184, 413]
+        }
+      }
+    }
+  ]
+}
