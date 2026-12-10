@@ -21,8 +21,7 @@ REPEATS = 3
 
 # Install before imports in the worker. The audited project command and dependencies
 # use no native process creation. The single worker's kernel RSS high-water is the tree peak.
-WORKER = """
-import runpy
+SINGLE_PROCESS = """
 import sys
 
 def single_process(event, args):
@@ -31,6 +30,11 @@ def single_process(event, args):
         raise RuntimeError("the timed worker must remain a single process")
 
 sys.addaudithook(single_process)
+"""
+
+WORKER = SINGLE_PROCESS + """
+import runpy
+
 runpy.run_module("helixatlas_sphere.local_path_shape", run_name="__main__", alter_sys=True)
 """
 
