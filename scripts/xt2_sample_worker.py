@@ -30,7 +30,9 @@ if len(wire) > INPUT_BYTES:
     raise ValueError("oversized sample")
 payload = decode_observation(wire)
 decode = perf_counter() - started
-prediction, costs = predict(payload, sys.argv[1])
+if sys.argv[2:] not in ([], ["--reuse-open-witness"]):
+    raise ValueError("unknown XT2 worker option")
+prediction, costs = predict(payload, sys.argv[1], reuse_open_witness=bool(sys.argv[2:]))
 usage = resource.getrusage(resource.RUSAGE_SELF)
 output = {
     "prediction": prediction,

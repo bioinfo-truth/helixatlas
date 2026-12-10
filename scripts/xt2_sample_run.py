@@ -184,7 +184,7 @@ def worker_output(data, arm):
     return prediction, worker
 
 
-def sandbox(arm, cpu):
+def sandbox(arm, cpu, *worker_args):
     """Read-only mount allowlist. No repository, manifest, filenames or scoring data."""
     runtime = Path(sys.executable).resolve().parent.parent
     executable = "/runtime/bin/" + Path(sys.executable).resolve().name
@@ -207,7 +207,7 @@ def sandbox(arm, cpu):
     return command + [
         "--", executable, "-I", "-S", "-B", "-c",
         "import runpy, sys; sys.path[:0] = ['/method', '/packages']; "
-        "runpy.run_module('scripts.xt2_sample_worker', run_name='__main__')", arm,
+        "runpy.run_module('scripts.xt2_sample_worker', run_name='__main__')", arm, *worker_args,
     ]
 
 
@@ -275,7 +275,7 @@ def batch_abort(previous, dispatch, remaining_bytes):
     return None
 
 
-def run_case(sample, out, arm, cpu, input_sha, *, clock_origin, dispatch, remaining_bytes):
+def run_case(sample, out, arm, cpu, input_sha, *, clock_origin, dispatch, remaining_bytes, worker_args=()):
     def elapsed():
         return perf_counter() - clock_origin
 
@@ -302,7 +302,7 @@ def run_case(sample, out, arm, cpu, input_sha, *, clock_origin, dispatch, remain
         fcntl.fcntl(infile, getattr(fcntl, "F_ADD_SEALS", 1033), 0xF)
         ingress = elapsed() - dispatch
         try:
-            process = subprocess.Popen(sandbox(arm, cpu), stdin=infile, stdout=stdout, stderr=stderr,
+            process = subprocess.Popen(sandbox(arm, cpu, *worker_args), stdin=infile, stdout=stdout, stderr=stderr,
                                        start_new_session=True)
         except OSError as error:
             process = None

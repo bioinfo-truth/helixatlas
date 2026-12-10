@@ -1,0 +1,177 @@
+{
+  "issue": 145,
+  "baseline": "ffa9a39d3e8c5281d9837929516f8f01731f7983",
+  "cpu": 0,
+  "threads": 1,
+  "samples": [
+    {
+      "id": "621b3f04a1e690d7015399405b9d32c3",
+      "sha256": "b14f5fd0a94f2d3ff9fab03722213831c1ade53ce1da49a34bcdb0c66167670c",
+      "number": 7
+    },
+    {
+      "id": "70963ab3cebb1f662d3dab64c81298ad",
+      "sha256": "5235fe1506f9f89e735e75b7b58113b74a38c7a1da13b41ffa338ab30adcdfc1",
+      "number": 8
+    }
+  ],
+  "order": [
+    {
+      "sample": 7,
+      "arm": "C",
+      "repeat": 0,
+      "mode": "scan"
+    },
+    {
+      "sample": 7,
+      "arm": "C",
+      "repeat": 0,
+      "mode": "reuse"
+    },
+    {
+      "sample": 7,
+      "arm": "D",
+      "repeat": 0,
+      "mode": "scan"
+    },
+    {
+      "sample": 7,
+      "arm": "D",
+      "repeat": 0,
+      "mode": "reuse"
+    },
+    {
+      "sample": 8,
+      "arm": "D",
+      "repeat": 0,
+      "mode": "reuse"
+    },
+    {
+      "sample": 8,
+      "arm": "D",
+      "repeat": 0,
+      "mode": "scan"
+    },
+    {
+      "sample": 8,
+      "arm": "C",
+      "repeat": 0,
+      "mode": "reuse"
+    },
+    {
+      "sample": 8,
+      "arm": "C",
+      "repeat": 0,
+      "mode": "scan"
+    },
+    {
+      "sample": 8,
+      "arm": "C",
+      "repeat": 1,
+      "mode": "scan"
+    },
+    {
+      "sample": 8,
+      "arm": "C",
+      "repeat": 1,
+      "mode": "reuse"
+    },
+    {
+      "sample": 8,
+      "arm": "D",
+      "repeat": 1,
+      "mode": "scan"
+    },
+    {
+      "sample": 8,
+      "arm": "D",
+      "repeat": 1,
+      "mode": "reuse"
+    },
+    {
+      "sample": 7,
+      "arm": "D",
+      "repeat": 1,
+      "mode": "reuse"
+    },
+    {
+      "sample": 7,
+      "arm": "D",
+      "repeat": 1,
+      "mode": "scan"
+    },
+    {
+      "sample": 7,
+      "arm": "C",
+      "repeat": 1,
+      "mode": "reuse"
+    },
+    {
+      "sample": 7,
+      "arm": "C",
+      "repeat": 1,
+      "mode": "scan"
+    },
+    {
+      "sample": 7,
+      "arm": "C",
+      "repeat": 2,
+      "mode": "scan"
+    },
+    {
+      "sample": 7,
+      "arm": "C",
+      "repeat": 2,
+      "mode": "reuse"
+    },
+    {
+      "sample": 7,
+      "arm": "D",
+      "repeat": 2,
+      "mode": "scan"
+    },
+    {
+      "sample": 7,
+      "arm": "D",
+      "repeat": 2,
+      "mode": "reuse"
+    },
+    {
+      "sample": 8,
+      "arm": "D",
+      "repeat": 2,
+      "mode": "reuse"
+    },
+    {
+      "sample": 8,
+      "arm": "D",
+      "repeat": 2,
+      "mode": "scan"
+    },
+    {
+      "sample": 8,
+      "arm": "C",
+      "repeat": 2,
+      "mode": "reuse"
+    },
+    {
+      "sample": 8,
+      "arm": "C",
+      "repeat": 2,
+      "mode": "scan"
+    }
+  ],
+  "limits": {
+    "case_wall_s": 30,
+    "case_cpu_s": 30,
+    "tree_rss_kib": 1048576,
+    "output_fd_bytes": 12582912,
+    "batch_wall_s": 2100,
+    "batch_bytes": 100663296,
+    "raw_input_bytes": 400000,
+    "placement_checks": 4800,
+    "placements_per_path": 64,
+    "regions": 64,
+    "fragments": 320
+  }
+}

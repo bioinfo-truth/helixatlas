@@ -184,9 +184,11 @@ def joined_blocks(key, groups, ledger, island):
 
 
 class CheckLedger:
-    def __init__(self, report, max_checks):
+    def __init__(self, report, max_checks, *, reuse_open_witness=False):
         self.report = report
         self.max_checks = min(max_checks, MAX_CHECKS)
+        self.reuse_open_witness = reuse_open_witness
+        self.island_checks = {}
         self.seconds = 0.0
         self.reused_molecules = 0
         self.track_reuses = 0
@@ -203,14 +205,20 @@ class CheckLedger:
     def structural(self, kind, **details):
         return self.record("structure_checks", kind=kind, **details)
 
-    def compare(self, group, path, identity, *, prototype, **details):
+    def compare(self, group, path, identity, *, prototype, witness_source=None, **details):
         """Charge the requested raw or exact-coordinate comparison before executing it."""
         row = self.record("checks", skeleton=digest(group.sequence.encode()), path=identity,
                           method="prototype" if prototype else "exact_slice",
                           witness_molecules=[fragment.fragment_id for fragment in group.fragments], **details)
         sequence = path["sequence"]
         origin = path["origin"]
-        if prototype:
+        matches = None
+        if witness_source is not None:
+            island, track, other, offsets = witness_source
+            matches = self.derive_witness(group, row, island, track, other, offsets)
+        if matches is not None:
+            row["method"] = "island_coordinates"
+        elif prototype:
             started = perf_counter()
             matches = verify_placements(sequence, group.fragments[0], (0, len(sequence)), CONFIG,
                                         limit=MAX_PLACEMENTS + 1)
@@ -226,19 +234,53 @@ class CheckLedger:
         row["overflow"] = len(matches) > MAX_PLACEMENTS
         if row["overflow"]:
             raise Boundary("placements_limit")
+        if self.reuse_open_witness and details.get("purpose") == "island_coordinates":
+            self.island_checks[row["skeleton"], identity] = (sequence, origin, row)
         self.reused_molecules += len(group.fragments) - 1
         return row["placements"]
 
+    def derive_witness(self, group, row, island, track, other, offsets):
+        """Use only a completed scan of this exact island and oriented pair."""
+        proof = row["coordinate_reuse"] = {"source_path": island, "anchor_probes": 0}
+        cached = self.island_checks.get((row["skeleton"], island))
+        first, second = group.pair
+        delta = INSERT - READ
+        if offsets is None:
+            proof["fallback"] = "witness_layout"
+        elif (not 0 < K <= READ or not 0 < delta <= READ
+              or CONFIG.insert_center != INSERT or CONFIG.insertion_tolerance != 0
+              or len(first) != READ or len(second) != READ or set(first + second) - set("ACGT")
+              or first != group.fragments[0].r1 or group.fragments[0].oriented() != group.pair
+              or first[delta:] != second[: READ - delta] or group.sequence != first + second[READ - delta:]):
+            proof["fallback"] = "pair_geometry"
+        elif (cached is None or cached[:2] != (track, 0) or not cached[2]["placements"]
+              or cached[2]["witness_molecules"] != row["witness_molecules"]):
+            proof["fallback"] = "island_scan_unavailable"
+        else:
+            # Each legal start matches this directed prefix. Its absence in the
+            # other island excludes all starts there. The two overlapping reads
+            # constrain every base across the insert, so N separates all copies.
+            anchor = first[:K]
+            proof["anchor_probes"] = 1
+            if anchor not in other:
+                proof.update(offsets=offsets, anchor=anchor, orientation="FR")
+                return [(a + offset, b + offset, insert) for offset in offsets
+                        for a, b, insert in cached[2]["placements"]]
+            proof["fallback"] = "other_island_anchor"
+        return None
+
     def summarize(self):
         prototype = sum(row["method"] == "prototype" for row in self.report["checks"])
-        pair_slices = len(self.report["checks"]) - prototype
+        derived = (sum(row["method"] == "island_coordinates" for row in self.report["checks"])
+                   if self.reuse_open_witness else 0)
+        pair_slices = len(self.report["checks"]) - prototype - derived
         structural = len(self.report["structure_checks"])
         expansions = len(self.report["expansions"])
         self.report.update(
             candidate_states=expansions + sum(row["kind"] == "overlap" for row in self.report["structure_checks"]),
             verification_count=prototype + pair_slices + structural,
             work={
-                "budget_used": prototype + pair_slices + structural + expansions,
+                "budget_used": prototype + pair_slices + derived + structural + expansions,
                 "expanded_objects": expansions,
                 "advanced_pair_checks": prototype,
                 "prototype_calls": prototype,
@@ -255,6 +297,13 @@ class CheckLedger:
                 "unverified_open_families": sum("family" in row for row in self.report["skipped"]),
             },
         )
+        if self.reuse_open_witness:
+            proofs = [row["coordinate_reuse"] for row in self.report["checks"] if "coordinate_reuse" in row]
+            self.report["work"].update(
+                coordinate_derivations=derived,
+                witness_scan_fallbacks=sum("fallback" in proof for proof in proofs),
+                other_island_anchor_probes=sum(proof["anchor_probes"] for proof in proofs),
+            )
 
 
 def observed_copies(spans):
@@ -343,6 +392,21 @@ def prepare_open(regions, ledger, report):
     return tracks, positions
 
 
+def witness_offsets(tracks, witness):
+    """Certify that the entire zero-origin witness consists of exact island copies and N gaps."""
+    (first, left), (second, right) = tracks.items()
+    sequence = witness["sequence"]
+    middle = len(left) + GAP
+    repeat = middle + len(right) + GAP
+    if (witness["origin"] != 0 or not left or not right or GAP <= 0
+            or len(sequence) != repeat + len(left)
+            or not sequence.startswith(left) or not sequence.startswith(right, middle)
+            or not sequence.startswith(left, repeat)
+            or sequence[len(left):middle] != "N" * GAP or sequence[middle + len(right):repeat] != "N" * GAP):
+        return {}
+    return {first: [0, repeat], second: [middle]}
+
+
 def solve_open(regions, order, tracks, island_placements, ledger, report):
     """Construct both labels over common paths, retaining the unexpanded open family."""
     if len(tracks) != 2:
@@ -358,15 +422,21 @@ def solve_open(regions, order, tracks, island_placements, ledger, report):
         "hypothetical_bridges": [[len(left), len(left) + GAP],
                                  [len(left) + GAP + len(right), len(left) + 2 * GAP + len(right)]],
     }
+    name = "one_with_repeat"
+    witness = report["paths"][name]
+    offsets = witness_offsets(tracks, witness) if ledger.reuse_open_witness else {}
     for key in order:
         island = names[key]
+        witness_source = None
+        if ledger.reuse_open_witness:
+            other = next(track for other_key, track in tracks.items() if other_key != key)
+            witness_source = (island, tracks[key], other, offsets.get(key))
         starts = set()
         for group in regions[key]:
             signature = digest(group.sequence.encode())
             positions = island_placements[key][group.sequence]
             starts.add(tuple(positions[0][:2]))
-            name = "one_with_repeat"
-            placements = ledger.compare(group, report["paths"][name], name, prototype=True)
+            placements = ledger.compare(group, witness, name, prototype=True, witness_source=witness_source)
             if not placements:
                 raise ValueError("open witness does not cover a paired skeleton")
             report["domains"][signature] = [[island, *position] for position in positions]
@@ -396,7 +466,7 @@ def solve_open(regions, order, tracks, island_placements, ledger, report):
     return "unresolved", "both_compositions_feasible"
 
 
-def predict(payload, arm, *, max_checks=MAX_CHECKS):
+def predict(payload, arm, *, max_checks=MAX_CHECKS, reuse_open_witness=False):
     started = perf_counter()
     fragments = tuple(Fragment(**row) for row in validate(payload))
     groups = skeletons(fragments)
@@ -450,7 +520,7 @@ def predict(payload, arm, *, max_checks=MAX_CHECKS):
     }
     costs = {"index_and_constraints_s": index_seconds, "embedding_s": 0, "morphology_s": 0}
     order = sorted(regions)
-    ledger = CheckLedger(report, max_checks)
+    ledger = CheckLedger(report, max_checks, reuse_open_witness=reuse_open_witness)
     started = perf_counter()
     try:
         for group in groups:
