@@ -1,0 +1,10 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.15, pytest-8.4.2, pluggy-1.7.0
+rootdir: [repository root]
+configfile: pyproject.toml
+collected 64 items
+
+tests/xt2_sample_test.py ............................................... [ 73%]
+.................                                                        [100%]
+
+============================= 64 passed in 25.12s ==============================
