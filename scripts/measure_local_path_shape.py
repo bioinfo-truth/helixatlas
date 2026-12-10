@@ -39,6 +39,11 @@ def _write_json(path: Path, data: dict) -> None:
     path.write_text(json.dumps(data, indent=2, sort_keys=True) + "\n")
 
 
+def _limit_receipt(case: str, arm: str, limit: str) -> dict:
+    return {"case": case, "morphology": arm == "D", "status": "resource_unresolved",
+            "retained": [], "limit": limit}
+
+
 def _measure(command: list, out: Path, err: Path, cpu: int, *,
              wall_limit: float = WALL_SECONDS, rss_limit: int = RSS_LIMIT_KIB) -> dict:
     def configure() -> None:
@@ -122,8 +127,7 @@ def run(panel: Path, output: Path) -> None:
                 rows.append(run_row)
                 key = case, arm
                 if metrics["limit"]:
-                    row = {"case": case, "morphology": arm == "D", "status": "resource_unresolved",
-                           "retained": [], "limit": metrics["limit"]}
+                    row = _limit_receipt(case, arm, metrics["limit"])
                     predictions[case][arm] = row
                     run_row["status"] = row["status"]
                 elif metrics["exit_status"]:

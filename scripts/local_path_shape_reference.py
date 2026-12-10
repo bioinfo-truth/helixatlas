@@ -107,20 +107,24 @@ def _regenerate(directory: Path, case: dict, hidden: dict, pairs: dict, ordinals
     return {"hidden_structure": _id(hidden["paths"]), "reconstructed_fastq_sha256": hashes}
 
 
-def _grade(prediction: dict, legal: set) -> dict:
+def _grade(prediction: dict, legal: set, catalog: set) -> dict:
     kept = set(prediction["retained"])
-    lost = legal - kept
+    excluded = {row["id"] for row in prediction.get("candidates", ()) if row["exclusions"]}
+    unevaluated = catalog - kept - excluded
+    lost = legal & excluded
     status = prediction["status"]
     expected_status = {0: "conflict", 1: "resolved"}.get(len(kept), "evidence_unresolved")
     if status == "resource_unresolved":
         outcome = status
-    elif status != expected_status or lost or not kept or (len(kept) == 1 and kept != legal):
+    elif (status != expected_status or lost or unevaluated or kept & excluded
+          or not kept or (len(kept) == 1 and kept != legal)):
         outcome = "incorrect"
     elif len(kept) == 1:
         outcome = "correct"
     else:
         outcome = "evidence_unresolved"
-    return {"outcome": outcome, "retained": sorted(kept), "false_exclusions": sorted(lost),
+    return {"outcome": outcome, "retained": sorted(kept), "excluded": sorted(excluded),
+            "unevaluated": sorted(unevaluated), "false_exclusions": sorted(lost),
             "extra_explanations": sorted(kept - legal),
             "retained_legal_count": len(kept & legal), "legal_count": len(legal)}
 
@@ -152,7 +156,7 @@ def score_panel(panel: Path, generation: Path, predictions: dict | None = None) 
                   "hidden_replays": labels}
         if predictions is not None:
             paired = predictions[case_id]
-            grades = {arm: _grade(paired[arm], legal) for arm in ("C", "D")}
+            grades = {arm: _grade(paired[arm], legal, set(checked)) for arm in ("C", "D")}
             expected = {"C": base, "D": legal}
             failures = []
             for arm, row in paired.items():
@@ -176,8 +180,8 @@ def score_panel(panel: Path, generation: Path, predictions: dict | None = None) 
                             failures.append({"arm": arm, "candidate": candidate["id"],
                                              "fragment": fragment_id, "reason": "placement_mismatch"})
             if all(row["status"] != "resource_unresolved" for row in paired.values()):
-                c_base, d_base = ([candidate["base"] for candidate in paired[arm]["candidates"]]
-                                  for arm in ("C", "D"))
+                c_base, d_base = ([(candidate["base"], candidate["paths"])
+                                   for candidate in paired[arm]["candidates"]] for arm in ("C", "D"))
                 if c_base != d_base or paired["C"]["flow"] != paired["D"]["flow"]:
                     failures.append({"reason": "shared_evidence_mismatch"})
             result |= {"grades": grades, "counterexamples": failures,
@@ -194,7 +198,8 @@ def score_panel(panel: Path, generation: Path, predictions: dict | None = None) 
             for arm in ("C", "D")
         }
         report["stop_promotion"] = any(
-            case["counterexamples"] or any(g["outcome"] == "incorrect" for g in case["grades"].values())
+            case["counterexamples"]
+            or any(g["outcome"] == "incorrect" or g["false_exclusions"] for g in case["grades"].values())
             for case in cases.values()
         )
     return report

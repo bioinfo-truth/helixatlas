@@ -214,6 +214,53 @@ def _base(paths: list, obs: dict, sources: dict, pairs: dict, k: int,
             "exclusions": exclusions}, pair_slots
 
 
+def _path_coverage(paths: list, base: dict, k: int) -> list[dict]:
+    window = base["window"]
+    seed = window["seed_fragment_id"]
+    assignments = [(initial, alt) for initial in window["initial_windows"]
+                   for alt in initial["alternatives"]]
+    # Excluded candidates can still show partial evidence in the seed component.
+    assignments = [row for row in assignments if row[1]["compatible"]] or assignments
+    choices = defaultdict(set)
+    for initial, alt in assignments:
+        choices[seed].add(tuple(initial["seed_placement_indices"]))
+        for fragment, indices in alt["fragment_placement_indices"].items():
+            choices[fragment].add(None if fragment in alt["unlinked_fragment_ids"] else tuple(indices))
+
+    sources = [[] for _ in paths]
+    possible = [set() for _ in paths]
+    localized = [set() for _ in paths]
+    for fragment in base["fragments"]:
+        fragment_id = fragment["fragment_id"]
+        pairs = sorted(pair for pair in choices[fragment_id] if pair is not None)
+        for mate, placements in enumerate(fragment["mate_placements"]):
+            by_placement = defaultdict(list)
+            for pair in pairs:
+                by_placement[pair[mate]].append(pair)
+            unique = len(by_placement) == 1 and None not in choices[fragment_id]
+            for index, pair_indices in sorted(by_placement.items()):
+                placement = placements[index]
+                path_index = placement["path_index"]
+                start, end = placement["path_interval"]
+                edge_offsets = range(start, end - k)
+                possible[path_index].update(edge_offsets)
+                if unique:
+                    localized[path_index].update(edge_offsets)
+                sources[path_index].append({
+                    "fragment_id": fragment_id, "mate_placement_index": index,
+                    "pair_placement_indices": pair_indices, "uniquely_placed": unique,
+                    **{key: placement[key] for key in
+                       ("read_index", "strand", "original_interval", "path_interval")},
+                })
+
+    return [
+        {"sequence": sequence, "copies": copies, "placement_coverage": sources[index],
+         "unobserved_edge_offsets": sorted(set(range(len(sequence) - k)) - possible[index]),
+         "ambiguously_covered_edge_offsets": sorted(possible[index] - localized[index])}
+        for index, (sequence, copies) in enumerate(paths)
+    ]
+
+
 def _inputs(panel: Path, case_id: str) -> tuple[dict, int, int]:
     config = json.loads(panel.read_text())
     k, budget, cases = config["k"], config["max_candidates"], config["cases"]
@@ -285,8 +332,8 @@ def predict(panel: Path, case_id: str, morphology: bool = False) -> dict:
         for row in views["+"]["reads"]
     ]
     work["raw_state_visits"] = sum(len(row["states"]) for row in raw)
-    # Local transition flow with orientation and original-read provenance. Candidate shift
-    # sequences are possible edges, even if a fragment spans an interval with no read across it.
+    # This is directed literal flow across input reads. Candidate offsets are covered
+    # separately by the read intervals of compatible local placements.
     flow = {}
     for strand, view in views.items():
         for literal, row in view["segments"].items():
@@ -314,9 +361,7 @@ def predict(panel: Path, case_id: str, morphology: bool = False) -> dict:
             retained.append(identity)
         candidates.append({
             "id": identity, "structure": structure,
-            "paths": [{"sequence": path, "copies": copies, "unobserved_edge_offsets": [
-                start for start in range(len(path) - k) if path[start:start + k + 1] not in flow
-            ]} for path, copies in paths],
+            "paths": _path_coverage(paths, base, k),
             "base": base, "shape": shape, "exclusions": exclusions,
         })
     status = {0: "conflict", 1: "resolved"}.get(len(retained), "evidence_unresolved")
