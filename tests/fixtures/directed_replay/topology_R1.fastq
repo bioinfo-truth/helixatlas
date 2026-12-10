@@ -1,0 +1,12 @@
+@overlap/1 synthetic
+AACTG
++
+*+,-.
+@fork/1 synthetic
+CTGGATC
++
+/012345
+@cycle/1 synthetic
+GATGATG
++
+456789:
