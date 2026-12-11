@@ -125,7 +125,9 @@ flowchart TD
 
 **跨区配对复核已交付。** [#171](https://github.com/bioinfo-truth/helixatlas/pull/171) 将放松槽位容量后的跨区联合统计原型合入主分支。[#172](https://github.com/bioinfo-truth/helixatlas/issues/172) 的独立合成小面板已通过五项预登记机制门槛，[交付 #173](https://github.com/bioinfo-truth/helixatlas/pull/173) 已合并。在 6 个独立结构家族、30 例中，D 在 6/6 族的 S 条件均有获益，12 个 S 例净增 11 个正确判决且无新增误判。12 个 B/E 例双臂均保留未决，6 个 G 例双臂均正确。在同等判断质量的 57 对测量中，D/C 端到端耗时比与峰值内存比中位数分别为 0.9996 和 1.0000。[评分报告](https://github.com/bioinfo-truth/helixatlas/blob/71dba61980e43241e5d705b98ff9b9e01e3f5d0f/docs/m1-4-joint-panel/formal-score-report.html) · [逐例账本](https://github.com/bioinfo-truth/helixatlas/blob/71dba61980e43241e5d705b98ff9b9e01e3f5d0f/docs/m1-4-joint-panel/formal-evidence/score-ledger.json)
 
-**阶段建议。** 将本次证据用于评审 M1.4 的正式验收设计，并保留同观测等价、组合偏差和低计数反例。现有结果支持固定合成局部面板上的判别增益。正式 H2 验收、跨批复现及真实文库校准仍待对应证据；M2 的自主结构发现目标与进入门槛沿用原路线。
+**正式确认方案已交付。** [#174](https://github.com/bioinfo-truth/helixatlas/issues/174) 的协议、配置草案及执行说明已由 [#175](https://github.com/bioinfo-truth/helixatlas/pull/175) 合入主分支。正式确认尚未运行，方案及资源待负责人批准。[正式协议](https://github.com/bioinfo-truth/helixatlas/blob/2346dbf9f01cb0a2f2e99cdd4a9c0126620aecd3/docs/m1-4-joint-panel/h2-confirmation.md) · [执行与预算说明](https://github.com/bioinfo-truth/helixatlas/blob/2346dbf9f01cb0a2f2e99cdd4a9c0126620aecd3/docs/m1-4-joint-panel/h2-execution.md)
+
+**阶段建议。** 正式冻结前，独立确认共同基线使用已有局部与边际判别能力，并完成历史排重、校准材料、隔离和计量预检。保持同观测等价、组合偏差及低计数对照。现有证据支持固定合成局部面板上的判别增益；正式 H2 确认、真实文库校准和 M2 晋级各按原门槛评审。
 
 ## 5. 匿名对照与统一评分
 
