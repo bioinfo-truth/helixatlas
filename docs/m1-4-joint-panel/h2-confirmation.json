@@ -1,0 +1,173 @@
+{
+  "schema": "helixatlas-h2-confirmation-draft-v1",
+  "status": "draft_pending_pi",
+  "execution_authorized": false,
+  "protocol_id": "174/h2-v1",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/174",
+  "baseline": "71dba61980e43241e5d705b98ff9b9e01e3f5d0f",
+  "inherit_contract": {
+    "path": "scripts/m1_4_joint_panel/contract.json",
+    "protocol": "169/g0-v1",
+    "reuse_keys": [
+      "grammars", "attempts", "start_layers", "factor_grid", "interactions", "contexts",
+      "calibration_bounds", "controls_per_geometry", "control_attempts", "max_control_molecules_per_start",
+      "alpha", "minimum_informative_starts", "max_candidates", "max_window_assignments", "prediction_orders"
+    ]
+  },
+  "scope": {
+    "k": 31,
+    "mate_length_bp": 150,
+    "orientation": "FR",
+    "span_bp_inclusive": [180, 500],
+    "sampling_capacity": "unlimited",
+    "catalog": "all_x_from_0_to_m_inclusive",
+    "difference_d_vs_c": "conditional_cross_region_joint_distribution"
+  },
+  "design": {
+    "grammars": ["single-island", "internal-rejoins", "repeated-occurrence"],
+    "families_per_batch_grammar": 10,
+    "families_per_batch": 30,
+    "families_total": 60,
+    "cases_per_family": 6,
+    "cases_per_condition": 60,
+    "cases_per_batch_grammar": 60,
+    "cases_per_batch": 180,
+    "cases_total": 360,
+    "primary_cases_per_batch": 60,
+    "primary_cases_total": 120,
+    "s_depth_schedule_per_start": [24, 27, 30, 24, 27, 30, 24, 27, 30, 24],
+    "mother_attempts_max_per_family": 20,
+    "admission": "first_predraw_literal_pass_against_fixed_historical_inventory",
+    "cross_slot_duplicate": "stop_without_replacement",
+    "historical_structure_inventory": {
+      "required": ["issue-163", "issue-169-development", "issue-172-development", "issue-172-formal", "h2-development-and-regression-fixtures"],
+      "keys": ["canonical_complete_block_sha256", "orientation_invariant_geometry_sha256", "source_family_id"],
+      "missing_provenance": "stop"
+    },
+    "batches": [
+      {
+        "id": "batch-a",
+        "random_root": "issue-174/h2-v1/batch-a",
+        "mother_letters": "legacy_uniform_independent",
+        "row_weights": [["1", "2/3"], ["2/3", "3/2"]],
+        "column_weights": [["3/2", "1"], ["1", "2/3"]],
+        "s_minus_interactions": ["up", "down"]
+      },
+      {
+        "id": "batch-b",
+        "random_root": "issue-174/h2-v1/batch-b",
+        "mother_letters": "independently_shuffle_cyclic_balanced_segments",
+        "row_weights": [["3/2", "1"], ["1", "2/3"]],
+        "column_weights": [["2/3", "3/2"], ["3/2", "2/3"]],
+        "s_minus_interactions": ["down", "up"]
+      }
+    ],
+    "conditions": [
+      {"id": "S+", "m": 3, "origins_x": [2], "context": "narrow", "interactions": ["unit", "unit"]},
+      {"id": "S-", "m": 3, "origins_x": [1], "context": "narrow", "interactions_from_batch": true},
+      {"id": "B", "m": 3, "origins_x": [2, 1], "context": "wide", "alias_interaction": "alias", "shares_observations_with": "S+"},
+      {"id": "E", "m": 1, "origins_x": [0, 1], "context": "narrow", "uses_legacy_fixture": true},
+      {"id": "L", "m": 3, "origin_x_by_family_index_parity": {"odd": 2, "even": 1}, "context": "narrow", "interactions": ["unit", "unit"], "cross_molecules_per_start": 1},
+      {"id": "G", "m": 1, "origins_x": [1], "context": "narrow", "uses_legacy_fixture": true}
+    ]
+  },
+  "isolation": {
+    "generation_domain_template": "<root>/<source_seed_hex>/<purpose>",
+    "source_seed_bits_per_batch": 256,
+    "source_seed_commitment": "sha256_of_seed_bytes_before_materialization",
+    "target_domain_suffix": "target/<j>",
+    "count_domain_suffix": "count/<j>",
+    "control_domain_suffix": "control/<j>/<i>",
+    "control_attempt_formula": "100 * accepted_mother_attempt + control_attempt",
+    "anonymous_key_bits_per_batch": 256,
+    "receipt_stages": ["freeze", "seal"],
+    "receipt_fields": ["stage", "subject_sha256", "utc", "reviewer", "native_result_ref", "admitted"],
+    "freeze_both_before_predictions": true,
+    "seal_both_before_scoring": true,
+    "first_predictions_per_batch": 360,
+    "first_predictions_total": 720,
+    "retests_per_arm": 2,
+    "prediction_orders": [["C", "D"], ["D", "C"], ["C", "D"]],
+    "primary_prediction_round": 1
+  },
+  "acceptance": {
+    "primary": "paired_s_correct_coverage_gain_at_matched_zero_misjudgment",
+    "primary_conditions": ["S+", "S-"],
+    "comparison_match": {"misjudgments_per_arm": 0, "planned_cases_per_arm": 360},
+    "minimum_mean_gain_exclusive": 0.20,
+    "minimum_batch_gain_inclusive": 0.20,
+    "minimum_observed_s_net_correct": 62,
+    "family_delta_range": [-1, 1],
+    "primary_interval": "hoeffding_independent_family",
+    "one_sided_alpha": 0.05,
+    "two_sided_confidence": 0.95,
+    "planning_mean_gain": 0.75,
+    "planning_target_power": 0.80,
+    "planning_sensitivity": [
+      {"mean_gain": 0.65, "minimum_families_unstratified": 89},
+      {"mean_gain": 0.70, "minimum_families_unstratified": 72},
+      {"mean_gain": 0.75, "minimum_families_unstratified": 60},
+      {"mean_gain": 0.80, "minimum_families_unstratified": 50}
+    ],
+    "family_any_arm_misjudgment": {"max_events": 0, "confidence": 0.95, "max_upper_risk": 0.05},
+    "max_hard_false_exclusions": 0,
+    "max_wrong_unique_assertions": 0,
+    "max_s_d_evidence_abstentions": 48,
+    "max_s_d_evidence_abstentions_per_batch": 30,
+    "both_arms_evidence_unresolved": ["B", "E", "L"],
+    "both_arms_hard_correct": ["G"],
+    "complete_scoring_required": true,
+    "failures_remain_in_denominators": true
+  },
+  "budget": {
+    "baseline_172": {
+      "predictions": 180,
+      "scores": 30,
+      "prediction_stage_ns": 197412698944,
+      "score_stage_ns": 9442732660,
+      "score_worker_sum_ns": 9353030853,
+      "total_stage_ns": 206855431604,
+      "prediction_job_peak_wall_ns": 1212585778,
+      "score_job_peak_wall_ns": 396934741,
+      "prediction_job_peak_memory_bytes": 88723456,
+      "score_job_peak_memory_bytes": 25309184
+    },
+    "max_candidates_per_case": 4,
+    "max_target_molecules_per_case": 61,
+    "predictor_existing_molecule_guard": 128,
+    "max_window_assignments_per_arm_run": 4096,
+    "target_candidate_entries_total": 1200,
+    "target_molecule_case_entries_total": 10412,
+    "target_distinct_molecules_total": 7148,
+    "max_target_molecule_case_entries_total": 21960,
+    "mother_attempts_total_max": 1200,
+    "control_structures_total": 120,
+    "control_attempts_total_max": 2400,
+    "control_starts_total": 800,
+    "control_molecules_per_start_expected": 44,
+    "max_control_molecules_per_start": 256,
+    "control_molecules_total_expected": 35200,
+    "control_molecules_total_max": 204800,
+    "predictions_per_batch": 1080,
+    "predictions_total": 2160,
+    "scores_per_batch": 180,
+    "scores_total": 360,
+    "prediction_seconds_per_job": 4,
+    "score_seconds_per_job": 2,
+    "closing_reserve_seconds_per_prediction_or_score_stage": 30,
+    "memory_bytes_per_worker_subtree": 268435456,
+    "memory_bytes_per_host_stage_subtree": 1073741824,
+    "swap_bytes": 0,
+    "serial_cpu_count": 1,
+    "batch_seconds": {
+      "materialize_runtime_and_input_audit": 300,
+      "predict_with_verify_probe_and_seal": 4560,
+      "score_with_verify_probe_and_ledger": 480,
+      "export_report_or_stop_package": 60,
+      "total": 5400
+    },
+    "end_to_end_compute_seconds": 10800,
+    "human_review_wait_in_budget": false,
+    "first_resource_limit_action": "stop_target_jobs_and_preserve_full_ledger"
+  }
+}
