@@ -1,0 +1,285 @@
+Running as unit: run-p3745172-i87607928.service; invocation ID: 3a4be262adde452b9513432ab0638ab7
+{"affinity": [0], "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/run-p3745172-i87607928.service", "events": {"high": 0, "low": 0, "max": 0, "oom": 0, "oom_group_kill": 0, "oom_kill": 0, "sock_throttled": 0}, "limits": {"cpu.max": "100000 100000", "memory.max": "1073741824", "memory.oom.group": "1", "memory.swap.max": "0"}, "peak_bytes": 6553600, "stage": "gate", "stage_seconds": 45}
+{"membership": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/run-p3745172-i87607928.service", "stage": "inherited"}
+{
+  "cases": [
+    {
+      "label": "positive-a",
+      "hard_x": [
+        1,
+        2
+      ],
+      "public_origin_x": [
+        2
+      ],
+      "C": "unresolved",
+      "D": "unresolved",
+      "D_triggered": true,
+      "reasons": [
+        "multiple_compatible_marginal_models",
+        "multiple_compatible_conditional_models"
+      ],
+      "exact_bounds_by_x": {
+        "2": {
+          "left": [
+            "1",
+            "1"
+          ],
+          "right": [
+            "1",
+            "1"
+          ],
+          "conditional": [
+            "1",
+            "1"
+          ]
+        },
+        "1": {
+          "left": [
+            "1",
+            "1"
+          ],
+          "right": [
+            "1",
+            "1"
+          ],
+          "conditional": [
+            "4649142039138/355782626564401",
+            "4649142039138/355782626564401"
+          ]
+        }
+      },
+      "design_overlap": {
+        "left": true,
+        "right": true,
+        "both_margins": true,
+        "odds": false,
+        "full_table": false
+      },
+      "case_sha256": "83a429792704267784514676ff45a7711f05c8074cecf42716a23253e96012d1"
+    },
+    {
+      "label": "positive-b",
+      "hard_x": [
+        1,
+        2
+      ],
+      "public_origin_x": [
+        1
+      ],
+      "C": "unresolved",
+      "D": "unresolved",
+      "D_triggered": true,
+      "reasons": [
+        "multiple_compatible_marginal_models",
+        "multiple_compatible_conditional_models"
+      ],
+      "exact_bounds_by_x": {
+        "2": {
+          "left": [
+            "1",
+            "1"
+          ],
+          "right": [
+            "1",
+            "1"
+          ],
+          "conditional": [
+            "4649142039138/355782626564401",
+            "4649142039138/355782626564401"
+          ]
+        },
+        "1": {
+          "left": [
+            "1",
+            "1"
+          ],
+          "right": [
+            "1",
+            "1"
+          ],
+          "conditional": [
+            "1",
+            "1"
+          ]
+        }
+      },
+      "design_overlap": {
+        "left": true,
+        "right": true,
+        "both_margins": true,
+        "odds": false,
+        "full_table": false
+      },
+      "case_sha256": "8a0076d77bec0f24850114d2abb9dab068fcaf648bc471aa91342c2025a04780"
+    },
+    {
+      "label": "interaction",
+      "hard_x": [
+        1,
+        2
+      ],
+      "public_origin_x": [
+        1,
+        2
+      ],
+      "C": "unresolved",
+      "D": "unresolved",
+      "D_triggered": true,
+      "reasons": [
+        "multiple_compatible_marginal_models",
+        "multiple_compatible_conditional_models"
+      ],
+      "exact_bounds_by_x": {
+        "2": {
+          "left": [
+            "1",
+            "1"
+          ],
+          "right": [
+            "1",
+            "1"
+          ],
+          "conditional": [
+            "1",
+            "1"
+          ]
+        },
+        "1": {
+          "left": [
+            "1",
+            "1"
+          ],
+          "right": [
+            "1",
+            "1"
+          ],
+          "conditional": [
+            "1",
+            "1"
+          ]
+        }
+      },
+      "design_overlap": {
+        "left": true,
+        "right": true,
+        "both_margins": true,
+        "odds": true,
+        "full_table": true
+      },
+      "case_sha256": "4f4df7b85db8c55093f600ac84dfcc498fc1cb2b2afe0c1b0b6e3de9072d1776"
+    },
+    {
+      "label": "sparse",
+      "hard_x": [
+        1,
+        2
+      ],
+      "public_origin_x": [
+        2
+      ],
+      "C": "unresolved",
+      "D": "unresolved",
+      "D_triggered": true,
+      "reasons": [
+        "multiple_compatible_marginal_models",
+        "multiple_compatible_conditional_models"
+      ],
+      "exact_bounds_by_x": {
+        "2": {
+          "left": [
+            "1",
+            "1"
+          ],
+          "right": [
+            "1",
+            "1"
+          ],
+          "conditional": [
+            "1",
+            "1"
+          ]
+        },
+        "1": {
+          "left": [
+            "1",
+            "1"
+          ],
+          "right": [
+            "1",
+            "1"
+          ],
+          "conditional": [
+            "1097874/8497225",
+            "1097874/8497225"
+          ]
+        }
+      },
+      "design_overlap": {
+        "left": true,
+        "right": true,
+        "both_margins": true,
+        "odds": false,
+        "full_table": false
+      },
+      "case_sha256": "7a6fac6cb257abba02a2768f98cb81ae148217cf82d0139489ccd8a5de1d408e"
+    },
+    {
+      "label": "geometry",
+      "hard_x": [
+        1
+      ],
+      "public_origin_x": [
+        1
+      ],
+      "C": "correct",
+      "D": "correct",
+      "D_triggered": false,
+      "reasons": [
+        "shared_pair_constraints",
+        "shared_pair_constraints"
+      ],
+      "exact_bounds_by_x": {},
+      "design_overlap": null,
+      "case_sha256": "14b53ab3647fa60d7ef066908fdd7aff8c9d8cc967ef3b15137d11d5a429009b"
+    },
+    {
+      "label": "equivalent",
+      "hard_x": [
+        0,
+        1
+      ],
+      "public_origin_x": [
+        0,
+        1
+      ],
+      "C": "unresolved",
+      "D": "unresolved",
+      "D_triggered": false,
+      "reasons": [
+        "structural_zero_outside_model",
+        "structural_zero_outside_model"
+      ],
+      "exact_bounds_by_x": {},
+      "design_overlap": null,
+      "case_sha256": "b42bec996f848b339a511bc0c3c4b02d1075cfa1f2c3bffd95571dd608259fd9"
+    }
+  ],
+  "denominators": {
+    "C": {
+      "unresolved": 5,
+      "correct": 1
+    },
+    "D": {
+      "unresolved": 5,
+      "correct": 1
+    }
+  }
+}
+{"events": {"high": 0, "low": 0, "max": 0, "oom": 0, "oom_group_kill": 0, "oom_kill": 0, "sock_throttled": 0}, "exit": 0, "peak_bytes": 44736512, "stage": "end", "wall_s": 0.48491617990657687}
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 513ms
+             CPU time consumed: 451ms
+                   Memory peak: 42.6M (swap: 0B)
+controller_started=2026-12-11T16:17:51Z controller_finished=2026-12-11T16:17:52Z controller_exit=0
