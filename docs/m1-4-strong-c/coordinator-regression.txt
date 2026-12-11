@@ -1,0 +1,51 @@
+Running as unit: run-p3260446-i87159468.service; invocation ID: 7254505bb6b54a13878de82df9658ce0
+{"affinity": [0], "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/run-p3260446-i87159468.service", "events": {"high": 0, "low": 0, "max": 0, "oom": 0, "oom_group_kill": 0, "oom_kill": 0, "sock_throttled": 0}, "limits": {"cpu.max": "100000 100000", "memory.max": "1073741824", "memory.oom.group": "1", "memory.swap.max": "0"}, "peak_bytes": 6471680, "stage": "gate", "stage_seconds": 11}
+{"membership": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/run-p3260446-i87159468.service", "stage": "inherited"}
+Using CPython 3.13.15
+Creating virtual environment at: .venv
+   Building helixatlas-pilot @ file:///home/drwho1985/.antumi/worktrees/b2d77318/helixatlas
+      Built helixatlas-pilot @ file:///home/drwho1985/.antumi/worktrees/b2d77318/helixatlas
+Installed 31 packages in 69ms
+test_does_not_expand_an_unsaturated_frontier (test_adaptive_fragment_frontier.AdaptiveFragmentFrontierTests.test_does_not_expand_an_unsaturated_frontier) ... ok
+test_expands_exactly_once_on_saturation (test_adaptive_fragment_frontier.AdaptiveFragmentFrontierTests.test_expands_exactly_once_on_saturation) ... ok
+test_rejects_a_non_expanding_second_bound (test_adaptive_fragment_frontier.AdaptiveFragmentFrontierTests.test_rejects_a_non_expanding_second_bound) ... ok
+test_abstained_compatible_factor_forces_explicit_abstention (test_bubble_presence.BubblePresenceMergeTests.test_abstained_compatible_factor_forces_explicit_abstention) ... ok
+test_compound_factor_passes_without_using_single_base_likelihood (test_bubble_presence.BubblePresenceMergeTests.test_compound_factor_passes_without_using_single_base_likelihood) ... ok
+test_isolated_unresolved_single_base_factor_cannot_emit_presence (test_bubble_presence.BubblePresenceMergeTests.test_isolated_unresolved_single_base_factor_cannot_emit_presence) ... ok
+test_linked_single_base_events_can_retain_biological_factors (test_bubble_presence.BubblePresenceMergeTests.test_linked_single_base_events_can_retain_biological_factors) ... ok
+test_neutral_multi_explanation_preserves_input_without_creating_path (test_bubble_presence.BubblePresenceMergeTests.test_neutral_multi_explanation_preserves_input_without_creating_path) ... ok
+test_conditional_path_is_a_first_class_identity_object (test_caller_integration.CallerIntegrationTests.test_conditional_path_is_a_first_class_identity_object) ... ok
+test_fragment_error_equivalence_is_reported_without_forcing_unique (test_caller_integration.CallerIntegrationTests.test_fragment_error_equivalence_is_reported_without_forcing_unique) ... ok
+test_h1_unique_requires_both_layers (test_caller_integration.CallerIntegrationTests.test_h1_unique_requires_both_layers) ... ok
+test_malformed_exact_conditional_result_abstains (test_caller_integration.CallerIntegrationTests.test_malformed_exact_conditional_result_abstains) ... ok
+test_multiple_exact_conditional_classes_do_not_emit_unique (test_caller_integration.CallerIntegrationTests.test_multiple_exact_conditional_classes_do_not_emit_unique) ... ok
+test_one_exact_conditional_class_can_emit_unique (test_caller_integration.CallerIntegrationTests.test_one_exact_conditional_class_can_emit_unique) ... ok
+test_path_set_members_are_reported_without_forcing_unique (test_caller_integration.CallerIntegrationTests.test_path_set_members_are_reported_without_forcing_unique) ... ok
+test_presence_ambiguity_never_leaks_identity (test_caller_integration.CallerIntegrationTests.test_presence_ambiguity_never_leaks_identity) ... ok
+test_presence_gate_suppresses_fragment_error_equivalence (test_caller_integration.CallerIntegrationTests.test_presence_gate_suppresses_fragment_error_equivalence) ... ok
+test_presence_h0_suppresses_an_exact_conditional_class (test_caller_integration.CallerIntegrationTests.test_presence_h0_suppresses_an_exact_conditional_class) ... ok
+test_repeat_equivalence_is_preserved (test_caller_integration.CallerIntegrationTests.test_repeat_equivalence_is_preserved) ... ok
+test_stable_path_set_is_reported_as_a_unique_combination (test_caller_integration.CallerIntegrationTests.test_stable_path_set_is_reported_as_a_unique_combination) ... ok
+test_structural_and_conditional_exact_disagreement_abstains (test_caller_integration.CallerIntegrationTests.test_structural_and_conditional_exact_disagreement_abstains) ... ok
+test_structural_unique_is_suppressed_without_presence (test_caller_integration.CallerIntegrationTests.test_structural_unique_is_suppressed_without_presence) ... ok
+test_missing_links_and_formatting_errors_are_reported (test_check_wiki.WikiCheckTests.test_missing_links_and_formatting_errors_are_reported) ... ok
+test_trailing_blank_line_is_reported (test_check_wiki.WikiCheckTests.test_trailing_blank_line_is_reported) ... ok
+test_valid_readme_and_wiki_links_pass (test_check_wiki.WikiCheckTests.test_valid_readme_and_wiki_links_pass) ... ok
+test_canonical_dimension_is_136 (test_composition.TestTetranucleotideFrequency.test_canonical_dimension_is_136) ... ok
+test_l1_normalized (test_composition.TestTetranucleotideFrequency.test_l1_normalized) ... ok
+test_matrix_diagonal_zero (test_composition.TestTetranucleotideFrequency.test_matrix_diagonal_zero) ... ok
+test_n_bases_are_skipped (test_composition.TestTetranucleotideFrequency.test_n_bases_are_skipped) ... ok
+test_self_distance_is_zero_and_symmetric (test_composition.TestTetranucleotideFrequency.test_self_distance_is_zero_and_symmetric) ... ok
+test_short_sequence_is_zero (test_composition.TestTetranucleotideFrequency.test_short_sequence_is_zero) ... ok
+test_strand_symmetric (test_composition.TestTetranucleotideFrequency.test_strand_symmetric) ... ok
+test_invalid_anchor_span_is_rejected (test_conditional_paths.ConditionalPathTests.test_invalid_anchor_span_is_rejected) ... ok
+test_overlapping_pathlets_converge_to_exact_truth (test_conditional_paths.ConditionalPathTests.test_overlapping_pathlets_converge_to_exact_truth) ... ok
+test_presence_h0_cannot_emit_identity (test_conditional_paths.ConditionalPathTests.test_presence_h0_cannot_emit_identity) ... ok
+test_raw_fragment_ids_are_canonicalized_after_duplicate_collapse (test_conditional_paths.ConditionalPathTests.test_raw_fragment_ids_are_canonicalized_after_duplicate_collapse) ... ok
+test_wide_gap_remains_conditional (test_conditional_paths.ConditionalPathTests.test_wide_gap_remains_conditional) ... ok
+test_bad_scope_missing_control_and_boundary_overlap_keep_both_candidates (test_cross_region_joint.CrossRegionJointTests.test_bad_scope_missing_control_and_boundary_overlap_keep_both_candidates) ... {"events": {"high": 0, "low": 0, "max": 0, "oom": 0, "oom_group_kill": 0, "oom_kill": 0, "sock_throttled": 0}, "memory_limit": false, "peak_bytes": 335835136, "stage": "resource_stop", "time_limit": true, "wall_s": 11.003823949024081}
+          Finished with result: exit-code
+Main processes terminated with: code=exited, status=124/n/a
+               Service runtime: 11.062s
+             CPU time consumed: 10.382s
+                   Memory peak: 320.2M (swap: 0B)
