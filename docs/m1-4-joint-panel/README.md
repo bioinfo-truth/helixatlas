@@ -1,6 +1,8 @@
 # #172 独立跨区配对面板
 
-正式预测与封存的回执、计量及证据定位见[正式预测记录](formal-prediction-report.html)和 [Rmd 源文件](formal-prediction-report.Rmd)。[开发交付记录](development-report.html)附回归和前次冻结摘要。协议见[冻结契约](contract.md)和 [169/g0-v1 六项协议](../m1-4-cross-region-joint.md#待-g0-核定的小面板协议)。评分仍需封存的独立原生签收和队长安排。
+正式独立评分已完成 30 例。D 在 6/6 族的 S 条件有获益，12 个 S 例正确净增 11，五项预登记门槛全部通过。结论限本次合成面板，交独立审查最终复核。[评分报告](formal-score-report.html) · [Rmd 源文件](formal-score-report.Rmd) · [逐例账本](formal-evidence/score-ledger.json) · [受控记录索引](formal-evidence/score-index.json)
+
+[正式预测记录](formal-prediction-report.html)和 [Rmd 源文件](formal-prediction-report.Rmd)保留评分前的状态。[开发交付记录](development-report.html)附回归和前次冻结摘要。协议见[冻结契约](contract.md)和 [169/g0-v1 六项协议](../m1-4-cross-region-joint.md#待-g0-核定的小面板协议)。[冻结原生签收](formal-evidence/freeze_receipt.json) · [封存原生签收](formal-evidence/seal_receipt.json)
 
 ## 冻结与签收
 
@@ -25,7 +27,7 @@ commit=$(git rev-parse HEAD)
   --compare-with "$previous_batch" --previous-freeze-sha256 "$previous_freeze_sha256"
 ```
 
-## 后续授权运行
+## 监督运行入口
 
 普通会话 scope 的子组创建实测权限不足。systemd 用户委派提供可用的 cgroup v2 memory 控制器。预测、评分启动前都会用冻结的运行时和沙箱做一次无目标探针。探针检查读写隔离、宿主路径不可见及实际 `memory.peak`。使用绝对证据和回执路径。
 
@@ -46,6 +48,17 @@ systemd-run --user --wait --pipe --collect -p Delegate=memory --working-director
 ```
 
 预测只挂载本例四个匿名输入及独立证书，C、D 按冻结顺序调用同一入口。作业结束即记录 stdout、stderr 和资源回执的 SHA-256，生成封存时及独立 verify/score 准入时逐项复核。资源回执保留退出码、`memory.events`、端到端墙钟和 `memory.peak`。独立评分挂载本例来源、校准控制、确定率清单及已封存的首轮预测。复测每个已完成作业立即对照首轮同臂回执。发现差异即停调并保存首个反例，评分账本保留 30 行及各案例的未核验目录。只有具有对应功能回执的复测才能进入同质量资源对照。两阶段开始回执按冻结 SHA 存入 Git 公共元数据目录。
+
+## 从已完成评分复现报告
+
+设 `evidence_root` 为团队受控目录，`batch` 为其 `batch` 子目录。以下步骤核对已封存文件、评分原始流摘要和两次签收，导出公开账本并渲染 HTML。此批正式预测及评分的阶段领取均已使用。
+
+```sh
+"$HOME/.local/bin/uv" run --frozen python -B -m scripts.m1_4_joint_panel verify "$evidence_root/batch" seal
+"$HOME/.local/bin/uv" run --frozen python -B docs/m1-4-joint-panel/export-score-evidence.py \
+  "$evidence_root" docs/m1-4-joint-panel/formal-evidence
+Rscript -e 'rmarkdown::render("docs/m1-4-joint-panel/formal-score-report.Rmd")'
+```
 
 ## 开发复现
 
