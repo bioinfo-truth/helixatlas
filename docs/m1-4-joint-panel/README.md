@@ -1,6 +1,6 @@
 # #172 独立跨区配对面板
 
-当前阶段为开发、冻结和回归。[开发交付记录](development-report.html)与 [Rmd 源文件](development-report.Rmd)附计量和回归摘要。协议见[冻结契约](contract.md)和 [169/g0-v1 六项协议](../m1-4-cross-region-joint.md#待-g0-核定的小面板协议)。运行与评分分别需要队长安排和独立原生签收。
+正式预测与封存的回执、计量及证据定位见[正式预测记录](formal-prediction-report.html)和 [Rmd 源文件](formal-prediction-report.Rmd)。[开发交付记录](development-report.html)附回归和前次冻结摘要。协议见[冻结契约](contract.md)和 [169/g0-v1 六项协议](../m1-4-cross-region-joint.md#待-g0-核定的小面板协议)。评分仍需封存的独立原生签收和队长安排。
 
 ## 冻结与签收
 

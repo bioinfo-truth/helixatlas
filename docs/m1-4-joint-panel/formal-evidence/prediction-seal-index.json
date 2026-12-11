@@ -1,0 +1,158 @@
+{
+  "anonymous_accounting": {
+    "path": "formal-prediction-accounting.json",
+    "sha256": "cce5d5ce633c671992581af30d1766924a6c135cfd3868d3663d96a4a64b951b"
+  },
+  "completed_jobs_with_hard_unassessed": 0,
+  "completed_jobs_with_soft_unassessed": 90,
+  "denominators": {
+    "cases": 30,
+    "families": 6,
+    "s_cases": 12
+  },
+  "execution_commit": "d4851c2dccfd5d1f4e591c71ab3c22d8f711f985",
+  "first_round_jobs": 60,
+  "freeze": {
+    "path": "batch/freeze.json",
+    "receipt_sha256": "27e9e45bca61de990bdf7c15ceacf5ca1097de05895ee7e9ea21b2f3baf040ac",
+    "sha256": "490ec7a1ced7e2e6490e0ddd97c444d589e522492da73ca45f5eb4c5d80b6300",
+    "utc": "2026-12-11T07:01:47.621691Z"
+  },
+  "functional_resource_pairs": {
+    "1": 30,
+    "2": 30,
+    "3": 30
+  },
+  "independent_seal_review": "pending",
+  "local_seal_verification": {
+    "path": "formal-seal-verify.log",
+    "sha256": "4eba33c7ffc81bd61b36c9a9d18829681d3e85102c03c86dfa82f310fc1d69bd"
+  },
+  "planned_prediction_jobs": 180,
+  "prediction_jobs": 180,
+  "prediction_resource_unresolved_jobs": 0,
+  "probes": {
+    "delegated": {
+      "exit_status": 0,
+      "isolated": true,
+      "memory_peak_bytes": 9261056,
+      "resource": {
+        "path": "formal-probe/resource.json",
+        "sha256": "5c5a452f198c57eb2f5d6d456e1054a6e8901475e6e024664383bf8590ed9845"
+      },
+      "stderr": {
+        "path": "formal-probe/stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "path": "formal-probe/stdout",
+        "sha256": "cfb0650f0a039717b9182006ed82cb5a96b186aceee36a4ed07fd0a10b607e2d"
+      },
+      "wall_ns": 68367438
+    },
+    "prediction_entry": {
+      "exit_status": 0,
+      "isolated": true,
+      "memory_peak_bytes": 9261056,
+      "resource": {
+        "path": "batch/predictions/preflight/resource.json",
+        "sha256": "70461efb55638b51f2263dcba81ecea7a95c661dbaa94ab7863a36acb2740e67"
+      },
+      "stderr": {
+        "path": "batch/predictions/preflight/stderr",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "path": "batch/predictions/preflight/stdout",
+        "sha256": "cfb0650f0a039717b9182006ed82cb5a96b186aceee36a4ed07fd0a10b607e2d"
+      },
+      "wall_ns": 69060990
+    }
+  },
+  "raw_job_path_template": "batch/predictions/{round}/{anonymous_case}/{arm}/{file}",
+  "regression_log": {
+    "path": "formal-unittest.log",
+    "sha256": "9afa2798c5fb77aaa736a67eb3c363541869f188c033594debfa22a2f1e3984c"
+  },
+  "regression_summary": [
+    "",
+    "----------------------------------------------------------------------",
+    "Ran 642 tests in 21.272s",
+    "",
+    "OK (skipped=2)"
+  ],
+  "remaining_total_budget_ns": 2502587301056,
+  "rounds": [
+    {
+      "completed": 60,
+      "exit_status_counts": {
+        "0": 60
+      },
+      "jobs": 60,
+      "limit_counts": {},
+      "max_memory_peak_bytes": 88588288,
+      "max_wall_ns": 1206101735,
+      "not_started": 0,
+      "round": 1,
+      "status_counts": {
+        "completed": 60
+      }
+    },
+    {
+      "completed": 60,
+      "exit_status_counts": {
+        "0": 60
+      },
+      "jobs": 60,
+      "limit_counts": {},
+      "max_memory_peak_bytes": 88588288,
+      "max_wall_ns": 1178956937,
+      "not_started": 0,
+      "round": 2,
+      "status_counts": {
+        "completed": 60
+      }
+    },
+    {
+      "completed": 60,
+      "exit_status_counts": {
+        "0": 60
+      },
+      "jobs": 60,
+      "limit_counts": {},
+      "max_memory_peak_bytes": 88723456,
+      "max_wall_ns": 1212585778,
+      "not_started": 0,
+      "round": 3,
+      "status_counts": {
+        "completed": 60
+      }
+    }
+  ],
+  "runner_exit_status": 0,
+  "runner_log": {
+    "path": "formal-predict.log",
+    "sha256": "6ee06e99afdf5b262fe04e44f8507c7c110c7fbe4887c73131bda5fe42485e6f"
+  },
+  "schedule": {
+    "path": "batch/predictions/schedule.json",
+    "sha256": "13b5aefb11a79db985ad7d2ecdfc90db9a4064ed24a39ad7cd256766f64484e0"
+  },
+  "schema": "helixatlas-172-formal-prediction-index-v1",
+  "score_jobs": 0,
+  "seal": {
+    "path": "batch/seal.json",
+    "prediction_stage_ns": 197412698944,
+    "sealed_file_count": 727,
+    "sha256": "91ea6bbabd0f988cb3d180b8e91073af2477cd6833962bc66459d7aa72dede77",
+    "utc": "2026-12-11T07:11:07.033961Z"
+  },
+  "stage_start": {
+    "path": "batch/predictions/stage-start.json",
+    "sha256": "b5063735ea231e9f28b4ef2a0c48be7cbab071fc20b5949ac52815725340768c",
+    "utc": "2026-12-11T07:07:49.620435Z"
+  },
+  "stop": null,
+  "total_budget_ns": 2700000000000,
+  "uv_lock_sha256": "d31c8cc09bec1e7e9dc62381cad2242b3f95552f1c6917cf8be9d23cdb9ffb19"
+}

@@ -1,0 +1,49 @@
+---
+title: "#172 正式预测与封存"
+output:
+  html_document:
+    self_contained: true
+    theme: null
+    mathjax: null
+---
+
+```{r inputs, include=FALSE}
+evidence <- "formal-evidence"
+index <- jsonlite::fromJSON(file.path(evidence, "prediction-seal-index.json"))
+receipt <- jsonlite::fromJSON(file.path(evidence, "freeze_receipt.json"))
+seconds <- function(ns) sprintf("%.3f", ns / 1e9)
+integer_text <- function(n) format(n, scientific = FALSE, big.mark = ",", trim = TRUE)
+```
+
+冻结执行提交为 `r index$execution_commit`。原生审查工作 `r receipt$native_result_ref` 签收后，按冻结顺序启动一次预测。首轮完成 `r index$first_round_jobs`/60，三轮合计 `r index$prediction_jobs`/180。面板分母为 `r index$denominators$cases` 例、`r index$denominators$families` 族及 `r index$denominators$s_cases` 个 S 例。独立评分目前为 `r index$score_jobs` 次，封存待独立核验。正确率和统计增益待独立评分。 [冻结签收](formal-evidence/freeze_receipt.json) · [封存索引](formal-evidence/prediction-seal-index.json)
+
+封存 SHA-256 为 `r index$seal$sha256`。预测阶段使用 `r seconds(index$seal$prediction_stage_ns)` 秒，2,700 秒总额度按冻结监督器账本余 `r seconds(index$remaining_total_budget_ns)` 秒。停止记录为 `r if (is.null(index$stop)) "无" else index$stop$reason`。原始 stdout、stderr、退出码和专用 cgroup v2 的 `memory.peak` 均保存在批次下的预测目录。
+
+```{r resources, echo=FALSE}
+rounds <- index$rounds
+knitr::kable(
+  data.frame(
+    轮次 = rounds$round,
+    已落盘 = rounds$jobs,
+    完成 = rounds$completed,
+    剩余 = rounds$not_started,
+    最大墙钟秒 = seconds(rounds$max_wall_ns),
+    最大进程树峰值字节 = integer_text(rounds$max_memory_peak_bytes),
+    check.names = FALSE
+  ),
+  align = "rrrrrr"
+)
+```
+
+启动前探针和预测入口内探针均已通过。各自 `memory.peak` 为 `r integer_text(index$probes$delegated$memory_peak_bytes)` 和 `r integer_text(index$probes$prediction_entry$memory_peak_bytes)` 字节。180 个预测退出码均为 0。预测报告中资源未决为 `r index$prediction_resource_unresolved_jobs` 次，硬未评估集合非空为 `r index$completed_jobs_with_hard_unassessed` 次，软未评估集合非空为 `r index$completed_jobs_with_soft_unassessed` 次。匿名账本保留逐例集合和原始回执定位。 [监督限额及判决规则](contract.md)
+
+全量回归运行 642 项，640 项通过，2 项跳过。完整回归日志的路径和摘要见封存索引。
+
+## 核验与复现
+
+受控证据根由团队定位。索引内路径均相对该根。以下命令只读核验已封存批次并输出实际摘要。执行及探针命令见仓库现有入口。 [运行说明](README.md)
+
+```sh
+"$HOME/.local/bin/uv" run --frozen python -B -m scripts.m1_4_joint_panel verify "$batch" seal
+Rscript -e 'rmarkdown::render("docs/m1-4-joint-panel/formal-prediction-report.Rmd")'
+```
