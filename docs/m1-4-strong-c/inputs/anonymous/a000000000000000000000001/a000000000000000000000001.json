@@ -1,0 +1,242 @@
+{
+  "assay_starts": [
+    [
+      165,
+      390
+    ],
+    [
+      151,
+      396
+    ],
+    [
+      87,
+      164
+    ],
+    [
+      207,
+      255
+    ],
+    [
+      287,
+      378
+    ],
+    [
+      437,
+      479
+    ]
+  ],
+  "forks": {
+    "branches": [
+      [
+        "CGCGACTTGGGCCCAGACGGACCGGATT",
+        "TGCTGTCGATGACCTTAAAGCGTGTGGC"
+      ],
+      [
+        "CTTGGCTTATAGTTCTCGACATT",
+        "GCACCCCGAATATCTGGATGCTG"
+      ]
+    ],
+    "marginal_copies": 3,
+    "middle": "TTCATATAGATTGCCCCATTTAGCTCTACAATCTTTTGGCGCGTGTGAGACTGTCGAAGTAGGGGCATCAGCGATCGGTGAATCGAGGTCTAAGTGTGAACCATTGGTACTGCAGGCTAACCCGATGCGCCTTAACCGGCGGATCTGTAACTGGTTGGGCACAGTAGGACCTGATATTACTACTCCTGCTGTTGAGTTGTGCCGTCATCCC",
+    "prefix": "AATTTCTTTCTCTATTCATATTGTAAATCTCAACCGGACTACTGCAAACTCCCTCGGCAAGTTGATTTTGTTCCATAGTTCGTATAGGGGGTCTCCGGTTAATAAGCTCGACCCTAATGGGCAGCATTTACGTGCGAAAACTCGTTAAAAGTGCACGGGGACGGAGAATA",
+    "suffix": "AAGTAACCCCGCAGGGTACAATACTGAGTTCGGCTTAGCAAACAATCTGGAGGGAGGATCCTGCTTTTCCATGGCGGTGGGGGGCTCCGACGCTCTTCTCGCCGATCGAGACTTGTTTATGGCTCATAATTCTTCCGGATAAGGATGAGCATAGGAAATAAACGATTAAGAATCAAAACTCCCTGAATGGGACCATCATAGATTAGCGAAACAACCATCGC"
+  },
+  "fragments": {
+    "f000": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f001": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f002": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f003": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f004": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f005": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f006": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f007": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f008": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f009": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f010": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f011": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f012": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f013": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f014": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f015": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f016": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f017": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f018": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f019": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f020": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f021": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f022": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    },
+    "f023": {
+      "library_span_bp": [
+        180,
+        500
+      ],
+      "observed_span_bp": null,
+      "orientation": "FR"
+    }
+  },
+  "r1": "1.fq",
+  "r2": "2.fq",
+  "sampling_context": "issue-169-public-development-v1/bounded",
+  "seed_fragment_id": "f000"
+}

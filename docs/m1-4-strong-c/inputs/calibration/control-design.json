@@ -1,0 +1,45 @@
+{
+  "interaction_rates_by_context": {
+    "bounded": [
+      [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      [
+        "3/2",
+        "1",
+        "1",
+        "1"
+      ],
+      [
+        "2/3",
+        "1",
+        "1",
+        "1"
+      ]
+    ],
+    "interaction": [
+      [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      [
+        "4",
+        "1",
+        "1",
+        "4"
+      ],
+      [
+        "1/4",
+        "1",
+        "1",
+        "1/4"
+      ]
+    ]
+  },
+  "source": "issue-169 independently specified finite sampling designs"
+}

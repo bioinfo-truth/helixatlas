@@ -1,0 +1,74 @@
+{
+  "construction": [
+    {
+      "order": [
+        "f000",
+        "f001",
+        "f002"
+      ],
+      "origins": {
+        "f000": {
+          "copy": 0,
+          "phase": 1,
+          "starts": [
+            87,
+            164
+          ]
+        },
+        "f001": {
+          "copy": 0,
+          "phase": 1,
+          "starts": [
+            207,
+            255
+          ]
+        },
+        "f002": {
+          "copy": 0,
+          "phase": 2,
+          "starts": [
+            287,
+            378
+          ]
+        }
+      },
+      "x": 0
+    },
+    {
+      "order": [
+        "f000",
+        "f001",
+        "f002"
+      ],
+      "origins": {
+        "f000": {
+          "copy": 0,
+          "phase": 0,
+          "starts": [
+            87,
+            164
+          ]
+        },
+        "f001": {
+          "copy": 0,
+          "phase": 0,
+          "starts": [
+            207,
+            255
+          ]
+        },
+        "f002": {
+          "copy": 0,
+          "phase": 0,
+          "starts": [
+            287,
+            378
+          ]
+        }
+      },
+      "x": 1
+    }
+  ],
+  "control_context": "bounded",
+  "expected_model_identifiability": "observational_equivalence"
+}

@@ -1,0 +1,31 @@
+{
+  "construction": [
+    {
+      "order": [
+        "f000",
+        "f001"
+      ],
+      "origins": {
+        "f000": {
+          "copy": 0,
+          "phase": 0,
+          "starts": [
+            165,
+            390
+          ]
+        },
+        "f001": {
+          "copy": 0,
+          "phase": 0,
+          "starts": [
+            151,
+            396
+          ]
+        }
+      },
+      "x": 1
+    }
+  ],
+  "control_context": "bounded",
+  "expected_model_identifiability": "shared_hard_geometry"
+}

@@ -1,0 +1,8 @@
+unit=helixatlas-178-fixed-1797005171-3687848.service
+2026-12-11T16:06:11Z
+guard=600s service=610s stop=5s controller=620s kill-after=5s
+command: "$HOME/.local/bin/uv" run --frozen python -m helixatlas_sphere.strong_c_development docs/m1-4-strong-c/input-manifest.json docs/m1-4-strong-c/one-run-receipts
+2026-12-11T16:06:12Z
+controller_exit=0
+LoadState=not-found
+ActiveState=inactive

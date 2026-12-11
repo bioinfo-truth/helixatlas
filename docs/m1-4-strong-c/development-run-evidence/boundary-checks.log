@@ -1,0 +1,42 @@
+Running as unit: run-p3745323-i87619821.service; invocation ID: 13ab2532818a4754a4025a248d41f3b3
+{"affinity": [0], "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/run-p3745323-i87619821.service", "events": {"high": 0, "low": 0, "max": 0, "oom": 0, "oom_group_kill": 0, "oom_kill": 0, "sock_throttled": 0}, "limits": {"cpu.max": "100000 100000", "memory.max": "1073741824", "memory.oom.group": "1", "memory.swap.max": "0"}, "peak_bytes": 6582272, "stage": "gate", "stage_seconds": 30}
+{"membership": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/run-p3745323-i87619821.service", "stage": "inherited"}
+test_conditioning_and_envelope_with_unequal_start_bounds (test_strong_c_development.StrongCDevelopmentTests.test_conditioning_and_envelope_with_unequal_start_bounds) ... ERROR
+test_exact_threshold_witness_and_coarse_upper_bound (test_strong_c_development.StrongCDevelopmentTests.test_exact_threshold_witness_and_coarse_upper_bound) ... ok
+test_historical_design_examples (test_strong_c_development.StrongCDevelopmentTests.test_historical_design_examples) ... ok
+test_inclusive_exact_discrete_tails_with_unequal_strata (test_strong_c_development.StrongCDevelopmentTests.test_inclusive_exact_discrete_tails_with_unequal_strata) ... ok
+test_side_conflict_and_uncertified_states_block_d (test_strong_c_development.StrongCDevelopmentTests.test_side_conflict_and_uncertified_states_block_d) ... ok
+test_unique_c_and_full_set_d_cross_stage_conflict (test_strong_c_development.StrongCDevelopmentTests.test_unique_c_and_full_set_d_cross_stage_conflict) ... ok
+
+======================================================================
+ERROR: test_conditioning_and_envelope_with_unequal_start_bounds (test_strong_c_development.StrongCDevelopmentTests.test_conditioning_and_envelope_with_unequal_start_bounds)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/drwho1985/.antumi/worktrees/b2d77318/helixatlas/tests/test_strong_c_development.py", line 33, in test_conditioning_and_envelope_with_unequal_start_bounds
+    result = predictor.association_d(
+             ~~~~~~~~~~~~~~~~~~~~~~~^
+        [{"id": "h", "structure": {"phase_copies": [[2, 1], [1, 2]]}}],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        [{"starts": start, "counts": counts} for start, counts in zip(starts, tables)],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        rates, dict(zip(starts, factors)), F(1, 80))["h"]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drwho1985/.antumi/worktrees/b2d77318/helixatlas/helixatlas_sphere/strong_c_development.py", line 289, in association_d
+    lower_tail_upper = conditional_tails(tables, lower_theta)[0]
+                       ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drwho1985/.antumi/worktrees/b2d77318/helixatlas/helixatlas_sphere/strong_c_development.py", line 90, in conditional_tails
+    n, r, c = sum(row["counts"]), row["row_margins"][0], row["column_margins"][0]
+                                  ~~~^^^^^^^^^^^^^^^
+KeyError: 'row_margins'
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+FAILED (errors=1)
+{"events": {"high": 0, "low": 0, "max": 0, "oom": 0, "oom_group_kill": 0, "oom_kill": 0, "sock_throttled": 0}, "exit": 1, "peak_bytes": 127410176, "stage": "end", "wall_s": 0.8893179018050432}
+          Finished with result: exit-code
+Main processes terminated with: code=exited, status=1/FAILURE
+               Service runtime: 923ms
+             CPU time consumed: 773ms
+                   Memory peak: 121.5M (swap: 0B)
+controller_started=2026-12-11T16:17:55Z controller_finished=2026-12-11T16:17:56Z controller_exit=1

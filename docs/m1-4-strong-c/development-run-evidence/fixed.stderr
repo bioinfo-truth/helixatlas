@@ -1,0 +1,6 @@
+Running as unit: helixatlas-178-fixed-1797005171-3687848.service; invocation ID: f3c9921b8007418b947cae7485853673
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 1.530s
+             CPU time consumed: 1.356s
+                   Memory peak: 149.9M (swap: 0B)
