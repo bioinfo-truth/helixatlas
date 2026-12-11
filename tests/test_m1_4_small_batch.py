@@ -30,7 +30,9 @@ def sample(grammar, seed=DEVELOPMENT_SEED):
 
 def _evidence(name, contents):
     if destination := os.environ.get("HELIXATLAS_163_DEV_EVIDENCE"):
-        write_json(Path(destination) / name, contents)
+        path = Path(destination) / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        write_json(path, contents)
 
 
 def _development_receipt(path, stage, subject):
@@ -42,6 +44,23 @@ def _development_receipt(path, stage, subject):
 def _predict(inputs, fixture):
     return {arm: json.loads(json.dumps(predict_case(inputs / "panel.json", fixture["case"], morphology=arm == "D",
                                                     sampling_capacity=fixture["capacity"]))) for arm in ("C", "D")}
+
+
+def _remove_support(report):
+    for candidate in report["candidates"]:
+        if candidate["shape"] is not None:
+            del candidate["shape"]["support"]
+
+
+def _coverage_sources(report):
+    return (source for candidate in report["candidates"] for path in candidate["paths"]
+            for source in path["placement_coverage"])
+
+
+def _corrupt_pair_sources(report):
+    for source in _coverage_sources(report):
+        source["uniquely_placed"] = not source["uniquely_placed"]
+        source["pair_placement_indices"] = []
 
 
 class SmallBatchTests(unittest.TestCase):
@@ -86,6 +105,12 @@ class SmallBatchTests(unittest.TestCase):
                         self.assertTrue(excluded["base_compatible"])
                         self.assertEqual(len(excluded["slot_conflicts"]["joint"]["fragment_ids"]), 2)
                         self.assertEqual(len(excluded["slot_conflicts"]["joint"]["slots"]), 1)
+                        retained = next(item for item in paired["D"]["candidates"] if item["id"] in result["legal"])
+                        collision = next(item for item in retained["shape"]["support"] if item["molecule_count"] == 2)
+                        self.assertEqual(collision["distinct_start_count"], 1)
+                        self.assertEqual(len(collision["sources"]), 2)
+                        self.assertEqual(len(collision["start_distribution"][0]["fragment_ids"]), 2)
+                        controls[grammar]["K"]["colliding_support"] = collision
                 self.assertEqual(scoring.capacity_pair_failures(reports["K"], reports["R"]), [])
         _evidence("development-control-results.json", controls)
 
@@ -236,13 +261,126 @@ class SmallBatchTests(unittest.TestCase):
                 malformed.extend(scored["evidence_errors"])
         _evidence("malformed-receipt-variants.json", malformed)
 
+    def test_independent_provenance_checks_reject_incomplete_or_false_testimony(self):
+        fixtures, _ = sample("single-island")
+        fixture = fixtures[0]
+        case = fixture["case"]
+        with TemporaryDirectory() as directory:
+            inputs = Path(directory) / case
+            generation.materialize_case(inputs.parent, fixture)
+            evaluated = reference.evaluate(inputs, case, fixture["capacity"])
+            reports = _predict(inputs, fixture)
+            key = evaluated["legal"][0]
+            control = scoring.compare(inputs, "G", fixture, reports, evaluated)
+            self.assertEqual(control["C_to_D"], ["correct_unique", "correct_unique"])
+            self.assertEqual(control["status"], "scored")
+            evidence = {"original": control, "candidate": key, "mutations": {}}
+            for name in ("missing_support", "empty_support", "duplicate_support", "forged_support", "start_distribution",
+                         "molecule_count", "distinct_start_count", "review_pair_sources", "false_uniqueness",
+                         "missing_pair_links", "wrong_pair_link", "duplicated_pair_link",
+                         "wrong_mate_index", "wrong_raw_read_index", "wrong_raw_literal"):
+                with self.subTest(mutation=name):
+                    edited = deepcopy(reports)
+                    shape = next(item["shape"] for item in edited["D"]["candidates"] if item["id"] == key)
+                    support = shape["support"][0]
+                    self.assertEqual(support["distinct_start_count"], 2)
+                    self.assertEqual(support["molecule_count"], 2)
+                    arms = ("D",)
+                    reason = "cross_region_support_mismatch"
+                    if name == "missing_support":
+                        _remove_support(edited["D"])
+                        reason = "malformed_prediction_receipt"
+                    elif name == "empty_support":
+                        shape["support"].clear()
+                    elif name == "duplicate_support":
+                        support["sources"].append(deepcopy(support["sources"][0]))
+                    elif name == "forged_support":
+                        support["sources"][0]["sources"][1]["original_interval"][0] += 1
+                    elif name == "start_distribution":
+                        support[name][0]["fragment_ids"].clear()
+                    elif name in {"molecule_count", "distinct_start_count"}:
+                        support[name] += 1
+                    else:
+                        reason = "literal_occurrence_edge_coverage_mismatch"
+                        arms = ("C", "D")
+                        for report in edited.values():
+                            if name == "review_pair_sources":
+                                _corrupt_pair_sources(report)
+                                continue
+                            source = next(_coverage_sources(report))
+                            if name == "false_uniqueness":
+                                source["uniquely_placed"] = not source["uniquely_placed"]
+                            elif name == "missing_pair_links":
+                                source["pair_placement_indices"].clear()
+                            elif name == "wrong_pair_link":
+                                source["pair_placement_indices"][0][1] = -1
+                            elif name == "duplicated_pair_link":
+                                source["pair_placement_indices"].append(source["pair_placement_indices"][0])
+                            elif name == "wrong_mate_index":
+                                source["mate_placement_index"] += 1
+                            elif name == "wrong_raw_read_index":
+                                source["read_index"] ^= 1
+                            elif name == "wrong_raw_literal":
+                                report["raw_reads"][0]["sequence"] = "N" * protocol.READ
+                                reason = "raw_mate_provenance_mismatch"
+                        self.assertTrue(scoring._same_common(edited["C"], edited["D"]))
+                    scored = scoring.compare(inputs, "G", fixture, edited, evaluated)
+                    malformed = name == "missing_support"
+                    self.assertEqual(scored["status"], "evidence_insufficient" if malformed else "counterexample", scored)
+                    hits = scored["evidence_errors"] if malformed else scored["counterexamples"]
+                    self.assertEqual({hit["arm"] for hit in hits if hit["reason"] == reason}, set(arms), scored)
+                    for arm in arms:
+                        self.assertEqual(scored["grades"][arm]["outcome"],
+                                         reason if malformed else "incorrect_assertion")
+                    evidence["mutations"][name] = {"status": scored["status"], "grades": scored["grades"], "findings": hits}
+        _evidence("provenance-comparisons.json", evidence)
+
+    def test_pair_reference_must_include_this_occurrence_even_if_the_other_pair_is_legal(self):
+        fixtures, _ = sample("single-island")
+        fixture = fixtures[3]
+        case = fixture["case"]
+        with TemporaryDirectory() as directory:
+            inputs = Path(directory) / case
+            generation.materialize_case(inputs.parent, fixture)
+            evaluated = reference.evaluate(inputs, case, fixture["capacity"])
+            reports = _predict(inputs, fixture)
+            self.assertEqual(scoring.compare(inputs, "E", fixture, reports, evaluated)["status"], "scored")
+            for arm in ("C", "D"):
+                candidate = next(row for row in reports[arm]["candidates"]
+                                 if evaluated["candidates"][row["id"]]["x"] == 0)
+                path = candidate["paths"][0]
+                alternatives = {row["fragment_id"]: row["placement_pairs"] for row in candidate["base"]["fragments"]}
+                source, other_path = next((source, pair) for source in path["placement_coverage"]
+                                          for pair in alternatives[source["fragment_id"]]
+                                          if pair["path_index"] == 1 and not pair["exclusions"])
+                self.assertFalse(source["uniquely_placed"])
+                source["pair_placement_indices"] = [other_path["placement_indices"]]
+            self.assertTrue(scoring._same_common(reports["C"], reports["D"]))
+            scored = scoring.compare(inputs, "E", fixture, reports, evaluated)
+            self.assertEqual(scored["status"], "counterexample")
+            self.assertEqual(scored["C_to_D"], ["incorrect_assertion", "incorrect_assertion"])
+            for failure in scored["counterexamples"]:
+                self.assertEqual(failure["reason"], "literal_occurrence_edge_coverage_mismatch")
+                self.assertEqual(failure["pair_references"]["unexpected"][0][0], 1)
+                self.assertEqual(failure["pair_references"]["missing"][0][0], 0)
+
     def test_sealed_missing_candidates_stops_scoring_and_freeze_cannot_restart_across_paths(self):
+        self._check_sealed_stop("development-receipt-stop", "missing_candidates")
+
+    def test_sealed_missing_cross_region_support_stops_scoring(self):
+        self._check_sealed_stop("development-cross-region-support-stop", "missing_support")
+
+    def test_sealed_false_pair_provenance_stops_scoring(self):
+        self._check_sealed_stop("development-pair-provenance-stop", "false_pair_provenance")
+
+    def _check_sealed_stop(self, bundle_name, mutation):
         with TemporaryDirectory() as directory:
             root = Path(directory)
             request, rules_admit = root / "rules.json", root / "rules-receipt.json"
             freeze_admit, seal_admit = root / "freeze-receipt.json", root / "seal-receipt.json"
             origin, prediction_copy, score_copy = (root / key for key in ("first", "prediction-copy", "score-copy"))
             launches = []
+            original_controls = {}
             journal = root / "trusted-development-task"
             identity = {"commit": "development-only"}
             environment = {"dependencies": {}}
@@ -263,8 +401,15 @@ class SmallBatchTests(unittest.TestCase):
                     morphology = bool(extra)
                     result = predict_case(inputs / "panel.json", case, morphology=morphology,
                                           sampling_capacity=capacity)
-                    if case == first_case and not morphology:
-                        del result["candidates"]
+                    if case == first_case:
+                        if mutation != "missing_candidates":
+                            original_controls["D" if morphology else "C"] = json.loads(json.dumps(result))
+                        if mutation == "missing_candidates" and not morphology:
+                            del result["candidates"]
+                        elif mutation == "missing_support" and morphology:
+                            _remove_support(result)
+                        elif mutation == "false_pair_provenance":
+                            _corrupt_pair_sources(result)
                 else:
                     result = reference.evaluate(inputs, case, capacity)
                 write_json(output / "stdout", result)
@@ -318,20 +463,47 @@ class SmallBatchTests(unittest.TestCase):
                 ledger_file = batch_cli.score(origin, seal_admit)
                 original_scores_ledger = digest(ledger_file)
                 ledger = read_json(ledger_file)
-                self.assertEqual(ledger["stop_reason"], "malformed_prediction_receipt")
+                malformed = mutation != "false_pair_provenance"
+                self.assertEqual(ledger["stop_reason"], "malformed_prediction_receipt" if malformed else "counterexample")
                 self.assertEqual(len(ledger["cases"]), 12)
                 first, *remaining = ledger["cases"]
-                self.assertEqual(first["status"], "evidence_insufficient")
-                self.assertEqual(first["grades"]["C"]["outcome"], "malformed_prediction_receipt")
-                self.assertEqual(first["grades"]["C"]["unassessed"], first["candidate_ids"])
-                self.assertEqual(first["grades"]["D"]["outcome"], "correct_unique")
-                self.assertEqual(first["prediction_resources"]["C"]["stdout_sha256"], digest(stdout))
+                self.assertEqual(first["status"], "evidence_insufficient" if malformed else "counterexample")
+                states = {
+                    "missing_candidates": ["malformed_prediction_receipt", "correct_unique"],
+                    "missing_support": ["correct_unique", "malformed_prediction_receipt"],
+                    "false_pair_provenance": ["incorrect_assertion", "incorrect_assertion"],
+                }
+                self.assertEqual(first["C_to_D"], states[mutation])
+                if malformed:
+                    arm = "C" if mutation == "missing_candidates" else "D"
+                    self.assertEqual(first["grades"][arm]["unassessed"], first["candidate_ids"])
+                for arm in ("C", "D"):
+                    raw = origin / "predictions" / f"{first_case}-{arm}" / "stdout"
+                    self.assertEqual(first["prediction_resources"][arm]["stdout_sha256"], digest(raw))
+                    self.assertEqual(first["reference"]["input_sha256"], first["prediction_resources"][arm]["input_sha256"])
+                for filename, checksum in first["reference"]["input_sha256"].items():
+                    self.assertEqual(digest(origin / "anonymous" / first_case / filename), checksum)
+                self.assertEqual(len(first["reference"]["input_sha256"]), 4)
+                if original_controls:
+                    private = read_json(origin / "private" / f"{first_case}.json")
+                    evaluated = read_json(origin / "scores" / first_case / "stdout")
+                    control = scoring.compare(origin / "anonymous" / first_case, "G", private, original_controls, evaluated)
+                    self.assertEqual(control["status"], "scored", control)
+                    self.assertEqual(control["C_to_D"], ["correct_unique", "correct_unique"])
+                    _evidence(f"{bundle_name}/control.json", {"predictions": original_controls, "score": control})
                 self.assertEqual(read_json(stdout)["status"], "resolved")
-                self.assertNotIn("candidates", read_json(stdout))
+                if mutation == "missing_candidates":
+                    self.assertNotIn("candidates", read_json(stdout))
                 self.assertTrue(all(row["status"] == "not_started" and row["unassessed"] == "all"
                                     and row["reason"] == ledger["stop_reason"] for row in remaining))
                 minimal = origin / "scores/first-counterexample.json"
-                self.assertIn("candidates", read_json(minimal)["reason"]["detail"])
+                primary = read_json(minimal)["reason"]
+                if malformed:
+                    self.assertIn("candidates" if mutation == "missing_candidates" else "support", primary["detail"])
+                else:
+                    self.assertEqual(primary["reason"], "literal_occurrence_edge_coverage_mismatch")
+                    self.assertTrue(primary["pair_references"]["missing"])
+                    self.assertNotEqual(primary["expected_uniquely_placed"], primary["reported_uniquely_placed"])
                 self.assertEqual(digest(score_copy / "freeze.json"), digest(freeze))
                 self.assertEqual(digest(score_copy / "prediction-seal.json"), digest(seal))
                 with self.assertRaisesRegex(ValueError, "score already claimed"):
@@ -349,12 +521,18 @@ class SmallBatchTests(unittest.TestCase):
                             "first_score_ledger_sha256": original_scores_ledger,
                             "claims": {name: read_json(origin / name / "stage-start.json")
                                        for name in ("predictions", "scores")}}
-                _evidence("cross-directory-stage-claims.json", evidence)
+                if mutation == "missing_candidates":
+                    _evidence("cross-directory-stage-claims.json", evidence)
                 if destination := os.environ.get("HELIXATLAS_163_DEV_EVIDENCE"):
-                    bundle = Path(destination) / "development-receipt-stop"
+                    bundle = Path(destination) / bundle_name
+                    if original_controls:
+                        copy2(origin / "private" / f"{first_case}.json", bundle / "development-private-case.json")
                     names = ["freeze.json", "prediction-seal.json", "predictions/resources.json",
                              "scores/ledger.json", "scores/first-counterexample.json",
-                             f"scores/{first_case}/stdout", f"scores/{first_case}/score.json"]
+                             f"scores/{first_case}/stdout", f"scores/{first_case}/score.json",
+                             f"scores/{first_case}/receipt.json"]
+                    names += [f"anonymous/{first_case}/{name}"
+                              for name in first["prediction_resources"]["C"]["input_sha256"]]
                     names += [f"predictions/{first_case}-{arm}/{name}" for arm in ("C", "D")
                               for name in ("stdout", "stderr", "receipt.json")]
                     for name in names:

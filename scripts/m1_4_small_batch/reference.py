@@ -239,6 +239,7 @@ def _solve(paths, pairs, grid, regions, seed, finite, work):
             "pair_slots": {f: sorted(slots) for f, slots in joint.items()},
             "required_cross_region_slots": required,
             "outer_intervals_by_path": intervals, "possible_read_edge_coverage": coverage,
+            "seed_component_fragment_ids": sorted(in_window),
             "missing_pair_fragment_ids": missing, "failed_mates": failed_mates,
             "connected_coordinate_witness": connected, "marginal_witnesses": marginal_witnesses,
             "joint_witness": witness, "slot_conflicts": conflicts,
@@ -260,7 +261,8 @@ def evaluate(directory: Path, case: str, capacity: str):
         work["candidates_expanded"] += 1
         checked[key] = {"x": x, **_solve(paths, pairs, grid, regions, spec["seed_fragment_id"],
                                          capacity == "one-per-slot", work)}
-    return {"case": case, "capacity": capacity, "physical_fragments": len(pairs), "input_ordinals": ordinals,
+    return {"case": case, "capacity": capacity, "regions": regions, "seed": spec["seed_fragment_id"],
+            "physical_fragments": len(pairs), "input_ordinals": ordinals,
             "cache_hits": 0, "candidates": checked, "work": dict(work),
             "base_compatible": sorted(key for key, row in checked.items() if row["base_compatible"]),
             "legal": sorted(key for key, row in checked.items() if row["legal"])}

@@ -1,10 +1,10 @@
 """Compare the sealed predictions with independent feasible sets and replay origins."""
 
-from collections import Counter
+from collections import Counter, defaultdict
 from hashlib import sha256
 
-from .protocol import READ
-from .reference import observation, rc
+from .protocol import K, MAX_CANDIDATES, READ
+from .reference import molecules, observation, rc
 
 COMMON_WORK = {"candidates_expanded", "expanded_path_states", "mate_prefix_checks", "exact_mate_placements",
                "pair_geometry_checks", "window_assignments", "seed_windows", "local_slot_checks",
@@ -84,10 +84,120 @@ def grade(prediction, legal, catalog):
     return {"outcome": outcome, "false_exclusions": sorted(missing), "retained": sorted(retained), "unassessed": []}
 
 
-def _pairs(candidate):
-    return {row["fragment_id"]: sorted({(pair["path_index"], *pair["outer_path_interval"])
-                                       for pair in row["placement_pairs"] if not pair["exclusions"]})
-            for row in candidate["base"]["fragments"]}
+def _list(row, field):
+    value = row[field]
+    if not isinstance(value, list):
+        raise ValueError(f"{field} must be a list")
+    return value
+
+
+def _integers(values, size):
+    if not isinstance(values, list) or len(values) != size or any(type(value) is not int for value in values):
+        raise ValueError(f"expected {size} integer coordinates or indices")
+    return tuple(values)
+
+
+def _coords(row, field, size=2):
+    return _integers(_list(row, field), size)
+
+
+def _difference(actual, expected):
+    """Keep a first missing and unexpected record, including surplus repeated records."""
+    seen, wanted = Counter(actual), Counter(expected)
+    return {"missing": min(wanted - seen, default=None),
+            "unexpected": min(seen - wanted, default=None)} if seen != wanted else None
+
+
+def _raw_mates(row, pairs, reference):
+    indices = {}
+    for index, source in enumerate(row["raw_reads"]):
+        fragment, mate = source["fragment_id"], source["mate"]
+        if type(mate) is not int:
+            raise ValueError("raw mate number must be an integer")
+        token = (fragment, mate)
+        if fragment not in pairs or mate not in (1, 2) or token in indices:
+            return indices, {"fragment": fragment, "mate": mate, "raw_read_index": index}
+        read_id = f"{fragment}/{mate}"
+        if (source["read_id"], source["header"], source["sequence"], source["quality"]) != (
+            read_id, f"@{read_id}", pairs[fragment][mate - 1], "I" * READ
+        ):
+            return indices, {"fragment": fragment, "mate": mate, "raw_read_index": index}
+        indices[token] = index
+    if missing := {(fragment, mate) for fragment in pairs for mate in (1, 2)} - indices.keys():
+        fragment, mate = min(missing)
+        return indices, {"fragment": fragment, "mate": mate, "missing_raw_mate": True}
+    for field, expected in (("input_ordinals", reference["input_ordinals"]), ("seed", reference["seed"]),
+                            ("regions", list(map(list, reference["regions"]))),
+                            ("registered_candidates", len(reference["candidates"])),
+                            ("candidate_budget", MAX_CANDIDATES)):
+        if row[field] != expected:
+            return indices, {"field": field, "expected": expected, "reported": row[field]}
+    return indices, None
+
+
+def _resolve_pair(indices, placements):
+    first, second = _integers(indices, 2)
+    if not (0 <= first < len(placements[0]) and 0 <= second < len(placements[1])):
+        return None
+    return placements[0][first], placements[1][second]
+
+
+def _literal_placements(fragments, evidence, raw_indices):
+    """Resolve receipt indices against independently scanned occurrences and geometry."""
+    by_fragment = {row["fragment_id"]: row for row in fragments}
+    if diff := _difference((row["fragment_id"] for row in fragments), evidence.keys()):
+        return {}, {"fragment_inventory": diff}
+    all_placements = {}
+    for fragment, literal in evidence.items():
+        row = by_fragment[fragment]
+        placements = []
+        for mate, entries in enumerate(_list(row, "mate_placements"), 1):
+            if mate > 2 or not isinstance(entries, list):
+                raise ValueError("mate_placements must contain two lists")
+            hits = []
+            for entry in entries:
+                hit = (entry["path_index"], entry["strand"], *_coords(entry, "path_interval"))
+                if (type(entry["path_index"]) is not int or type(entry["read_index"]) is not int
+                        or type(entry["mate"]) is not int
+                        or (entry["fragment_id"], entry["mate"], entry["read_id"], entry["read_index"],
+                            _coords(entry, "original_interval"), _coords(entry, "interval")) !=
+                        (fragment, mate, f"{fragment}/{mate}", raw_indices[fragment, mate], (0, READ), (0, READ))):
+                    return {}, {"fragment": fragment, "mate": mate, "misattributed_placement": entry}
+                hits.append(hit)
+            expected = [(item["path_index"], *hit) for item in literal for hit in item[f"r{mate}_matches"]]
+            if diff := _difference(hits, expected):
+                return {}, {"fragment": fragment, "mate": mate, "mate_placements": diff}
+            placements.append(hits)
+        if len(placements) != 2:
+            raise ValueError("mate_placements must contain two lists")
+        wanted = {
+            tuple((item["path_index"], *hit) for hit in pair["mates"]): pair
+            for item in literal for pair in item["pairs"]
+        }
+        seen = []
+        for entry in _list(row, "placement_pairs"):
+            physical = _resolve_pair(_list(entry, "placement_indices"), placements)
+            if physical is None or physical not in wanted:
+                return {}, {"fragment": fragment, "invalid_pair": entry, "resolved_mates": physical}
+            left, right = physical
+            pair_ref = wanted[physical]
+            for field, value in (
+                ("path_index", left[0]),
+                ("outer_path_interval", [min(left[2], right[2]), max(left[3], right[3])]),
+                ("orientation", "".join("F" if hit[1] == "+" else "R" for hit in physical)),
+                ("r2_minus_r1_start_steps", right[2] - left[2]),
+                ("outer_path_steps", pair_ref["span_bp"] - K),
+                ("implied_span_bp", pair_ref["span_bp"]),
+                ("exclusions", pair_ref["exclusions"]),
+            ):
+                if entry[field] != value:
+                    return {}, {"fragment": fragment, "field": field, "pair": physical,
+                                "expected": value, "reported": entry[field]}
+            seen.append(physical)
+        if diff := _difference(seen, wanted.keys()):
+            return {}, {"fragment": fragment, "pair_placements": diff}
+        all_placements[fragment] = placements
+    return all_placements, None
 
 
 def _same_common(c, d):
@@ -108,7 +218,7 @@ def _shape_failure(shape, expected, *, require_conflict, finite):
         return {"missing_fragment_ids": missing, "unexpected_fragment_ids": sorted(options.keys() - expected.keys()),
                 "missing_fragment_slots": {fragment: expected[fragment] for fragment in missing}}
     for fragment, slots in options.items():
-        if slots != {tuple(slot) for slot in expected[fragment]}:
+        if slots != {tuple(slot) for slot in expected[fragment]} or len(slots) != len(shape["slot_options"][fragment]):
             return {"fragment": fragment, "expected_slots": expected[fragment], "reported_slots": sorted(slots)}
     if require_conflict:
         bad = shape.get("deficiency", {})
@@ -126,11 +236,81 @@ def _shape_failure(shape, expected, *, require_conflict, finite):
     return {"invalid_witness": shape.get("witness")}
 
 
-def _edge_failure(paths, reference_paths, reads):
+def _cross_region_failure(support, expected, regions, raw_indices):
+    # Project copy slots to physical mate coordinates before counting testimony.
+    # A local alternative affects compulsory slots, but leaves observed support intact.
+    traces = defaultdict(set)
+    paths = expected["possible_read_edge_coverage"]
+    for fragment, slots in expected["pair_slots"].items():
+        for path, a, b in {(path, a, b) for path, _, a, b in slots}:
+            if not all(start <= low < high <= start + READ for start, (low, high) in zip((a, b), regions, strict=True)):
+                continue
+            left, right = regions
+            alleles = tuple(paths[path]["sequence"][low:high] for low, high in regions)
+            mates = (
+                (raw_indices[fragment, 1], "+", (left[0] - a, left[1] - a), tuple(left)),
+                (raw_indices[fragment, 2], "-", (b + READ - right[1], b + READ - right[0]), tuple(right)),
+            )
+            traces[alleles].add((fragment, path, (a, b), mates))
+    reported = {}
+    for row in support:
+        alleles = tuple(_list(row, "ordered_alleles"))
+        if alleles in reported:
+            return {"duplicate_alleles": alleles}
+        reported[alleles] = row
+    if diff := _difference(reported.keys(), traces.keys()):
+        missing = min(traces.get(diff["missing"], ()), default=None)
+        return {"allele_groups": diff, **({"fragment": missing[0], "expected_source": missing} if missing else {})}
+    for alleles, sources in sorted(traces.items()):
+        row = reported[alleles]
+        received = []
+        for source in _list(row, "sources"):
+            path = source["path_index"]
+            mates = []
+            for item in _list(source, "sources"):
+                if type(item["read_index"]) is not int:
+                    raise ValueError("cross-region read index must be an integer")
+                mates.append((item["read_index"], item["strand"], _coords(item, "original_interval"),
+                              _coords(item, "path_interval")))
+            if type(path) is not int:
+                raise ValueError("cross-region path index must be an integer")
+            received.append((source["fragment_id"], path, _coords(source, "starts"), tuple(mates)))
+        if diff := _difference(received, sources):
+            return {"ordered_alleles": alleles, "fragment": (diff["missing"] or diff["unexpected"])[0],
+                    "cross_region_sources": diff}
+        at_start = defaultdict(set)
+        for fragment, _, starts, _ in sources:
+            at_start[starts].add(fragment)
+        distribution = [(_coords(item, "starts"), tuple(sorted(_list(item, "fragment_ids"))))
+                        for item in _list(row, "start_distribution")]
+        wanted = [(starts, tuple(sorted(fragments))) for starts, fragments in at_start.items()]
+        if diff := _difference(distribution, wanted):
+            return {"ordered_alleles": alleles, "start_distribution": diff}
+        for field, count in (("molecule_count", len({source[0] for source in sources})),
+                             ("distinct_start_count", len(at_start))):
+            if type(row[field]) is not int:
+                raise ValueError(f"{field} must be an integer")
+            if row[field] != count:
+                return {"ordered_alleles": alleles, "field": field, "expected": count, "reported": row[field]}
+    return None
+
+
+def _edge_failure(paths, reference, placements, raw_indices):
+    reference_paths = reference["possible_read_edge_coverage"]
     if not isinstance(paths, list):
         raise ValueError("paths must be a list")
     if len(paths) != len(reference_paths):
         return {"reported_paths": len(paths), "expected_paths": len(reference_paths)}
+    # Registered FR coordinates are fixed within each fragment. Every pair on
+    # a member of the seed component is therefore an alternative in its window.
+    window = {}
+    for fragment in reference["seed_component_fragment_ids"]:
+        mates = [defaultdict(set), defaultdict(set)]
+        for path, start, end in reference["outer_intervals_by_path"][fragment]:
+            pair = ((path, "+", start, start + READ), (path, "-", end - READ, end))
+            for index, hit in enumerate(pair):
+                mates[index][hit].add(pair)
+        window[fragment] = mates
     for index, (actual, expected) in enumerate(zip(paths, reference_paths, strict=True)):
         if (actual["sequence"], actual["copies"]) != (expected["sequence"], expected["copies"]):
             return {"path_index": index, "path_identity_mismatch": True}
@@ -148,21 +328,36 @@ def _edge_failure(paths, reference_paths, reads):
             if len(reported) != len(set(reported)):
                 return {"path_index": index, "field": field, "duplicate_offsets": True}
         sources = []
-        for item in actual["placement_coverage"]:
-            read_index = item["read_index"]
-            if type(read_index) is not int or not 0 <= read_index < len(reads):
-                raise ValueError("edge coverage read index is outside the raw mate array")
-            source = reads[read_index]
+        for item in _list(actual, "placement_coverage"):
+            fragment, read_index = item["fragment_id"], item["read_index"]
             mate = {"+": 1, "-": 2}[item["strand"]]
-            if (source["fragment_id"], source["mate"], item["original_interval"]) != (
-                item["fragment_id"], mate, [0, READ]
-            ):
-                return {"path_index": index, "misattributed_mate": item}
-            sources.append((item["fragment_id"], mate, *item["path_interval"]))
-        expected_sources = set(map(tuple, expected["mate_sources"]))
-        if set(sources) != expected_sources or len(sources) != len(expected_sources):
-            return {"path_index": index, "missing_mate_sources": sorted(expected_sources - set(sources)),
-                    "unexpected_mate_sources": sorted(set(sources) - expected_sources)}
+            interval = _coords(item, "path_interval")
+            hit = (index, item["strand"], *interval)
+            location = item["mate_placement_index"]
+            unique = item["uniquely_placed"]
+            if type(location) is not int or type(read_index) is not int or type(unique) is not bool:
+                raise ValueError("coverage indices must be integers and uniquely_placed must be boolean")
+            alternatives = window[fragment][mate - 1] if fragment in window else {}
+            expected_pairs = alternatives.get(hit, set())
+            if (raw_indices.get((fragment, mate)) != read_index or _coords(item, "original_interval") != (0, READ)
+                    or not expected_pairs or not 0 <= location < len(placements[fragment][mate - 1])
+                    or placements[fragment][mate - 1][location] != hit):
+                return {"path_index": index, "fragment": fragment, "misattributed_mate": item}
+            reported_pairs = []
+            for link in _list(item, "pair_placement_indices"):
+                resolved = _resolve_pair(link, placements[fragment])
+                if resolved is None:
+                    return {"path_index": index, "fragment": fragment, "invalid_pair_reference": link}
+                reported_pairs.append(resolved)
+            diff = _difference(reported_pairs, expected_pairs)
+            if unique != (len(alternatives) == 1) or diff:
+                return {"path_index": index, "fragment": fragment, "mate": mate, "placement": hit,
+                        "expected_uniquely_placed": len(alternatives) == 1, "reported_uniquely_placed": unique,
+                        "pair_references": diff}
+            sources.append((fragment, mate, *interval))
+        if diff := _difference(sources, map(tuple, expected["mate_sources"])):
+            return {"path_index": index, "mate_sources": diff,
+                    "fragment": (diff["missing"] or diff["unexpected"])[0]}
     return None
 
 
@@ -185,7 +380,7 @@ def prediction_fields(row):
         raise ValueError("work counters must be nonnegative integers")
 
 
-def _compare_arm(row, arm, grade_row, reference, condition):
+def _compare_arm(row, arm, grade_row, reference, condition, pairs):
     failures = []
     case, capacity, catalog = (reference[key] for key in ("case", "capacity", "candidates"))
     base, legal = set(reference["base_compatible"]), set(reference["legal"])
@@ -198,6 +393,9 @@ def _compare_arm(row, arm, grade_row, reference, condition):
     if grade_row["outcome"] == "incorrect_assertion" or set(row["retained"]) != target:
         failures.append({"reason": "candidate_decision_disagrees_with_reference", "arm": arm,
                          "candidate_ids": sorted(set(row["retained"]) ^ target)})
+    raw_indices, raw_error = _raw_mates(row, pairs, reference)
+    if raw_error is not None:
+        return failures + [{"reason": "raw_mate_provenance_mismatch", "arm": arm, **raw_error}]
     for key in sorted(found.keys() & catalog.keys()):
         expected, actual = catalog[key], found[key]
         reported_base = actual["base"]
@@ -210,21 +408,29 @@ def _compare_arm(row, arm, grade_row, reference, condition):
         if (fits_base != expected["base_compatible"] or (not actual["exclusions"]) != (key in row["retained"])
                 or actual["structure"]["phase_copies"][0][0] != expected["x"]):
             failures.append({"reason": "candidate_evidence_mismatch", "arm": arm, "candidate": key})
-        seen = _pairs(actual)
-        for fragment, placements in expected["outer_intervals_by_path"].items():
-            if seen.get(fragment) != sorted(map(tuple, placements)):
-                failures.append({"reason": "literal_FR_placement_mismatch", "arm": arm,
-                                 "candidate": key, "fragment": fragment})
-        edge = _edge_failure(actual["paths"], expected["possible_read_edge_coverage"], row["raw_reads"])
-        if edge is not None:
-            failures.append({"reason": "literal_occurrence_edge_coverage_mismatch", "arm": arm,
-                             "candidate": key, **edge})
+        placements, mismatch = _literal_placements(reported_base["fragments"], expected["pair_evidence"], raw_indices)
+        if mismatch is not None:
+            failures.append({"reason": "literal_FR_placement_mismatch", "arm": arm, "candidate": key, **mismatch})
+        else:
+            edge = _edge_failure(actual["paths"], expected, placements, raw_indices)
+            if edge is not None:
+                failures.append({"reason": "literal_occurrence_edge_coverage_mismatch", "arm": arm,
+                                 "candidate": key, **edge})
         if arm == "D" and key in base:
             shape = _shape_failure(actual["shape"], expected["required_cross_region_slots"],
                                    require_conflict=key not in legal, finite=capacity == "one-per-slot")
             if shape is not None:
                 failures.append({"reason": "invalid_or_missing_shape_slot_certificate", "arm": arm,
                                  "candidate": key, **shape})
+            if actual["shape"] is not None:
+                if "support" not in actual["shape"]:
+                    raise ValueError(f"candidate {key} missing shape.support")
+                support = _cross_region_failure(_list(actual["shape"], "support"), expected, reference["regions"], raw_indices)
+                if support is not None:
+                    failures.append({"reason": "cross_region_support_mismatch", "arm": arm,
+                                     "candidate": key, **support})
+        elif actual["shape"] is not None:
+            failures.append({"reason": "unexpected_cross_region_evidence", "arm": arm, "candidate": key})
         if condition == "G" and key not in legal:
             observed = set()
             for fragment in expected["missing_pair_fragment_ids"]:
@@ -243,6 +449,7 @@ def compare(directory, condition, private, predictions, reference):
     case, capacity = reference["case"], reference["capacity"]
     grades, work = {}, {}
     failures, evidence_errors = [], []
+    pairs, _ = molecules(directory)
     expected_keys = {key for key, result in reference["candidates"].items() if result["x"] in TARGETS[condition]}
     if legal != expected_keys:
         failures.append({"reason": "registered_control_disagrees_with_reference", "expected_x": sorted(TARGETS[condition]),
@@ -265,7 +472,10 @@ def compare(directory, condition, private, predictions, reference):
                 raise ValueError(row["error"])
             grades[arm] = grade(row, legal, catalog)
             if row["status"] not in INCOMPLETE:
-                failures += _compare_arm(row, arm, grades[arm], reference, condition)
+                arm_failures = _compare_arm(row, arm, grades[arm], reference, condition, pairs)
+                if arm_failures:
+                    grades[arm]["outcome"] = "incorrect_assertion"
+                    failures.extend(arm_failures)
                 work[arm] = {"common": {k: row["work"][k] for k in sorted(COMMON_WORK)},
                              "cross_region": {k: row["work"][k] for k in sorted(SHAPE_WORK)},
                              "explicit_cache_hits": 0}
