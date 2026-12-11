@@ -6,11 +6,12 @@ from fractions import Fraction
 from hashlib import sha256
 from itertools import combinations, product
 import json
-from math import comb, isclose, prod
+from math import isclose
 from pathlib import Path
 
 from helixatlas_sphere.cross_region_joint import assay_scope
 from scripts.m1_4_small_batch.generation import Reject, _fastq, _mates, materialize_case, mother
+from scripts.m1_4_small_batch.joint_reference import _exact_support, _literal_tables
 from scripts.m1_4_small_batch.protocol import BOUNDS, K, read_json, write_json
 from scripts.m1_4_small_batch.reference import evaluate, molecules
 from scripts.m1_4_small_batch.scoring import _compare_arm, grade, replay_hidden
@@ -121,24 +122,6 @@ def materialize(root):
     return index
 
 
-def _literal_tables(reference):
-    """Independently project the literal oracle's copy slots across hard-legal candidates."""
-    regions = reference["regions"]
-    choices = defaultdict(set)
-    for key in reference["legal"]:
-        row = reference["candidates"][key]
-        for fragment, slots in row["pair_slots"].items():
-            for path, _, a, b in slots:
-                sequence = row["possible_read_edge_coverage"][path]["sequence"]
-                if not all(start <= lo and hi <= start + 150
-                           for start, (lo, hi) in zip((a, b), regions, strict=True)):
-                    choices[fragment].add(None)
-                else:
-                    cell = tuple(sequence[lo:hi] for lo, hi in regions)
-                    choices[fragment].add(((a, b), cell))
-    return choices
-
-
 def _calibration_check(reference, spec, calibration, truth, control_design):
     # Control rates are declared independently of case origins. Compare the recorded
     # bounds against the full calibration design and verify both biased aliases.
@@ -158,31 +141,6 @@ def _calibration_check(reference, spec, calibration, truth, control_design):
             vectors.append([w / sum(weighted) for w in weighted])
         if len(reference["legal"]) != 2 or vectors[0] != vectors[1]:
             raise ValueError("the biased construction does not generate the same distribution")
-
-
-def _exact_probabilities(counts, odds):
-    """Independent rational oracle for the public, small start tables."""
-    a, b, c, d = counts
-    weights = {
-        x: Fraction(comb(a + b, x) * comb(c + d, a + c - x)) * odds**x
-        for x in range(max(0, a - d), min(a + b, a + c) + 1)
-    }
-    return {x: weight / sum(weights.values()) for x, weight in weights.items()}
-
-
-def _exact_support(tables, odds, bounds):
-    observed = sum(counts[0] for counts in tables)
-    nominal = prod(_exact_probabilities(counts, odds)[counts[0]] for counts in tables)
-    tails = []
-    for direction in (-1, 1):
-        distributions = [_exact_probabilities(counts, odds * bound**direction)
-                         for counts, bound in zip(tables, bounds, strict=True)]
-        tails.append(sum(
-            prod(weight for _, weight in combination)
-            for combination in product(*(dist.items() for dist in distributions))
-            if direction * (sum(x for x, _ in combination) - observed) >= 0
-        ))
-    return nominal, *tails, min(1, 2 * min(tails))
 
 
 def score(root, label, prediction):

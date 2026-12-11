@@ -15,9 +15,10 @@ TARGETS = {"G": {1}, "K": {2}, "R": {1, 2}, "E": {0, 1}}
 INCOMPLETE = {"resource_unresolved", "not_started", "worker_failed", "malformed_prediction_receipt"}
 
 
-def replay_hidden(directory, case, hidden, capacity, reference, *, allow_sampling_context=False):
+def replay_hidden(directory, case, hidden, capacity, reference, *,
+                  allow_sampling_context=False, max_candidates=MAX_CANDIDATES):
     spec, pairs, ordinals, phases, catalog, grid = observation(
-        directory, case, allow_sampling_context=allow_sampling_context
+        directory, case, allow_sampling_context=allow_sampling_context, max_candidates=max_candidates
     )
     replays = []
     for record in hidden:
@@ -132,7 +133,7 @@ def _raw_mates(row, pairs, reference):
     for field, expected in (("input_ordinals", reference["input_ordinals"]), ("seed", reference["seed"]),
                             ("regions", list(map(list, reference["regions"]))),
                             ("registered_candidates", len(reference["candidates"])),
-                            ("candidate_budget", MAX_CANDIDATES)):
+                            ("candidate_budget", reference.get("candidate_budget", MAX_CANDIDATES))):
         if row[field] != expected:
             return indices, {"field": field, "expected": expected, "reported": row[field]}
     return indices, None
