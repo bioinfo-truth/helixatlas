@@ -1,0 +1,14 @@
+{"affinity": [0], "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/helixatlas-178-probe-1797005160-3687356.service", "events": {"high": 0, "low": 0, "max": 0, "oom": 0, "oom_group_kill": 0, "oom_kill": 0, "sock_throttled": 0}, "limits": {"cpu.max": "100000 100000", "memory.max": "1073741824", "memory.oom.group": "1", "memory.swap.max": "0"}, "peak_bytes": 6553600, "stage": "gate", "stage_seconds": 10}
+{"membership": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/helixatlas-178-probe-1797005160-3687356.service", "stage": "inherited"}
+TimeoutStopUSec=5s
+RuntimeMaxUSec=20s
+OOMPolicy=kill
+ControlGroup=/user.slice/user-1000.slice/user@1000.service/app.slice/helixatlas-178-probe-1797005160-3687356.service
+Delegate=no
+CPUQuotaPerSecUSec=1s
+MemoryMax=1073741824
+MemorySwapMax=0
+KillMode=control-group
+0::/user.slice/user-1000.slice/user@1000.service/app.slice/helixatlas-178-probe-1797005160-3687356.service
+Cpus_allowed_list:	0
+{"events": {"high": 0, "low": 0, "max": 0, "oom": 0, "oom_group_kill": 0, "oom_kill": 0, "sock_throttled": 0}, "exit": 0, "peak_bytes": 8826880, "stage": "end", "wall_s": 0.030039757024496794}

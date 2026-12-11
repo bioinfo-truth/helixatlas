@@ -35,3 +35,20 @@ timeout --kill-after=5s 60s systemd-run --user --wait --pipe --collect \
 本成员到手核对时刻 2026-12-11T13:23:40Z，按统一起点保守累计 747 s，余额 153 s；保留 60 s 协调方收尾额度后至多 93 s（未扣本轮静态归档）。没有启动任何受限服务、六例或常规验收；本轮工作限静态状态归档，不开展涉及生物序列识别能力的验证。没有新的 gate/end、退出码、测试计数或全树峰值；历史材料化计量不作本轮测量。
 
 截至 2026-12-11T13:24:34Z，统一包络累计 801 s，剩余 99 s（含预留 60 s）。此余额是适用时刻的保守外部墙钟包络，不是运行许可或新增额度，不表示宿主静态控制面的内存受限。后续静态检查及本地提交计入同一连续包络，不能用此快照重置。
+
+## 2026-12-11 开发补时（唯一共享包络）
+
+用户最新明确授权按已接受的 1,800 秒开发补时方案，先运行冻结六例，再独立复核和全量回归。保留上述历史账本和归档，不叠加旧余额。补时起点取本成员首次本机预检 `2026-12-11T16:04:58Z`，连续保守包络截止 `2026-12-11T16:34:58Z`（1800 s）；包括控制面、受限作业、收尾以及随后顺序派发的独立复核与回归，空档同样计入，不按成员重置。本成员仅负责一次实际固定对照；后续作业需队长顺序分配并按同一截止时刻核算，资源触限、运行失败或无法可靠计量即停止后续计算。继续采用整树 1 CPU / 1 GiB / 零 swap。同版守卫探针先行；固定对照阶段上限 600 s，服务上限 610 s，外层 620 s，为后续独立复核、回归与协调验收留额度。
+
+领取核对：主机 dr-who-server，任务分支 `antumi/146a6f57-validate-strong-c-cross-region-pairing`，干净 HEAD `76d5715f071df2ae8d581a1d5ce14b062554dd71`；部署原型 `3a0be51dd06f55fdadfac5cf5dec2b25f113dc3c`，冻结 `9c9b7a42acb29f7ab96ef3563d83ef609d786313`。领取时 `one-run-receipts` 不存在、Git 无其历史条目，旧归档覆盖 0/6、未评估 6/6。manifest SHA256 `7bd8e1955c45df1b9b3a8aae52a9ecaff9c73460babcbdc7cabc7e1a6b93671f`，guard SHA256 `7456acf1334c9380df6aaceebb16b3d8917de623f67a5e63c812ff0cd5e17a94`；仅追加证据，不改分析代码、夹具或门槛。
+
+| 补时阶段（UTC） | 结果、测量及证据 |
+|---|---|
+| 16:04:58–16:05:47 | 干净版本及输出不存在检查、冻结输入和源文件 SHA256 检查全部通过，不读 scoring；[freeze-check.txt](development-run-evidence/freeze-check.txt)。 |
+| 16:06:00 | 同版 guard 无目标探针，gate/inherited/end 完整；CPU affinity 0、cpu.max=100000 100000、memory.max=1073741824、memory.swap.max=0、memory.oom.group=1；子孙同组。实际 guard wall 0.030039757 s、service 62 ms、整树 memory.peak=8826880 B，max/OOM 相关事件全零，退出 0。RuntimeMaxUSec=20s、TimeoutStopUSec=5s、KillMode=control-group、OOMPolicy=kill、Delegate=no，经 service 内查询确认；正常退出后 cgroup 已消失。未故意触发超时（触限须停止）。[controller](development-run-evidence/probe-controller.txt)、[stdout](development-run-evidence/probe.stdout)、[stderr](development-run-evidence/probe.stderr)。 |
+| 16:06:11–16:06:12 | 唯一一次固定对照，使用冻结入口、同版 guard（600 s）、systemd（610 s）和 controller（620 s）；gate/inherited/end 完整，guard wall 1.500332191 s、service wall 1.530 s、CPU time 1.356 s、整树 memory.peak=157245440 B，无内存 max/OOM 事件，exit=0，service success，正常清理且组消失。完整证据 [controller](development-run-evidence/fixed-controller.txt)、[stdout](development-run-evidence/fixed.stdout)、[stderr](development-run-evidence/fixed.stderr)。 |
+| 16:06:27 | 6/6 单例 JSON 与 inventory 完整落盘，逐文件 SHA256 与控制器/清单一致；inventory SHA256 `68104b5fe9b8bd686c9914baefa06cbd4eaf6be7f99e0ea0409ced1a10d93379`；[完整 SHA](development-run-evidence/receipt-sha256.txt)、[完整性检查及分阶段计时](development-run-evidence/receipt-check.txt)。不涉及独立算法参考、真值评分或全量回归。 |
+
+固定对照原始回执：positive-a、positive-b、interaction、sparse 均 C 多相容未决、触发 D 后仍多相容未决；geometry 继承共同硬唯一，D 不触发；equivalent 结构零不在统计模型域，C/D 未决且 D 不触发。六例均有回执（历史未评估 6/6 仅为旧状态）；没有 C/D 新增软唯一判决。正确/错误数须独立复核后确认，不从原型自报状态推定。上述计量是本次执行的实际增量，阶段无记录不得作 0 耗时；没有重跑、材料化、读取评分或变更冻结条款。
+
+截至 2026-12-11T16:06:52Z，补时连续包络累计 **114 s**，余额 **1686 s**（包含本地提交、后续独立复核、全量回归和协调方收尾；并非新配额）。此后按实际连续时差追加扣费，截止仍为 2026-12-11T16:34:58Z；固定对照成功无触限，未启动其他计算，交由队长顺序派发后续阶段。

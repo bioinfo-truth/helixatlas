@@ -1,0 +1,8 @@
+unit=helixatlas-178-probe-1797005160-3687356.service
+2026-12-11T16:06:00Z
+guard=10s service=20s stop=5s controller=30s kill-after=5s
+2026-12-11T16:06:00Z
+controller_exit=0
+LoadState=not-found
+ActiveState=inactive
+probe validation: PASS; child inheritance, final peak/events, configured timeout and normal cgroup cleanup (not intentionally forced timeout) verified
