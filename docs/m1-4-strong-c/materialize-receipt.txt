@@ -1,0 +1,15 @@
+Running as unit: run-p3221234-i87095835.service; invocation ID: ec38d9c73128415f9afc036aaae1761e
+{"affinity": [0], "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/run-p3221234-i87095835.service", "events": {"high": 0, "low": 0, "max": 0, "oom": 0, "oom_group_kill": 0, "oom_kill": 0, "sock_throttled": 0}, "limits": {"cpu.max": "100000 100000", "memory.max": "1073741824", "memory.oom.group": "1", "memory.swap.max": "0"}, "peak_bytes": 6520832, "stage": "gate", "stage_seconds": 40}
+{"membership": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/run-p3221234-i87095835.service", "stage": "inherited"}
+Using CPython 3.13.15
+Creating virtual environment at: .venv
+   Building helixatlas-pilot @ file:///home/drwho1985/.antumi/worktrees/146a6f57/helixatlas
+      Built helixatlas-pilot @ file:///home/drwho1985/.antumi/worktrees/146a6f57/helixatlas
+Installed 31 packages in 73ms
+{"equivalent": "a000000000000000000000006", "geometry": "a000000000000000000000005", "interaction": "a000000000000000000000003", "positive-a": "a000000000000000000000001", "positive-b": "a000000000000000000000002", "sparse": "a000000000000000000000004"}
+{"events": {"high": 0, "low": 0, "max": 0, "oom": 0, "oom_group_kill": 0, "oom_kill": 0, "sock_throttled": 0}, "exit": 0, "peak_bytes": 71720960, "stage": "end", "wall_s": 1.0457459702156484}
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 1.071s
+             CPU time consumed: 1.019s
+                   Memory peak: 68.3M (swap: 0B)

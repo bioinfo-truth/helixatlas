@@ -1,0 +1,23 @@
+{
+  "independent_molecules_and_starts": true,
+  "schema": "helixatlas-cross-region-calibration-v1",
+  "scope_sha256": "f32a2551860772b374dd305fa1e13ebab48c5932088c049cb4924412736a893b",
+  "source": "control-design.json#bounded",
+  "source_sha256": "4e1d89e3dc3e729a48ac963c4f58d344e050c9f255dca8faa221e61de9a19885",
+  "start_bounds": [
+    {
+      "max_interaction_odds_factor": 1.5,
+      "starts": [
+        165,
+        390
+      ]
+    },
+    {
+      "max_interaction_odds_factor": 1.5,
+      "starts": [
+        151,
+        396
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "attempt": 1,
+  "cases": {
+    "equivalent": "a000000000000000000000006",
+    "geometry": "a000000000000000000000005",
+    "interaction": "a000000000000000000000003",
+    "positive-a": "a000000000000000000000001",
+    "positive-b": "a000000000000000000000002",
+    "sparse": "a000000000000000000000004"
+  },
+  "domain": "issue-169-public-development-v1"
+}

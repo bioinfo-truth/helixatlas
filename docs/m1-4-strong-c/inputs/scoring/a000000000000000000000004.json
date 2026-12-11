@@ -1,0 +1,121 @@
+{
+  "construction": [
+    {
+      "order": [
+        "f000",
+        "f001",
+        "f002",
+        "f003",
+        "f004",
+        "f005",
+        "f006",
+        "f007",
+        "f008",
+        "f009",
+        "f010",
+        "f011"
+      ],
+      "origins": {
+        "f000": {
+          "copy": 0,
+          "phase": 0,
+          "starts": [
+            165,
+            390
+          ]
+        },
+        "f001": {
+          "copy": 0,
+          "phase": 0,
+          "starts": [
+            165,
+            390
+          ]
+        },
+        "f002": {
+          "copy": 0,
+          "phase": 1,
+          "starts": [
+            165,
+            390
+          ]
+        },
+        "f003": {
+          "copy": 0,
+          "phase": 2,
+          "starts": [
+            165,
+            390
+          ]
+        },
+        "f004": {
+          "copy": 0,
+          "phase": 3,
+          "starts": [
+            165,
+            390
+          ]
+        },
+        "f005": {
+          "copy": 0,
+          "phase": 3,
+          "starts": [
+            165,
+            390
+          ]
+        },
+        "f006": {
+          "copy": 0,
+          "phase": 0,
+          "starts": [
+            151,
+            396
+          ]
+        },
+        "f007": {
+          "copy": 0,
+          "phase": 0,
+          "starts": [
+            151,
+            396
+          ]
+        },
+        "f008": {
+          "copy": 0,
+          "phase": 1,
+          "starts": [
+            151,
+            396
+          ]
+        },
+        "f009": {
+          "copy": 0,
+          "phase": 2,
+          "starts": [
+            151,
+            396
+          ]
+        },
+        "f010": {
+          "copy": 0,
+          "phase": 3,
+          "starts": [
+            151,
+            396
+          ]
+        },
+        "f011": {
+          "copy": 0,
+          "phase": 3,
+          "starts": [
+            151,
+            396
+          ]
+        }
+      },
+      "x": 2
+    }
+  ],
+  "control_context": "bounded",
+  "expected_model_identifiability": "separable_conditional_model"
+}
