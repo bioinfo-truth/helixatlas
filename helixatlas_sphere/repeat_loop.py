@@ -7,6 +7,7 @@ import json
 import sys
 from collections import defaultdict
 from itertools import product
+from math import prod
 from pathlib import Path
 
 from Bio.Seq import reverse_complement
@@ -157,13 +158,22 @@ def _seed_component(assignment: dict, seed: str) -> tuple[list[int], set[str]]:
     return [start, end], connected
 
 
-def _query_window(fragments: list[dict], seed: str) -> tuple[dict, set[str]]:
+class WindowAssignmentLimit(SphereFlowError):
+    """The complete seed-window receipt would exceed its assignment budget."""
+
+
+def _query_window(fragments: list[dict], seed: str, *,
+                  max_assignments: int | None = None) -> tuple[dict, set[str]]:
     accepted = {
         row["fragment_id"]: [pair for pair in row["placement_pairs"] if not pair["exclusions"]]
         for row in fragments
     }
     missing = [fragment for fragment, choices in accepted.items() if not choices]
     others = [fragment for fragment, choices in accepted.items() if fragment != seed and choices]
+    if max_assignments is not None:
+        count = len(accepted[seed]) * prod(len(accepted[fragment]) for fragment in others)
+        if count > max_assignments:
+            raise WindowAssignmentLimit(f"{count} window assignments exceed the remaining budget")
     windows, supporting = [], set()
     exclusions = ["seed_no_compatible_placement_pair"]
     if accepted[seed]:

@@ -116,3 +116,7 @@ panel="$fixture/anonymous/panel.json"
 "$uv_exec" run --frozen python -m scripts.local_path_shape_reference "$panel" \
   "$fixture/scoring/generation.json" --case q17 --sampling-capacity unlimited
 ```
+
+## #169 放宽容量后的跨区配对分布
+
+[开发原型与 G0 小面板提案](m1-4-cross-region-joint.md)复用无容量上限的完整形态回执。两臂共享同一硬合法集合，跨区分布单列软支持。

@@ -1,0 +1,101 @@
+---
+title: "M1.4 跨区配对联合推断开发记录"
+lang: zh-CN
+output:
+  html_document:
+    theme: null
+    mathjax: null
+    self_contained: true
+---
+
+两种镜像正例中，D 在保留硬合法集合的同时偏好正确的相位重数。C 保留两解。组合偏差、单侧观测等价和低计数条件维持未决。共有配对能判定相位时，两臂均给出同一硬解。
+
+```{r run, include=FALSE}
+repo <- normalizePath(Sys.getenv("HELIXATLAS_ROOT", unset = ".."), mustWork = TRUE)
+prepared_python <- file.path(repo, ".venv", "bin", "python")
+stopifnot(file.exists(prepared_python))
+setwd(repo)
+root <- file.path(tempfile("helixatlas-169-"), "fixtures")
+dir.create(dirname(root))
+invoke <- function(module, args, output = TRUE) {
+  result <- system2(prepared_python, shQuote(c("-m", module, args)), stdout = output)
+  status <- if (isTRUE(output)) attr(result, "status") else result
+  if (length(status) && status != 0L) {
+    stop(sprintf("模块 %s 退出，状态 %d", module, status))
+  }
+  result
+}
+dev <- "scripts.m1_4_joint_development"
+solver <- "helixatlas_sphere.cross_region_joint"
+invisible(invoke(dev, c("materialize", root)))
+registry <- jsonlite::fromJSON(file.path(root, "cases.json"), simplifyVector = FALSE)
+cases <- registry$cases
+read_result <- function(path) jsonlite::fromJSON(path, simplifyVector = FALSE)
+runs <- lapply(setNames(names(cases), names(cases)), function(label) {
+  case <- cases[[label]]
+  panel <- file.path(root, "anonymous", case, "panel.json")
+  calibration <- file.path(root, "calibration", paste0(case, ".json"))
+  lapply(setNames(c("C", "D"), c("C", "D")), function(arm) {
+    output <- file.path(root, paste(label, arm, "json", sep = "."))
+    invisible(invoke(solver, c(panel, case, calibration, if (arm == "D") "--joint"), output))
+    prediction <- read_result(output)
+    verification <- jsonlite::fromJSON(paste(invoke(dev, c("score", root, label, output)), collapse = "\n"),
+                                      simplifyVector = FALSE)
+    list(prediction = prediction, verification = verification)
+  })
+})
+```
+
+```{r table, echo=FALSE}
+case_label <- c("positive-a" = "正例甲", "positive-b" = "正例乙", interaction = "组合偏差",
+                sparse = "低计数", geometry = "共有几何", equivalent = "同观测异解释")
+display_decision <- function(run) {
+  decision <- run$prediction$decision
+  choices <- Filter(function(row) identical(row$id, decision$candidate), run$prediction$common$candidates)
+  if (decision$status == "evidence_unresolved") return("证据未决")
+  x <- choices[[1]]$structure$phase_copies[[1]][[1]]
+  kind <- if (decision$status == "hard_resolved") "硬解" else "统计偏好"
+  sprintf("%s x=%d", kind, x)
+}
+results <- do.call(rbind, lapply(names(runs), function(label) {
+  pair <- runs[[label]]
+  check <- pair$D$verification
+  data.frame(夹具 = case_label[[label]], 硬合法相位 = paste(unlist(check$legal_phase_parameters), collapse = ", "),
+             C = display_decision(pair$C), D = display_decision(pair$D),
+             独立重放 = check$independent_fastq_replays,
+             D独立评分 = if (check$outcome == "correct") "正确" else "证据未决",
+             check.names = FALSE)
+}))
+knitr::kable(results)
+```
+
+```{r figure, echo=FALSE, fig.width=7.4, fig.height=3.5, fig.alt="按候选交叉比计算的相容性上界。两个正例各有一个备选低于开发阈值，偏差及低计数对照均高于阈值。"}
+labels <- c("positive-a", "positive-b", "interaction", "sparse")
+odds_p <- sapply(labels, function(label) {
+  support <- runs[[label]]$D$prediction$soft_support
+  support <- support[order(vapply(support, function(row) row$nominal_odds, numeric(1)))]
+  vapply(support, function(row) row$compatibility_p_upper_bound, numeric(1))
+})
+par(mar = c(4, 4.5, 1, 1))
+plot(c(0.7, 4.3), c(0.009, 1.2), type = "n", log = "y", xaxt = "n",
+     xlab = "", ylab = "Compatibility p upper bound", bty = "l")
+axis(1, seq_along(labels), c("Positive A", "Positive B", "Interaction", "Sparse"))
+abline(h = 0.025, lty = 2, col = "#6B7280")
+points(seq_along(labels) - 0.08, odds_p[1, ], pch = 16, col = "#17558C")
+points(seq_along(labels) + 0.08, odds_p[2, ], pch = 17, col = "#A7460A")
+legend("bottomright", c("x=1", "x=2", "Development cutoff"), pch = c(16, 17, NA),
+       lty = c(NA, NA, 2), col = c("#17558C", "#A7460A", "#6B7280"), bty = "n")
+```
+
+## 来源与复跑
+
+夹具由公开种子域 `r registry$domain` 的第 `r registry$attempt` 个单岛母结构生成。正例每个起点分别有 (4,2,2,4) 或 (2,4,4,2) 枚物理分子。开发校准为独立登记的合成率设计，窄边界 1.5、交互边界 16。独立 scorer 按字面量扫描核对全部硬合法候选和配对来源，以有理数枚举核对统计支持。以下复跑从项目根目录生成报告。预测只接收匿名输入和独立校准证书。分析源包含本报告的逐例运行、评分与图表代码。
+
+```sh
+"$HOME/.local/bin/uv" sync --frozen
+HELIXATLAS_ROOT="$PWD" Rscript -e 'rmarkdown::render("docs/m1-4-cross-region-joint-report.Rmd", quiet=TRUE)'
+```
+
+[实现、复跑命令和待 G0 核定的正式协议](m1-4-cross-region-joint.md)
+
+公开夹具是固定计数的开发回归。正式比较未运行，效果及资源实测留空。

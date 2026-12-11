@@ -15,8 +15,10 @@ TARGETS = {"G": {1}, "K": {2}, "R": {1, 2}, "E": {0, 1}}
 INCOMPLETE = {"resource_unresolved", "not_started", "worker_failed", "malformed_prediction_receipt"}
 
 
-def replay_hidden(directory, case, hidden, capacity, reference):
-    spec, pairs, ordinals, phases, catalog, grid = observation(directory, case)
+def replay_hidden(directory, case, hidden, capacity, reference, *, allow_sampling_context=False):
+    spec, pairs, ordinals, phases, catalog, grid = observation(
+        directory, case, allow_sampling_context=allow_sampling_context
+    )
     replays = []
     for record in hidden:
         x, order, origins = (record[key] for key in ("x", "order", "origins"))

@@ -60,14 +60,17 @@ def candidate_matrix(spec):
     return phases, rows
 
 
-def observation(directory, case):
+def observation(directory, case, *, allow_sampling_context=False):
     if not CASE_KEY.fullmatch(case):
         raise ValueError("invalid anonymous key")
     panel = read_json(directory / "panel.json")
     if panel != {"k": K, "mate_length": READ, "max_candidates": MAX_CANDIDATES, "cases": [case]}:
         raise ValueError("invalid anonymous panel")
     spec = read_json(directory / f"{case}.json")
-    if set(spec) != {"r1", "r2", "forks", "seed_fragment_id", "assay_starts", "fragments"} or (
+    fields = {"r1", "r2", "forks", "seed_fragment_id", "assay_starts", "fragments"}
+    if allow_sampling_context and "sampling_context" in spec:
+        fields.add("sampling_context")
+    if set(spec) != fields or (
         spec["r1"], spec["r2"]
     ) != ("1.fq", "2.fq"):
         raise ValueError("invalid anonymous observation fields")
@@ -247,10 +250,12 @@ def _solve(paths, pairs, grid, regions, seed, finite, work):
             "joint_infeasibility": ("no_connected_capacity_assignment" if base and witness is None else None)}
 
 
-def evaluate(directory: Path, case: str, capacity: str):
+def evaluate(directory: Path, case: str, capacity: str, *, allow_sampling_context=False):
     if capacity not in {"one-per-slot", "unlimited"}:
         raise ValueError("unknown sampling capacity")
-    spec, pairs, ordinals, _, catalog, grid = observation(directory, case)
+    spec, pairs, ordinals, _, catalog, grid = observation(
+        directory, case, allow_sampling_context=allow_sampling_context
+    )
     forks = spec["forks"]
     left = len(forks["prefix"])
     end_left = left + len(forks["branches"][0][0])
