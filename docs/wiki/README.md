@@ -21,6 +21,7 @@ _历史证据与项目所有者校准共同维护的工作版知识库，版本 
 | 查看哪些结论已经成立 | [科学结论与当前状态](claims-and-status.md) |
 | 参与纠偏 | [待校准认识](calibration.md) |
 | 回到原始证据 | [来源地图](source-map.md) |
+| 查看已公开的小批复核记录 | [M1.4 小批复核记录](../m1-4-small-batch-results.md) |
 
 ## 🎯 Wiki 的职责
 
