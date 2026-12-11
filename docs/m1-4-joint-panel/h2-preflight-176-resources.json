@@ -1,0 +1,127 @@
+{
+  "baseline": "2346dbf9f01cb0a2f2e99cdd4a9c0126620aecd3",
+  "classification": "measured_this_preflight_public_checks_only",
+  "measured_runner_sha256": "3d78d4fb1821350d05ba1e1d2803690b597386576a442719367aed8a870f3f3b",
+  "raw_service_log_sha256": "5e2b0b73a4d7e62f0477c9520749bb77e6da4bbb0e772846dd0bdc9ab547288b",
+  "controller": {
+    "exit": 0,
+    "service_cpu_s_rounded": 37.694,
+    "service_wall_s_rounded": 40.576,
+    "wall_s_rounded": 40.61
+  },
+  "controller_rejected_before_service": {
+    "exit": 1,
+    "reason": "Unknown assignment: MemoryOOMGroup=yes",
+    "wall_s_rounded": 0.0
+  },
+  "records": [
+    {
+      "cgroup": "helixatlas-176-SigQBcau.service",
+      "check": "service_gate",
+      "check_window_s": 240,
+      "cpu": [
+        0
+      ],
+      "events": {
+        "high": 0,
+        "low": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_group_kill": 0,
+        "oom_kill": 0,
+        "sock_throttled": 0
+      },
+      "limits": {
+        "cpu.max": "100000 100000",
+        "memory.max": "1073741824",
+        "memory.oom.group": "1",
+        "memory.swap.max": "0"
+      },
+      "peak_bytes": 7098368,
+      "wall_budget_s": 300
+    },
+    {
+      "probe_receipt": {
+        "arm": "",
+        "case": "",
+        "cgroup": "helixatlas-172-eedb8afbe6e94532b2802c862222ca28",
+        "cpu": 0,
+        "error": null,
+        "exit_status": 0,
+        "limit": null,
+        "memory_events_raw": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_limit_bytes": 536870912,
+        "memory_peak_bytes": 9256960,
+        "mode": "probe",
+        "raw_sha256": {
+          "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout": "cfb0650f0a039717b9182006ed82cb5a96b186aceee36a4ed07fd0a10b607e2d"
+        },
+        "status": "completed",
+        "utc_finished": "2026-12-11T10:37:38.966261Z",
+        "utc_started": "2026-12-11T10:37:38.885277Z",
+        "wall_limit_seconds": 8,
+        "wall_ns": 81003048
+      },
+      "stderr": "",
+      "stdout": "{\"isolated\": true, \"root\": [\"app\", \"input\", \"lib\", \"lib64\", \"python\", \"scratch\", \"usr\"]}\n"
+    },
+    {
+      "check": "no_target_probe",
+      "events": {
+        "high": 0,
+        "low": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_group_kill": 0,
+        "oom_kill": 0,
+        "sock_throttled": 0
+      },
+      "exit": 0,
+      "peak_bytes": 559304704,
+      "wall_s": 4.232214666903019
+    },
+    {
+      "check": "unittest",
+      "events": {
+        "high": 0,
+        "low": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_group_kill": 0,
+        "oom_kill": 0,
+        "sock_throttled": 0
+      },
+      "exit": 0,
+      "peak_bytes": 559304704,
+      "wall_s": 36.295303114224225
+    },
+    {
+      "check": "service_end",
+      "elapsed_s": 40.53713277215138,
+      "events": {
+        "high": 0,
+        "low": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_group_kill": 0,
+        "oom_kill": 0,
+        "sock_throttled": 0
+      },
+      "peak_bytes": 559304704,
+      "probe_exit": 0,
+      "test_exit": 0
+    }
+  ],
+  "schema": "helixatlas-h2-176-public-preflight-v1",
+  "unittest": {
+    "passed": 640,
+    "ran": 642,
+    "runner_wall_s_rounded": 26.323,
+    "skip_reasons": [
+      "requires the materialized V21z FASTA panel (6/6 files missing)",
+      "explicit Linux isolation test"
+    ],
+    "skipped": 2
+  }
+}
