@@ -1,0 +1,17 @@
+Command: $HOME/.local/bin/uv run --frozen python -m unittest discover -s tests -v
+Execution commit: d4851c2dccfd5d1f4e591c71ab3c22d8f711f985
+Full log SHA-256:
+7bf64a370adc404ef14e28e2ff5b555cb3f2ef6404c9eab4f0ae8e0f73788150
+
+Schedule and seal regressions:
+test_both_repeat_arms_would_drop_same_hard_candidate (test_m1_4_joint_panel.JointPanelScheduleTests.test_both_repeat_arms_would_drop_same_hard_candidate) ... ok
+test_changed_or_missing_job_artifact_after_seal (test_m1_4_joint_panel.JointPanelScheduleTests.test_changed_or_missing_job_artifact_after_seal) ... ok
+test_changed_or_missing_job_artifact_before_seal (test_m1_4_joint_panel.JointPanelScheduleTests.test_changed_or_missing_job_artifact_before_seal) ... ok
+test_completion_detects_alteration_and_cross_checks_worker_stream_hashes (test_m1_4_joint_panel.JointPanelScheduleTests.test_completion_detects_alteration_and_cross_checks_worker_stream_hashes) ... ok
+test_limit_without_first_functional_receipt_does_not_create_matched_pair (test_m1_4_joint_panel.JointPanelScheduleTests.test_limit_without_first_functional_receipt_does_not_create_matched_pair) ... ok
+test_abundance_ratio_discriminates_k2_from_copy (test_weighted_sphere_k2.WeightedSphereK2Tests.test_abundance_ratio_discriminates_k2_from_copy) ... ok
+
+----------------------------------------------------------------------
+Ran 642 tests in 21.376s
+
+OK (skipped=2)

@@ -88,21 +88,33 @@ if (window.hljs) {
 
 
 
-<p>本阶段已冻结 6 族、30 个案例和 12 套独立等几何控制。30 份证书、648
-条全因子率记录及 80 个控制起点覆盖通过预测前开发核验。确定率边界为窄
-3/2、宽 16。正式预测 0 次，正式评分 0
-次。统计增益、正式资源和晋级判定均待运行。</p>
+<p>修复后的执行提交为 d4851c2dccfd5d1f4e591c71ab3c22d8f711f985，新冻结
+SHA-256 为
+490ec7a1ced7e2e6490e0ddd97c444d589e522492da73ca45f5eb4c5d80b6300，待独立复审。正式预测与评分均为
+0 次。统计增益、正式资源和晋级判定均待运行。</p>
 <ul>
-<li>实现提交为 48e2e69a677f3084ca6c88cd7014af67b9016624。</li>
-<li>冻结回执 SHA-256 为
-f9603e3db992ae544e2eae04b09392269076dd2c9baddaa76278fd60029ccb3f。</li>
-<li>普通 scope 创建专用子组返回 <code>EACCES</code>。通过 systemd
-用户委派后，父子进程均进入实际子组，<code>memory.peak</code> 为
-30,576,640 字节。<a href="cgroup-preflight.txt">原始探针输出</a></li>
-<li>正式数据、率清单、证书及逐文件哈希在受控证据目录的
-<code>batch/freeze.json</code> 和关联文件中。独立 <code>freeze</code>
-签收及正式预测后的 <code>seal</code> 签收尚未取得。<a href="README.md">复现入口</a></li>
+<li>原冻结执行提交为 48e2e69a677f3084ca6c88cd7014af67b9016624，冻结
+SHA-256 为
+f9603e3db992ae544e2eae04b09392269076dd2c9baddaa76278fd60029ccb3f。独立审查工作
+<code>2b3ab80d-052a-4917-b422-14b9eb0c5136</code>
+否决该批预测前签收，指出复测可能漏报硬集合变化，以及封存漏核工作进程原始摘要。原冻结和否决记录留存。</li>
+<li>复用原匿名密钥重建 6 族和 30 例。逐项复算发现 121 份匿名文件、30
+份证书和 291 份私有文件与原批的路径和 SHA-256 全部一致。证书覆盖 12
+套独立等几何控制及 80 个起点。648 条全因子率记录给出 B=3/2 和 B=16。<a href="development-evidence/refreeze-input-audit.json">新旧冻结对照</a></li>
+<li>新冻结专用 cgroup v2 探针退出 0，整树 <code>memory.peak</code> 为
+9,261,056 字节，端到端耗时 68.5 毫秒。隔离检查通过。<a href="development-evidence/refreeze-isolation-preflight.json">资源回执</a>
+· <a href="development-evidence/refreeze-isolation-stdout.json">stdout</a></li>
 </ul>
+<div id="调度与封存反例" class="section level2">
+<h2>调度与封存反例</h2>
+<p>开发夹具让第二轮 C、D 都将丢失首轮的同一个合法候选。第 61
+个预测作业是第二轮的 D，发现差异后立即停调，C
+和第三轮未启动。后续生成的账本保留 30 例及未核验候选，记录 0
+个评分作业和 <code>evidence_insufficient</code>。<a href="development-evidence/refreeze-repeat-counterexample.json">首个反例原始记录</a></p>
+<p>逐项更动和移除 stdout、stderr、resource.json。封存前的 6
+种故障均无法生成封存，封存后的 6
+种故障均无法通过独立复核及评分准入。另以三个文件的完成时改动验证即时摘要检查，并验证即使重算文件摘要，资源回执记录的原始流摘要失配仍会被拒绝。<a href="../../tests/test_m1_4_joint_panel.py">可复跑夹具</a> · <a href="development-evidence/refreeze-unittest.txt">回归摘要</a></p>
+</div>
 <div id="开发对照与资源负结果" class="section level2">
 <h2>开发对照与资源负结果</h2>
 <p>同一独立开发 B 例有 49 枚物理分子。初次 C 在 512 MiB cgroup
@@ -168,9 +180,10 @@ B 的两套来源，C/D 均为证据未决。</p>
 <div id="复现" class="section level2">
 <h2>复现</h2>
 <pre class="sh"><code>&quot;$HOME/.local/bin/uv&quot; run --frozen python -m unittest discover -s tests -v
-&quot;$HOME/.local/bin/uv&quot; run --frozen python -B docs/m1-4-joint-panel/audit-inputs.py &quot;$batch&quot;
+&quot;$HOME/.local/bin/uv&quot; run --frozen python -B docs/m1-4-joint-panel/audit-inputs.py &quot;$batch&quot; \
+  --compare-with &quot;$previous_batch&quot; --previous-freeze-sha256 &quot;$previous_freeze_sha256&quot;
 Rscript -e &#39;rmarkdown::render(&quot;docs/m1-4-joint-panel/development-report.Rmd&quot;)&#39;</code></pre>
-<p><a href="development-evidence/unittest.txt">完整测试摘要</a> · <a href="development-evidence/input-audit.json">输入与控制核验</a></p>
+<p><a href="README.md">重新冻结及实际探针命令</a> · <a href="development-evidence/unittest.txt">原开发回归摘要</a> · <a href="development-evidence/input-audit.json">原输入与控制核验</a></p>
 </div>
 
 

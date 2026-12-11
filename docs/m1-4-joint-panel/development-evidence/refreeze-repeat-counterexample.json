@@ -1,0 +1,32 @@
+{
+  "arm": "D",
+  "case": "a000000000000000000000000",
+  "differences": {
+    "common_sha256": {
+      "first": "d2ca03e7653b9e6c90f5962bde9fb889c30bf61d37d6ce45a8c66cb318456efb",
+      "repeat": "61faeb15348ac4e5e22225312a68d84a8c58c2ede9d8c6ad85afe7bbd1b5aa8a"
+    },
+    "hard_legal": {
+      "first": [
+        "a",
+        "b"
+      ],
+      "repeat": [
+        "a"
+      ]
+    },
+    "sources": {
+      "first": {
+        "common_receipt_sha256": "ab"
+      },
+      "repeat": {
+        "common_receipt_sha256": "a"
+      }
+    }
+  },
+  "first_job": "1/a000000000000000000000000/D",
+  "reason": "repeat_functional_receipt_diverged",
+  "repeat_job": "2/a000000000000000000000000/D",
+  "round": 2,
+  "utc": "2026-12-11T07:03:01.698734Z"
+}
