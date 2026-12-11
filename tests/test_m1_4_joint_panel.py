@@ -8,6 +8,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
+from helixatlas_sphere import local_path_shape, repeat_loop
 from helixatlas_sphere.cross_region_joint import predict
 from scripts.m1_4_joint_panel.audit import audit_controls, audit_rates
 from scripts.m1_4_joint_panel.generation import generate
@@ -79,6 +80,14 @@ class JointPanelTests(unittest.TestCase):
         limited = score_case(*self.inputs(family, "S+"), self.predictions(family, "S+", limit=0))
         self.assertEqual(limited["transition"], ["resource_unresolved"] * 2)
         self.assertTrue(all(len(row["hard_unassessed"]) == 4 for row in limited["arms"].values()))
+
+    def test_compact_replay_preserves_full_hard_receipt(self):
+        directory, case, _, _, calibration, _ = self.inputs(self.families[2], "G")
+        compact = predict(directory / "panel.json", case, calibration, joint=True)
+        with patch.object(local_path_shape, "_read_views",
+                          side_effect=lambda pairs, k, **_: repeat_loop._read_views(pairs, k)):
+            expanded = predict(directory / "panel.json", case, calibration, joint=True)
+        self.assertEqual(compact, expanded)
 
     def test_rate_tamper_and_shortfall_denominator(self):
         with tempfile.TemporaryDirectory() as directory:

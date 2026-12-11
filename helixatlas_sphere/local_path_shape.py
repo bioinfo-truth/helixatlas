@@ -349,7 +349,9 @@ def predict(panel: Path, case_id: str, morphology: bool = False, *,
            for pair in pairs.values() for read in pair):
         raise ValidationError("local observations require exact ACGT PE150")
     pairs = dict(sorted(pairs.items()))
-    views, sources = _read_views(pairs, k)
+    # This receipt uses directed k+1 edges and explicitly queried whole mates.
+    # Shared intermediate prefixes are only emitted by the general replay view.
+    views, sources = _read_views(pairs, k, extend_shared=False)
     raw = [
         {key: row[key] for key in ("fragment_id", "mate", "read_id", "header", "sequence", "quality")}
         | {"states": [p["state"] for p in row["positions"]]}
