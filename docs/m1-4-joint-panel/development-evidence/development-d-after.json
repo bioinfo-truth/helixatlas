@@ -1,0 +1,22 @@
+{
+  "arm": "D",
+  "case": "a798bbda1749001988c45246a",
+  "cgroup": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/run-p2040005-i85927910.service/helixatlas-172-fb166790ac3641b9b9351d357b35b6b7",
+  "cpu": 0,
+  "error": null,
+  "exit_status": 0,
+  "limit": null,
+  "memory_events_raw": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+  "memory_limit_bytes": 536870912,
+  "memory_peak_bytes": 88322048,
+  "mode": "predict",
+  "raw_sha256": {
+    "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout": "37be16f484d263590768bf63c4e9325ddf9756709a5b5525954aa73f57f99fb1"
+  },
+  "status": "completed",
+  "utc_finished": "2026-12-11T06:49:11.011313Z",
+  "utc_started": "2026-12-11T06:49:09.842167Z",
+  "wall_limit_seconds": 8,
+  "wall_ns": 1169192128
+}

@@ -1,0 +1,55 @@
+---
+title: "#172 独立跨区配对面板开发记录"
+output:
+  html_document:
+    self_contained: true
+    theme: null
+    mathjax: null
+---
+
+```{r inputs, include=FALSE}
+read_evidence <- function(name) {
+  jsonlite::fromJSON(file.path("development-evidence", paste0(name, ".json")))
+}
+input <- read_evidence("input-audit")
+jobs <- c("isolation-preflight", "development-c-before", "development-c-after",
+          "development-d-after", "development-score-after")
+processes <- lapply(jobs, read_evidence)
+```
+
+本阶段已冻结 6 族、30 个案例和 12 套独立等几何控制。30 份证书、648 条全因子率记录及 80 个控制起点覆盖通过预测前开发核验。确定率边界为窄 3/2、宽 16。正式预测 0 次，正式评分 0 次。统计增益、正式资源和晋级判定均待运行。
+
+- 实现提交为 `r input$execution_commit`。
+- 冻结回执 SHA-256 为 `r input$freeze_sha256`。
+- 普通 scope 创建专用子组返回 `EACCES`。通过 systemd 用户委派后，父子进程均进入实际子组，`memory.peak` 为 30,576,640 字节。[原始探针输出](cgroup-preflight.txt)
+- 正式数据、率清单、证书及逐文件哈希在受控证据目录的 `batch/freeze.json` 和关联文件中。独立 `freeze` 签收及正式预测后的 `seal` 签收尚未取得。[复现入口](README.md)
+
+## 开发对照与资源负结果
+
+同一独立开发 B 例有 49 枚物理分子。初次 C 在 512 MiB cgroup 上限被终止，退出码为 −9，原始 `memory.events` 记录 OOM。局部回放只需有向 k+1 字面量和明确请求的全长 mate。修正后停止构建局部回执未使用的中间共享前缀。完整 C 回执的前后字节相同，SHA-256 为 `f158ebb5d6132e4008c6f48dcb35f68eedb96309e900c0e4b8985581e80b2923`。独立评分复演 B 的两套来源，C/D 均为证据未决。
+
+```{r resources, echo=FALSE}
+knitr::kable(
+  data.frame(
+    阶段 = c("空目标隔离探针", "修正前 C", "修正后 C", "修正后 D", "修正后独立评分"),
+    端到端秒 = round(vapply(processes, function(x) x$wall_ns, numeric(1)) / 1e9, 3),
+    memory.peak字节 = vapply(processes, function(x) x$memory_peak_bytes, numeric(1)),
+    退出码 = vapply(processes, function(x) x$exit_status, integer(1)),
+    结果 = c("完成", "资源未决", "完成", "完成", "完成"),
+    check.names = FALSE
+  ),
+  align = "lrrrl"
+)
+```
+
+这些度量来自单个开发案例的真实 cgroup v2 计量。开发回归另覆盖三类语法的 B/E 双来源、G 共有几何、硬误排、资源未评估集合、全部分母和封存改动拒绝。正式序列、计数和匿名标签处于独立域，实验门槛沿用事先固定的 [169/g0-v1 契约](contract.md)。
+
+## 复现
+
+```sh
+"$HOME/.local/bin/uv" run --frozen python -m unittest discover -s tests -v
+"$HOME/.local/bin/uv" run --frozen python -B docs/m1-4-joint-panel/audit-inputs.py "$batch"
+Rscript -e 'rmarkdown::render("docs/m1-4-joint-panel/development-report.Rmd")'
+```
+
+[完整测试摘要](development-evidence/unittest.txt) · [输入与控制核验](development-evidence/input-audit.json)

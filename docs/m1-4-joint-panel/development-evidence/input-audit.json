@@ -1,0 +1,18 @@
+{
+  "case_certificates_checked": 30,
+  "control_start_coverages": 80,
+  "control_structures": 12,
+  "execution_commit": "48e2e69a677f3084ca6c88cd7014af67b9016624",
+  "factor_by_context": {
+    "narrow": "3/2",
+    "wide": "16"
+  },
+  "families": 6,
+  "family_statuses": {
+    "materialized": 6
+  },
+  "freeze_sha256": "f9603e3db992ae544e2eae04b09392269076dd2c9baddaa76278fd60029ccb3f",
+  "materialized_cases": 30,
+  "planned_cases": 30,
+  "rate_inventory_rows": 648
+}

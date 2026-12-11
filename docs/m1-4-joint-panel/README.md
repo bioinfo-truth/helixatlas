@@ -1,6 +1,6 @@
 # #172 独立跨区配对面板
 
-当前阶段为开发、冻结和回归。协议见[冻结契约](contract.md)和 [169/g0-v1 六项协议](../m1-4-cross-region-joint.md#待-g0-核定的小面板协议)。运行与评分分别需要队长安排和独立原生签收。
+当前阶段为开发、冻结和回归。[开发交付记录](development-report.html)与 [Rmd 源文件](development-report.Rmd)附计量和回归摘要。协议见[冻结契约](contract.md)和 [169/g0-v1 六项协议](../m1-4-cross-region-joint.md#待-g0-核定的小面板协议)。运行与评分分别需要队长安排和独立原生签收。
 
 ## 冻结与签收
 
@@ -11,6 +11,7 @@ uv_exec="$HOME/.local/bin/uv"
 commit=$(git rev-parse HEAD)
 "$uv_exec" run --frozen python -B -m scripts.m1_4_joint_panel freeze "$batch" "$commit"
 "$uv_exec" run --frozen python -B -m scripts.m1_4_joint_panel verify "$batch" freeze
+"$uv_exec" run --frozen python -B docs/m1-4-joint-panel/audit-inputs.py "$batch"
 ```
 
 独立审查核对规则、材料化尝试、源分离、率清单、适用性、证书和代码，再返回 `freeze` 主题 SHA-256 签收。回执使用 #163 的六字段 JSON，包含 `stage`、`subject_sha256`、`utc`、`reviewer`、`native_result_ref`、`admitted`。在 Antumi 核验审核人身份、原生引用和批准后，将原生结果保留至 `freeze_receipt`。评分阶段使用同格式的 `seal_receipt`。本地入口核验字段、摘要与时序。

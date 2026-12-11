@@ -15,8 +15,8 @@ from scripts.m1_4_joint_panel.generation import generate
 from scripts.m1_4_joint_panel.ledger import summarize
 from scripts.m1_4_joint_panel.protocol import CONDITIONS, FAMILIES
 from scripts.m1_4_joint_panel.scoring import score_case
-from scripts.m1_4_joint_panel.__main__ import _empty_arms, _stage_claim
-from scripts.m1_4_small_batch.protocol import read_json, write_json
+from scripts.m1_4_joint_panel.__main__ import _empty_arms, _stage_claim, sealed
+from scripts.m1_4_small_batch.protocol import digest, read_json, tree, utc, write_json
 
 
 class JointPanelTests(unittest.TestCase):
@@ -106,6 +106,28 @@ class JointPanelTests(unittest.TestCase):
         self.assertEqual(report["s_denominator"], 12)
         self.assertEqual(report["transitions"], {"not_executed→not_executed": 30})
         self.assertEqual(report["conclusion"], "not_run")
+
+    def test_prediction_seal_rejects_altered_worker_receipt(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            output = root / "predictions"
+            output.mkdir()
+            write_json(root / "freeze.json", {"fixture": "development"})
+            frozen_digest = digest(root / "freeze.json")
+            admitted = utc()
+            write_json(output / "admission.json", {
+                "stage": "freeze", "subject_sha256": frozen_digest, "utc": admitted,
+                "reviewer": "fixture reviewer", "native_result_ref": "development fixture", "admitted": True,
+            })
+            write_json(root / "seal.json", {
+                "schema": "helixatlas-172-seal-v1", "freeze_sha256": frozen_digest,
+                "prediction_inventory": tree(output), "prediction_jobs": 0,
+            })
+            with patch("scripts.m1_4_joint_panel.__main__.frozen", return_value=({"utc": admitted}, [])):
+                self.assertEqual(sealed(root)[2]["prediction_jobs"], 0)
+                write_json(output / "tampered.json", {"extra": True})
+                with self.assertRaisesRegex(ValueError, "seal mismatch"):
+                    sealed(root)
 
     def test_stage_claim_is_host_scoped(self):
         with tempfile.TemporaryDirectory() as directory:
