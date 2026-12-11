@@ -1,0 +1,19 @@
+#!/bin/zsh
+set -eu
+phase=$1
+window=$2
+shift 2
+base=docs/m1-4-strong-c/development-run-evidence
+export XDG_RUNTIME_DIR="/run/user/$(id -u)"
+export DBUS_SESSION_BUS_ADDRESS="unix:path=$XDG_RUNTIME_DIR/bus"
+remaining=$(( $(date -u -d '2026-12-11 16:34:58 UTC' +%s) - $(date -u +%s) ))
+(( remaining >= window + 130 )) || { echo 'Insufficient time including reserved cleanup'; exit 1; }
+guardfile="$base/$phase.log"
+[[ ! -e "$guardfile" ]] || exit 1
+begin=$(date -u +%FT%TZ)
+set +e
+timeout --kill-after=1s "$((window+8))s" systemd-run --user --wait --pipe --collect -p CPUQuota=100% -p CPUAffinity=0 -p MemoryMax=1G -p MemorySwapMax=0 -p OOMPolicy=kill -p "RuntimeMaxSec=$((window+4))s" -p TimeoutStopSec=2s -p KillMode=control-group --working-directory="$PWD" --setenv=PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 docs/m1-4-strong-c/guard.py "$window" "$@" > "$guardfile" 2>&1
+rc=$?
+echo "controller_started=$begin controller_finished=$(date -u +%FT%TZ) controller_exit=$rc" >> "$guardfile"
+tail -7 "$guardfile"
+exit $rc

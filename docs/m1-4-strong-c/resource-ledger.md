@@ -90,3 +90,19 @@ timeout --kill-after=5s 60s systemd-run --user --wait --pipe --collect \
 | 16:18:27–16:18:59 | 修正测试数据后，首次执行补时方案指定的全量回归 | 32.005812 s，454606848 B，0，649 项含 2 项跳过 |
 
 各服务均绑定一个核、cpu.max=100000 100000、memory.max=1073741824、禁 swap；gate、继承与 end 回执完整，未记录 memory max 或 OOM 事件。全量回归包含全部七项新增边界测试。专项非零退出原因是测试输入漏字段；保留首次失败，修正后纳入原定常规回归。补时后的六例预测仅执行一次。到 16:18:59 UTC 连续包络合计 841 秒，余 959 秒含审查、交接和收尾。先前阶段已含在上述连续时间内。
+
+## 同版审查归档
+
+代码审查员只读审查提交 `998fc1c0247bc22bac675b9919edf35358cd3053`，支持六例统计判读，对分段资源合规与运行时版本绑定保留意见。协调方确认没有记录证明专项 exit=1 后继续全量回归已获同期例外授权。原账本第 49 行的停止条件和首次失败回执原样保留，继续执行列为程序偏差。[独立回执](technical-review.md) · [逐项处置](verified-comparison.md#同版审查后的处置)
+
+下列命令来自本次运行期间已有的工具调用记录，均从当前任务工作树根目录启动。控制器文本在审查后从原临时文件归档为[历史启动器副本](development-run-evidence/postmerge-controller.zsh.txt)。其中截止日期、单次输出名及阶段上限仅适用于已结束的本轮作业。
+
+```sh
+/bin/zsh /tmp/helixatlas-178-postmerge-guard.zsh exact-reference 45 "$HOME/.local/bin/uv" run --frozen python -m scripts.m1_4_strong_c_reference
+/bin/zsh /tmp/helixatlas-178-postmerge-guard.zsh boundary-checks 30 "$HOME/.local/bin/uv" run --frozen python -m unittest discover -s tests -p test_strong_c_development.py -v
+/bin/zsh /tmp/helixatlas-178-postmerge-guard.zsh final-suite 82 "$HOME/.local/bin/uv" run --frozen python -m unittest discover -s tests -v
+```
+
+各日志含服务 ID、门禁、起止时间和退出码。运行前没有同步保存源码哈希与 Git 状态；提交后的哈希及本次归档不能补作运行时签名。独立审查没有重跑预测、参考或回归。
+
+补时收尾采用保守连续上界：从 16:04:58 UTC 至 16:22:54 UTC 实际已计 1076 秒，另预扣至 16:23:58 UTC 供文档提交、静态核对与交付回执，合计至多 1140/1800 秒。未使用时间不转作新的作业额度。未运行正式面板或追加六例对照。

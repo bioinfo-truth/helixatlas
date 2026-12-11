@@ -1,5 +1,7 @@
 # #178 现状归档（部分交付，非验收）
 
+最新结论见[六例独立复核及验收处置](verified-comparison.md)与[同版独立技术审查](technical-review.md)。本页保留团队第 2 版交回时的历史状态。
+
 **结论：唯一公开对照已有封存执行记录，完整性核对通过；独立算法核验与全量回归仍未完成，不予验收。** 本文是开发成员按队长工作指令整理的管理状态报告，不是 source_report，不是新的实验、参考实现或技术评审。
 
 事项：[HelixAtlas #178](https://github.com/bioinfo-truth/helixatlas/issues/178)。任务分支：`antumi/146a6f57-validate-strong-c-cross-region-pairing`。
