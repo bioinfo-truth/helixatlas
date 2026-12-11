@@ -1,0 +1,64 @@
+---
+title: "#172 独立跨区配对面板开发记录"
+output:
+  html_document:
+    self_contained: true
+    theme: null
+    mathjax: null
+---
+
+```{r inputs, include=FALSE}
+read_evidence <- function(name) {
+  jsonlite::fromJSON(file.path("development-evidence", paste0(name, ".json")))
+}
+input <- read_evidence("input-audit")
+refreeze <- read_evidence("refreeze-input-audit")
+comparison <- refreeze$refreeze_comparison
+preflight <- read_evidence("refreeze-isolation-preflight")
+jobs <- c("isolation-preflight", "development-c-before", "development-c-after",
+          "development-d-after", "development-score-after")
+processes <- lapply(jobs, read_evidence)
+```
+
+修复后的执行提交为 `r refreeze$execution_commit`，新冻结 SHA-256 为 `r refreeze$freeze_sha256`，待独立复审。正式预测与评分均为 0 次。统计增益、正式资源和晋级判定均待运行。
+
+- 原冻结执行提交为 `r input$execution_commit`，冻结 SHA-256 为 `r input$freeze_sha256`。独立审查工作 `2b3ab80d-052a-4917-b422-14b9eb0c5136` 否决该批预测前签收，指出复测可能漏报硬集合变化，以及封存漏核工作进程原始摘要。原冻结和否决记录留存。
+- 复用原匿名密钥重建 6 族和 30 例。逐项复算发现 `r comparison$byte_identical_input_files$anonymous` 份匿名文件、`r comparison$byte_identical_input_files$calibration` 份证书和 `r comparison$byte_identical_input_files$private` 份私有文件与原批的路径和 SHA-256 全部一致。证书覆盖 12 套独立等几何控制及 80 个起点。648 条全因子率记录给出 B=3/2 和 B=16。[新旧冻结对照](development-evidence/refreeze-input-audit.json)
+- 新冻结专用 cgroup v2 探针退出 0，整树 `memory.peak` 为 `r format(preflight$memory_peak_bytes, scientific=FALSE, big.mark=",")` 字节，端到端耗时 `r round(preflight$wall_ns / 1e6, 1)` 毫秒。隔离检查通过。[资源回执](development-evidence/refreeze-isolation-preflight.json) · [stdout](development-evidence/refreeze-isolation-stdout.json)
+
+## 调度与封存反例
+
+开发夹具让第二轮 C、D 都将丢失首轮的同一个合法候选。第 61 个预测作业是第二轮的 D，发现差异后立即停调，C 和第三轮未启动。后续生成的账本保留 30 例及未核验候选，记录 0 个评分作业和 `evidence_insufficient`。[首个反例原始记录](development-evidence/refreeze-repeat-counterexample.json)
+
+逐项更动和移除 stdout、stderr、resource.json。封存前的 6 种故障均无法生成封存，封存后的 6 种故障均无法通过独立复核及评分准入。另以三个文件的完成时改动验证即时摘要检查，并验证即使重算文件摘要，资源回执记录的原始流摘要失配仍会被拒绝。[可复跑夹具](../../tests/test_m1_4_joint_panel.py) · [回归摘要](development-evidence/refreeze-unittest.txt)
+
+## 开发对照与资源负结果
+
+同一独立开发 B 例有 49 枚物理分子。初次 C 在 512 MiB cgroup 上限被终止，退出码为 −9，原始 `memory.events` 记录 OOM。局部回放只需有向 k+1 字面量和明确请求的全长 mate。修正后停止构建局部回执未使用的中间共享前缀。完整 C 回执的前后字节相同，SHA-256 为 `f158ebb5d6132e4008c6f48dcb35f68eedb96309e900c0e4b8985581e80b2923`。独立评分复演 B 的两套来源，C/D 均为证据未决。
+
+```{r resources, echo=FALSE}
+knitr::kable(
+  data.frame(
+    阶段 = c("空目标隔离探针", "修正前 C", "修正后 C", "修正后 D", "修正后独立评分"),
+    端到端秒 = round(vapply(processes, function(x) x$wall_ns, numeric(1)) / 1e9, 3),
+    memory.peak字节 = vapply(processes, function(x) x$memory_peak_bytes, numeric(1)),
+    退出码 = vapply(processes, function(x) x$exit_status, integer(1)),
+    结果 = c("完成", "资源未决", "完成", "完成", "完成"),
+    check.names = FALSE
+  ),
+  align = "lrrrl"
+)
+```
+
+这些度量来自单个开发案例的真实 cgroup v2 计量。开发回归另覆盖三类语法的 B/E 双来源、G 共有几何、硬误排、资源未评估集合、全部分母和封存改动拒绝。正式序列、计数和匿名标签处于独立域，实验门槛沿用事先固定的 [169/g0-v1 契约](contract.md)。
+
+## 复现
+
+```sh
+"$HOME/.local/bin/uv" run --frozen python -m unittest discover -s tests -v
+"$HOME/.local/bin/uv" run --frozen python -B docs/m1-4-joint-panel/audit-inputs.py "$batch" \
+  --compare-with "$previous_batch" --previous-freeze-sha256 "$previous_freeze_sha256"
+Rscript -e 'rmarkdown::render("docs/m1-4-joint-panel/development-report.Rmd")'
+```
+
+[重新冻结及实际探针命令](README.md) · [原开发回归摘要](development-evidence/unittest.txt) · [原输入与控制核验](development-evidence/input-audit.json)

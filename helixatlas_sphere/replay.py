@@ -51,7 +51,8 @@ def exact_segment_starts(
 
 
 def _segment_occurrences(
-    starts: dict[str, list[Start]], sequences: list[str], k: int, queries: set[str]
+    starts: dict[str, list[Start]], sequences: list[str], k: int, queries: set[str],
+    *, extend_shared: bool = True,
 ) -> dict[str, list[Start]]:
     """Extend observed prefixes, retaining every placement at each shared length."""
     segments = dict(starts)
@@ -68,7 +69,7 @@ def _segment_occurrences(
             extended = literal + base
             if len(literal) == k or len(placements) >= 2:
                 segments[extended] = placements
-            if len(placements) >= 2:
+            if extend_shared and len(placements) >= 2:
                 pending.append((extended, placements))
 
     for literal in queries - segments.keys():
@@ -76,7 +77,8 @@ def _segment_occurrences(
     return segments
 
 
-def _replay_view(pairs: dict[str, Pair], k: int, reverse_mates: str, queries: set[str]) -> dict:
+def _replay_view(pairs: dict[str, Pair], k: int, reverse_mates: str, queries: set[str],
+                 *, extend_shared: bool = True) -> dict:
     reads = []
     starts: dict[str, list[Start]] = defaultdict(list)
     mask = (1 << (2 * k)) - 1
@@ -123,7 +125,7 @@ def _replay_view(pairs: dict[str, Pair], k: int, reverse_mates: str, queries: se
 
     sequences = [read["sequence"] for read in reads]
     positions_by_offset = [{p["offset"]: p for p in read["positions"]} for read in reads]
-    occurrences = _segment_occurrences(starts, sequences, k, queries)
+    occurrences = _segment_occurrences(starts, sequences, k, queries, extend_shared=extend_shared)
     segments = {}
     for literal, matches in sorted(occurrences.items()):
         width = len(literal)

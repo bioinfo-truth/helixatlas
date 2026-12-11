@@ -1,0 +1,53 @@
+{
+  "case_certificates_checked": 30,
+  "control_start_coverages": 80,
+  "control_structures": 12,
+  "execution_commit": "d4851c2dccfd5d1f4e591c71ab3c22d8f711f985",
+  "factor_by_context": {
+    "narrow": "3/2",
+    "wide": "16"
+  },
+  "families": 6,
+  "family_statuses": {
+    "materialized": 6
+  },
+  "freeze_sha256": "490ec7a1ced7e2e6490e0ddd97c444d589e522492da73ca45f5eb4c5d80b6300",
+  "materialized_cases": 30,
+  "planned_cases": 30,
+  "rate_inventory_rows": 648,
+  "refreeze_comparison": {
+    "anonymous_cases_matched": 30,
+    "byte_identical_input_files": {
+      "anonymous": 121,
+      "calibration": 30,
+      "private": 291
+    },
+    "code_changes": {
+      "scripts/m1_4_joint_panel/__main__.py": {
+        "after": "f0aae6c19a8fe881a5d8d8b1178474610e823ec15bfab4f48f64167f7ec392a2",
+        "before": "ee0e23d4a0a4dccb9af85877cfca158651e60cafa5df5fc08009000e624a799a"
+      },
+      "scripts/m1_4_joint_panel/supervision.py": {
+        "after": "704af7806befe4231f6232ec46db04a5265a8b5b7ff2f88af98aa079d2269c48",
+        "before": "84ab006f1c8526d9a40e5adfde823bf03c1a80195991a033833fc63c6e10b565"
+      }
+    },
+    "execution_commits": {
+      "after": "d4851c2dccfd5d1f4e591c71ab3c22d8f711f985",
+      "before": "48e2e69a677f3084ca6c88cd7014af67b9016624"
+    },
+    "freeze_sha256": {
+      "after": "490ec7a1ced7e2e6490e0ddd97c444d589e522492da73ca45f5eb4c5d80b6300",
+      "before": "f9603e3db992ae544e2eae04b09392269076dd2c9baddaa76278fd60029ccb3f"
+    },
+    "other_inventory_changes": {
+      "predict-app": {},
+      "runtime": {},
+      "score-app": {}
+    },
+    "top_level_changes": [
+      "source",
+      "utc"
+    ]
+  }
+}

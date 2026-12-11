@@ -1,0 +1,42 @@
+2026-12-11T06:36:16Z
+Linux 7.0.0-38-generic
+uid=1000 parent=/sys/fs/cgroup/user.slice/user-1000.slice/session-8365.scope
+TARGET         FSTYPE  OPTIONS
+/sys/fs/cgroup cgroup2 rw,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot,memory_hugetlb_accounting
+controllers: cpu memory pids
+Traceback (most recent call last):
+  File "/home/drwho1985/.antumi/worktrees/0cbc9431/helixatlas/docs/m1-4-joint-panel/probe-cgroup.py", line 45, in <module>
+    main()
+    ~~~~^^
+  File "/home/drwho1985/.antumi/worktrees/0cbc9431/helixatlas/docs/m1-4-joint-panel/probe-cgroup.py", line 22, in main
+    leaf.mkdir()
+    ~~~~~~~~~~^^
+  File "/usr/lib/python3.14/pathlib/__init__.py", line 1012, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '/sys/fs/cgroup/user.slice/user-1000.slice/session-8365.scope/helixatlas-172-probe-eb07888917064a1d97b8f4e7ed7db29e'
+direct_exit_status=1
+Running as unit: run-p2007375-i85872193.service; invocation ID: ebeab0df4c5c46a9871198a5f6756acb
+uid=1000 parent=/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/run-p2007375-i85872193.service
+TARGET         FSTYPE  OPTIONS
+/sys/fs/cgroup cgroup2 rw,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot,memory_hugetlb_accounting
+controllers: memory pids
+worker membership: 0::/user.slice/user-1000.slice/user@1000.service/app.slice/run-p2007375-i85872193.service/helixatlas-172-probe-878112446e5748e1bc752b7610ae1f9b
+grandchild membership: 0::/user.slice/user-1000.slice/user@1000.service/app.slice/run-p2007375-i85872193.service/helixatlas-172-probe-878112446e5748e1bc752b7610ae1f9b
+child=/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/run-p2007375-i85872193.service/helixatlas-172-probe-878112446e5748e1bc752b7610ae1f9b
+exit_status=0
+memory.peak=30576640
+memory.events:
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+sock_throttled 0
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 122ms
+             CPU time consumed: 84ms
+                   Memory peak: 41.9M (swap: 0B)
+delegated_exit_status=0

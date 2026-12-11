@@ -60,11 +60,11 @@ def candidate_matrix(spec):
     return phases, rows
 
 
-def observation(directory, case, *, allow_sampling_context=False):
+def observation(directory, case, *, allow_sampling_context=False, max_candidates=MAX_CANDIDATES):
     if not CASE_KEY.fullmatch(case):
         raise ValueError("invalid anonymous key")
     panel = read_json(directory / "panel.json")
-    if panel != {"k": K, "mate_length": READ, "max_candidates": MAX_CANDIDATES, "cases": [case]}:
+    if panel != {"k": K, "mate_length": READ, "max_candidates": max_candidates, "cases": [case]}:
         raise ValueError("invalid anonymous panel")
     spec = read_json(directory / f"{case}.json")
     fields = {"r1", "r2", "forks", "seed_fragment_id", "assay_starts", "fragments"}
@@ -81,6 +81,8 @@ def observation(directory, case, *, allow_sampling_context=False):
            for row in spec["fragments"].values()):
         raise ValueError("geometry differs from the fixed FR library")
     phases, catalog = candidate_matrix(spec)
+    if len(catalog) > max_candidates:
+        raise ValueError("candidate count exceeds registered limit")
     grid = [tuple(row) for row in spec["assay_starts"]]
     if (not grid or any(len(set(column)) != len(grid) for column in zip(*grid, strict=True))
             or any(type(a) is not int or type(b) is not int or not 0 <= a <= b <= len(phases[0]) - READ
@@ -250,11 +252,12 @@ def _solve(paths, pairs, grid, regions, seed, finite, work):
             "joint_infeasibility": ("no_connected_capacity_assignment" if base and witness is None else None)}
 
 
-def evaluate(directory: Path, case: str, capacity: str, *, allow_sampling_context=False):
+def evaluate(directory: Path, case: str, capacity: str, *,
+             allow_sampling_context=False, max_candidates=MAX_CANDIDATES):
     if capacity not in {"one-per-slot", "unlimited"}:
         raise ValueError("unknown sampling capacity")
     spec, pairs, ordinals, _, catalog, grid = observation(
-        directory, case, allow_sampling_context=allow_sampling_context
+        directory, case, allow_sampling_context=allow_sampling_context, max_candidates=max_candidates
     )
     forks = spec["forks"]
     left = len(forks["prefix"])
@@ -267,7 +270,7 @@ def evaluate(directory: Path, case: str, capacity: str, *, allow_sampling_contex
         work["candidates_expanded"] += 1
         checked[key] = {"x": x, **_solve(paths, pairs, grid, regions, spec["seed_fragment_id"],
                                          capacity == "one-per-slot", work)}
-    return {"case": case, "capacity": capacity, "regions": regions, "seed": spec["seed_fragment_id"],
+    return {"case": case, "capacity": capacity, "candidate_budget": max_candidates, "regions": regions, "seed": spec["seed_fragment_id"],
             "physical_fragments": len(pairs), "input_ordinals": ordinals,
             "cache_hits": 0, "candidates": checked, "work": dict(work),
             "base_compatible": sorted(key for key, row in checked.items() if row["base_compatible"]),

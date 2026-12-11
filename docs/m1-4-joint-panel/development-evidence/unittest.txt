@@ -1,0 +1,11 @@
+Command: $HOME/.local/bin/uv run --frozen python -m unittest discover -s tests -v
+Execution code: 48e2e69a677f3084ca6c88cd7014af67b9016624
+Full log SHA-256: 7633bc5513481d23f883b5978c41b78abd308a0c2680cf760763e3c17a75e275
+Full log path: /home/drwho1985/.antumi/evidence/helixatlas-172/48e2e69/unittest-final.log
+test_materialized_panel_reproduces_frozen_loci (test_kmer_sphere_v21z_source_selection.V21zSourceSelectionContractTests.test_materialized_panel_reproduces_frozen_loci) ... skipped 'requires the materialized V21z FASTA panel (6/6 files missing)'
+test_kernel_projection_and_micro_controls (test_m1_4_small_batch.IsolatedDevelopmentTests.test_kernel_projection_and_micro_controls) ... skipped 'explicit Linux isolation test'
+
+----------------------------------------------------------------------
+Ran 638 tests in 20.960s
+
+OK (skipped=2)

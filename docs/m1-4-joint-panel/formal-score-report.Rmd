@@ -1,0 +1,128 @@
+---
+title: "#172 独立合成家族的跨区配对统计增益"
+output:
+  html_document:
+    self_contained: true
+    theme: null
+    mathjax: null
+---
+
+```{r inputs, include=FALSE}
+read_evidence <- function(name) {
+  jsonlite::fromJSON(file.path("formal-evidence", name), simplifyVector = FALSE)
+}
+ledger <- read_evidence("score-ledger.json")
+index <- read_evidence("score-index.json")
+freeze <- read_evidence("freeze_receipt.json")
+seal <- read_evidence("seal_receipt.json")
+cases <- ledger$cases
+families <- ledger$families
+outcome <- c(correct = "正确", misjudgment = "误判", evidence_unresolved = "证据未决",
+             resource_unresolved = "资源未决", not_executed = "未执行")
+count <- function(x, key) if (is.null(x[[key]])) 0L else x[[key]]
+seconds <- function(ns) sprintf("%.3f", ns / 1e9)
+bytes <- function(n) format(n, scientific = FALSE, big.mark = ",", trim = TRUE)
+coverage <- function(arm) {
+  row <- ledger$decision_coverage[[arm]]
+  sprintf("%s/%s（%.1f%%）", row$decisions, row$denominator, 100 * row$decisions / row$denominator)
+}
+transfer_label <- function(s) {
+  names <- strsplit(s, "→", fixed = TRUE)[[1]]
+  paste(unname(outcome[names]), collapse = " → ")
+}
+```
+
+**30 例合成面板达到全部五项预登记门槛。** D 在 `r ledger$s_families_with_gain`/`r length(families)` 个独立母结构家族的 S 条件均增加正确判决，`r ledger$s_denominator` 个 S 例正确净增 `r ledger$s_correct_net_gain`。C 与 D 的判决覆盖分别为 `r coverage("C")` 和 `r coverage("D")`，新增误判 `r ledger$new_misjudgments` 个。两臂的 12 个 B/E 等价对照均保留未决，6 个 G 例均正确。结果支持此局部合成面板中，跨区联合统计能在共同硬约束之外提供判别增益。真实文库适用性、跨批重复性及 H2、M2 的阶段验收仍待独立证据。[#172](https://github.com/bioinfo-truth/helixatlas/issues/172) · [冻结契约](contract.md) · [公开逐例账本](formal-evidence/score-ledger.json)
+
+```{r gates, echo=FALSE}
+both <- function(cond, key) count(ledger$conditions[[cond]]$transitions, key)
+gate_values <- c(
+  sprintf("%s/%s 族", ledger$s_families_with_gain, length(families)),
+  sprintf("+%s/%s 例", ledger$s_correct_net_gain, ledger$s_denominator),
+  sprintf("%s/%s 例", ledger$new_misjudgments, ledger$planned_cases),
+  sprintf("B %s/6，E %s/6", both("B", "evidence_unresolved→evidence_unresolved"),
+          both("E", "evidence_unresolved→evidence_unresolved")),
+  sprintf("%s/6 例", both("G", "correct→correct"))
+)
+gate_keys <- c("s_families", "s_net_correct", "no_new_misjudgment", "equivalents_unresolved", "geometry_correct")
+knitr::kable(data.frame(
+  预登记门槛 = c("至少 4/6 族的 S 例增加正确", "12 个 S 例正确净增至少 6",
+                "零新增误判", "B/E 每例两臂证据未决", "G 每例两臂正确"),
+  本次结果 = gate_values,
+  达标 = vapply(ledger$gates[gate_keys], function(ok) if (ok) "通过" else "未通过", character(1)),
+  row.names = NULL
+))
+```
+
+## 成对结果及未决案例
+
+30 例的两臂硬合法集合均与独立字面量评分结果一致。真相位和等价对照登记的两种来源均保留在其硬合法集合中。独立评分使用封存的首轮回执，120 个复测作业均与首轮对应同臂的功能回执一致。[正式预测与封存记录](formal-prediction-report.html)
+
+```{r paired, echo=FALSE}
+conditions <- c("S+", "S-", "B", "E", "G")
+transitions <- names(ledger$transitions)
+knitr::kable(data.frame(
+  条件 = c(conditions, "全体"),
+  分母 = c(vapply(ledger$conditions[conditions], function(r) r$denominator, numeric(1)), ledger$planned_cases),
+  stats::setNames(lapply(transitions, function(key) {
+    c(vapply(conditions, both, numeric(1), key = key), ledger$transitions[[key]])
+  }), vapply(transitions, transfer_label, character(1))),
+  check.names = FALSE, row.names = NULL
+))
+```
+
+```{r arms, echo=FALSE}
+knitr::kable(data.frame(
+  臂 = c("C", "D"),
+  stats::setNames(lapply(names(outcome), function(key) {
+    vapply(ledger$outcomes[c("C", "D")], count, numeric(1), key = key)
+  }), unname(outcome)),
+  判决覆盖 = vapply(c("C", "D"), coverage, character(1)),
+  row.names = NULL, check.names = FALSE
+))
+```
+
+```{r families, echo=FALSE}
+sc <- function(row, arm) row$s_correct[[arm]]
+cc <- vapply(families, sc, numeric(1), arm = "C")
+dd <- vapply(families, sc, numeric(1), arm = "D")
+knitr::kable(data.frame(
+  家族 = names(families), 面板分母 = vapply(families, function(row) row$denominator, numeric(1)),
+  S分母 = 2, C正确 = cc, D正确 = dd, S正确净增 = dd - cc, row.names = NULL
+))
+```
+
+```{r negative-evidence, include=FALSE}
+s_cases <- Filter(function(row) row$condition %in% c("S+", "S-"), cases)
+unresolved_s <- Filter(function(row) row$arms$D$outcome == "evidence_unresolved", s_cases)[[1]]
+support <- vapply(unresolved_s$arms$D$soft_support, function(row) row$compatibility_p_upper_bound, numeric(1))
+tables <- function(row) lapply(row$count_strata, function(layer) unlist(layer$counts))
+tables_text <- function(row) paste(vapply(tables(row), function(counts) {
+  paste0("(", paste(counts, collapse = ", "), ")")
+}, character(1)), collapse = "、")
+s_with_empty_cells <- sum(vapply(s_cases, function(row) any(unlist(tables(row)) == 0), logical(1)))
+min_s_count <- min(unlist(lapply(s_cases, tables)))
+```
+
+唯一未转为正确的 S 例为 `r unresolved_s$family` 的 `r unresolved_s$condition`（`r unresolved_s$case`）。两层四格计数为 `r tables_text(unresolved_s)`。D 核验了两个合法候选，相容性上界分别为 `r paste(sprintf("%.5f", support), collapse = " 和 ")`，都高于 `r sprintf("%.3f", 0.05 / length(support))`，因此保留未决。12 个 S 例均进入分母，抽样后有缺格的为 `r s_with_empty_cells` 例，观测到的最小格计数为 `r min_s_count`。B 的宽校准允许两种来源有相同分布，E 的两种来源可重放同一观测，G 的真实配对提供共同硬约束。[逐例匿名候选、软支持及未评估项](formal-evidence/score-ledger.json)
+
+## 资源、停止条件和签收
+
+首轮及两次复测共 `r ledger$prediction_jobs` 个预测。正式评分启动一次，串行完成 `r ledger$score_jobs`/`r ledger$planned_cases` 例，退出码全部为 0。评分最长 `r seconds(index$score_max_wall_ns)` 秒，专用 cgroup v2 的最大 `memory.peak` 为 `r bytes(index$score_max_memory_peak_bytes)` 字节。评分入口隔离预检通过，探针 `memory.peak` 为 `r bytes(index$score_preflight$memory_peak_bytes)` 字节。评分限额为每例 12 秒和 512 MiB，触限次数为 `r index$score_limit_count`。[逐作业计量与 stdout、stderr 和资源回执的摘要](formal-evidence/score-index.json)
+
+45 分钟总账计入预测的 `r seconds(index$budget$predictions_ns)` 秒和评分的 `r seconds(index$budget$scoring_ns)` 秒，共 `r seconds(index$budget$used_ns)` 秒，剩余 `r seconds(index$budget$remaining_ns)` 秒。相同功能复测中，只有 C/D 独立评分质量与覆盖一致的 `r ledger$quality_matched_cases` 例进入效率对照，三轮合计 `r ledger$quality_matched_pairs` 对。D/C 的墙钟配对比值中位数为 `r sprintf("%.4f", ledger$median_d_over_c_wall)`，进程树峰值比值中位数为 `r sprintf("%.4f", ledger$median_d_over_c_peak)`。[三轮预测及封存原始索引](formal-evidence/prediction-seal-index.json)
+
+硬误排、等价对照错误确定、校准或隔离审核失败及封存失配均未触发停止条件，本批无违规反例。上节唯一未决 S+ 是按规则保留的证据不足样本。交付前全量回归 642 项，640 项通过，2 项跳过。评分结束后只读复核了封存摘要。正式评分最终交独立审查复核。[回归与只读复核日志索引](formal-evidence/score-index.json)
+
+冻结执行提交为 `r index$execution_commit`。原生审查工作 `r freeze$native_result_ref` 签收冻结，`r seal$native_result_ref` 签收封存。冻结和锁文件绑定六族材料化、与目标分离的校准和随机流、条件分布的字面量评分器及固定预算。受控记录保留真值、校准控制、随机生成来源和评分原始流。公开逐例账本包含匿名候选 ID 和统计回执。[冻结签收](formal-evidence/freeze_receipt.json) · [封存签收](formal-evidence/seal_receipt.json) · [运行及报告复现入口](README.md)
+
+## 复现
+
+从仓库根目录运行，`evidence_root` 为团队受控证据根。导出脚本读取已经完成的评分，核验原始流摘要并重建公开账本。
+
+```sh
+"$HOME/.local/bin/uv" run --frozen python -B -m scripts.m1_4_joint_panel verify "$evidence_root/batch" seal
+"$HOME/.local/bin/uv" run --frozen python -B docs/m1-4-joint-panel/export-score-evidence.py \
+  "$evidence_root" docs/m1-4-joint-panel/formal-evidence
+Rscript -e 'rmarkdown::render("docs/m1-4-joint-panel/formal-score-report.Rmd")'
+```

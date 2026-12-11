@@ -1,0 +1,2884 @@
+{
+  "cases": [
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "shared_constraints_and_margins_tied",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "1ed191442476cc01e2ce98f8816170f440ed5d87fc1c55082782f5cceafd1a99",
+            "fa38ef4a877b4e46853b2fa794394b348cd1fcb25278646877885e7e1f7a977f"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "1ed191442476cc01e2ce98f8816170f440ed5d87fc1c55082782f5cceafd1a99",
+            "fa38ef4a877b4e46853b2fa794394b348cd1fcb25278646877885e7e1f7a977f"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": null,
+            "reason": "multiple_compatible_models",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "1ed191442476cc01e2ce98f8816170f440ed5d87fc1c55082782f5cceafd1a99",
+            "fa38ef4a877b4e46853b2fa794394b348cd1fcb25278646877885e7e1f7a977f"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": true,
+          "outcome": "evidence_unresolved",
+          "soft_support": {
+            "1ed191442476cc01e2ce98f8816170f440ed5d87fc1c55082782f5cceafd1a99": {
+              "compatibility_p_upper_bound": 0.5465036362438479,
+              "lower_tail_upper_bound": 0.27325181812192395,
+              "nominal_conditional_table_likelihood": 0.04371001709809781,
+              "nominal_odds": 4.0,
+              "odds_intervals": [
+                [
+                  2.6666666666666665,
+                  6.0
+                ],
+                [
+                  2.6666666666666665,
+                  6.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.9931634683748733
+            },
+            "fa38ef4a877b4e46853b2fa794394b348cd1fcb25278646877885e7e1f7a977f": {
+              "compatibility_p_upper_bound": 0.12649126159674043,
+              "lower_tail_upper_bound": 0.9995758662003188,
+              "nominal_conditional_table_likelihood": 0.0080008724413981,
+              "nominal_odds": 0.25,
+              "odds_intervals": [
+                [
+                  0.16666666666666666,
+                  0.375
+                ],
+                [
+                  0.16666666666666666,
+                  0.375
+                ]
+              ],
+              "upper_tail_upper_bound": 0.06324563079837021
+            }
+          },
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 4,
+      "case": "acf05ebc5154e901434f5f66e",
+      "condition": "S+",
+      "count_strata": [
+        {
+          "counts": [
+            10,
+            10,
+            2,
+            2
+          ],
+          "informative": true
+        },
+        {
+          "counts": [
+            3,
+            5,
+            4,
+            12
+          ],
+          "informative": true
+        }
+      ],
+      "family": "single-island-1",
+      "informative_starts": 2,
+      "literal_hard_legal": [
+        "1ed191442476cc01e2ce98f8816170f440ed5d87fc1c55082782f5cceafd1a99",
+        "fa38ef4a877b4e46853b2fa794394b348cd1fcb25278646877885e7e1f7a977f"
+      ],
+      "score_resource": "batch/scores/acf05ebc5154e901434f5f66e/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "evidence_unresolved"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "shared_constraints_and_margins_tied",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "1ed191442476cc01e2ce98f8816170f440ed5d87fc1c55082782f5cceafd1a99",
+            "fa38ef4a877b4e46853b2fa794394b348cd1fcb25278646877885e7e1f7a977f"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "1ed191442476cc01e2ce98f8816170f440ed5d87fc1c55082782f5cceafd1a99",
+            "fa38ef4a877b4e46853b2fa794394b348cd1fcb25278646877885e7e1f7a977f"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": "fa38ef4a877b4e46853b2fa794394b348cd1fcb25278646877885e7e1f7a977f",
+            "reason": "unique_compatible_conditional_distribution",
+            "status": "statistical_preference"
+          },
+          "hard_legal": [
+            "1ed191442476cc01e2ce98f8816170f440ed5d87fc1c55082782f5cceafd1a99",
+            "fa38ef4a877b4e46853b2fa794394b348cd1fcb25278646877885e7e1f7a977f"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": true,
+          "outcome": "correct",
+          "soft_support": {
+            "1ed191442476cc01e2ce98f8816170f440ed5d87fc1c55082782f5cceafd1a99": {
+              "compatibility_p_upper_bound": 1.3573660226669707e-05,
+              "lower_tail_upper_bound": 6.7868301133348536e-06,
+              "nominal_conditional_table_likelihood": 2.09036157062062e-07,
+              "nominal_odds": 4.0,
+              "odds_intervals": [
+                [
+                  2.6666666666666665,
+                  6.0
+                ],
+                [
+                  2.6666666666666665,
+                  6.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.9999999997727055
+            },
+            "fa38ef4a877b4e46853b2fa794394b348cd1fcb25278646877885e7e1f7a977f": {
+              "compatibility_p_upper_bound": 0.8598746837793463,
+              "lower_tail_upper_bound": 0.42993734188967314,
+              "nominal_conditional_table_likelihood": 0.09094826389783195,
+              "nominal_odds": 0.25,
+              "odds_intervals": [
+                [
+                  0.16666666666666666,
+                  0.375
+                ],
+                [
+                  0.16666666666666666,
+                  0.375
+                ]
+              ],
+              "upper_tail_upper_bound": 0.9818044614915132
+            }
+          },
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 4,
+      "case": "abbf62b29f604ed4602404411",
+      "condition": "S-",
+      "count_strata": [
+        {
+          "counts": [
+            3,
+            15,
+            4,
+            2
+          ],
+          "informative": true
+        },
+        {
+          "counts": [
+            1,
+            6,
+            11,
+            6
+          ],
+          "informative": true
+        }
+      ],
+      "family": "single-island-1",
+      "informative_starts": 2,
+      "literal_hard_legal": [
+        "1ed191442476cc01e2ce98f8816170f440ed5d87fc1c55082782f5cceafd1a99",
+        "fa38ef4a877b4e46853b2fa794394b348cd1fcb25278646877885e7e1f7a977f"
+      ],
+      "score_resource": "batch/scores/abbf62b29f604ed4602404411/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "correct"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "shared_constraints_and_margins_tied",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "1ed191442476cc01e2ce98f8816170f440ed5d87fc1c55082782f5cceafd1a99",
+            "fa38ef4a877b4e46853b2fa794394b348cd1fcb25278646877885e7e1f7a977f"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "1ed191442476cc01e2ce98f8816170f440ed5d87fc1c55082782f5cceafd1a99",
+            "fa38ef4a877b4e46853b2fa794394b348cd1fcb25278646877885e7e1f7a977f"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": null,
+            "reason": "calibrated_odds_overlap",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "1ed191442476cc01e2ce98f8816170f440ed5d87fc1c55082782f5cceafd1a99",
+            "fa38ef4a877b4e46853b2fa794394b348cd1fcb25278646877885e7e1f7a977f"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {
+            "1ed191442476cc01e2ce98f8816170f440ed5d87fc1c55082782f5cceafd1a99": {
+              "compatibility_p_upper_bound": 1.0,
+              "lower_tail_upper_bound": 0.9974457135207652,
+              "nominal_conditional_table_likelihood": 0.04371001709809781,
+              "nominal_odds": 4.0,
+              "odds_intervals": [
+                [
+                  0.25,
+                  64.0
+                ],
+                [
+                  0.25,
+                  64.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.9999999746362727
+            },
+            "fa38ef4a877b4e46853b2fa794394b348cd1fcb25278646877885e7e1f7a977f": {
+              "compatibility_p_upper_bound": 1.0,
+              "lower_tail_upper_bound": 0.9999999988681377,
+              "nominal_conditional_table_likelihood": 0.0080008724413981,
+              "nominal_odds": 0.25,
+              "odds_intervals": [
+                [
+                  0.015625,
+                  4.0
+                ],
+                [
+                  0.015625,
+                  4.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.9708298174657726
+            }
+          },
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 4,
+      "case": "ae53294da59d96a0d5d76d210",
+      "condition": "B",
+      "count_strata": [
+        {
+          "counts": [
+            10,
+            10,
+            2,
+            2
+          ],
+          "informative": true
+        },
+        {
+          "counts": [
+            3,
+            5,
+            4,
+            12
+          ],
+          "informative": true
+        }
+      ],
+      "family": "single-island-1",
+      "informative_starts": 2,
+      "literal_hard_legal": [
+        "1ed191442476cc01e2ce98f8816170f440ed5d87fc1c55082782f5cceafd1a99",
+        "fa38ef4a877b4e46853b2fa794394b348cd1fcb25278646877885e7e1f7a977f"
+      ],
+      "score_resource": "batch/scores/ae53294da59d96a0d5d76d210/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "evidence_unresolved"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "insufficient_informative_starts",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "0d9ff929e9419bf2177c301e6fa8c51d45683a2dd03a828c1c01277381e2de17",
+            "8f10a149e64be4e621dbc17723b86ca905fc0e3a9474e361ee31b5bebfd77f96"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "0d9ff929e9419bf2177c301e6fa8c51d45683a2dd03a828c1c01277381e2de17",
+            "8f10a149e64be4e621dbc17723b86ca905fc0e3a9474e361ee31b5bebfd77f96"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": null,
+            "reason": "insufficient_informative_starts",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "0d9ff929e9419bf2177c301e6fa8c51d45683a2dd03a828c1c01277381e2de17",
+            "8f10a149e64be4e621dbc17723b86ca905fc0e3a9474e361ee31b5bebfd77f96"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "0d9ff929e9419bf2177c301e6fa8c51d45683a2dd03a828c1c01277381e2de17",
+            "8f10a149e64be4e621dbc17723b86ca905fc0e3a9474e361ee31b5bebfd77f96"
+          ],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 2,
+      "case": "a6c68916a5480a1d997b85e11",
+      "condition": "E",
+      "count_strata": [],
+      "family": "single-island-1",
+      "informative_starts": 0,
+      "literal_hard_legal": [
+        "0d9ff929e9419bf2177c301e6fa8c51d45683a2dd03a828c1c01277381e2de17",
+        "8f10a149e64be4e621dbc17723b86ca905fc0e3a9474e361ee31b5bebfd77f96"
+      ],
+      "score_resource": "batch/scores/a6c68916a5480a1d997b85e11/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "evidence_unresolved"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": "0d9ff929e9419bf2177c301e6fa8c51d45683a2dd03a828c1c01277381e2de17",
+            "reason": "shared_pair_constraints",
+            "status": "hard_resolved"
+          },
+          "hard_legal": [
+            "0d9ff929e9419bf2177c301e6fa8c51d45683a2dd03a828c1c01277381e2de17"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "correct",
+          "soft_support": {},
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": "0d9ff929e9419bf2177c301e6fa8c51d45683a2dd03a828c1c01277381e2de17",
+            "reason": "shared_pair_constraints",
+            "status": "hard_resolved"
+          },
+          "hard_legal": [
+            "0d9ff929e9419bf2177c301e6fa8c51d45683a2dd03a828c1c01277381e2de17"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "correct",
+          "soft_support": {},
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 2,
+      "case": "a9e93671ee39917592d8dd740",
+      "condition": "G",
+      "count_strata": [
+        {
+          "counts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "informative": false
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "informative": false
+        }
+      ],
+      "family": "single-island-1",
+      "informative_starts": 0,
+      "literal_hard_legal": [
+        "0d9ff929e9419bf2177c301e6fa8c51d45683a2dd03a828c1c01277381e2de17"
+      ],
+      "score_resource": "batch/scores/a9e93671ee39917592d8dd740/resource.json",
+      "transition": [
+        "correct",
+        "correct"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "shared_constraints_and_margins_tied",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "b338f5007d0c4dc0ac36ecb7e8a92f08ae8c05e1f959ffbfc657177790459860",
+            "d6fab904ac966e12e71f4d334544993a6d6a75a9df1695811c230d0d162f50a9"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "b338f5007d0c4dc0ac36ecb7e8a92f08ae8c05e1f959ffbfc657177790459860",
+            "d6fab904ac966e12e71f4d334544993a6d6a75a9df1695811c230d0d162f50a9"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": "d6fab904ac966e12e71f4d334544993a6d6a75a9df1695811c230d0d162f50a9",
+            "reason": "unique_compatible_conditional_distribution",
+            "status": "statistical_preference"
+          },
+          "hard_legal": [
+            "b338f5007d0c4dc0ac36ecb7e8a92f08ae8c05e1f959ffbfc657177790459860",
+            "d6fab904ac966e12e71f4d334544993a6d6a75a9df1695811c230d0d162f50a9"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": true,
+          "outcome": "correct",
+          "soft_support": {
+            "b338f5007d0c4dc0ac36ecb7e8a92f08ae8c05e1f959ffbfc657177790459860": {
+              "compatibility_p_upper_bound": 5.415440972328849e-07,
+              "lower_tail_upper_bound": 0.9999999999982279,
+              "nominal_conditional_table_likelihood": 4.782841157346798e-09,
+              "nominal_odds": 0.25,
+              "odds_intervals": [
+                [
+                  0.16666666666666666,
+                  0.375
+                ],
+                [
+                  0.16666666666666666,
+                  0.375
+                ]
+              ],
+              "upper_tail_upper_bound": 2.7077204861644247e-07
+            },
+            "d6fab904ac966e12e71f4d334544993a6d6a75a9df1695811c230d0d162f50a9": {
+              "compatibility_p_upper_bound": 0.4715624321625484,
+              "lower_tail_upper_bound": 0.9961624074286164,
+              "nominal_conditional_table_likelihood": 0.04455640563120184,
+              "nominal_odds": 4.0,
+              "odds_intervals": [
+                [
+                  2.6666666666666665,
+                  6.0
+                ],
+                [
+                  2.6666666666666665,
+                  6.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.2357812160812742
+            }
+          },
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 4,
+      "case": "a69c55b99e28ca9d89de6f25f",
+      "condition": "S+",
+      "count_strata": [
+        {
+          "counts": [
+            13,
+            5,
+            1,
+            5
+          ],
+          "informative": true
+        },
+        {
+          "counts": [
+            7,
+            1,
+            4,
+            12
+          ],
+          "informative": true
+        }
+      ],
+      "family": "single-island-2",
+      "informative_starts": 2,
+      "literal_hard_legal": [
+        "b338f5007d0c4dc0ac36ecb7e8a92f08ae8c05e1f959ffbfc657177790459860",
+        "d6fab904ac966e12e71f4d334544993a6d6a75a9df1695811c230d0d162f50a9"
+      ],
+      "score_resource": "batch/scores/a69c55b99e28ca9d89de6f25f/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "correct"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "shared_constraints_and_margins_tied",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "b338f5007d0c4dc0ac36ecb7e8a92f08ae8c05e1f959ffbfc657177790459860",
+            "d6fab904ac966e12e71f4d334544993a6d6a75a9df1695811c230d0d162f50a9"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "b338f5007d0c4dc0ac36ecb7e8a92f08ae8c05e1f959ffbfc657177790459860",
+            "d6fab904ac966e12e71f4d334544993a6d6a75a9df1695811c230d0d162f50a9"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": "b338f5007d0c4dc0ac36ecb7e8a92f08ae8c05e1f959ffbfc657177790459860",
+            "reason": "unique_compatible_conditional_distribution",
+            "status": "statistical_preference"
+          },
+          "hard_legal": [
+            "b338f5007d0c4dc0ac36ecb7e8a92f08ae8c05e1f959ffbfc657177790459860",
+            "d6fab904ac966e12e71f4d334544993a6d6a75a9df1695811c230d0d162f50a9"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": true,
+          "outcome": "correct",
+          "soft_support": {
+            "b338f5007d0c4dc0ac36ecb7e8a92f08ae8c05e1f959ffbfc657177790459860": {
+              "compatibility_p_upper_bound": 1.0,
+              "lower_tail_upper_bound": 0.8414686244673544,
+              "nominal_conditional_table_likelihood": 0.1343610114356652,
+              "nominal_odds": 0.25,
+              "odds_intervals": [
+                [
+                  0.16666666666666666,
+                  0.375
+                ],
+                [
+                  0.16666666666666666,
+                  0.375
+                ]
+              ],
+              "upper_tail_upper_bound": 0.8208802431970741
+            },
+            "d6fab904ac966e12e71f4d334544993a6d6a75a9df1695811c230d0d162f50a9": {
+              "compatibility_p_upper_bound": 0.0007266205336801746,
+              "lower_tail_upper_bound": 0.0003633102668400873,
+              "nominal_conditional_table_likelihood": 1.531921884077724e-05,
+              "nominal_odds": 4.0,
+              "odds_intervals": [
+                [
+                  2.6666666666666665,
+                  6.0
+                ],
+                [
+                  2.6666666666666665,
+                  6.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.9999999296716572
+            }
+          },
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 4,
+      "case": "acd306776822dbb746b7cced0",
+      "condition": "S-",
+      "count_strata": [
+        {
+          "counts": [
+            5,
+            14,
+            3,
+            2
+          ],
+          "informative": true
+        },
+        {
+          "counts": [
+            5,
+            9,
+            7,
+            3
+          ],
+          "informative": true
+        }
+      ],
+      "family": "single-island-2",
+      "informative_starts": 2,
+      "literal_hard_legal": [
+        "b338f5007d0c4dc0ac36ecb7e8a92f08ae8c05e1f959ffbfc657177790459860",
+        "d6fab904ac966e12e71f4d334544993a6d6a75a9df1695811c230d0d162f50a9"
+      ],
+      "score_resource": "batch/scores/acd306776822dbb746b7cced0/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "correct"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "shared_constraints_and_margins_tied",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "b338f5007d0c4dc0ac36ecb7e8a92f08ae8c05e1f959ffbfc657177790459860",
+            "d6fab904ac966e12e71f4d334544993a6d6a75a9df1695811c230d0d162f50a9"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "b338f5007d0c4dc0ac36ecb7e8a92f08ae8c05e1f959ffbfc657177790459860",
+            "d6fab904ac966e12e71f4d334544993a6d6a75a9df1695811c230d0d162f50a9"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": null,
+            "reason": "calibrated_odds_overlap",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "b338f5007d0c4dc0ac36ecb7e8a92f08ae8c05e1f959ffbfc657177790459860",
+            "d6fab904ac966e12e71f4d334544993a6d6a75a9df1695811c230d0d162f50a9"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {
+            "b338f5007d0c4dc0ac36ecb7e8a92f08ae8c05e1f959ffbfc657177790459860": {
+              "compatibility_p_upper_bound": 0.1904255907333512,
+              "lower_tail_upper_bound": 1.0,
+              "nominal_conditional_table_likelihood": 4.782841157346798e-09,
+              "nominal_odds": 0.25,
+              "odds_intervals": [
+                [
+                  0.015625,
+                  4.0
+                ],
+                [
+                  0.015625,
+                  4.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.0952127953666756
+            },
+            "d6fab904ac966e12e71f4d334544993a6d6a75a9df1695811c230d0d162f50a9": {
+              "compatibility_p_upper_bound": 1.0,
+              "lower_tail_upper_bound": 0.9999999998821536,
+              "nominal_conditional_table_likelihood": 0.04455640563120184,
+              "nominal_odds": 4.0,
+              "odds_intervals": [
+                [
+                  0.25,
+                  64.0
+                ],
+                [
+                  0.25,
+                  64.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.9843530100328782
+            }
+          },
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 4,
+      "case": "a995c2d5c323054cbf1ccbb9f",
+      "condition": "B",
+      "count_strata": [
+        {
+          "counts": [
+            13,
+            5,
+            1,
+            5
+          ],
+          "informative": true
+        },
+        {
+          "counts": [
+            7,
+            1,
+            4,
+            12
+          ],
+          "informative": true
+        }
+      ],
+      "family": "single-island-2",
+      "informative_starts": 2,
+      "literal_hard_legal": [
+        "b338f5007d0c4dc0ac36ecb7e8a92f08ae8c05e1f959ffbfc657177790459860",
+        "d6fab904ac966e12e71f4d334544993a6d6a75a9df1695811c230d0d162f50a9"
+      ],
+      "score_resource": "batch/scores/a995c2d5c323054cbf1ccbb9f/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "evidence_unresolved"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "insufficient_informative_starts",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "48363218354bb9dcf082fe13cd83f57e00a53f84b084a006d428ca81124e0cf5",
+            "d5f3cd113b8ef853e1effa7506ff2f39af298a08ad957842c6bdfa8570700037"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "48363218354bb9dcf082fe13cd83f57e00a53f84b084a006d428ca81124e0cf5",
+            "d5f3cd113b8ef853e1effa7506ff2f39af298a08ad957842c6bdfa8570700037"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": null,
+            "reason": "insufficient_informative_starts",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "48363218354bb9dcf082fe13cd83f57e00a53f84b084a006d428ca81124e0cf5",
+            "d5f3cd113b8ef853e1effa7506ff2f39af298a08ad957842c6bdfa8570700037"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "48363218354bb9dcf082fe13cd83f57e00a53f84b084a006d428ca81124e0cf5",
+            "d5f3cd113b8ef853e1effa7506ff2f39af298a08ad957842c6bdfa8570700037"
+          ],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 2,
+      "case": "ad22622e02e15b93d814fcf90",
+      "condition": "E",
+      "count_strata": [],
+      "family": "single-island-2",
+      "informative_starts": 0,
+      "literal_hard_legal": [
+        "48363218354bb9dcf082fe13cd83f57e00a53f84b084a006d428ca81124e0cf5",
+        "d5f3cd113b8ef853e1effa7506ff2f39af298a08ad957842c6bdfa8570700037"
+      ],
+      "score_resource": "batch/scores/ad22622e02e15b93d814fcf90/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "evidence_unresolved"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": "48363218354bb9dcf082fe13cd83f57e00a53f84b084a006d428ca81124e0cf5",
+            "reason": "shared_pair_constraints",
+            "status": "hard_resolved"
+          },
+          "hard_legal": [
+            "48363218354bb9dcf082fe13cd83f57e00a53f84b084a006d428ca81124e0cf5"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "correct",
+          "soft_support": {},
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": "48363218354bb9dcf082fe13cd83f57e00a53f84b084a006d428ca81124e0cf5",
+            "reason": "shared_pair_constraints",
+            "status": "hard_resolved"
+          },
+          "hard_legal": [
+            "48363218354bb9dcf082fe13cd83f57e00a53f84b084a006d428ca81124e0cf5"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "correct",
+          "soft_support": {},
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 2,
+      "case": "a7dd33422fc8cf242e94b2d28",
+      "condition": "G",
+      "count_strata": [
+        {
+          "counts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "informative": false
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "informative": false
+        }
+      ],
+      "family": "single-island-2",
+      "informative_starts": 0,
+      "literal_hard_legal": [
+        "48363218354bb9dcf082fe13cd83f57e00a53f84b084a006d428ca81124e0cf5"
+      ],
+      "score_resource": "batch/scores/a7dd33422fc8cf242e94b2d28/resource.json",
+      "transition": [
+        "correct",
+        "correct"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "shared_constraints_and_margins_tied",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "207613a7a248c719034a07a9d1b398fc87fae97badb9afc45bc9682dd98985ee",
+            "95eb5b14a3a33c15deaeaf2f22b25f5405d907055ced54c6d2a0f86590434c7d"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "207613a7a248c719034a07a9d1b398fc87fae97badb9afc45bc9682dd98985ee",
+            "95eb5b14a3a33c15deaeaf2f22b25f5405d907055ced54c6d2a0f86590434c7d"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": "95eb5b14a3a33c15deaeaf2f22b25f5405d907055ced54c6d2a0f86590434c7d",
+            "reason": "unique_compatible_conditional_distribution",
+            "status": "statistical_preference"
+          },
+          "hard_legal": [
+            "207613a7a248c719034a07a9d1b398fc87fae97badb9afc45bc9682dd98985ee",
+            "95eb5b14a3a33c15deaeaf2f22b25f5405d907055ced54c6d2a0f86590434c7d"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": true,
+          "outcome": "correct",
+          "soft_support": {
+            "207613a7a248c719034a07a9d1b398fc87fae97badb9afc45bc9682dd98985ee": {
+              "compatibility_p_upper_bound": 0.00010138477132758983,
+              "lower_tail_upper_bound": 0.9999999965536807,
+              "nominal_conditional_table_likelihood": 1.5288633724243148e-06,
+              "nominal_odds": 0.25,
+              "odds_intervals": [
+                [
+                  0.16666666666666666,
+                  0.375
+                ],
+                [
+                  0.16666666666666666,
+                  0.375
+                ]
+              ],
+              "upper_tail_upper_bound": 5.0692385663794915e-05
+            },
+            "95eb5b14a3a33c15deaeaf2f22b25f5405d907055ced54c6d2a0f86590434c7d": {
+              "compatibility_p_upper_bound": 1.0,
+              "lower_tail_upper_bound": 0.9228737144298631,
+              "nominal_conditional_table_likelihood": 0.12424970122227595,
+              "nominal_odds": 4.0,
+              "odds_intervals": [
+                [
+                  2.6666666666666665,
+                  6.0
+                ],
+                [
+                  2.6666666666666665,
+                  6.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.6901803699921367
+            }
+          },
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 4,
+      "case": "abe3d6e09a9ab9fefb2fc10f8",
+      "condition": "S+",
+      "count_strata": [
+        {
+          "counts": [
+            4,
+            4,
+            2,
+            14
+          ],
+          "informative": true
+        },
+        {
+          "counts": [
+            9,
+            6,
+            2,
+            7
+          ],
+          "informative": true
+        }
+      ],
+      "family": "internal-rejoins-1",
+      "informative_starts": 2,
+      "literal_hard_legal": [
+        "207613a7a248c719034a07a9d1b398fc87fae97badb9afc45bc9682dd98985ee",
+        "95eb5b14a3a33c15deaeaf2f22b25f5405d907055ced54c6d2a0f86590434c7d"
+      ],
+      "score_resource": "batch/scores/abe3d6e09a9ab9fefb2fc10f8/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "correct"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "shared_constraints_and_margins_tied",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "207613a7a248c719034a07a9d1b398fc87fae97badb9afc45bc9682dd98985ee",
+            "95eb5b14a3a33c15deaeaf2f22b25f5405d907055ced54c6d2a0f86590434c7d"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "207613a7a248c719034a07a9d1b398fc87fae97badb9afc45bc9682dd98985ee",
+            "95eb5b14a3a33c15deaeaf2f22b25f5405d907055ced54c6d2a0f86590434c7d"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": "207613a7a248c719034a07a9d1b398fc87fae97badb9afc45bc9682dd98985ee",
+            "reason": "unique_compatible_conditional_distribution",
+            "status": "statistical_preference"
+          },
+          "hard_legal": [
+            "207613a7a248c719034a07a9d1b398fc87fae97badb9afc45bc9682dd98985ee",
+            "95eb5b14a3a33c15deaeaf2f22b25f5405d907055ced54c6d2a0f86590434c7d"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": true,
+          "outcome": "correct",
+          "soft_support": {
+            "207613a7a248c719034a07a9d1b398fc87fae97badb9afc45bc9682dd98985ee": {
+              "compatibility_p_upper_bound": 0.9531296781699423,
+              "lower_tail_upper_bound": 0.47656483908497116,
+              "nominal_conditional_table_likelihood": 0.07840050782298205,
+              "nominal_odds": 0.25,
+              "odds_intervals": [
+                [
+                  0.16666666666666666,
+                  0.375
+                ],
+                [
+                  0.16666666666666666,
+                  0.375
+                ]
+              ],
+              "upper_tail_upper_bound": 0.9782802802788184
+            },
+            "95eb5b14a3a33c15deaeaf2f22b25f5405d907055ced54c6d2a0f86590434c7d": {
+              "compatibility_p_upper_bound": 2.8204924779920463e-06,
+              "lower_tail_upper_bound": 1.4102462389960232e-06,
+              "nominal_conditional_table_likelihood": 2.0942408677990252e-08,
+              "nominal_odds": 4.0,
+              "odds_intervals": [
+                [
+                  2.6666666666666665,
+                  6.0
+                ],
+                [
+                  2.6666666666666665,
+                  6.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.9999999999845093
+            }
+          },
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 4,
+      "case": "a5f934802e2e07bafd5512b35",
+      "condition": "S-",
+      "count_strata": [
+        {
+          "counts": [
+            2,
+            7,
+            11,
+            4
+          ],
+          "informative": true
+        },
+        {
+          "counts": [
+            3,
+            12,
+            6,
+            3
+          ],
+          "informative": true
+        }
+      ],
+      "family": "internal-rejoins-1",
+      "informative_starts": 2,
+      "literal_hard_legal": [
+        "207613a7a248c719034a07a9d1b398fc87fae97badb9afc45bc9682dd98985ee",
+        "95eb5b14a3a33c15deaeaf2f22b25f5405d907055ced54c6d2a0f86590434c7d"
+      ],
+      "score_resource": "batch/scores/a5f934802e2e07bafd5512b35/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "correct"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "shared_constraints_and_margins_tied",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "207613a7a248c719034a07a9d1b398fc87fae97badb9afc45bc9682dd98985ee",
+            "95eb5b14a3a33c15deaeaf2f22b25f5405d907055ced54c6d2a0f86590434c7d"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "207613a7a248c719034a07a9d1b398fc87fae97badb9afc45bc9682dd98985ee",
+            "95eb5b14a3a33c15deaeaf2f22b25f5405d907055ced54c6d2a0f86590434c7d"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": null,
+            "reason": "calibrated_odds_overlap",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "207613a7a248c719034a07a9d1b398fc87fae97badb9afc45bc9682dd98985ee",
+            "95eb5b14a3a33c15deaeaf2f22b25f5405d907055ced54c6d2a0f86590434c7d"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {
+            "207613a7a248c719034a07a9d1b398fc87fae97badb9afc45bc9682dd98985ee": {
+              "compatibility_p_upper_bound": 0.904906808859374,
+              "lower_tail_upper_bound": 1.0,
+              "nominal_conditional_table_likelihood": 1.5288633724243148e-06,
+              "nominal_odds": 0.25,
+              "odds_intervals": [
+                [
+                  0.015625,
+                  4.0
+                ],
+                [
+                  0.015625,
+                  4.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.452453404429687
+            },
+            "95eb5b14a3a33c15deaeaf2f22b25f5405d907055ced54c6d2a0f86590434c7d": {
+              "compatibility_p_upper_bound": 1.0,
+              "lower_tail_upper_bound": 0.9999998846629611,
+              "nominal_conditional_table_likelihood": 0.12424970122227595,
+              "nominal_odds": 4.0,
+              "odds_intervals": [
+                [
+                  0.25,
+                  64.0
+                ],
+                [
+                  0.25,
+                  64.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.9998514837035796
+            }
+          },
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 4,
+      "case": "a4946f40d407de1721139d86d",
+      "condition": "B",
+      "count_strata": [
+        {
+          "counts": [
+            4,
+            4,
+            2,
+            14
+          ],
+          "informative": true
+        },
+        {
+          "counts": [
+            9,
+            6,
+            2,
+            7
+          ],
+          "informative": true
+        }
+      ],
+      "family": "internal-rejoins-1",
+      "informative_starts": 2,
+      "literal_hard_legal": [
+        "207613a7a248c719034a07a9d1b398fc87fae97badb9afc45bc9682dd98985ee",
+        "95eb5b14a3a33c15deaeaf2f22b25f5405d907055ced54c6d2a0f86590434c7d"
+      ],
+      "score_resource": "batch/scores/a4946f40d407de1721139d86d/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "evidence_unresolved"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "insufficient_informative_starts",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "c2d7a559ea4d3420732c383d93f5a84b85af9fcc678d215f7726bcfea79de4fd",
+            "c5cef2324a08395c65018e3c23b6510b0aab4cae86f2804680c06b2353b42825"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "c2d7a559ea4d3420732c383d93f5a84b85af9fcc678d215f7726bcfea79de4fd",
+            "c5cef2324a08395c65018e3c23b6510b0aab4cae86f2804680c06b2353b42825"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": null,
+            "reason": "insufficient_informative_starts",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "c2d7a559ea4d3420732c383d93f5a84b85af9fcc678d215f7726bcfea79de4fd",
+            "c5cef2324a08395c65018e3c23b6510b0aab4cae86f2804680c06b2353b42825"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "c2d7a559ea4d3420732c383d93f5a84b85af9fcc678d215f7726bcfea79de4fd",
+            "c5cef2324a08395c65018e3c23b6510b0aab4cae86f2804680c06b2353b42825"
+          ],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 2,
+      "case": "af356d7ecbe682521f4039fbc",
+      "condition": "E",
+      "count_strata": [],
+      "family": "internal-rejoins-1",
+      "informative_starts": 0,
+      "literal_hard_legal": [
+        "c2d7a559ea4d3420732c383d93f5a84b85af9fcc678d215f7726bcfea79de4fd",
+        "c5cef2324a08395c65018e3c23b6510b0aab4cae86f2804680c06b2353b42825"
+      ],
+      "score_resource": "batch/scores/af356d7ecbe682521f4039fbc/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "evidence_unresolved"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": "c5cef2324a08395c65018e3c23b6510b0aab4cae86f2804680c06b2353b42825",
+            "reason": "shared_pair_constraints",
+            "status": "hard_resolved"
+          },
+          "hard_legal": [
+            "c5cef2324a08395c65018e3c23b6510b0aab4cae86f2804680c06b2353b42825"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "correct",
+          "soft_support": {},
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": "c5cef2324a08395c65018e3c23b6510b0aab4cae86f2804680c06b2353b42825",
+            "reason": "shared_pair_constraints",
+            "status": "hard_resolved"
+          },
+          "hard_legal": [
+            "c5cef2324a08395c65018e3c23b6510b0aab4cae86f2804680c06b2353b42825"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "correct",
+          "soft_support": {},
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 2,
+      "case": "a1b33bed0c26ddcacb0b6443b",
+      "condition": "G",
+      "count_strata": [
+        {
+          "counts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "informative": false
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "informative": false
+        }
+      ],
+      "family": "internal-rejoins-1",
+      "informative_starts": 0,
+      "literal_hard_legal": [
+        "c5cef2324a08395c65018e3c23b6510b0aab4cae86f2804680c06b2353b42825"
+      ],
+      "score_resource": "batch/scores/a1b33bed0c26ddcacb0b6443b/resource.json",
+      "transition": [
+        "correct",
+        "correct"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "shared_constraints_and_margins_tied",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "56b2afaf220a1008d8d9085b76c0539c0ff07f38b5df97ad5bf130bd558dbf97",
+            "d44f10486bc0caee1172e1fde91429442bfb43915c37dd44a7ca9d8e26585cd8"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "56b2afaf220a1008d8d9085b76c0539c0ff07f38b5df97ad5bf130bd558dbf97",
+            "d44f10486bc0caee1172e1fde91429442bfb43915c37dd44a7ca9d8e26585cd8"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": "56b2afaf220a1008d8d9085b76c0539c0ff07f38b5df97ad5bf130bd558dbf97",
+            "reason": "unique_compatible_conditional_distribution",
+            "status": "statistical_preference"
+          },
+          "hard_legal": [
+            "56b2afaf220a1008d8d9085b76c0539c0ff07f38b5df97ad5bf130bd558dbf97",
+            "d44f10486bc0caee1172e1fde91429442bfb43915c37dd44a7ca9d8e26585cd8"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": true,
+          "outcome": "correct",
+          "soft_support": {
+            "56b2afaf220a1008d8d9085b76c0539c0ff07f38b5df97ad5bf130bd558dbf97": {
+              "compatibility_p_upper_bound": 0.8745705898690713,
+              "lower_tail_upper_bound": 0.43728529493453566,
+              "nominal_conditional_table_likelihood": 0.041949215045068114,
+              "nominal_odds": 4.0,
+              "odds_intervals": [
+                [
+                  2.6666666666666665,
+                  6.0
+                ],
+                [
+                  2.6666666666666665,
+                  6.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.9819714170406337
+            },
+            "d44f10486bc0caee1172e1fde91429442bfb43915c37dd44a7ca9d8e26585cd8": {
+              "compatibility_p_upper_bound": 0.010070692844492753,
+              "lower_tail_upper_bound": 0.9999970249992792,
+              "nominal_conditional_table_likelihood": 0.00016386412126979762,
+              "nominal_odds": 0.25,
+              "odds_intervals": [
+                [
+                  0.16666666666666666,
+                  0.375
+                ],
+                [
+                  0.16666666666666666,
+                  0.375
+                ]
+              ],
+              "upper_tail_upper_bound": 0.005035346422246376
+            }
+          },
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 4,
+      "case": "a14e16b350c2dbb5b6ac8c7ba",
+      "condition": "S+",
+      "count_strata": [
+        {
+          "counts": [
+            4,
+            6,
+            5,
+            9
+          ],
+          "informative": true
+        },
+        {
+          "counts": [
+            8,
+            7,
+            2,
+            7
+          ],
+          "informative": true
+        }
+      ],
+      "family": "internal-rejoins-2",
+      "informative_starts": 2,
+      "literal_hard_legal": [
+        "56b2afaf220a1008d8d9085b76c0539c0ff07f38b5df97ad5bf130bd558dbf97",
+        "d44f10486bc0caee1172e1fde91429442bfb43915c37dd44a7ca9d8e26585cd8"
+      ],
+      "score_resource": "batch/scores/a14e16b350c2dbb5b6ac8c7ba/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "correct"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "shared_constraints_and_margins_tied",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "56b2afaf220a1008d8d9085b76c0539c0ff07f38b5df97ad5bf130bd558dbf97",
+            "d44f10486bc0caee1172e1fde91429442bfb43915c37dd44a7ca9d8e26585cd8"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "56b2afaf220a1008d8d9085b76c0539c0ff07f38b5df97ad5bf130bd558dbf97",
+            "d44f10486bc0caee1172e1fde91429442bfb43915c37dd44a7ca9d8e26585cd8"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": "d44f10486bc0caee1172e1fde91429442bfb43915c37dd44a7ca9d8e26585cd8",
+            "reason": "unique_compatible_conditional_distribution",
+            "status": "statistical_preference"
+          },
+          "hard_legal": [
+            "56b2afaf220a1008d8d9085b76c0539c0ff07f38b5df97ad5bf130bd558dbf97",
+            "d44f10486bc0caee1172e1fde91429442bfb43915c37dd44a7ca9d8e26585cd8"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": true,
+          "outcome": "correct",
+          "soft_support": {
+            "56b2afaf220a1008d8d9085b76c0539c0ff07f38b5df97ad5bf130bd558dbf97": {
+              "compatibility_p_upper_bound": 1.4439766653543208e-05,
+              "lower_tail_upper_bound": 7.219883326771604e-06,
+              "nominal_conditional_table_likelihood": 9.43161620458408e-08,
+              "nominal_odds": 4.0,
+              "odds_intervals": [
+                [
+                  2.6666666666666665,
+                  6.0
+                ],
+                [
+                  2.6666666666666665,
+                  6.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.9999999998600904
+            },
+            "d44f10486bc0caee1172e1fde91429442bfb43915c37dd44a7ca9d8e26585cd8": {
+              "compatibility_p_upper_bound": 0.7748849960099079,
+              "lower_tail_upper_bound": 0.38744249800495395,
+              "nominal_conditional_table_likelihood": 0.04288166579943162,
+              "nominal_odds": 0.25,
+              "odds_intervals": [
+                [
+                  0.16666666666666666,
+                  0.375
+                ],
+                [
+                  0.16666666666666666,
+                  0.375
+                ]
+              ],
+              "upper_tail_upper_bound": 0.9863142190330714
+            }
+          },
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 4,
+      "case": "a8e21d47feb8389b9937ba8fc",
+      "condition": "S-",
+      "count_strata": [
+        {
+          "counts": [
+            1,
+            7,
+            5,
+            11
+          ],
+          "informative": true
+        },
+        {
+          "counts": [
+            1,
+            13,
+            7,
+            3
+          ],
+          "informative": true
+        }
+      ],
+      "family": "internal-rejoins-2",
+      "informative_starts": 2,
+      "literal_hard_legal": [
+        "56b2afaf220a1008d8d9085b76c0539c0ff07f38b5df97ad5bf130bd558dbf97",
+        "d44f10486bc0caee1172e1fde91429442bfb43915c37dd44a7ca9d8e26585cd8"
+      ],
+      "score_resource": "batch/scores/a8e21d47feb8389b9937ba8fc/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "correct"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "shared_constraints_and_margins_tied",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "56b2afaf220a1008d8d9085b76c0539c0ff07f38b5df97ad5bf130bd558dbf97",
+            "d44f10486bc0caee1172e1fde91429442bfb43915c37dd44a7ca9d8e26585cd8"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "56b2afaf220a1008d8d9085b76c0539c0ff07f38b5df97ad5bf130bd558dbf97",
+            "d44f10486bc0caee1172e1fde91429442bfb43915c37dd44a7ca9d8e26585cd8"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": null,
+            "reason": "calibrated_odds_overlap",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "56b2afaf220a1008d8d9085b76c0539c0ff07f38b5df97ad5bf130bd558dbf97",
+            "d44f10486bc0caee1172e1fde91429442bfb43915c37dd44a7ca9d8e26585cd8"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {
+            "56b2afaf220a1008d8d9085b76c0539c0ff07f38b5df97ad5bf130bd558dbf97": {
+              "compatibility_p_upper_bound": 1.0,
+              "lower_tail_upper_bound": 0.9999425782584482,
+              "nominal_conditional_table_likelihood": 0.041949215045068114,
+              "nominal_odds": 4.0,
+              "odds_intervals": [
+                [
+                  0.25,
+                  64.0
+                ],
+                [
+                  0.25,
+                  64.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.9999999786394828
+            },
+            "d44f10486bc0caee1172e1fde91429442bfb43915c37dd44a7ca9d8e26585cd8": {
+              "compatibility_p_upper_bound": 1.0,
+              "lower_tail_upper_bound": 0.9999999999999998,
+              "nominal_conditional_table_likelihood": 0.00016386412126979762,
+              "nominal_odds": 0.25,
+              "odds_intervals": [
+                [
+                  0.015625,
+                  4.0
+                ],
+                [
+                  0.015625,
+                  4.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.9252320588291234
+            }
+          },
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 4,
+      "case": "aae8009dd60f29e8748c61c27",
+      "condition": "B",
+      "count_strata": [
+        {
+          "counts": [
+            4,
+            6,
+            5,
+            9
+          ],
+          "informative": true
+        },
+        {
+          "counts": [
+            8,
+            7,
+            2,
+            7
+          ],
+          "informative": true
+        }
+      ],
+      "family": "internal-rejoins-2",
+      "informative_starts": 2,
+      "literal_hard_legal": [
+        "56b2afaf220a1008d8d9085b76c0539c0ff07f38b5df97ad5bf130bd558dbf97",
+        "d44f10486bc0caee1172e1fde91429442bfb43915c37dd44a7ca9d8e26585cd8"
+      ],
+      "score_resource": "batch/scores/aae8009dd60f29e8748c61c27/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "evidence_unresolved"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "insufficient_informative_starts",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "5737d6a68f38baeb04dd09d9203467c99f6d7fec31dd87eab392ecc38d8d6a16",
+            "df870bfe5f92a91889e137ceedc73bfe06a7190de5be339a970e867e219787d5"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "5737d6a68f38baeb04dd09d9203467c99f6d7fec31dd87eab392ecc38d8d6a16",
+            "df870bfe5f92a91889e137ceedc73bfe06a7190de5be339a970e867e219787d5"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": null,
+            "reason": "insufficient_informative_starts",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "5737d6a68f38baeb04dd09d9203467c99f6d7fec31dd87eab392ecc38d8d6a16",
+            "df870bfe5f92a91889e137ceedc73bfe06a7190de5be339a970e867e219787d5"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "5737d6a68f38baeb04dd09d9203467c99f6d7fec31dd87eab392ecc38d8d6a16",
+            "df870bfe5f92a91889e137ceedc73bfe06a7190de5be339a970e867e219787d5"
+          ],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 2,
+      "case": "ae402b49dfe33ec7c212ad765",
+      "condition": "E",
+      "count_strata": [],
+      "family": "internal-rejoins-2",
+      "informative_starts": 0,
+      "literal_hard_legal": [
+        "5737d6a68f38baeb04dd09d9203467c99f6d7fec31dd87eab392ecc38d8d6a16",
+        "df870bfe5f92a91889e137ceedc73bfe06a7190de5be339a970e867e219787d5"
+      ],
+      "score_resource": "batch/scores/ae402b49dfe33ec7c212ad765/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "evidence_unresolved"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": "5737d6a68f38baeb04dd09d9203467c99f6d7fec31dd87eab392ecc38d8d6a16",
+            "reason": "shared_pair_constraints",
+            "status": "hard_resolved"
+          },
+          "hard_legal": [
+            "5737d6a68f38baeb04dd09d9203467c99f6d7fec31dd87eab392ecc38d8d6a16"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "correct",
+          "soft_support": {},
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": "5737d6a68f38baeb04dd09d9203467c99f6d7fec31dd87eab392ecc38d8d6a16",
+            "reason": "shared_pair_constraints",
+            "status": "hard_resolved"
+          },
+          "hard_legal": [
+            "5737d6a68f38baeb04dd09d9203467c99f6d7fec31dd87eab392ecc38d8d6a16"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "correct",
+          "soft_support": {},
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 2,
+      "case": "a300201b13734a7dba9f184f6",
+      "condition": "G",
+      "count_strata": [
+        {
+          "counts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "informative": false
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "informative": false
+        }
+      ],
+      "family": "internal-rejoins-2",
+      "informative_starts": 0,
+      "literal_hard_legal": [
+        "5737d6a68f38baeb04dd09d9203467c99f6d7fec31dd87eab392ecc38d8d6a16"
+      ],
+      "score_resource": "batch/scores/a300201b13734a7dba9f184f6/resource.json",
+      "transition": [
+        "correct",
+        "correct"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "shared_constraints_and_margins_tied",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "01621bc0f2cc73f0a2ee91ac886618592ea940ffe2d1e038ebd12aa172014044",
+            "c0b770f867fe02e8b8cd91c40819f1a6418f53d05735897a54890e492ab229fc"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "01621bc0f2cc73f0a2ee91ac886618592ea940ffe2d1e038ebd12aa172014044",
+            "c0b770f867fe02e8b8cd91c40819f1a6418f53d05735897a54890e492ab229fc"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": "01621bc0f2cc73f0a2ee91ac886618592ea940ffe2d1e038ebd12aa172014044",
+            "reason": "unique_compatible_conditional_distribution",
+            "status": "statistical_preference"
+          },
+          "hard_legal": [
+            "01621bc0f2cc73f0a2ee91ac886618592ea940ffe2d1e038ebd12aa172014044",
+            "c0b770f867fe02e8b8cd91c40819f1a6418f53d05735897a54890e492ab229fc"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": true,
+          "outcome": "correct",
+          "soft_support": {
+            "01621bc0f2cc73f0a2ee91ac886618592ea940ffe2d1e038ebd12aa172014044": {
+              "compatibility_p_upper_bound": 1.0,
+              "lower_tail_upper_bound": 0.8545170850883389,
+              "nominal_conditional_table_likelihood": 0.1122453200631783,
+              "nominal_odds": 4.0,
+              "odds_intervals": [
+                [
+                  2.6666666666666665,
+                  6.0
+                ],
+                [
+                  2.6666666666666665,
+                  6.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.8184611718699567
+            },
+            "c0b770f867fe02e8b8cd91c40819f1a6418f53d05735897a54890e492ab229fc": {
+              "compatibility_p_upper_bound": 0.00013651651941420977,
+              "lower_tail_upper_bound": 0.9999999960723472,
+              "nominal_conditional_table_likelihood": 1.5010289529197928e-06,
+              "nominal_odds": 0.25,
+              "odds_intervals": [
+                [
+                  0.16666666666666666,
+                  0.375
+                ],
+                [
+                  0.16666666666666666,
+                  0.375
+                ]
+              ],
+              "upper_tail_upper_bound": 6.825825970710488e-05
+            }
+          },
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 4,
+      "case": "a46094c445ff01f1cfba83761",
+      "condition": "S+",
+      "count_strata": [
+        {
+          "counts": [
+            10,
+            4,
+            4,
+            6
+          ],
+          "informative": true
+        },
+        {
+          "counts": [
+            6,
+            3,
+            4,
+            11
+          ],
+          "informative": true
+        }
+      ],
+      "family": "repeated-occurrence-1",
+      "informative_starts": 2,
+      "literal_hard_legal": [
+        "01621bc0f2cc73f0a2ee91ac886618592ea940ffe2d1e038ebd12aa172014044",
+        "c0b770f867fe02e8b8cd91c40819f1a6418f53d05735897a54890e492ab229fc"
+      ],
+      "score_resource": "batch/scores/a46094c445ff01f1cfba83761/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "correct"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "shared_constraints_and_margins_tied",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "01621bc0f2cc73f0a2ee91ac886618592ea940ffe2d1e038ebd12aa172014044",
+            "c0b770f867fe02e8b8cd91c40819f1a6418f53d05735897a54890e492ab229fc"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "01621bc0f2cc73f0a2ee91ac886618592ea940ffe2d1e038ebd12aa172014044",
+            "c0b770f867fe02e8b8cd91c40819f1a6418f53d05735897a54890e492ab229fc"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": "c0b770f867fe02e8b8cd91c40819f1a6418f53d05735897a54890e492ab229fc",
+            "reason": "unique_compatible_conditional_distribution",
+            "status": "statistical_preference"
+          },
+          "hard_legal": [
+            "01621bc0f2cc73f0a2ee91ac886618592ea940ffe2d1e038ebd12aa172014044",
+            "c0b770f867fe02e8b8cd91c40819f1a6418f53d05735897a54890e492ab229fc"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": true,
+          "outcome": "correct",
+          "soft_support": {
+            "01621bc0f2cc73f0a2ee91ac886618592ea940ffe2d1e038ebd12aa172014044": {
+              "compatibility_p_upper_bound": 7.800727323647677e-09,
+              "lower_tail_upper_bound": 3.900363661823838e-09,
+              "nominal_conditional_table_likelihood": 3.11972370138779e-11,
+              "nominal_odds": 4.0,
+              "odds_intervals": [
+                [
+                  2.6666666666666665,
+                  6.0
+                ],
+                [
+                  2.6666666666666665,
+                  6.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.9999999999999949
+            },
+            "c0b770f867fe02e8b8cd91c40819f1a6418f53d05735897a54890e492ab229fc": {
+              "compatibility_p_upper_bound": 0.1956204336061061,
+              "lower_tail_upper_bound": 0.09781021680305305,
+              "nominal_conditional_table_likelihood": 0.011437724975492634,
+              "nominal_odds": 0.25,
+              "odds_intervals": [
+                [
+                  0.16666666666666666,
+                  0.375
+                ],
+                [
+                  0.16666666666666666,
+                  0.375
+                ]
+              ],
+              "upper_tail_upper_bound": 0.9994519121611651
+            }
+          },
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 4,
+      "case": "acc2b08d3a014591bc724a49c",
+      "condition": "S-",
+      "count_strata": [
+        {
+          "counts": [
+            1,
+            15,
+            6,
+            2
+          ],
+          "informative": true
+        },
+        {
+          "counts": [
+            2,
+            9,
+            10,
+            3
+          ],
+          "informative": true
+        }
+      ],
+      "family": "repeated-occurrence-1",
+      "informative_starts": 2,
+      "literal_hard_legal": [
+        "01621bc0f2cc73f0a2ee91ac886618592ea940ffe2d1e038ebd12aa172014044",
+        "c0b770f867fe02e8b8cd91c40819f1a6418f53d05735897a54890e492ab229fc"
+      ],
+      "score_resource": "batch/scores/acc2b08d3a014591bc724a49c/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "correct"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "shared_constraints_and_margins_tied",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "01621bc0f2cc73f0a2ee91ac886618592ea940ffe2d1e038ebd12aa172014044",
+            "c0b770f867fe02e8b8cd91c40819f1a6418f53d05735897a54890e492ab229fc"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "01621bc0f2cc73f0a2ee91ac886618592ea940ffe2d1e038ebd12aa172014044",
+            "c0b770f867fe02e8b8cd91c40819f1a6418f53d05735897a54890e492ab229fc"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": null,
+            "reason": "calibrated_odds_overlap",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "01621bc0f2cc73f0a2ee91ac886618592ea940ffe2d1e038ebd12aa172014044",
+            "c0b770f867fe02e8b8cd91c40819f1a6418f53d05735897a54890e492ab229fc"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {
+            "01621bc0f2cc73f0a2ee91ac886618592ea940ffe2d1e038ebd12aa172014044": {
+              "compatibility_p_upper_bound": 1.0,
+              "lower_tail_upper_bound": 0.99999982958981,
+              "nominal_conditional_table_likelihood": 0.1122453200631783,
+              "nominal_odds": 4.0,
+              "odds_intervals": [
+                [
+                  0.25,
+                  64.0
+                ],
+                [
+                  0.25,
+                  64.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.9999956082456746
+            },
+            "c0b770f867fe02e8b8cd91c40819f1a6418f53d05735897a54890e492ab229fc": {
+              "compatibility_p_upper_bound": 1.0,
+              "lower_tail_upper_bound": 1.0,
+              "nominal_conditional_table_likelihood": 1.5010289529197928e-06,
+              "nominal_odds": 0.25,
+              "odds_intervals": [
+                [
+                  0.015625,
+                  4.0
+                ],
+                [
+                  0.015625,
+                  4.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.5950054561773309
+            }
+          },
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 4,
+      "case": "a4d911e29edcf8a05415eaf69",
+      "condition": "B",
+      "count_strata": [
+        {
+          "counts": [
+            10,
+            4,
+            4,
+            6
+          ],
+          "informative": true
+        },
+        {
+          "counts": [
+            6,
+            3,
+            4,
+            11
+          ],
+          "informative": true
+        }
+      ],
+      "family": "repeated-occurrence-1",
+      "informative_starts": 2,
+      "literal_hard_legal": [
+        "01621bc0f2cc73f0a2ee91ac886618592ea940ffe2d1e038ebd12aa172014044",
+        "c0b770f867fe02e8b8cd91c40819f1a6418f53d05735897a54890e492ab229fc"
+      ],
+      "score_resource": "batch/scores/a4d911e29edcf8a05415eaf69/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "evidence_unresolved"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "insufficient_informative_starts",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "5fd12ae220e91e339591e3c7099ae168381717de94f7839b8112285deacb20c4",
+            "658cb55f40cc8792639fc0a7047cac154748cb1bc9b3eab8ed7d476f42da8fe5"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "5fd12ae220e91e339591e3c7099ae168381717de94f7839b8112285deacb20c4",
+            "658cb55f40cc8792639fc0a7047cac154748cb1bc9b3eab8ed7d476f42da8fe5"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": null,
+            "reason": "insufficient_informative_starts",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "5fd12ae220e91e339591e3c7099ae168381717de94f7839b8112285deacb20c4",
+            "658cb55f40cc8792639fc0a7047cac154748cb1bc9b3eab8ed7d476f42da8fe5"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "5fd12ae220e91e339591e3c7099ae168381717de94f7839b8112285deacb20c4",
+            "658cb55f40cc8792639fc0a7047cac154748cb1bc9b3eab8ed7d476f42da8fe5"
+          ],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 2,
+      "case": "a44d22c305757842f4c67395d",
+      "condition": "E",
+      "count_strata": [],
+      "family": "repeated-occurrence-1",
+      "informative_starts": 0,
+      "literal_hard_legal": [
+        "5fd12ae220e91e339591e3c7099ae168381717de94f7839b8112285deacb20c4",
+        "658cb55f40cc8792639fc0a7047cac154748cb1bc9b3eab8ed7d476f42da8fe5"
+      ],
+      "score_resource": "batch/scores/a44d22c305757842f4c67395d/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "evidence_unresolved"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": "5fd12ae220e91e339591e3c7099ae168381717de94f7839b8112285deacb20c4",
+            "reason": "shared_pair_constraints",
+            "status": "hard_resolved"
+          },
+          "hard_legal": [
+            "5fd12ae220e91e339591e3c7099ae168381717de94f7839b8112285deacb20c4"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "correct",
+          "soft_support": {},
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": "5fd12ae220e91e339591e3c7099ae168381717de94f7839b8112285deacb20c4",
+            "reason": "shared_pair_constraints",
+            "status": "hard_resolved"
+          },
+          "hard_legal": [
+            "5fd12ae220e91e339591e3c7099ae168381717de94f7839b8112285deacb20c4"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "correct",
+          "soft_support": {},
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 2,
+      "case": "ad898056fa39b22aa2635eac2",
+      "condition": "G",
+      "count_strata": [
+        {
+          "counts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "informative": false
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "informative": false
+        }
+      ],
+      "family": "repeated-occurrence-1",
+      "informative_starts": 0,
+      "literal_hard_legal": [
+        "5fd12ae220e91e339591e3c7099ae168381717de94f7839b8112285deacb20c4"
+      ],
+      "score_resource": "batch/scores/ad898056fa39b22aa2635eac2/resource.json",
+      "transition": [
+        "correct",
+        "correct"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "shared_constraints_and_margins_tied",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "148c824f7ddf802e82d1a0b6eb83a98652393a4c715b6d039541a466f4302d74",
+            "952be3ada8c8528d78104ad81307a68a019e6ab4bfab8f33928422bdffe5179d"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "148c824f7ddf802e82d1a0b6eb83a98652393a4c715b6d039541a466f4302d74",
+            "952be3ada8c8528d78104ad81307a68a019e6ab4bfab8f33928422bdffe5179d"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": "148c824f7ddf802e82d1a0b6eb83a98652393a4c715b6d039541a466f4302d74",
+            "reason": "unique_compatible_conditional_distribution",
+            "status": "statistical_preference"
+          },
+          "hard_legal": [
+            "148c824f7ddf802e82d1a0b6eb83a98652393a4c715b6d039541a466f4302d74",
+            "952be3ada8c8528d78104ad81307a68a019e6ab4bfab8f33928422bdffe5179d"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": true,
+          "outcome": "correct",
+          "soft_support": {
+            "148c824f7ddf802e82d1a0b6eb83a98652393a4c715b6d039541a466f4302d74": {
+              "compatibility_p_upper_bound": 0.30813079667745213,
+              "lower_tail_upper_bound": 0.9985666048442667,
+              "nominal_conditional_table_likelihood": 0.024739755782340573,
+              "nominal_odds": 4.0,
+              "odds_intervals": [
+                [
+                  2.6666666666666665,
+                  6.0
+                ],
+                [
+                  2.6666666666666665,
+                  6.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.15406539833872607
+            },
+            "952be3ada8c8528d78104ad81307a68a019e6ab4bfab8f33928422bdffe5179d": {
+              "compatibility_p_upper_bound": 7.47552840760741e-08,
+              "lower_tail_upper_bound": 0.9999999999998971,
+              "nominal_conditional_table_likelihood": 4.6443092530980784e-10,
+              "nominal_odds": 0.25,
+              "odds_intervals": [
+                [
+                  0.16666666666666666,
+                  0.375
+                ],
+                [
+                  0.16666666666666666,
+                  0.375
+                ]
+              ],
+              "upper_tail_upper_bound": 3.737764203803705e-08
+            }
+          },
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 4,
+      "case": "a706c1919e4a5a2c0e98e86c2",
+      "condition": "S+",
+      "count_strata": [
+        {
+          "counts": [
+            12,
+            5,
+            1,
+            6
+          ],
+          "informative": true
+        },
+        {
+          "counts": [
+            7,
+            3,
+            1,
+            13
+          ],
+          "informative": true
+        }
+      ],
+      "family": "repeated-occurrence-2",
+      "informative_starts": 2,
+      "literal_hard_legal": [
+        "148c824f7ddf802e82d1a0b6eb83a98652393a4c715b6d039541a466f4302d74",
+        "952be3ada8c8528d78104ad81307a68a019e6ab4bfab8f33928422bdffe5179d"
+      ],
+      "score_resource": "batch/scores/a706c1919e4a5a2c0e98e86c2/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "correct"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "shared_constraints_and_margins_tied",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "148c824f7ddf802e82d1a0b6eb83a98652393a4c715b6d039541a466f4302d74",
+            "952be3ada8c8528d78104ad81307a68a019e6ab4bfab8f33928422bdffe5179d"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "148c824f7ddf802e82d1a0b6eb83a98652393a4c715b6d039541a466f4302d74",
+            "952be3ada8c8528d78104ad81307a68a019e6ab4bfab8f33928422bdffe5179d"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": "952be3ada8c8528d78104ad81307a68a019e6ab4bfab8f33928422bdffe5179d",
+            "reason": "unique_compatible_conditional_distribution",
+            "status": "statistical_preference"
+          },
+          "hard_legal": [
+            "148c824f7ddf802e82d1a0b6eb83a98652393a4c715b6d039541a466f4302d74",
+            "952be3ada8c8528d78104ad81307a68a019e6ab4bfab8f33928422bdffe5179d"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": true,
+          "outcome": "correct",
+          "soft_support": {
+            "148c824f7ddf802e82d1a0b6eb83a98652393a4c715b6d039541a466f4302d74": {
+              "compatibility_p_upper_bound": 0.0026888768262892976,
+              "lower_tail_upper_bound": 0.0013444384131446488,
+              "nominal_conditional_table_likelihood": 7.267295726406282e-05,
+              "nominal_odds": 4.0,
+              "odds_intervals": [
+                [
+                  2.6666666666666665,
+                  6.0
+                ],
+                [
+                  2.6666666666666665,
+                  6.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.9999994091957456
+            },
+            "952be3ada8c8528d78104ad81307a68a019e6ab4bfab8f33928422bdffe5179d": {
+              "compatibility_p_upper_bound": 1.0,
+              "lower_tail_upper_bound": 0.9034689943585754,
+              "nominal_conditional_table_likelihood": 0.12121964923096926,
+              "nominal_odds": 0.25,
+              "odds_intervals": [
+                [
+                  0.16666666666666666,
+                  0.375
+                ],
+                [
+                  0.16666666666666666,
+                  0.375
+                ]
+              ],
+              "upper_tail_upper_bound": 0.7306144054610928
+            }
+          },
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 4,
+      "case": "a1478fba7cba419e79e860412",
+      "condition": "S-",
+      "count_strata": [
+        {
+          "counts": [
+            4,
+            15,
+            2,
+            3
+          ],
+          "informative": true
+        },
+        {
+          "counts": [
+            3,
+            7,
+            9,
+            5
+          ],
+          "informative": true
+        }
+      ],
+      "family": "repeated-occurrence-2",
+      "informative_starts": 2,
+      "literal_hard_legal": [
+        "148c824f7ddf802e82d1a0b6eb83a98652393a4c715b6d039541a466f4302d74",
+        "952be3ada8c8528d78104ad81307a68a019e6ab4bfab8f33928422bdffe5179d"
+      ],
+      "score_resource": "batch/scores/a1478fba7cba419e79e860412/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "correct"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "shared_constraints_and_margins_tied",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "148c824f7ddf802e82d1a0b6eb83a98652393a4c715b6d039541a466f4302d74",
+            "952be3ada8c8528d78104ad81307a68a019e6ab4bfab8f33928422bdffe5179d"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "148c824f7ddf802e82d1a0b6eb83a98652393a4c715b6d039541a466f4302d74",
+            "952be3ada8c8528d78104ad81307a68a019e6ab4bfab8f33928422bdffe5179d"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": null,
+            "reason": "calibrated_odds_overlap",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "148c824f7ddf802e82d1a0b6eb83a98652393a4c715b6d039541a466f4302d74",
+            "952be3ada8c8528d78104ad81307a68a019e6ab4bfab8f33928422bdffe5179d"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {
+            "148c824f7ddf802e82d1a0b6eb83a98652393a4c715b6d039541a466f4302d74": {
+              "compatibility_p_upper_bound": 1.0,
+              "lower_tail_upper_bound": 0.9999999999904677,
+              "nominal_conditional_table_likelihood": 0.024739755782340573,
+              "nominal_odds": 4.0,
+              "odds_intervals": [
+                [
+                  0.25,
+                  64.0
+                ],
+                [
+                  0.25,
+                  64.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.9729108545502534
+            },
+            "952be3ada8c8528d78104ad81307a68a019e6ab4bfab8f33928422bdffe5179d": {
+              "compatibility_p_upper_bound": 0.10569740245155401,
+              "lower_tail_upper_bound": 0.9999999999999999,
+              "nominal_conditional_table_likelihood": 4.6443092530980784e-10,
+              "nominal_odds": 0.25,
+              "odds_intervals": [
+                [
+                  0.015625,
+                  4.0
+                ],
+                [
+                  0.015625,
+                  4.0
+                ]
+              ],
+              "upper_tail_upper_bound": 0.052848701225777006
+            }
+          },
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 4,
+      "case": "ab9dff089d1376e153c02fc65",
+      "condition": "B",
+      "count_strata": [
+        {
+          "counts": [
+            12,
+            5,
+            1,
+            6
+          ],
+          "informative": true
+        },
+        {
+          "counts": [
+            7,
+            3,
+            1,
+            13
+          ],
+          "informative": true
+        }
+      ],
+      "family": "repeated-occurrence-2",
+      "informative_starts": 2,
+      "literal_hard_legal": [
+        "148c824f7ddf802e82d1a0b6eb83a98652393a4c715b6d039541a466f4302d74",
+        "952be3ada8c8528d78104ad81307a68a019e6ab4bfab8f33928422bdffe5179d"
+      ],
+      "score_resource": "batch/scores/ab9dff089d1376e153c02fc65/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "evidence_unresolved"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": null,
+            "reason": "insufficient_informative_starts",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "11e794775a33e250be7145b5e3bc38dba7f1fd18bc4029f3ee5f13545a6fe50d",
+            "a467926e941946597f06e98e6e885d99008ad10da55da78af5688c5863fa64ad"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "11e794775a33e250be7145b5e3bc38dba7f1fd18bc4029f3ee5f13545a6fe50d",
+            "a467926e941946597f06e98e6e885d99008ad10da55da78af5688c5863fa64ad"
+          ],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": null,
+            "reason": "insufficient_informative_starts",
+            "status": "evidence_unresolved"
+          },
+          "hard_legal": [
+            "11e794775a33e250be7145b5e3bc38dba7f1fd18bc4029f3ee5f13545a6fe50d",
+            "a467926e941946597f06e98e6e885d99008ad10da55da78af5688c5863fa64ad"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "evidence_unresolved",
+          "soft_support": {},
+          "soft_unassessed": [
+            "11e794775a33e250be7145b5e3bc38dba7f1fd18bc4029f3ee5f13545a6fe50d",
+            "a467926e941946597f06e98e6e885d99008ad10da55da78af5688c5863fa64ad"
+          ],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 2,
+      "case": "a93b8a4b1e7152d9b88e8d6ec",
+      "condition": "E",
+      "count_strata": [],
+      "family": "repeated-occurrence-2",
+      "informative_starts": 0,
+      "literal_hard_legal": [
+        "11e794775a33e250be7145b5e3bc38dba7f1fd18bc4029f3ee5f13545a6fe50d",
+        "a467926e941946597f06e98e6e885d99008ad10da55da78af5688c5863fa64ad"
+      ],
+      "score_resource": "batch/scores/a93b8a4b1e7152d9b88e8d6ec/resource.json",
+      "transition": [
+        "evidence_unresolved",
+        "evidence_unresolved"
+      ]
+    },
+    {
+      "arms": {
+        "C": {
+          "decision": {
+            "candidate": "11e794775a33e250be7145b5e3bc38dba7f1fd18bc4029f3ee5f13545a6fe50d",
+            "reason": "shared_pair_constraints",
+            "status": "hard_resolved"
+          },
+          "hard_legal": [
+            "11e794775a33e250be7145b5e3bc38dba7f1fd18bc4029f3ee5f13545a6fe50d"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "correct",
+          "soft_support": {},
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        },
+        "D": {
+          "decision": {
+            "candidate": "11e794775a33e250be7145b5e3bc38dba7f1fd18bc4029f3ee5f13545a6fe50d",
+            "reason": "shared_pair_constraints",
+            "status": "hard_resolved"
+          },
+          "hard_legal": [
+            "11e794775a33e250be7145b5e3bc38dba7f1fd18bc4029f3ee5f13545a6fe50d"
+          ],
+          "hard_unassessed": [],
+          "odds_separated": false,
+          "outcome": "correct",
+          "soft_support": {},
+          "soft_unassessed": [],
+          "unassessed_ids": []
+        }
+      },
+      "candidate_count": 2,
+      "case": "a0ff384f1ee03b7dc6bd15a13",
+      "condition": "G",
+      "count_strata": [
+        {
+          "counts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "informative": false
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "informative": false
+        }
+      ],
+      "family": "repeated-occurrence-2",
+      "informative_starts": 0,
+      "literal_hard_legal": [
+        "11e794775a33e250be7145b5e3bc38dba7f1fd18bc4029f3ee5f13545a6fe50d"
+      ],
+      "score_resource": "batch/scores/a0ff384f1ee03b7dc6bd15a13/resource.json",
+      "transition": [
+        "correct",
+        "correct"
+      ]
+    }
+  ],
+  "conclusion": "mechanism_threshold_met",
+  "conditions": {
+    "B": {
+      "denominator": 6,
+      "transitions": {
+        "evidence_unresolved→evidence_unresolved": 6
+      }
+    },
+    "E": {
+      "denominator": 6,
+      "transitions": {
+        "evidence_unresolved→evidence_unresolved": 6
+      }
+    },
+    "G": {
+      "denominator": 6,
+      "transitions": {
+        "correct→correct": 6
+      }
+    },
+    "S+": {
+      "denominator": 6,
+      "transitions": {
+        "evidence_unresolved→correct": 5,
+        "evidence_unresolved→evidence_unresolved": 1
+      }
+    },
+    "S-": {
+      "denominator": 6,
+      "transitions": {
+        "evidence_unresolved→correct": 6
+      }
+    }
+  },
+  "decision_coverage": {
+    "C": {
+      "decisions": 6,
+      "denominator": 30
+    },
+    "D": {
+      "decisions": 17,
+      "denominator": 30
+    }
+  },
+  "families": {
+    "internal-rejoins-1": {
+      "correct_gain_in_s": true,
+      "denominator": 5,
+      "s_correct": {
+        "C": 0,
+        "D": 2
+      }
+    },
+    "internal-rejoins-2": {
+      "correct_gain_in_s": true,
+      "denominator": 5,
+      "s_correct": {
+        "C": 0,
+        "D": 2
+      }
+    },
+    "repeated-occurrence-1": {
+      "correct_gain_in_s": true,
+      "denominator": 5,
+      "s_correct": {
+        "C": 0,
+        "D": 2
+      }
+    },
+    "repeated-occurrence-2": {
+      "correct_gain_in_s": true,
+      "denominator": 5,
+      "s_correct": {
+        "C": 0,
+        "D": 2
+      }
+    },
+    "single-island-1": {
+      "correct_gain_in_s": true,
+      "denominator": 5,
+      "s_correct": {
+        "C": 0,
+        "D": 1
+      }
+    },
+    "single-island-2": {
+      "correct_gain_in_s": true,
+      "denominator": 5,
+      "s_correct": {
+        "C": 0,
+        "D": 2
+      }
+    }
+  },
+  "freeze_sha256": "490ec7a1ced7e2e6490e0ddd97c444d589e522492da73ca45f5eb4c5d80b6300",
+  "gates": {
+    "equivalents_unresolved": true,
+    "geometry_correct": true,
+    "no_new_misjudgment": true,
+    "s_families": true,
+    "s_net_correct": true
+  },
+  "median_d_over_c_peak": 1.0,
+  "median_d_over_c_wall": 0.9995883215494115,
+  "new_misjudgments": 0,
+  "outcomes": {
+    "C": {
+      "correct": 6,
+      "evidence_unresolved": 24
+    },
+    "D": {
+      "correct": 17,
+      "evidence_unresolved": 13
+    }
+  },
+  "planned_cases": 30,
+  "prediction_jobs": 180,
+  "prediction_stage_ns": 197412698944,
+  "quality_matched_cases": 19,
+  "quality_matched_pairs": 57,
+  "s_correct_net_gain": 11,
+  "s_denominator": 12,
+  "s_families_with_gain": 6,
+  "score_jobs": 30,
+  "score_stage_ns": 9442732660,
+  "seal_sha256": "91ea6bbabd0f988cb3d180b8e91073af2477cd6833962bc66459d7aa72dede77",
+  "stop_reason": null,
+  "transitions": {
+    "correct→correct": 6,
+    "evidence_unresolved→correct": 11,
+    "evidence_unresolved→evidence_unresolved": 13
+  }
+}

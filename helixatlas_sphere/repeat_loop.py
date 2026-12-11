@@ -48,12 +48,12 @@ def _validate_constraint(constraint: dict) -> None:
                 raise ValidationError("span bounds must be positive inclusive integers")
 
 
-def _read_views(pairs: dict, k: int) -> tuple[dict, dict]:
+def _read_views(pairs: dict, k: int, *, extend_shared: bool = True) -> tuple[dict, dict]:
     queries = {literal for pair in pairs.values() for read in pair
                for literal in (read.sequence, reverse_complement(read.sequence))}
     views = {
-        "+": _replay_view(pairs, k, "", queries),
-        "-": _replay_view(pairs, k, "12", queries),
+        "+": _replay_view(pairs, k, "", queries, extend_shared=extend_shared),
+        "-": _replay_view(pairs, k, "12", queries, extend_shared=extend_shared),
     }
     sources = {}
     for strand, view in views.items():
