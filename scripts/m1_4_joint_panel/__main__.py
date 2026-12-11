@@ -1,6 +1,8 @@
 """Materialize, verify, predict, seal and independently score the issue #172 panel."""
 
 import argparse
+from hashlib import sha256
+import json
 import os
 from pathlib import Path
 import shutil
@@ -11,19 +13,31 @@ from scripts.m1_4_small_batch.protocol import (
 )
 
 from .ledger import summarize
-from .protocol import CONDITIONS, CONTRACT, CONTRACT_PATH, FAMILIES, TARGET_CASES, code_identity, file_inventory
-from .supervision import build, cgroup_parent, measure, probe
+from .protocol import (
+    CONDITIONS, CONTRACT, CONTRACT_PATH, FAMILIES, TARGET_CASES, code_identity, file_inventory, object_digest,
+)
+from .supervision import RAW_STREAMS, build, cgroup_parent, measure, probe
 
 TOTAL_NS = CONTRACT["total_seconds"] * 10**9
 SCORE_SECONDS = CONTRACT["score_seconds"]
 PREDICTION_SECONDS = CONTRACT["prediction_seconds"]
+JOB_FILES = (*RAW_STREAMS, "resource.json")
+SEAL_SCHEMA = "helixatlas-172-seal-v2"
 
 
-def freeze(batch, commit):
+def freeze(batch, commit, anonymity=None):
     identity = code_identity(commit)
+    key = None
+    if anonymity is not None:
+        original = read_json(anonymity)
+        if original["domain"] != CONTRACT["structure_domain"]:
+            raise ValueError("anonymity file does not use the frozen structure domain")
+        key = bytes.fromhex(original["key_hex"])
+        if len(key) != 32:
+            raise ValueError("anonymous key must have 32 bytes")
     fresh_batch(batch)
     from .generation import generate
-    generate(batch)
+    generate(batch, key=key)
     environment = build(batch, commit)
     inventory = file_inventory(batch)
     for name in inventory:
@@ -52,10 +66,12 @@ def frozen(batch):
 def sealed(batch):
     manifest, dispatch = frozen(batch)
     seal = read_json(batch / "seal.json")
-    if (seal["schema"] != "helixatlas-172-seal-v1" or seal["freeze_sha256"] != digest(batch / "freeze.json")
-            or seal["prediction_inventory"] != tree(batch / "predictions")
-            or seal["prediction_jobs"] != len(_prediction_jobs(batch))
-            or seal["prediction_jobs"] > CONTRACT["max_predictions"]):
+    output = batch / "predictions"
+    inventory = tree(output)
+    schedule = _checked_schedule(output, dispatch, inventory)
+    if (seal["schema"] != SEAL_SCHEMA or seal["freeze_sha256"] != digest(batch / "freeze.json")
+            or seal["prediction_inventory"] != inventory or seal["prediction_jobs"] != schedule["prediction_jobs"]
+            or seal["stop"] != schedule["stop"]):
         raise ValueError("prediction seal mismatch")
     review_receipt(batch / "predictions" / "admission.json", "freeze", seal["freeze_sha256"],
                    earliest=manifest["utc"])
@@ -118,13 +134,65 @@ def _jobs_for_case(batch, case, round_number=1):
     return {arm: batch / "predictions" / str(round_number) / case / arm for arm in ("C", "D")}
 
 
-def _prediction_jobs(batch):
-    return sorted((batch / "predictions").glob("[123]/a*/[CD]/resource.json"))
+def _resource_receipt(job, hashes):
+    path = job / "resource.json"
+    data = path.read_bytes()
+    if sha256(data).hexdigest() != hashes["resource.json"]:
+        raise ValueError(f"prediction resource receipt mismatch: {path}")
+    row = json.loads(data)
+    _, case, arm = job.parts[-3:]
+    if (row["mode"], row["case"], row["arm"]) != ("predict", case, arm):
+        raise ValueError(f"prediction resource identity mismatch: {path}")
+    if row["raw_sha256"] != {name: hashes[name] for name in RAW_STREAMS}:
+        raise ValueError(f"prediction stream receipt mismatch: {job}")
+    return row
+
+
+def _finish_job(job, row):
+    hashes = {}
+    for name in JOB_FILES:
+        path = job / name
+        if path.is_symlink() or not path.is_file():
+            raise ValueError(f"missing or non-regular prediction artifact: {path}")
+        hashes[name] = digest(path)
+    if _resource_receipt(job, hashes) != row:
+        raise ValueError(f"prediction resource receipt differs from completed job: {job}")
+    return hashes
+
+
+def _checked_schedule(output, dispatch, inventory):
+    data = (output / "schedule.json").read_bytes()
+    if sha256(data).hexdigest() != inventory.get("schedule.json"):
+        raise ValueError("prediction schedule digest mismatch")
+    schedule = json.loads(data)
+    jobs = schedule["job_artifacts"]
+    expected_order = [f"{number}/{case}/{arm}"
+                      for number, order in enumerate(CONTRACT["prediction_orders"], 1)
+                      for case in dispatch for arm in order]
+    count = schedule["prediction_jobs"]
+    if (type(count) is not int or not 0 <= count <= len(expected_order) or not isinstance(jobs, dict)
+            or count != len(jobs) or set(jobs) != set(expected_order[:count])
+            or (count < len(expected_order) and not schedule["stop"])):
+        raise ValueError("prediction job schedule is incomplete or inconsistent")
+    expected_files = {f"{job}/{name}" for job in jobs for name in (*JOB_FILES, "start.json")}
+    actual_files = {name for name in inventory if name.split("/", 1)[0] in {"1", "2", "3"}}
+    if actual_files != expected_files:
+        raise ValueError(f"prediction job file inventory mismatch: {sorted(actual_files ^ expected_files)}")
+    for job in expected_order[:count]:
+        hashes = {name: inventory[f"{job}/{name}"] for name in JOB_FILES}
+        if not isinstance(jobs[job], dict) or set(jobs[job]) != set(JOB_FILES):
+            raise ValueError(f"invalid prediction completion entry: {job}")
+        for name in JOB_FILES:
+            if hashes[name] != jobs[job][name]:
+                raise ValueError(f"prediction completion digest mismatch: {job}/{name}")
+        _resource_receipt(output / job, hashes)
+    return schedule
 
 
 def _decision_fingerprint(row):
-    return {key: row[key] for key in ("decision", "hard_legal", "hard_unassessed", "soft_support",
-                                     "soft_unassessed", "association")}
+    fields = ("decision", "hard_legal", "hard_unassessed", "soft_support", "soft_unassessed",
+              "association", "sources", "calibration", "alpha")
+    return {key: row[key] for key in fields} | {"common_sha256": object_digest(row["common"])}
 
 
 def predict(batch, admission):
@@ -140,7 +208,7 @@ def predict(batch, admission):
     shutil.copyfile(claim, output / "stage-start.json")
     shutil.copyfile(admission, output / "admission.json")
     shutil.copytree(probe_path, output / "preflight")
-    jobs, stop, equivalent_quality = 0, None, []
+    jobs, stop, equivalent_quality = {}, None, []
     first = {}
     for round_number, order in enumerate(CONTRACT["prediction_orders"], 1):
         for case in dispatch:
@@ -154,7 +222,13 @@ def predict(batch, admission):
                     break
                 row = measure(paths[arm], batch / "runtime", batch / "predict-app", bindings,
                               manifest["supervision"], parent, "predict", case, arm, PREDICTION_SECONDS, expected)
-                jobs += 1
+                job = paths[arm].relative_to(output).as_posix()
+                try:
+                    jobs[job] = _finish_job(paths[arm], row)
+                except (ValueError, OSError, TypeError, KeyError) as error:
+                    _failure(output, "prediction_artifact_mismatch", case=case, round=round_number,
+                             arm=arm, error=str(error))
+                    raise
                 resources[arm] = row
                 if row["status"] in {"preflight_failure", "malformed_receipt"}:
                     stop = _failure(output, row["status"], case=case, round=round_number, arm=arm,
@@ -162,13 +236,25 @@ def predict(batch, admission):
                     break
                 if row["status"] == "completed":
                     try:
-                        report = read_json(paths[arm] / "stdout")
+                        data = (paths[arm] / "stdout").read_bytes()
+                        if sha256(data).hexdigest() != jobs[job]["stdout"]:
+                            raise ValueError("prediction stdout changed after completion")
+                        report = json.loads(data)
                         if report["case"] != case or report["arm"] != arm:
                             raise ValueError("incorrect worker dispatch")
+                        fingerprint = _decision_fingerprint(report)
                         reports[arm] = report
                         if round_number == 1:
-                            first[case, arm] = _decision_fingerprint(report)
-                    except (ValueError, KeyError, TypeError) as error:
+                            first[case, arm] = fingerprint
+                        elif (baseline := first.get((case, arm))) is not None and fingerprint != baseline:
+                            stop = _failure(output, "repeat_functional_receipt_diverged", case=case,
+                                            round=round_number, arm=arm, first_job=f"1/{case}/{arm}",
+                                            repeat_job=job, differences={
+                                                key: {"first": baseline[key], "repeat": value}
+                                                for key, value in fingerprint.items() if value != baseline[key]
+                                            })
+                            break
+                    except (ValueError, OSError, KeyError, TypeError) as error:
                         stop = _failure(output, "malformed_receipt", case=case, round=round_number,
                                         arm=arm, error=str(error))
                         break
@@ -182,19 +268,24 @@ def predict(batch, admission):
                     stop = _failure(output, "shared_hard_evidence_diverged", case=case, round=round_number)
                     break
                 equivalent_quality.append(dict(case=case, round=round_number,
-                    matched_functional_receipts=all(_decision_fingerprint(r) == first.get((case, a))
-                                                    for a, r in reports.items()),
+                    matched_functional_receipts=all((case, arm) in first for arm in reports),
                     wall_ns={a: r["wall_ns"] for a, r in resources.items()},
                     memory_peak_bytes={a: r["memory_peak_bytes"] for a, r in resources.items()}))
         if stop:
             break
-    write_json(output / "schedule.json", {"planned_first": CONTRACT["first_predictions"],
-                                          "planned_total": CONTRACT["max_predictions"],
-                                          "prediction_jobs": jobs, "stop": stop,
-                                          "resource_pairs": equivalent_quality})
-    inventory = tree(output)
-    write_json(batch / "seal.json", dict(schema="helixatlas-172-seal-v1", utc=utc(), freeze_sha256=freeze_sha,
-                                       prediction_inventory=inventory, prediction_jobs=jobs,
+    schedule = {"planned_first": CONTRACT["first_predictions"], "planned_total": CONTRACT["max_predictions"],
+                "prediction_jobs": len(jobs), "job_artifacts": jobs, "stop": stop,
+                "resource_pairs": equivalent_quality}
+    write_json(output / "schedule.json", schedule)
+    try:
+        inventory = tree(output)
+        if _checked_schedule(output, dispatch, inventory) != schedule:
+            raise ValueError("prediction schedule changed before seal")
+    except (ValueError, OSError, TypeError, KeyError) as error:
+        _failure(output, "seal_mismatch", error=str(error))
+        raise
+    write_json(batch / "seal.json", dict(schema=SEAL_SCHEMA, utc=utc(), freeze_sha256=freeze_sha,
+                                       prediction_inventory=inventory, prediction_jobs=len(jobs),
                                        prediction_stage_ns=time.monotonic_ns() - start, stop=stop))
 
 
@@ -237,18 +328,20 @@ def score(batch, admission):
         raise
     seal_sha = digest(batch / "seal.json")
     receipt = review_receipt(admission, "seal", seal_sha, earliest=seal["utc"])
-    parent = _probe(batch, manifest, batch / "preflight-score")
+    # A protocol stop only needs ledger accounting, with no score workers to preflight.
+    stop = seal["stop"] if seal["stop"] and seal["stop"]["reason"] != "total_wall_budget" else None
+    preflight = batch / "preflight-score"
+    parent = _probe(batch, manifest, preflight) if stop is None else None
     claim = _stage_claim(batch, "score", receipt)
     start = time.monotonic_ns()
     output = batch / "scores"
     output.mkdir()
     shutil.copyfile(claim, output / "stage-start.json")
     shutil.copyfile(admission, output / "admission.json")
-    shutil.copytree(batch / "preflight-score", output / "preflight")
+    if parent is not None:
+        shutil.copytree(preflight, output / "preflight")
     planned = read_json(batch / "private" / "generation.json")
     rows, jobs = [], 0
-    # An observable protocol failure during prediction stops formal expansion.
-    stop = seal["stop"] if seal["stop"] and seal["stop"]["reason"] != "total_wall_budget" else None
     for family in planned["families"]:
         for condition in CONDITIONS:
             case = family["cases"][condition]
@@ -309,6 +402,7 @@ def main():
         command.add_argument("batch", type=Path)
         if name == "freeze":
             command.add_argument("commit")
+            command.add_argument("--reuse-anonymity", type=Path)
         elif name == "verify":
             command.add_argument("stage", choices=("freeze", "seal"))
         elif name in {"predict", "score"}:
@@ -318,7 +412,7 @@ def main():
     args = parser.parse_args()
     batch = args.batch.resolve()
     if args.command == "freeze":
-        freeze(batch, args.commit)
+        freeze(batch, args.commit, args.reuse_anonymity)
     elif args.command == "verify":
         if args.stage == "freeze":
             frozen(batch)

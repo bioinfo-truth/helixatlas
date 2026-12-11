@@ -1,5 +1,6 @@
 """Regression checks on independently seeded #172 development data."""
 
+from contextlib import ExitStack
 from copy import deepcopy
 from fractions import Fraction
 import json
@@ -15,7 +16,8 @@ from scripts.m1_4_joint_panel.generation import generate
 from scripts.m1_4_joint_panel.ledger import summarize
 from scripts.m1_4_joint_panel.protocol import CONDITIONS, FAMILIES
 from scripts.m1_4_joint_panel.scoring import score_case
-from scripts.m1_4_joint_panel.__main__ import _empty_arms, _stage_claim, sealed
+from scripts.m1_4_joint_panel import __main__ as panel_run
+from scripts.m1_4_joint_panel.__main__ import _empty_arms, _stage_claim
 from scripts.m1_4_small_batch.protocol import digest, read_json, tree, utc, write_json
 
 
@@ -107,28 +109,6 @@ class JointPanelTests(unittest.TestCase):
         self.assertEqual(report["transitions"], {"not_executed→not_executed": 30})
         self.assertEqual(report["conclusion"], "not_run")
 
-    def test_prediction_seal_rejects_altered_worker_receipt(self):
-        with tempfile.TemporaryDirectory() as directory:
-            root = Path(directory)
-            output = root / "predictions"
-            output.mkdir()
-            write_json(root / "freeze.json", {"fixture": "development"})
-            frozen_digest = digest(root / "freeze.json")
-            admitted = utc()
-            write_json(output / "admission.json", {
-                "stage": "freeze", "subject_sha256": frozen_digest, "utc": admitted,
-                "reviewer": "fixture reviewer", "native_result_ref": "development fixture", "admitted": True,
-            })
-            write_json(root / "seal.json", {
-                "schema": "helixatlas-172-seal-v1", "freeze_sha256": frozen_digest,
-                "prediction_inventory": tree(output), "prediction_jobs": 0,
-            })
-            with patch("scripts.m1_4_joint_panel.__main__.frozen", return_value=({"utc": admitted}, [])):
-                self.assertEqual(sealed(root)[2]["prediction_jobs"], 0)
-                write_json(output / "tampered.json", {"extra": True})
-                with self.assertRaisesRegex(ValueError, "seal mismatch"):
-                    sealed(root)
-
     def test_stage_claim_is_host_scoped(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -142,6 +122,179 @@ class JointPanelTests(unittest.TestCase):
                 self.assertTrue(claim.is_file())
                 with self.assertRaises(FileExistsError):
                     _stage_claim(root / "b", "predict", {})
+
+
+class JointPanelScheduleTests(unittest.TestCase):
+    """Development-only filesystem fixtures exercising the real schedule and score gates."""
+
+    def setUp(self):
+        self.fixture = self.enterContext(ExitStack())
+        self.reset_fixture()
+
+    def reset_fixture(self):
+        self.fixture.close()
+        self.root = Path(self.fixture.enter_context(tempfile.TemporaryDirectory()))
+        self.output = self.root / "predictions"
+        self.dispatch = [f"a{index:024x}" for index in range(30)]
+        self.calls = []
+        self.missing_on_repeat = set()
+        self.first_resource_limit = False
+        self.utc = utc()
+        write_json(self.root / "freeze.json", {"fixture": "development"})
+        self.admission = self.receipt("freeze")
+        self.fixture.enter_context(patch.object(panel_run, "frozen", return_value=(
+            {"utc": self.utc, "inventory": {}, "supervision": {}}, self.dispatch)))
+        self.fixture.enter_context(patch.object(panel_run, "_predict_bindings", return_value=({}, {})))
+        self.fixture.enter_context(patch.object(panel_run, "_probe", side_effect=self.probe))
+        self.fixture.enter_context(patch.object(panel_run, "_stage_claim", return_value=self.admission))
+        self.fixture.enter_context(patch.object(panel_run, "measure", side_effect=self.worker))
+
+    def receipt(self, stage):
+        path = self.root / f"{stage}-admission.json"
+        write_json(path, {"stage": stage, "subject_sha256": digest(self.root / f"{stage}.json"),
+                          "utc": utc(), "reviewer": "fixture reviewer",
+                          "native_result_ref": "development fixture", "admitted": True})
+        return path
+
+    def probe(self, _batch, _manifest, out):
+        out.mkdir()
+        return self.root
+
+    def worker(self, job, _runtime, _app, _bindings, _environment, _parent, mode, case, arm,
+               _seconds, _expected):
+        self.assertEqual(mode, "predict", "no score worker should start")
+        round_number = int(job.parts[-3])
+        self.calls.append((round_number, case, arm))
+        legal = ["a"] if (round_number, case) in self.missing_on_repeat else ["a", "b"]
+        job.mkdir()
+        write_json(job / "start.json", {"fixture": True})
+        limited = self.first_resource_limit and self.calls == [(1, self.dispatch[0], "C")]
+        if limited:
+            (job / "stdout").touch()
+        else:
+            write_json(job / "stdout", {
+                "case": case, "arm": arm, "alpha": .05, "calibration": {},
+                "sources": {"common_receipt_sha256": "".join(legal)},
+                "decision": {"status": "evidence_unresolved", "candidate": None},
+                "hard_legal": legal, "hard_unassessed": [], "soft_unassessed": [],
+                "soft_support": {}, "association": {}, "common": {"retained": legal},
+            })
+        (job / "stderr").touch()
+        row = {"mode": mode, "case": case, "arm": arm, "wall_ns": 1, "memory_peak_bytes": 1,
+               "status": "resource_unresolved" if limited else "completed",
+               "raw_sha256": {name: digest(job / name) for name in panel_run.RAW_STREAMS}}
+        write_json(job / "resource.json", row)
+        return row
+
+    def planned_truth(self):
+        private = self.root / "private"
+        (private / "cases").mkdir(parents=True)
+        families = []
+        for index, (grammar, replicate) in enumerate(FAMILIES):
+            cases = dict(zip(CONDITIONS, self.dispatch[index*5:(index+1)*5]))
+            families.append({"family": f"{grammar}-{replicate}", "cases": cases})
+            for case in cases.values():
+                write_json(private / "cases" / f"{case}.json", {"catalog": {"a": {}, "b": {}}})
+        write_json(private / "generation.json", {"families": families})
+
+    def test_both_repeat_arms_would_drop_same_hard_candidate(self):
+        case = self.dispatch[0]
+        self.missing_on_repeat.add((2, case))
+        panel_run.predict(self.root, self.admission)
+        _, _, seal = panel_run.sealed(self.root)
+        self.assertEqual(len(self.calls), 61)
+        self.assertEqual(self.calls[60:], [(2, case, "D")])
+        failure = read_json(self.output / "first-counterexample.json")
+        self.assertEqual(failure, seal["stop"])
+        self.assertEqual(failure["reason"], "repeat_functional_receipt_diverged")
+        self.assertEqual(failure["differences"]["hard_legal"], {"first": ["a", "b"], "repeat": ["a"]})
+        self.assertEqual(failure["first_job"], f"1/{case}/D")
+        self.assertEqual(failure["repeat_job"], f"2/{case}/D")
+
+        self.planned_truth()
+        panel_run.score(self.root, self.receipt("seal"))
+        report = read_json(self.root / "scores/ledger.json")
+        self.assertFalse((self.root / "preflight-score").exists())
+        self.assertEqual(len(self.calls), 61)
+        self.assertEqual(report["score_jobs"], 0)
+        self.assertEqual(report["conclusion"], "evidence_insufficient")
+        self.assertEqual(report["planned_cases"], 30)
+        self.assertEqual(report["s_denominator"], 12)
+        self.assertEqual(report["transitions"], {"not_executed→not_executed": 30})
+        self.assertTrue(all(arm["hard_unassessed"] == ["a", "b"]
+                            for row in report["cases"] for arm in row["arms"].values()))
+
+    def test_limit_without_first_functional_receipt_does_not_create_matched_pair(self):
+        self.first_resource_limit = True
+        panel_run.predict(self.root, self.admission)
+        _, _, seal = panel_run.sealed(self.root)
+        self.assertIsNone(seal["stop"])
+        self.assertEqual(seal["prediction_jobs"], 180)
+        schedule = read_json(self.output / "schedule.json")
+        self.assertFalse(any(row["matched_functional_receipts"] for row in schedule["resource_pairs"]
+                             if row["case"] == self.dispatch[0]))
+
+    def damage(self, name, action):
+        path = self.output / "1" / self.dispatch[0] / "C" / name
+        if action == "changed":
+            path.write_bytes(path.read_bytes() + b" ")
+        else:
+            path.unlink()
+
+    def assert_score_rejected(self, admission):
+        with self.assertRaises((ValueError, OSError)):
+            panel_run.score(self.root, admission)
+        self.assertFalse((self.root / "scores").exists())
+        ledger = read_json(self.root / "seal-mismatch-ledger.json")
+        self.assertEqual(ledger["conclusion"], "evidence_insufficient")
+        self.assertEqual(len(ledger["cases"]), 30)
+        self.assertEqual(ledger["score_jobs"], 0)
+
+    def test_changed_or_missing_job_artifact_before_seal(self):
+        for name in panel_run.JOB_FILES:
+            for action in ("changed", "missing"):
+                with self.subTest(name=name, action=action):
+                    self.reset_fixture()
+                    self.dispatch[:] = self.dispatch[:1]
+
+                    def mutate_before_inventory(output):
+                        self.damage(name, action)
+                        return tree(output)
+
+                    with patch.object(panel_run, "tree", side_effect=mutate_before_inventory):
+                        with self.assertRaisesRegex(ValueError, r"(completion digest|job file inventory) mismatch"):
+                            panel_run.predict(self.root, self.admission)
+                    self.assertEqual(
+                        read_json(self.output / "first-counterexample.json")["reason"], "seal_mismatch")
+                    self.assertFalse((self.root / "seal.json").exists())
+                    self.assert_score_rejected(self.admission)
+
+    def test_changed_or_missing_job_artifact_after_seal(self):
+        self.dispatch[:] = self.dispatch[:1]
+        panel_run.predict(self.root, self.admission)
+        _, _, seal = panel_run.sealed(self.root)
+        self.assertEqual(seal["prediction_jobs"], 6)
+        admission = self.receipt("seal")
+        for name in panel_run.JOB_FILES:
+            path = self.output / "1" / self.dispatch[0] / "C" / name
+            original = path.read_bytes()
+            for action in ("changed", "missing"):
+                with self.subTest(name=name, action=action):
+                    self.damage(name, action)
+                    with self.assertRaisesRegex(ValueError, r"(completion digest|job file inventory) mismatch"):
+                        panel_run.sealed(self.root)
+                    self.assert_score_rejected(admission)
+                    path.write_bytes(original)
+        panel_run.sealed(self.root)
+
+    def test_altered_stream_cannot_match_completed_worker_resource_receipt(self):
+        case = self.dispatch[0]
+        job = self.output / "1" / case / "C"
+        job.parent.mkdir(parents=True)
+        row = self.worker(job, None, None, {}, {}, None, "predict", case, "C", 8, {})
+        self.damage("stdout", "changed")
+        with self.assertRaisesRegex(ValueError, "stream receipt mismatch"):
+            panel_run._finish_job(job, row)
 
 
 if __name__ == "__main__":

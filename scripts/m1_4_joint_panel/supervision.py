@@ -17,6 +17,7 @@ from scripts.m1_4_small_batch.protocol import digest, git, read_json, utc, write
 from .protocol import CONTRACT, CONTRACT_PATH, PACKAGE
 
 MEMORY = CONTRACT["memory_bytes"]
+RAW_STREAMS = ("stdout", "stderr")
 CGROUP = Path("/sys/fs/cgroup")
 PREDICT_FILES = ["helixatlas_sphere/" + name for name in (*PREDICTOR_FILES, "cross_region_joint.py")]
 SCORE_FILES = [
@@ -140,6 +141,8 @@ def measure(out, runtime, app, bindings, environment, parent, mode, case, arm, s
                wall_limit_seconds=seconds, memory_limit_bytes=MEMORY, memory_peak_bytes=None,
                exit_status=None, limit=None, error=None)
     write_json(out / "start.json", row)
+    for name in RAW_STREAMS:
+        (out / name).touch(exist_ok=False)
     cpu = min(os.sched_getaffinity(0))
     row["cpu"] = cpu
     try:
@@ -152,7 +155,7 @@ def measure(out, runtime, app, bindings, environment, parent, mode, case, arm, s
         if digest(binary) != environment["bwrap_sha256"]:
             raise ValueError("Bubblewrap differs from the frozen executable")
         with worker_cgroup(parent) as cgroup, tempfile.TemporaryFile() as policy, \
-                (out / "stdout").open("xb") as stdout, (out / "stderr").open("xb") as stderr:
+                (out / "stdout").open("r+b") as stdout, (out / "stderr").open("r+b") as stderr:
             row["cgroup"] = str(cgroup)
             _bpf(policy)
             if file_digest(policy, "sha256").hexdigest() != environment["seccomp_sha256"]:
@@ -215,9 +218,10 @@ def measure(out, runtime, app, bindings, environment, parent, mode, case, arm, s
         row["limit"] = "wall_clock"
     if row["limit"]:
         row["status"] = "resource_unresolved"
-    row.update(utc_finished=utc(), raw_sha256={name: digest(out / name) for name in ("stdout", "stderr")
-                                             if (out / name).is_file()})
+    row.update(utc_finished=utc(), raw_sha256={name: digest(out / name) for name in RAW_STREAMS})
     write_json(out / "resource.json", row)
+    with (out / "resource.json").open("rb") as resource:
+        os.fsync(resource.fileno())
     _sync_dir(out)
     return row
 
