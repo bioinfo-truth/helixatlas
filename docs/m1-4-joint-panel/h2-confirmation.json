@@ -1,0 +1,391 @@
+{
+  "schema": "helixatlas-h2-confirmation-draft-v1",
+  "status": "draft_pending_pi",
+  "execution_authorized": false,
+  "protocol_id": "174/h2-v1",
+  "issue": "https://github.com/bioinfo-truth/helixatlas/issues/174",
+  "baseline": "71dba61980e43241e5d705b98ff9b9e01e3f5d0f",
+  "inherit_contract": {
+    "path": "scripts/m1_4_joint_panel/contract.json",
+    "protocol": "169/g0-v1",
+    "reuse_keys": [
+      "grammars", "attempts", "start_layers", "factor_grid", "interactions", "contexts",
+      "calibration_bounds", "controls_per_geometry", "control_attempts", "max_control_molecules_per_start",
+      "alpha", "minimum_informative_starts", "max_candidates", "max_window_assignments", "prediction_orders"
+    ]
+  },
+  "scope": {
+    "k": 31,
+    "mate_length_bp": 150,
+    "orientation": "FR",
+    "span_bp_inclusive": [180, 500],
+    "sampling_capacity": "unlimited",
+    "catalog": "all_x_from_0_to_m_inclusive",
+    "difference_d_vs_c": "conditional_cross_region_joint_decision_vs_registered_c",
+    "common_baseline": {
+      "predictor": "helixatlas_sphere/cross_region_joint.py",
+      "c_joint_flag": false,
+      "d_joint_flag": true,
+      "c_current_multiple_hard_legal": "evidence_unresolved",
+      "allowed_to_both": [
+        "oriented_paths_and_all_legal_pair_placements", "real_fr_and_span", "seed_connectivity",
+        "local_coverage_flow_morphology_and_existing_decisions", "complete_candidate_catalog_unlimited_slots",
+        "registered_structural_marginals", "observed_single_side_marginal_counts_by_start",
+        "public_allowed_rate_grid", "independent_certificate_scope_digest_starts_and_interaction_bounds"
+      ],
+      "restricted_from_both": ["case_truth", "condition_label", "selected_case_sampling_rates", "private_rate_inventory", "control_literal_sources"],
+      "example_unmatched_sampling_margin": {"batch": "batch-a", "start": "cross-b", "side": "first_row", "S+": "32/95", "S-": "1/4"},
+      "required_pre_pi_baseline_receipt": ["existing_rule_input", "scope", "precedence", "code_location", "shared_integration_if_applicable"],
+      "applicable_existing_marginal_rule_action": "reuse_unchanged_in_shared_path_with_d_joint_only_on_remaining_unresolved",
+      "pause_if_shared_integration_needs_changed_execution": true,
+      "pause_if_equivalent_joint_already_shared": true
+    }
+  },
+  "design": {
+    "grammars": ["single-island", "internal-rejoins", "repeated-occurrence"],
+    "families_per_batch_grammar": 10,
+    "families_per_batch": 30,
+    "families_total": 60,
+    "cases_per_family": 6,
+    "cases_per_condition": 60,
+    "cases_per_batch_grammar": 60,
+    "cases_per_batch": 180,
+    "cases_total": 360,
+    "primary_cases_per_batch": 60,
+    "primary_cases_total": 120,
+    "s_depth_schedule_per_start": [24, 27, 30, 24, 27, 30, 24, 27, 30, 24],
+    "mother_attempts_max_per_family": 20,
+    "admission": {
+      "slot_order": ["batch_id_as_listed", "grammar_as_listed", "family_index_ascending"],
+      "steps": [
+        {"step": "target_local_admission", "selection": "first_intrinsic_pass_with_seven_distinct_blocks_and_no_fixed_history_block_geometry_or_lineage_match", "can_retry_history_collision": true},
+        {"step": "all_target_cross_slot_check", "check_keys": ["complete_block", "geometry", "source_family"], "collision": "stop_both_batches"},
+        {"step": "control_selection_then_collision_check", "selection": "first_intrinsic_pass_in_attempt_order_per_slot_and_control_index", "compare_to": ["fixed_history", "all_targets_both_batches", "previously_selected_controls"], "check_keys": ["complete_block", "source_family"], "geometry_equality_to_own_target_required": true, "can_retry_collision_after_selection": false, "collision": "stop_both_batches"},
+        {"step": "target_sampling", "requires": "both_batches_targets_and_controls_distinct_by_registered_keys"}
+      ],
+      "shortfall": "stop_both_batches_without_replacement",
+      "reject_after_target_sampling_for_selection": false
+    },
+    "historical_structure_inventory": {
+      "schema": "helixatlas-h2-history-inventory-v1",
+      "status": "pending_controlled_files_and_independent_receipt",
+      "keys": ["canonical_complete_block_sha256", "orientation_invariant_geometry_sha256", "source_family_id"],
+      "structure_rng_version": "helixatlas-163/v1",
+      "source_manifest_fields": ["source_id", "execution_commit", "generator_version", "domain_and_use", "coverage", "record_counts", "source_archive_and_file_sha256", "rows"],
+      "row_fields": ["domain_and_use", "grammar", "replicate_if_applicable", "attempt", "role", "admission_status", "source_family_id", "complete_block_sha256", "geometry_sha256", "repeat_occurrences"],
+      "unmaterialized_attempt_fields": ["domain_and_use", "grammar", "replicate_if_applicable", "attempt", "role", "rejection_reason"],
+      "row_order": ["domain_and_use", "grammar", "replicate", "attempt", "role", "source_family_id"],
+      "replicate_sort_value_if_missing": 0,
+      "aggregate_source_order": "source_id_ascending",
+      "serialization": "utf8_sorted_object_keys_compact_json_no_trailing_newline",
+      "controlled_archive_required_files": {
+        "issue-163-formal": ["freeze.json", "private/generation.json", "referenced_target_and_used_control_files"],
+        "issue-172-frozen_sources": ["freeze.json", "private/generation.json", "private/anonymity.json", "anonymous/<case>/<case>.json", "private/controls/<family>/geometry.json", "private/controls/<family>/<index>/structure.json"],
+        "issue-172-formal_additional": ["seal.json", "native_admission_receipts"]
+      },
+      "include_all_used_targets_controls_and_registered_alternates": true,
+      "sources": [
+        {
+          "id": "issue-163-formal",
+          "execution_commit": "961085398bef988b1d16338febf881133368a8d7",
+          "domain": "registered-public-small-batch",
+          "coverage": {"grammar": "all_three", "fixed_attempt_range": [1, 20], "accepted_families_anchor": 3, "reconcile_controlled_inventory": true},
+          "public_anchor": {"path": "docs/m1-4-small-batch-results.md", "freeze_sha256": "e0d7f9243f56a62d82dd4016ddda43667c64e45f6ecdb0563b8436cbb44f91c1"},
+          "source_manifest_sha256": null
+        },
+        {
+          "id": "issue-163-regression",
+          "execution_commit": "961085398bef988b1d16338febf881133368a8d7",
+          "domain": "development-probe-v1",
+          "coverage": {"grammar": "all_three", "fixed_attempt_range": [1, 20], "reconcile_actual_fixture_sources": true},
+          "public_anchor": {"path": "tests/test_m1_4_small_batch.py"},
+          "source_manifest_sha256": null
+        },
+        {
+          "id": "issue-169-development",
+          "execution_commit": "8ec28b8517206a2a7e6d2f20bd789ab43e22f82a",
+          "domain": "issue-169-public-development-v1",
+          "coverage": {"grammar": "all_three_for_holdout_keys", "fixed_attempt_range": [1, 20], "actual_development_grammar": "single-island", "reconcile_actual_fixture_and_control_sources": true},
+          "public_anchor": {"path": "scripts/m1_4_joint_development.py"},
+          "source_manifest_sha256": null
+        },
+        {
+          "id": "issue-172-regression",
+          "execution_commit": "71dba61980e43241e5d705b98ff9b9e01e3f5d0f",
+          "domain": "issue-172/development/regression-v1",
+          "domain_suffixes": ["target/<replicate>", "control/<replicate>/<index>"],
+          "coverage": {"grammar": "all_three", "replicates": [1, 2], "reconcile_actual_targets_controls_and_attempts": true},
+          "public_anchor": {"path": "tests/test_m1_4_joint_panel.py"},
+          "source_manifest_sha256": null
+        },
+        {
+          "id": "issue-172-first-freeze",
+          "execution_commit": "48e2e69a677f3084ca6c88cd7014af67b9016624",
+          "domain": "issue-172/169-g0-v1",
+          "coverage": {"published_families": 6, "published_controls": 12, "reconcile_controlled_inventory": true},
+          "public_anchor": {"path": "docs/m1-4-joint-panel/development-evidence/input-audit.json", "freeze_sha256": "f9603e3db992ae544e2eae04b09392269076dd2c9baddaa76278fd60029ccb3f"},
+          "source_manifest_sha256": null
+        },
+        {
+          "id": "issue-172-refreeze",
+          "execution_commit": "d4851c2dccfd5d1f4e591c71ab3c22d8f711f985",
+          "domain": "issue-172/169-g0-v1",
+          "coverage": {"published_families": 6, "published_controls": 12, "reconcile_controlled_inventory_and_refreeze_lineage": true},
+          "public_anchor": {"path": "docs/m1-4-joint-panel/development-evidence/refreeze-input-audit.json", "freeze_sha256": "490ec7a1ced7e2e6490e0ddd97c444d589e522492da73ca45f5eb4c5d80b6300"},
+          "source_manifest_sha256": null
+        },
+        {
+          "id": "issue-172-formal",
+          "execution_commit": "d4851c2dccfd5d1f4e591c71ab3c22d8f711f985",
+          "domain": "issue-172/169-g0-v1",
+          "coverage": {"published_families": 6, "published_controls": 12, "reconcile_controlled_inventory_and_refreeze_lineage": true},
+          "public_anchor": {"path": "docs/m1-4-joint-panel/formal-evidence/score-ledger.json", "freeze_sha256": "490ec7a1ced7e2e6490e0ddd97c444d589e522492da73ca45f5eb4c5d80b6300", "seal_sha256": "91ea6bbabd0f988cb3d180b8e91073af2477cd6833962bc66459d7aa72dede77"},
+          "source_manifest_sha256": null
+        },
+        {
+          "id": "further-issue-172-development-and-h2-fixtures",
+          "coverage": "all_remaining_used_fixtures_through_execution_commit_or_independently_signed_zero_item_declaration",
+          "execution_commit": null,
+          "domains": null,
+          "source_manifest_sha256": null
+        }
+      ],
+      "aggregate_manifest_sha256": null,
+      "independent_receipt": null,
+      "required_receipt_bindings": ["per_source_manifest_sha256", "aggregate_manifest_sha256", "coverage_and_archive_reconciliation", "reviewer", "native_result_ref"],
+      "missing_source_provenance_manifest_or_admission": "stop_and_archive_h2_preparation_and_issue_172_evidence_as_evidence_insufficient"
+    },
+    "batches": [
+      {
+        "id": "batch-a",
+        "random_root": "issue-174/h2-v1/batch-a",
+        "mother_letters": "legacy_uniform_independent",
+        "row_weights": [["1", "2/3"], ["2/3", "3/2"]],
+        "column_weights": [["3/2", "1"], ["1", "2/3"]],
+        "s_minus_interactions": ["up", "down"]
+      },
+      {
+        "id": "batch-b",
+        "random_root": "issue-174/h2-v1/batch-b",
+        "mother_letters": "independently_shuffle_cyclic_balanced_segments",
+        "row_weights": [["3/2", "1"], ["1", "2/3"]],
+        "column_weights": [["2/3", "3/2"], ["3/2", "2/3"]],
+        "s_minus_interactions": ["down", "up"]
+      }
+    ],
+    "conditions": [
+      {"id": "S+", "m": 3, "origins_x": [2], "context": "narrow", "interactions": ["unit", "unit"]},
+      {"id": "S-", "m": 3, "origins_x": [1], "context": "narrow", "interactions_from_batch": true},
+      {"id": "B", "m": 3, "origins_x": [2, 1], "context": "wide", "alias_interaction": "alias", "shares_observations_with": "S+"},
+      {"id": "E", "m": 1, "origins_x": [0, 1], "context": "narrow", "uses_legacy_fixture": true},
+      {"id": "L", "m": 3, "origin_x_by_family_index_parity": {"odd": 2, "even": 1}, "context": "narrow", "interactions": ["unit", "unit"], "cross_molecules_per_start": 1,
+        "seed": {"start": "named_grid.left", "phase": "AX", "phase_index": 0, "copy": 0, "physical_molecules": 1, "mate_builder": "_mates", "fragment_id_before_shuffle": 0},
+        "fragment_order_before_shuffle": ["left", "cross-a", "cross-b"],
+        "private_stream_labels": ["case-L", "molecules-L", "order-L"]},
+      {"id": "G", "m": 1, "origins_x": [1], "context": "narrow", "uses_legacy_fixture": true}
+    ]
+  },
+  "isolation": {
+    "generation_domain_template": "<root>/<source_seed_hex>/<purpose>",
+    "source_seed_bits_per_batch": 256,
+    "source_seed_commitment": "sha256_of_seed_bytes_after_history_admission_before_materialization",
+    "target_domain_suffix": "target/<j>",
+    "count_domain_suffix": "count/<j>",
+    "control_domain_suffix": "control/<j>/<i>",
+    "control_attempt_formula": "100 * accepted_mother_attempt + control_attempt",
+    "anonymous_key_bits_per_batch": 256,
+    "confirmation_record": {
+      "id_source": "one_authorized_confirmation_id_in_persistent_pi_approval_registry",
+      "initial_bindings": ["pi_approval_ref", "configuration_sha256", "execution_commit", "dependency_lock_sha256", "batch_roots", "budget", "original_ledger"],
+      "lock_before_materialization": ["history_manifest_sha256", "both_source_seed_commitments", "schedule_rules"],
+      "root_digest": "sha256_of_immutable_record_locked_before_materialization",
+      "subsequent_records": "append_only",
+      "stage_claim_key": ["confirmation_id", "stage"],
+      "claimed_stages": ["materialize", "predict", "score"],
+      "claim_scope": "ordered_pair_of_batches",
+      "no_second_claim_on_new_digest_path_host_process_or_id_under_same_approval": true,
+      "resume": "original_pair_and_ledger_remaining_budget_closeout_only"
+    },
+    "receipt_stages": ["freeze", "seal"],
+    "receipt_fields": ["stage", "subject_sha256", "utc", "reviewer", "native_result_ref", "admitted"],
+    "ordered_batch_pair": ["batch-a", "batch-b"],
+    "pair_freeze_manifest_bindings": ["confirmation_record_sha256", "ordered_batch_ids", "both_freeze_sha256"],
+    "pair_seal_manifest_bindings": ["confirmation_record_sha256", "ordered_batch_ids", "pair_freeze_manifest_sha256", "both_freeze_receipts", "both_seal_sha256"],
+    "receipt_subject_fields": ["confirmation_id", "stage", "batch_id", "pair_manifest_sha256"],
+    "receipt_subject_digest": "sha256_of_subject_file_bytes",
+    "receipts_per_admitted_stage": 2,
+    "freeze_both_before_predictions": true,
+    "seal_both_before_scoring": true,
+    "score_requires_all_prediction_jobs_and_retests_succeeded_with_no_stop": true,
+    "prediction_stop_opens_neither_batch": true,
+    "first_predictions_per_batch": 360,
+    "first_predictions_total": 720,
+    "retests_per_arm": 2,
+    "prediction_orders": [["C", "D"], ["D", "C"], ["C", "D"]],
+    "primary_prediction_round": 1
+  },
+  "acceptance": {
+    "primary": "paired_s_correct_coverage_gain_at_matched_zero_misjudgment",
+    "primary_conditions": ["S+", "S-"],
+    "comparison_match": {"misjudgments_per_arm": 0, "planned_cases_per_arm": 360},
+    "minimum_mean_gain_exclusive": 0.20,
+    "minimum_batch_gain_inclusive": 0.20,
+    "minimum_observed_s_net_correct": 62,
+    "family_delta_range": [-1, 1],
+    "primary_interval": "hoeffding_independent_family",
+    "inference_scope": {
+      "estimand": "unconditional_registered_synthetic_slot_design_equal_weight_over_six_fixed_strata_and_their_fixed_slots",
+      "independence_model": "independent_slot_random_streams_given_history_implementation_rates_strata_and_depths",
+      "latent_slot_design_applies_cross_slot_collision_batch_wall_and_early_stop_gates": false,
+      "latent_slot_local_unavailable_mother_control_or_reference": {"affected_s_correct_indicator_both_arms": 0, "family_risk_event": 1},
+      "otherwise_family_risk_event": "any_verified_misjudgment_either_arm_any_condition",
+      "operationally_missing_outcome_is_unknown": true,
+      "incomplete_run_publishes": ["full_denominators", "verified_counts", "missingness", "verified_counterexamples"],
+      "intervals_and_zero_event_bound_require_complete_independent_validation_and_zero_misjudgment_match": true,
+      "published_intervals": "unconditional_design_reference_values_on_complete_sample",
+      "coverage_conditional_on_run_completion": "unknown",
+      "no_retry_and_missingness_precludes_pass": true,
+      "true_component_null_max_unconditional_false_pass_probability": 0.05
+    },
+    "one_sided_alpha": 0.05,
+    "two_sided_confidence": 0.95,
+    "planning_mean_gain": 0.75,
+    "planning_target_power": 0.80,
+    "planning_main_gate_only_power_lower_bound_at_60": 0.8065,
+    "planning_sensitivity": [
+      {"mean_gain": 0.65, "minimum_families_unstratified": 89},
+      {"mean_gain": 0.70, "minimum_families_unstratified": 72},
+      {"mean_gain": 0.75, "minimum_families_unstratified": 60},
+      {"mean_gain": 0.80, "minimum_families_unstratified": 50}
+    ],
+    "family_risk_event": {"max_events": 0, "confidence": 0.95, "max_upper_risk": 0.05},
+    "max_hard_false_exclusions": 0,
+    "max_wrong_unique_assertions": 0,
+    "max_s_d_evidence_abstentions": 48,
+    "max_s_d_evidence_abstentions_per_batch": 30,
+    "both_arms_evidence_unresolved": ["B", "E", "L"],
+    "both_arms_hard_correct": ["G"],
+    "complete_scoring_required": true,
+    "failures_remain_in_denominators": true
+  },
+  "stop_and_ledger": {
+    "scope": "both_batches_at_first_trigger",
+    "triggers": [
+      {"id": "verified_wrong_assertion", "check": "independent_model_and_source_verdict_including_calibrated_preference_with_empty_legacy_failures", "counterexample": true},
+      {"id": "verified_hard_false_exclusion", "check": "independently_legal_candidate_reported_as_hard_excluded", "counterexample": true},
+      {"id": "validation_failure", "check": ["shortfall", "history_or_cross_slot_collision", "scope_or_reference_failure", "leak", "retest_divergence", "common_receipt_source_admission_seal_or_reference_mismatch", "invalid_metering_without_proven_limit"], "counterexample_requires_independent_proof": true},
+      {"id": "worker_failure", "check": "ordinary_failed_worker_without_completed_valid_result_or_proven_resource_limit"},
+      {"id": "resource_limit", "check": ["candidate", "molecule", "assignment", "job_wall", "stage_wall", "batch_wall", "total_wall", "memory", "next_job_cannot_fit_with_closeout_reserve"]}
+    ],
+    "record_verified_counterexample_before_stopping_next_job": true,
+    "hard_false_exclusion_flag_separate_from_false_assertion": true,
+    "unassessed_candidates_are_not_false_exclusions": true,
+    "prescore_stop_allows_archive_only": true,
+    "persist_valid_scored_arms_even_if_other_arm_fails": true,
+    "score_order": ["batch_as_listed", "grammar_as_listed", "slot_index_ascending", "condition_as_listed"],
+    "planned_rows": 360,
+    "arm_progress_fields": ["first_round", "retests", "independent_score", "disposition", "correct", "misjudgment", "hard_false_exclusion", "reason", "evidence_sha256"],
+    "arm_dispositions": {
+      "correct": {"correct": 1, "misjudgment": 0},
+      "misjudgment": {"correct": 0, "misjudgment": 1},
+      "evidence_unresolved": {"correct": 0, "misjudgment": 0},
+      "hard_false_exclusion_only": {"correct": 0, "misjudgment": 0, "hard_false_exclusion": true, "misjudgment_if_assertion_unverified": null},
+      "material_missing": {"correct": null, "misjudgment": null},
+      "not_executed": {"correct": null, "misjudgment": null},
+      "predicted_unscored": {"correct": null, "misjudgment": null},
+      "resource_unresolved": {"correct": null, "misjudgment": null},
+      "worker_failed": {"correct": null, "misjudgment": null},
+      "validation_failed": {"correct": null, "misjudgment": null},
+      "interrupted_unverified": {"correct": null, "misjudgment": null}
+    },
+    "unscored_disposition": "earliest_cause_preventing_valid_independent_score",
+    "tie_priority_for_same_event": ["proven_resource_limit", "validation_failure", "worker_failure", "no_verified_terminal_receipt"],
+    "conclusion_priority": [
+      {"when": "valid_verified_wrong_assertion_or_hard_false_exclusion_even_if_incomplete", "result": "ran_below_threshold"},
+      {"when": "known_admission_blocker_or_started_but_incomplete_or_invalid", "result": "evidence_insufficient"},
+      {"when": "not_started_and_no_known_admission_blocker", "result": "not_run"},
+      {"when": "complete_valid_and_any_effect_or_absolute_gate_fails", "result": "ran_below_threshold"},
+      {"when": "complete_valid_and_all_gates_pass", "result": "registered_scope_threshold_met_pending_pi"}
+    ]
+  },
+  "budget": {
+    "baseline_172": {
+      "predictions": 180,
+      "scores": 30,
+      "prediction_stage_ns": 197412698944,
+      "score_stage_ns": 9442732660,
+      "score_worker_sum_ns": 9353030853,
+      "total_stage_ns": 206855431604,
+      "prediction_job_peak_wall_ns": 1212585778,
+      "score_job_peak_wall_ns": 396934741,
+      "prediction_job_peak_memory_bytes": 88723456,
+      "score_job_peak_memory_bytes": 25309184
+    },
+    "max_candidates_per_case": 4,
+    "max_target_molecules_per_case": 61,
+    "predictor_existing_molecule_guard": 128,
+    "max_window_assignments_per_arm_run": 4096,
+    "target_candidate_entries_total": 1200,
+    "target_molecule_case_entries_total": 10412,
+    "target_distinct_molecules_total": 7148,
+    "max_target_molecule_case_entries_total": 21960,
+    "mother_attempts_total_max": 1200,
+    "control_structures_total": 120,
+    "control_attempts_total_max": 2400,
+    "control_starts_total": 800,
+    "control_molecules_per_start_expected": 44,
+    "max_control_molecules_per_start": 256,
+    "control_molecules_total_expected": 35200,
+    "control_molecules_total_max": 204800,
+    "predictions_per_batch": 1080,
+    "predictions_total": 2160,
+    "scores_per_batch": 180,
+    "scores_total": 360,
+    "prediction_seconds_per_job": 4,
+    "score_seconds_per_job": 2,
+    "closing_reserve_seconds_per_prediction_or_score_stage": 30,
+    "memory_bytes_per_worker_subtree": 268435456,
+    "memory_bytes_per_host_stage_subtree": 1073741824,
+    "swap_bytes": 0,
+    "serial_cpu_count": 1,
+    "batch_seconds": {
+      "materialize_runtime_and_input_audit": 300,
+      "predict_with_verify_probe_and_seal": 4560,
+      "score_with_verify_probe_and_ledger": 480,
+      "export_report_or_stop_package": 60,
+      "total": 5400
+    },
+    "end_to_end_compute_seconds": 10800,
+    "human_review_wait_in_budget": false,
+    "machine_checks_during_review_in_budget": true,
+    "serial_machine_accounting": "monotonic_elapsed_per_segment_from_first_machine_operation_through_durable_closeout",
+    "stage_or_batch_budget_transfer_allowed": false,
+    "stage_sequence": [
+      {"batch": "batch-a", "stage": "materialize_runtime_and_input_audit", "work": ["approval_and_360_row_ledger", "historical_rebuild_audit_and_receipt_machine_verify", "both_seed_commitments_and_pair_lock", "a_target_mothers"]},
+      {"batch": "batch-b", "stage": "materialize_runtime_and_input_audit", "work": ["b_target_mothers", "cross_batch_target_dedup"]},
+      {"batch": "batch-a", "stage": "materialize_runtime_and_input_audit", "work": ["a_controls_assembly_and_block_lineage_check"]},
+      {"batch": "batch-b", "stage": "materialize_runtime_and_input_audit", "work": ["b_controls_assembly_and_block_lineage_check"]},
+      {"batch": "batch-a", "stage": "materialize_runtime_and_input_audit", "work": ["a_sampling_audit_and_runtime", "a_freeze_manifest"]},
+      {"batch": "batch-b", "stage": "materialize_runtime_and_input_audit", "work": ["b_sampling_audit_and_runtime", "b_freeze_manifest", "pair_dedup_independent_review_machine_check", "pair_freeze_manifest_and_receipt_subjects"]},
+      {"batch": "batch-a", "stage": "predict_with_verify_probe_and_seal", "work": ["both_freeze_admissions_machine_verify_and_pair_claim", "a_probe_predict_retest_seal_closeout"]},
+      {"batch": "batch-b", "stage": "predict_with_verify_probe_and_seal", "work": ["b_probe_predict_retest_seal_closeout", "pair_seal_machine_verify_manifest_and_receipt_subjects"]},
+      {"batch": "batch-a", "stage": "score_with_verify_probe_and_ledger", "work": ["both_seal_admissions_machine_verify_and_pair_claim", "a_probe_score_index_closeout"]},
+      {"batch": "batch-b", "stage": "score_with_verify_probe_and_ledger", "work": ["b_probe_score_index_closeout"]},
+      {"batch": "batch-a", "stage": "export_report_or_stop_package", "work": ["a_verify_or_recover_local_receipts"]},
+      {"batch": "batch-b", "stage": "export_report_or_stop_package", "work": ["b_verify_or_recover_local_receipts", "verify_a_stage_index_and_merge_both_batches", "commit_ledger_status_index_and_tables", "optional_html_using_remaining_seconds_only"]}
+    ],
+    "closeout_recovery": {
+      "authoritative_ledger": "original_360_row_template_plus_verified_append_only_receipts",
+      "persist_start_before_launch": true,
+      "atomic_durable_terminal_receipt": true,
+      "score_receipt_requires_pair_admission_digest": true,
+      "recovery_sources": ["generated_slot_records", "prediction_job_start_and_terminal_receipts", "pair_admissions", "scoring_job_start_and_terminal_receipts"],
+      "started_with_no_valid_terminal_receipt": "interrupted_unverified",
+      "missing_elapsed_record_debit": "full_persisted_reserved_window",
+      "charge": "remaining_original_stage_closeout_or_assigned_batch_export_once",
+      "no_closeout_budget": "retain_authoritative_ledger_sources_and_last_verified_receipt_without_unmetered_export",
+      "optional_html_after_minimum_package": true
+    },
+    "first_resource_limit_action": "stop_target_jobs_and_preserve_full_ledger"
+  }
+}
