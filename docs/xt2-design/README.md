@@ -26,7 +26,7 @@
 | [#156 / Loop](../repeat-loop-fragments.md) | 登记候选中方向/跨度、种子及窗口延展和歧义输出成立 | 复用共同核验器与独立参考 |
 | [#158 / 局部形态](../local-path-shape.md) | 初始硬容量机制有条件性判别增益 | 复用对照、候选及反例 |
 | [#162 / 容量开关](https://github.com/bioinfo-truth/helixatlas/pull/162) | 区分固定容量与无上限 | 直接保留两种模式 |
-| [#163/#164 / 三家族复核](../m1-4-small-batch-results.md) | 12 例、24 次预测；三个硬容量例 D 正确收缩，两对应无上限组仍双可行；无误排。每例每臂单次，净提速证据不足 | 回归，不重复放大该机制 |
+| [#163/#164 / 三家族复核](../m1-4-small-batch-results.md) | 12 例、24 次预测；三个硬容量例 D 正确收缩，三个对应无上限例两臂均保留两解；无误排。每例每臂单次，净提速证据不足 | 回归，不重复放大该机制 |
 | [#137 / 开发报告](https://github.com/bioinfo-truth/helixatlas/blob/60fa7d7f9b9603d8d7fb1ec827a18034554ff8f5/results/xt2_m1_dev_v3_report.md)、[#140](https://github.com/bioinfo-truth/helixatlas/issues/140)、[#141](https://github.com/bioinfo-truth/helixatlas/issues/141)、[#145](https://github.com/bioinfo-truth/helixatlas/issues/145) | 旧形态排序、反例、样本级早停与共同基线优化；未支持一般判别增益或净提速 | 复用反例与计量经验 |
 | [#147](https://github.com/bioinfo-truth/helixatlas/issues/147)、[#149](https://github.com/bioinfo-truth/helixatlas/issues/149)、[#151](https://github.com/bioinfo-truth/helixatlas/issues/151) | 正式比较未运行的历史缺口，#151 准备面板已交付 | 作为辅助资产，不阻断直接路径主线 |
 | [#165 草稿](https://github.com/bioinfo-truth/helixatlas/pull/165) | 放松容量后的新联合统计假设待评审 | 先校准、判断可辨性，再获批有限对照 |
