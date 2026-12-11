@@ -69,7 +69,17 @@ def main():
             return 124
         status = process.poll()
         if status is not None:
-            emit(stage="end", exit=status, wall_s=time.monotonic() - started, **snapshot(group))
+            final = snapshot(group)
+            elapsed = time.monotonic() - started
+            descendants = set(map(int, (group / "cgroup.procs").read_text().split()))
+            if (final["peak_bytes"] >= LIMIT
+                    or any(final["events"][k] > initial["events"][k] for k in STOP)
+                    or elapsed >= seconds or descendants != {os.getpid()}
+                    or any(path.is_dir() for path in group.iterdir())):
+                emit(stage="resource_stop", reason="final_limit_or_remaining_descendants",
+                     wall_s=elapsed, **final)
+                return 124
+            emit(stage="end", exit=status, wall_s=elapsed, **final)
             return status
         time.sleep(0.025)
 
