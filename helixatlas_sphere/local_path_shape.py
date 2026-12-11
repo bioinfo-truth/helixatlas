@@ -13,6 +13,7 @@ import sys
 from .errors import SphereFlowError, ValidationError
 from .repeat_loop import (
     MATE_LENGTH,
+    WindowAssignmentLimit,
     _fragment_explanation,
     _placements,
     _query_window,
@@ -158,7 +159,7 @@ def _shape(paths: list, fragments: list, pair_slots: dict, regions: list, work: 
 
 
 def _base(paths: list, obs: dict, sources: dict, pairs: dict, k: int,
-          work: Counter, capacity: SamplingCapacity) -> tuple[dict, dict]:
+          work: Counter, capacity: SamplingCapacity, max_assignments: int | None) -> tuple[dict, dict]:
     fragments = {f: {"fragment_id": f, "mate_placements": [[], []], "placement_pairs": []}
                  for f in sorted(pairs)}
     assay = "assay_starts" in obs
@@ -213,7 +214,7 @@ def _base(paths: list, obs: dict, sources: dict, pairs: dict, k: int,
                      for choices in slots_by_start for slots in choices.values()):
         raise ValidationError("the registered fork assay needs one local coordinate per observable mate")
     rows = list(fragments.values())
-    window, _ = _query_window(rows, obs["seed_fragment_id"])
+    window, _ = _query_window(rows, obs["seed_fragment_id"], max_assignments=max_assignments)
     work["seed_windows"] += len(window["initial_windows"])
     work["window_assignments"] += sum(len(row["alternatives"]) for row in window["initial_windows"])
     local_flow = [
@@ -305,7 +306,12 @@ def _inputs(panel: Path, case_id: str) -> tuple[dict, int, int]:
 
 
 def predict(panel: Path, case_id: str, morphology: bool = False, *,
-            sampling_capacity: SamplingCapacity | str | None = None) -> dict:
+            sampling_capacity: SamplingCapacity | str | None = None,
+            max_window_assignments: int | None = None) -> dict:
+    if max_window_assignments is not None and (
+        type(max_window_assignments) is not int or max_window_assignments < 0
+    ):
+        raise ValidationError("window assignment budget must be a nonnegative integer")
     capacity = SamplingCapacity.ONE_PER_SLOT if sampling_capacity is None else SamplingCapacity(sampling_capacity)
     obs, k, budget = _inputs(panel, case_id)
     count, catalog, regions = _catalog(obs, k, budget)
@@ -364,11 +370,18 @@ def predict(panel: Path, case_id: str, morphology: bool = False, *,
                     continue
                 flow.setdefault(literal, []).append([hit["read_index"], strand, hit["original_interval"]])
     candidates, retained = [], []
-    for paths, structure in catalog:
+    limit = {}
+    for index, (paths, structure) in enumerate(catalog):
         paths.sort()
         identity = _candidate_id(paths)
         work["candidates_expanded"] += 1
-        base, slots = _base(paths, obs, sources, pairs, k, work, capacity)
+        remaining = None if max_window_assignments is None else max_window_assignments - work["window_assignments"]
+        try:
+            base, slots = _base(paths, obs, sources, pairs, k, work, capacity, remaining)
+        except WindowAssignmentLimit:
+            limit = {"limit": "window_assignment_budget",
+                     "unassessed": sorted(_candidate_id(pending) for pending, _ in catalog[index:])}
+            break
         shape = _shape(paths, base["fragments"], slots, regions, work, capacity) if (
             morphology and regions and not base["exclusions"]
         ) else None
@@ -382,8 +395,10 @@ def predict(panel: Path, case_id: str, morphology: bool = False, *,
             "paths": _path_coverage(paths, base, k),
             "base": base, "shape": shape, "exclusions": exclusions,
         })
-    status = {0: "conflict", 1: "resolved"}.get(len(retained), "evidence_unresolved")
-    return report | {"status": status, "retained": sorted(retained), "seed": obs["seed_fragment_id"],
+    status = "resource_unresolved" if limit else {0: "conflict", 1: "resolved"}.get(
+        len(retained), "evidence_unresolved"
+    )
+    return report | limit | {"status": status, "retained": sorted(retained), "seed": obs["seed_fragment_id"],
                      "input_ordinals": ordinals, "raw_reads": raw, "work": work,
                      "flow": {literal: {"sources": hits, "visit_count": len(hits),
                                         "read_count": len({i for i, _, _ in hits}),
