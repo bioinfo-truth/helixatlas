@@ -2,7 +2,7 @@
 
 **主题：Morphology-guided Multi-constraint Inference（形态引导的多约束联合推断）。**
 
-更新于 2026-12-10。**路线图待评审，当前规划范围为 M0–M2。** M0 审计与协议草案、M1 开发原型和两项 M1b 开发评估已分别按议题交付。后续实验按各自授权范围执行，进入 M3 及后续阶段须经项目负责人（Principal Investigator，PI）批准。[M0 审计与协议](https://github.com/bioinfo-truth/helixatlas/pull/138) · [M1 开发原型](https://github.com/bioinfo-truth/helixatlas/pull/139)
+更新于 2026-12-12。**路线图待评审，当前规划范围为 M0–M2。** M0 审计与协议草案、M1 开发原型和两项 M1b 开发评估已分别按议题交付。后续实验按各自授权范围执行，进入 M3 及后续阶段须经项目负责人（Principal Investigator，PI）批准。[M0 审计与协议](https://github.com/bioinfo-truth/helixatlas/pull/138) · [M1 开发原型](https://github.com/bioinfo-truth/helixatlas/pull/139)
 
 先读[算法基本设想](docs/wiki/algorithm-concept.md)了解表示、推断过程及开放问题；本页负责里程碑、证据、验收与停止条件。
 
@@ -18,7 +18,7 @@
 
 | 依据/复用入口 | 当前用途及边界 |
 | --- | --- |
-| [固定进度快照](https://github.com/bioinfo-truth/helixatlas/blob/77d2b8fa113d09d254ab1f9b42e156c2f35ffa4d/docs/status/2026-12-08-helixatlas-progress.md) | 主要事实依据；位于草稿拉取请求（Pull Request，PR）[#133](https://github.com/bioinfo-truth/helixatlas/pull/133)，尚未合并，故使用固定版本链接 |
+| [固定进度快照](https://github.com/bioinfo-truth/helixatlas/blob/77d2b8fa113d09d254ab1f9b42e156c2f35ffa4d/docs/status/2026-12-08-helixatlas-progress.md) | 12 月 8 日的历史进度与证据边界，已通过 [#133](https://github.com/bioinfo-truth/helixatlas/pull/133) 归档至主分支 |
 | [项目意图](docs/wiki/project-intent.md)、[会话引导](docs/wiki/session-bootstrap.md)、[K-mer sphere](docs/wiki/kmer-sphere.md)、[最少假设推断](docs/wiki/minimum-hypothesis-inference.md) | 复用 fragment 局部问题、联合约束与等价类语义 |
 | [证据状态](docs/wiki/claims-and-status.md)、[早期局部机制](docs/pilot-findings.md)、[全基因组实验](docs/whole-genome-findings.md)、[发布手册](docs/operations/strain-caller-v1-runbook.md) | 历史事实和受限发布范围；本路线图不提升其证据等级 |
 | [源同步草稿 #134](https://github.com/bioinfo-truth/helixatlas/pull/134)及其中的[开发原则](https://github.com/bioinfo-truth/helixatlas/blob/72d3b9d6d36b8c78fed5cd22fe325d92aa691431/AGENTS.md) | 已读并保留其 fragment/等价类原则；该分支代码与文档未并入本提交，M0 须按固定版本审计可复用资产 |
@@ -110,6 +110,22 @@ flowchart TD
 **最小优先实验（不等待全样本验收）。** 在一个可穷举的小型有向分叉—重汇或重复回路中，选择存在多种局部相容接法、但通过实际跨区域观测可区分的区域，并配置同观测异隐藏解释对照。预先确定局部预测单位、C/D 的共享证据和开关、独立评分者可复核的完整合法集合，以及数值预算。共享的核验记录限于该目标实际需要的基础证据；不能把已经包含待测全局关系的完整答案证书直接交给两组而使增益不可检验。完整形态是相同观测的派生表示，不增加隐藏真值，不通过削弱 C 的辅助信息制造增益。先跑有限且有改善空间的机制对照；完整样本覆盖、成员识别及阶段晋级另按原协议。该小面板只支持机制判断，不代替独立家族正式验收。
 
 **既有议题处置。** #137、#140、#141、#145 保留为基线、回归与反例；共同基线提速不再占用形态主线。#147 正式向量消融未运行，可在未来单独获批的局部预算下检验跨片段形态，不因全样本覆盖证书超限认定方法无效。#149/#151 近邻距离校正保留为单点表达的辅助验证，面板和预算提案复用，但不是直接 sphere path 实现的前置；不变更已派发议题的状态或授权。优先最小可运行原型和有效判决开关，不新增与该目标无关的审计任务。
+
+### 4.2 M1.4 阶段评审草案
+
+局部路径原型、循环展开和首个形态对照已进入默认分支。放宽容量的实现及兼容回归也已交付。本节记录这些实现支持的结论，以及当前仍需验证的问题。[路径回放 #154](https://github.com/bioinfo-truth/helixatlas/pull/154) · [局部循环 #156](https://github.com/bioinfo-truth/helixatlas/pull/156) · [首个形态对照 #158](https://github.com/bioinfo-truth/helixatlas/pull/158) · [容量开关 #162](https://github.com/bioinfo-truth/helixatlas/pull/162)
+
+**容量依赖已在三个独立合成结构家族复现。** 12 例完成 24 次预测和 12 次独立核验。在每槽至多一枚分子的三个案例中，C 均从证据不足保留两解，D 均得到正确唯一解。对应三个放宽容量的案例使用相同读段及配对几何，C、D 均保留全部两解。两个对照条件中，共有几何足够时两组均正确，同观测异解释时两组均保留等价类。全批零错误断言、零合法解误排、零触限。每例每组单次运行，同质量对照的 D/C 耗时比中位数为 0.994–1.002，重复性证据不足。该结果支持有限容量下的条件性增益。[逐家族报告](docs/m1-4-small-batch-results.md) · [容量对照协议草稿 #160](https://github.com/bioinfo-truth/helixatlas/pull/160)
+
+**放宽容量后的跨区配对。** 两种接法可以有相同的左右端计数，同时产生不同的左右配对分布。如果允许的采样偏差足以解释两种分布，或有效分子数不足，两种接法都应保留。纸面对照及偏差界限已随原型交付。[公开小例与校准条件](https://github.com/bioinfo-truth/helixatlas/blob/a9986bed285a2fd673d970a725fc647805a65afb/docs/m1-4-cross-region-joint.md)
+
+**跨区配对复核已交付。** [#171](https://github.com/bioinfo-truth/helixatlas/pull/171) 将放松槽位容量后的跨区联合统计原型合入主分支。[#172](https://github.com/bioinfo-truth/helixatlas/issues/172) 的独立合成小面板已通过五项预登记机制门槛，[交付 #173](https://github.com/bioinfo-truth/helixatlas/pull/173) 已合并。在本次 6 个独立合成结构家族、30 例的面板上，相对只作硬合法性判决的旧 C，D 在每个家族的 S 条件均有获益。12 个 S 例合计多判对 11 例，无新增误判。12 个 B/E 例双臂均保留未决，6 个 G 例双臂均正确。在同等判断质量的 57 对测量中，D/C 端到端耗时比与峰值内存比中位数分别为 0.9996 和 1.0000。[评分报告](https://github.com/bioinfo-truth/helixatlas/blob/71dba61980e43241e5d705b98ff9b9e01e3f5d0f/docs/m1-4-joint-panel/formal-score-report.html) · [逐例账本](https://github.com/bioinfo-truth/helixatlas/blob/71dba61980e43241e5d705b98ff9b9e01e3f5d0f/docs/m1-4-joint-panel/formal-evidence/score-ledger.json)
+
+**正式确认方案已交付。** [#174](https://github.com/bioinfo-truth/helixatlas/issues/174) 的协议、配置草案及执行说明已由 [#175](https://github.com/bioinfo-truth/helixatlas/pull/175) 合入主分支。正式 H2 确认尚未启动，独立留出、双批执行条件和预算仍待核定。[正式协议](https://github.com/bioinfo-truth/helixatlas/blob/2346dbf9f01cb0a2f2e99cdd4a9c0126620aecd3/docs/m1-4-joint-panel/h2-confirmation.md) · [执行与预算说明](https://github.com/bioinfo-truth/helixatlas/blob/2346dbf9f01cb0a2f2e99cdd4a9c0126620aecd3/docs/m1-4-joint-panel/h2-execution.md)
+
+**强基线预检已完成。** 部分候选仅凭配对一侧的边际频率就能区分。旧 C 没有用这部分信息作统计判决，因此前述 11 例的增益还无法单独归因于跨区配对关联。[预检结果 #177](https://github.com/bioinfo-truth/helixatlas/pull/177)
+
+**当前开发验证。** #178 使用已有公开小例。两组先共享硬约束、局部证据及单侧边际统计。只有强 C 因边际证据不足而正常未决，且联合统计所需的校准与支持量充足时，D 才使用跨区配对关联作进一步判断。逐例分别记录候选在观测上能否区分，以及实际计数能否达到预定判决阈值。零净增和有依据的未决均可作为开发结论。M2 晋级仍须按现有路线图另行评审。[开发对照 #178](https://github.com/bioinfo-truth/helixatlas/issues/178)
 
 ## 5. 匿名对照与统一评分
 
