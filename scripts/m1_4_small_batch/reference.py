@@ -100,7 +100,9 @@ def _hits(path, literal, work):
     return result
 
 
-def _connected(selection, seed, work):
+def _component(selection, seed, work):
+    if seed not in selection:
+        return set()
     reached = {seed}
     stack = [seed]
     while stack:
@@ -110,7 +112,11 @@ def _connected(selection, seed, work):
             if fragment not in reached and a < q + READ and p < b + READ:
                 reached.add(fragment)
                 stack.append(fragment)
-    return reached == selection.keys()
+    return reached
+
+
+def _connected(selection, seed, work):
+    return bool(selection) and _component(selection, seed, work) == selection.keys()
 
 
 def _assignments(options, finite, work):
@@ -148,7 +154,7 @@ def _minimal_slot_conflict(options, work):
     return {"fragment_ids": sorted(subset), "slots": sorted(set().union(*subset.values()))}
 
 
-def _solve(paths, pairs, grid, seed, finite, work):
+def _solve(paths, pairs, grid, regions, seed, finite, work):
     joint = {f: set() for f in pairs}
     marginals = [{f: set() for f in pairs} for _ in range(2)]
     evidence = {f: [] for f in pairs}
@@ -195,18 +201,43 @@ def _solve(paths, pairs, grid, seed, finite, work):
         if base and witness is None and next(_assignments(joint, True, work), None) is None:
             conflicts["joint"] = _minimal_slot_conflict(joint, work)
     intervals = {f: sorted({(path, a, b + READ) for path, _, a, b in slots}) for f, slots in joint.items()}
+    # The registered assay fixes coordinates for each FR pair. Path and copy
+    # alternatives leave seed connectivity unchanged, even for excluded candidates.
+    placed = {}
+    for fragment, slots in coordinates.items():
+        starts = {(a, b) for _, _, a, b in slots}
+        if len(starts) > 1:
+            raise ValueError("multiple FR coordinates outside the registered assay")
+        if starts:
+            a, b = next(iter(starts))
+            placed[fragment] = (0, 0, a, b)
+    in_window = _component(placed, seed, work)
+    required = {
+        f: sorted(slots) for f, slots in joint.items()
+        if slots and all(a <= regions[0][0] and regions[0][1] <= a + READ
+                         and b <= regions[1][0] and regions[1][1] <= b + READ for _, _, a, b in slots)
+    }
     coverage = []
     for i, (path, copies) in enumerate(paths):
         by_edge = [set() for _ in range(len(path) - K)]
-        for f, slots in joint.items():
-            for _, a, end in {row for row in intervals[f] if row[0] == i}:
-                for start in (a, end - READ):
+        localized, sources = set(), []
+        for f in sorted(in_window):
+            placements = intervals[f]
+            for _, a, end in (row for row in placements if row[0] == i):
+                for mate, start in enumerate((a, end - READ), 1):
+                    sources.append((f, mate, start, start + READ))
+                    if len(placements) == 1:
+                        localized.update(range(start, start + READ - K))
                     for edge in range(start, start + READ - K):
                         by_edge[edge].add(f)
-        coverage.append({"copies": copies, "possible_edge_fragment_ids": [sorted(ids) for ids in by_edge],
-                         "unobserved_edge_offsets": [edge for edge, ids in enumerate(by_edge) if not ids]})
+        coverage.append({"sequence": path, "copies": copies, "mate_sources": sorted(sources),
+                         "possible_edge_fragment_ids": [sorted(ids) for ids in by_edge],
+                         "unobserved_edge_offsets": [edge for edge, ids in enumerate(by_edge) if not ids],
+                         "ambiguously_covered_edge_offsets": [edge for edge, ids in enumerate(by_edge)
+                                                              if ids and edge not in localized]})
     return {"base_compatible": base, "legal": witness is not None, "pair_evidence": evidence,
             "pair_slots": {f: sorted(slots) for f, slots in joint.items()},
+            "required_cross_region_slots": required,
             "outer_intervals_by_path": intervals, "possible_read_edge_coverage": coverage,
             "missing_pair_fragment_ids": missing, "failed_mates": failed_mates,
             "connected_coordinate_witness": connected, "marginal_witnesses": marginal_witnesses,
@@ -218,11 +249,16 @@ def evaluate(directory: Path, case: str, capacity: str):
     if capacity not in {"one-per-slot", "unlimited"}:
         raise ValueError("unknown sampling capacity")
     spec, pairs, ordinals, _, catalog, grid = observation(directory, case)
+    forks = spec["forks"]
+    left = len(forks["prefix"])
+    end_left = left + len(forks["branches"][0][0])
+    right = end_left + len(forks["middle"])
+    regions = ((left, end_left), (right, right + len(forks["branches"][1][0])))
     work = Counter()
     checked = {}
     for key, (x, paths) in catalog.items():
         work["candidates_expanded"] += 1
-        checked[key] = {"x": x, **_solve(paths, pairs, grid, spec["seed_fragment_id"],
+        checked[key] = {"x": x, **_solve(paths, pairs, grid, regions, spec["seed_fragment_id"],
                                          capacity == "one-per-slot", work)}
     return {"case": case, "capacity": capacity, "physical_fragments": len(pairs), "input_ordinals": ordinals,
             "cache_hits": 0, "candidates": checked, "work": dict(work),

@@ -1,14 +1,18 @@
 """Sample the registered grammars and reject using literal/structural checks only."""
 
 from hashlib import sha256
+import hmac
 from itertools import product
 import json
+from secrets import token_bytes
 
 from .protocol import (ATTEMPTS, BOUNDS, CONDITIONS, GRAMMARS, K, MAX_CANDIDATES, READ,
                        VERSION, write_json)
 
 DNA = "ACGT"
 COMPLEMENT = str.maketrans(DNA, "TGCA")
+STRUCTURE_VERSION = "helixatlas-163/v1"
+ANONYMITY_FILE = "anonymity.json"
 
 
 def reverse_complement(bases):
@@ -47,8 +51,13 @@ class CounterSHA256:
 
 
 def stream(domain, grammar, attempt, label):
-    key = sha256(f"{VERSION}|{domain}|{grammar}|{attempt:02}|{label}".encode()).digest()
+    key = sha256(f"{STRUCTURE_VERSION}|{domain}|{grammar}|{attempt:02}|{label}".encode()).digest()
     return CounterSHA256(key)
+
+
+def _private_stream(seed, domain, grammar, attempt, label):
+    context = f"{VERSION}|{domain}|{grammar}|{attempt:02}|{label}".encode()
+    return CounterSHA256(hmac.digest(seed, context, "sha256"))
 
 
 class Reject(ValueError):
@@ -72,7 +81,7 @@ def _branches(rng, grammar):
     return sorted(_island(rng, size)), [size]
 
 
-def _grid(rng, regions, length):
+def _grid(rng, regions, length, internal):
     (left, end_left), (right, end_right) = regions
     # Inclusive offsets from the named region boundaries. Lexicographic rows.
     tables = (
@@ -83,6 +92,11 @@ def _grid(rng, regions, length):
         ("right", right - 122, right - 97, right - 31, right - 6),
         ("empty", end_right + 5, end_right + 13, end_right + 35, end_right + 48),
     )
+    if internal:
+        tables += (
+            ("left-b", left - 90, left - 47, left - 12, left - 1),
+            ("right-y", right - 122, right - 97, right - 31, right - 6),
+        )
     picked = {}
     for name, min_a, max_a, min_b, max_b in tables:
         rows = [(a, b) for a, b in product(range(min_a, max_a + 1), range(min_b, max_b + 1))
@@ -96,7 +110,8 @@ def _grid(rng, regions, length):
 
 def _check_grid(grid, regions):
     expected = {"cross-a": (True, True), "cross-b": (True, True), "left": (True, False),
-                "middle": (False, False), "right": (False, True), "empty": (False, False)}
+                "middle": (False, False), "right": (False, True), "empty": (False, False),
+                "left-b": (True, False), "right-y": (False, True)}
     for name, (a, b) in grid.items():
         reads = [(a, a + READ), (b, b + READ)]
         touches = tuple(any(p < high and low < q for p, q in reads) for low, high in regions)
@@ -105,7 +120,7 @@ def _check_grid(grid, regions):
         for touched, (low, high), (p, q) in zip(touches, regions, reads, strict=True):
             if touched and not p <= low < high <= q:
                 # The left seed can cover its sole branch with its second mate.
-                if name != "left" or not b <= low < high <= b + READ:
+                if name not in {"left", "left-b"} or not b <= low < high <= b + READ:
                     raise Reject(f"incomplete discriminating coverage for {name}")
     left, middle, right = (grid[key] for key in ("left", "middle", "right"))
     if not left[0] < middle[0] < left[1] + READ or not middle[0] < right[0] < middle[1] + READ:
@@ -113,6 +128,12 @@ def _check_grid(grid, regions):
     if any(not (left[0] < grid[key][1] + READ and grid[key][0] < left[1] + READ)
            for key in ("cross-a", "cross-b")):
         raise Reject("a cross-region observation cannot join the seed window")
+    if "left-b" in grid:
+        a, b = grid["left-b"]
+        p, q = grid["right-y"]
+        if not (a < left[1] + READ and left[0] < b + READ and p < right[1] + READ
+                and right[0] < q + READ and p < middle[1] + READ and middle[0] < q + READ):
+            raise Reject("supplemental single-side windows do not join the seed component")
 
 
 def mother(domain, grammar, attempt):
@@ -136,7 +157,8 @@ def mother(domain, grammar, attempt):
     start_right = end_left + len(middle)
     end_right = start_right + len(right[0])
     regions = [(len(prefix), end_left), (start_right, end_right)]
-    grid = _grid(stream(domain, grammar, attempt, "grid"), regions, end_right + len(suffix))
+    grid = _grid(stream(domain, grammar, attempt, "grid"), regions, end_right + len(suffix),
+                 grammar == "internal-rejoins")
     _check_grid(grid, regions)
     phases = [prefix + a + middle + b + suffix for a, b in product(left, right)]
     repeat_intervals = [(base + a, base + b) for base, (a, b) in zip((end_left, end_right), repeats)]
@@ -173,7 +195,43 @@ def _fastq(rows, mate):
                    for fragment, pair in rows).encode("ascii")
 
 
-def _fixture(domain, grammar, attempt, condition, forks, grid, phases):
+def _internal_witnesses(observed, origins, phases, structure):
+    """Require actual oriented mate literals on each allele of both shared-island junctions."""
+    proof = []
+    for side, ((low, high), (first, shared, _)) in enumerate(
+        zip(structure["regions"], structure["island_parts"], strict=True)
+    ):
+        join, split = low + first, low + first + shared
+        phase_pair = (0, 2) if side == 0 else (0, 1)
+        for junction, boundary, edge in (("rejoin", join, join - 1), ("resplit", split, split - K)):
+            variants = [phases[p][edge:edge + K + 1] for p in phase_pair]
+            shared_words = [word[1:] if junction == "rejoin" else word[:-1] for word in variants]
+            if variants[0] == variants[1] or shared_words[0] != shared_words[1]:
+                raise Reject("internal junction lacks a shared directed state and two distinct edges")
+            for allele, variant in enumerate(variants):
+                witnesses = []
+                for fragment, reads in observed:
+                    for mate, start in enumerate(origins[fragment]["starts"]):
+                        literal = reads[mate] if mate == 0 else reverse_complement(reads[mate])
+                        if not (start <= edge and edge + K + 1 <= start + READ):
+                            continue
+                        if (literal[edge - start:edge + K + 1 - start] == variant
+                                and literal == phases[phase_pair[allele]][start:start + READ]):
+                            offset = edge - start if mate == 0 else start + READ - edge - K - 1
+                            witnesses.append({"fragment_id": fragment, "mate": mate + 1,
+                                              "strand": "+" if mate == 0 else "-",
+                                              "mate_path_interval": [start, start + READ],
+                                              "mate_raw_edge_interval": [offset, offset + K + 1]})
+                if not witnesses:
+                    raise Reject("an internal junction allele has no raw mate witness")
+                proof.append({"side": side, "allele": allele, "branch_interval": [low, high],
+                              "shared_interval": [join, split], "junction": junction, "boundary": boundary,
+                              "edge_interval": [edge, edge + K + 1], "edge_literal": variant,
+                              "shared_state": shared_words[allele], "mates": witnesses})
+    return proof
+
+
+def _fixture(domain, grammar, attempt, condition, forks, grid, phases, structure, anonymity_seed):
     # Phase indices are AX, AY, BX, BY after lexicographic allele ordering.
     designs = {
         "G": (1, [[("left", 0, 0), ("cross-a", 0, 0), ("cross-b", 0, 0)]]),
@@ -183,13 +241,17 @@ def _fixture(domain, grammar, attempt, condition, forks, grid, phases):
     }
     control = "K" if condition == "R" else condition
     copies, layouts = designs[control]
-    labels = stream(domain, grammar, attempt, "molecules-" + control)
+    if grammar == "internal-rejoins":
+        side_sources = [(2, 1), (3, 3)] if condition == "E" else [(3, 3)]
+        layouts = [rows + [("left-b", left, 0), ("right-y", right, 0)]
+                   for rows, (left, right) in zip(layouts, side_sources, strict=True)]
+    labels = _private_stream(anonymity_seed, domain, grammar, attempt, "molecules-" + control)
     ids = [labels.token("f") for _ in layouts[0]]
     order = list(range(len(ids)))
-    labels.shuffle(order)
+    _private_stream(anonymity_seed, domain, grammar, attempt, "order-" + control).shuffle(order)
     capacity = "one-per-slot" if condition == "K" else "unlimited"
-    case = stream(domain, grammar, attempt, "case-" + condition).token("a")
-    payloads, sources = [], []
+    case = _private_stream(anonymity_seed, domain, grammar, attempt, "case-" + condition).token("a")
+    payloads, sources, junctions = [], [], []
     for source_index, rows in enumerate(layouts):
         observed = []
         by_id = {}
@@ -205,6 +267,8 @@ def _fixture(domain, grammar, attempt, condition, forks, grid, phases):
         payloads.append(tuple(_fastq([observed[i] for i in order], mate) for mate in (0, 1)))
         x = {"E": source_index, "K": 2, "G": 1}[control]
         sources.append({"x": x, "origins": by_id, "order": [ids[i] for i in order]})
+        if grammar == "internal-rejoins":
+            junctions.append(_internal_witnesses(observed, by_id, phases, structure))
     if len(set(ids)) != len(ids) or any(raw != payloads[0] for raw in payloads):
         raise Reject("anonymous IDs collide or E does not replay byte-identical observations")
     observation = {
@@ -214,12 +278,13 @@ def _fixture(domain, grammar, attempt, condition, forks, grid, phases):
                       for name in ids},
     }
     return {"case": case, "condition": condition, "capacity": capacity, "spec": observation,
-            "fastq": payloads[0], "hidden": sources}
+            "fastq": payloads[0], "hidden": sources, "junction_witnesses": junctions}
 
 
-def family(domain, grammar, attempt):
+def family(domain, grammar, attempt, anonymity_seed):
     forks, grid, phases, structure = mother(domain, grammar, attempt)
-    cases = [_fixture(domain, grammar, attempt, condition, forks, grid, phases) for condition in CONDITIONS]
+    cases = [_fixture(domain, grammar, attempt, condition, forks, grid, phases, structure, anonymity_seed)
+             for condition in CONDITIONS]
     # K/R share entire anonymous observation bytes; only dispatch capacity and case key differ.
     if (cases[1]["spec"], cases[1]["fastq"]) != (cases[2]["spec"], cases[2]["fastq"]):
         raise Reject("capacity pair does not share the same observation")
@@ -241,8 +306,12 @@ def materialize_case(directory, fixture):
         (target / name).write_bytes(raw)
 
 
-def generate(anonymous, private):
-    domain = "registered-public-small-batch"
+def generate(anonymous, private, *, domain="registered-public-small-batch", anonymity_seed=None):
+    if anonymity_seed is None:
+        anonymity_seed = token_bytes(32)
+    if len(anonymity_seed) != 32:
+        raise ValueError("anonymization seed must be 32 bytes")
+    write_json(private / ANONYMITY_FILE, {"seed_hex": anonymity_seed.hex(), "derivation": VERSION})
     ledger, dispatched = [], {}
     params, blocks = set(), set()
     stopped = False
@@ -254,7 +323,7 @@ def generate(anonymous, private):
             continue
         for attempt in range(1, ATTEMPTS + 1):
             try:
-                cases, structure = family(domain, grammar, attempt)
+                cases, structure = family(domain, grammar, attempt, anonymity_seed)
                 if structure["parameter_sha256"] in params or blocks.intersection(structure["block_sha256"]):
                     raise Reject("mother parameters or complete block duplicate an admitted family")
                 names = {fixture["case"] for fixture in cases}
@@ -273,10 +342,13 @@ def generate(anonymous, private):
                 row["materialized"][condition] = name
                 dispatched[name] = fixture["capacity"]
                 write_json(private / f"{name}.json", {"family": grammar, "condition": condition,
-                                                        "hidden": fixture["hidden"]})
+                                                        "hidden": fixture["hidden"],
+                                                        "junction_witnesses": fixture["junction_witnesses"]})
             break
         else:
             row["status"] = "family_shortfall"
             stopped = True
-    write_json(private / "generation.json", {"ledger": ledger, "planned_cases": 12, "domain": domain})
+    write_json(private / "generation.json", {"ledger": ledger, "planned_cases": 12, "domain": domain,
+                                             "structure_prng": STRUCTURE_VERSION,
+                                             "anonymity_seed_file": ANONYMITY_FILE})
     return dict(sorted(dispatched.items()))

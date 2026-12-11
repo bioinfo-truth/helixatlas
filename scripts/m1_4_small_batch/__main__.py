@@ -6,8 +6,8 @@ from pathlib import Path
 import subprocess
 
 from . import execution, generation, scoring
-from .protocol import (BATCH_NS, BOUNDS, CASE_KEY, CONDITIONS, GRAMMARS, K, MAX_CANDIDATES, MAX_FRAGMENTS, READ,
-                       PREDICTIONS, PREDICTION_SECONDS, REFERENCES, REFERENCE_SECONDS, code_identity,
+from .protocol import (BATCH_NS, BOUNDS, CASE_KEY, CONDITIONS, GRAMMARS, K, MAX_CANDIDATES, MAX_FRAGMENTS, READ, TASK,
+                       PREDICTIONS, PREDICTION_SECONDS, REFERENCES, REFERENCE_SECONDS, claim_stage, code_identity,
                        digest, fresh_batch, read_json, review_receipt, timestamp, tree, utc, write_json)
 
 BUDGET = {"predictions": PREDICTIONS, "references": REFERENCES, "prediction_seconds": PREDICTION_SECONDS,
@@ -102,7 +102,9 @@ def prepare(batch, request, admission):
     files = {name: digest(batch / name) for name in ("dispatch.json", "rules.json", "rules-receipt.json")}
     write_json(batch / "freeze.json", {"stage": "freeze", "utc": utc(), "code": identity, "budget": BUDGET,
                                       "environment": execution.host_environment(versions), "artifacts": artifacts,
-                                      "files": files, "rules_native_result_ref": receipt["native_result_ref"],
+                                      "files": files, "anonymity_commitment_sha256":
+                                          artifacts["private"][generation.ANONYMITY_FILE],
+                                      "rules_native_result_ref": receipt["native_result_ref"],
                                       "entry_points": {"C": [], "D": ["--morphology"],
                                                        "predictor": "helixatlas_sphere.local_path_shape",
                                                        "reference": "scripts.m1_4_small_batch.reference:evaluate"},
@@ -124,7 +126,8 @@ def _frozen(batch):
     dispatch, ledger = _dispatch(batch)
     hashes = {name: tree(batch / name) for name in DIRECTORIES if name != "anonymous"}
     hashes["anonymous"] = _anonymous_whitelist(batch, dispatch)
-    if manifest["artifacts"] != hashes:
+    if (manifest["artifacts"] != hashes or
+            manifest["anonymity_commitment_sha256"] != hashes["private"][generation.ANONYMITY_FILE]):
         raise ValueError("frozen artifact contents have changed")
     return manifest, dispatch, ledger
 
@@ -148,12 +151,17 @@ def _evaluate_one(batch, output, manifest, case, capacity, mode, seconds, *, arm
             result = read_json(output / "stdout")
             if result["case"] != case:
                 raise ValueError("worker case mismatch")
-            if mode == "predict" and result["status"] == "resource_unresolved":
-                row.update(status="resource_unresolved", limit=result["limit"])
+            if mode == "predict":
+                scoring.prediction_fields(result)
+                if result["status"] in scoring.INCOMPLETE - {"resource_unresolved"}:
+                    raise ValueError("worker reported a supervisor-only state")
+                if result["status"] == "resource_unresolved":
+                    row.update(status="resource_unresolved", limit=result["limit"])
             row["worker_status"] = result.get("status", "exhaustive_complete")
             row["work"] = result["work"]
         except (ValueError, KeyError, TypeError) as error:
-            row.update(status="worker_failed", error=f"invalid worker receipt: {error}")
+            state = "malformed_prediction_receipt" if mode == "predict" else "worker_failed"
+            row.update(status=state, error=f"invalid worker receipt: {error}")
     write_json(output / "receipt.json", row)
     return row
 
@@ -170,7 +178,9 @@ def predict(batch, admission):
     subject = digest(batch / "freeze.json")
     receipt = review_receipt(admission, "freeze", subject, earliest=manifest["utc"])
     output = batch / "predictions"
-    output.mkdir()  # A batch cannot be formally timed twice, including on partial failure.
+    launch = claim_stage(batch, output, "predict", subject, subject, receipt)
+    output.mkdir()
+    (output / "stage-start.json").write_bytes(launch.read_bytes())
     (output / "freeze-receipt.json").write_bytes(admission.read_bytes())
     total_ns, rows = 0, []
     for case, capacity in dispatch.items():
@@ -202,6 +212,12 @@ def _sealed(batch, manifest, dispatch):
             or seal["freeze_native_result_ref"] != receipt["native_result_ref"]
             or not timestamp(receipt["utc"]) <= timestamp(seal["utc"]) <= timestamp(utc())):
         raise ValueError("invalid prediction seal or changed sealed output")
+    start = read_json(output / "stage-start.json")
+    if (start["stage"], start["freeze_sha256"], start["admitted_sha256"], start["task"],
+            start["native_result_ref"]) != ("predict", subject, subject, TASK, receipt["native_result_ref"]) or not (
+                timestamp(receipt["utc"]) <= timestamp(start["utc"]) <= timestamp(seal["utc"])
+            ):
+        raise ValueError("invalid sealed prediction stage start")
     resources = read_json(output / "resources.json")
     total_ns = 0
     rows = []
@@ -218,7 +234,7 @@ def _sealed(batch, manifest, dispatch):
                 row["version"] != manifest["code"]["commit"] or row["extra"] != (["--morphology"] if arm == "D" else []) or
                 row["input_sha256"] != {key.split("/", 1)[1]: value for key, value in
                                         manifest["artifacts"]["anonymous"].items() if key.startswith(case + "/")} or
-                not timestamp(receipt["utc"]) <= timestamp(row["utc_started"]) <=
+                not timestamp(start["utc"]) <= timestamp(row["utc_started"]) <=
                     timestamp(row["utc_finished"]) <= timestamp(seal["utc"]) or
                 any(digest(folder / name) != row[f"{name}_sha256"] for name in ("stdout", "stderr"))
             ):
@@ -235,38 +251,51 @@ def _predictions(batch, case):
     for arm in ("C", "D"):
         directory = batch / "predictions" / f"{case}-{arm}"
         receipt = read_json(directory / "receipt.json")
-        pair[arm] = read_json(directory / "stdout") if receipt["status"] == "completed" else {
-            "status": receipt["status"], "limit": receipt.get("limit"), "retained": [],
-        }
+        if receipt["status"] == "completed":
+            try:
+                pair[arm] = read_json(directory / "stdout")
+            except (OSError, ValueError) as error:
+                pair[arm] = {"status": "malformed_prediction_receipt", "error": str(error)}
+        else:
+            pair[arm] = {"status": receipt["status"], "limit": receipt.get("limit"), "retained": [],
+                         "error": receipt.get("error")}
     return pair
 
 
-def _counterexample(destination, row, reference, arm_reports):
-    primary = row["counterexamples"][0]
-    choices = ([primary["candidate"]] if "candidate" in primary else primary.get("candidate_ids")) or sorted(
-        reference["candidates"])
-    key = next(iter(choices), None)
+def _counterexample(destination, row, reference):
+    primary = (row["counterexamples"] or row["evidence_errors"])[0]
+    key = primary.get("candidate") or next(iter(primary.get("candidate_ids", ())), None)
     item = reference["candidates"].get(key, {})
-    fragments = ([primary["fragment"]] if "fragment" in primary else
+    fragments = ([primary["fragment"]] if "fragment" in primary else primary.get("missing_fragment_ids") or
+                 primary.get("reference_fragment_ids") or
                  item.get("slot_conflicts", {}).get("joint", {}).get("fragment_ids") or
                  item.get("missing_pair_fragment_ids") or [])
     write_json(destination, {"case": row["case"], "family": row["family"], "condition": row["condition"],
                              "reason": primary, "candidate": key, "fragment_ids": fragments,
-                             "pair_evidence": {f: item["pair_evidence"][f] for f in fragments},
+                             "pair_evidence": {f: item["pair_evidence"][f] for f in fragments
+                                               if f in item.get("pair_evidence", {})},
+                             "required_cross_region_slots": {f: slots for f, slots in
+                                 item.get("required_cross_region_slots", {}).items() if f in fragments},
                              "slot_conflicts": item.get("slot_conflicts"), "joint_witness": item.get("joint_witness"),
-                             "legal": reference["legal"], "prediction_states": {arm: report["status"]
-                                                                                 for arm, report in arm_reports.items()},
+                             "legal": reference["legal"], "grade_states": {arm: grade["outcome"]
+                                                                          for arm, grade in row["grades"].items()},
                              "full_reference": f"{row['case']}/stdout",
-                             "sealed_prediction": f"../predictions/{row['case']}-{{C,D}}/stdout"})
+                             "sealed_prediction": {
+                                 arm: {name: f"../predictions/{row['case']}-{arm}/{name}"
+                                       for name in ("stdout", "stderr", "receipt.json")}
+                                 for arm in row["grades"]}})
 
 
 def score(batch, admission):
     manifest, dispatch, ledger = _frozen(batch)
     seal, resources = _sealed(batch, manifest, dispatch)
     _current_environment(manifest)
-    review_receipt(admission, "seal", digest(batch / "prediction-seal.json"), earliest=seal["utc"])
+    seal_subject = digest(batch / "prediction-seal.json")
+    receipt = review_receipt(admission, "seal", seal_subject, earliest=seal["utc"])
     output = batch / "scores"
+    launch = claim_stage(batch, output, "score", digest(batch / "freeze.json"), seal_subject, receipt)
     output.mkdir()
+    (output / "stage-start.json").write_bytes(launch.read_bytes())
     (output / "seal-receipt.json").write_bytes(admission.read_bytes())
     rows, total_ns = [], resources["wall_ns"]
     prediction_rows = {(item["case"], item["arm"]): item for item in resources["rows"]}
@@ -299,13 +328,19 @@ def score(batch, admission):
                 pairs[condition] = paired
                 private = read_json(batch / "private" / f"{case}.json")
                 row.update(scoring.compare(batch / "anonymous" / case, condition, private, paired, reference))
-                if condition == "R" and "K" in pairs:
+                if row["status"] == "scored" and condition == "R" and "K" in pairs:
                     row["counterexamples"] += scoring.capacity_pair_failures(pairs["K"], paired)
                 if row["counterexamples"]:
                     row["status"] = stopped = "counterexample"
-                    _counterexample(output / "first-counterexample.json", row, reference, paired)
+                    _counterexample(output / "first-counterexample.json", row, reference)
                 elif row["status"] == "evidence_insufficient":
-                    stopped = "prediction_evidence_insufficient"
+                    if row["evidence_errors"]:
+                        stopped = "malformed_prediction_receipt"
+                        _counterexample(output / "first-counterexample.json", row, reference)
+                    else:
+                        stopped = "prediction_evidence_insufficient"
+                if stopped:
+                    row["reason"] = stopped
             write_json(folder / "score.json", row)
     write_json(output / "ledger.json", {"cases": rows, "counts": scoring.summarize(rows), "planned_cases": REFERENCES,
                                         "stop_reason": stopped, "budget": BUDGET, "prediction_seal_sha256": digest(batch / "prediction-seal.json"),

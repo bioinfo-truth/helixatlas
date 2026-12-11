@@ -11,6 +11,7 @@ COMMON_WORK = {"candidates_expanded", "expanded_path_states", "mate_prefix_check
                "local_slot_edges_examined", "raw_state_visits"}
 SHAPE_WORK = {"shape_placement_checks", "shape_slot_edges_examined"}
 TARGETS = {"G": {1}, "K": {2}, "R": {1, 2}, "E": {0, 1}}
+INCOMPLETE = {"resource_unresolved", "not_started", "worker_failed", "malformed_prediction_receipt"}
 
 
 def replay_hidden(directory, case, hidden, capacity, reference):
@@ -65,7 +66,7 @@ def replay_hidden(directory, case, hidden, capacity, reference):
 def grade(prediction, legal, catalog):
     status = prediction["status"]
     retained = set(prediction.get("retained", ()))
-    if status in {"resource_unresolved", "not_started", "worker_failed"}:
+    if status in INCOMPLETE:
         return {"outcome": status, "false_exclusions": [], "retained": sorted(retained),
                 "unassessed": sorted(catalog)}
     missing = legal - retained
@@ -98,30 +99,150 @@ def _same_common(c, d):
             and all(c["work"][key] == 0 for key in SHAPE_WORK))
 
 
-def _validate_shape(shape, *, require_conflict, finite, pair_slots, full_witness):
-    if shape is None or not shape["slot_options"]:
-        return False
+def _shape_failure(shape, expected, *, require_conflict, finite):
+    if shape is None:
+        return {"missing_fragment_ids": sorted(expected)}
     options = {f: {tuple(slot) for slot in slots} for f, slots in shape["slot_options"].items()}
-    if any(slots != {tuple(slot) for slot in pair_slots[f]} for f, slots in options.items()):
-        return False
+    if options.keys() != expected.keys():
+        missing = sorted(expected.keys() - options.keys())
+        return {"missing_fragment_ids": missing, "unexpected_fragment_ids": sorted(options.keys() - expected.keys()),
+                "missing_fragment_slots": {fragment: expected[fragment] for fragment in missing}}
+    for fragment, slots in options.items():
+        if slots != {tuple(slot) for slot in expected[fragment]}:
+            return {"fragment": fragment, "expected_slots": expected[fragment], "reported_slots": sorted(slots)}
     if require_conflict:
         bad = shape.get("deficiency", {})
         fragments = set(bad.get("fragment_ids", ()))
         slots = {tuple(row) for row in bad.get("slots", ())}
-        return (bool(fragments) and fragments <= options.keys() and len(fragments) > len(slots)
-                and set().union(*(options[f] for f in fragments)) == slots)
-    if "witness" not in shape or full_witness is None:
-        return False
-    witness = {f: tuple(slot) for f, slot in shape["witness"].items()}
-    return (witness.keys() == options.keys() and all(slot in options[f] for f, slot in witness.items())
-            and (not finite or len(set(witness.values())) == len(witness)))
+        if (fragments and fragments <= options.keys() and len(fragments) > len(slots)
+                and set().union(*(options[f] for f in fragments)) == slots):
+            return None
+        return {"invalid_deficiency": bad}
+    if "witness" in shape:
+        witness = {f: tuple(slot) for f, slot in shape["witness"].items()}
+        if (witness.keys() == options.keys() and all(slot in options[f] for f, slot in witness.items())
+                and (not finite or len(set(witness.values())) == len(witness))):
+            return None
+    return {"invalid_witness": shape.get("witness")}
+
+
+def _edge_failure(paths, reference_paths, reads):
+    if not isinstance(paths, list):
+        raise ValueError("paths must be a list")
+    if len(paths) != len(reference_paths):
+        return {"reported_paths": len(paths), "expected_paths": len(reference_paths)}
+    for index, (actual, expected) in enumerate(zip(paths, reference_paths, strict=True)):
+        if (actual["sequence"], actual["copies"]) != (expected["sequence"], expected["copies"]):
+            return {"path_index": index, "path_identity_mismatch": True}
+        for field in ("unobserved_edge_offsets", "ambiguously_covered_edge_offsets"):
+            reported = actual[field]
+            if not isinstance(reported, list) or any(type(offset) is not int for offset in reported):
+                raise ValueError(f"{field} must be a list of integer offsets")
+            differing = set(reported) ^ set(expected[field])
+            if differing:
+                edge = min(differing)
+                by_edge = expected["possible_edge_fragment_ids"]
+                return {"path_index": index, "field": field, "edge_offset": edge,
+                        "expected_marked": edge in expected[field], "reported_marked": edge in reported,
+                        "reference_fragment_ids": by_edge[edge] if 0 <= edge < len(by_edge) else []}
+            if len(reported) != len(set(reported)):
+                return {"path_index": index, "field": field, "duplicate_offsets": True}
+        sources = []
+        for item in actual["placement_coverage"]:
+            read_index = item["read_index"]
+            if type(read_index) is not int or not 0 <= read_index < len(reads):
+                raise ValueError("edge coverage read index is outside the raw mate array")
+            source = reads[read_index]
+            mate = {"+": 1, "-": 2}[item["strand"]]
+            if (source["fragment_id"], source["mate"], item["original_interval"]) != (
+                item["fragment_id"], mate, [0, READ]
+            ):
+                return {"path_index": index, "misattributed_mate": item}
+            sources.append((item["fragment_id"], mate, *item["path_interval"]))
+        expected_sources = set(map(tuple, expected["mate_sources"]))
+        if set(sources) != expected_sources or len(sources) != len(expected_sources):
+            return {"path_index": index, "missing_mate_sources": sorted(expected_sources - set(sources)),
+                    "unexpected_mate_sources": sorted(set(sources) - expected_sources)}
+    return None
+
+
+def prediction_fields(row):
+    """Check the receipt envelope before using a worker's claim of completion."""
+    if not isinstance(row, dict):
+        raise ValueError("prediction receipt must be an object")
+    if row["status"] in INCOMPLETE:
+        return
+    for key, kind in {
+        "status": str, "case": str, "morphology": bool, "sampling_capacity": str, "retained": list,
+        "candidates": list, "candidate_budget": int, "registered_candidates": int, "regions": list,
+        "seed": str, "input_ordinals": dict, "raw_reads": list, "flow": dict, "work": dict,
+    }.items():
+        if type(row[key]) is not kind:
+            raise ValueError(f"{key} must be {kind.__name__}")
+    if any(not isinstance(key, str) for key in row["retained"]):
+        raise ValueError("retained candidate IDs must be strings")
+    if any(type(row["work"][key]) is not int or row["work"][key] < 0 for key in COMMON_WORK | SHAPE_WORK):
+        raise ValueError("work counters must be nonnegative integers")
+
+
+def _compare_arm(row, arm, grade_row, reference, condition):
+    failures = []
+    case, capacity, catalog = (reference[key] for key in ("case", "capacity", "candidates"))
+    base, legal = set(reference["base_compatible"]), set(reference["legal"])
+    found = {item["id"]: item for item in row["candidates"]}
+    if (not all(isinstance(key, str) for key in found) or row["case"] != case or row["morphology"] != (arm == "D")
+            or row["sampling_capacity"] != capacity or found.keys() != catalog.keys()
+            or len(found) != len(row["candidates"])):
+        failures.append({"reason": "dispatch_or_catalog_mismatch", "arm": arm})
+    target = base if arm == "C" else legal
+    if grade_row["outcome"] == "incorrect_assertion" or set(row["retained"]) != target:
+        failures.append({"reason": "candidate_decision_disagrees_with_reference", "arm": arm,
+                         "candidate_ids": sorted(set(row["retained"]) ^ target)})
+    for key in sorted(found.keys() & catalog.keys()):
+        expected, actual = catalog[key], found[key]
+        reported_base = actual["base"]
+        if (not isinstance(actual["exclusions"], list) or not isinstance(reported_base["exclusions"], list)
+                or not isinstance(reported_base["fragments"], list) or not isinstance(reported_base["window"], dict)
+                or not isinstance(reported_base["local_flow"], list) or len(reported_base["local_flow"]) != 2
+                or any(not isinstance(mate["slot_options"], dict) for mate in reported_base["local_flow"])):
+            raise ValueError(f"invalid common evidence fields for candidate {key}")
+        fits_base = not reported_base["exclusions"]
+        if (fits_base != expected["base_compatible"] or (not actual["exclusions"]) != (key in row["retained"])
+                or actual["structure"]["phase_copies"][0][0] != expected["x"]):
+            failures.append({"reason": "candidate_evidence_mismatch", "arm": arm, "candidate": key})
+        seen = _pairs(actual)
+        for fragment, placements in expected["outer_intervals_by_path"].items():
+            if seen.get(fragment) != sorted(map(tuple, placements)):
+                failures.append({"reason": "literal_FR_placement_mismatch", "arm": arm,
+                                 "candidate": key, "fragment": fragment})
+        edge = _edge_failure(actual["paths"], expected["possible_read_edge_coverage"], row["raw_reads"])
+        if edge is not None:
+            failures.append({"reason": "literal_occurrence_edge_coverage_mismatch", "arm": arm,
+                             "candidate": key, **edge})
+        if arm == "D" and key in base:
+            shape = _shape_failure(actual["shape"], expected["required_cross_region_slots"],
+                                   require_conflict=key not in legal, finite=capacity == "one-per-slot")
+            if shape is not None:
+                failures.append({"reason": "invalid_or_missing_shape_slot_certificate", "arm": arm,
+                                 "candidate": key, **shape})
+        if condition == "G" and key not in legal:
+            observed = set()
+            for fragment in expected["missing_pair_fragment_ids"]:
+                placements = expected["pair_evidence"][fragment]
+                starts = [{hit[1] for item in placements for hit in item[f"r{mate}_matches"] if hit[0] == strand}
+                          for mate, strand in ((1, "+"), (2, "-"))]
+                if all(len(coords) == 1 for coords in starts):
+                    observed.add(tuple(next(iter(coords)) for coords in starts))
+            if len(observed) < 2:
+                failures.append({"reason": "G_lacks_two_observed_pair_witnesses", "arm": arm, "candidate": key})
+    return failures
 
 
 def compare(directory, condition, private, predictions, reference):
     legal, base, catalog = (set(reference[key]) for key in ("legal", "base_compatible", "candidates"))
     case, capacity = reference["case"], reference["capacity"]
-    grades = {arm: grade(row, legal, catalog) for arm, row in predictions.items()}
-    failures = []
+    grades, work = {}, {}
+    failures, evidence_errors = [], []
     expected_keys = {key for key, result in reference["candidates"].items() if result["x"] in TARGETS[condition]}
     if legal != expected_keys:
         failures.append({"reason": "registered_control_disagrees_with_reference", "expected_x": sorted(TARGETS[condition]),
@@ -138,53 +259,27 @@ def compare(directory, condition, private, predictions, reference):
         replays = []
         failures.append({"reason": "source_replay_failed", "detail": str(error)})
     for arm, row in predictions.items():
-        if row["status"] in {"resource_unresolved", "not_started", "worker_failed"}:
-            continue
-        found = {item["id"]: item for item in row["candidates"]}
-        if (row["case"] != case or row["morphology"] != (arm == "D")
-                or row["sampling_capacity"] != capacity or found.keys() != catalog
-                or len(found) != len(row["candidates"])):
-            failures.append({"reason": "dispatch_or_catalog_mismatch", "arm": arm})
-        if grades[arm]["outcome"] == "incorrect_assertion" or set(row["retained"]) != (base if arm == "C" else legal):
-            failures.append({"reason": "candidate_decision_disagrees_with_reference", "arm": arm,
-                             "candidate_ids": sorted(set(row["retained"]) ^ (base if arm == "C" else legal))})
-        for key in sorted(found.keys() & catalog):
-            expected = reference["candidates"][key]
-            actual = found[key]
-            fits_base = not actual["base"]["exclusions"]
-            if (fits_base != expected["base_compatible"] or (not actual["exclusions"]) != (key in row["retained"])
-                    or actual["structure"]["phase_copies"][0][0] != expected["x"]):
-                failures.append({"reason": "candidate_evidence_mismatch", "arm": arm, "candidate": key})
-            seen = _pairs(actual)
-            for fragment, placements in expected["outer_intervals_by_path"].items():
-                if seen.get(fragment) != sorted(map(tuple, placements)):
-                    failures.append({"reason": "literal_FR_placement_mismatch", "arm": arm,
-                                     "candidate": key, "fragment": fragment})
-            if condition in {"K", "R"} and arm == "D" and key in base:
-                if not _validate_shape(actual["shape"], require_conflict=key not in legal,
-                                       finite=capacity == "one-per-slot", pair_slots=expected["pair_slots"],
-                                       full_witness=expected["joint_witness"]):
-                    failures.append({"reason": "invalid_or_missing_shape_slot_certificate", "arm": arm, "candidate": key})
-            if condition == "G" and key not in legal:
-                observed = set()
-                for fragment in expected["missing_pair_fragment_ids"]:
-                    placements = expected["pair_evidence"][fragment]
-                    starts = [{hit[1] for row in placements for hit in row[f"r{mate}_matches"] if hit[0] == strand}
-                              for mate, strand in ((1, "+"), (2, "-"))]
-                    if all(len(rows) == 1 for rows in starts):
-                        observed.add(tuple(next(iter(rows)) for rows in starts))
-                if len(observed) < 2:
-                    failures.append({"reason": "G_lacks_two_observed_pair_witnesses", "arm": arm, "candidate": key})
+        try:
+            prediction_fields(row)
+            if row["status"] == "malformed_prediction_receipt":
+                raise ValueError(row["error"])
+            grades[arm] = grade(row, legal, catalog)
+            if row["status"] not in INCOMPLETE:
+                failures += _compare_arm(row, arm, grades[arm], reference, condition)
+                work[arm] = {"common": {k: row["work"][k] for k in sorted(COMMON_WORK)},
+                             "cross_region": {k: row["work"][k] for k in sorted(SHAPE_WORK)},
+                             "explicit_cache_hits": 0}
+        except (KeyError, ValueError, IndexError, TypeError, AttributeError) as error:
+            reason = "malformed_prediction_receipt"
+            evidence_errors.append({"reason": reason, "arm": arm, "detail": str(error)})
+            grades[arm] = grade({"status": reason}, legal, catalog)
     complete = all(not row["unassessed"] for row in grades.values())
     if complete and not _same_common(predictions["C"], predictions["D"]):
         failures.append({"reason": "C_D_shared_evidence_mismatch"})
-    work = {arm: {"common": {k: row["work"][k] for k in sorted(COMMON_WORK)},
-                  "cross_region": {k: row["work"][k] for k in sorted(SHAPE_WORK)}, "explicit_cache_hits": 0}
-            for arm, row in predictions.items() if "work" in row}
     return {"status": "counterexample" if failures else ("scored" if complete else "evidence_insufficient"),
             "condition": condition, "candidate_ids": sorted(catalog), "legal": sorted(legal),
             "shared_compatible": sorted(base), "grades": grades, "C_to_D": [grades[a]["outcome"] for a in ("C", "D")],
-            "work": work, "hidden_replays": replays, "counterexamples": failures}
+            "work": work, "hidden_replays": replays, "counterexamples": failures, "evidence_errors": evidence_errors}
 
 
 def capacity_pair_failures(k, r):
@@ -192,7 +287,7 @@ def capacity_pair_failures(k, r):
     failures = []
     for arm in ("C", "D"):
         first, second = k[arm], r[arm]
-        if "raw_reads" not in first or "raw_reads" not in second:
+        if first["status"] in INCOMPLETE or second["status"] in INCOMPLETE:
             continue
         if any(first[key] != second[key] for key in ("regions", "seed", "input_ordinals", "raw_reads", "flow")):
             failures.append({"arm": arm, "reason": "K_R_shared_raw_evidence_differs"})

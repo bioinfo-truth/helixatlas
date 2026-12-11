@@ -3,6 +3,7 @@
 from datetime import datetime, timezone
 from hashlib import file_digest, sha256
 import json
+import os
 from pathlib import Path
 import re
 import subprocess
@@ -10,7 +11,8 @@ import subprocess
 BASELINE = "06f7399380a17bcd4021f81b4bfaa35f5565d6e3"
 RULES = "7b767cf33251466faefc885d8f5c5387e2e3506c"
 BRANCH = "antumi/90ec274b-review-structure-family-capacity"
-VERSION = "helixatlas-163/v1"
+VERSION = "helixatlas-163/v2"
+TASK = "90ec274b-7d42-4819-ad45-0655f4785b2a"
 REPO = Path(__file__).resolve().parents[2]
 CODE = "scripts/m1_4_small_batch"
 DOC = "docs/m1-4-small-batch.md"
@@ -112,3 +114,42 @@ def fresh_batch(batch):
     if batch.resolve().is_relative_to(REPO):
         raise ValueError("use a separate evidence directory outside the task worktree")
     batch.mkdir(mode=0o700)
+
+
+def _launch_root():
+    common = Path(git("rev-parse", "--path-format=absolute", "--git-common-dir").decode().strip())
+    return common / f"helixatlas-163-{TASK}"
+
+
+def _sync_directory(directory):
+    fd = os.open(directory, os.O_DIRECTORY)
+    try:
+        os.fsync(fd)
+    finally:
+        os.close(fd)
+
+
+def claim_stage(batch, output, stage, freeze_sha256, admitted_sha256, receipt):
+    """Consume an admitted stage once within the original task's host repository."""
+    root = _launch_root()
+    root.mkdir(mode=0o700, exist_ok=True)
+    _sync_directory(root.parent)
+    claim = root / f"{freeze_sha256}.{stage}"
+    if output.exists():
+        raise FileExistsError(f"stage output already exists: {output}")
+    try:
+        claim.mkdir(mode=0o700)
+    except FileExistsError as error:
+        raise ValueError(f"{stage} already claimed for {freeze_sha256}: {claim}") from error
+    # The directory is the authority. Even an interrupted or missing metadata
+    # write consumes the claim. Sync it before any worker can be started.
+    _sync_directory(root)
+    with (claim / "start.json").open("x", encoding="utf-8") as stream:
+        json.dump({"stage": stage, "freeze_sha256": freeze_sha256, "admitted_sha256": admitted_sha256,
+                   "native_result_ref": receipt["native_result_ref"], "batch": str(batch.resolve()),
+                   "utc": utc(), "task": TASK}, stream, sort_keys=True, indent=2)
+        stream.write("\n")
+        stream.flush()
+        os.fsync(stream.fileno())
+    _sync_directory(claim)
+    return claim / "start.json"
