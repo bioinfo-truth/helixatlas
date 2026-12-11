@@ -2,9 +2,10 @@
 
 from collections import Counter, defaultdict
 from hashlib import sha256
+from math import prod
 
 from .protocol import K, MAX_CANDIDATES, READ
-from .reference import molecules, observation, rc
+from .reference import _component, molecules, observation, rc
 
 COMMON_WORK = {"candidates_expanded", "expanded_path_states", "mate_prefix_checks", "exact_mate_placements",
                "pair_geometry_checks", "window_assignments", "seed_windows", "local_slot_checks",
@@ -135,6 +136,34 @@ def _raw_mates(row, pairs, reference):
     return indices, None
 
 
+def _raw_flow_failure(flow, pairs, raw_indices):
+    sources = defaultdict(list)
+    width = K + 1
+    for fragment, (first, second) in pairs.items():
+        for offset in range(READ - K):
+            stop = offset + width
+            sources[first[offset:stop]].append((raw_indices[fragment, 1], "+", (offset, stop)))
+            sources[rc(second[offset:stop])].append((raw_indices[fragment, 2], "-", (offset, stop)))
+    if diff := _difference(flow.keys(), sources.keys()):
+        return {"literal_inventory": diff}
+    fragments = {index: fragment for (fragment, _), index in raw_indices.items()}
+    for literal in sorted(sources):
+        item, expected = flow[literal], sources[literal]
+        reported = []
+        for index, strand, interval in _list(item, "sources"):
+            if type(index) is not int:
+                raise ValueError("flow read index must be an integer")
+            reported.append((index, strand, _integers(interval, 2)))
+        if diff := _difference(reported, expected):
+            return {"literal": literal, "sources": diff}
+        visits = {index for index, _, _ in expected}
+        for field, count in (("visit_count", len(expected)), ("read_count", len(visits)),
+                             ("fragment_count", len({fragments[index] for index in visits}))):
+            if type(item[field]) is not int or item[field] != count:
+                return {"literal": literal, "field": field, "expected": count, "reported": item[field]}
+    return None
+
+
 def _resolve_pair(indices, placements):
     first, second = _integers(indices, 2)
     if not (0 <= first < len(placements[0]) and 0 <= second < len(placements[1])):
@@ -200,6 +229,102 @@ def _literal_placements(fragments, evidence, raw_indices):
     return all_placements, None
 
 
+def _interval_relation(interval, seed_interval):
+    low, high = interval
+    start, end = seed_interval
+    if max(low, start) >= min(high, end):
+        return "disjoint"
+    return {
+        (False, False): "within", (True, False): "extends_left",
+        (False, True): "extends_right", (True, True): "extends_both",
+    }[low < start, high > end]
+
+
+def _window_exclusions(expected, seed):
+    if not expected["pair_slots"][seed]:
+        return ["seed_no_compatible_placement_pair"]
+    return ["no_connected_assignment"] if expected["connected_coordinate_witness"] is None else []
+
+
+def _window_failure(window, expected, placements, seed):
+    # Copy aliases share a physical pair. Keep distinct paths and mate coordinates.
+    options = {
+        fragment: {((path, "+", a, a + READ), (path, "-", b, b + READ)): (path, 0, a, b)
+                   for path, _, a, b in slots}
+        for fragment, slots in expected["pair_slots"].items()
+    }
+    seed_pairs = options[seed]
+    missing = sorted(fragment for fragment, pairs in options.items() if not pairs)
+    others = sorted(fragment for fragment, pairs in options.items() if fragment != seed and pairs)
+    for field, want in (("seed_fragment_id", seed), ("missing_pair_fragment_ids", missing),
+                        ("exclusions", _window_exclusions(expected, seed))):
+        got = sorted(_list(window, field)) if isinstance(want, list) else window[field]
+        if got != want:
+            return {"field": field, "expected": want, "reported": got}
+
+    seen_seeds = set()
+    # Valid per-fragment choices, no duplicate selections, and the product count
+    # establish exhaustiveness without materializing a second Cartesian product.
+    alternative_count = prod(len(options[fragment]) for fragment in others)
+    for initial in _list(window, "initial_windows"):
+        indices = _list(initial, "seed_placement_indices")
+        pair = _resolve_pair(indices, placements[seed])
+        if pair not in seed_pairs or pair in seen_seeds:
+            return {"fragment": seed, "field": "seed_placement_indices", "reported": indices,
+                    "resolved_mates": pair, "duplicate": pair in seen_seeds}
+        seen_seeds.add(pair)
+        seed_slot = seed_pairs[pair]
+        initial_interval = seed_slot[2], seed_slot[3] + READ
+        reported = _coords(initial, "initial_path_interval")
+        if reported != initial_interval:
+            return {"fragment": seed, "field": "initial_path_interval", "expected": initial_interval,
+                    "reported": reported}
+
+        seen = set()
+        work = Counter()
+        for index, alternative in enumerate(_list(initial, "alternatives")):
+            context = {"seed_placement_indices": indices, "alternative": index}
+            choices = alternative["fragment_placement_indices"]
+            if not isinstance(choices, dict):
+                raise ValueError("fragment_placement_indices must be an object")
+            if diff := _difference(choices.keys(), others):
+                return {**context, "field": "fragment_placement_indices", "fragment_inventory": diff}
+            selection = {seed: seed_slot}
+            for fragment in others:
+                chosen = _resolve_pair(choices[fragment], placements[fragment])
+                if chosen not in options[fragment]:
+                    return {**context, "fragment": fragment, "field": "fragment_placement_indices",
+                            "reported": choices[fragment], "resolved_mates": chosen}
+                selection[fragment] = options[fragment][chosen]
+            assignment = tuple(selection.values())
+            if assignment in seen:
+                return {**context, "field": "alternatives", "duplicate_selection": True}
+            seen.add(assignment)
+
+            reached = _component(selection, seed, work)
+            unlinked = sorted(selection.keys() - reached)
+            reachable = (min(selection[f][2] for f in reached), max(selection[f][3] + READ for f in reached))
+            relations = {f: _interval_relation((selection[f][2], selection[f][3] + READ), initial_interval)
+                         for f in others}
+            compatible = not (missing or unlinked)
+            if type(alternative["compatible"]) is not bool:
+                raise ValueError("window alternative compatible must be boolean")
+            for field, got, want in (
+                ("unlinked_fragment_ids", sorted(_list(alternative, "unlinked_fragment_ids")), unlinked),
+                ("reachable_path_interval", _coords(alternative, "reachable_path_interval"), reachable),
+                ("relations_to_seed", alternative["relations_to_seed"], relations),
+                ("compatible", alternative["compatible"], compatible),
+            ):
+                if got != want:
+                    return {**context, "field": field, "expected": want, "reported": got}
+        if len(seen) != alternative_count:
+            return {"seed_placement_indices": indices, "field": "alternatives",
+                    "expected_count": alternative_count, "reported_count": len(seen)}
+    if diff := _difference(seen_seeds, seed_pairs.keys()):
+        return {"fragment": seed, "field": "initial_windows", "seed_pairs": diff}
+    return None
+
+
 def _same_common(c, d):
     fields = ("candidate_budget", "registered_candidates", "regions", "seed", "input_ordinals", "raw_reads", "flow")
     if any(c[key] != d[key] for key in fields):
@@ -209,31 +334,32 @@ def _same_common(c, d):
             and all(c["work"][key] == 0 for key in SHAPE_WORK))
 
 
-def _shape_failure(shape, expected, *, require_conflict, finite):
-    if shape is None:
+def _slot_failure(receipt, expected, *, require_conflict, finite):
+    if receipt is None:
         return {"missing_fragment_ids": sorted(expected)}
-    options = {f: {tuple(slot) for slot in slots} for f, slots in shape["slot_options"].items()}
+    options = {f: {_integers(slot, 4) for slot in slots} for f, slots in receipt["slot_options"].items()}
     if options.keys() != expected.keys():
         missing = sorted(expected.keys() - options.keys())
         return {"missing_fragment_ids": missing, "unexpected_fragment_ids": sorted(options.keys() - expected.keys()),
                 "missing_fragment_slots": {fragment: expected[fragment] for fragment in missing}}
     for fragment, slots in options.items():
-        if slots != {tuple(slot) for slot in expected[fragment]} or len(slots) != len(shape["slot_options"][fragment]):
+        if slots != {tuple(slot) for slot in expected[fragment]} or len(slots) != len(receipt["slot_options"][fragment]):
             return {"fragment": fragment, "expected_slots": expected[fragment], "reported_slots": sorted(slots)}
     if require_conflict:
-        bad = shape.get("deficiency", {})
+        bad = receipt.get("deficiency", {})
         fragments = set(bad.get("fragment_ids", ()))
-        slots = {tuple(row) for row in bad.get("slots", ())}
-        if (fragments and fragments <= options.keys() and len(fragments) > len(slots)
-                and set().union(*(options[f] for f in fragments)) == slots):
+        slots = {_integers(row, 4) for row in bad.get("slots", ())}
+        if ("witness" not in receipt and fragments and fragments <= options.keys() and len(fragments) > len(slots)
+                and (finite or not slots) and set().union(*(options[f] for f in fragments)) == slots
+                and len(fragments) == len(bad["fragment_ids"]) and len(slots) == len(bad["slots"])):
             return None
         return {"invalid_deficiency": bad}
-    if "witness" in shape:
-        witness = {f: tuple(slot) for f, slot in shape["witness"].items()}
+    if "witness" in receipt and "deficiency" not in receipt:
+        witness = {f: _integers(slot, 4) for f, slot in receipt["witness"].items()}
         if (witness.keys() == options.keys() and all(slot in options[f] for f, slot in witness.items())
                 and (not finite or len(set(witness.values())) == len(witness))):
             return None
-    return {"invalid_witness": shape.get("witness")}
+    return {"invalid_witness": receipt.get("witness")}
 
 
 def _cross_region_failure(support, expected, regions, raw_indices):
@@ -390,12 +516,16 @@ def _compare_arm(row, arm, grade_row, reference, condition, pairs):
             or len(found) != len(row["candidates"])):
         failures.append({"reason": "dispatch_or_catalog_mismatch", "arm": arm})
     target = base if arm == "C" else legal
-    if grade_row["outcome"] == "incorrect_assertion" or set(row["retained"]) != target:
+    if (grade_row["outcome"] == "incorrect_assertion" or set(row["retained"]) != target
+            or len(row["retained"]) != len(target)):
         failures.append({"reason": "candidate_decision_disagrees_with_reference", "arm": arm,
                          "candidate_ids": sorted(set(row["retained"]) ^ target)})
     raw_indices, raw_error = _raw_mates(row, pairs, reference)
     if raw_error is not None:
         return failures + [{"reason": "raw_mate_provenance_mismatch", "arm": arm, **raw_error}]
+    if flow_error := _raw_flow_failure(row["flow"], pairs, raw_indices):
+        failures.append({"reason": "raw_literal_flow_mismatch", "arm": arm, **flow_error})
+    finite = capacity == "one-per-slot"
     for key in sorted(found.keys() & catalog.keys()):
         expected, actual = catalog[key], found[key]
         reported_base = actual["base"]
@@ -404,21 +534,42 @@ def _compare_arm(row, arm, grade_row, reference, condition, pairs):
                 or not isinstance(reported_base["local_flow"], list) or len(reported_base["local_flow"]) != 2
                 or any(not isinstance(mate["slot_options"], dict) for mate in reported_base["local_flow"])):
             raise ValueError(f"invalid common evidence fields for candidate {key}")
-        fits_base = not reported_base["exclusions"]
-        if (fits_base != expected["base_compatible"] or (not actual["exclusions"]) != (key in row["retained"])
-                or actual["structure"]["phase_copies"][0][0] != expected["x"]):
-            failures.append({"reason": "candidate_evidence_mismatch", "arm": arm, "candidate": key})
+        # The common stop reason comes from the independent window and the two marginal solves.
+        common_exclusions = _window_exclusions(expected, reference["seed"])
+        if expected["failed_mates"]:
+            common_exclusions.append("local_mate_coverage_capacity")
+        exclusions = common_exclusions.copy()
+        if arm == "D" and key in base - legal:
+            exclusions.append("cross_region_trace_capacity")
+        x = expected["x"]
+        other = len(catalog) - 1 - x
+        phase_copies = [[x, other], [other, x]]
+        for field, got, want in (("base.exclusions", reported_base["exclusions"], common_exclusions),
+                                 ("exclusions", actual["exclusions"], exclusions),
+                                 ("phase_copies", actual["structure"]["phase_copies"], phase_copies)):
+            if got != want:
+                failures.append({"reason": "candidate_evidence_mismatch", "arm": arm, "candidate": key,
+                                 "field": field, "expected": want, "reported": got})
         placements, mismatch = _literal_placements(reported_base["fragments"], expected["pair_evidence"], raw_indices)
         if mismatch is not None:
             failures.append({"reason": "literal_FR_placement_mismatch", "arm": arm, "candidate": key, **mismatch})
         else:
+            window = _window_failure(reported_base["window"], expected, placements, reference["seed"])
+            if window is not None:
+                failures.append({"reason": "seed_window_mismatch", "arm": arm, "candidate": key, **window})
             edge = _edge_failure(actual["paths"], expected, placements, raw_indices)
             if edge is not None:
                 failures.append({"reason": "literal_occurrence_edge_coverage_mismatch", "arm": arm,
                                  "candidate": key, **edge})
+        for mate, (receipt, slots) in enumerate(zip(reported_base["local_flow"], expected["marginal_slots"],
+                                                    strict=True), 1):
+            failure = _slot_failure(receipt, slots, require_conflict=mate in expected["failed_mates"], finite=finite)
+            if failure is not None:
+                failures.append({"reason": "local_mate_slot_certificate_mismatch", "arm": arm,
+                                 "candidate": key, "mate": mate, **failure})
         if arm == "D" and key in base:
-            shape = _shape_failure(actual["shape"], expected["required_cross_region_slots"],
-                                   require_conflict=key not in legal, finite=capacity == "one-per-slot")
+            shape = _slot_failure(actual["shape"], expected["required_cross_region_slots"],
+                                  require_conflict=key not in legal, finite=finite)
             if shape is not None:
                 failures.append({"reason": "invalid_or_missing_shape_slot_certificate", "arm": arm,
                                  "candidate": key, **shape})

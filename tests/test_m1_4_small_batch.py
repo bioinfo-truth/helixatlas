@@ -373,6 +373,93 @@ class SmallBatchTests(unittest.TestCase):
     def test_sealed_false_pair_provenance_stops_scoring(self):
         self._check_sealed_stop("development-pair-provenance-stop", "false_pair_provenance")
 
+    def test_seed_window_checks_semantics_and_preserves_physical_alternatives(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            fixtures, _ = sample("single-island")
+            fixture = fixtures[-1]
+            case, capacity = fixture["case"], fixture["capacity"]
+            generation.materialize_case(root, fixture)
+            inputs = root / case
+            evaluated = reference.evaluate(inputs, case, capacity)
+            control = _predict(inputs, fixture)
+            key = evaluated["legal"][0]
+
+            def candidate(report):
+                return next(row for row in report["candidates"] if row["id"] == key)
+
+            def window(report):
+                return candidate(report)["base"]["window"]["initial_windows"][0]
+
+            first = window(control["C"])
+            self.assertGreater(len(first["alternatives"]), 1)
+            fragment = next(f for f, indices in first["alternatives"][0]["fragment_placement_indices"].items()
+                            if indices != first["alternatives"][1]["fragment_placement_indices"][f])
+            original = first["alternatives"][0]["fragment_placement_indices"][fragment]
+            alternate = first["alternatives"][1]["fragment_placement_indices"][fragment]
+            self.assertNotEqual(original[0], alternate[0])
+
+            def select_different_paths(report):
+                window(report)["alternatives"][0]["fragment_placement_indices"][fragment] = [original[0], alternate[1]]
+
+            def mark_unlinked(report):
+                window(report)["alternatives"][0]["unlinked_fragment_ids"].append(fragment)
+
+            def change_initial_interval(report):
+                window(report)["initial_path_interval"][0] += 1
+
+            def change_reachable_interval(report):
+                window(report)["alternatives"][0]["reachable_path_interval"][1] -= 1
+
+            def change_seed_reference(report):
+                window(report)["seed_placement_indices"][0] = -1
+
+            def break_slot_witness(report):
+                witness = candidate(report)["base"]["local_flow"][0]["witness"]
+                witness[fragment][1] = 999
+
+            def break_raw_flow(report):
+                report["flow"][min(report["flow"])]["fragment_count"] += 1
+
+            variants = (
+                ("cross_path_pair", select_different_paths, "seed_window_mismatch", "fragment_placement_indices"),
+                ("false_unlinked", mark_unlinked, "seed_window_mismatch", "unlinked_fragment_ids"),
+                ("wrong_seed_interval", change_initial_interval, "seed_window_mismatch", "initial_path_interval"),
+                ("wrong_component_span", change_reachable_interval, "seed_window_mismatch", "reachable_path_interval"),
+                ("wrong_seed_pair", change_seed_reference, "seed_window_mismatch", "seed_placement_indices"),
+                ("missing_alternative", lambda row: window(row)["alternatives"].pop(),
+                 "seed_window_mismatch", "alternatives"),
+                ("duplicate_alternative", lambda row: window(row)["alternatives"].append(first["alternatives"][0]),
+                 "seed_window_mismatch", "alternatives"),
+                ("bad_marginal_witness", break_slot_witness, "local_mate_slot_certificate_mismatch", None),
+                ("bad_raw_flow", break_raw_flow, "raw_literal_flow_mismatch", "fragment_count"),
+            )
+            results = {}
+            for name, mutate, reason, field in variants:
+                with self.subTest(name=name):
+                    predictions = deepcopy(control)
+                    for report in predictions.values():
+                        mutate(report)
+                    scored = scoring.compare(inputs, "E", fixture, predictions, evaluated)
+                    self.assertEqual(scored["status"], "counterexample", scored)
+                    self.assertEqual(scored["C_to_D"], ["incorrect_assertion"] * 2)
+                    failures = scored["counterexamples"]
+                    self.assertEqual([(row["arm"], row["reason"], row.get("field")) for row in failures],
+                                     [(arm, reason, field) for arm in ("C", "D")])
+                    if name == "cross_path_pair":
+                        self.assertTrue(all(row["resolved_mates"][0][0] != row["resolved_mates"][1][0]
+                                            for row in failures))
+                    results[name] = failures
+            for report in control.values():
+                window(report)["alternatives"].reverse()
+            scored = scoring.compare(inputs, "E", fixture, control, evaluated)
+            self.assertEqual(scored["status"], "scored", scored)
+            self.assertEqual(scored["C_to_D"], ["exact_equivalence_class"] * 2)
+            _evidence("window-semantic-variants.json", {"variants": results, "reordered_alternatives": scored})
+
+    def test_sealed_false_seed_window_reference_stops_scoring(self):
+        self._check_sealed_stop("development-seed-window-stop", "false_seed_window")
+
     def _check_sealed_stop(self, bundle_name, mutation):
         with TemporaryDirectory() as directory:
             root = Path(directory)
@@ -410,6 +497,14 @@ class SmallBatchTests(unittest.TestCase):
                             _remove_support(result)
                         elif mutation == "false_pair_provenance":
                             _corrupt_pair_sources(result)
+                        elif mutation == "false_seed_window":
+                            retained, = result["retained"]
+                            candidate = next(row for row in result["candidates"] if row["id"] == retained)
+                            window = candidate["base"]["window"]["initial_windows"][0]
+                            choices = window["alternatives"][0]["fragment_placement_indices"]
+                            fragment = "f5092317fdc589b6966a49e43"
+                            self.assertEqual(choices[fragment], [0, 0])
+                            choices[fragment] = [999, 0]
                 else:
                     result = reference.evaluate(inputs, case, capacity)
                 write_json(output / "stdout", result)
@@ -463,7 +558,7 @@ class SmallBatchTests(unittest.TestCase):
                 ledger_file = batch_cli.score(origin, seal_admit)
                 original_scores_ledger = digest(ledger_file)
                 ledger = read_json(ledger_file)
-                malformed = mutation != "false_pair_provenance"
+                malformed = mutation in {"missing_candidates", "missing_support"}
                 self.assertEqual(ledger["stop_reason"], "malformed_prediction_receipt" if malformed else "counterexample")
                 self.assertEqual(len(ledger["cases"]), 12)
                 first, *remaining = ledger["cases"]
@@ -472,6 +567,7 @@ class SmallBatchTests(unittest.TestCase):
                     "missing_candidates": ["malformed_prediction_receipt", "correct_unique"],
                     "missing_support": ["correct_unique", "malformed_prediction_receipt"],
                     "false_pair_provenance": ["incorrect_assertion", "incorrect_assertion"],
+                    "false_seed_window": ["incorrect_assertion", "incorrect_assertion"],
                 }
                 self.assertEqual(first["C_to_D"], states[mutation])
                 if malformed:
@@ -500,6 +596,15 @@ class SmallBatchTests(unittest.TestCase):
                 primary = read_json(minimal)["reason"]
                 if malformed:
                     self.assertIn("candidates" if mutation == "missing_candidates" else "support", primary["detail"])
+                elif mutation == "false_seed_window":
+                    failures = first["counterexamples"]
+                    self.assertEqual([failure["arm"] for failure in failures], ["C", "D"])
+                    for failure in failures:
+                        self.assertEqual(failure["reason"], "seed_window_mismatch")
+                        self.assertEqual(failure["fragment"], "f5092317fdc589b6966a49e43")
+                        self.assertEqual(failure["reported"], [999, 0])
+                        self.assertIsNone(failure["resolved_mates"])
+                    self.assertEqual(primary, failures[0])
                 else:
                     self.assertEqual(primary["reason"], "literal_occurrence_edge_coverage_mismatch")
                     self.assertTrue(primary["pair_references"]["missing"])

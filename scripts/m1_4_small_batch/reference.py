@@ -237,6 +237,7 @@ def _solve(paths, pairs, grid, regions, seed, finite, work):
                                                               if ids and edge not in localized]})
     return {"base_compatible": base, "legal": witness is not None, "pair_evidence": evidence,
             "pair_slots": {f: sorted(slots) for f, slots in joint.items()},
+            "marginal_slots": [{f: sorted(slots) for f, slots in options.items()} for options in marginals],
             "required_cross_region_slots": required,
             "outer_intervals_by_path": intervals, "possible_read_edge_coverage": coverage,
             "seed_component_fragment_ids": sorted(in_window),
