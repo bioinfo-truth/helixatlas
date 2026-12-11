@@ -57,13 +57,15 @@
 
 ## 2. 当前已有的真实命令
 
-从保留的 #172 冻结执行工作树根目录调用，`batch` 为 **已存在的受控 #172 批次**绝对路径，`evidence_root` 为其父目录。其冻结执行提交为 `d4851c2dccfd5d1f4e591c71ab3c22d8f711f985`，入口要求该提交为当前 HEAD 或其祖先，并检查实时文件哈希。当前 #174 基线的冻结执行文件字节相同，历史提交不在其祖先链中。两条 `verify` 只读打印摘要。`verify BATCH seal` 复核封存、调度和归档的预测 `freeze` 准入回执。独立 `seal` 准入回执由会启动评分的 `score BATCH ADMISSION` 核验，历史入口没有等价的只读 `seal` 准入命令。输入审计读取历史私有材料和控制，以输入独立审查身份运行。下列命令仅作历史入口对照，本次验证仅静态核对签名和源码。[封存校验及评分准入](../../scripts/m1_4_joint_panel/__main__.py)
+从保留的 #172 冻结执行工作树根目录调用，`batch` 为 **已存在的受控 #172 批次**绝对路径，`evidence_root` 为其父目录。其冻结执行提交为 `d4851c2dccfd5d1f4e591c71ab3c22d8f711f985`，入口要求该提交为当前 HEAD 或其祖先，并检查实时文件哈希。当前 #174 基线的冻结执行文件字节相同，历史提交不在其祖先链中。运行下列只读示例前，须已按该历史提交的 `uv.lock` 准备好 Python 环境。`historical_python` 指向该环境的解释器绝对路径，示例假定环境位于该工作树的 `.venv`。直接调用解释器，避免 `uv run --frozen` 同步环境，并用 `-B` 禁止写入 Python 字节码缓存。
+
+两条 `verify` 只读打印摘要。`verify BATCH seal` 复核封存、调度和归档的预测 `freeze` 准入回执。独立 `seal` 准入回执由会启动评分的 `score BATCH ADMISSION` 核验，历史入口没有等价的只读 `seal` 准入命令。输入审计读取历史私有材料和控制，以输入独立审查身份运行。下列命令仅作历史入口对照，本次验证仅静态核对签名和源码。[封存校验及评分准入](../../scripts/m1_4_joint_panel/__main__.py)
 
 ```sh
-uv_exec="$HOME/.local/bin/uv"
-"$uv_exec" run --frozen python -B -m scripts.m1_4_joint_panel verify "$batch" freeze
-"$uv_exec" run --frozen python -B docs/m1-4-joint-panel/audit-inputs.py "$batch"
-"$uv_exec" run --frozen python -B -m scripts.m1_4_joint_panel verify "$batch" seal
+historical_python="$PWD/.venv/bin/python"
+"$historical_python" -B -m scripts.m1_4_joint_panel verify "$batch" freeze
+"$historical_python" -B docs/m1-4-joint-panel/audit-inputs.py "$batch"
+"$historical_python" -B -m scripts.m1_4_joint_panel verify "$batch" seal
 ```
 
 现有 `freeze BATCH COMMIT [--reuse-anonymity FILE]` 会执行 #172 的材料化与运行时打包。现有 `probe BATCH OUTPUT` 写隔离与计量探针回执。现有 `predict BATCH ADMISSION` 与 `score BATCH ADMISSION` 只接受 #172 的对应冻结/封存收据，使用一次领取，执行会消耗实际预算。历史监督启动命令使用 `systemd-run --user --wait --pipe --collect -p Delegate=memory --working-directory="$PWD"` 加锁定解释器及对应模块参数，可直接参照 #172 运行说明。#172 的 `export-score-evidence.py EVIDENCE_ROOT OUTPUT` 需已完成的评分和所有原始回执，写公开索引与账本。现有 Rmd 渲染命令读取 #172 证据。开发入口和直接 `helixatlas_sphere.cross_region_joint` 只能作 #172 组件参照，单独调用无法完成 H2 的冻结、隔离或验收。 [现有各命令及作用](README.md)
