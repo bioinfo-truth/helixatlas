@@ -134,7 +134,7 @@ def _jobs_for_case(batch, case, round_number=1):
     return {arm: batch / "predictions" / str(round_number) / case / arm for arm in ("C", "D")}
 
 
-def _resource_receipt(job, hashes):
+def _verify_resource_receipt(job, hashes):
     path = job / "resource.json"
     data = path.read_bytes()
     if sha256(data).hexdigest() != hashes["resource.json"]:
@@ -145,19 +145,16 @@ def _resource_receipt(job, hashes):
         raise ValueError(f"prediction resource identity mismatch: {path}")
     if row["raw_sha256"] != {name: hashes[name] for name in RAW_STREAMS}:
         raise ValueError(f"prediction stream receipt mismatch: {job}")
-    return row
 
 
-def _finish_job(job, row):
-    hashes = {}
+def _finish_job(job, hashes):
     for name in JOB_FILES:
         path = job / name
         if path.is_symlink() or not path.is_file():
             raise ValueError(f"missing or non-regular prediction artifact: {path}")
-        hashes[name] = digest(path)
-    if _resource_receipt(job, hashes) != row:
-        raise ValueError(f"prediction resource receipt differs from completed job: {job}")
-    return hashes
+        if digest(path) != hashes[name]:
+            raise ValueError(f"prediction completion digest mismatch: {path}")
+    _verify_resource_receipt(job, hashes)
 
 
 def _checked_schedule(output, dispatch, inventory):
@@ -185,7 +182,7 @@ def _checked_schedule(output, dispatch, inventory):
         for name in JOB_FILES:
             if hashes[name] != jobs[job][name]:
                 raise ValueError(f"prediction completion digest mismatch: {job}/{name}")
-        _resource_receipt(output / job, hashes)
+        _verify_resource_receipt(output / job, hashes)
     return schedule
 
 
@@ -220,11 +217,13 @@ def predict(batch, admission):
                 if time.monotonic_ns() - start + PREDICTION_SECONDS*10**9 > TOTAL_NS:
                     stop = {"reason": "total_wall_budget", "case": case, "round": round_number, "arm": arm}
                     break
-                row = measure(paths[arm], batch / "runtime", batch / "predict-app", bindings,
-                              manifest["supervision"], parent, "predict", case, arm, PREDICTION_SECONDS, expected)
+                row, hashes = measure(paths[arm], batch / "runtime", batch / "predict-app", bindings,
+                                      manifest["supervision"], parent, "predict", case, arm,
+                                      PREDICTION_SECONDS, expected)
                 job = paths[arm].relative_to(output).as_posix()
                 try:
-                    jobs[job] = _finish_job(paths[arm], row)
+                    _finish_job(paths[arm], hashes)
+                    jobs[job] = hashes
                 except (ValueError, OSError, TypeError, KeyError) as error:
                     _failure(output, "prediction_artifact_mismatch", case=case, round=round_number,
                              arm=arm, error=str(error))
@@ -366,8 +365,8 @@ def score(batch, admission):
                     if path.is_relative_to(batch / "predictions"):
                         expected[name] = seal["prediction_inventory"][
                             path.relative_to(batch / "predictions").as_posix()]
-                resources = measure(output / case, batch / "runtime", batch / "score-app", bindings,
-                                    manifest["supervision"], parent, "score", case, "", SCORE_SECONDS, expected)
+                resources, _ = measure(output / case, batch / "runtime", batch / "score-app", bindings,
+                                       manifest["supervision"], parent, "score", case, "", SCORE_SECONDS, expected)
                 jobs += 1
                 row["score_resource"] = (output / case / "resource.json").relative_to(batch).as_posix()
                 if resources["status"] == "completed":

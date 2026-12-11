@@ -2,7 +2,8 @@
 
 from contextlib import contextmanager
 from fractions import Fraction
-from hashlib import file_digest
+from hashlib import file_digest, sha256
+import json
 import os
 from pathlib import Path
 import shutil
@@ -219,11 +220,12 @@ def measure(out, runtime, app, bindings, environment, parent, mode, case, arm, s
     if row["limit"]:
         row["status"] = "resource_unresolved"
     row.update(utc_finished=utc(), raw_sha256={name: digest(out / name) for name in RAW_STREAMS})
-    write_json(out / "resource.json", row)
-    with (out / "resource.json").open("rb") as resource:
-        os.fsync(resource.fileno())
+    data = (json.dumps(row, sort_keys=True, indent=2) + "\n").encode()
+    with (out / "resource.json").open("xb") as resource:
+        resource.write(data)
+        _sync_output(resource)
     _sync_dir(out)
-    return row
+    return row, row["raw_sha256"] | {"resource.json": sha256(data).hexdigest()}
 
 
 def probe(out, batch, environment, parent):
@@ -231,5 +233,6 @@ def probe(out, batch, environment, parent):
     with tempfile.TemporaryDirectory(prefix="helixatlas-172-probe-") as directory:
         path = Path(directory) / "sentinel"
         path.write_text("delegation-probe")
-        return measure(out, batch / "runtime", batch / "predict-app", {"sentinel": path}, environment,
-                       parent, "probe", "", "", CONTRACT["prediction_seconds"])
+        row, _ = measure(out, batch / "runtime", batch / "predict-app", {"sentinel": path}, environment,
+                         parent, "probe", "", "", CONTRACT["prediction_seconds"])
+        return row

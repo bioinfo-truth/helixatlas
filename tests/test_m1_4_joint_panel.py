@@ -184,7 +184,7 @@ class JointPanelScheduleTests(unittest.TestCase):
                "status": "resource_unresolved" if limited else "completed",
                "raw_sha256": {name: digest(job / name) for name in panel_run.RAW_STREAMS}}
         write_json(job / "resource.json", row)
-        return row
+        return row, row["raw_sha256"] | {"resource.json": digest(job / "resource.json")}
 
     def planned_truth(self):
         private = self.root / "private"
@@ -287,14 +287,22 @@ class JointPanelScheduleTests(unittest.TestCase):
                     path.write_bytes(original)
         panel_run.sealed(self.root)
 
-    def test_altered_stream_cannot_match_completed_worker_resource_receipt(self):
+    def test_completion_detects_alteration_and_cross_checks_worker_stream_hashes(self):
         case = self.dispatch[0]
         job = self.output / "1" / case / "C"
         job.parent.mkdir(parents=True)
-        row = self.worker(job, None, None, {}, {}, None, "predict", case, "C", 8, {})
-        self.damage("stdout", "changed")
+        _, hashes = self.worker(job, None, None, {}, {}, None, "predict", case, "C", 8, {})
+        for name in panel_run.JOB_FILES:
+            with self.subTest(name=name):
+                old_bytes = (job / name).read_bytes()
+                self.damage(name, "changed")
+                with self.assertRaisesRegex(ValueError, "completion digest mismatch"):
+                    panel_run._finish_job(job, hashes)
+                (job / name).write_bytes(old_bytes)
+        self.damage("stderr", "changed")
+        hashes["stderr"] = digest(job / "stderr")
         with self.assertRaisesRegex(ValueError, "stream receipt mismatch"):
-            panel_run._finish_job(job, row)
+            panel_run._finish_job(job, hashes)
 
 
 if __name__ == "__main__":
