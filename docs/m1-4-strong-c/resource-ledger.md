@@ -43,3 +43,38 @@ timeout --kill-after=5s 60s systemd-run --user --wait --pipe --collect \
 2026-12-11 13:25:54–13:26:06 UTC 使用原连续包络的收尾预留启动项目指定的全量 unittest。到包络截至点 13:26:13 UTC 当时尚有 19 秒，阶段上限设为 11 秒以保留系统清理时间。进程树通过单核、1 GiB、零 swap 和嵌套继承门禁。守卫在 11.003824 秒记录时间触限，返回 124，整树所报峰值 335835136 B，无 memory max/OOM 事件。服务运行 11.062 秒，累计外部包络到服务收尾约 893 秒。该阶段含 uv 建环境和部分测试，未得到全套测试汇总，不能报告验收通过。完整回执见 [收尾回归日志](coordinator-regression.txt)。触限后停止计算，无后续测试、对照或重试。
 
 本条更新了团队交接时的常规回归状态。固定对照、独立算法参考、逐例判决及阶段增量仍无新证据。机器时间上限与收尾预留沿用团队预冻结的保守连续计时方式，包含交接等待，非 893 秒纯测试或算法用时。
+
+## 2026-12-11 开发补时（唯一共享包络）
+
+用户最新明确授权按已接受的 1,800 秒开发补时方案，先运行冻结六例，再独立复核和全量回归。保留上述历史账本和归档，不叠加旧余额。补时起点取本成员首次本机预检 `2026-12-11T16:04:58Z`，连续保守包络截止 `2026-12-11T16:34:58Z`（1800 s）；包括控制面、受限作业、收尾以及随后顺序派发的独立复核与回归，空档同样计入，不按成员重置。本成员仅负责一次实际固定对照；后续作业需队长顺序分配并按同一截止时刻核算，资源触限、运行失败或无法可靠计量即停止后续计算。继续采用整树 1 CPU / 1 GiB / 零 swap。同版守卫探针先行；固定对照阶段上限 600 s，服务上限 610 s，外层 620 s，为后续独立复核、回归与协调验收留额度。
+
+领取核对：主机 dr-who-server，任务分支 `antumi/146a6f57-validate-strong-c-cross-region-pairing`，干净 HEAD `76d5715f071df2ae8d581a1d5ce14b062554dd71`；部署原型 `3a0be51dd06f55fdadfac5cf5dec2b25f113dc3c`，冻结 `9c9b7a42acb29f7ab96ef3563d83ef609d786313`。领取时 `one-run-receipts` 不存在、Git 无其历史条目，旧归档覆盖 0/6、未评估 6/6。manifest SHA256 `7bd8e1955c45df1b9b3a8aae52a9ecaff9c73460babcbdc7cabc7e1a6b93671f`，guard SHA256 `7456acf1334c9380df6aaceebb16b3d8917de623f67a5e63c812ff0cd5e17a94`；仅追加证据，不改分析代码、夹具或门槛。
+
+| 补时阶段（UTC） | 结果、测量及证据 |
+|---|---|
+| 16:04:58–16:05:47 | 干净版本及输出不存在检查、冻结输入和源文件 SHA256 检查全部通过，不读 scoring；[freeze-check.txt](development-run-evidence/freeze-check.txt)。 |
+| 16:06:00 | 同版 guard 无目标探针，gate/inherited/end 完整；CPU affinity 0、cpu.max=100000 100000、memory.max=1073741824、memory.swap.max=0、memory.oom.group=1；子孙同组。实际 guard wall 0.030039757 s、service 62 ms、整树 memory.peak=8826880 B，max/OOM 相关事件全零，退出 0。RuntimeMaxUSec=20s、TimeoutStopUSec=5s、KillMode=control-group、OOMPolicy=kill、Delegate=no，经 service 内查询确认；正常退出后 cgroup 已消失。未故意触发超时（触限须停止）。[controller](development-run-evidence/probe-controller.txt)、[stdout](development-run-evidence/probe.stdout)、[stderr](development-run-evidence/probe.stderr)。 |
+| 16:06:11–16:06:12 | 唯一一次固定对照，使用冻结入口、同版 guard（600 s）、systemd（610 s）和 controller（620 s）；gate/inherited/end 完整，guard wall 1.500332191 s、service wall 1.530 s、CPU time 1.356 s、整树 memory.peak=157245440 B，无内存 max/OOM 事件，exit=0，service success，正常清理且组消失。完整证据 [controller](development-run-evidence/fixed-controller.txt)、[stdout](development-run-evidence/fixed.stdout)、[stderr](development-run-evidence/fixed.stderr)。 |
+| 16:06:27 | 6/6 单例 JSON 与 inventory 完整落盘，逐文件 SHA256 与控制器/清单一致；inventory SHA256 `68104b5fe9b8bd686c9914baefa06cbd4eaf6be7f99e0ea0409ced1a10d93379`；[完整 SHA](development-run-evidence/receipt-sha256.txt)、[完整性检查及分阶段计时](development-run-evidence/receipt-check.txt)。不涉及独立算法参考、真值评分或全量回归。 |
+
+固定对照原始回执：positive-a、positive-b、interaction、sparse 均 C 多相容未决、触发 D 后仍多相容未决；geometry 继承共同硬唯一，D 不触发；equivalent 结构零不在统计模型域，C/D 未决且 D 不触发。六例均有回执（历史未评估 6/6 仅为旧状态）；没有 C/D 新增软唯一判决。正确/错误数须独立复核后确认，不从原型自报状态推定。上述计量是本次执行的实际增量，阶段无记录不得作 0 耗时；没有重跑、材料化、读取评分或变更冻结条款。
+
+截至 2026-12-11T16:06:52Z，补时连续包络累计 **114 s**，余额 **1686 s**（包含本地提交、后续独立复核、全量回归和协调方收尾；并非新配额）。此后按实际连续时差追加扣费，截止仍为 2026-12-11T16:34:58Z；固定对照成功无触限，未启动其他计算，交由队长顺序派发后续阶段。
+
+## 补时独立验证成员静态交接
+
+截至 2026-12-11T16:08:24Z，共同连续包络累计 206 s，余额 1594 s（原截止 2026-12-11T16:34:58Z 不变，后续控制面及收尾仍实时扣减）。领取时 HEAD 65dbbfa8cd2eb2161b02b481e7274155a9784ec4 干净；封存六例及 inventory 7/7 SHA256 校验通过，冻结 manifest、guard 哈希与账本相符。仅静态核对，未启动独立参考或常规回归服务，无本阶段 gate/end、峰值、测试数量或退出码；不构成独立算法正确性验收。详见 [补时独立验证状态](independent-verification-status.md)。历史记录原样保留。
+
+## 补时开发成员剩余验证交接（未验收）
+
+领取时封存 HEAD `65dbbfa8cd2eb2161b02b481e7274155a9784ec4`、任务分支及主机与指令一致。原待提交报告 SHA256 `d5ccf4e052d3d33bc7f580cf8468bece5f11c254b31df54be5676ae5d58144c5`，原待提交账本 SHA256 `6eb1771bbbb9b665c92452376a3e46879e42092fa5c3e90b9eff35a43f7c0079`，均与上一成员交接一致；报告原样提交，账本仅追加本段。封存六例与 inventory 共 7/7 SHA256 校验通过，guard 及 manifest 哈希与历史记录一致，原型提交至封存 HEAD 的代码、冻结材料和守卫差异为空，git diff --check 通过。
+
+本阶段不执行涉及生物序列重建和识别能力的独立算法复算、边界算法测试或项目全量算法回归。未创建参考实现、未运行受限服务、未重跑六例、未读取真值、未改变算法/输入/门槛/既有回执。本阶段无新增作业计量或资源触限事件；整树峰值、测试数量、测试退出码、新增算法开销均未测，不以开发阶段数据替代。封存执行覆盖 6/6；独立算法核验覆盖 0/6；独立分类的正确/错误/未决数量尚未建立，独立未评估 6/6。仅静态完整性通过，算法正确性、统计有效性、全量回归及同版独立技术审查未获证实，不予验收。本成员不是独立评审人。
+
+截至 2026-12-11T16:09:55Z，补时连续包络累计 297 s，余额 1503 s（含至少 120 s 审查和收尾预留；后续提交和交接仍继续扣费），截止仍为 2026-12-11T16:34:58Z。未重置预算。仅交回本地文档提交；未推送、合并、操作事项或写 source_report。
+
+## 补时最终开发成员状态归档（部分交付）
+
+领取 HEAD `23739d86f2d9104d4c3767490316245fb9bc3a3a`，工作树干净；原执行封存 `65dbbfa8cd2eb2161b02b481e7274155a9784ec4`。本轮仅追加 [现状报告](results.md) 与本账本，不改既有材料，不启动实验、参考或测试。独立审查员工作 `2e8e673d-7bd6-4692-8742-3d43de2a37a0` 确认版本一致，未逐项复核候选、概率、决策，不予验收；验证专员工作 `1eb45652-3ebc-414a-b235-2dd3b0ddd342` 未启动指定全量命令。两者缺口源于成员未执行相关验证，未报告机器启动失败或触限。本轮没有新的受限服务、退出码、测试数、整树峰值或算法开销计量；独立算法核验维持 0/6，原型执行覆盖 6/6。不重复执行唯一公开对照。
+
+归档时刻 2026-12-11T16:13:41Z，按补时统一起点连续包络累计 **523 s**，至原截止 2026-12-11T16:34:58Z 剩余 **1277 s**（含原有至少 120 s 审查/收尾复验预留；扣该预留后理论余量 1157 s）。这是归档时刻的保守墙钟快照，后续静态检查、Git 提交与交接仍计入原包络；绝非新增配额或计算许可。

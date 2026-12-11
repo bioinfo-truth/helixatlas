@@ -1,0 +1,6 @@
+Running as unit: helixatlas-178-probe-1797005160-3687356.service; invocation ID: 5deccbca3972432292bb38ad010e3940
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 62ms
+             CPU time consumed: 40ms
+                   Memory peak: 8.4M (swap: 0B)
