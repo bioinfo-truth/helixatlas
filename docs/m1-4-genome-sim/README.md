@@ -33,7 +33,11 @@ uv run --frozen python -m scripts.m1_4_genome_sim mix-wgsim \
   --key "$genome_sim_scoring_key" --output "$genome_sim_new_library"
 ```
 
-评分端以系统随机源生成并独立保管 32 字节二进制主密钥。按 HMAC-SHA-256 派生库、用途和来源独立的流，wgsim seed 为摘要前八字节大端整数模 2147483647 后加一。整枚分子成对打乱后才分配匿名 ID。新输出中的 `prediction/{1,2}.fq` 的 ID、文件名和生成顺序均去除来源标签。`scoring/truth.jsonl` 按匿名 ID 保存原始 ID、来源、原染色体 `[start0,end0)` 和正向 mate。`scoring/receipt.json` 保存输入、工具和输出摘要、seed 及生成统计。仅向预测端导出预测子目录及已审定的局部范围与公开校准。生成目录、模板、来源身份及比例、密钥和回执由评分侧独立保管。坐标重合的独立模拟抽样仍为不同分子；同一物理分子的重放或多重放置只计一票，B0/E1 共用分子也不增加独立证据。
+每个来源的 wgsim 调用默认限时 60 秒，可用 `--timeout-seconds` 设置正整数上限。源序列若连一条无 N 的 PE150 mate 都无法形成，入口在调用 wgsim 前报错。若模拟拒绝循环或其他原因导致超时，入口以非零状态退出并给出库 ID、来源 ID 和时限。两个来源及回执均成功后才发布新目录。由批次账本记录失败原因和原席位，科研试跑仍受整批资源守卫约束。
+
+评分端以系统随机源生成并独立保管 32 字节二进制主密钥。按 HMAC-SHA-256 派生库、用途和来源独立的流，wgsim seed 为摘要前八字节大端整数模 2147483647 后加一。整枚分子成对打乱后才分配匿名 ID。新输出中的 `prediction/{1,2}.fq` 的 ID、文件名和生成顺序均去除来源标签。`scoring/truth.jsonl` 按匿名 ID 保存原始 ID、来源、原染色体 `[start0,end0)` 和 `forward_mate`。`scoring/receipt.json` 保存输入、工具和输出摘要、seed、限时及生成统计。仅向预测端导出预测子目录及已审定的局部范围与公开校准。生成目录、模板、来源身份及比例、密钥和回执由评分侧独立保管。坐标重合的独立模拟抽样仍为不同分子；同一物理分子的重放或多重放置只计一票，B0/E1 共用分子也不增加独立证据。
+
+当两个方向都与精确 mate 序列相符时，保留这对 FASTQ 和原坐标，真值中的 `forward_mate` 记为 `null`，回执计入 `ambiguous_orientation_pairs`。若已预登记的 B0/E1 同分子对照需要这枚分子的 R1 方向，E1 席位记方向未决并保留原分母。禁止指定任一方向或用补抽分子替换。其他规则下仍可使用这对观测，由共同局部核验独立判断放置和有效支持。
 
 ## 工具和最小验证
 
@@ -60,6 +64,8 @@ timeout --kill-after=2s 60s systemd-run --user --wait --pipe --collect \
 | ART template | 8 | 512.750 ± 59.355 | 八个预定混合分子的模板长度和方向均保持，SAM NM 合计 64 |
 
 工具 smoke 用时 0.429 s，systemd 整组约 0.832 s、峰值内存约 101.9 MiB，退出码 0。包括重复性预探针共生成 72 对合成 PE150。早期 systemd 参数展开检查曾生成 28 条单端 reads，改用显式脚本传参后验证了 PE。工具二进制 SHA-256 分别为 wgsim `c18f841316e2afa1693c4cdc5cf131d611a5e0fc54bfac2df1bb38e5ca07b172`、ART `59a4f06e9bf6189e5595ff4f403fd188068c6ab706a6a7df5519a8931ce9c893`。质量 profile 和 indel 过程属于模拟器，真实文库的 GC、indel 偏差和筛后率须另有证据。
+
+复审回归使用相同的 wgsim 二进制、条件 A 和 32 个零字节的测试密钥。每库设两个 720 bp 的合成来源，来源 ID 为库 ID 加 `_a` 或 `_b`。全 N 的 `n_only` 在调用前退出。前 150 bp 为 A、其余为 N 的 `n_sparse` 在 `--timeout-seconds 1` 下报超时。两者均未发布输出。`at_repeat` 使用 `AT` 重复 360 次，保留全部 24 对，其中 12 对在真值中标记为方向含混。整组 2.316 秒，峰值约 80.9 MiB。
 
 ## 共同预测、校准和独立评分
 

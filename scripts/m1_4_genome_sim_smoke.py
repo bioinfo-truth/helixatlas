@@ -94,13 +94,14 @@ def smoke(wgsim, art, root):
     pairs = list(iter_pairs(public / "1.fq", public / "2.fq"))
     require(len(pairs) == len(truth) == 24, "expected 24 exact mixed pairs")
     require([row[1] for row in pairs] == [row["molecule"] for row in truth], "unpaired truth")
-    require({row["forward_mate"] for row in truth} == {1, 2}, "expected both orientations")
+    require({1, 2} <= {row["forward_mate"] for row in truth}, "expected both known orientations")
     exact = {identity: (first.sequence, second.sequence) for _, identity, first, second in pairs}
 
     # The first eight shuffled molecules are fixed before any ART output is observed.
     lengths = {}
     with (root / "templates.fa").open("w") as stream:
         for row in truth[:8]:
+            require(row["forward_mate"] is not None, "selected ART template has ambiguous orientation")
             segment = sequences[row["source"]][row["start0"]:row["end0"]]
             if row["forward_mate"] == 2:
                 segment = reverse_complement(segment)

@@ -21,7 +21,9 @@ from scripts.m1_4_small_batch.generation import CounterSHA256, reverse_complemen
 PANEL = Path(__file__).resolve().parents[1] / "docs/m1-4-genome-sim/panel.json"
 READ_LENGTH = 150
 PAIRED_BASES = 2 * READ_LENGTH
+DEFAULT_WGSIM_TIMEOUT_SECONDS = 60
 WGSIM_ID = re.compile(r"(.+)_([1-9][0-9]*)_([1-9][0-9]*)_0:0:0_0:0:0_([0-9a-f]+)")
+UNAMBIGUOUS_MATE = re.compile(rf"[ACGT]{{{READ_LENGTH}}}")
 
 
 def requested_pairs(depth, length):
@@ -64,13 +66,16 @@ def fragment_truth(raw_id, contig, bases, start0, first, second):
     forward = bases[left:left + READ_LENGTH]
     reverse = reverse_complement(bases[end - READ_LENGTH:end])
     observed = first.sequence, second.sequence
-    if forward == reverse or observed not in ((forward, reverse), (reverse, forward)):
-        raise ValueError("wgsim reads do not establish a unique reference orientation")
-    forward_mate = 1 if observed == (forward, reverse) else 2
+    if observed not in ((forward, reverse), (reverse, forward)):
+        raise ValueError("wgsim reads do not match the reference fragment")
+    forward_mate = None
+    if forward != reverse:
+        forward_mate = 1 if observed == (forward, reverse) else 2
     return {"start0": start0 + left, "end0": start0 + end, "forward_mate": forward_mate}
 
 
-def simulate_source(source, manifest_dir, steps, count, executable, stage, key, library_id, limit):
+def simulate_source(source, manifest_dir, steps, count, executable, stage, key, library_id, limit,
+                    timeout_seconds):
     fasta = (manifest_dir / source["fasta"]).resolve(strict=True)
     fasta_digest = sha256(fasta.read_bytes()).hexdigest()
     if fasta_digest != source["sha256"]:
@@ -88,12 +93,19 @@ def simulate_source(source, manifest_dir, steps, count, executable, stage, key, 
     seed = 1 + int.from_bytes(seed_bytes(key, "wgsim", library_id, source["id"])[:8], "big") % 2147483647
     rows = []
     if n:
+        if not UNAMBIGUOUS_MATE.search(bases):
+            raise ValueError(f"wgsim library {library_id!r}, source {source['id']!r}: "
+                             f"no N-free {READ_LENGTH} bp mate is possible with -A 0")
         r1, r2 = stage / "raw.1.fq", stage / "raw.2.fq"
         command = [str(executable), "-e", "0", "-r", "0", "-R", "0", "-X", "0", "-A", "0",
                    "-N", str(n), "-1", str(READ_LENGTH), "-2", str(READ_LENGTH),
                    "-d", str(mean_bp), "-s", str(sd_bp), "-S", str(seed),
                    str(fasta), str(r1), str(r2)]
-        result = subprocess.run(command, check=True, capture_output=True)
+        try:
+            result = subprocess.run(command, check=True, capture_output=True, timeout=timeout_seconds)
+        except subprocess.TimeoutExpired as error:
+            raise ValueError(f"wgsim library {library_id!r}, source {source['id']!r}: "
+                             f"timed out after {timeout_seconds} s") from error
         if result.stdout:
             raise ValueError("wgsim reported changes to the input reference")
         seen = set()
@@ -116,7 +128,10 @@ def simulate_source(source, manifest_dir, steps, count, executable, stage, key, 
     return rows, receipt
 
 
-def mix_wgsim(panel, manifest_path, executable, key, output):
+def mix_wgsim(panel, manifest_path, executable, key, output, *,
+              timeout_seconds=DEFAULT_WGSIM_TIMEOUT_SECONDS):
+    if type(timeout_seconds) is not int or timeout_seconds <= 0:
+        raise ValueError("wgsim timeout must be a positive integer number of seconds")
     manifest = json.loads(manifest_path.read_text())
     library_id, condition = manifest["library_id"], manifest["condition"]
     steps = next((row for row in panel["conditions"] if row["id"] == condition), None)
@@ -140,7 +155,7 @@ def mix_wgsim(panel, manifest_path, executable, key, output):
         pairs, sources_receipt = [], []
         for source, depth in zip(sources, steps["depth"], strict=True):
             rows, receipt = simulate_source(source, manifest_path.parent, steps, depth,
-                                            executable, stage, key, library_id, limit)
+                                            executable, stage, key, library_id, limit, timeout_seconds)
             pairs.extend(rows)
             sources_receipt.append(receipt)
 
@@ -164,6 +179,8 @@ def mix_wgsim(panel, manifest_path, executable, key, output):
                    "pairs": len(pairs), "fragment_span_histogram_bp": dict(sorted(spans.items())),
                    "fragment_span_mean_bp": mean(spans.elements()),
                    "fragment_span_sample_sd_bp": stdev(spans.elements()) if len(pairs) > 1 else None,
+                   "ambiguous_orientation_pairs": sum(truth["forward_mate"] is None for truth, _, _ in pairs),
+                   "wgsim_timeout_seconds_per_source": timeout_seconds,
                    "error_bases": 0, "effective_molecules": None}
         for name, path in (("r1", public / "1.fq"), ("r2", public / "2.fq"),
                            ("truth", private / "truth.jsonl")):
@@ -180,13 +197,16 @@ def main():
     mix = commands.add_parser("mix-wgsim", help="produce one exact PE150 mixed library")
     for kind in ("manifest", "wgsim", "key", "output"):
         mix.add_argument(f"--{kind}", type=Path, required=True)
+    mix.add_argument("--timeout-seconds", type=int, default=DEFAULT_WGSIM_TIMEOUT_SECONDS,
+                     help="wall-clock limit for each wgsim invocation in seconds (default: %(default)s)")
     args = parser.parse_args()
     try:
         panel = json.loads(PANEL.read_text())
         if args.command == "plan":
             print(json.dumps(plan(panel), indent=2))
         else:
-            mix_wgsim(panel, args.manifest, args.wgsim, args.key.read_bytes(), args.output)
+            mix_wgsim(panel, args.manifest, args.wgsim, args.key.read_bytes(), args.output,
+                      timeout_seconds=args.timeout_seconds)
     except (OSError, ValueError, KeyError, TypeError, ValidationError, subprocess.CalledProcessError) as error:
         parser.exit(1, f"{error}\n")
 
