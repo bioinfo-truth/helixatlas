@@ -1,0 +1,36 @@
+{
+  "schema": "helixatlas-183-proposal-v1",
+  "status": "preparation_only",
+  "read_length": 150,
+  "orientation": "inward_FR",
+  "sampling_capacity": "unlimited",
+  "max_window_bp_per_source": 20000,
+  "max_chromosome_bp_per_source": 6000000,
+  "families": [
+    {"id": "F01", "ani_min_percent": 99.0, "ani_max_exclusive_percent": 99.5, "sources": null, "target": null},
+    {"id": "F02", "ani_min_percent": 99.5, "ani_max_exclusive_percent": 99.9, "sources": null, "target": null},
+    {"id": "F03", "ani_min_percent": 99.9, "ani_max_exclusive_percent": null, "sources": null, "target": null}
+  ],
+  "conditions": [
+    {"id": "A", "scope": "chromosome", "depth": [5, 5], "fragment_bp": [500, 50], "tool": "wgsim", "errors": "none"},
+    {"id": "B0", "scope": "window", "depth": [20, 20], "fragment_bp": [500, 50], "tool": "wgsim", "errors": "none"},
+    {"id": "D1", "scope": "window", "depth": [5, 5], "fragment_bp": [500, 50], "tool": "wgsim", "errors": "none"},
+    {"id": "D2", "scope": "window", "depth": [50, 50], "fragment_bp": [500, 50], "tool": "wgsim", "errors": "none"},
+    {"id": "A1", "scope": "window", "depth": [20, 2], "fragment_bp": [500, 50], "tool": "wgsim", "errors": "none"},
+    {"id": "A2", "scope": "window", "depth": [20, 0.2], "fragment_bp": [500, 50], "tool": "wgsim", "errors": "none"},
+    {"id": "F1", "scope": "window", "depth": [20, 20], "fragment_bp": [300, 30], "tool": "wgsim", "errors": "none"},
+    {"id": "F2", "scope": "window", "depth": [20, 20], "fragment_bp": [800, 80], "tool": "wgsim", "errors": "none"},
+    {"id": "E1", "scope": "window", "depth": [20, 20], "fragment_bp": [500, 50], "tool": "art_modern", "errors": "HiSeq2500_150bp", "template_from": "B0"},
+    {"id": "G", "scope": "control", "tool": "exact_template", "errors": "none", "max_pairs": 256},
+    {"id": "M", "scope": "control", "tool": "exact_template", "errors": "none", "max_pairs": 256},
+    {"id": "E", "scope": "control", "tool": "exact_template", "errors": "none", "max_pairs": 256}
+  ],
+  "proposed_limits": {
+    "total_pairs": 700000, "calibration_pairs": 20000, "smoke_pairs": 100, "smoke_wall_seconds": 300,
+    "candidates_per_case": 4, "effective_molecules_per_case": 256,
+    "prediction_calls": 108, "reference_calls": 36,
+    "prediction_wall_seconds": 20, "reference_wall_seconds": 30,
+    "cpu": 2, "memory_bytes": 4294967296, "scratch_bytes": 5368709120,
+    "wall_seconds": 7200, "prepare_seconds": 1800, "evaluate_seconds": 4500, "seal_seconds": 900
+  }
+}
