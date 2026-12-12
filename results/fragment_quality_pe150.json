@@ -1,0 +1,445 @@
+{
+  "controls": {
+    "budget_keeps_local": true,
+    "high_coverage_error_neighborhood": {
+      "alternate_minimum_genomes": 1,
+      "support": [
+        [
+          "A",
+          83,
+          4
+        ],
+        [
+          "C",
+          1,
+          1
+        ],
+        [
+          "G",
+          81,
+          1
+        ]
+      ]
+    },
+    "high_coverage_rare_branch": {
+      "distinct_rare_paired_starts": 2,
+      "support": {
+        "A": 323,
+        "G": 2
+      }
+    },
+    "high_quality_stress": {
+      "genome_copy": "genome_copy_unresolved",
+      "literal_minimum": 2,
+      "local": "high_quality_sensitive",
+      "minimum_genomes": null
+    },
+    "missing_seed_quality_unresolved": true,
+    "mixed_counts_at_marker": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "singleton_rare_context_retained": true,
+    "unknown_high_quality_discrepancy_deferred": true
+  },
+  "high_depth_two_source_detected": 8,
+  "high_depth_two_source_trials": 8,
+  "measured_panels": {
+    "12801": {
+      "160.one.heavy": {
+        "affected_pairs": 600,
+        "literal_catalogue_comparisons": 13800,
+        "low_quality_bases": 5262,
+        "masked_verification_operations": 16090,
+        "minimum_genomes": 1,
+        "physical_molecules": 1621,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 1284,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 3978
+      },
+      "160.one.light": {
+        "affected_pairs": 228,
+        "literal_catalogue_comparisons": 5244,
+        "low_quality_bases": 1089,
+        "masked_verification_operations": 4060,
+        "minimum_genomes": 1,
+        "physical_molecules": 1621,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 274,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 815
+      },
+      "160.two.heavy": {
+        "affected_pairs": 713,
+        "literal_catalogue_comparisons": 16399,
+        "low_quality_bases": 6176,
+        "masked_verification_operations": 18968,
+        "minimum_genomes": 2,
+        "physical_molecules": 1941,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 1532,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 4644
+      },
+      "160.two.light": {
+        "affected_pairs": 242,
+        "literal_catalogue_comparisons": 5566,
+        "low_quality_bases": 1124,
+        "masked_verification_operations": 4328,
+        "minimum_genomes": 2,
+        "physical_molecules": 1941,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 270,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 854
+      },
+      "40.one.heavy": {
+        "affected_pairs": 139,
+        "literal_catalogue_comparisons": 3197,
+        "low_quality_bases": 1222,
+        "masked_verification_operations": 4704,
+        "minimum_genomes": 1,
+        "physical_molecules": 421,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 303,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 919
+      },
+      "40.one.light": {
+        "affected_pairs": 60,
+        "literal_catalogue_comparisons": 1380,
+        "low_quality_bases": 285,
+        "masked_verification_operations": 1245,
+        "minimum_genomes": 1,
+        "physical_molecules": 421,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 65,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 220
+      },
+      "40.two.heavy": {
+        "affected_pairs": 167,
+        "literal_catalogue_comparisons": 3841,
+        "low_quality_bases": 1441,
+        "masked_verification_operations": 5700,
+        "minimum_genomes": 2,
+        "physical_molecules": 501,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 370,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 1071
+      },
+      "40.two.light": {
+        "affected_pairs": 73,
+        "literal_catalogue_comparisons": 1679,
+        "low_quality_bases": 342,
+        "masked_verification_operations": 1661,
+        "minimum_genomes": 2,
+        "physical_molecules": 501,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 92,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 250
+      }
+    },
+    "12802": {
+      "160.one.heavy": {
+        "affected_pairs": 578,
+        "literal_catalogue_comparisons": 13294,
+        "low_quality_bases": 5068,
+        "masked_verification_operations": 16024,
+        "minimum_genomes": 1,
+        "physical_molecules": 1621,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 1317,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 3751
+      },
+      "160.one.light": {
+        "affected_pairs": 232,
+        "literal_catalogue_comparisons": 5336,
+        "low_quality_bases": 1105,
+        "masked_verification_operations": 4043,
+        "minimum_genomes": 1,
+        "physical_molecules": 1621,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 284,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 821
+      },
+      "160.two.heavy": {
+        "affected_pairs": 683,
+        "literal_catalogue_comparisons": 15709,
+        "low_quality_bases": 5895,
+        "masked_verification_operations": 18297,
+        "minimum_genomes": 2,
+        "physical_molecules": 1941,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 1472,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 4423
+      },
+      "160.two.light": {
+        "affected_pairs": 292,
+        "literal_catalogue_comparisons": 6716,
+        "low_quality_bases": 1354,
+        "masked_verification_operations": 4842,
+        "minimum_genomes": 2,
+        "physical_molecules": 1941,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 337,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 1017
+      },
+      "40.one.heavy": {
+        "affected_pairs": 131,
+        "literal_catalogue_comparisons": 3013,
+        "low_quality_bases": 1158,
+        "masked_verification_operations": 4852,
+        "minimum_genomes": 1,
+        "physical_molecules": 421,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 276,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 882
+      },
+      "40.one.light": {
+        "affected_pairs": 68,
+        "literal_catalogue_comparisons": 1564,
+        "low_quality_bases": 329,
+        "masked_verification_operations": 1494,
+        "minimum_genomes": 1,
+        "physical_molecules": 421,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 77,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 252
+      },
+      "40.two.heavy": {
+        "affected_pairs": 158,
+        "literal_catalogue_comparisons": 3634,
+        "low_quality_bases": 1374,
+        "masked_verification_operations": 5283,
+        "minimum_genomes": 2,
+        "physical_molecules": 501,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 341,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 1033
+      },
+      "40.two.light": {
+        "affected_pairs": 72,
+        "literal_catalogue_comparisons": 1656,
+        "low_quality_bases": 337,
+        "masked_verification_operations": 2085,
+        "minimum_genomes": 2,
+        "physical_molecules": 501,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 61,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 276
+      }
+    },
+    "12803": {
+      "160.one.heavy": {
+        "affected_pairs": 560,
+        "literal_catalogue_comparisons": 12880,
+        "low_quality_bases": 4919,
+        "masked_verification_operations": 15205,
+        "minimum_genomes": 1,
+        "physical_molecules": 1621,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 1187,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 3732
+      },
+      "160.one.light": {
+        "affected_pairs": 230,
+        "literal_catalogue_comparisons": 5290,
+        "low_quality_bases": 1097,
+        "masked_verification_operations": 3880,
+        "minimum_genomes": 1,
+        "physical_molecules": 1621,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 249,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 848
+      },
+      "160.two.heavy": {
+        "affected_pairs": 697,
+        "literal_catalogue_comparisons": 16031,
+        "low_quality_bases": 6025,
+        "masked_verification_operations": 18873,
+        "minimum_genomes": 2,
+        "physical_molecules": 1941,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 1570,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 4455
+      },
+      "160.two.light": {
+        "affected_pairs": 280,
+        "literal_catalogue_comparisons": 6440,
+        "low_quality_bases": 1301,
+        "masked_verification_operations": 4689,
+        "minimum_genomes": 2,
+        "physical_molecules": 1941,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 321,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 980
+      },
+      "40.one.heavy": {
+        "affected_pairs": 148,
+        "literal_catalogue_comparisons": 3404,
+        "low_quality_bases": 1300,
+        "masked_verification_operations": 4657,
+        "minimum_genomes": 1,
+        "physical_molecules": 421,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 330,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 970
+      },
+      "40.one.light": {
+        "affected_pairs": 58,
+        "literal_catalogue_comparisons": 1334,
+        "low_quality_bases": 277,
+        "masked_verification_operations": 1279,
+        "minimum_genomes": 1,
+        "physical_molecules": 421,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 68,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 209
+      },
+      "40.two.heavy": {
+        "affected_pairs": 154,
+        "literal_catalogue_comparisons": 3542,
+        "low_quality_bases": 1333,
+        "masked_verification_operations": 4852,
+        "minimum_genomes": 2,
+        "physical_molecules": 501,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 296,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 1037
+      },
+      "40.two.light": {
+        "affected_pairs": 61,
+        "literal_catalogue_comparisons": 1403,
+        "low_quality_bases": 276,
+        "masked_verification_operations": 1231,
+        "minimum_genomes": 2,
+        "physical_molecules": 501,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 68,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 208
+      }
+    },
+    "12804": {
+      "160.one.heavy": {
+        "affected_pairs": 563,
+        "literal_catalogue_comparisons": 12949,
+        "low_quality_bases": 4944,
+        "masked_verification_operations": 14723,
+        "minimum_genomes": 1,
+        "physical_molecules": 1621,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 1213,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 3731
+      },
+      "160.one.light": {
+        "affected_pairs": 238,
+        "literal_catalogue_comparisons": 5474,
+        "low_quality_bases": 1134,
+        "masked_verification_operations": 4399,
+        "minimum_genomes": 1,
+        "physical_molecules": 1621,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 285,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 849
+      },
+      "160.two.heavy": {
+        "affected_pairs": 675,
+        "literal_catalogue_comparisons": 15525,
+        "low_quality_bases": 5849,
+        "masked_verification_operations": 17297,
+        "minimum_genomes": 2,
+        "physical_molecules": 1941,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 1518,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 4331
+      },
+      "160.two.light": {
+        "affected_pairs": 289,
+        "literal_catalogue_comparisons": 6647,
+        "low_quality_bases": 1353,
+        "masked_verification_operations": 5231,
+        "minimum_genomes": 2,
+        "physical_molecules": 1941,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 344,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 1009
+      },
+      "40.one.heavy": {
+        "affected_pairs": 145,
+        "literal_catalogue_comparisons": 3335,
+        "low_quality_bases": 1277,
+        "masked_verification_operations": 4736,
+        "minimum_genomes": 1,
+        "physical_molecules": 421,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 320,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 957
+      },
+      "40.one.light": {
+        "affected_pairs": 63,
+        "literal_catalogue_comparisons": 1449,
+        "low_quality_bases": 306,
+        "masked_verification_operations": 1470,
+        "minimum_genomes": 1,
+        "physical_molecules": 421,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 77,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 229
+      },
+      "40.two.heavy": {
+        "affected_pairs": 173,
+        "literal_catalogue_comparisons": 3979,
+        "low_quality_bases": 1497,
+        "masked_verification_operations": 5355,
+        "minimum_genomes": 2,
+        "physical_molecules": 501,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 379,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 1118
+      },
+      "40.two.light": {
+        "affected_pairs": 65,
+        "literal_catalogue_comparisons": 1495,
+        "low_quality_bases": 297,
+        "masked_verification_operations": 1307,
+        "minimum_genomes": 2,
+        "physical_molecules": 501,
+        "same_layout_mixed_cells": 2,
+        "substitutions": 64,
+        "true_profile_retained": true,
+        "unchanged_low_quality_bases": 233
+      }
+    }
+  },
+  "primary_criteria_passed": true,
+  "read_length": 150
+}

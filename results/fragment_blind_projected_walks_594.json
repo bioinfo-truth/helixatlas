@@ -1,0 +1,445 @@
+{
+  "discovery_seconds": {
+    "1330067": 0.03993404097855091,
+    "1354517": 0.006560958921909332,
+    "1360977": 0.018958417000249028,
+    "200223": 0.0013656248338520527,
+    "4395778": 0.027454291936010122,
+    "545893": 0.007429583929479122,
+    "715106": 0.02028045803308487,
+    "850393": 0.004338874947279692,
+    "969666": 0.00040579098276793957
+  },
+  "first_seed_controls": {
+    "no_phase_bridge-0.gz": {
+      "all_groups": 9,
+      "endpoints": 1,
+      "forks": [
+        1,
+        2
+      ],
+      "forks_with_separate_templates": 1,
+      "groups": 5,
+      "physical_observations": 5,
+      "projected_links": 8
+    },
+    "remote_shared_track-0.gz": {
+      "all_groups": 8,
+      "endpoints": 1,
+      "forks": [
+        2,
+        2
+      ],
+      "forks_with_separate_templates": 2,
+      "groups": 4,
+      "physical_observations": 4,
+      "projected_links": 3
+    },
+    "sparse_depth_20-0.gz": {
+      "all_groups": 7,
+      "endpoints": 1,
+      "forks": [
+        3,
+        3
+      ],
+      "forks_with_separate_templates": 1,
+      "groups": 7,
+      "physical_observations": 20,
+      "projected_links": 13
+    },
+    "sparse_depth_2000-0.gz": {
+      "all_groups": 7,
+      "endpoints": 1,
+      "forks": [
+        3,
+        3
+      ],
+      "forks_with_separate_templates": 1,
+      "groups": 7,
+      "physical_observations": 2000,
+      "projected_links": 13
+    },
+    "sparse_depth_200000-0.gz": {
+      "all_groups": 7,
+      "endpoints": 1,
+      "forks": [
+        3,
+        3
+      ],
+      "forks_with_separate_templates": 1,
+      "groups": 7,
+      "physical_observations": 200000,
+      "projected_links": 13
+    },
+    "structure_0-0.gz": {
+      "all_groups": 7,
+      "endpoints": 1,
+      "forks": [
+        2,
+        2
+      ],
+      "forks_with_separate_templates": 0,
+      "groups": 6,
+      "physical_observations": 1600,
+      "projected_links": 9
+    },
+    "structure_1-0.gz": {
+      "all_groups": 9,
+      "endpoints": 1,
+      "forks": [
+        2,
+        2
+      ],
+      "forks_with_separate_templates": 1,
+      "groups": 8,
+      "physical_observations": 1600,
+      "projected_links": 19
+    },
+    "structure_2-0.gz": {
+      "all_groups": 11,
+      "endpoints": 1,
+      "forks": [
+        2,
+        2
+      ],
+      "forks_with_separate_templates": 1,
+      "groups": 9,
+      "physical_observations": 1600,
+      "projected_links": 22
+    },
+    "structure_4-0.gz": {
+      "all_groups": 11,
+      "endpoints": 1,
+      "forks": [
+        2,
+        2
+      ],
+      "forks_with_separate_templates": 0,
+      "groups": 9,
+      "physical_observations": 1600,
+      "projected_links": 19
+    },
+    "with_phase_bridge-0.gz": {
+      "all_groups": 11,
+      "endpoints": 1,
+      "forks": [
+        2,
+        2
+      ],
+      "forks_with_separate_templates": 1,
+      "groups": 9,
+      "physical_observations": 9,
+      "projected_links": 22
+    }
+  },
+  "fork": {
+    "automatic_meetings": [
+      {
+        "arrival_steps": {
+          "598": [
+            2
+          ],
+          "898": [
+            2
+          ]
+        },
+        "edge": [
+          398,
+          611
+        ],
+        "shared_read_ends": []
+      },
+      {
+        "arrival_steps": {
+          "598": [
+            3
+          ],
+          "898": [
+            3
+          ]
+        },
+        "edge": [
+          611,
+          651
+        ],
+        "shared_read_ends": [
+          {
+            "exits": [
+              598,
+              898
+            ],
+            "witness": [
+              944064,
+              1,
+              0
+            ]
+          },
+          {
+            "exits": [
+              598,
+              898
+            ],
+            "witness": [
+              6402447,
+              1,
+              0
+            ]
+          }
+        ]
+      }
+    ],
+    "centre": 756,
+    "exits": {
+      "228": {
+        "immediate": {
+          "B": 1
+        },
+        "steps": []
+      },
+      "598": {
+        "immediate": {
+          "B": 1
+        },
+        "steps": [
+          {
+            "edges": [
+              [
+                598,
+                398
+              ]
+            ],
+            "reference": {
+              "B": 1
+            }
+          },
+          {
+            "edges": [
+              [
+                398,
+                385
+              ],
+              [
+                398,
+                611
+              ]
+            ],
+            "reference": {
+              "B": 1,
+              "unresolved": 1
+            }
+          },
+          {
+            "edges": [
+              [
+                611,
+                651
+              ]
+            ],
+            "reference": {
+              "B": 2
+            }
+          }
+        ]
+      },
+      "898": {
+        "immediate": {
+          "seed": 4
+        },
+        "steps": [
+          {
+            "edges": [
+              [
+                898,
+                163
+              ],
+              [
+                898,
+                398
+              ]
+            ],
+            "reference": {
+              "seed": 5,
+              "unresolved": 2
+            }
+          },
+          {
+            "edges": [
+              [
+                163,
+                611
+              ],
+              [
+                398,
+                611
+              ],
+              [
+                398,
+                656
+              ]
+            ],
+            "reference": {
+              "seed": 5
+            }
+          },
+          {
+            "edges": [
+              [
+                611,
+                464
+              ],
+              [
+                611,
+                651
+              ]
+            ],
+            "reference": {
+              "B": 2,
+              "seed": 2
+            }
+          },
+          {
+            "edges": [
+              [
+                464,
+                50
+              ],
+              [
+                464,
+                382
+              ],
+              [
+                464,
+                717
+              ]
+            ],
+            "reference": {
+              "B": 2,
+              "seed": 2
+            }
+          }
+        ]
+      }
+    },
+    "incoming": 621,
+    "view": 2
+  },
+  "forks_per_view": [
+    24,
+    25
+  ],
+  "forks_with_local_and_remote_at_distinct_exits": 13,
+  "forks_with_rejoining_edge": 10,
+  "forks_with_shared_read_end": 7,
+  "fully_mapped_distinguishing_forks": 11,
+  "graded_windows": {
+    "1330067": {
+      "physical": 88,
+      "same_locus": null,
+      "scorable": 0
+    },
+    "1354517": {
+      "physical": 33,
+      "same_locus": 29,
+      "scorable": 29
+    },
+    "1360977": {
+      "physical": 98,
+      "same_locus": 83,
+      "scorable": 83
+    },
+    "200223": {
+      "physical": 7,
+      "same_locus": null,
+      "scorable": 0
+    },
+    "4395778": {
+      "physical": 73,
+      "same_locus": 30,
+      "scorable": 61
+    },
+    "545893": {
+      "physical": 35,
+      "same_locus": 27,
+      "scorable": 27
+    },
+    "715106": {
+      "physical": 143,
+      "same_locus": null,
+      "scorable": 109
+    },
+    "850393": {
+      "physical": 21,
+      "same_locus": 17,
+      "scorable": 17
+    },
+    "969666": {
+      "physical": 1,
+      "same_locus": null,
+      "scorable": 0
+    }
+  },
+  "group_count": 71,
+  "group_hops": {
+    "ERR14788594.13316342": 3,
+    "ERR14788594.13917649": 4,
+    "ERR14788594.14324787": 2,
+    "ERR14788594.15357511": 0,
+    "ERR14788594.16832458": 2
+  },
+  "index_seconds": 11.790817209053785,
+  "known_window_seed": "ERR14788594.15357511",
+  "library_groups": 7633728,
+  "neighbourhood": {
+    "B_locus": 31,
+    "seed_locus": 30,
+    "unmapped_or_ambiguous": 12
+  },
+  "permutation_controls": {
+    "shuffle-mates": {
+      "example_exits": [],
+      "groups_in_nine_windows": [
+        2171,
+        18,
+        938,
+        1,
+        25,
+        265,
+        74,
+        568,
+        2
+      ],
+      "main_window_groups": 2171
+    },
+    "shuffle-views": {
+      "example_exits": [],
+      "groups_in_nine_windows": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "main_window_groups": 1
+    }
+  },
+  "reachable_by_hop": {
+    "0": 1,
+    "1": 9,
+    "2": 23,
+    "3": 21,
+    "4": 17
+  },
+  "seals": {
+    "continuation-protocol.md": "98bb2b270fb5212505b3d02a17f82e3ae5630b9e4675e0d773a9dfd7c04e133e",
+    "controls/summary.json": "8ac4d79fd63c877a8156d07bf5602ad0907ff44c2620e4bcae11955a235aa274",
+    "grade/coordinates.json": "acedbcd12b1daf138d2a7b5d233fa5616dcb15cd37d5c44bb4b9d3d94f1755d8",
+    "predictions/sealed.json": "d3f81ef6be01ace34692ee4391d18722882286d1fb59ef65ba601618519aa2a1",
+    "protocol.md": "e8ee94a949f9f1bdfb67e161c68c59e405290c9f31e07a4000d959cafc7e410c",
+    "trace/sealed.json": "b9152f4ecfefc5a61c8bea0ed64f1c249a7354e9d848e9762bd611a2a8e5b53a"
+  },
+  "seed_group": 4395778
+}

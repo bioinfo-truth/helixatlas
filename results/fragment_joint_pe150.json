@@ -1,0 +1,6278 @@
+{
+  "depth": [
+    {
+      "ambiguous_measured": 2000,
+      "coordinate_operations": 254,
+      "fit_seconds": 0.03846175002399832,
+      "genome_operations": 49225,
+      "groups": 26,
+      "hypotheses": 5,
+      "index_seconds": 0.006164834019728005,
+      "join_seconds": 0.015367583953775465,
+      "overlap_checks": 3383,
+      "physical": 6021,
+      "query_seconds": 0.0024007080355659127,
+      "recognition_seconds": 0.2844781660242006,
+      "search_operations": 240038
+    },
+    {
+      "ambiguous_measured": 20000,
+      "coordinate_operations": 254,
+      "fit_seconds": 0.046967542031779885,
+      "genome_operations": 20986,
+      "groups": 26,
+      "hypotheses": 5,
+      "index_seconds": 0.031930541968904436,
+      "join_seconds": 0.013686917023733258,
+      "overlap_checks": 3383,
+      "physical": 60021,
+      "query_seconds": 0.0008490829495713115,
+      "recognition_seconds": 0.24655679101124406,
+      "search_operations": 240038
+    },
+    {
+      "ambiguous_measured": 200000,
+      "coordinate_operations": 254,
+      "fit_seconds": 0.24321687500923872,
+      "genome_operations": 20986,
+      "groups": 26,
+      "hypotheses": 5,
+      "index_seconds": 0.2803932089591399,
+      "join_seconds": 0.013631624984554946,
+      "overlap_checks": 3383,
+      "physical": 600021,
+      "query_seconds": 0.0008242919575423002,
+      "recognition_seconds": 0.16101308295037597,
+      "search_operations": 240038
+    }
+  ],
+  "flow_exclusion": {
+    "balanced_example": {
+      "cell": [
+        "left",
+        "A"
+      ],
+      "copies": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "group": null,
+      "network_witness": [],
+      "observed": [
+        160,
+        160
+      ],
+      "required": [
+        567,
+        716
+      ],
+      "status": "count_interval",
+      "units": 4
+    },
+    "checked_single_genomes": 25,
+    "minimum": 2
+  },
+  "read_length": 150,
+  "single_seed": {
+    "hypotheses": 109,
+    "minimum": 1,
+    "modes": [
+      "literal",
+      "quality"
+    ],
+    "seed_counting_conflict": "calibration_seed_unresolved",
+    "two_compressed_windows": true
+  },
+  "small": {
+    "13401": {
+      "equivalent": {
+        "active_modes": [
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback"
+        ],
+        "genome_counts": [
+          1,
+          2
+        ],
+        "hypotheses": 145,
+        "minimum": 1,
+        "one_genome_checks": [
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": null,
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": null,
+            "required": null,
+            "status": "feasible",
+            "units": 2
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          }
+        ],
+        "shared_layouts": 13
+      },
+      "one": {
+        "active_modes": [
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback"
+        ],
+        "genome_counts": [
+          1
+        ],
+        "hypotheses": 1,
+        "minimum": 1,
+        "one_genome_checks": [
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": null,
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": null,
+            "required": null,
+            "status": "feasible",
+            "units": 1
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          }
+        ],
+        "shared_layouts": 13
+      },
+      "two": {
+        "active_modes": [
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback"
+        ],
+        "after_link": 1,
+        "genome_counts": [
+          2
+        ],
+        "hypotheses": 2,
+        "minimum": 2,
+        "one_genome_checks": [
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          }
+        ],
+        "shared_layouts": 13
+      }
+    },
+    "13402": {
+      "equivalent": {
+        "active_modes": [
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback"
+        ],
+        "genome_counts": [
+          1,
+          2
+        ],
+        "hypotheses": 145,
+        "minimum": 1,
+        "one_genome_checks": [
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": null,
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": null,
+            "required": null,
+            "status": "feasible",
+            "units": 2
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          }
+        ],
+        "shared_layouts": 13
+      },
+      "one": {
+        "active_modes": [
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback"
+        ],
+        "genome_counts": [
+          1
+        ],
+        "hypotheses": 1,
+        "minimum": 1,
+        "one_genome_checks": [
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": null,
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": null,
+            "required": null,
+            "status": "feasible",
+            "units": 1
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          }
+        ],
+        "shared_layouts": 13
+      },
+      "two": {
+        "active_modes": [
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback"
+        ],
+        "after_link": 1,
+        "genome_counts": [
+          2
+        ],
+        "hypotheses": 2,
+        "minimum": 2,
+        "one_genome_checks": [
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          }
+        ],
+        "shared_layouts": 13
+      }
+    },
+    "13403": {
+      "equivalent": {
+        "active_modes": [
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback"
+        ],
+        "genome_counts": [
+          1,
+          2
+        ],
+        "hypotheses": 145,
+        "minimum": 1,
+        "one_genome_checks": [
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": null,
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": null,
+            "required": null,
+            "status": "feasible",
+            "units": 2
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          }
+        ],
+        "shared_layouts": 13
+      },
+      "one": {
+        "active_modes": [
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback"
+        ],
+        "genome_counts": [
+          1
+        ],
+        "hypotheses": 1,
+        "minimum": 1,
+        "one_genome_checks": [
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": null,
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": null,
+            "required": null,
+            "status": "feasible",
+            "units": 1
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          }
+        ],
+        "shared_layouts": 13
+      },
+      "two": {
+        "active_modes": [
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback"
+        ],
+        "after_link": 1,
+        "genome_counts": [
+          2
+        ],
+        "hypotheses": 2,
+        "minimum": 2,
+        "one_genome_checks": [
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          }
+        ],
+        "shared_layouts": 13
+      }
+    },
+    "13404": {
+      "equivalent": {
+        "active_modes": [
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback"
+        ],
+        "genome_counts": [
+          1,
+          2
+        ],
+        "hypotheses": 145,
+        "minimum": 1,
+        "one_genome_checks": [
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": null,
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": null,
+            "required": null,
+            "status": "feasible",
+            "units": 2
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              2,
+              2
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          }
+        ],
+        "shared_layouts": 13
+      },
+      "one": {
+        "active_modes": [
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback"
+        ],
+        "genome_counts": [
+          1
+        ],
+        "hypotheses": 1,
+        "minimum": 1,
+        "one_genome_checks": [
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": null,
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": null,
+            "required": null,
+            "status": "feasible",
+            "units": 1
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "copies": [
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 1
+          }
+        ],
+        "shared_layouts": 13
+      },
+      "two": {
+        "active_modes": [
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback",
+          "exact_fallback"
+        ],
+        "after_link": 1,
+        "genome_counts": [
+          2
+        ],
+        "hypotheses": 2,
+        "minimum": 2,
+        "one_genome_checks": [
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "copies": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          },
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "copies": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "group": null,
+            "network_witness": [],
+            "observed": [
+              1,
+              1
+            ],
+            "required": [
+              0,
+              0
+            ],
+            "status": "count_interval",
+            "units": 2
+          }
+        ],
+        "shared_layouts": 13
+      }
+    }
+  }
+}

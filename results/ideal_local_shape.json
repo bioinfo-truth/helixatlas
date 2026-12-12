@@ -1,0 +1,1170 @@
+{
+  "budget": 50000,
+  "cases": {
+    "9401_false_contact_2000": {
+      "alleles": [],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 20,
+        "seed": 22
+      },
+      "phase_witnesses": {},
+      "placed_molecules": 2000,
+      "proposed_right_boundary": 323,
+      "sites": [],
+      "status": "single_path_observed",
+      "unplaced_molecules": 12
+    },
+    "9401_gap_2000": {
+      "alleles": [],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 0,
+        "seed": 22
+      },
+      "phase_witnesses": {},
+      "placed_molecules": 1000,
+      "proposed_right_boundary": 215,
+      "sites": [],
+      "status": "single_path_observed",
+      "unplaced_molecules": 1000
+    },
+    "9401_linked_2000": {
+      "alleles": [
+        [
+          "A",
+          "G"
+        ],
+        [
+          "A",
+          "T"
+        ]
+      ],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 70,
+        "seed": 30
+      },
+      "phase_explanations": [
+        [
+          [
+            "A",
+            "T"
+          ],
+          [
+            "G",
+            "A"
+          ]
+        ]
+      ],
+      "phase_witnesses": {
+        "AT": {
+          "count": 1000,
+          "example_molecules": [
+            32,
+            33,
+            34,
+            35
+          ]
+        },
+        "GA": {
+          "count": 16,
+          "example_molecules": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "placed_molecules": 2032,
+      "proposed_right_boundary": 323,
+      "sites": [
+        118,
+        182
+      ],
+      "status": "phase_resolved",
+      "unplaced_molecules": 0
+    },
+    "9401_linked_200000": {
+      "alleles": [
+        [
+          "A",
+          "G"
+        ],
+        [
+          "A",
+          "T"
+        ]
+      ],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 70,
+        "seed": 30
+      },
+      "phase_explanations": [
+        [
+          [
+            "A",
+            "T"
+          ],
+          [
+            "G",
+            "A"
+          ]
+        ]
+      ],
+      "phase_witnesses": {
+        "AT": {
+          "count": 100000,
+          "example_molecules": [
+            32,
+            33,
+            34,
+            35
+          ]
+        },
+        "GA": {
+          "count": 16,
+          "example_molecules": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "placed_molecules": 200032,
+      "proposed_right_boundary": 323,
+      "sites": [
+        118,
+        182
+      ],
+      "status": "phase_resolved",
+      "unplaced_molecules": 0
+    },
+    "9401_single_2000": {
+      "alleles": [
+        [
+          "A",
+          "G"
+        ]
+      ],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 20,
+        "seed": 33
+      },
+      "phase_witnesses": {},
+      "placed_molecules": 2032,
+      "proposed_right_boundary": 323,
+      "sites": [
+        118
+      ],
+      "status": "branch_observed",
+      "unplaced_molecules": 0
+    },
+    "9401_unlinked_2000": {
+      "alleles": [
+        [
+          "A",
+          "G"
+        ],
+        [
+          "A",
+          "C"
+        ]
+      ],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 42,
+        "seed": 30
+      },
+      "phase_explanations": [
+        [
+          [
+            "A",
+            "A"
+          ],
+          [
+            "G",
+            "C"
+          ]
+        ],
+        [
+          [
+            "A",
+            "C"
+          ],
+          [
+            "G",
+            "A"
+          ]
+        ]
+      ],
+      "phase_witnesses": {},
+      "placed_molecules": 2056,
+      "proposed_right_boundary": 323,
+      "sites": [
+        118,
+        302
+      ],
+      "status": "phase_unresolved",
+      "unplaced_molecules": 0
+    },
+    "9401_unlinked_200000": {
+      "alleles": [
+        [
+          "A",
+          "G"
+        ],
+        [
+          "A",
+          "C"
+        ]
+      ],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 42,
+        "seed": 30
+      },
+      "phase_explanations": [
+        [
+          [
+            "A",
+            "A"
+          ],
+          [
+            "G",
+            "C"
+          ]
+        ],
+        [
+          [
+            "A",
+            "C"
+          ],
+          [
+            "G",
+            "A"
+          ]
+        ]
+      ],
+      "phase_witnesses": {},
+      "placed_molecules": 200056,
+      "proposed_right_boundary": 323,
+      "sites": [
+        118,
+        302
+      ],
+      "status": "phase_unresolved",
+      "unplaced_molecules": 0
+    },
+    "9402_false_contact_2000": {
+      "alleles": [],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 20,
+        "seed": 22
+      },
+      "phase_witnesses": {},
+      "placed_molecules": 2000,
+      "proposed_right_boundary": 323,
+      "sites": [],
+      "status": "single_path_observed",
+      "unplaced_molecules": 12
+    },
+    "9402_gap_2000": {
+      "alleles": [],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 0,
+        "seed": 22
+      },
+      "phase_witnesses": {},
+      "placed_molecules": 1000,
+      "proposed_right_boundary": 215,
+      "sites": [],
+      "status": "single_path_observed",
+      "unplaced_molecules": 1000
+    },
+    "9402_linked_2000": {
+      "alleles": [
+        [
+          "C",
+          "G"
+        ],
+        [
+          "C",
+          "T"
+        ]
+      ],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 92,
+        "seed": 34
+      },
+      "phase_explanations": [
+        [
+          [
+            "C",
+            "C"
+          ],
+          [
+            "G",
+            "T"
+          ]
+        ]
+      ],
+      "phase_witnesses": {
+        "CC": {
+          "count": 1000,
+          "example_molecules": [
+            32,
+            33,
+            34,
+            35
+          ]
+        },
+        "GT": {
+          "count": 16,
+          "example_molecules": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "placed_molecules": 2032,
+      "proposed_right_boundary": 323,
+      "sites": [
+        118,
+        182
+      ],
+      "status": "phase_resolved",
+      "unplaced_molecules": 0
+    },
+    "9402_linked_200000": {
+      "alleles": [
+        [
+          "C",
+          "G"
+        ],
+        [
+          "C",
+          "T"
+        ]
+      ],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 92,
+        "seed": 34
+      },
+      "phase_explanations": [
+        [
+          [
+            "C",
+            "C"
+          ],
+          [
+            "G",
+            "T"
+          ]
+        ]
+      ],
+      "phase_witnesses": {
+        "CC": {
+          "count": 100000,
+          "example_molecules": [
+            32,
+            33,
+            34,
+            35
+          ]
+        },
+        "GT": {
+          "count": 16,
+          "example_molecules": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "placed_molecules": 200032,
+      "proposed_right_boundary": 323,
+      "sites": [
+        118,
+        182
+      ],
+      "status": "phase_resolved",
+      "unplaced_molecules": 0
+    },
+    "9402_single_2000": {
+      "alleles": [
+        [
+          "C",
+          "G"
+        ]
+      ],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 20,
+        "seed": 34
+      },
+      "phase_witnesses": {},
+      "placed_molecules": 2032,
+      "proposed_right_boundary": 323,
+      "sites": [
+        118
+      ],
+      "status": "branch_observed",
+      "unplaced_molecules": 0
+    },
+    "9402_unlinked_2000": {
+      "alleles": [
+        [
+          "C",
+          "G"
+        ],
+        [
+          "C",
+          "T"
+        ]
+      ],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 45,
+        "seed": 34
+      },
+      "phase_explanations": [
+        [
+          [
+            "C",
+            "C"
+          ],
+          [
+            "G",
+            "T"
+          ]
+        ],
+        [
+          [
+            "C",
+            "T"
+          ],
+          [
+            "G",
+            "C"
+          ]
+        ]
+      ],
+      "phase_witnesses": {},
+      "placed_molecules": 2056,
+      "proposed_right_boundary": 323,
+      "sites": [
+        118,
+        302
+      ],
+      "status": "phase_unresolved",
+      "unplaced_molecules": 0
+    },
+    "9402_unlinked_200000": {
+      "alleles": [
+        [
+          "C",
+          "G"
+        ],
+        [
+          "C",
+          "T"
+        ]
+      ],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 45,
+        "seed": 34
+      },
+      "phase_explanations": [
+        [
+          [
+            "C",
+            "C"
+          ],
+          [
+            "G",
+            "T"
+          ]
+        ],
+        [
+          [
+            "C",
+            "T"
+          ],
+          [
+            "G",
+            "C"
+          ]
+        ]
+      ],
+      "phase_witnesses": {},
+      "placed_molecules": 200056,
+      "proposed_right_boundary": 323,
+      "sites": [
+        118,
+        302
+      ],
+      "status": "phase_unresolved",
+      "unplaced_molecules": 0
+    },
+    "9403_false_contact_2000": {
+      "alleles": [],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 20,
+        "seed": 22
+      },
+      "phase_witnesses": {},
+      "placed_molecules": 2000,
+      "proposed_right_boundary": 323,
+      "sites": [],
+      "status": "single_path_observed",
+      "unplaced_molecules": 12
+    },
+    "9403_gap_2000": {
+      "alleles": [],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 0,
+        "seed": 22
+      },
+      "phase_witnesses": {},
+      "placed_molecules": 1000,
+      "proposed_right_boundary": 215,
+      "sites": [],
+      "status": "single_path_observed",
+      "unplaced_molecules": 1000
+    },
+    "9403_linked_2000": {
+      "alleles": [
+        [
+          "A",
+          "T"
+        ],
+        [
+          "A",
+          "T"
+        ]
+      ],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 87,
+        "seed": 33
+      },
+      "phase_explanations": [
+        [
+          [
+            "A",
+            "T"
+          ],
+          [
+            "T",
+            "A"
+          ]
+        ]
+      ],
+      "phase_witnesses": {
+        "AT": {
+          "count": 16,
+          "example_molecules": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "TA": {
+          "count": 1000,
+          "example_molecules": [
+            32,
+            33,
+            34,
+            35
+          ]
+        }
+      },
+      "placed_molecules": 2032,
+      "proposed_right_boundary": 323,
+      "sites": [
+        118,
+        182
+      ],
+      "status": "phase_resolved",
+      "unplaced_molecules": 0
+    },
+    "9403_linked_200000": {
+      "alleles": [
+        [
+          "A",
+          "T"
+        ],
+        [
+          "A",
+          "T"
+        ]
+      ],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 87,
+        "seed": 33
+      },
+      "phase_explanations": [
+        [
+          [
+            "A",
+            "T"
+          ],
+          [
+            "T",
+            "A"
+          ]
+        ]
+      ],
+      "phase_witnesses": {
+        "AT": {
+          "count": 16,
+          "example_molecules": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "TA": {
+          "count": 100000,
+          "example_molecules": [
+            32,
+            33,
+            34,
+            35
+          ]
+        }
+      },
+      "placed_molecules": 200032,
+      "proposed_right_boundary": 323,
+      "sites": [
+        118,
+        182
+      ],
+      "status": "phase_resolved",
+      "unplaced_molecules": 0
+    },
+    "9403_single_2000": {
+      "alleles": [
+        [
+          "A",
+          "T"
+        ]
+      ],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 20,
+        "seed": 30
+      },
+      "phase_witnesses": {},
+      "placed_molecules": 2032,
+      "proposed_right_boundary": 323,
+      "sites": [
+        118
+      ],
+      "status": "branch_observed",
+      "unplaced_molecules": 0
+    },
+    "9403_unlinked_2000": {
+      "alleles": [
+        [
+          "A",
+          "T"
+        ],
+        [
+          "A",
+          "T"
+        ]
+      ],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 45,
+        "seed": 33
+      },
+      "phase_explanations": [
+        [
+          [
+            "A",
+            "A"
+          ],
+          [
+            "T",
+            "T"
+          ]
+        ],
+        [
+          [
+            "A",
+            "T"
+          ],
+          [
+            "T",
+            "A"
+          ]
+        ]
+      ],
+      "phase_witnesses": {},
+      "placed_molecules": 2056,
+      "proposed_right_boundary": 323,
+      "sites": [
+        118,
+        302
+      ],
+      "status": "phase_unresolved",
+      "unplaced_molecules": 0
+    },
+    "9403_unlinked_200000": {
+      "alleles": [
+        [
+          "A",
+          "T"
+        ],
+        [
+          "A",
+          "T"
+        ]
+      ],
+      "ambiguous_molecules": {},
+      "bridge": null,
+      "checks": {
+        "overlap": 45,
+        "seed": 33
+      },
+      "phase_explanations": [
+        [
+          [
+            "A",
+            "A"
+          ],
+          [
+            "T",
+            "T"
+          ]
+        ],
+        [
+          [
+            "A",
+            "T"
+          ],
+          [
+            "T",
+            "A"
+          ]
+        ]
+      ],
+      "phase_witnesses": {},
+      "placed_molecules": 200056,
+      "proposed_right_boundary": 323,
+      "sites": [
+        118,
+        302
+      ],
+      "status": "phase_unresolved",
+      "unplaced_molecules": 0
+    }
+  },
+  "controls": {
+    "periodic": {
+      "alleles": [],
+      "ambiguous_molecules": {
+        "0": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          40,
+          44,
+          48,
+          52,
+          56,
+          60,
+          64,
+          68,
+          72,
+          76,
+          80,
+          84,
+          88,
+          92,
+          96,
+          100,
+          104,
+          108,
+          112,
+          116,
+          120,
+          124,
+          128,
+          132,
+          136,
+          140,
+          144,
+          148,
+          152,
+          156,
+          160,
+          164,
+          168,
+          172,
+          176,
+          180,
+          184,
+          188,
+          192,
+          196,
+          200,
+          204,
+          208,
+          212,
+          216,
+          220,
+          224,
+          228,
+          232,
+          236,
+          240,
+          244,
+          248,
+          252,
+          256,
+          260,
+          264,
+          268,
+          272,
+          276,
+          280,
+          284,
+          288,
+          292,
+          296,
+          300,
+          304,
+          308,
+          312,
+          316,
+          320,
+          324,
+          328
+        ],
+        "1": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          40,
+          44,
+          48,
+          52,
+          56,
+          60,
+          64,
+          68,
+          72,
+          76,
+          80,
+          84,
+          88,
+          92,
+          96,
+          100,
+          104,
+          108,
+          112,
+          116,
+          120,
+          124,
+          128,
+          132,
+          136,
+          140,
+          144,
+          148,
+          152,
+          156,
+          160,
+          164,
+          168,
+          172,
+          176,
+          180,
+          184,
+          188,
+          192,
+          196,
+          200,
+          204,
+          208,
+          212,
+          216,
+          220,
+          224,
+          228,
+          232,
+          236,
+          240,
+          244,
+          248,
+          252,
+          256,
+          260,
+          264,
+          268,
+          272,
+          276,
+          280,
+          284,
+          288,
+          292,
+          296,
+          300,
+          304,
+          308,
+          312,
+          316,
+          320,
+          324,
+          328
+        ],
+        "2": [
+          1,
+          5,
+          9,
+          13,
+          17,
+          21,
+          25,
+          29,
+          33,
+          37,
+          41,
+          45,
+          49,
+          53,
+          57,
+          61,
+          65,
+          69,
+          73,
+          77,
+          81,
+          85,
+          89,
+          93,
+          97,
+          101,
+          105,
+          109,
+          113,
+          117,
+          121,
+          125,
+          129,
+          133,
+          137,
+          141,
+          145,
+          149,
+          153,
+          157,
+          161,
+          165,
+          169,
+          173,
+          177,
+          181,
+          185,
+          189,
+          193,
+          197,
+          201,
+          205,
+          209,
+          213,
+          217,
+          221,
+          225,
+          229,
+          233,
+          237,
+          241,
+          245,
+          249,
+          253,
+          257,
+          261,
+          265,
+          269,
+          273,
+          277,
+          281,
+          285,
+          289,
+          293,
+          297,
+          301,
+          305,
+          309,
+          313,
+          317,
+          321,
+          325,
+          329
+        ],
+        "3": [
+          1,
+          5,
+          9,
+          13,
+          17,
+          21,
+          25,
+          29,
+          33,
+          37,
+          41,
+          45,
+          49,
+          53,
+          57,
+          61,
+          65,
+          69,
+          73,
+          77,
+          81,
+          85,
+          89,
+          93,
+          97,
+          101,
+          105,
+          109,
+          113,
+          117,
+          121,
+          125,
+          129,
+          133,
+          137,
+          141,
+          145,
+          149,
+          153,
+          157,
+          161,
+          165,
+          169,
+          173,
+          177,
+          181,
+          185,
+          189,
+          193,
+          197,
+          201,
+          205,
+          209,
+          213,
+          217,
+          221,
+          225,
+          229,
+          233,
+          237,
+          241,
+          245,
+          249,
+          253,
+          257,
+          261,
+          265,
+          269,
+          273,
+          277,
+          281,
+          285,
+          289,
+          293,
+          297,
+          301,
+          305,
+          309,
+          313,
+          317,
+          321,
+          325,
+          329
+        ]
+      },
+      "bridge": null,
+      "checks": {
+        "overlap": 102,
+        "seed": 64
+      },
+      "phase_witnesses": {},
+      "placed_molecules": 4,
+      "proposed_right_boundary": 479,
+      "sites": [],
+      "status": "placement_unresolved",
+      "unplaced_molecules": 0
+    },
+    "resource": {
+      "bridge": null,
+      "checks": {
+        "overlap": 0,
+        "seed": 2
+      },
+      "status": "resource_unresolved"
+    }
+  },
+  "max_start": 330
+}
