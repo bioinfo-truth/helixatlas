@@ -14,12 +14,17 @@ from scripts.m1_4_small_batch.generation import reverse_complement
 def score(left, right, out, seal, truth_file, genomes):
     require(digest(out / "report.json") == seal, "seal changed")
     checked = verify(left, right, out)
+    require(checked["report_sha256"] == seal, "seal changed")
     require(len(genomes) == 2, "expected two sources")
     origins = []
+    seen = set()  # Scoped to this library. Coordinates alone do not identify a draw.
     with truth_file.open() as truth:
         for (_, name, a, b), line in zip(iter_pairs(left, right), truth, strict=True):
             row = json.loads(line)
             source = row["source"]
+            identity = source, row["raw_id"]
+            require(identity not in seen, "duplicate physical molecule")
+            seen.add(identity)
             expected = fragment_truth(row["raw_id"], source, genomes[source], 0, a, b)
             require(name == row["molecule"] and all(row[k] == v for k, v in expected.items()),
                     "truth mismatch")

@@ -105,6 +105,10 @@ class ObservationTest(unittest.TestCase):
         truth.write_text(truth.read_text().replace('"start0": 0', '"start0": 1'))
         with self.assertRaisesRegex(ValueError, "truth mismatch"):
             score(*args)
+        file = self.out / "report.json"
+        file.write_text(file.read_text() + " ")
+        with self.assertRaisesRegex(ValueError, "seal changed"):
+            score(*args)
 
     def test_simple_rejoin(self):
         import random
@@ -118,3 +122,61 @@ class ObservationTest(unittest.TestCase):
         self.assertEqual(window["center"], a[39:70])
         self.assertEqual(window["join"], a[71:102])
         self.assertEqual(len(set(window["arm_paths"])), 2)
+        verify(self.left, self.right, self.out)
+        file = self.out / "index.npz"
+        index = dict(np.load(file))
+        index["offset"][np.flatnonzero(index["offset"] == 1)[0]] = 0
+        np.savez(file, **index)
+        report = self.out / "report.json"
+        data = json.loads(report.read_text())
+        data["sha256"][file.name] = digest(file)
+        report.write_text(json.dumps(data))
+        with self.assertRaisesRegex(ValueError, "duplicate path position"):
+            verify(self.left, self.right, self.out)
+
+    def test_molecule_identity_is_library_local(self):
+        from scripts.m1_4_e1_score import score
+
+        self.write([("A"*150, "T"*150)]*2)
+        observe(self.left, self.right, self.out)
+        truth = self.out.parent / "truth"
+        rows = [dict(source="x", raw_id="x_1_500_0:0:0_0:0:0_a", start0=0, end0=500,
+                     forward_mate=1, molecule=f"m{i:016x}") for i in range(2)]
+        args = (self.left, self.right, self.out, digest(self.out / "report.json"),
+                truth, {"x": "A"*500, "y": "C"*500})
+        truth.write_text("".join(json.dumps(row)+"\n" for row in rows))
+        with self.assertRaisesRegex(ValueError, "duplicate physical molecule"):
+            score(*args)
+        rows[1]["raw_id"] = "x_1_500_0:0:0_0:0:0_b"
+        truth.write_text("".join(json.dumps(row)+"\n" for row in rows))
+        for _ in range(2):
+            self.assertEqual(score(*args)["verified"]["pairs"], 2)
+
+    def test_independent_summaries(self):
+        self.write([("A"*150, "T"*150)])
+        observe(self.left, self.right, self.out)
+        file = self.out / "report.json"
+        original = file.read_text()
+        for group, key in [(None, "reads"), (None, "pairs"), (None, "excluded"),
+                           (None, "paths"), (None, "path_bp")] + [
+                (group, key) for group in ("nodes", "edges")
+                for key in ("total", "distinct", "occurrence", "support")]:
+            with self.subTest(group=group, key=key):
+                report = json.loads(original)
+                target = report[group] if group else report
+                target[key] = {} if isinstance(target[key], dict) else target[key]+1
+                file.write_text(json.dumps(report))
+                with self.assertRaises(ValueError):
+                    verify(self.left, self.right, self.out)
+
+    def test_rehashed_path_corruption(self):
+        self.write([("A"*150, "T"*150)])
+        observe(self.left, self.right, self.out)
+        file = self.out / "paths.tsv"
+        file.write_text(file.read_text().replace("A"*31, "C"*31))
+        report = self.out / "report.json"
+        data = json.loads(report.read_text())
+        data["sha256"][file.name] = digest(file)
+        report.write_text(json.dumps(data))
+        with self.assertRaisesRegex(ValueError, "path sequence mismatch"):
+            verify(self.left, self.right, self.out)
