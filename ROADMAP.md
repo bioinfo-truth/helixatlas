@@ -129,6 +129,8 @@ flowchart TD
 
 **阶段决定。** 接收六例统计结论作为带执行偏差的开发证据，维持 M1.4，暂缓正式冻结。固定对照实际用时 1.50 秒，停机守卫配置为 600 秒，超过获批的 240 秒，启动段也超过了 60 秒。专项测试首次失败后继续回归缺少同期例外授权，独立参考与回归日志缺少运行当时的完整源码指纹。保留原始记录与上述限制。当前证据足以归档这次小例判读，尚不足以支持真实文库适用性、正式 H2 或 M2 晋级。本轮在阶段评审处收尾。[同版独立技术审查](https://github.com/bioinfo-truth/helixatlas/blob/a877505a2356485d443e14b8f0e049eb11f4c492/docs/m1-4-strong-c/technical-review.md)
 
+**单家族先导止于准入。** [#183](https://github.com/bioinfo-truth/helixatlas/issues/183) 的一个候选配对通过数值初筛，但天然局部目标、历史排重、匿名局部输入、独立参考和筛后校准仍缺证据。第四个候选配对的首个输入未通过校验，预筛中止。计划的 1 个家族未获准入，12 席均未运行，旧 C → 强 C 和强 C → D 的增益均未评估，不能计作零增益。维持 M1.4，正式 H2 继续暂缓。本次授权到先导报告为止。[合并记录 #185](https://github.com/bioinfo-truth/helixatlas/pull/185) · [准入报告](https://github.com/bioinfo-truth/helixatlas/blob/32d5fe3ac9a394429b25907f677cd0417cc81f59/docs/m1-4-genome-sim/pilot-7666348104/README.md) · [逐席账本](https://github.com/bioinfo-truth/helixatlas/blob/32d5fe3ac9a394429b25907f677cd0417cc81f59/docs/m1-4-genome-sim/pilot-7666348104/ledger.json)
+
 ## 5. 匿名对照与统一评分
 
 | 组 | 基础/局部证据 | 完整形态 | Fragment 附加约束 | Sphere/Flow 附加约束 |
