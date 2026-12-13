@@ -1,0 +1,356 @@
+{
+  "base_sha": "82cc3b5a8e61405f2615c6976932f855aa81d58d",
+  "candidate_dispositions": [
+    {
+      "ani_stratum": "F01",
+      "disposition": "target_and_applicability_not_certified",
+      "met_numeric_gate": true,
+      "sources": [
+        "NC_004567.2",
+        "NC_012984.1"
+      ]
+    },
+    {
+      "disposition": "below_ani_and_coverage",
+      "met_numeric_gate": false,
+      "sources": [
+        "NC_013198.1",
+        "NC_013199.1"
+      ]
+    },
+    {
+      "disposition": "below_ani_and_coverage",
+      "met_numeric_gate": false,
+      "sources": [
+        "NC_004307.2",
+        "NC_010816.1"
+      ]
+    },
+    {
+      "disposition": "first_fasta_failed_validation_second_not_reached",
+      "met_numeric_gate": null,
+      "sources": [
+        "NC_012815.1",
+        "NC_012814.1"
+      ]
+    }
+  ],
+  "comparison": {
+    "old_c_to_strong_c": null,
+    "strong_c_to_d": null
+  },
+  "consumed": {
+    "calibration_pairs": 0,
+    "prediction_calls": 0,
+    "prior_smoke_reruns": 0,
+    "read_pairs": 0,
+    "reference_calls": 0
+  },
+  "decision_id": 7666348104,
+  "family": {
+    "admitted": 0,
+    "candidate": "F01",
+    "denominator": 1,
+    "registered_target": null
+  },
+  "github_intake_author_id": 265451933,
+  "github_intake_comment_id": 7666607904,
+  "issue": "MTEST-14",
+  "multica_run_id": "01a26dce-6841-70ae-b438-51491516017d",
+  "panel_sha256": "955a252220930f99a195b15e8ae80adadceda26a115fb4b17285e5ab80b8034b",
+  "preparation": {
+    "elapsed_seconds": 163,
+    "guard_probe_service_seconds": 0.032,
+    "screen_exit_status": 1,
+    "screen_memory_limit_events": 0,
+    "screen_memory_peak_bytes": 86564864,
+    "screen_service_seconds": 17.612,
+    "source_probe_service_seconds": [
+      0.019,
+      2.313
+    ],
+    "started_utc": "2026-12-13T05:20:01Z",
+    "stopped_utc": "2026-12-13T05:22:44Z"
+  },
+  "schema": "helixatlas-183-pilot-ledger-v1",
+  "scope": {
+    "batch_limit_seconds": 4200,
+    "cpu_limit": 2,
+    "evaluation_limit_seconds": 1500,
+    "max_effective_molecules_per_case": 128,
+    "max_hard_candidates_per_case": 4,
+    "max_prediction_calls": 36,
+    "max_reference_calls": 12,
+    "memory_limit_bytes": 4294967296,
+    "prediction_limit_seconds": 20,
+    "prepare_limit_seconds": 1800,
+    "read_pairs_limit": 241676,
+    "reference_limit_seconds": 30,
+    "scratch_limit_bytes": 5368709120,
+    "seat_count": 12,
+    "summary_limit_seconds": 900
+  },
+  "screen_events": [
+    {
+      "event": "tools",
+      "minimap2": "2.31-r1302",
+      "minimap2_archive_sha256": "300bc287f05eb890c6211fa7db043ce98320a401621fadd1cfdbeabd1a6e4ab5",
+      "minimap2_binary_sha256": "cb7e8f228d516fe4632a2250d09d1635ddd7aa95588c9fd5442d1dbe6e9a20a3",
+      "skani": "skani 0.4.0",
+      "skani_sha256": "1482c7d1cf35210bf73c6d06c1b1fc97659dec18194c5355a31af672b6b03c0b"
+    },
+    {
+      "accession": "NC_004567.2",
+      "ambiguous_bases": 0,
+      "event": "source",
+      "fasta_sha256": "14ab0fb793fd2c6c914773bf320692ed0645e55fb21c74c8a46ba38939a6405f",
+      "length_bp": 3308273,
+      "sequence_sha256": "c6d163d1bf47b23075f01cd1e457213db6649ca7b80d071eb08eaaf34cf55b02"
+    },
+    {
+      "accession": "NC_012984.1",
+      "ambiguous_bases": 3,
+      "event": "source",
+      "fasta_sha256": "c5c40086ede29d4a264c4bc2e62d47264596c27a14173e74ffbba79490ef4e58",
+      "length_bp": 3197759,
+      "sequence_sha256": "f4f0f6a6180498b41585b8f59b68a91a37b88372a27eb948c0fdcd3ae3a4030f"
+    },
+    {
+      "directions": [
+        {
+          "identity_pct": 99.14,
+          "query_coverage_pct": 93.16,
+          "reference_coverage_pct": 90.05
+        },
+        {
+          "identity_pct": 99.14,
+          "query_coverage_pct": 90.05,
+          "reference_coverage_pct": 93.16
+        }
+      ],
+      "event": "ani",
+      "sources": [
+        "NC_004567.2",
+        "NC_012984.1"
+      ]
+    },
+    {
+      "accession": "NC_004567.2",
+      "chain_count": 91,
+      "event": "repeat_prescreen",
+      "longest_chain_bp": 27580,
+      "paf_sha256": "fbfc5490ddf87ea53e51b0d19363cdd1466ddd0b13b09a917bbf7c13ead46c39"
+    },
+    {
+      "accession": "NC_012984.1",
+      "chain_count": 84,
+      "event": "repeat_prescreen",
+      "longest_chain_bp": 5382,
+      "paf_sha256": "7cda6a5bd8e31fe11a435b4b49356db05325de43a60f04b3592867b6f8028218"
+    },
+    {
+      "accession": "NC_013198.1",
+      "ambiguous_bases": 0,
+      "event": "source",
+      "fasta_sha256": "4d77103d6a0f5d9924728d224d6f7b3ae9724a3629cf7db33009153c73b3547b",
+      "length_bp": 3010111,
+      "sequence_sha256": "938d612dbea10159a45f2b1ad4733ca697d2bfc6835e41b3eb4ebecced9a27c4"
+    },
+    {
+      "accession": "NC_013199.1",
+      "ambiguous_bases": 0,
+      "event": "source",
+      "fasta_sha256": "46e15360cd72ab7af1392702969e9c553d150c1e6b01e9693d1270e2e8f9db7c",
+      "length_bp": 2968598,
+      "sequence_sha256": "f51dd0c4d927adfdfb01e78bd297e8d18433bd2ddf7d8c896354c4f64c9d327f"
+    },
+    {
+      "directions": [
+        {
+          "identity_pct": 97.3,
+          "query_coverage_pct": 85.54,
+          "reference_coverage_pct": 84.36
+        },
+        {
+          "identity_pct": 97.3,
+          "query_coverage_pct": 84.36,
+          "reference_coverage_pct": 85.54
+        }
+      ],
+      "event": "ani",
+      "sources": [
+        "NC_013198.1",
+        "NC_013199.1"
+      ]
+    },
+    {
+      "accession": "NC_004307.2",
+      "ambiguous_bases": 0,
+      "event": "source",
+      "fasta_sha256": "6a9ddca5c80808b576c9bb5c426fa0be0d9a875b9f78a7fee8a0205ec69e13ed",
+      "length_bp": 2256640,
+      "sequence_sha256": "891086de722421c535f5423bb9cacd91096400fb2b27e17fd9bbcd29e904968f"
+    },
+    {
+      "accession": "NC_010816.1",
+      "ambiguous_bases": 0,
+      "event": "source",
+      "fasta_sha256": "c7f727bdfe44c21a42c50551a6015686712af9bb54f83144c437abbb4560f376",
+      "length_bp": 2375792,
+      "sequence_sha256": "3df051adca6ad453794219b2f62d2bf1127be9ce44ec0760013df41f5f884354"
+    },
+    {
+      "directions": [
+        {
+          "identity_pct": 98.9,
+          "query_coverage_pct": 88.64,
+          "reference_coverage_pct": 93.32
+        },
+        {
+          "identity_pct": 98.9,
+          "query_coverage_pct": 93.32,
+          "reference_coverage_pct": 88.64
+        }
+      ],
+      "event": "ani",
+      "sources": [
+        "NC_004307.2",
+        "NC_010816.1"
+      ]
+    },
+    {
+      "detail": "NC_012815.1: unexpected FASTA accession, size or alphabet",
+      "event": "screening_interrupted",
+      "kind": "ValueError"
+    }
+  ],
+  "screen_sha256": "63a4a6b056df3a7c454f3be81d5666556118926fd4d73bdca83f982f4543703a",
+  "slots": [
+    {
+      "condition": "A",
+      "effective_molecules": null,
+      "hard_legal_candidates": null,
+      "library_generated": false,
+      "prediction": null,
+      "reason": "family_not_admitted",
+      "reference": null,
+      "status": "not_run"
+    },
+    {
+      "condition": "B0",
+      "effective_molecules": null,
+      "hard_legal_candidates": null,
+      "library_generated": false,
+      "prediction": null,
+      "reason": "no_registered_natural_target",
+      "reference": null,
+      "status": "not_run"
+    },
+    {
+      "condition": "D1",
+      "effective_molecules": null,
+      "hard_legal_candidates": null,
+      "library_generated": false,
+      "prediction": null,
+      "reason": "no_registered_natural_target",
+      "reference": null,
+      "status": "not_run"
+    },
+    {
+      "condition": "D2",
+      "effective_molecules": null,
+      "hard_legal_candidates": null,
+      "library_generated": false,
+      "prediction": null,
+      "reason": "no_registered_natural_target",
+      "reference": null,
+      "status": "not_run"
+    },
+    {
+      "condition": "A1",
+      "effective_molecules": null,
+      "hard_legal_candidates": null,
+      "library_generated": false,
+      "prediction": null,
+      "reason": "no_registered_natural_target",
+      "reference": null,
+      "status": "not_run"
+    },
+    {
+      "condition": "A2",
+      "effective_molecules": null,
+      "hard_legal_candidates": null,
+      "library_generated": false,
+      "prediction": null,
+      "reason": "no_registered_natural_target",
+      "reference": null,
+      "status": "not_run"
+    },
+    {
+      "condition": "F1",
+      "effective_molecules": null,
+      "hard_legal_candidates": null,
+      "library_generated": false,
+      "prediction": null,
+      "reason": "no_registered_natural_target",
+      "reference": null,
+      "status": "not_run"
+    },
+    {
+      "condition": "F2",
+      "effective_molecules": null,
+      "hard_legal_candidates": null,
+      "library_generated": false,
+      "prediction": null,
+      "reason": "no_registered_natural_target",
+      "reference": null,
+      "status": "not_run"
+    },
+    {
+      "condition": "E1",
+      "effective_molecules": null,
+      "hard_legal_candidates": null,
+      "library_generated": false,
+      "prediction": null,
+      "reason": "no_registered_target_or_b0_fragments_and_exact_model_unverified",
+      "reference": null,
+      "status": "not_run"
+    },
+    {
+      "condition": "G",
+      "effective_molecules": null,
+      "hard_legal_candidates": null,
+      "library_generated": false,
+      "prediction": null,
+      "reason": "no_preregistered_common_hard_control",
+      "reference": null,
+      "status": "not_run"
+    },
+    {
+      "condition": "M",
+      "effective_molecules": null,
+      "hard_legal_candidates": null,
+      "library_generated": false,
+      "prediction": null,
+      "reason": "no_preregistered_marginal_control",
+      "reference": null,
+      "status": "not_run"
+    },
+    {
+      "condition": "E",
+      "effective_molecules": null,
+      "hard_legal_candidates": null,
+      "library_generated": false,
+      "prediction": null,
+      "reason": "no_preregistered_equivalence_witness",
+      "reference": null,
+      "status": "not_run"
+    }
+  ],
+  "status": "stopped_at_admission",
+  "through_report_snapshot": {
+    "batch_elapsed_seconds": 354,
+    "summary_elapsed_seconds": 191,
+    "utc": "2026-12-13T05:25:55Z"
+  }
+}
