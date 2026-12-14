@@ -1,6 +1,6 @@
 """One-shot, outside-the-leaf stage controller. See resource-guard-195.md."""
 from dataclasses import dataclass
-from threading import Lock
+from threading import Lock, Timer
 from time import monotonic_ns
 
 FIELDS = ("current", "peak", "anon", "file", "kernel", "rss", "disk_free")
@@ -109,16 +109,40 @@ class Guard:
 
     def _stop(self):
         deadline = self.now() + SECOND
+        self._record("term_requested", deadline_ns=deadline)
+        forced = False
+        errors = []
+
+        def force():
+            nonlocal forced
+            forced = True
+            self._record("kill")
+            try:
+                self.group.kill()
+                self._record("kill_sent")
+            except Exception as error:
+                errors.append(error)
+
+        # A slow membership read must not own the escalation deadline. Join the
+        # timer before synchronous fallback or leaf teardown so kill runs once.
+        timer = Timer(max(0, deadline - self.now()) / SECOND, force)
+        empty = False
         try:
-            self._record("term")
-            self.group.terminate()
-            if self._drain(deadline):
-                return
+            timer.start()
+            try:
+                self.group.terminate(lambda: forced or self.now() >= deadline,
+                                     lambda: self._record("term"))
+                empty = self._drain(deadline)
+            finally:
+                timer.cancel()
+                timer.join()
         except Exception as error:
             self._record("term_error", reason=str(error))
-        self._record("kill")
-        self.group.kill()
-        if not self._drain(self.now() + SECOND):
+        if not empty and not forced:
+            force()
+        if errors:
+            raise errors[0]
+        if not empty and not self._drain(self.now() + SECOND):
             raise Stopped("group still populated")
 
     def run(self, libraries):

@@ -41,6 +41,9 @@ if os.read(0, 1) != b'D':
 
 
 class _Leaf:
+    pending = False
+    awaiting_exit = False
+
     def __init__(self, path, disk, stack):
         self.path = path
         self.disk = disk
@@ -80,10 +83,30 @@ class _Leaf:
     def _members(self):
         return set(map(int, self._read("cgroup.procs").split()))
 
-    def check_identity(self):
-        if (not os.path.samestat(os.fstat(self.fd), self.path.lstat())
-                or os.getpid() in self._members() or self.watch.poll() is not None):
-            raise RuntimeError("lost task identity or watchdog")
+    def check_identity(self, *, releasing=False):
+        try:
+            members = self._members()
+            if (not os.path.samestat(os.fstat(self.fd), self.path.lstat())
+                    or os.getpid() in members or self.watch.poll() is not None):
+                raise RuntimeError("lost task identity or watchdog")
+            if self.pending and (members != {self.child.pid} or
+                                 (releasing and self.child.poll() is not None)):
+                raise RuntimeError("lost gate identity")
+        except BaseException:
+            if self.pending:
+                # EOF rejects even a gate that can no longer be found in the leaf.
+                self._reject()
+            raise
+
+    def _reject(self):
+        self.pending = False
+        self.awaiting_exit = True
+        self.child.stdin.close()
+        try:
+            self.child.wait(timeout=0.1)
+        except subprocess.TimeoutExpired:
+            return  # Keep checking this child independently of populated.
+        self.awaiting_exit = False
 
     def events(self):
         return counters(os.pread(self.event_fd, 65536, 0).decode("ascii"))
@@ -92,7 +115,7 @@ class _Leaf:
         value = counters(self._read("cgroup.events"))["populated"]
         if value not in (0, 1):
             raise ValueError("bad populated")
-        return bool(value)
+        return bool(value) or (self.awaiting_exit and self.child.poll() is None)
 
     def metrics(self):
         def optional(fn):
@@ -128,12 +151,16 @@ class _Leaf:
         self.child = subprocess.Popen([sys.executable, "-ISB", "-c", _GATE, str(self.fd), *args],
                                       pass_fds=(self.fd,), preexec_fn=attach,
                                       stdin=subprocess.PIPE, env={})
-        if self._members() != {self.child.pid}:
-            raise RuntimeError("attachment mismatch")
+        self.pending = True
+        self.check_identity()
 
     def release(self):
-        self.child.stdin.write(b"G")
-        self.child.stdin.close()
+        if not self.pending:
+            raise RuntimeError("no pending gate")
+        self.check_identity(releasing=True)
+        self.pending = False
+        with self.child.stdin as pipe:
+            pipe.write(b"G")
 
     def result(self):
         return self.child.poll()
@@ -146,20 +173,36 @@ class _Leaf:
     def pause(self, ms):
         time.sleep(ms / 1000)
 
-    def terminate(self):
-        # Pin each process before rechecking membership. No numeric PID signals.
-        for pid in self._members():
-            if pid <= 0 or pid == os.getpid():
-                raise RuntimeError("unsafe member")
-            try:
-                fd = os.pidfd_open(pid)
+    def terminate(self, expired, sent):
+        if self.pending:
+            self._reject()
+        # Pin the snapshot, then recheck all pinned identities in one read.
+        # The exclusive leaf forbids worker migration. New forks are covered by kill.
+        with ExitStack() as stack:
+            pinned = {}
+            for pid in self._members():
+                if expired():
+                    return
+                if pid <= 0 or pid == os.getpid():
+                    raise RuntimeError("unsafe member")
                 try:
-                    if pid in self._members():
+                    fd = os.pidfd_open(pid)
+                except ProcessLookupError:
+                    continue
+                stack.callback(os.close, fd)
+                pinned[pid] = fd
+            if not pinned or expired():
+                return
+            members = self._members()
+            for pid, fd in pinned.items():
+                if expired():
+                    return
+                if pid in members:
+                    try:
                         signal.pidfd_send_signal(fd, signal.SIGTERM)
-                finally:
-                    os.close(fd)
-            except ProcessLookupError:
-                continue
+                    except ProcessLookupError:
+                        continue
+                    sent()
 
     def kill(self):
         os.write(self.kill_fd, b"1")

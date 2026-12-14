@@ -1,6 +1,7 @@
 import os
 import subprocess
 import sys
+import threading
 import unittest
 from unittest.mock import Mock, patch
 
@@ -60,8 +61,9 @@ class Fake:
     def pause(self, ms):
         self.ns += ms * 10**6
 
-    def terminate(self):
+    def terminate(self, expired, sent):
         self.term()
+        sent()
 
     def kill(self):
         self.force()
@@ -149,9 +151,121 @@ class GuardTests(unittest.TestCase):
         leaf._members = Mock(side_effect=[{123456789}, set()])
         with patch("os.pidfd_open", return_value=91), patch("os.close") as close, \
                 patch("signal.pidfd_send_signal") as send:
-            leaf.terminate()
+            leaf.terminate(lambda: False, Mock())
             send.assert_not_called()
             close.assert_called_once_with(91)
+
+    def test_gate_identity_lost_before_release(self):
+        pid = 100000001
+        for members, status in ((set(), None), ({pid + 1}, None),
+                                ({pid, pid + 1}, None), ({pid}, 1)):
+            with self.subTest(members=members, status=status):
+                self.setUp()
+                leaf = object.__new__(_Leaf)
+                leaf.fd = 91
+                leaf.path = Mock()
+                leaf.watch = Mock()
+                leaf.watch.poll.return_value = None
+                child = Mock(pid=pid)
+                child.poll.return_value = status
+                snapshot = set()
+
+                def spawn(*args, **kwargs):
+                    snapshot.add(pid)
+                    return child
+
+                def sample():
+                    if leaf.pending:
+                        snapshot.clear()
+                        snapshot.update(members)
+                    return Fake.metrics(self.f)
+
+                leaf._members = snapshot.copy
+                self.f.metrics = sample
+                self.f.prepare = lambda cmd: leaf.prepare(("/in", "/out", "/usr/bin/true"))
+                self.f.check_identity = leaf.check_identity
+                self.f.release = leaf.release
+                with patch("os.fstat"), patch("os.path.samestat", return_value=True), \
+                        patch("subprocess.Popen", side_effect=spawn):
+                    self.stopped(reason="lost gate identity")
+                self.assertFalse(self.records("launch"))
+                child.stdin.write.assert_not_called()
+                child.stdin.close.assert_called_once()
+                child.wait.assert_called_once()
+
+    def test_membership_changes_at_release(self):
+        leaf = object.__new__(_Leaf)
+        leaf.child = Mock(pid=100000001)
+        leaf.child.poll.return_value = None
+        leaf.pending = True
+        leaf.fd = 91
+        leaf.path = Mock()
+        leaf.watch = Mock()
+        leaf.watch.poll.return_value = None
+        leaf._members = Mock(side_effect=[{leaf.child.pid}, set()])
+        with patch("os.fstat"), patch("os.path.samestat", return_value=True):
+            leaf.check_identity()
+            with self.assertRaisesRegex(RuntimeError, "lost gate identity"):
+                leaf.release()
+        leaf.child.stdin.write.assert_not_called()
+        leaf.child.stdin.close.assert_called_once()
+        leaf.child.wait.assert_called_once()
+
+    def test_empty_leaf_does_not_prove_rejected_gate_exit(self):
+        leaf = object.__new__(_Leaf)
+        leaf.child = Mock()
+        leaf.child.wait.side_effect = subprocess.TimeoutExpired("gate", 0.1)
+        leaf.child.poll.side_effect = [None, 125]
+        leaf._read = Mock(return_value="populated 0")
+        leaf._reject()
+        self.assertTrue(leaf.populated())
+        self.assertFalse(leaf.populated())
+
+    def test_slow_member_snapshots(self):
+        leaf = object.__new__(_Leaf)
+
+        def snapshot():
+            self.f.pause(300)
+            return set(range(100000001, 100000006))
+
+        leaf._members = Mock(side_effect=snapshot)
+        self.f.wait = lambda ms: setattr(self.f, "count", 4)
+        self.f.terminate = leaf.terminate
+        times = []
+        with patch("os.pidfd_open", return_value=91), patch("os.close"), \
+                patch("signal.pidfd_send_signal", side_effect=lambda *args: times.append(self.f.ns)):
+            self.stopped(["build"], "memory limit")
+        self.assertEqual(leaf._members.call_count, 2)
+        self.assertEqual(times, [600000000] * 5)
+        self.assertEqual(self.records("term_requested")[0]["ns"], 0)
+        self.assertEqual([r["ns"] for r in self.records("term")], times)
+        self.assertEqual(self.records("kill_sent")[0]["ns"], SECOND)
+        self.assertEqual(self.records("empty")[0]["ns"], SECOND)
+
+    def test_timer_kills_during_blocking_scan(self):
+        killed = threading.Event()
+        self.f.wait = lambda ms: setattr(self.f, "count", 4)
+
+        def force():
+            self.f.clear()
+            killed.set()
+
+        def blocked():
+            # Only the independent timer can unblock this snapshot.
+            if not killed.wait(timeout=3):
+                raise TimeoutError("scan blocked escalation")
+            return {100000001}
+
+        leaf = object.__new__(_Leaf)
+        leaf._members = blocked
+        self.f.terminate = leaf.terminate
+        self.f.force.side_effect = force
+        with patch("os.pidfd_open") as pin:
+            self.stopped(["build"], "memory limit")
+        pin.assert_not_called()
+        self.assertFalse(self.records("term_error"))
+        self.assertFalse(self.records("term"))
+        self.f.force.assert_called_once()
 
     def test_attach_race(self):
         def prepare(cmd):
