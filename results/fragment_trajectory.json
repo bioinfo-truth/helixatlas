@@ -1,0 +1,315 @@
+{
+  "changing_structure": [
+    {
+      "all_minimums_per_scenario": [
+        2
+      ],
+      "index_incidence_visits": 2150,
+      "index_seconds": 0.0007668749894946814,
+      "mode": "trajectory",
+      "molecules": 2000,
+      "phase_transitions": 6,
+      "placement_checks": 56,
+      "recognize_seconds": 0.0006852499209344387,
+      "sequence_pairs": 16,
+      "sites": 1,
+      "solve_seconds": 0.0003839160781353712,
+      "status": "bounded_complete"
+    },
+    {
+      "all_minimums_per_scenario": [
+        2
+      ],
+      "index_incidence_visits": 2150,
+      "index_seconds": 0.0007675000233575702,
+      "mode": "trajectory",
+      "molecules": 2000,
+      "phase_transitions": 370,
+      "placement_checks": 56,
+      "recognize_seconds": 0.0006501659518107772,
+      "sequence_pairs": 16,
+      "sites": 4,
+      "solve_seconds": 0.0008727919775992632,
+      "status": "bounded_complete"
+    },
+    {
+      "all_minimums_per_scenario": [
+        2
+      ],
+      "index_incidence_visits": 2150,
+      "index_seconds": 0.0007446669042110443,
+      "mode": "trajectory",
+      "molecules": 2000,
+      "phase_transitions": 87890,
+      "placement_checks": 56,
+      "recognize_seconds": 0.0006362920394167304,
+      "sequence_pairs": 16,
+      "sites": 8,
+      "solve_seconds": 0.13063437503296882,
+      "status": "bounded_complete"
+    },
+    {
+      "all_minimums_per_scenario": [],
+      "index_incidence_visits": 2150,
+      "index_seconds": 0.0008293749997392297,
+      "mode": "trajectory",
+      "molecules": 2000,
+      "phase_transitions": 0,
+      "placement_checks": 56,
+      "recognize_seconds": 0.000717666931450367,
+      "sequence_pairs": 16,
+      "sites": 12,
+      "solve_seconds": 0.4048724160529673,
+      "status": "resource_unresolved"
+    }
+  ],
+  "increasing_depth": [
+    {
+      "all_minimums_per_scenario": [
+        2
+      ],
+      "index_incidence_visits": 3942,
+      "index_seconds": 0.0010132499737665057,
+      "mode": "trajectory",
+      "molecules": 2000,
+      "phase_transitions": 370,
+      "placement_checks": 104,
+      "recognize_seconds": 0.0014210420195013285,
+      "sequence_pairs": 32,
+      "solve_seconds": 0.001211458002217114,
+      "status": "bounded_complete"
+    },
+    {
+      "all_minimums_per_scenario": [
+        2
+      ],
+      "index_incidence_visits": 3942,
+      "index_seconds": 0.00505391601473093,
+      "mode": "trajectory",
+      "molecules": 20000,
+      "phase_transitions": 370,
+      "placement_checks": 104,
+      "recognize_seconds": 0.0015908339992165565,
+      "sequence_pairs": 32,
+      "solve_seconds": 0.0011932500638067722,
+      "status": "bounded_complete"
+    },
+    {
+      "all_minimums_per_scenario": [
+        2
+      ],
+      "index_incidence_visits": 3942,
+      "index_seconds": 0.052741291001439095,
+      "mode": "trajectory",
+      "molecules": 200000,
+      "phase_transitions": 370,
+      "placement_checks": 104,
+      "recognize_seconds": 0.007922249962575734,
+      "sequence_pairs": 32,
+      "solve_seconds": 0.001218041987158358,
+      "status": "bounded_complete"
+    }
+  ],
+  "increasing_offsets": [
+    {
+      "all_minimums_per_scenario": [
+        2
+      ],
+      "index_incidence_visits": 414,
+      "index_seconds": 9.175005834549665e-05,
+      "legacy_overlaps": 232,
+      "legacy_status": "bounded_complete",
+      "mode": "trajectory",
+      "molecules": 64,
+      "phase_transitions": 6,
+      "placement_checks": 8,
+      "recognize_seconds": 0.00013112497981637716,
+      "sequence_pairs": 2,
+      "solve_seconds": 0.00010037492029368877,
+      "start_positions": 1,
+      "status": "bounded_complete"
+    },
+    {
+      "all_minimums_per_scenario": [
+        2
+      ],
+      "index_incidence_visits": 1254,
+      "index_seconds": 0.00019458297174423933,
+      "legacy_overlaps": 15088,
+      "legacy_status": "bounded_complete",
+      "mode": "trajectory",
+      "molecules": 64,
+      "phase_transitions": 6,
+      "placement_checks": 32,
+      "recognize_seconds": 0.00036691699642688036,
+      "sequence_pairs": 8,
+      "solve_seconds": 0.00039412500336766243,
+      "start_positions": 4,
+      "status": "bounded_complete"
+    },
+    {
+      "all_minimums_per_scenario": [
+        2
+      ],
+      "index_incidence_visits": 2150,
+      "index_seconds": 0.00030983402393758297,
+      "legacy_overlaps": 120352,
+      "legacy_status": "bounded_complete",
+      "mode": "trajectory",
+      "molecules": 64,
+      "phase_transitions": 6,
+      "placement_checks": 56,
+      "recognize_seconds": 0.000770249986089766,
+      "sequence_pairs": 16,
+      "solve_seconds": 0.0003673330647870898,
+      "start_positions": 8,
+      "status": "bounded_complete"
+    },
+    {
+      "all_minimums_per_scenario": [
+        2
+      ],
+      "index_incidence_visits": 3942,
+      "index_seconds": 0.0005563750164583325,
+      "legacy_overlaps": 14600,
+      "legacy_status": "resource_unresolved",
+      "mode": "trajectory",
+      "molecules": 64,
+      "phase_transitions": 6,
+      "placement_checks": 104,
+      "recognize_seconds": 0.0014058330561965704,
+      "sequence_pairs": 32,
+      "solve_seconds": 0.0006762499688193202,
+      "start_positions": 16,
+      "status": "bounded_complete"
+    }
+  ],
+  "small_panels": {
+    "11601": {
+      "cutoff": "resource_unresolved",
+      "four_hop": true,
+      "gap_right_only": true,
+      "joint": {
+        "equivalent_before_after": [
+          2,
+          1
+        ],
+        "equivalent_genome_counts": [
+          1,
+          2
+        ],
+        "minimum_genomes": 2,
+        "single_genome_copies": 1
+      },
+      "physical_placements": 64,
+      "repeat_fallback": true,
+      "replay_and_order": true,
+      "two_hop": true
+    },
+    "11602": {
+      "cutoff": "resource_unresolved",
+      "four_hop": true,
+      "gap_right_only": true,
+      "joint": {
+        "equivalent_before_after": [
+          2,
+          1
+        ],
+        "equivalent_genome_counts": [
+          1,
+          2
+        ],
+        "minimum_genomes": 2,
+        "single_genome_copies": 1
+      },
+      "physical_placements": 64,
+      "repeat_fallback": true,
+      "replay_and_order": true,
+      "two_hop": true
+    },
+    "11603": {
+      "cutoff": "resource_unresolved",
+      "four_hop": true,
+      "gap_right_only": true,
+      "joint": {
+        "equivalent_before_after": [
+          2,
+          1
+        ],
+        "equivalent_genome_counts": [
+          1,
+          2
+        ],
+        "minimum_genomes": 2,
+        "single_genome_copies": 1
+      },
+      "physical_placements": 64,
+      "repeat_fallback": true,
+      "replay_and_order": true,
+      "two_hop": true
+    },
+    "11604": {
+      "cutoff": "resource_unresolved",
+      "four_hop": true,
+      "gap_right_only": true,
+      "joint": {
+        "equivalent_before_after": [
+          2,
+          1
+        ],
+        "equivalent_genome_counts": [
+          1,
+          2
+        ],
+        "minimum_genomes": 2,
+        "single_genome_copies": 1
+      },
+      "physical_placements": 64,
+      "repeat_fallback": true,
+      "replay_and_order": true,
+      "two_hop": true
+    },
+    "11605": {
+      "cutoff": "resource_unresolved",
+      "four_hop": true,
+      "gap_right_only": true,
+      "joint": {
+        "equivalent_before_after": [
+          2,
+          1
+        ],
+        "equivalent_genome_counts": [
+          1,
+          2
+        ],
+        "minimum_genomes": 2,
+        "single_genome_copies": 1
+      },
+      "physical_placements": 64,
+      "repeat_fallback": true,
+      "replay_and_order": true,
+      "two_hop": true
+    },
+    "11606": {
+      "cutoff": "resource_unresolved",
+      "four_hop": true,
+      "gap_right_only": true,
+      "joint": {
+        "equivalent_before_after": [
+          2,
+          1
+        ],
+        "equivalent_genome_counts": [
+          1,
+          2
+        ],
+        "minimum_genomes": 2,
+        "single_genome_copies": 1
+      },
+      "physical_placements": 64,
+      "repeat_fallback": true,
+      "replay_and_order": true,
+      "two_hop": true
+    }
+  }
+}

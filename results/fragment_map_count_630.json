@@ -1,0 +1,284 @@
+{
+  "goal": "HA-REAL-MAP-COUNT-01",
+  "sample": "ERR14788630",
+  "assessment": "revealed development; fixed prior placements; no config promotion",
+  "phase_order": [
+    0,
+    4,
+    2,
+    6,
+    1,
+    5,
+    3,
+    7
+  ],
+  "source_report_sha256": "240e0c01ea5061fa9a1abe2ba321269daff1a929ae5dcdf5098e7d0391bbbdce",
+  "denominators": {
+    "seed_windows": 195,
+    "bounded": 176,
+    "resource_unresolved": 19,
+    "conditional_sites": 264,
+    "conditional_site_windows": 11,
+    "targets": 62,
+    "calibrated_outside_seed": 44
+  },
+  "rules": "On the selected coordinate phases, require each member to match its seed and the two different-allele placements to match both flanks within 64 coordinates, with at least 4 common unambiguous equal positions per test. Two independent paired starts per allele. Unions/intersections are on physical layout pairs before grading.",
+  "results_by_view_count": {
+    "0": {
+      "mask": 0,
+      "projection": {
+        "confirmed": 3,
+        "contradicted": 7,
+        "reference_unresolved": 6,
+        "confirmed_outside_seed": 0
+      },
+      "same_pairs_intersection": {
+        "confirmed": 3,
+        "contradicted": 7,
+        "reference_unresolved": 6,
+        "confirmed_outside_seed": 0
+      },
+      "same_pairs_union": {
+        "confirmed": 3,
+        "contradicted": 7,
+        "reference_unresolved": 6,
+        "confirmed_outside_seed": 0
+      }
+    },
+    "1": {
+      "mask": 1,
+      "projection": {
+        "confirmed": 3,
+        "contradicted": 31,
+        "reference_unresolved": 7,
+        "confirmed_outside_seed": 0
+      },
+      "same_pairs_intersection": {
+        "confirmed": 3,
+        "contradicted": 4,
+        "reference_unresolved": 4,
+        "confirmed_outside_seed": 0
+      },
+      "same_pairs_union": {
+        "confirmed": 3,
+        "contradicted": 34,
+        "reference_unresolved": 9,
+        "confirmed_outside_seed": 0
+      }
+    },
+    "2": {
+      "mask": 17,
+      "projection": {
+        "confirmed": 4,
+        "contradicted": 25,
+        "reference_unresolved": 8,
+        "confirmed_outside_seed": 0
+      },
+      "same_pairs_intersection": {
+        "confirmed": 3,
+        "contradicted": 3,
+        "reference_unresolved": 4,
+        "confirmed_outside_seed": 0
+      },
+      "same_pairs_union": {
+        "confirmed": 4,
+        "contradicted": 29,
+        "reference_unresolved": 10,
+        "confirmed_outside_seed": 0
+      }
+    },
+    "3": {
+      "mask": 21,
+      "projection": {
+        "confirmed": 6,
+        "contradicted": 17,
+        "reference_unresolved": 8,
+        "confirmed_outside_seed": 0
+      },
+      "same_pairs_intersection": {
+        "confirmed": 3,
+        "contradicted": 2,
+        "reference_unresolved": 4,
+        "confirmed_outside_seed": 0
+      },
+      "same_pairs_union": {
+        "confirmed": 6,
+        "contradicted": 21,
+        "reference_unresolved": 10,
+        "confirmed_outside_seed": 0
+      }
+    },
+    "4": {
+      "mask": 85,
+      "projection": {
+        "confirmed": 6,
+        "contradicted": 12,
+        "reference_unresolved": 6,
+        "confirmed_outside_seed": 0
+      },
+      "same_pairs_intersection": {
+        "confirmed": 3,
+        "contradicted": 2,
+        "reference_unresolved": 4,
+        "confirmed_outside_seed": 0
+      },
+      "same_pairs_union": {
+        "confirmed": 6,
+        "contradicted": 16,
+        "reference_unresolved": 8,
+        "confirmed_outside_seed": 0
+      }
+    },
+    "5": {
+      "mask": 87,
+      "projection": {
+        "confirmed": 6,
+        "contradicted": 7,
+        "reference_unresolved": 6,
+        "confirmed_outside_seed": 0
+      },
+      "same_pairs_intersection": {
+        "confirmed": 3,
+        "contradicted": 1,
+        "reference_unresolved": 4,
+        "confirmed_outside_seed": 0
+      },
+      "same_pairs_union": {
+        "confirmed": 6,
+        "contradicted": 13,
+        "reference_unresolved": 8,
+        "confirmed_outside_seed": 0
+      }
+    },
+    "6": {
+      "mask": 119,
+      "projection": {
+        "confirmed": 5,
+        "contradicted": 6,
+        "reference_unresolved": 6,
+        "confirmed_outside_seed": 0
+      },
+      "same_pairs_intersection": {
+        "confirmed": 2,
+        "contradicted": 0,
+        "reference_unresolved": 4,
+        "confirmed_outside_seed": 0
+      },
+      "same_pairs_union": {
+        "confirmed": 7,
+        "contradicted": 11,
+        "reference_unresolved": 8,
+        "confirmed_outside_seed": 0
+      }
+    },
+    "7": {
+      "mask": 127,
+      "projection": {
+        "confirmed": 6,
+        "contradicted": 8,
+        "reference_unresolved": 5,
+        "confirmed_outside_seed": 0
+      },
+      "same_pairs_intersection": {
+        "confirmed": 2,
+        "contradicted": 0,
+        "reference_unresolved": 4,
+        "confirmed_outside_seed": 0
+      },
+      "same_pairs_union": {
+        "confirmed": 7,
+        "contradicted": 10,
+        "reference_unresolved": 7,
+        "confirmed_outside_seed": 0
+      }
+    },
+    "8": {
+      "mask": 255,
+      "projection": {
+        "confirmed": 5,
+        "contradicted": 9,
+        "reference_unresolved": 5,
+        "confirmed_outside_seed": 0
+      },
+      "same_pairs_intersection": {
+        "confirmed": 2,
+        "contradicted": 0,
+        "reference_unresolved": 3,
+        "confirmed_outside_seed": 0
+      },
+      "same_pairs_union": {
+        "confirmed": 6,
+        "contradicted": 13,
+        "reference_unresolved": 7,
+        "confirmed_outside_seed": 0
+      }
+    }
+  },
+  "five_view_intersection_vs_strict": {
+    "verified_retained": 3,
+    "contradicted_removed": 6,
+    "contradicted_remaining": 1,
+    "unresolved_removed": 2,
+    "unresolved_remaining": 4,
+    "new_calls": 0
+  },
+  "replay_seconds": {
+    "all_five_view_edges_equal": true,
+    "all_windows_byte_identical": 195,
+    "base_seconds": 160.35803429107182,
+    "cumulative_seconds": 178.61533645819873,
+    "design": "Single nested stopwatch; includes process startup, unchanged frozen local search, all window validation and export, and five-view decisions.",
+    "extra_seconds": 18.25730216712691,
+    "extraction_seconds": 17.20204050000757,
+    "new_run": "/Volumes/Data/helixatlas_data/HA-REAL-MAP-COUNT-01-local-replay",
+    "original": "/Volumes/Data/helixatlas_data/retrieval_cloud_630_v1",
+    "prediction_seconds": 1.055261667119339
+  },
+  "per_prefix_wall_seconds_and_peak_MiB_medians": {
+    "1": [
+      1.0567389579955488,
+      19.015625
+    ],
+    "2": [
+      1.0549165830016136,
+      18.984375
+    ],
+    "3": [
+      1.0473282078746706,
+      18.984375
+    ],
+    "4": [
+      1.0526190409436822,
+      18.96875
+    ],
+    "5": [
+      1.0350072500295937,
+      19.03125
+    ],
+    "6": [
+      1.046376832993701,
+      19.046875
+    ],
+    "7": [
+      1.0552267499733716,
+      18.90625
+    ],
+    "8": [
+      1.0449733750429004,
+      18.9375
+    ]
+  },
+  "study_directory": "[local-experiment-archive]/HA-REAL-MAP-COUNT-01",
+  "artifact_sha256": {
+    "protocol.md": "cf1c3a45f6250bf795d742c101e5bdc8e230449b2ee05320961e178df37bd680",
+    "predictions.jsonl": "a52109fafa36563bd857b28dad496870cf2aa0c8ce093185c0b2d64fe967228d",
+    "summary.json": "633f717dccc28ca36022d9b29876cb0baaccdfdf9ec83b3b092e481e2a97389c",
+    "checks.json": "7c5f7c5ade9a456288699e35d810be7790025bed39ba23c310d4a30fac158d61",
+    "timings.json": "3d173a097608d93f848d2ad23ff9451352eae5ee3779b3f5880a3b5f02651849",
+    "local-replay.json": "d16ff19a53715cc34ee7b47ac6fe688a89071c62670626ad93127ce2139eca77",
+    "ensemble-protocol.md": "26fdc8b92cf90e7fd850d00e24374e2d90886491c856e5a22060293f7155cba5",
+    "intersect/summary.json": "d1b7ce9b109535f7a828d6c5a71398fb37a156cca12afa4cc6a1f16d5775f422",
+    "union/summary.json": "5f40e0e449934d71abcd388659af5ff5613f253a5c223005af0697aa6a6d9620",
+    "REPORT.md": "60349c1af6bd4adc94d305ffadc17e14026ac90d3085fcbfbb684b05fab63cf4"
+  }
+}

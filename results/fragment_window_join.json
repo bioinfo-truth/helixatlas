@@ -1,0 +1,248 @@
+{
+  "depth": [
+    {
+      "ambiguous_layouts": 4,
+      "ambiguous_molecules": 1982,
+      "count_augmentations": 21,
+      "count_seconds": 0.000434375018812716,
+      "join_operations": 127,
+      "join_seconds": 0.0008046251023188233,
+      "linked": false,
+      "molecules": 2000,
+      "overlap_checks": 3104,
+      "phase_combinations": 2,
+      "phase_transitions": 10,
+      "rare_molecules": 2,
+      "recognition_operations": 97687,
+      "recognition_seconds": 0.07142079097684473,
+      "registration_seconds": 0.010264333919622004,
+      "repeated_sites": 2,
+      "shared_duplicate_registrations": 1982
+    },
+    {
+      "ambiguous_layouts": 4,
+      "ambiguous_molecules": 19982,
+      "count_augmentations": 21,
+      "count_seconds": 0.0004383340710774064,
+      "join_operations": 127,
+      "join_seconds": 0.0007846670923754573,
+      "linked": false,
+      "molecules": 20000,
+      "overlap_checks": 3104,
+      "phase_combinations": 2,
+      "phase_transitions": 10,
+      "rare_molecules": 2,
+      "recognition_operations": 97687,
+      "recognition_seconds": 0.07213245797902346,
+      "registration_seconds": 0.17041158396750689,
+      "repeated_sites": 2,
+      "shared_duplicate_registrations": 19982
+    },
+    {
+      "ambiguous_layouts": 4,
+      "ambiguous_molecules": 199982,
+      "count_augmentations": 21,
+      "count_seconds": 0.00044220895506441593,
+      "join_operations": 127,
+      "join_seconds": 0.0007845420623198152,
+      "linked": false,
+      "molecules": 200000,
+      "overlap_checks": 3104,
+      "phase_combinations": 2,
+      "phase_transitions": 10,
+      "rare_molecules": 2,
+      "recognition_operations": 97687,
+      "recognition_seconds": 0.0796218749601394,
+      "registration_seconds": 1.2689874169882387,
+      "repeated_sites": 2,
+      "shared_duplicate_registrations": 199982
+    },
+    {
+      "ambiguous_layouts": 4,
+      "ambiguous_molecules": 1981,
+      "count_augmentations": 22,
+      "count_seconds": 0.0004540419904515147,
+      "join_operations": 133,
+      "join_seconds": 0.000788707984611392,
+      "linked": true,
+      "molecules": 2000,
+      "overlap_checks": 3556,
+      "phase_combinations": 1,
+      "phase_transitions": 14,
+      "rare_molecules": 2,
+      "recognition_operations": 113070,
+      "recognition_seconds": 0.08684741705656052,
+      "registration_seconds": 0.010045957984402776,
+      "repeated_sites": 2,
+      "shared_duplicate_registrations": 1981
+    },
+    {
+      "ambiguous_layouts": 4,
+      "ambiguous_molecules": 19981,
+      "count_augmentations": 22,
+      "count_seconds": 0.0004884169902652502,
+      "join_operations": 133,
+      "join_seconds": 0.000801707967184484,
+      "linked": true,
+      "molecules": 20000,
+      "overlap_checks": 3556,
+      "phase_combinations": 1,
+      "phase_transitions": 14,
+      "rare_molecules": 2,
+      "recognition_operations": 113070,
+      "recognition_seconds": 0.08455662499181926,
+      "registration_seconds": 0.1667242090916261,
+      "repeated_sites": 2,
+      "shared_duplicate_registrations": 19981
+    },
+    {
+      "ambiguous_layouts": 4,
+      "ambiguous_molecules": 199981,
+      "count_augmentations": 22,
+      "count_seconds": 0.0004914579913020134,
+      "join_operations": 133,
+      "join_seconds": 0.0008503330172970891,
+      "linked": true,
+      "molecules": 200000,
+      "overlap_checks": 3556,
+      "phase_combinations": 1,
+      "phase_transitions": 14,
+      "rare_molecules": 2,
+      "recognition_operations": 113070,
+      "recognition_seconds": 0.09486941702198237,
+      "registration_seconds": 1.2179691250203177,
+      "repeated_sites": 2,
+      "shared_duplicate_registrations": 199981
+    }
+  ],
+  "small": {
+    "12201": {
+      "ambiguous_translations": [
+        78,
+        198
+      ],
+      "conflicting_identity_rejected": true,
+      "distinct_seed_mate_frame": "conditional_scope_unresolved",
+      "gap_remains_partial": true,
+      "nonshared_equal_sequence": "frame_unresolved",
+      "phase_combinations": [
+        2,
+        1
+      ],
+      "physical_input_enumeration": true,
+      "replay_and_order": true,
+      "replica_count": 2,
+      "resource_cases": 4,
+      "translation": 330
+    },
+    "12202": {
+      "gap_remains_partial": true,
+      "phase_combinations": [
+        2,
+        1
+      ],
+      "physical_input_enumeration": true,
+      "replica_count": 2,
+      "translation": 330
+    },
+    "12203": {
+      "gap_remains_partial": true,
+      "phase_combinations": [
+        2,
+        1
+      ],
+      "physical_input_enumeration": true,
+      "replica_count": 2,
+      "translation": 330
+    },
+    "12204": {
+      "gap_remains_partial": true,
+      "phase_combinations": [
+        2,
+        1
+      ],
+      "physical_input_enumeration": true,
+      "replica_count": 2,
+      "translation": 330
+    },
+    "12205": {
+      "gap_remains_partial": true,
+      "phase_combinations": [
+        2,
+        1
+      ],
+      "physical_input_enumeration": true,
+      "replica_count": 2,
+      "translation": 330
+    },
+    "12206": {
+      "gap_remains_partial": true,
+      "phase_combinations": [
+        2,
+        1
+      ],
+      "physical_input_enumeration": true,
+      "replica_count": 2,
+      "translation": 330
+    }
+  },
+  "structure": [
+    {
+      "ambiguous_layouts": 4,
+      "ambiguous_molecules": 1982,
+      "count_augmentations": 21,
+      "count_seconds": 0.00043666595593094826,
+      "join_operations": 127,
+      "join_seconds": 0.0007667080499231815,
+      "linked": false,
+      "molecules": 2000,
+      "overlap_checks": 3104,
+      "phase_combinations": 2,
+      "phase_transitions": 10,
+      "rare_molecules": 2,
+      "recognition_operations": 97687,
+      "recognition_seconds": 0.07163333403877914,
+      "registration_seconds": 0.01041904091835022,
+      "repeated_sites": 2,
+      "shared_duplicate_registrations": 1982
+    },
+    {
+      "ambiguous_layouts": 6,
+      "ambiguous_molecules": 1977,
+      "count_augmentations": 28,
+      "count_seconds": 0.0006782918935641646,
+      "join_operations": 177,
+      "join_seconds": 0.001094584004022181,
+      "linked": false,
+      "molecules": 2000,
+      "overlap_checks": 4784,
+      "phase_combinations": 2,
+      "phase_transitions": 10,
+      "rare_molecules": 2,
+      "recognition_operations": 197926,
+      "recognition_seconds": 0.1385149999987334,
+      "registration_seconds": 0.010260291048325598,
+      "repeated_sites": 3,
+      "shared_duplicate_registrations": 1977
+    },
+    {
+      "ambiguous_layouts": 8,
+      "ambiguous_molecules": 1972,
+      "count_augmentations": 35,
+      "count_seconds": 0.0009195409948006272,
+      "join_operations": 231,
+      "join_seconds": 0.0015611249255016446,
+      "linked": false,
+      "molecules": 2000,
+      "overlap_checks": 6762,
+      "phase_combinations": 2,
+      "phase_transitions": 10,
+      "rare_molecules": 2,
+      "recognition_operations": 351500,
+      "recognition_seconds": 0.23733329109381884,
+      "registration_seconds": 0.010427000001072884,
+      "repeated_sites": 4,
+      "shared_duplicate_registrations": 1972
+    }
+  ]
+}

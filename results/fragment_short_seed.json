@@ -1,0 +1,360 @@
+{
+  "depth": [
+    {
+      "expanded_layouts": 0,
+      "forks": 2,
+      "index_seconds": 0.004853957914747298,
+      "joint_transitions": 10,
+      "linked": false,
+      "minimum_combinations": 2,
+      "molecules": 2000,
+      "overlap_checks": 163,
+      "peak_proof_depth": 3,
+      "rare_molecules": 8,
+      "recognition_operations": 2323,
+      "recognize_seconds": 0.0013703340664505959,
+      "sequence_groups": 17,
+      "solve_seconds": 0.0005282079800963402
+    },
+    {
+      "expanded_layouts": 0,
+      "forks": 2,
+      "index_seconds": 0.04921908304095268,
+      "joint_transitions": 10,
+      "linked": false,
+      "minimum_combinations": 2,
+      "molecules": 20000,
+      "overlap_checks": 163,
+      "peak_proof_depth": 3,
+      "rare_molecules": 8,
+      "recognition_operations": 2323,
+      "recognize_seconds": 0.0014988330658525229,
+      "sequence_groups": 17,
+      "solve_seconds": 0.0008854169864207506
+    },
+    {
+      "expanded_layouts": 0,
+      "forks": 2,
+      "index_seconds": 0.5708499579923227,
+      "joint_transitions": 10,
+      "linked": false,
+      "minimum_combinations": 2,
+      "molecules": 200000,
+      "overlap_checks": 163,
+      "peak_proof_depth": 3,
+      "rare_molecules": 8,
+      "recognition_operations": 2323,
+      "recognize_seconds": 0.005169750074855983,
+      "sequence_groups": 17,
+      "solve_seconds": 0.0004104169784113765
+    },
+    {
+      "expanded_layouts": 0,
+      "forks": 2,
+      "index_seconds": 0.004856041050516069,
+      "joint_transitions": 14,
+      "linked": true,
+      "minimum_combinations": 1,
+      "molecules": 2000,
+      "overlap_checks": 166,
+      "peak_proof_depth": 3,
+      "rare_molecules": 8,
+      "recognition_operations": 2389,
+      "recognize_seconds": 0.0014611249789595604,
+      "sequence_groups": 18,
+      "solve_seconds": 0.0005777920596301556
+    },
+    {
+      "expanded_layouts": 0,
+      "forks": 2,
+      "index_seconds": 0.04609520803205669,
+      "joint_transitions": 14,
+      "linked": true,
+      "minimum_combinations": 1,
+      "molecules": 20000,
+      "overlap_checks": 166,
+      "peak_proof_depth": 3,
+      "rare_molecules": 8,
+      "recognition_operations": 2389,
+      "recognize_seconds": 0.001499708043411374,
+      "sequence_groups": 18,
+      "solve_seconds": 0.0018012089421972632
+    },
+    {
+      "expanded_layouts": 0,
+      "forks": 2,
+      "index_seconds": 0.5517138330033049,
+      "joint_transitions": 14,
+      "linked": true,
+      "minimum_combinations": 1,
+      "molecules": 200000,
+      "overlap_checks": 166,
+      "peak_proof_depth": 3,
+      "rare_molecules": 8,
+      "recognition_operations": 2389,
+      "recognize_seconds": 0.003539999946951866,
+      "sequence_groups": 18,
+      "solve_seconds": 0.00042079202830791473
+    }
+  ],
+  "small": {
+    "12001": {
+      "far_rare_proof_depth": 3,
+      "minimum_path_combinations_after": [
+        [
+          "AA",
+          "GG"
+        ]
+      ],
+      "minimum_path_combinations_before": [
+        [
+          "AA",
+          "GG"
+        ],
+        [
+          "AG",
+          "GA"
+        ]
+      ],
+      "replay_and_order": true,
+      "resource_cases": 3,
+      "sites": [
+        -56,
+        -8
+      ],
+      "unobserved_bridge": null,
+      "unresolved_gap": [
+        [
+          0,
+          -71
+        ]
+      ]
+    },
+    "12002": {
+      "far_rare_proof_depth": 3,
+      "minimum_path_combinations_after": [
+        [
+          "AA",
+          "GG"
+        ]
+      ],
+      "minimum_path_combinations_before": [
+        [
+          "AA",
+          "GG"
+        ],
+        [
+          "AG",
+          "GA"
+        ]
+      ],
+      "replay_and_order": true,
+      "resource_cases": 3,
+      "sites": [
+        -56,
+        -8
+      ],
+      "unobserved_bridge": null,
+      "unresolved_gap": [
+        [
+          0,
+          -71
+        ]
+      ]
+    },
+    "12003": {
+      "far_rare_proof_depth": 3,
+      "minimum_path_combinations_after": [
+        [
+          "AA",
+          "GG"
+        ]
+      ],
+      "minimum_path_combinations_before": [
+        [
+          "AA",
+          "GG"
+        ],
+        [
+          "AG",
+          "GA"
+        ]
+      ],
+      "replay_and_order": true,
+      "resource_cases": 3,
+      "sites": [
+        -56,
+        -8
+      ],
+      "unobserved_bridge": null,
+      "unresolved_gap": [
+        [
+          0,
+          -71
+        ]
+      ]
+    },
+    "12004": {
+      "far_rare_proof_depth": 3,
+      "minimum_path_combinations_after": [
+        [
+          "AA",
+          "GG"
+        ]
+      ],
+      "minimum_path_combinations_before": [
+        [
+          "AA",
+          "GG"
+        ],
+        [
+          "AG",
+          "GA"
+        ]
+      ],
+      "replay_and_order": true,
+      "resource_cases": 3,
+      "sites": [
+        -56,
+        -8
+      ],
+      "unobserved_bridge": null,
+      "unresolved_gap": [
+        [
+          0,
+          -71
+        ]
+      ]
+    },
+    "12005": {
+      "far_rare_proof_depth": 3,
+      "minimum_path_combinations_after": [
+        [
+          "AA",
+          "GG"
+        ]
+      ],
+      "minimum_path_combinations_before": [
+        [
+          "AA",
+          "GG"
+        ],
+        [
+          "AG",
+          "GA"
+        ]
+      ],
+      "replay_and_order": true,
+      "resource_cases": 3,
+      "sites": [
+        -56,
+        -8
+      ],
+      "unobserved_bridge": null,
+      "unresolved_gap": [
+        [
+          0,
+          -71
+        ]
+      ]
+    },
+    "12006": {
+      "far_rare_proof_depth": 3,
+      "minimum_path_combinations_after": [
+        [
+          "AA",
+          "GG"
+        ]
+      ],
+      "minimum_path_combinations_before": [
+        [
+          "AA",
+          "GG"
+        ],
+        [
+          "AG",
+          "GA"
+        ]
+      ],
+      "replay_and_order": true,
+      "resource_cases": 3,
+      "sites": [
+        -56,
+        -8
+      ],
+      "unobserved_bridge": null,
+      "unresolved_gap": [
+        [
+          0,
+          -71
+        ]
+      ]
+    }
+  },
+  "structure": [
+    {
+      "expanded_layouts": 0,
+      "forks": 1,
+      "index_seconds": 0.004440249991603196,
+      "joint_transitions": 6,
+      "linked": false,
+      "minimum_combinations": 1,
+      "molecules": 2000,
+      "overlap_checks": 40,
+      "peak_proof_depth": 1,
+      "rare_molecules": 4,
+      "recognition_operations": 976,
+      "recognize_seconds": 0.00048029201570898294,
+      "sequence_groups": 8,
+      "solve_seconds": 0.00018883298616856337
+    },
+    {
+      "expanded_layouts": 0,
+      "forks": 2,
+      "index_seconds": 0.004548917058855295,
+      "joint_transitions": 10,
+      "linked": false,
+      "minimum_combinations": 2,
+      "molecules": 2000,
+      "overlap_checks": 163,
+      "peak_proof_depth": 3,
+      "rare_molecules": 8,
+      "recognition_operations": 2323,
+      "recognize_seconds": 0.0013154579792171717,
+      "sequence_groups": 17,
+      "solve_seconds": 0.0005083750002086163
+    },
+    {
+      "expanded_layouts": 0,
+      "forks": 3,
+      "index_seconds": 0.004763958044350147,
+      "joint_transitions": 14,
+      "linked": false,
+      "minimum_combinations": 4,
+      "molecules": 2000,
+      "overlap_checks": 315,
+      "peak_proof_depth": 5,
+      "rare_molecules": 12,
+      "recognition_operations": 4043,
+      "recognize_seconds": 0.0029707089997828007,
+      "sequence_groups": 26,
+      "solve_seconds": 0.0005978329572826624
+    },
+    {
+      "expanded_layouts": 0,
+      "forks": 5,
+      "index_seconds": 0.005242082988843322,
+      "joint_transitions": 22,
+      "linked": false,
+      "minimum_combinations": 16,
+      "molecules": 2000,
+      "overlap_checks": 619,
+      "peak_proof_depth": 9,
+      "rare_molecules": 20,
+      "recognition_operations": 7537,
+      "recognize_seconds": 0.007172459037974477,
+      "sequence_groups": 44,
+      "solve_seconds": 0.0010047079995274544
+    }
+  ]
+}

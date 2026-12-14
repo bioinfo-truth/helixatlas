@@ -1,0 +1,1358 @@
+{
+  "genome_specific_capacity_control": {
+    "same_allele_capacity_cannot_be_borrowed_between_genomes": true
+  },
+  "seeds": {
+    "12301": {
+      "both": {
+        "allowed_genome_counts": [
+          1,
+          2
+        ],
+        "equivalent_profiles": 28,
+        "marker_molecules": 2,
+        "minimum_genomes": 1,
+        "operations": 64662,
+        "repeat_splits_by_genome_count": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            4,
+            2
+          ]
+        ],
+        "single_exclusions": []
+      },
+      "both_linked": {
+        "allowed_genome_counts": [
+          1,
+          2
+        ],
+        "equivalent_profiles": 22,
+        "marker_molecules": 2,
+        "minimum_genomes": 1,
+        "operations": 55959,
+        "repeat_splits_by_genome_count": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            4,
+            2
+          ]
+        ],
+        "single_exclusions": []
+      },
+      "one": {
+        "allowed_genome_counts": [
+          1
+        ],
+        "equivalent_profiles": 2,
+        "marker_molecules": 1,
+        "minimum_genomes": 1,
+        "operations": 3724,
+        "repeat_splits_by_genome_count": [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "single_exclusions": []
+      },
+      "two": {
+        "allowed_genome_counts": [
+          2
+        ],
+        "budget_unresolved": true,
+        "calibrated_copy_conflict": true,
+        "double_yield_preserved": true,
+        "equivalent_profiles": 2,
+        "inconsistent_marker_yield_unresolved": true,
+        "marker_molecules": 2,
+        "minimum_genomes": 2,
+        "missing_evidence_unresolved": true,
+        "no_calibration_unresolved": true,
+        "operations": 4846,
+        "repeat_splits_by_genome_count": [
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "replay_and_order": true,
+        "single_exclusions": [
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_G_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_G_0"
+            ]
+          }
+        ]
+      },
+      "two_linked": {
+        "allowed_genome_counts": [
+          2
+        ],
+        "equivalent_profiles": 1,
+        "marker_molecules": 2,
+        "minimum_genomes": 2,
+        "operations": 2967,
+        "repeat_splits_by_genome_count": [
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "single_exclusions": [
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_G_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_G_0"
+            ]
+          }
+        ]
+      }
+    },
+    "12302": {
+      "both": {
+        "allowed_genome_counts": [
+          1,
+          2
+        ],
+        "equivalent_profiles": 28,
+        "marker_molecules": 2,
+        "minimum_genomes": 1,
+        "operations": 64662,
+        "repeat_splits_by_genome_count": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            4,
+            2
+          ]
+        ],
+        "single_exclusions": []
+      },
+      "both_linked": {
+        "allowed_genome_counts": [
+          1,
+          2
+        ],
+        "equivalent_profiles": 22,
+        "marker_molecules": 2,
+        "minimum_genomes": 1,
+        "operations": 55959,
+        "repeat_splits_by_genome_count": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            4,
+            2
+          ]
+        ],
+        "single_exclusions": []
+      },
+      "one": {
+        "allowed_genome_counts": [
+          1
+        ],
+        "equivalent_profiles": 2,
+        "marker_molecules": 1,
+        "minimum_genomes": 1,
+        "operations": 3724,
+        "repeat_splits_by_genome_count": [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "single_exclusions": []
+      },
+      "two": {
+        "allowed_genome_counts": [
+          2
+        ],
+        "equivalent_profiles": 2,
+        "marker_molecules": 2,
+        "minimum_genomes": 2,
+        "operations": 4846,
+        "repeat_splits_by_genome_count": [
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "single_exclusions": [
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_G_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_G_0"
+            ]
+          }
+        ]
+      },
+      "two_linked": {
+        "allowed_genome_counts": [
+          2
+        ],
+        "equivalent_profiles": 1,
+        "marker_molecules": 2,
+        "minimum_genomes": 2,
+        "operations": 2967,
+        "repeat_splits_by_genome_count": [
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "single_exclusions": [
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_G_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_G_0"
+            ]
+          }
+        ]
+      }
+    },
+    "12303": {
+      "both": {
+        "allowed_genome_counts": [
+          1,
+          2
+        ],
+        "equivalent_profiles": 28,
+        "marker_molecules": 2,
+        "minimum_genomes": 1,
+        "operations": 64662,
+        "repeat_splits_by_genome_count": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            4,
+            2
+          ]
+        ],
+        "single_exclusions": []
+      },
+      "both_linked": {
+        "allowed_genome_counts": [
+          1,
+          2
+        ],
+        "equivalent_profiles": 22,
+        "marker_molecules": 2,
+        "minimum_genomes": 1,
+        "operations": 55959,
+        "repeat_splits_by_genome_count": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            4,
+            2
+          ]
+        ],
+        "single_exclusions": []
+      },
+      "one": {
+        "allowed_genome_counts": [
+          1
+        ],
+        "equivalent_profiles": 2,
+        "marker_molecules": 1,
+        "minimum_genomes": 1,
+        "operations": 3724,
+        "repeat_splits_by_genome_count": [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "single_exclusions": []
+      },
+      "two": {
+        "allowed_genome_counts": [
+          2
+        ],
+        "equivalent_profiles": 2,
+        "marker_molecules": 2,
+        "minimum_genomes": 2,
+        "operations": 4846,
+        "repeat_splits_by_genome_count": [
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "single_exclusions": [
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_G_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_G_0"
+            ]
+          }
+        ]
+      },
+      "two_linked": {
+        "allowed_genome_counts": [
+          2
+        ],
+        "equivalent_profiles": 1,
+        "marker_molecules": 2,
+        "minimum_genomes": 2,
+        "operations": 2967,
+        "repeat_splits_by_genome_count": [
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "single_exclusions": [
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_G_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_G_0"
+            ]
+          }
+        ]
+      }
+    },
+    "12304": {
+      "both": {
+        "allowed_genome_counts": [
+          1,
+          2
+        ],
+        "equivalent_profiles": 28,
+        "marker_molecules": 2,
+        "minimum_genomes": 1,
+        "operations": 64662,
+        "repeat_splits_by_genome_count": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            4,
+            2
+          ]
+        ],
+        "single_exclusions": []
+      },
+      "both_linked": {
+        "allowed_genome_counts": [
+          1,
+          2
+        ],
+        "equivalent_profiles": 22,
+        "marker_molecules": 2,
+        "minimum_genomes": 1,
+        "operations": 55959,
+        "repeat_splits_by_genome_count": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            4,
+            2
+          ]
+        ],
+        "single_exclusions": []
+      },
+      "one": {
+        "allowed_genome_counts": [
+          1
+        ],
+        "equivalent_profiles": 2,
+        "marker_molecules": 1,
+        "minimum_genomes": 1,
+        "operations": 3724,
+        "repeat_splits_by_genome_count": [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "single_exclusions": []
+      },
+      "two": {
+        "allowed_genome_counts": [
+          2
+        ],
+        "equivalent_profiles": 2,
+        "marker_molecules": 2,
+        "minimum_genomes": 2,
+        "operations": 4846,
+        "repeat_splits_by_genome_count": [
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "single_exclusions": [
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_G_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_G_0"
+            ]
+          }
+        ]
+      },
+      "two_linked": {
+        "allowed_genome_counts": [
+          2
+        ],
+        "equivalent_profiles": 1,
+        "marker_molecules": 2,
+        "minimum_genomes": 2,
+        "operations": 2967,
+        "repeat_splits_by_genome_count": [
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "single_exclusions": [
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_G_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_G_0"
+            ]
+          }
+        ]
+      }
+    },
+    "12305": {
+      "both": {
+        "allowed_genome_counts": [
+          1,
+          2
+        ],
+        "equivalent_profiles": 28,
+        "marker_molecules": 2,
+        "minimum_genomes": 1,
+        "operations": 64662,
+        "repeat_splits_by_genome_count": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            4,
+            2
+          ]
+        ],
+        "single_exclusions": []
+      },
+      "both_linked": {
+        "allowed_genome_counts": [
+          1,
+          2
+        ],
+        "equivalent_profiles": 22,
+        "marker_molecules": 2,
+        "minimum_genomes": 1,
+        "operations": 55959,
+        "repeat_splits_by_genome_count": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            4,
+            2
+          ]
+        ],
+        "single_exclusions": []
+      },
+      "one": {
+        "allowed_genome_counts": [
+          1
+        ],
+        "equivalent_profiles": 2,
+        "marker_molecules": 1,
+        "minimum_genomes": 1,
+        "operations": 3724,
+        "repeat_splits_by_genome_count": [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "single_exclusions": []
+      },
+      "two": {
+        "allowed_genome_counts": [
+          2
+        ],
+        "equivalent_profiles": 2,
+        "marker_molecules": 2,
+        "minimum_genomes": 2,
+        "operations": 4846,
+        "repeat_splits_by_genome_count": [
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "single_exclusions": [
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_G_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_G_0"
+            ]
+          }
+        ]
+      },
+      "two_linked": {
+        "allowed_genome_counts": [
+          2
+        ],
+        "equivalent_profiles": 1,
+        "marker_molecules": 2,
+        "minimum_genomes": 2,
+        "operations": 2967,
+        "repeat_splits_by_genome_count": [
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "single_exclusions": [
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_G_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_G_0"
+            ]
+          }
+        ]
+      }
+    },
+    "12306": {
+      "both": {
+        "allowed_genome_counts": [
+          1,
+          2
+        ],
+        "equivalent_profiles": 28,
+        "marker_molecules": 2,
+        "minimum_genomes": 1,
+        "operations": 64662,
+        "repeat_splits_by_genome_count": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            4,
+            2
+          ]
+        ],
+        "single_exclusions": []
+      },
+      "both_linked": {
+        "allowed_genome_counts": [
+          1,
+          2
+        ],
+        "equivalent_profiles": 22,
+        "marker_molecules": 2,
+        "minimum_genomes": 1,
+        "operations": 55959,
+        "repeat_splits_by_genome_count": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            4,
+            2
+          ]
+        ],
+        "single_exclusions": []
+      },
+      "one": {
+        "allowed_genome_counts": [
+          1
+        ],
+        "equivalent_profiles": 2,
+        "marker_molecules": 1,
+        "minimum_genomes": 1,
+        "operations": 3724,
+        "repeat_splits_by_genome_count": [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "single_exclusions": []
+      },
+      "two": {
+        "allowed_genome_counts": [
+          2
+        ],
+        "equivalent_profiles": 2,
+        "marker_molecules": 2,
+        "minimum_genomes": 2,
+        "operations": 4846,
+        "repeat_splits_by_genome_count": [
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "single_exclusions": [
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_G_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_G_0"
+            ]
+          }
+        ]
+      },
+      "two_linked": {
+        "allowed_genome_counts": [
+          2
+        ],
+        "equivalent_profiles": 1,
+        "marker_molecules": 2,
+        "minimum_genomes": 2,
+        "operations": 2967,
+        "repeat_splits_by_genome_count": [
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "single_exclusions": [
+          {
+            "cell": [
+              "left",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "left",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_left_G_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "A"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_A_0"
+            ]
+          },
+          {
+            "cell": [
+              "right",
+              "G"
+            ],
+            "multiple": 2,
+            "observed": 1,
+            "owners": [
+              "flow_right_G_0"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

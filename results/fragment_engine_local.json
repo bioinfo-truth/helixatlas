@@ -1,0 +1,366 @@
+{
+  "boundary": {
+    "exact_minima": {
+      "chain_2": 1,
+      "chain_3": 1,
+      "chain_4": 1,
+      "independent_2": 2,
+      "independent_3": 4,
+      "independent_4": 8,
+      "pairs_2": 1,
+      "pairs_3": 2,
+      "pairs_4": 2
+    },
+    "long_chain": [
+      {
+        "live_sites": 1,
+        "sites": 8,
+        "states": 2,
+        "transitions": 62
+      },
+      {
+        "live_sites": 1,
+        "sites": 20,
+        "states": 2,
+        "transitions": 158
+      },
+      {
+        "live_sites": 1,
+        "sites": 100,
+        "states": 2,
+        "transitions": 798
+      }
+    ],
+    "remote_live_sites": 2
+  },
+  "raw": {
+    "10001": {
+      "B_starts": [
+        [
+          -46,
+          86
+        ]
+      ],
+      "chain_depths": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4
+      },
+      "cutoff": "resource_unresolved",
+      "gap_partial": [
+        [
+          1,
+          86
+        ]
+      ],
+      "minimum_explanations": [
+        2,
+        1
+      ],
+      "parents": [
+        [
+          "left_parent",
+          "right_parent"
+        ]
+      ],
+      "repeat_starts": [
+        [
+          -46,
+          76
+        ],
+        [
+          -36,
+          86
+        ]
+      ]
+    },
+    "10002": {
+      "B_starts": [
+        [
+          -46,
+          86
+        ]
+      ],
+      "chain_depths": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4
+      },
+      "cutoff": "resource_unresolved",
+      "gap_partial": [
+        [
+          1,
+          86
+        ]
+      ],
+      "minimum_explanations": [
+        2,
+        1
+      ],
+      "parents": [
+        [
+          "left_parent",
+          "right_parent"
+        ]
+      ],
+      "repeat_starts": [
+        [
+          -46,
+          76
+        ],
+        [
+          -36,
+          86
+        ]
+      ]
+    },
+    "10003": {
+      "B_starts": [
+        [
+          -46,
+          86
+        ]
+      ],
+      "chain_depths": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4
+      },
+      "cutoff": "resource_unresolved",
+      "gap_partial": [
+        [
+          1,
+          86
+        ]
+      ],
+      "minimum_explanations": [
+        2,
+        1
+      ],
+      "parents": [
+        [
+          "left_parent",
+          "right_parent"
+        ]
+      ],
+      "repeat_starts": [
+        [
+          -46,
+          76
+        ],
+        [
+          -36,
+          86
+        ]
+      ]
+    },
+    "10004": {
+      "B_starts": [
+        [
+          -46,
+          86
+        ]
+      ],
+      "chain_depths": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4
+      },
+      "cutoff": "resource_unresolved",
+      "gap_partial": [
+        [
+          1,
+          86
+        ]
+      ],
+      "minimum_explanations": [
+        2,
+        1
+      ],
+      "parents": [
+        [
+          "left_parent",
+          "right_parent"
+        ]
+      ],
+      "repeat_starts": [
+        [
+          -46,
+          76
+        ],
+        [
+          -36,
+          86
+        ]
+      ]
+    },
+    "10005": {
+      "B_starts": [
+        [
+          -46,
+          86
+        ]
+      ],
+      "chain_depths": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4
+      },
+      "cutoff": "resource_unresolved",
+      "gap_partial": [
+        [
+          1,
+          86
+        ]
+      ],
+      "minimum_explanations": [
+        2,
+        1
+      ],
+      "parents": [
+        [
+          "left_parent",
+          "right_parent"
+        ]
+      ],
+      "repeat_starts": [
+        [
+          -46,
+          76
+        ],
+        [
+          -36,
+          86
+        ]
+      ]
+    },
+    "10006": {
+      "B_starts": [
+        [
+          -46,
+          86
+        ]
+      ],
+      "chain_depths": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4
+      },
+      "cutoff": "resource_unresolved",
+      "gap_partial": [
+        [
+          1,
+          86
+        ]
+      ],
+      "minimum_explanations": [
+        2,
+        1
+      ],
+      "parents": [
+        [
+          "left_parent",
+          "right_parent"
+        ]
+      ],
+      "repeat_starts": [
+        [
+          -46,
+          76
+        ],
+        [
+          -36,
+          86
+        ]
+      ]
+    },
+    "10007": {
+      "B_starts": [
+        [
+          -46,
+          86
+        ]
+      ],
+      "chain_depths": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4
+      },
+      "cutoff": "resource_unresolved",
+      "gap_partial": [
+        [
+          1,
+          86
+        ]
+      ],
+      "minimum_explanations": [
+        2,
+        1
+      ],
+      "parents": [
+        [
+          "left_parent",
+          "right_parent"
+        ]
+      ],
+      "repeat_starts": [
+        [
+          -46,
+          76
+        ],
+        [
+          -36,
+          86
+        ]
+      ]
+    },
+    "10008": {
+      "B_starts": [
+        [
+          -46,
+          86
+        ]
+      ],
+      "chain_depths": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4
+      },
+      "cutoff": "resource_unresolved",
+      "gap_partial": [
+        [
+          1,
+          86
+        ]
+      ],
+      "minimum_explanations": [
+        2,
+        1
+      ],
+      "parents": [
+        [
+          "left_parent",
+          "right_parent"
+        ]
+      ],
+      "repeat_starts": [
+        [
+          -46,
+          76
+        ],
+        [
+          -36,
+          86
+        ]
+      ]
+    }
+  }
+}

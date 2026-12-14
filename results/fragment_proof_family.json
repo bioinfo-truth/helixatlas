@@ -1,0 +1,215 @@
+{
+  "development": true,
+  "read_spec": "PE150",
+  "budget": 300000,
+  "structure": {
+    "core": [
+      [
+        "ERR14788593.1123070",
+        -263,
+        -209
+      ]
+    ],
+    "placements": 18,
+    "physical_owners": 18,
+    "upstream_per_proof": [
+      3
+    ],
+    "unrestricted_triples": 680,
+    "observed_triples": 86,
+    "parent_pairs": 17,
+    "same_parent_both_arms": 8,
+    "substitution_patterns": 27,
+    "largest_pattern": 12,
+    "conflicting_sequence_coordinates": {
+      "78": [
+        "A",
+        "G"
+      ],
+      "115": [
+        "C",
+        "T"
+      ]
+    },
+    "covered_coordinates": 474,
+    "coordinate_range": [
+      -263,
+      210
+    ],
+    "diagram_nonterminal_nodes": 10,
+    "diagram_edge_groups": 17,
+    "replayed_keys": 86,
+    "proof_base_patterns": {
+      "A/C": 34,
+      "A/T": 21,
+      "A/.": 21,
+      "./.": 6,
+      "G/.": 4
+    },
+    "source_base_patterns": {
+      "A/C": 3,
+      "A/.": 3,
+      "./.": 8,
+      "G/.": 1,
+      "A/T": 2
+    },
+    "exchange_classes_with_different_base_patterns": 1
+  },
+  "windows": {
+    "dense": {
+      "seed": "ERR14788593.1500910",
+      "load_seconds": 3.596647124970332,
+      "index_seconds": 19.028783125104383,
+      "methods": {
+        "previous": {
+          "status": "resource_unresolved",
+          "stage": "paired_layout_proofs",
+          "candidates": 66,
+          "supported": 17,
+          "operations": 300000,
+          "sha256": "1ff2c087ea50a8726d36613e4545fe8eda381f5ec893ab398fba815f34598f53",
+          "median_seconds": 8.777479166863486
+        },
+        "family": {
+          "status": "resource_unresolved",
+          "stage": "paired_layout_proofs",
+          "candidates": 66,
+          "supported": 17,
+          "operations": 300000,
+          "sha256": "1ff2c087ea50a8726d36613e4545fe8eda381f5ec893ab398fba815f34598f53",
+          "median_seconds": 8.637982374988496
+        }
+      }
+    },
+    "shallow": {
+      "seed": "ERR14788593.335608",
+      "load_seconds": 1.1782667089719325,
+      "index_seconds": 6.1995592918246984,
+      "methods": {
+        "previous": {
+          "status": "bounded_complete",
+          "stage": null,
+          "candidates": 22,
+          "supported": 2,
+          "operations": 2887,
+          "sha256": "f01ad5b0372bc478bfb4c1915dc9ea618b2f8cc8f05e446d9a32a166b1cc36b8",
+          "median_seconds": 1.3572583748027682
+        },
+        "family": {
+          "status": "bounded_complete",
+          "stage": null,
+          "candidates": 22,
+          "supported": 2,
+          "operations": 2887,
+          "sha256": "f01ad5b0372bc478bfb4c1915dc9ea618b2f8cc8f05e446d9a32a166b1cc36b8",
+          "median_seconds": 1.3826612909324467
+        }
+      }
+    }
+  },
+  "matched_work": {
+    "previous": [
+      {
+        "sha256": "91ea09721e0ea3a140424565fb947b74a21a610b3434d62d3c4c2efb0537617b",
+        "proofs": 323,
+        "pairs": 717,
+        "operations": 180404
+      },
+      {
+        "sha256": "6b7560040babbe4276829876c709dd1647298091e807d1215311dac6eec23eb0",
+        "proofs": 2397,
+        "pairs": 31484,
+        "operations": 254002,
+        "target_depth5": {
+          "new_proofs": 0,
+          "prior": 97,
+          "pairs": 0,
+          "operations": 8481,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    ],
+    "join_only": [
+      {
+        "sha256": "91ea09721e0ea3a140424565fb947b74a21a610b3434d62d3c4c2efb0537617b",
+        "proofs": 323,
+        "pairs": 689,
+        "operations": 181307
+      },
+      {
+        "sha256": "6b7560040babbe4276829876c709dd1647298091e807d1215311dac6eec23eb0",
+        "proofs": 2397,
+        "pairs": 16462,
+        "operations": 249644,
+        "target_depth5": {
+          "new_proofs": 0,
+          "prior": 97,
+          "pairs": 0,
+          "operations": 8857,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    ],
+    "early_and_join": [
+      {
+        "sha256": "91ea09721e0ea3a140424565fb947b74a21a610b3434d62d3c4c2efb0537617b",
+        "proofs": 323,
+        "pairs": 689,
+        "operations": 179673
+      },
+      {
+        "sha256": "6b7560040babbe4276829876c709dd1647298091e807d1215311dac6eec23eb0",
+        "proofs": 2397,
+        "pairs": 16462,
+        "operations": 245583,
+        "target_depth5": {
+          "new_proofs": 0,
+          "prior": 97,
+          "pairs": 0,
+          "operations": 2766,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    ]
+  },
+  "frontiers": [
+    {
+      "previous_stop": 8,
+      "family_stop": 8,
+      "last_completed": {
+        "depth": 7,
+        "ops": 229601,
+        "layouts": 77,
+        "proofs": 1543,
+        "sha256": "181110057e63e54e55b93ef1a0b6d78bf14cb75c49623b674ebf32fbf3c7638c"
+      }
+    },
+    {
+      "previous_stop": 5,
+      "family_stop": 5,
+      "last_completed": {
+        "depth": 4,
+        "ops": 245583,
+        "layouts": 73,
+        "proofs": 2397,
+        "sha256": "6b7560040babbe4276829876c709dd1647298091e807d1215311dac6eec23eb0"
+      }
+    }
+  ],
+  "ideal_matches": true,
+  "phase_oracle": {
+    "2": 8,
+    "1": 8
+  },
+  "same_start_work": [
+    584,
+    584,
+    584
+  ],
+  "staggered_work": [
+    600,
+    4116,
+    32763
+  ],
+  "regression": "Ran 700 tests in 43.121s"
+}

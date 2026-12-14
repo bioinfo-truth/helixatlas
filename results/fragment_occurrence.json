@@ -1,0 +1,154 @@
+{
+  "depth": [
+    {
+      "ambiguous": 2,
+      "expanded_layouts": 20,
+      "index_seconds": 0.0009446670301258564,
+      "overlap_checks": 210,
+      "physical_fragments": 2000,
+      "placement_scenarios": 2,
+      "recognize_seconds": 0.0028759160777553916,
+      "representatives": 18,
+      "scenarios_after_new_link": 1,
+      "solve_seconds": 0.0005749169504269958,
+      "status": "bounded_complete"
+    },
+    {
+      "ambiguous": 2,
+      "expanded_layouts": 20,
+      "index_seconds": 0.004824707983061671,
+      "overlap_checks": 210,
+      "physical_fragments": 20000,
+      "placement_scenarios": 2,
+      "recognize_seconds": 0.0026201250730082393,
+      "representatives": 18,
+      "scenarios_after_new_link": 1,
+      "solve_seconds": 0.0005194999976083636,
+      "status": "bounded_complete"
+    },
+    {
+      "ambiguous": 2,
+      "expanded_layouts": 20,
+      "index_seconds": 0.05100949993357062,
+      "overlap_checks": 210,
+      "physical_fragments": 200000,
+      "placement_scenarios": 2,
+      "recognize_seconds": 0.010519625036977232,
+      "representatives": 18,
+      "scenarios_after_new_link": 1,
+      "solve_seconds": 0.0005372499581426382,
+      "status": "bounded_complete"
+    }
+  ],
+  "json_entry": true,
+  "small": {
+    "11801": {
+      "after": 1,
+      "before": 2,
+      "gap_remains_unknown": true,
+      "identical_sequence_distinct_ambiguous_molecules": true,
+      "replay_order_independent": true,
+      "resource": "resource_unresolved",
+      "supported_B_placements": 2
+    },
+    "11802": {
+      "after": 1,
+      "before": 2,
+      "gap_remains_unknown": true,
+      "identical_sequence_distinct_ambiguous_molecules": true,
+      "replay_order_independent": true,
+      "resource": "resource_unresolved",
+      "supported_B_placements": 2
+    },
+    "11803": {
+      "after": 1,
+      "before": 2,
+      "gap_remains_unknown": true,
+      "identical_sequence_distinct_ambiguous_molecules": true,
+      "replay_order_independent": true,
+      "resource": "resource_unresolved",
+      "supported_B_placements": 2
+    },
+    "11804": {
+      "after": 1,
+      "before": 2,
+      "gap_remains_unknown": true,
+      "identical_sequence_distinct_ambiguous_molecules": true,
+      "replay_order_independent": true,
+      "resource": "resource_unresolved",
+      "supported_B_placements": 2
+    },
+    "11805": {
+      "after": 1,
+      "before": 2,
+      "gap_remains_unknown": true,
+      "identical_sequence_distinct_ambiguous_molecules": true,
+      "replay_order_independent": true,
+      "resource": "resource_unresolved",
+      "supported_B_placements": 2
+    },
+    "11806": {
+      "after": 1,
+      "before": 2,
+      "gap_remains_unknown": true,
+      "identical_sequence_distinct_ambiguous_molecules": true,
+      "replay_order_independent": true,
+      "resource": "resource_unresolved",
+      "supported_B_placements": 2
+    }
+  },
+  "structure": [
+    {
+      "ambiguous": 1,
+      "copy_occurrences": 2,
+      "expanded_layouts": 2,
+      "index_seconds": 0.0008942909771576524,
+      "overlap_checks": 89,
+      "physical_fragments": 2000,
+      "placement_scenarios": 2,
+      "recognize_seconds": 0.0012454999377951026,
+      "representatives": 17,
+      "solve_seconds": 0.00045612500980496407,
+      "status": "bounded_complete"
+    },
+    {
+      "ambiguous": 1,
+      "copy_occurrences": 4,
+      "expanded_layouts": 4,
+      "index_seconds": 0.0008891669567674398,
+      "overlap_checks": 97,
+      "physical_fragments": 2000,
+      "placement_scenarios": 4,
+      "recognize_seconds": 0.0014966250164434314,
+      "representatives": 17,
+      "solve_seconds": 0.0005332910222932696,
+      "status": "bounded_complete"
+    },
+    {
+      "ambiguous": 1,
+      "copy_occurrences": 8,
+      "expanded_layouts": 8,
+      "index_seconds": 0.0009400829439982772,
+      "overlap_checks": 113,
+      "physical_fragments": 2000,
+      "placement_scenarios": 8,
+      "recognize_seconds": 0.002004833077080548,
+      "representatives": 17,
+      "solve_seconds": 0.0008022499969229102,
+      "status": "bounded_complete"
+    },
+    {
+      "ambiguous": 1,
+      "copy_occurrences": 16,
+      "expanded_layouts": 16,
+      "index_seconds": 0.0010657079983502626,
+      "overlap_checks": 145,
+      "physical_fragments": 2000,
+      "placement_scenarios": 16,
+      "recognize_seconds": 0.0029462090460583568,
+      "representatives": 17,
+      "solve_seconds": 0.0012015409301966429,
+      "status": "bounded_complete"
+    }
+  ]
+}

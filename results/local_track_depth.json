@@ -1,0 +1,3177 @@
+{
+  "check_limit": 2000000,
+  "environment": {
+    "python": "3.13.13",
+    "system": "macOS-26.5.1-arm64-arm-64bit-Mach-O"
+  },
+  "interval": [
+    105,
+    217
+  ],
+  "min_observed_overlap": 24,
+  "oracle_controls": {
+    "9101_clean": {
+      "first_tracks": 10,
+      "paths": 2,
+      "witnesses": 320
+    },
+    "9101_gap": {
+      "first_tracks": 23,
+      "paths": 0,
+      "witnesses": 0
+    },
+    "9101_jitter": {
+      "first_tracks": 22,
+      "paths": 2,
+      "witnesses": 320
+    },
+    "9101_replay": {
+      "first_tracks": 21,
+      "paths": 2,
+      "witnesses": 576
+    },
+    "9101_substitution": {
+      "first_tracks": 24,
+      "paths": 13,
+      "witnesses": 197
+    },
+    "9102_clean": {
+      "first_tracks": 9,
+      "paths": 2,
+      "witnesses": 320
+    },
+    "9102_gap": {
+      "first_tracks": 20,
+      "paths": 0,
+      "witnesses": 0
+    },
+    "9102_jitter": {
+      "first_tracks": 20,
+      "paths": 2,
+      "witnesses": 320
+    },
+    "9102_replay": {
+      "first_tracks": 18,
+      "paths": 2,
+      "witnesses": 576
+    },
+    "9102_substitution": {
+      "first_tracks": 26,
+      "paths": 11,
+      "witnesses": 211
+    },
+    "9103_clean": {
+      "first_tracks": 10,
+      "paths": 2,
+      "witnesses": 320
+    },
+    "9103_gap": {
+      "first_tracks": 21,
+      "paths": 0,
+      "witnesses": 0
+    },
+    "9103_jitter": {
+      "first_tracks": 18,
+      "paths": 2,
+      "witnesses": 320
+    },
+    "9103_replay": {
+      "first_tracks": 17,
+      "paths": 2,
+      "witnesses": 576
+    },
+    "9103_substitution": {
+      "first_tracks": 26,
+      "paths": 17,
+      "witnesses": 200
+    },
+    "multiple_offsets": {
+      "first_tracks": 51,
+      "paths": 1,
+      "witnesses": 4539
+    }
+  },
+  "panels": [
+    {
+      "grouped": {
+        "anchor_seconds": 0.0005079580005258322,
+        "audit_seconds": 0.0003778749378398061,
+        "depth": 2000,
+        "evidence_sha256": "24fe228b7fbf6f8afeb828fa9386b7e6c2b4b9b136c1a7c8f13abdc3b2b968c4",
+        "first_tracks": 21,
+        "index_seconds": 0.0005854578921571374,
+        "join_seconds": 0.0002950840862467885,
+        "links": 18,
+        "method": "grouped",
+        "mode": "clean",
+        "other_paths": 0,
+        "overlap_checks": 18,
+        "paths": 2,
+        "peak_rss_bytes": 302448640,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 6,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 21,
+        "setup_peak_rss_bytes": 302415872,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.0017663749167695642,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                1,
+                48,
+                27,
+                154
+              ],
+              [
+                8,
+                48,
+                22,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                1536,
+                48,
+                2051,
+                154
+              ],
+              [
+                516,
+                48,
+                1542,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.017737916903570294,
+        "audit_seconds": 0.00043829099740833044,
+        "depth": 2000,
+        "evidence_sha256": "24fe228b7fbf6f8afeb828fa9386b7e6c2b4b9b136c1a7c8f13abdc3b2b968c4",
+        "first_tracks": 21,
+        "index_seconds": 0.0005805410910397768,
+        "join_seconds": 0.8538895420497283,
+        "links": 18,
+        "method": "raw",
+        "mode": "clean",
+        "other_paths": 0,
+        "overlap_checks": 640256,
+        "paths": 2,
+        "peak_rss_bytes": 296665088,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 6,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 1216,
+        "setup_peak_rss_bytes": 296615936,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.8726462910417467,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                1,
+                48,
+                27,
+                154
+              ],
+              [
+                8,
+                48,
+                22,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                1536,
+                48,
+                2051,
+                154
+              ],
+              [
+                516,
+                48,
+                1542,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.0009702499955892563,
+        "audit_seconds": 0.0032000000355765224,
+        "depth": 2000,
+        "evidence_sha256": "2bfccd7a78232c4e69535219b7a7e025ecdc67b484952e237157b720a58f50d4",
+        "first_tracks": 50,
+        "index_seconds": 0.000597291043959558,
+        "join_seconds": 0.0016464169602841139,
+        "links": 640,
+        "method": "grouped",
+        "mode": "jitter",
+        "other_paths": 0,
+        "overlap_checks": 723,
+        "paths": 2,
+        "peak_rss_bytes": 297992192,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 34,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 50,
+        "setup_peak_rss_bytes": 297680896,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.0064139580354094505,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                11,
+                46,
+                17,
+                148
+              ],
+              [
+                8,
+                49,
+                25,
+                149
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                1029,
+                44,
+                133,
+                148
+              ],
+              [
+                1926,
+                44,
+                140,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.01888391701504588,
+        "audit_seconds": 0.0034657090436667204,
+        "depth": 2000,
+        "evidence_sha256": "2bfccd7a78232c4e69535219b7a7e025ecdc67b484952e237157b720a58f50d4",
+        "first_tracks": 50,
+        "index_seconds": 0.0006422500591725111,
+        "join_seconds": 0.9112362079322338,
+        "links": 640,
+        "method": "raw",
+        "mode": "jitter",
+        "other_paths": 0,
+        "overlap_checks": 643488,
+        "paths": 2,
+        "peak_rss_bytes": 300154880,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 34,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 1216,
+        "setup_peak_rss_bytes": 299859968,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.9342280840501189,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                11,
+                46,
+                17,
+                148
+              ],
+              [
+                8,
+                49,
+                25,
+                149
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                1029,
+                44,
+                133,
+                148
+              ],
+              [
+                1926,
+                44,
+                140,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.010832959087565541,
+        "audit_seconds": 0.05252029199618846,
+        "depth": 2000,
+        "evidence_sha256": "942900937ed156b1d2ec9833509c59e07db6b95d7208296d69f737ab0781984b",
+        "first_tracks": 456,
+        "index_seconds": 0.0006337499944493175,
+        "join_seconds": 0.02162845793645829,
+        "links": 8754,
+        "method": "grouped",
+        "mode": "substitution",
+        "other_paths": 2952,
+        "overlap_checks": 28021,
+        "paths": 2954,
+        "peak_rss_bytes": 304037888,
+        "replayed_rows": 0,
+        "replicated_other_paths": 192,
+        "second_tracks": 185,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 680,
+        "setup_peak_rss_bytes": 300498944,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.08561545901466161,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                8,
+                49,
+                25,
+                149
+              ],
+              [
+                10,
+                49,
+                24,
+                151
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                1928,
+                44,
+                1411,
+                148
+              ],
+              [
+                1546,
+                44,
+                1801,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.019149082945659757,
+        "audit_seconds": 0.05738395801745355,
+        "depth": 2000,
+        "evidence_sha256": "942900937ed156b1d2ec9833509c59e07db6b95d7208296d69f737ab0781984b",
+        "first_tracks": 456,
+        "index_seconds": 0.0006673330208286643,
+        "join_seconds": 0.6047714169835672,
+        "links": 8754,
+        "method": "raw",
+        "mode": "substitution",
+        "other_paths": 2952,
+        "overlap_checks": 488322,
+        "paths": 2954,
+        "peak_rss_bytes": 304726016,
+        "replayed_rows": 0,
+        "replicated_other_paths": 192,
+        "second_tracks": 185,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 1216,
+        "setup_peak_rss_bytes": 299843584,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.6819717909675092,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                8,
+                49,
+                25,
+                149
+              ],
+              [
+                10,
+                49,
+                24,
+                151
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                1928,
+                44,
+                1411,
+                148
+              ],
+              [
+                1546,
+                44,
+                1801,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.0013110419968143106,
+        "audit_seconds": 0.0023472089087590575,
+        "depth": 20000,
+        "evidence_sha256": "d300f9480dd0ea1f9ef9353ac2677090568dc143d395eae4ca1b256be10d7be6",
+        "first_tracks": 21,
+        "index_seconds": 0.005408541997894645,
+        "join_seconds": 0.0011010410962626338,
+        "links": 18,
+        "method": "grouped",
+        "mode": "clean",
+        "other_paths": 0,
+        "overlap_checks": 18,
+        "paths": 2,
+        "peak_rss_bytes": 305152000,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 6,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 21,
+        "setup_peak_rss_bytes": 303775744,
+        "status": "paths_observed",
+        "supporting_molecules": 20056,
+        "total_seconds": 0.010167833999730647,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                1,
+                48,
+                27,
+                154
+              ],
+              [
+                8,
+                48,
+                22,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                16386,
+                48,
+                16400,
+                154
+              ],
+              [
+                16388,
+                48,
+                8220,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.17717329098377377,
+        "audit_seconds": 2.1669548004865646e-06,
+        "depth": 20000,
+        "index_seconds": 0.005436041974462569,
+        "join_seconds": 2.6927620420465246,
+        "method": "raw",
+        "mode": "clean",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 304250880,
+        "replayed_rows": 0,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 12016,
+        "setup_peak_rss_bytes": 303579136,
+        "status": "resource_unresolved",
+        "supporting_molecules": 20056,
+        "total_seconds": 2.8753735419595614
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.0019195839995518327,
+        "audit_seconds": 0.005280624958686531,
+        "depth": 20000,
+        "evidence_sha256": "cd055c908dfa0d7de929a68ff295f8c2be2ca94ea6c1dec36d4656c61aa4b6cf",
+        "first_tracks": 50,
+        "index_seconds": 0.005335458088666201,
+        "join_seconds": 0.00287987501360476,
+        "links": 640,
+        "method": "grouped",
+        "mode": "jitter",
+        "other_paths": 0,
+        "overlap_checks": 723,
+        "paths": 2,
+        "peak_rss_bytes": 305250304,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 34,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 50,
+        "setup_peak_rss_bytes": 302710784,
+        "status": "paths_observed",
+        "supporting_molecules": 20056,
+        "total_seconds": 0.015415542060509324,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                11,
+                46,
+                17,
+                148
+              ],
+              [
+                8,
+                49,
+                25,
+                149
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                8198,
+                44,
+                8193,
+                148
+              ],
+              [
+                8199,
+                44,
+                6161,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.1716825000476092,
+        "audit_seconds": 1.2080417945981026e-06,
+        "depth": 20000,
+        "index_seconds": 0.0053912498988211155,
+        "join_seconds": 2.649573624948971,
+        "method": "raw",
+        "mode": "jitter",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 304316416,
+        "replayed_rows": 0,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 12016,
+        "setup_peak_rss_bytes": 302055424,
+        "status": "resource_unresolved",
+        "supporting_molecules": 20056,
+        "total_seconds": 2.826648582937196
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.09152633405756205,
+        "audit_seconds": 1.803315999917686,
+        "depth": 20000,
+        "evidence_sha256": "1c4014d70b297dc5c48bf504e7c03d9b5b04425cea1cf72109b710e129f4cc7c",
+        "first_tracks": 3554,
+        "index_seconds": 0.005799332982860506,
+        "join_seconds": 1.0022097079781815,
+        "links": 432455,
+        "method": "grouped",
+        "mode": "substitution",
+        "other_paths": 28963,
+        "overlap_checks": 1790830,
+        "paths": 28965,
+        "peak_rss_bytes": 419577856,
+        "replayed_rows": 0,
+        "replicated_other_paths": 10368,
+        "second_tracks": 1608,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 5883,
+        "setup_peak_rss_bytes": 305397760,
+        "status": "paths_observed",
+        "supporting_molecules": 20056,
+        "total_seconds": 2.90285137493629,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                8,
+                49,
+                25,
+                149
+              ],
+              [
+                10,
+                49,
+                24,
+                151
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                14337,
+                44,
+                16893,
+                148
+              ],
+              [
+                9218,
+                44,
+                10243,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.18177866598125547,
+        "audit_seconds": 2.2909371182322502e-06,
+        "depth": 20000,
+        "index_seconds": 0.005797291989438236,
+        "join_seconds": 2.3481597090139985,
+        "method": "raw",
+        "mode": "substitution",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 311181312,
+        "replayed_rows": 0,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 12016,
+        "setup_peak_rss_bytes": 307544064,
+        "status": "resource_unresolved",
+        "supporting_molecules": 20056,
+        "total_seconds": 2.5357379579218104
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.009777374914847314,
+        "audit_seconds": 0.02025591698475182,
+        "depth": 200000,
+        "evidence_sha256": "26bcde025d9c019a1a3e2c4a51ef1ff144e1df803840787d3a02fa19f2f4106e",
+        "first_tracks": 21,
+        "index_seconds": 0.0561605830444023,
+        "join_seconds": 0.010952208074741066,
+        "links": 18,
+        "method": "grouped",
+        "mode": "clean",
+        "other_paths": 0,
+        "overlap_checks": 18,
+        "paths": 2,
+        "peak_rss_bytes": 362889216,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 6,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 21,
+        "setup_peak_rss_bytes": 326565888,
+        "status": "paths_observed",
+        "supporting_molecules": 200056,
+        "total_seconds": 0.0971460830187425,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                1,
+                48,
+                27,
+                154
+              ],
+              [
+                8,
+                48,
+                22,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                131078,
+                48,
+                131072,
+                154
+              ],
+              [
+                131086,
+                48,
+                131073,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 1.769297790946439,
+        "audit_seconds": 1.834006980061531e-06,
+        "depth": 200000,
+        "index_seconds": 0.05651329201646149,
+        "join_seconds": 2.737625499954447,
+        "method": "raw",
+        "mode": "clean",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 360988672,
+        "replayed_rows": 0,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 120016,
+        "setup_peak_rss_bytes": 326631424,
+        "status": "resource_unresolved",
+        "supporting_molecules": 200056,
+        "total_seconds": 4.563438416924328
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.012790834065526724,
+        "audit_seconds": 0.031501916935667396,
+        "depth": 200000,
+        "evidence_sha256": "6cb54dd1413661d3975e946b1f6c663becd4a4830ccce04739bdaefcae108d49",
+        "first_tracks": 50,
+        "index_seconds": 0.060686999931931496,
+        "join_seconds": 0.02322366600856185,
+        "links": 640,
+        "method": "grouped",
+        "mode": "jitter",
+        "other_paths": 0,
+        "overlap_checks": 723,
+        "paths": 2,
+        "peak_rss_bytes": 351289344,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 34,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 50,
+        "setup_peak_rss_bytes": 328286208,
+        "status": "paths_observed",
+        "supporting_molecules": 200056,
+        "total_seconds": 0.12820341694168746,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                11,
+                46,
+                17,
+                148
+              ],
+              [
+                8,
+                49,
+                25,
+                149
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                139266,
+                44,
+                81920,
+                148
+              ],
+              [
+                106499,
+                44,
+                8193,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 1.8034935409668833,
+        "audit_seconds": 2.2919848561286926e-06,
+        "depth": 200000,
+        "index_seconds": 0.05604758393019438,
+        "join_seconds": 2.565283292089589,
+        "method": "raw",
+        "mode": "jitter",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 355450880,
+        "replayed_rows": 0,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 120016,
+        "setup_peak_rss_bytes": 325861376,
+        "status": "resource_unresolved",
+        "supporting_molecules": 200056,
+        "total_seconds": 4.424826708971523
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.59857883292716,
+        "audit_seconds": 3.0420487746596336e-06,
+        "depth": 200000,
+        "index_seconds": 0.06077112501952797,
+        "join_seconds": 1.1125236250227317,
+        "method": "grouped",
+        "mode": "substitution",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 512344064,
+        "replayed_rows": 0,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 36029,
+        "setup_peak_rss_bytes": 367951872,
+        "status": "resource_unresolved",
+        "supporting_molecules": 200056,
+        "total_seconds": 1.7718766250181943
+      },
+      "raw": {
+        "anchor_seconds": 1.8630087079945952,
+        "audit_seconds": 2.500019036233425e-06,
+        "depth": 200000,
+        "index_seconds": 0.06266170903109014,
+        "join_seconds": 2.290080458042212,
+        "method": "raw",
+        "mode": "substitution",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 403439616,
+        "replayed_rows": 0,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 120017,
+        "setup_peak_rss_bytes": 365821952,
+        "status": "resource_unresolved",
+        "supporting_molecules": 200056,
+        "total_seconds": 4.215753375086933
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.0005683749914169312,
+        "audit_seconds": 0.00041337497532367706,
+        "depth": 2000,
+        "evidence_sha256": "28a72933b7818ec5e31afc4881bcb571b085450900be11a6d910f5070b576ab3",
+        "first_tracks": 21,
+        "index_seconds": 0.000641333987005055,
+        "join_seconds": 0.0003184160450473428,
+        "links": 18,
+        "method": "grouped",
+        "mode": "clean",
+        "other_paths": 0,
+        "overlap_checks": 18,
+        "paths": 2,
+        "peak_rss_bytes": 300433408,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 6,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 21,
+        "setup_peak_rss_bytes": 300351488,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.001941499998793006,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                9,
+                48,
+                17,
+                154
+              ],
+              [
+                11,
+                48,
+                18,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                2048,
+                48,
+                1541,
+                154
+              ],
+              [
+                1029,
+                48,
+                1542,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.017551500000990927,
+        "audit_seconds": 0.0004116670461371541,
+        "depth": 2000,
+        "evidence_sha256": "28a72933b7818ec5e31afc4881bcb571b085450900be11a6d910f5070b576ab3",
+        "first_tracks": 21,
+        "index_seconds": 0.0005845420528203249,
+        "join_seconds": 0.8495834158966318,
+        "links": 18,
+        "method": "raw",
+        "mode": "clean",
+        "other_paths": 0,
+        "overlap_checks": 640256,
+        "paths": 2,
+        "peak_rss_bytes": 297746432,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 6,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 1216,
+        "setup_peak_rss_bytes": 297697280,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.8681311249965802,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                9,
+                48,
+                17,
+                154
+              ],
+              [
+                11,
+                48,
+                18,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                2048,
+                48,
+                1541,
+                154
+              ],
+              [
+                1029,
+                48,
+                1542,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.0009575000731274486,
+        "audit_seconds": 0.003149666008539498,
+        "depth": 2000,
+        "evidence_sha256": "b1be14e7a53e0a6ad189ed86c9efdb19e0fa4762f4f5916134bea1004ce50ced",
+        "first_tracks": 50,
+        "index_seconds": 0.0005963749717921019,
+        "join_seconds": 0.0016355839325115085,
+        "links": 640,
+        "method": "grouped",
+        "mode": "jitter",
+        "other_paths": 0,
+        "overlap_checks": 723,
+        "paths": 2,
+        "peak_rss_bytes": 299745280,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 34,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 50,
+        "setup_peak_rss_bytes": 299368448,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.006339124985970557,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                8,
+                45,
+                16,
+                148
+              ],
+              [
+                13,
+                47,
+                30,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                2048,
+                44,
+                513,
+                148
+              ],
+              [
+                1537,
+                44,
+                1410,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.017985708080232143,
+        "audit_seconds": 0.0032766249496489763,
+        "depth": 2000,
+        "evidence_sha256": "b1be14e7a53e0a6ad189ed86c9efdb19e0fa4762f4f5916134bea1004ce50ced",
+        "first_tracks": 50,
+        "index_seconds": 0.0006102919578552246,
+        "join_seconds": 0.8671618329826742,
+        "links": 640,
+        "method": "raw",
+        "mode": "jitter",
+        "other_paths": 0,
+        "overlap_checks": 644368,
+        "paths": 2,
+        "peak_rss_bytes": 299696128,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 34,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 1216,
+        "setup_peak_rss_bytes": 299401216,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.8890344579704106,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                8,
+                45,
+                16,
+                148
+              ],
+              [
+                13,
+                47,
+                30,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                2048,
+                44,
+                513,
+                148
+              ],
+              [
+                1537,
+                44,
+                1410,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.010638833045959473,
+        "audit_seconds": 0.054891624953597784,
+        "depth": 2000,
+        "evidence_sha256": "81b9497ef9af281df6e9a7fde8111d7cb3407452916316fbb35cc1f0ca6f7890",
+        "first_tracks": 439,
+        "index_seconds": 0.0006475000409409404,
+        "join_seconds": 0.02067620900925249,
+        "links": 8884,
+        "method": "grouped",
+        "mode": "substitution",
+        "other_paths": 2968,
+        "overlap_checks": 26010,
+        "paths": 2970,
+        "peak_rss_bytes": 302465024,
+        "replayed_rows": 0,
+        "replicated_other_paths": 173,
+        "second_tracks": 155,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 675,
+        "setup_peak_rss_bytes": 298926080,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.08685416704975069,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                8,
+                45,
+                16,
+                148
+              ],
+              [
+                1,
+                53,
+                30,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                579,
+                44,
+                352,
+                148
+              ],
+              [
+                387,
+                44,
+                930,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.019514875020831823,
+        "audit_seconds": 0.05454775004182011,
+        "depth": 2000,
+        "evidence_sha256": "81b9497ef9af281df6e9a7fde8111d7cb3407452916316fbb35cc1f0ca6f7890",
+        "first_tracks": 439,
+        "index_seconds": 0.0006687080021947622,
+        "join_seconds": 0.6401192919583991,
+        "links": 8884,
+        "method": "raw",
+        "mode": "substitution",
+        "other_paths": 2968,
+        "overlap_checks": 515501,
+        "paths": 2970,
+        "peak_rss_bytes": 304431104,
+        "replayed_rows": 0,
+        "replicated_other_paths": 173,
+        "second_tracks": 155,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 1216,
+        "setup_peak_rss_bytes": 299941888,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.7148506250232458,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                8,
+                45,
+                16,
+                148
+              ],
+              [
+                1,
+                53,
+                30,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                387,
+                44,
+                352,
+                148
+              ],
+              [
+                579,
+                44,
+                930,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.001424291986040771,
+        "audit_seconds": 0.0023879170184955,
+        "depth": 20000,
+        "evidence_sha256": "48712f48d0874edf84f257088394c9a89c63b066b555893ae3219396afe56fe1",
+        "first_tracks": 21,
+        "index_seconds": 0.005493290955200791,
+        "join_seconds": 0.001129375072196126,
+        "links": 18,
+        "method": "grouped",
+        "mode": "clean",
+        "other_paths": 0,
+        "overlap_checks": 18,
+        "paths": 2,
+        "peak_rss_bytes": 305086464,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 6,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 21,
+        "setup_peak_rss_bytes": 303316992,
+        "status": "paths_observed",
+        "supporting_molecules": 20056,
+        "total_seconds": 0.010434875031933188,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                9,
+                48,
+                17,
+                154
+              ],
+              [
+                11,
+                48,
+                18,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                16388,
+                48,
+                16392,
+                154
+              ],
+              [
+                8199,
+                48,
+                8201,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.1754922920372337,
+        "audit_seconds": 1.9168946892023087e-06,
+        "depth": 20000,
+        "index_seconds": 0.005345457931980491,
+        "join_seconds": 2.664530875044875,
+        "method": "raw",
+        "mode": "clean",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 302120960,
+        "replayed_rows": 0,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 12016,
+        "setup_peak_rss_bytes": 302071808,
+        "status": "resource_unresolved",
+        "supporting_molecules": 20056,
+        "total_seconds": 2.8453705419087783
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.0019344169413670897,
+        "audit_seconds": 0.005425292067229748,
+        "depth": 20000,
+        "evidence_sha256": "76bba254cd93e5ff773d40e45391f333a17f0174c2001c2e470378009e921401",
+        "first_tracks": 50,
+        "index_seconds": 0.005497916019521654,
+        "join_seconds": 0.0029742500046268106,
+        "links": 640,
+        "method": "grouped",
+        "mode": "jitter",
+        "other_paths": 0,
+        "overlap_checks": 723,
+        "paths": 2,
+        "peak_rss_bytes": 305512448,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 34,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 50,
+        "setup_peak_rss_bytes": 302874624,
+        "status": "paths_observed",
+        "supporting_molecules": 20056,
+        "total_seconds": 0.0158318750327453,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                8,
+                45,
+                16,
+                148
+              ],
+              [
+                13,
+                47,
+                30,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                2048,
+                44,
+                18433,
+                148
+              ],
+              [
+                2049,
+                44,
+                16411,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.18386354204267263,
+        "audit_seconds": 1.5420373529195786e-06,
+        "depth": 20000,
+        "index_seconds": 0.0054811249719932675,
+        "join_seconds": 2.7536232909187675,
+        "method": "raw",
+        "mode": "jitter",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 303104000,
+        "replayed_rows": 0,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 12016,
+        "setup_peak_rss_bytes": 300908544,
+        "status": "resource_unresolved",
+        "supporting_molecules": 20056,
+        "total_seconds": 2.9429694999707863
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.09850187494885176,
+        "audit_seconds": 2.025851916987449,
+        "depth": 20000,
+        "evidence_sha256": "7df0903a2ebe5ae2fdbff2a94a69ba536f0a27d05fe2501fde0534b62aa8e8b5",
+        "first_tracks": 3560,
+        "index_seconds": 0.006097459001466632,
+        "join_seconds": 1.059344582958147,
+        "links": 451032,
+        "method": "grouped",
+        "mode": "substitution",
+        "other_paths": 32208,
+        "overlap_checks": 1778822,
+        "paths": 32210,
+        "peak_rss_bytes": 428687360,
+        "replayed_rows": 0,
+        "replicated_other_paths": 10207,
+        "second_tracks": 1579,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 5844,
+        "setup_peak_rss_bytes": 307904512,
+        "status": "paths_observed",
+        "supporting_molecules": 20056,
+        "total_seconds": 3.1897958338959143,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                8,
+                45,
+                16,
+                148
+              ],
+              [
+                1,
+                53,
+                30,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                9218,
+                44,
+                15360,
+                148
+              ],
+              [
+                8199,
+                44,
+                10241,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.18144787498749793,
+        "audit_seconds": 1.750071533024311e-06,
+        "depth": 20000,
+        "index_seconds": 0.005792582989670336,
+        "join_seconds": 2.409645624924451,
+        "method": "raw",
+        "mode": "substitution",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 307707904,
+        "replayed_rows": 0,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 12016,
+        "setup_peak_rss_bytes": 305168384,
+        "status": "resource_unresolved",
+        "supporting_molecules": 20056,
+        "total_seconds": 2.5968878329731524
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.010974832926876843,
+        "audit_seconds": 0.020512167015112936,
+        "depth": 200000,
+        "evidence_sha256": "01559ae517744a58c160d15f607eae3bc2e4a131b248cdac20a9ebc5ab790107",
+        "first_tracks": 21,
+        "index_seconds": 0.05737945809960365,
+        "join_seconds": 0.011615375056862831,
+        "links": 18,
+        "method": "grouped",
+        "mode": "clean",
+        "other_paths": 0,
+        "overlap_checks": 18,
+        "paths": 2,
+        "peak_rss_bytes": 356007936,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 6,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 21,
+        "setup_peak_rss_bytes": 325271552,
+        "status": "paths_observed",
+        "supporting_molecules": 200056,
+        "total_seconds": 0.10048183309845626,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                9,
+                48,
+                17,
+                154
+              ],
+              [
+                11,
+                48,
+                18,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                131086,
+                48,
+                131073,
+                154
+              ],
+              [
+                131096,
+                48,
+                131080,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 1.7721230830065906,
+        "audit_seconds": 3.2080570235848427e-06,
+        "depth": 200000,
+        "index_seconds": 0.0555553330341354,
+        "join_seconds": 2.7806517919525504,
+        "method": "raw",
+        "mode": "clean",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 356466688,
+        "replayed_rows": 0,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 120016,
+        "setup_peak_rss_bytes": 326598656,
+        "status": "resource_unresolved",
+        "supporting_molecules": 200056,
+        "total_seconds": 4.6083334160503
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.011307709035463631,
+        "audit_seconds": 0.02886374993249774,
+        "depth": 200000,
+        "evidence_sha256": "98103c90d049d097cb9a0ddbe7e473e7cb2826c46890ed9d3ac50a4e585e8603",
+        "first_tracks": 50,
+        "index_seconds": 0.05710666591767222,
+        "join_seconds": 0.019025041023269296,
+        "links": 640,
+        "method": "grouped",
+        "mode": "jitter",
+        "other_paths": 0,
+        "overlap_checks": 723,
+        "paths": 2,
+        "peak_rss_bytes": 349126656,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 34,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 50,
+        "setup_peak_rss_bytes": 326254592,
+        "status": "paths_observed",
+        "supporting_molecules": 200056,
+        "total_seconds": 0.11630316590890288,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                8,
+                45,
+                16,
+                148
+              ],
+              [
+                13,
+                47,
+                30,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                73728,
+                44,
+                172032,
+                148
+              ],
+              [
+                49157,
+                44,
+                81921,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 1.8664039579452947,
+        "audit_seconds": 1.9170111045241356e-06,
+        "depth": 200000,
+        "index_seconds": 0.061907167080789804,
+        "join_seconds": 2.7269232500111684,
+        "method": "raw",
+        "mode": "jitter",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 359317504,
+        "replayed_rows": 0,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 120016,
+        "setup_peak_rss_bytes": 330006528,
+        "status": "resource_unresolved",
+        "supporting_molecules": 200056,
+        "total_seconds": 4.655236292048357
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.5833797910017893,
+        "audit_seconds": 3.6249402910470963e-06,
+        "depth": 200000,
+        "index_seconds": 0.05863166705239564,
+        "join_seconds": 1.1310664999764413,
+        "method": "grouped",
+        "mode": "substitution",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 526057472,
+        "replayed_rows": 0,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 36102,
+        "setup_peak_rss_bytes": 366215168,
+        "status": "resource_unresolved",
+        "supporting_molecules": 200056,
+        "total_seconds": 1.7730815829709172
+      },
+      "raw": {
+        "anchor_seconds": 1.8651058750692755,
+        "audit_seconds": 2.374988980591297e-06,
+        "depth": 200000,
+        "index_seconds": 0.0628749169409275,
+        "join_seconds": 2.5910704999696463,
+        "method": "raw",
+        "mode": "substitution",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 406192128,
+        "replayed_rows": 0,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 120016,
+        "setup_peak_rss_bytes": 366034944,
+        "status": "resource_unresolved",
+        "supporting_molecules": 200056,
+        "total_seconds": 4.51905366696883
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.0005254159914329648,
+        "audit_seconds": 0.00038350000977516174,
+        "depth": 2000,
+        "evidence_sha256": "7c320b085fde1fe149a9c3153365d57fdede7f066d8e335f5f736b6b0ad86d3f",
+        "first_tracks": 21,
+        "index_seconds": 0.0006015840917825699,
+        "join_seconds": 0.00030279194470494986,
+        "links": 18,
+        "method": "grouped",
+        "mode": "clean",
+        "other_paths": 0,
+        "overlap_checks": 18,
+        "paths": 2,
+        "peak_rss_bytes": 298008576,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 6,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 21,
+        "setup_peak_rss_bytes": 297975808,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.0018132920376956463,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                0,
+                48,
+                18,
+                154
+              ],
+              [
+                1,
+                48,
+                19,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                1537,
+                48,
+                513,
+                154
+              ],
+              [
+                1026,
+                48,
+                1030,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.018297667033039033,
+        "audit_seconds": 0.00043362495489418507,
+        "depth": 2000,
+        "evidence_sha256": "7c320b085fde1fe149a9c3153365d57fdede7f066d8e335f5f736b6b0ad86d3f",
+        "first_tracks": 21,
+        "index_seconds": 0.0006115830037742853,
+        "join_seconds": 0.8623997080139816,
+        "links": 18,
+        "method": "raw",
+        "mode": "clean",
+        "other_paths": 0,
+        "overlap_checks": 640256,
+        "paths": 2,
+        "peak_rss_bytes": 298778624,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 6,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 1216,
+        "setup_peak_rss_bytes": 298729472,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.8817425830056891,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                0,
+                48,
+                18,
+                154
+              ],
+              [
+                1,
+                48,
+                19,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                1537,
+                48,
+                513,
+                154
+              ],
+              [
+                1026,
+                48,
+                1030,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.0009567500092089176,
+        "audit_seconds": 0.00307691702619195,
+        "depth": 2000,
+        "evidence_sha256": "432c306d2d54d6ca6568811b4ec3db6ec85bb2a2660b8dd2d81449f8a9cebb17",
+        "first_tracks": 47,
+        "index_seconds": 0.0006275000050663948,
+        "join_seconds": 0.0015866250032559037,
+        "links": 604,
+        "method": "grouped",
+        "mode": "jitter",
+        "other_paths": 0,
+        "overlap_checks": 678,
+        "paths": 2,
+        "peak_rss_bytes": 299302912,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 34,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 47,
+        "setup_peak_rss_bytes": 298909696,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.006247792043723166,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                10,
+                44,
+                18,
+                148
+              ],
+              [
+                5,
+                44,
+                19,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                1038,
+                44,
+                1931,
+                148
+              ],
+              [
+                1806,
+                44,
+                1421,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.01776483398862183,
+        "audit_seconds": 0.0032551669282838702,
+        "depth": 2000,
+        "evidence_sha256": "432c306d2d54d6ca6568811b4ec3db6ec85bb2a2660b8dd2d81449f8a9cebb17",
+        "first_tracks": 47,
+        "index_seconds": 0.0005964160664007068,
+        "join_seconds": 0.8871943330159411,
+        "links": 604,
+        "method": "raw",
+        "mode": "jitter",
+        "other_paths": 0,
+        "overlap_checks": 646176,
+        "paths": 2,
+        "peak_rss_bytes": 300318720,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 34,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 1216,
+        "setup_peak_rss_bytes": 300089344,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.9088107499992475,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                10,
+                44,
+                18,
+                148
+              ],
+              [
+                5,
+                44,
+                19,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                1038,
+                44,
+                1931,
+                148
+              ],
+              [
+                1806,
+                44,
+                1421,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.010648249997757375,
+        "audit_seconds": 0.0704081249423325,
+        "depth": 2000,
+        "evidence_sha256": "df1862532a991b392d072121a971af3f7d90f1df308f643a7db4a986289f714e",
+        "first_tracks": 472,
+        "index_seconds": 0.0006301250541582704,
+        "join_seconds": 0.02702583302743733,
+        "links": 12528,
+        "method": "grouped",
+        "mode": "substitution",
+        "other_paths": 4040,
+        "overlap_checks": 34836,
+        "paths": 4042,
+        "peak_rss_bytes": 306511872,
+        "replayed_rows": 0,
+        "replicated_other_paths": 394,
+        "second_tracks": 184,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 695,
+        "setup_peak_rss_bytes": 301219840,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.10871233302168548,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                10,
+                44,
+                18,
+                148
+              ],
+              [
+                5,
+                44,
+                29,
+                149
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                128,
+                44,
+                2053,
+                148
+              ],
+              [
+                1296,
+                44,
+                390,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.018106124945916235,
+        "audit_seconds": 0.07570799998939037,
+        "depth": 2000,
+        "evidence_sha256": "df1862532a991b392d072121a971af3f7d90f1df308f643a7db4a986289f714e",
+        "first_tracks": 472,
+        "index_seconds": 0.0006285000126808882,
+        "join_seconds": 0.6057975000003353,
+        "links": 12528,
+        "method": "raw",
+        "mode": "substitution",
+        "other_paths": 4040,
+        "overlap_checks": 505374,
+        "paths": 4042,
+        "peak_rss_bytes": 306888704,
+        "replayed_rows": 0,
+        "replicated_other_paths": 394,
+        "second_tracks": 184,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 1216,
+        "setup_peak_rss_bytes": 300908544,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.7002401249483228,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                10,
+                44,
+                18,
+                148
+              ],
+              [
+                5,
+                44,
+                29,
+                149
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                128,
+                44,
+                2053,
+                148
+              ],
+              [
+                1296,
+                44,
+                390,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.001303332974202931,
+        "audit_seconds": 0.0023586669703945518,
+        "depth": 20000,
+        "evidence_sha256": "49d5ec9cb24297c25a20809302741635fba2ac82cec1add4aee76615f224841e",
+        "first_tracks": 21,
+        "index_seconds": 0.005608999985270202,
+        "join_seconds": 0.0011016250355169177,
+        "links": 18,
+        "method": "grouped",
+        "mode": "clean",
+        "other_paths": 0,
+        "overlap_checks": 18,
+        "paths": 2,
+        "peak_rss_bytes": 303808512,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 6,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 21,
+        "setup_peak_rss_bytes": 302612480,
+        "status": "paths_observed",
+        "supporting_molecules": 20056,
+        "total_seconds": 0.010372624965384603,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                0,
+                48,
+                18,
+                154
+              ],
+              [
+                1,
+                48,
+                19,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                16396,
+                48,
+                8200,
+                154
+              ],
+              [
+                16397,
+                48,
+                16392,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.1765134590677917,
+        "audit_seconds": 1.9579892978072166e-06,
+        "depth": 20000,
+        "index_seconds": 0.005453207995742559,
+        "join_seconds": 2.6490397499874234,
+        "method": "raw",
+        "mode": "clean",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 304726016,
+        "replayed_rows": 0,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 12016,
+        "setup_peak_rss_bytes": 303611904,
+        "status": "resource_unresolved",
+        "supporting_molecules": 20056,
+        "total_seconds": 2.8310083750402555
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.0019009159877896309,
+        "audit_seconds": 0.005229042028076947,
+        "depth": 20000,
+        "evidence_sha256": "dce1c85b271c0a15ee4e0174c727009c3c3e2f3c9360496aafd0cb71d7d7ed57",
+        "first_tracks": 47,
+        "index_seconds": 0.005467458977364004,
+        "join_seconds": 0.0028654170455411077,
+        "links": 604,
+        "method": "grouped",
+        "mode": "jitter",
+        "other_paths": 0,
+        "overlap_checks": 678,
+        "paths": 2,
+        "peak_rss_bytes": 304775168,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 34,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 47,
+        "setup_peak_rss_bytes": 302170112,
+        "status": "paths_observed",
+        "supporting_molecules": 20056,
+        "total_seconds": 0.015462834038771689,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                10,
+                44,
+                18,
+                148
+              ],
+              [
+                5,
+                44,
+                19,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                10249,
+                44,
+                8201,
+                148
+              ],
+              [
+                6167,
+                44,
+                8210,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.17946754093281925,
+        "audit_seconds": 1.7080456018447876e-06,
+        "depth": 20000,
+        "index_seconds": 0.005440084030851722,
+        "join_seconds": 2.678599959006533,
+        "method": "raw",
+        "mode": "jitter",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 303185920,
+        "replayed_rows": 0,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 12016,
+        "setup_peak_rss_bytes": 301236224,
+        "status": "resource_unresolved",
+        "supporting_molecules": 20056,
+        "total_seconds": 2.863509292015806
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.09710229199845344,
+        "audit_seconds": 2.091217541950755,
+        "depth": 20000,
+        "evidence_sha256": "bfd743463ad5fe3ab0f95913a996be667c5695e009ac41c8df15703b8bca42fa",
+        "first_tracks": 3666,
+        "index_seconds": 0.006264999974519014,
+        "join_seconds": 1.2567290000151843,
+        "links": 492890,
+        "method": "grouped",
+        "mode": "substitution",
+        "other_paths": 29671,
+        "overlap_checks": 1989299,
+        "paths": 29673,
+        "peak_rss_bytes": 434946048,
+        "replayed_rows": 0,
+        "replicated_other_paths": 10333,
+        "second_tracks": 1626,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 5921,
+        "setup_peak_rss_bytes": 303579136,
+        "status": "paths_observed",
+        "supporting_molecules": 20056,
+        "total_seconds": 3.4513138339389116,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                10,
+                44,
+                18,
+                148
+              ],
+              [
+                5,
+                44,
+                29,
+                149
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                11268,
+                44,
+                2562,
+                148
+              ],
+              [
+                18436,
+                44,
+                10242,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.17835233395453542,
+        "audit_seconds": 1.4579854905605316e-06,
+        "depth": 20000,
+        "index_seconds": 0.0057619999861344695,
+        "join_seconds": 2.4072718750685453,
+        "method": "raw",
+        "mode": "substitution",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 309067776,
+        "replayed_rows": 0,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 12016,
+        "setup_peak_rss_bytes": 305315840,
+        "status": "resource_unresolved",
+        "supporting_molecules": 20056,
+        "total_seconds": 2.591387666994706
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.010290625039488077,
+        "audit_seconds": 0.020783000043593347,
+        "depth": 200000,
+        "evidence_sha256": "6cf51c45fb544cd70134e113f20cf0e4bd865c3a086c18e7dac5414c092f4e4e",
+        "first_tracks": 21,
+        "index_seconds": 0.05654474999755621,
+        "join_seconds": 0.011162332957610488,
+        "links": 18,
+        "method": "grouped",
+        "mode": "clean",
+        "other_paths": 0,
+        "overlap_checks": 18,
+        "paths": 2,
+        "peak_rss_bytes": 357023744,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 6,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 21,
+        "setup_peak_rss_bytes": 327106560,
+        "status": "paths_observed",
+        "supporting_molecules": 200056,
+        "total_seconds": 0.09878070803824812,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                0,
+                48,
+                18,
+                154
+              ],
+              [
+                1,
+                48,
+                19,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                131086,
+                48,
+                131072,
+                154
+              ],
+              [
+                131098,
+                48,
+                131092,
+                154
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 1.8145387090044096,
+        "audit_seconds": 2.334010787308216e-06,
+        "depth": 200000,
+        "index_seconds": 0.0559960410464555,
+        "join_seconds": 2.7495234159287065,
+        "method": "raw",
+        "mode": "clean",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 358875136,
+        "replayed_rows": 0,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 120016,
+        "setup_peak_rss_bytes": 327598080,
+        "status": "resource_unresolved",
+        "supporting_molecules": 200056,
+        "total_seconds": 4.620060499990359
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.011885041021741927,
+        "audit_seconds": 0.03121608297806233,
+        "depth": 200000,
+        "evidence_sha256": "a78b23d236bc6f3d814a80f9899d20186213548d894d28a5f49ba73791e34a33",
+        "first_tracks": 47,
+        "index_seconds": 0.061521708965301514,
+        "join_seconds": 0.020651792059652507,
+        "links": 604,
+        "method": "grouped",
+        "mode": "jitter",
+        "other_paths": 0,
+        "overlap_checks": 678,
+        "paths": 2,
+        "peak_rss_bytes": 351551488,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 34,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 47,
+        "setup_peak_rss_bytes": 328237056,
+        "status": "paths_observed",
+        "supporting_molecules": 200056,
+        "total_seconds": 0.12527462502475828,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [
+              [
+                10,
+                44,
+                18,
+                148
+              ],
+              [
+                5,
+                44,
+                19,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          },
+          "main": {
+            "independent_witnesses": [
+              [
+                114697,
+                44,
+                81920,
+                148
+              ],
+              [
+                196618,
+                44,
+                114691,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 1.7921538749942556,
+        "audit_seconds": 1.8749851733446121e-06,
+        "depth": 200000,
+        "index_seconds": 0.057518749963492155,
+        "join_seconds": 2.5859393751015887,
+        "method": "raw",
+        "mode": "jitter",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 355532800,
+        "replayed_rows": 0,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 120016,
+        "setup_peak_rss_bytes": 327630848,
+        "status": "resource_unresolved",
+        "supporting_molecules": 200056,
+        "total_seconds": 4.43561387504451
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.5865198749816045,
+        "audit_seconds": 3.00002284348011e-06,
+        "depth": 200000,
+        "index_seconds": 0.05927308404352516,
+        "join_seconds": 1.1208182499976829,
+        "method": "grouped",
+        "mode": "substitution",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 525860864,
+        "replayed_rows": 0,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 36144,
+        "setup_peak_rss_bytes": 367099904,
+        "status": "resource_unresolved",
+        "supporting_molecules": 200056,
+        "total_seconds": 1.766614209045656
+      },
+      "raw": {
+        "anchor_seconds": 1.8786925830645487,
+        "audit_seconds": 1.166015863418579e-06,
+        "depth": 200000,
+        "index_seconds": 0.06089362490456551,
+        "join_seconds": 2.5521200839430094,
+        "method": "raw",
+        "mode": "substitution",
+        "overlap_checks": 2000000,
+        "peak_rss_bytes": 402259968,
+        "replayed_rows": 0,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 120016,
+        "setup_peak_rss_bytes": 365215744,
+        "status": "resource_unresolved",
+        "supporting_molecules": 200056,
+        "total_seconds": 4.491707457927987
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.0009487090865150094,
+        "audit_seconds": 0.0002949590561911464,
+        "depth": 2000,
+        "evidence_sha256": "261bfc816bfec4ffba8a23172c34b460644694cfaa13c6fac5539ea00fe1c505",
+        "first_tracks": 50,
+        "index_seconds": 0.0006727499421685934,
+        "join_seconds": 0.0006274159532040358,
+        "links": 0,
+        "method": "grouped",
+        "mode": "gap",
+        "other_paths": 0,
+        "overlap_checks": 0,
+        "paths": 0,
+        "peak_rss_bytes": 300072960,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 0,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 50,
+        "setup_peak_rss_bytes": 300023808,
+        "status": "coverage_unresolved",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.002543834038078785,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [],
+            "proposed": false,
+            "replicated": false
+          },
+          "main": {
+            "independent_witnesses": [],
+            "proposed": false,
+            "replicated": false
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.01810279197525233,
+        "audit_seconds": 0.0002662909682840109,
+        "depth": 2000,
+        "evidence_sha256": "261bfc816bfec4ffba8a23172c34b460644694cfaa13c6fac5539ea00fe1c505",
+        "first_tracks": 50,
+        "index_seconds": 0.0006118749734014273,
+        "join_seconds": 0.013659500051289797,
+        "links": 0,
+        "method": "raw",
+        "mode": "gap",
+        "other_paths": 0,
+        "overlap_checks": 0,
+        "paths": 0,
+        "peak_rss_bytes": 298549248,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 0,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 1216,
+        "setup_peak_rss_bytes": 298483712,
+        "status": "coverage_unresolved",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.032640457968227565,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [],
+            "proposed": false,
+            "replicated": false
+          },
+          "main": {
+            "independent_witnesses": [],
+            "proposed": false,
+            "replicated": false
+          }
+        }
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.0008322499925270677,
+        "audit_seconds": 0.0027787500293925405,
+        "depth": 2000,
+        "evidence_sha256": "83850abd0e87a9a134ab64550e80fe8ab4155bf2cede29ec5f7c351f99074914",
+        "first_tracks": 38,
+        "index_seconds": 0.0006426250329241157,
+        "join_seconds": 0.0013488749973475933,
+        "links": 506,
+        "method": "grouped",
+        "mode": "replay",
+        "other_paths": 1,
+        "overlap_checks": 506,
+        "paths": 2,
+        "peak_rss_bytes": 300843008,
+        "replayed_rows": 31,
+        "replicated_other_paths": 0,
+        "second_tracks": 22,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 38,
+        "setup_peak_rss_bytes": 300711936,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.005602500052191317,
+        "truth_paths": {
+          "main": {
+            "independent_witnesses": [
+              [
+                1029,
+                44,
+                133,
+                148
+              ],
+              [
+                1926,
+                44,
+                140,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.018201750004664063,
+        "audit_seconds": 0.0027471660869196057,
+        "depth": 2000,
+        "evidence_sha256": "83850abd0e87a9a134ab64550e80fe8ab4155bf2cede29ec5f7c351f99074914",
+        "first_tracks": 38,
+        "index_seconds": 0.0006270840531215072,
+        "join_seconds": 0.9192723749438301,
+        "links": 506,
+        "method": "raw",
+        "mode": "replay",
+        "other_paths": 1,
+        "overlap_checks": 665856,
+        "paths": 2,
+        "peak_rss_bytes": 300875776,
+        "replayed_rows": 31,
+        "replicated_other_paths": 0,
+        "second_tracks": 22,
+        "seed": 9201,
+        "seed_bridge": null,
+        "seed_checks": 1216,
+        "setup_peak_rss_bytes": 300679168,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.9408483750885352,
+        "truth_paths": {
+          "main": {
+            "independent_witnesses": [
+              [
+                1029,
+                44,
+                133,
+                148
+              ],
+              [
+                1926,
+                44,
+                140,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.0009589580586180091,
+        "audit_seconds": 0.000294207944534719,
+        "depth": 2000,
+        "evidence_sha256": "c25bb68949a80238bf1ee8b6325683f97ce1067716def820186258c166694cca",
+        "first_tracks": 50,
+        "index_seconds": 0.0006568339886143804,
+        "join_seconds": 0.0006399999838322401,
+        "links": 0,
+        "method": "grouped",
+        "mode": "gap",
+        "other_paths": 0,
+        "overlap_checks": 0,
+        "paths": 0,
+        "peak_rss_bytes": 298205184,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 0,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 50,
+        "setup_peak_rss_bytes": 298156032,
+        "status": "coverage_unresolved",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.0025499999755993485,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [],
+            "proposed": false,
+            "replicated": false
+          },
+          "main": {
+            "independent_witnesses": [],
+            "proposed": false,
+            "replicated": false
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.018548374995589256,
+        "audit_seconds": 0.0002717499155551195,
+        "depth": 2000,
+        "evidence_sha256": "c25bb68949a80238bf1ee8b6325683f97ce1067716def820186258c166694cca",
+        "first_tracks": 50,
+        "index_seconds": 0.0006216659676283598,
+        "join_seconds": 0.0139769590459764,
+        "links": 0,
+        "method": "raw",
+        "mode": "gap",
+        "other_paths": 0,
+        "overlap_checks": 0,
+        "paths": 0,
+        "peak_rss_bytes": 299122688,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 0,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 1216,
+        "setup_peak_rss_bytes": 298975232,
+        "status": "coverage_unresolved",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.033418749924749136,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [],
+            "proposed": false,
+            "replicated": false
+          },
+          "main": {
+            "independent_witnesses": [],
+            "proposed": false,
+            "replicated": false
+          }
+        }
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.0008577500702813268,
+        "audit_seconds": 0.0028475000290200114,
+        "depth": 2000,
+        "evidence_sha256": "8af938115bd45f0a22430f1797501bdf0f98e3a879e56f42ab03afa523245b2a",
+        "first_tracks": 38,
+        "index_seconds": 0.0006570419063791633,
+        "join_seconds": 0.0013955829199403524,
+        "links": 506,
+        "method": "grouped",
+        "mode": "replay",
+        "other_paths": 1,
+        "overlap_checks": 506,
+        "paths": 2,
+        "peak_rss_bytes": 298532864,
+        "replayed_rows": 31,
+        "replicated_other_paths": 0,
+        "second_tracks": 22,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 38,
+        "setup_peak_rss_bytes": 298434560,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.005757874925620854,
+        "truth_paths": {
+          "main": {
+            "independent_witnesses": [
+              [
+                2048,
+                44,
+                513,
+                148
+              ],
+              [
+                1537,
+                44,
+                1410,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.018888792023062706,
+        "audit_seconds": 0.0027303750393912196,
+        "depth": 2000,
+        "evidence_sha256": "8af938115bd45f0a22430f1797501bdf0f98e3a879e56f42ab03afa523245b2a",
+        "first_tracks": 38,
+        "index_seconds": 0.0006107919616624713,
+        "join_seconds": 0.9094830829417333,
+        "links": 506,
+        "method": "raw",
+        "mode": "replay",
+        "other_paths": 1,
+        "overlap_checks": 665856,
+        "paths": 2,
+        "peak_rss_bytes": 298303488,
+        "replayed_rows": 31,
+        "replicated_other_paths": 0,
+        "second_tracks": 22,
+        "seed": 9202,
+        "seed_bridge": null,
+        "seed_checks": 1216,
+        "setup_peak_rss_bytes": 298139648,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.9317130419658497,
+        "truth_paths": {
+          "main": {
+            "independent_witnesses": [
+              [
+                2048,
+                44,
+                513,
+                148
+              ],
+              [
+                1537,
+                44,
+                1410,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.0008891669567674398,
+        "audit_seconds": 0.00025858404114842415,
+        "depth": 2000,
+        "evidence_sha256": "100534291a385ded7ffb9976fcc9e0a32f784158db095b2de2fc3684d90c469b",
+        "first_tracks": 47,
+        "index_seconds": 0.0006108750822022557,
+        "join_seconds": 0.0005485829897224903,
+        "links": 0,
+        "method": "grouped",
+        "mode": "gap",
+        "other_paths": 0,
+        "overlap_checks": 0,
+        "paths": 0,
+        "peak_rss_bytes": 300187648,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 0,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 47,
+        "setup_peak_rss_bytes": 300105728,
+        "status": "coverage_unresolved",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.00230720906984061,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [],
+            "proposed": false,
+            "replicated": false
+          },
+          "main": {
+            "independent_witnesses": [],
+            "proposed": false,
+            "replicated": false
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.018616750021465123,
+        "audit_seconds": 0.000287041999399662,
+        "depth": 2000,
+        "evidence_sha256": "100534291a385ded7ffb9976fcc9e0a32f784158db095b2de2fc3684d90c469b",
+        "first_tracks": 47,
+        "index_seconds": 0.0006276670610532165,
+        "join_seconds": 0.014194540912285447,
+        "links": 0,
+        "method": "raw",
+        "mode": "gap",
+        "other_paths": 0,
+        "overlap_checks": 0,
+        "paths": 0,
+        "peak_rss_bytes": 298024960,
+        "replayed_rows": 0,
+        "replicated_other_paths": 0,
+        "second_tracks": 0,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 1216,
+        "setup_peak_rss_bytes": 297877504,
+        "status": "coverage_unresolved",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.03372599999420345,
+        "truth_paths": {
+          "alternate": {
+            "independent_witnesses": [],
+            "proposed": false,
+            "replicated": false
+          },
+          "main": {
+            "independent_witnesses": [],
+            "proposed": false,
+            "replicated": false
+          }
+        }
+      }
+    },
+    {
+      "grouped": {
+        "anchor_seconds": 0.0007966669509187341,
+        "audit_seconds": 0.0027165000792592764,
+        "depth": 2000,
+        "evidence_sha256": "71960a2cdeefe5db87dddc59761d8bc1379bee4c54aa587d48300375fca28040",
+        "first_tracks": 38,
+        "index_seconds": 0.000611458090133965,
+        "join_seconds": 0.0012964579509571195,
+        "links": 506,
+        "method": "grouped",
+        "mode": "replay",
+        "other_paths": 1,
+        "overlap_checks": 506,
+        "paths": 2,
+        "peak_rss_bytes": 300892160,
+        "replayed_rows": 31,
+        "replicated_other_paths": 0,
+        "second_tracks": 22,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 38,
+        "setup_peak_rss_bytes": 300777472,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.005421083071269095,
+        "truth_paths": {
+          "main": {
+            "independent_witnesses": [
+              [
+                5,
+                44,
+                1931,
+                148
+              ],
+              [
+                6,
+                44,
+                1421,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      },
+      "raw": {
+        "anchor_seconds": 0.018041792092844844,
+        "audit_seconds": 0.0028238329105079174,
+        "depth": 2000,
+        "evidence_sha256": "71960a2cdeefe5db87dddc59761d8bc1379bee4c54aa587d48300375fca28040",
+        "first_tracks": 38,
+        "index_seconds": 0.0006245409604161978,
+        "join_seconds": 0.9201179170049727,
+        "links": 506,
+        "method": "raw",
+        "mode": "replay",
+        "other_paths": 1,
+        "overlap_checks": 665856,
+        "paths": 2,
+        "peak_rss_bytes": 301613056,
+        "replayed_rows": 31,
+        "replicated_other_paths": 0,
+        "second_tracks": 22,
+        "seed": 9203,
+        "seed_bridge": null,
+        "seed_checks": 1216,
+        "setup_peak_rss_bytes": 301465600,
+        "status": "paths_observed",
+        "supporting_molecules": 2056,
+        "total_seconds": 0.9416080829687417,
+        "truth_paths": {
+          "main": {
+            "independent_witnesses": [
+              [
+                5,
+                44,
+                1931,
+                148
+              ],
+              [
+                6,
+                44,
+                1421,
+                148
+              ]
+            ],
+            "proposed": true,
+            "replicated": true
+          }
+        }
+      }
+    }
+  ]
+}

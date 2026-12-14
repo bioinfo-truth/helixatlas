@@ -1,0 +1,4284 @@
+{
+  "revealed_591_supplement": {
+    "independent_qualification": false,
+    "examined": 26,
+    "verified": 26,
+    "work": {
+      "experiments": 26,
+      "reduced_pools": 4,
+      "hidden_seed_solves": 30,
+      "restored_seed_solves": 12
+    },
+    "source": "/Volumes/Data/helixatlas_data/stage4_seed_link_591_transfer/postgrade-witness-replay/summary.json",
+    "sha256": "e7155064a9ff6508a69cb05b596c2c275c176957b3238be57c11cb9ec29efc60"
+  },
+  "scope": "PE150 fragment-defined local cross-window registration and conditional phase. Counts of seed pairs, independent paired starts and physical molecules use separate denominators.",
+  "panels": {
+    "stage4_single_panel_617": {
+      "accession": "ERR14788617",
+      "archive": "/Volumes/Data/helixatlas_data/stage4_single_panel_617",
+      "raw_input_pairs": 3300000,
+      "passed": false,
+      "gates": {
+        "correct_join": true,
+        "no_known_wrong_join": false,
+        "natural_repeat_or_distant_challenge": true,
+        "independently_scored_phase_and_ablation": false
+      },
+      "ordinary_seeds": 72,
+      "ordinary_windows": {
+        "resource_unresolved": 2,
+        "no_local_evidence": 39,
+        "bounded_complete": 24,
+        "operational_unfinished": 7
+      },
+      "all_attempted_windows": {
+        "no_local_evidence": 58,
+        "bounded_complete": 94,
+        "resource_unresolved": 13,
+        "operational_unfinished": 134
+      },
+      "nominations": {
+        "enriched": 256
+      },
+      "distant_template_families": 0,
+      "pair_rows": 373,
+      "unique_unordered_pairs": 373,
+      "scorable_pairs": 331,
+      "all_pair_outcomes": {
+        "reference_unresolved": 42,
+        "distant_unjoined": 96,
+        "correct": 19,
+        "near_unresolved": 215,
+        "wrong": 1
+      },
+      "both_local_windows_complete": {
+        "distant_unjoined": 16,
+        "correct": 19,
+        "near_unresolved": 2,
+        "reference_unresolved": 6,
+        "wrong": 1
+      },
+      "insert_pairs_checked": 103,
+      "insert_pairs_agree": 103,
+      "known_errors": [
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788617.1844332",
+            "ERR14788617.1937928"
+          ],
+          "status": "wrong",
+          "joint_owner_score": {},
+          "seed_insert_agreement": [
+            true,
+            true
+          ]
+        }
+      ],
+      "promoted_placement_checks": {},
+      "preexisting_shared_registration_checks": {
+        "correct": 72,
+        "reference_unresolved": 8,
+        "disagrees": 4
+      },
+      "distinct_preexisting_shared_molecules": 71,
+      "checkable_natural_challenges": [
+        {
+          "block": 0,
+          "seeds": [
+            "ERR14788617.212408",
+            "ERR14788617.191830"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "short_markers"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 0,
+          "seeds": [
+            "ERR14788617.305794",
+            "ERR14788617.644297"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "divergent_flanks"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788617.1922693",
+            "ERR14788617.2252616"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "divergent_flanks"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788617.2810483",
+            "ERR14788617.2429103"
+          ],
+          "kind": "candidate_only",
+          "strata": [
+            "candidate_only"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788617.2385351",
+            "ERR14788617.2395120"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "short_markers"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788617.2411433",
+            "ERR14788617.2447504"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "short_markers"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788617.2399805",
+            "ERR14788617.2421356"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "short_markers"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788617.2940910",
+            "ERR14788617.2941278"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "short_markers"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788617.3119863",
+            "ERR14788617.3247769"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "divergent_flanks"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        }
+      ],
+      "natural_challenge_origins": [
+        {
+          "block": 0,
+          "seeds": [
+            "ERR14788617.212408",
+            "ERR14788617.191830"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|166",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 0,
+          "seeds": [
+            "ERR14788617.305794",
+            "ERR14788617.644297"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Faecalibacterium_duncaniae_CLA-AA-H254|39",
+            "Faecalibacterium_duncaniae_CLA-AA-H254|3"
+          ],
+          "relation": "same_member_distinct_contigs_distance_unknown",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788617.1922693",
+            "ERR14788617.2252616"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Roseburia_amylophila_CLA-AA-H204|21",
+            "Enterocloster_clostridioformis_CLA-JM-H51|166"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788617.2810483",
+            "ERR14788617.2429103"
+          ],
+          "kind": "candidate_only",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Enterocloster_clostridioformis_CLA-JM-H51|166"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788617.2385351",
+            "ERR14788617.2395120"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterococcus_faecalis_CLA-SR-172|26",
+            "Escherichia_coli_CLA-AA-H239|59"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788617.2411433",
+            "ERR14788617.2447504"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Thomasclavelia_ramosa_CLA-JM-H52|34",
+            "Enterococcus_faecalis_CLA-SR-172|26"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788617.2399805",
+            "ERR14788617.2421356"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Fusicatenibacter_faecihominis_CLA-AA-H277|123",
+            "Roseburia_amylophila_CLA-AA-H204|21"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788617.2940910",
+            "ERR14788617.2941278"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Enterococcus_faecalis_CLA-SR-172|26"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788617.3119863",
+            "ERR14788617.3247769"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Roseburia_amylophila_CLA-AA-H204|21",
+            "Enterocloster_clostridioformis_CLA-JM-H51|166"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        }
+      ],
+      "nomination_strata_outcomes": {
+        "candidate_only": {
+          "reference_unresolved": 4,
+          "near_unresolved": 9,
+          "correct": 3,
+          "distant_unjoined": 7
+        },
+        "cyclic_control": {
+          "reference_unresolved": 4,
+          "distant_unjoined": 66,
+          "near_unresolved": 1,
+          "correct": 1
+        },
+        "supported": {
+          "reference_unresolved": 2,
+          "correct": 15,
+          "near_unresolved": 5
+        },
+        "long_flanks": {
+          "near_unresolved": 95,
+          "reference_unresolved": 9
+        },
+        "short_markers": {
+          "reference_unresolved": 9,
+          "distant_unjoined": 14,
+          "wrong": 1
+        },
+        "second_flanks": {
+          "near_unresolved": 104
+        },
+        "divergent_flanks": {
+          "distant_unjoined": 5,
+          "reference_unresolved": 14,
+          "near_unresolved": 2
+        },
+        "shared_crossing": {
+          "distant_unjoined": 4
+        }
+      },
+      "phase_replay_files": 20,
+      "phase_replay_status_counts": {
+        "no_eligible_phase": 11,
+        "contraction_replayed": 9
+      },
+      "phase_replay_issue_counts": {
+        "no_replayed_contraction": 11,
+        "incomplete_or_unrelated_removal": 9,
+        "missing_scored_reference_allele_witness": 9,
+        "raw_audit_not_verified": 9,
+        "raw_reference_or_marginals_failed": 9,
+        "raw_witness_set_mismatch": 9,
+        "reference_single_site_starts_invalid": 9,
+        "restoration_exclusions_not_explained_by_raw_witnesses": 9,
+        "reference_calls_disagree_with_restoration": 2
+      },
+      "verified_replays": 0,
+      "distinct_verified_seed_and_site_cases": 0,
+      "different_verified_molecules": 0,
+      "verified_molecule_reuse": {},
+      "separately_solvable_any_window": 0,
+      "requires_two_windows": 0,
+      "representative_verified_replay": null,
+      "exhaustive_cases_by_slice": [],
+      "sha256": {
+        "blind/seed-inputs.sha256": "5fccaa73b0eec0d84ce069c1836c91f3b0039e1cb5bef9f2cabb820364a4a559",
+        "blind/sealed-predictions.sha256": "f7fd8ffcb82174e60606bb638e6425fdb38834efcefd061f6107f01c773d3946",
+        "blind/grade.json": "fa91066fbb8f531d26b25a7b7038f49131eb3f03b721b475e2a5373aa6aad761",
+        "blind/evidence.json": "0258da68328679530aa38e14a02ea1b938bfff9c91201626120e98aaeea7d41d",
+        "blind/registration-postgrade.json": "bb6a80f3f645cfaf5d880c8122dc4f5a992183c9aa1bc6f0aae70e7e00e19eb0",
+        "input/source-inputs.sha256": "4fc2d75d4cea49b23bf19dccbb2cde5849004fd0a53e799e439fef79eef994f2",
+        "frozen-source/rebound-inputs.sha256": "45604741f01a1d70f70062e11d022f14e9cba6fb1a57975322c165c912e3e602"
+      }
+    },
+    "stage4_reserve_592": {
+      "accession": "ERR14788592",
+      "archive": "/Volumes/Data/helixatlas_data/stage4_reserve_592",
+      "raw_input_pairs": 2880000,
+      "passed": false,
+      "gates": {
+        "correct_join": true,
+        "no_known_wrong_join": true,
+        "natural_repeat_or_distant_challenge": false,
+        "independently_scored_phase_and_ablation": true
+      },
+      "ordinary_seeds": 48,
+      "ordinary_windows": {
+        "resource_unresolved": 22,
+        "no_local_evidence": 20,
+        "bounded_complete": 6
+      },
+      "all_attempted_windows": {
+        "bounded_complete": 87,
+        "no_local_evidence": 47,
+        "resource_unresolved": 86
+      },
+      "nominations": {
+        "enriched": 169
+      },
+      "distant_template_families": 0,
+      "pair_rows": 260,
+      "unique_unordered_pairs": 260,
+      "scorable_pairs": 127,
+      "all_pair_outcomes": {
+        "reference_unresolved": 133,
+        "distant_unjoined": 4,
+        "correct": 112,
+        "near_unresolved": 11
+      },
+      "both_local_windows_complete": {
+        "correct": 112,
+        "reference_unresolved": 23
+      },
+      "insert_pairs_checked": 127,
+      "insert_pairs_agree": 127,
+      "known_errors": [],
+      "promoted_placement_checks": {},
+      "preexisting_shared_registration_checks": {
+        "correct": 4469,
+        "reference_unresolved": 543,
+        "disagrees": 6
+      },
+      "distinct_preexisting_shared_molecules": 421,
+      "checkable_natural_challenges": [],
+      "natural_challenge_origins": [],
+      "nomination_strata_outcomes": {
+        "candidate_only": {
+          "reference_unresolved": 31
+        },
+        "cyclic_control": {
+          "reference_unresolved": 44,
+          "distant_unjoined": 4
+        },
+        "supported": {
+          "reference_unresolved": 11,
+          "correct": 1
+        },
+        "long_flanks": {
+          "correct": 57,
+          "near_unresolved": 5,
+          "reference_unresolved": 7
+        },
+        "second_flanks": {
+          "near_unresolved": 8,
+          "correct": 53,
+          "reference_unresolved": 6
+        },
+        "short_markers": {
+          "reference_unresolved": 16
+        },
+        "divergent_flanks": {
+          "reference_unresolved": 16
+        },
+        "observed_phase_observed": {
+          "reference_unresolved": 1,
+          "correct": 5
+        },
+        "observed_phase_second": {
+          "correct": 5,
+          "reference_unresolved": 1
+        }
+      },
+      "phase_replay_files": 32,
+      "phase_replay_status_counts": {
+        "no_eligible_phase": 4,
+        "contraction_replayed": 28
+      },
+      "phase_replay_issue_counts": {
+        "no_replayed_contraction": 4,
+        "incomplete_or_unrelated_removal": 22,
+        "missing_scored_reference_allele_witness": 15,
+        "raw_audit_not_verified": 22,
+        "raw_reference_or_marginals_failed": 18,
+        "raw_witness_set_mismatch": 22,
+        "reference_calls_disagree_with_restoration": 18,
+        "reference_single_site_starts_invalid": 18,
+        "restoration_exclusions_not_explained_by_raw_witnesses": 22,
+        "raw_audit_case_mismatch": 7
+      },
+      "verified_replays": 6,
+      "distinct_verified_seed_and_site_cases": 6,
+      "different_verified_molecules": 3,
+      "verified_molecule_reuse": {
+        "ERR14788592.1283807": 5,
+        "ERR14788592.2147639": 1,
+        "ERR14788592.2583024": 1
+      },
+      "separately_solvable_any_window": 6,
+      "requires_two_windows": 0,
+      "representative_verified_replay": {
+        "block": 2,
+        "file": "target-ablation.json",
+        "seeds": [
+          "ERR14788592.1526405",
+          "ERR14788592.1609908"
+        ],
+        "sites": [
+          118,
+          377
+        ],
+        "frame": [
+          [
+            -81,
+            false
+          ]
+        ],
+        "independent_witnesses": {
+          "ERR14788592.1283807": [
+            "C",
+            "T"
+          ]
+        },
+        "marginal_starts": [
+          {
+            "T": 2,
+            "C": 29
+          },
+          {
+            "T": 12,
+            "C": 4
+          }
+        ],
+        "separate_window_phase": {
+          "ERR14788592.1526405": [
+            null
+          ],
+          "ERR14788592.1609908": [
+            1
+          ]
+        },
+        "either_window_suffices": true,
+        "both_windows_suffice_separately": false,
+        "union_required": false,
+        "paths": [
+          [
+            [
+              "C",
+              "T"
+            ],
+            [
+              "T",
+              "C"
+            ]
+          ]
+        ]
+      },
+      "exhaustive_cases_by_slice": [],
+      "sha256": {
+        "blind/seed-inputs.sha256": "386470e05fc865eab3b9c36fc5c43c280aaffc130638cdcd0839e28ee9497b43",
+        "blind/sealed-predictions.sha256": "24cf363792993c7d84a21514e39d30ec9a1ec24e4bd914068657e37b8d5324bf",
+        "blind/grade.json": "fe9ef73f2c8de390040b06f64e99119ac4532f1402bfa208caa206b1ff15b8c0",
+        "blind/evidence.json": "dfd79c32deccd0bad09a571b3f29faacd75c231edc2a0b11bafe4743e4397e1b",
+        "blind/registration-postgrade.json": "32b5f3b0b5e7b59bdfbe5ed89b2139c035bd461eaf8eeb18ec7ebf225c73ce81",
+        "input/source-inputs.sha256": "c690d5159e05f5129214aecbb9562996d26cc042d9672b550d088b2aee8a781a"
+      }
+    },
+    "stage4_distant_phase_591_prior_join": {
+      "accession": "ERR14788591",
+      "archive": "/Volumes/Data/helixatlas_data/stage4_distant_phase_591_prior_join",
+      "raw_input_pairs": 5040000,
+      "passed": false,
+      "gates": {
+        "correct_join": true,
+        "no_known_wrong_join": false,
+        "natural_repeat_or_distant_challenge": true,
+        "independently_scored_phase_and_ablation": false
+      },
+      "ordinary_seeds": 72,
+      "ordinary_windows": {
+        "resource_unresolved": 16,
+        "bounded_complete": 15,
+        "no_local_evidence": 39,
+        "operational_unfinished": 2
+      },
+      "all_attempted_windows": {
+        "no_local_evidence": 93,
+        "bounded_complete": 163,
+        "resource_unresolved": 103,
+        "operational_unfinished": 2
+      },
+      "nominations": {
+        "enriched": 271
+      },
+      "distant_template_families": 0,
+      "pair_rows": 405,
+      "unique_unordered_pairs": 405,
+      "scorable_pairs": 218,
+      "all_pair_outcomes": {
+        "reference_unresolved": 187,
+        "distant_unjoined": 26,
+        "near_unresolved": 64,
+        "correct": 126,
+        "wrong": 2
+      },
+      "both_local_windows_complete": {
+        "reference_unresolved": 35,
+        "near_unresolved": 4,
+        "correct": 126,
+        "distant_unjoined": 11,
+        "wrong": 2
+      },
+      "insert_pairs_checked": 218,
+      "insert_pairs_agree": 218,
+      "known_errors": [
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3461683",
+            "ERR14788591.3039491"
+          ],
+          "status": "wrong",
+          "joint_owner_score": {},
+          "seed_insert_agreement": [
+            true,
+            true
+          ]
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4282369",
+            "ERR14788591.4933643"
+          ],
+          "status": "wrong",
+          "joint_owner_score": {},
+          "seed_insert_agreement": [
+            true,
+            true
+          ]
+        }
+      ],
+      "promoted_placement_checks": {
+        "reference_unresolved": 1
+      },
+      "preexisting_shared_registration_checks": {
+        "reference_unresolved": 608,
+        "correct": 4017,
+        "disagrees": 2
+      },
+      "distinct_preexisting_shared_molecules": 500,
+      "checkable_natural_challenges": [
+        {
+          "block": 1,
+          "seeds": [
+            "ERR14788591.709848",
+            "ERR14788591.621969"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 1,
+          "seeds": [
+            "ERR14788591.887940",
+            "ERR14788591.1049969"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788591.1136469",
+            "ERR14788591.1721227"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788591.1914299",
+            "ERR14788591.1808658"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3251455",
+            "ERR14788591.3109351"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38",
+            "prior_false_join"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3058969",
+            "ERR14788591.3109351"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3354451",
+            "ERR14788591.2838498"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3251455",
+            "ERR14788591.3369790"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38",
+            "additional_error_sentinel"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4282369",
+            "ERR14788591.3827984"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38",
+            "prior_false_join"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4316863",
+            "ERR14788591.4155864"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4393956",
+            "ERR14788591.3827984"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38",
+            "additional_error_sentinel"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        }
+      ],
+      "natural_challenge_origins": [
+        {
+          "block": 1,
+          "seeds": [
+            "ERR14788591.709848",
+            "ERR14788591.621969"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterococcus_faecalis_CLA-SR-172|26",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 1,
+          "seeds": [
+            "ERR14788591.887940",
+            "ERR14788591.1049969"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Roseburia_amylophila_CLA-AA-H204|21",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788591.1136469",
+            "ERR14788591.1721227"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|190",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788591.1914299",
+            "ERR14788591.1808658"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|190",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3251455",
+            "ERR14788591.3109351"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3058969",
+            "ERR14788591.3109351"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterococcus_faecalis_CLA-SR-172|26",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3354451",
+            "ERR14788591.2838498"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Faecalibacterium_duncaniae_CLA-AA-H254|71"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3251455",
+            "ERR14788591.3369790"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4282369",
+            "ERR14788591.3827984"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4316863",
+            "ERR14788591.4155864"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|190",
+            "Escherichia_coli_CLA-AA-H239|130"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4393956",
+            "ERR14788591.3827984"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        }
+      ],
+      "nomination_strata_outcomes": {
+        "candidate_only": {
+          "reference_unresolved": 44
+        },
+        "cyclic_control": {
+          "reference_unresolved": 58,
+          "distant_unjoined": 14
+        },
+        "supported": {
+          "reference_unresolved": 17,
+          "near_unresolved": 1
+        },
+        "long_flanks": {
+          "near_unresolved": 34,
+          "correct": 60,
+          "reference_unresolved": 4
+        },
+        "short_markers": {
+          "reference_unresolved": 24
+        },
+        "second_flanks": {
+          "reference_unresolved": 8,
+          "correct": 65,
+          "near_unresolved": 29
+        },
+        "divergent_flanks": {
+          "reference_unresolved": 24
+        },
+        "reference_developed_distant_38": {
+          "distant_unjoined": 12,
+          "reference_unresolved": 2,
+          "wrong": 2
+        },
+        "observed_phase_observed": {
+          "near_unresolved": 4,
+          "reference_unresolved": 1,
+          "correct": 3
+        },
+        "observed_phase_second": {
+          "near_unresolved": 4,
+          "reference_unresolved": 5,
+          "correct": 3
+        },
+        "prior_false_join": {
+          "distant_unjoined": 2
+        },
+        "additional_error_sentinel": {
+          "distant_unjoined": 2
+        }
+      },
+      "phase_replay_files": 45,
+      "phase_replay_status_counts": {
+        "geometry_or_linkage_changed": 2,
+        "no_eligible_phase": 7,
+        "contraction_replayed": 36
+      },
+      "phase_replay_issue_counts": {
+        "no_replayed_contraction": 9,
+        "incomplete_or_unrelated_removal": 34,
+        "missing_scored_reference_allele_witness": 30,
+        "raw_audit_case_mismatch": 30,
+        "raw_audit_not_verified": 36,
+        "raw_reference_or_marginals_failed": 36,
+        "raw_witness_set_mismatch": 34,
+        "reference_calls_disagree_with_restoration": 33,
+        "reference_single_site_starts_invalid": 33,
+        "restoration_exclusions_not_explained_by_raw_witnesses": 34
+      },
+      "verified_replays": 0,
+      "distinct_verified_seed_and_site_cases": 0,
+      "different_verified_molecules": 0,
+      "verified_molecule_reuse": {},
+      "separately_solvable_any_window": 0,
+      "requires_two_windows": 0,
+      "representative_verified_replay": null,
+      "exhaustive_cases_by_slice": [],
+      "sha256": {
+        "blind/seed-inputs.sha256": "06f64c79c1af260c71b12b1686b9d2bc5971fa1c26380ba4adf8b00d26a4681f",
+        "blind/sealed-predictions.sha256": "9768428d0c6522763e889954c3f07222ce0843d0e6d6f8e45aedb42dbdbf9d02",
+        "blind/grade.json": "8b164388fd05ff71f3503082cd321b235af0e962340336b3585fbd414ba8fc11",
+        "blind/evidence.json": "be756db55b68171f46101f41501cfd32144a32c54b34eeefd4418e3f05b80063",
+        "blind/registration-postgrade.json": "8799a184d064e8896424dc21c3d7818538adca94a9a943c372cc2d84a1bd115f",
+        "input/source-inputs.sha256": "dc6b972033832503b0a1c26e5cdae1affce18a21c4563b385c1bcc25e8606c38"
+      }
+    },
+    "stage4_distant_phase_591": {
+      "accession": "ERR14788591",
+      "archive": "/Volumes/Data/helixatlas_data/stage4_distant_phase_591",
+      "raw_input_pairs": 5040000,
+      "passed": false,
+      "gates": {
+        "correct_join": true,
+        "no_known_wrong_join": true,
+        "natural_repeat_or_distant_challenge": true,
+        "independently_scored_phase_and_ablation": false
+      },
+      "ordinary_seeds": 72,
+      "ordinary_windows": {
+        "resource_unresolved": 16,
+        "bounded_complete": 15,
+        "no_local_evidence": 39,
+        "operational_unfinished": 2
+      },
+      "all_attempted_windows": {
+        "no_local_evidence": 93,
+        "bounded_complete": 163,
+        "resource_unresolved": 103,
+        "operational_unfinished": 2
+      },
+      "nominations": {
+        "enriched": 271,
+        "observed_distant_templates": 14
+      },
+      "distant_template_families": 5,
+      "pair_rows": 405,
+      "unique_unordered_pairs": 405,
+      "scorable_pairs": 218,
+      "all_pair_outcomes": {
+        "reference_unresolved": 187,
+        "distant_unjoined": 28,
+        "near_unresolved": 68,
+        "correct": 122
+      },
+      "both_local_windows_complete": {
+        "reference_unresolved": 35,
+        "near_unresolved": 8,
+        "correct": 122,
+        "distant_unjoined": 13
+      },
+      "insert_pairs_checked": 218,
+      "insert_pairs_agree": 218,
+      "known_errors": [],
+      "promoted_placement_checks": {
+        "reference_unresolved": 1
+      },
+      "preexisting_shared_registration_checks": {
+        "reference_unresolved": 597,
+        "correct": 3996,
+        "disagrees": 2
+      },
+      "distinct_preexisting_shared_molecules": 495,
+      "checkable_natural_challenges": [
+        {
+          "block": 1,
+          "seeds": [
+            "ERR14788591.709848",
+            "ERR14788591.621969"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 1,
+          "seeds": [
+            "ERR14788591.887940",
+            "ERR14788591.1049969"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788591.1136469",
+            "ERR14788591.1721227"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788591.1914299",
+            "ERR14788591.1808658"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3251455",
+            "ERR14788591.3109351"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38",
+            "prior_false_join"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3461683",
+            "ERR14788591.3039491"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3058969",
+            "ERR14788591.3109351"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3354451",
+            "ERR14788591.2838498"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3251455",
+            "ERR14788591.3369790"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38",
+            "additional_error_sentinel"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4282369",
+            "ERR14788591.3827984"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38",
+            "prior_false_join"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4316863",
+            "ERR14788591.4155864"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4282369",
+            "ERR14788591.4933643"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4393956",
+            "ERR14788591.3827984"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38",
+            "additional_error_sentinel"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        }
+      ],
+      "natural_challenge_origins": [
+        {
+          "block": 1,
+          "seeds": [
+            "ERR14788591.709848",
+            "ERR14788591.621969"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterococcus_faecalis_CLA-SR-172|26",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 1,
+          "seeds": [
+            "ERR14788591.887940",
+            "ERR14788591.1049969"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Roseburia_amylophila_CLA-AA-H204|21",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788591.1136469",
+            "ERR14788591.1721227"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|190",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788591.1914299",
+            "ERR14788591.1808658"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|190",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3251455",
+            "ERR14788591.3109351"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3461683",
+            "ERR14788591.3039491"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|197",
+            "Enterocloster_clostridioformis_CLA-JM-H51|211"
+          ],
+          "relation": "same_member_distinct_contigs_distance_unknown",
+          "reference": null,
+          "decision": "ambiguous_context"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3058969",
+            "ERR14788591.3109351"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterococcus_faecalis_CLA-SR-172|26",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3354451",
+            "ERR14788591.2838498"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Faecalibacterium_duncaniae_CLA-AA-H254|71"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3251455",
+            "ERR14788591.3369790"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4282369",
+            "ERR14788591.3827984"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4316863",
+            "ERR14788591.4155864"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|190",
+            "Escherichia_coli_CLA-AA-H239|130"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4282369",
+            "ERR14788591.4933643"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Phocaeicola_sartorii_CLA-AV-12|86"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "ambiguous_context"
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4393956",
+            "ERR14788591.3827984"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        }
+      ],
+      "nomination_strata_outcomes": {
+        "candidate_only": {
+          "reference_unresolved": 44
+        },
+        "cyclic_control": {
+          "reference_unresolved": 58,
+          "distant_unjoined": 14
+        },
+        "supported": {
+          "reference_unresolved": 17,
+          "near_unresolved": 1
+        },
+        "long_flanks": {
+          "near_unresolved": 36,
+          "correct": 58,
+          "reference_unresolved": 4
+        },
+        "short_markers": {
+          "reference_unresolved": 24
+        },
+        "second_flanks": {
+          "reference_unresolved": 8,
+          "correct": 63,
+          "near_unresolved": 31
+        },
+        "divergent_flanks": {
+          "reference_unresolved": 24
+        },
+        "reference_developed_distant_38": {
+          "distant_unjoined": 14,
+          "reference_unresolved": 2
+        },
+        "observed_phase_observed": {
+          "near_unresolved": 4,
+          "reference_unresolved": 1,
+          "correct": 3
+        },
+        "observed_phase_second": {
+          "near_unresolved": 4,
+          "reference_unresolved": 5,
+          "correct": 3
+        },
+        "prior_false_join": {
+          "distant_unjoined": 2
+        },
+        "additional_error_sentinel": {
+          "distant_unjoined": 2
+        }
+      },
+      "phase_replay_files": 37,
+      "phase_replay_status_counts": {
+        "geometry_or_linkage_changed": 2,
+        "no_eligible_phase": 8,
+        "contraction_replayed": 27
+      },
+      "phase_replay_issue_counts": {
+        "no_replayed_contraction": 10,
+        "incomplete_or_unrelated_removal": 25,
+        "missing_scored_reference_allele_witness": 21,
+        "raw_audit_case_mismatch": 21,
+        "raw_audit_not_verified": 27,
+        "raw_reference_or_marginals_failed": 27,
+        "raw_witness_set_mismatch": 25,
+        "reference_calls_disagree_with_restoration": 24,
+        "reference_single_site_starts_invalid": 24,
+        "restoration_exclusions_not_explained_by_raw_witnesses": 25
+      },
+      "verified_replays": 0,
+      "distinct_verified_seed_and_site_cases": 0,
+      "different_verified_molecules": 0,
+      "verified_molecule_reuse": {},
+      "separately_solvable_any_window": 0,
+      "requires_two_windows": 0,
+      "representative_verified_replay": null,
+      "exhaustive_cases_by_slice": [],
+      "sha256": {
+        "blind/seed-inputs.sha256": "52adaa5cedbedfd1ee8522de2580c773b3d1f963e3c23a756597e46418d855d9",
+        "blind/sealed-predictions.sha256": "7259f8c8a041002b5d712d0d6494579d7c85c08f587cfde07ddc520f1d56fa36",
+        "blind/grade.json": "84fb561b9f939229569036f5bfd7856151cbca970f45d46ee63bd3e7e794a23e",
+        "blind/evidence.json": "e2b6e69a59ff8dd6e2982d0bd4e59acf6ce76b507cd7c181a3ec6a3189331bda",
+        "blind/registration-postgrade.json": "4274157c041035c6ae47f81fed5737b225b05e5e03f1c7fbe76332ab255e8ea4",
+        "input/source-inputs.sha256": "dc6b972033832503b0a1c26e5cdae1affce18a21c4563b385c1bcc25e8606c38",
+        "blind/paired-comparison.json": "64b06500ef0efdf2c8a3cafd46d0dc82a81a80b4dca1590a80fea359fc3acdd0"
+      }
+    },
+    "stage4_seed_link_590": {
+      "accession": "ERR14788590",
+      "archive": "/Volumes/Data/helixatlas_data/stage4_seed_link_590",
+      "raw_input_pairs": 3420000,
+      "passed": false,
+      "gates": {
+        "correct_join": true,
+        "no_known_wrong_join": false,
+        "natural_repeat_or_distant_challenge": true,
+        "independently_scored_phase_and_ablation": true
+      },
+      "ordinary_seeds": 48,
+      "ordinary_windows": {
+        "resource_unresolved": 15,
+        "no_local_evidence": 22,
+        "bounded_complete": 9,
+        "operational_unfinished": 2
+      },
+      "all_attempted_windows": {
+        "no_local_evidence": 55,
+        "resource_unresolved": 64,
+        "bounded_complete": 123,
+        "operational_unfinished": 4
+      },
+      "nominations": {
+        "enriched": 176,
+        "observed_distant_templates": 10
+      },
+      "distant_template_families": 4,
+      "pair_rows": 267,
+      "unique_unordered_pairs": 267,
+      "scorable_pairs": 140,
+      "all_pair_outcomes": {
+        "reference_unresolved": 127,
+        "distant_unjoined": 11,
+        "correct": 121,
+        "near_unresolved": 7,
+        "wrong": 1
+      },
+      "both_local_windows_complete": {
+        "correct": 121,
+        "reference_unresolved": 20,
+        "distant_unjoined": 8,
+        "near_unresolved": 7,
+        "wrong": 1
+      },
+      "insert_pairs_checked": 140,
+      "insert_pairs_agree": 140,
+      "known_errors": [
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788590.1450683",
+            "ERR14788590.1373473"
+          ],
+          "status": "wrong",
+          "joint_owner_score": {},
+          "seed_insert_agreement": [
+            true,
+            true
+          ]
+        }
+      ],
+      "promoted_placement_checks": {
+        "correct": 3
+      },
+      "preexisting_shared_registration_checks": {
+        "correct": 4738,
+        "reference_unresolved": 459,
+        "disagrees": 5
+      },
+      "distinct_preexisting_shared_molecules": 358,
+      "checkable_natural_challenges": [
+        {
+          "block": 1,
+          "seeds": [
+            "ERR14788590.576064",
+            "ERR14788590.554432"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788590.2220274",
+            "ERR14788590.2055519"
+          ],
+          "kind": "candidate_only",
+          "strata": [
+            "candidate_only"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788590.1706854",
+            "ERR14788590.1669000"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38",
+            "prior_false_join"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788590.1832588",
+            "ERR14788590.1669000"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788590.1706854",
+            "ERR14788590.1675000"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38",
+            "additional_error_sentinel"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788590.2348178",
+            "ERR14788590.2527673"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788590.2810000",
+            "ERR14788590.2510546"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788590.2864206",
+            "ERR14788590.2637416"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        }
+      ],
+      "natural_challenge_origins": [
+        {
+          "block": 1,
+          "seeds": [
+            "ERR14788590.576064",
+            "ERR14788590.554432"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Phocaeicola_sartorii_CLA-AV-12|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788590.2220274",
+            "ERR14788590.2055519"
+          ],
+          "kind": "candidate_only",
+          "contigs": [
+            "Phocaeicola_sartorii_CLA-AV-12|86",
+            "Roseburia_amylophila_CLA-AA-H204|21"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788590.1706854",
+            "ERR14788590.1669000"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788590.1832588",
+            "ERR14788590.1669000"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterococcus_faecalis_CLA-SR-172|26",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788590.1706854",
+            "ERR14788590.1675000"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788590.2348178",
+            "ERR14788590.2527673"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|190",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788590.2810000",
+            "ERR14788590.2510546"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Escherichia_coli_CLA-AA-H239|130",
+            "Faecalibacterium_duncaniae_CLA-AA-H254|71"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788590.2864206",
+            "ERR14788590.2637416"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|166",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "ambiguous_context"
+        }
+      ],
+      "nomination_strata_outcomes": {
+        "candidate_only": {
+          "reference_unresolved": 27,
+          "distant_unjoined": 1
+        },
+        "cyclic_control": {
+          "reference_unresolved": 46,
+          "distant_unjoined": 2
+        },
+        "supported": {
+          "reference_unresolved": 14,
+          "near_unresolved": 1
+        },
+        "long_flanks": {
+          "correct": 63
+        },
+        "second_flanks": {
+          "correct": 55,
+          "near_unresolved": 5
+        },
+        "short_markers": {
+          "reference_unresolved": 16
+        },
+        "divergent_flanks": {
+          "reference_unresolved": 16
+        },
+        "observed_phase_second": {
+          "reference_unresolved": 6,
+          "correct": 5
+        },
+        "reference_developed_distant_38": {
+          "reference_unresolved": 2,
+          "distant_unjoined": 8,
+          "wrong": 1
+        },
+        "observed_phase_observed": {
+          "correct": 5,
+          "near_unresolved": 1,
+          "reference_unresolved": 2
+        },
+        "prior_false_join": {
+          "distant_unjoined": 1
+        },
+        "additional_error_sentinel": {
+          "distant_unjoined": 1
+        }
+      },
+      "phase_replay_files": 31,
+      "phase_replay_status_counts": {
+        "no_eligible_phase": 5,
+        "contraction_replayed": 22,
+        "geometry_or_linkage_changed": 4
+      },
+      "phase_replay_issue_counts": {
+        "no_replayed_contraction": 9,
+        "incomplete_or_unrelated_removal": 12,
+        "missing_scored_reference_allele_witness": 6,
+        "raw_audit_case_mismatch": 6,
+        "raw_audit_not_verified": 15,
+        "raw_reference_or_marginals_failed": 14,
+        "raw_witness_set_mismatch": 12,
+        "reference_calls_disagree_with_restoration": 6,
+        "reference_single_site_starts_invalid": 14,
+        "restoration_exclusions_not_explained_by_raw_witnesses": 12
+      },
+      "verified_replays": 7,
+      "distinct_verified_seed_and_site_cases": 6,
+      "different_verified_molecules": 5,
+      "verified_molecule_reuse": {
+        "ERR14788590.1327982": 1,
+        "ERR14788590.1440721": 1,
+        "ERR14788590.2852331": 5,
+        "ERR14788590.3194102": 5,
+        "ERR14788590.3555036": 5
+      },
+      "separately_solvable_any_window": 7,
+      "requires_two_windows": 0,
+      "representative_verified_replay": {
+        "block": 2,
+        "file": "replay-2.json",
+        "seeds": [
+          "ERR14788590.1706634",
+          "ERR14788590.2141625"
+        ],
+        "sites": [
+          17,
+          208
+        ],
+        "frame": [
+          [
+            258,
+            true
+          ]
+        ],
+        "independent_witnesses": {
+          "ERR14788590.1327982": [
+            "A",
+            "T"
+          ]
+        },
+        "marginal_starts": [
+          {
+            "A": 24,
+            "G": 4
+          },
+          {
+            "T": 30,
+            "C": 3
+          }
+        ],
+        "separate_window_phase": {
+          "ERR14788590.1706634": [
+            1
+          ],
+          "ERR14788590.2141625": [
+            null
+          ]
+        },
+        "either_window_suffices": true,
+        "both_windows_suffice_separately": false,
+        "union_required": false,
+        "paths": [
+          [
+            [
+              "A",
+              "T"
+            ],
+            [
+              "G",
+              "C"
+            ]
+          ]
+        ]
+      },
+      "exhaustive_cases_by_slice": [],
+      "sha256": {
+        "blind/seed-inputs.sha256": "f6e8c703fd3997f4600b4b3b3b4fc5072296df6b29b704b8a165ef940f30c33b",
+        "blind/sealed-predictions.sha256": "28c9bf98761743fd26d3d8026b91af4a5c748817badd8feb75e0adf47fdfa093",
+        "blind/grade.json": "80f84badb28564e0000a527e1419d6823daf3a5f1552885a85798a55c37dc0b6",
+        "blind/evidence.json": "b8688f0c40881b359b08a102f52d1eadef848de155a9768cfcf103baf6571740",
+        "blind/registration-postgrade.json": "18190ca40879d6253cc0274d11736110506032abef7e2ca1883a85d957e20e6a",
+        "input/source-inputs.sha256": "27b179cee8af473d9102c25779cb27b3ec8de0c704dec1cd3c13af2ee75359b8",
+        "input/historical-nomination-inputs.sha256": "6a24dd713e3eaf4356615608e9feb77c6d371de26d0bbd19070bd1a1c905b7f8"
+      }
+    },
+    "stage4_seed_link_591_transfer": {
+      "accession": "ERR14788591",
+      "archive": "/Volumes/Data/helixatlas_data/stage4_seed_link_591_transfer",
+      "raw_input_pairs": 5040000,
+      "passed": false,
+      "gates": {
+        "correct_join": true,
+        "no_known_wrong_join": true,
+        "natural_repeat_or_distant_challenge": true,
+        "independently_scored_phase_and_ablation": false
+      },
+      "ordinary_seeds": 72,
+      "ordinary_windows": {
+        "resource_unresolved": 16,
+        "bounded_complete": 15,
+        "no_local_evidence": 39,
+        "operational_unfinished": 2
+      },
+      "all_attempted_windows": {
+        "no_local_evidence": 93,
+        "bounded_complete": 163,
+        "resource_unresolved": 103,
+        "operational_unfinished": 2
+      },
+      "nominations": {
+        "enriched": 271,
+        "observed_distant_templates": 14
+      },
+      "distant_template_families": 5,
+      "pair_rows": 405,
+      "unique_unordered_pairs": 405,
+      "scorable_pairs": 218,
+      "all_pair_outcomes": {
+        "reference_unresolved": 187,
+        "distant_unjoined": 28,
+        "near_unresolved": 73,
+        "correct": 117
+      },
+      "both_local_windows_complete": {
+        "reference_unresolved": 35,
+        "near_unresolved": 13,
+        "correct": 117,
+        "distant_unjoined": 13
+      },
+      "insert_pairs_checked": 218,
+      "insert_pairs_agree": 218,
+      "known_errors": [],
+      "promoted_placement_checks": {
+        "reference_unresolved": 1
+      },
+      "preexisting_shared_registration_checks": {
+        "reference_unresolved": 590,
+        "correct": 3861,
+        "disagrees": 2
+      },
+      "distinct_preexisting_shared_molecules": 490,
+      "checkable_natural_challenges": [
+        {
+          "block": 1,
+          "seeds": [
+            "ERR14788591.709848",
+            "ERR14788591.621969"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 1,
+          "seeds": [
+            "ERR14788591.887940",
+            "ERR14788591.1049969"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788591.1136469",
+            "ERR14788591.1721227"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788591.1914299",
+            "ERR14788591.1808658"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3251455",
+            "ERR14788591.3109351"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38",
+            "prior_false_join"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3461683",
+            "ERR14788591.3039491"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3058969",
+            "ERR14788591.3109351"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3354451",
+            "ERR14788591.2838498"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3251455",
+            "ERR14788591.3369790"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38",
+            "additional_error_sentinel"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4282369",
+            "ERR14788591.3827984"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38",
+            "prior_false_join"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4316863",
+            "ERR14788591.4155864"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4282369",
+            "ERR14788591.4933643"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4393956",
+            "ERR14788591.3827984"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38",
+            "additional_error_sentinel"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        }
+      ],
+      "natural_challenge_origins": [
+        {
+          "block": 1,
+          "seeds": [
+            "ERR14788591.709848",
+            "ERR14788591.621969"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterococcus_faecalis_CLA-SR-172|26",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 1,
+          "seeds": [
+            "ERR14788591.887940",
+            "ERR14788591.1049969"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Roseburia_amylophila_CLA-AA-H204|21",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788591.1136469",
+            "ERR14788591.1721227"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|190",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788591.1914299",
+            "ERR14788591.1808658"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|190",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3251455",
+            "ERR14788591.3109351"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3461683",
+            "ERR14788591.3039491"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|197",
+            "Enterocloster_clostridioformis_CLA-JM-H51|211"
+          ],
+          "relation": "same_member_distinct_contigs_distance_unknown",
+          "reference": null,
+          "decision": "ambiguous_context"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3058969",
+            "ERR14788591.3109351"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterococcus_faecalis_CLA-SR-172|26",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3354451",
+            "ERR14788591.2838498"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Faecalibacterium_duncaniae_CLA-AA-H254|71"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788591.3251455",
+            "ERR14788591.3369790"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4282369",
+            "ERR14788591.3827984"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4316863",
+            "ERR14788591.4155864"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|190",
+            "Escherichia_coli_CLA-AA-H239|130"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4282369",
+            "ERR14788591.4933643"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Phocaeicola_sartorii_CLA-AV-12|86"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "ambiguous_context"
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788591.4393956",
+            "ERR14788591.3827984"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        }
+      ],
+      "nomination_strata_outcomes": {
+        "candidate_only": {
+          "reference_unresolved": 44
+        },
+        "cyclic_control": {
+          "reference_unresolved": 58,
+          "distant_unjoined": 14
+        },
+        "supported": {
+          "reference_unresolved": 17,
+          "near_unresolved": 1
+        },
+        "long_flanks": {
+          "near_unresolved": 41,
+          "correct": 53,
+          "reference_unresolved": 4
+        },
+        "short_markers": {
+          "reference_unresolved": 24
+        },
+        "second_flanks": {
+          "reference_unresolved": 8,
+          "correct": 63,
+          "near_unresolved": 31
+        },
+        "divergent_flanks": {
+          "reference_unresolved": 24
+        },
+        "reference_developed_distant_38": {
+          "distant_unjoined": 14,
+          "reference_unresolved": 2
+        },
+        "observed_phase_observed": {
+          "near_unresolved": 4,
+          "reference_unresolved": 1,
+          "correct": 3
+        },
+        "observed_phase_second": {
+          "near_unresolved": 4,
+          "reference_unresolved": 5,
+          "correct": 3
+        },
+        "prior_false_join": {
+          "distant_unjoined": 2
+        },
+        "additional_error_sentinel": {
+          "distant_unjoined": 2
+        }
+      },
+      "phase_replay_files": 37,
+      "phase_replay_status_counts": {
+        "geometry_or_linkage_changed": 2,
+        "no_eligible_phase": 8,
+        "contraction_replayed": 27
+      },
+      "phase_replay_issue_counts": {
+        "no_replayed_contraction": 10,
+        "incomplete_or_unrelated_removal": 25,
+        "missing_scored_reference_allele_witness": 21,
+        "raw_audit_case_mismatch": 21,
+        "raw_audit_not_verified": 27,
+        "raw_reference_or_marginals_failed": 27,
+        "raw_witness_set_mismatch": 25,
+        "reference_calls_disagree_with_restoration": 24,
+        "reference_single_site_starts_invalid": 24,
+        "restoration_exclusions_not_explained_by_raw_witnesses": 25
+      },
+      "verified_replays": 0,
+      "distinct_verified_seed_and_site_cases": 0,
+      "different_verified_molecules": 0,
+      "verified_molecule_reuse": {},
+      "separately_solvable_any_window": 0,
+      "requires_two_windows": 0,
+      "representative_verified_replay": null,
+      "exhaustive_cases_by_slice": [],
+      "sha256": {
+        "blind/seed-inputs.sha256": "a14f23c9b44bb26ad3a78e5c936aa0e91f89c47996900c1b3d386d367ab96322",
+        "blind/sealed-predictions.sha256": "ea2fea6d1d757024ef2271719a5d2a7741686d87ca91a11483720de324fb25cc",
+        "blind/grade.json": "fe1c4fdd663d9bf8e57a14cd6b9b65ec28dc041bb086fd95a43f3bf0f2380484",
+        "blind/evidence.json": "8cc0d928f58d1ec97c099c171815a1ccd0dd750e478a3ca0c32488f5580276dd",
+        "blind/registration-postgrade.json": "96d61445e05d8e379a43e6a2a89e08f231419e86a58a63bff09cfc77d07d792e",
+        "input/source-inputs.sha256": "66052b02def3dc30952d6433ef0af90c8cf8eca3b51efeec70dcf4d1d511d858",
+        "blind/paired-seed-check.json": "e04809fb68de5ef3a109c59eab768329be91e8fe1e69562a97fb88dd2876e621"
+      }
+    },
+    "stage4_exhaustive_590": {
+      "accession": "ERR14788590",
+      "archive": "/Volumes/Data/helixatlas_data/stage4_exhaustive_590",
+      "raw_input_pairs": 3420000,
+      "passed": false,
+      "gates": {
+        "correct_join": true,
+        "no_known_wrong_join": false,
+        "natural_repeat_or_distant_challenge": true,
+        "independently_scored_phase_and_ablation": true
+      },
+      "ordinary_seeds": 48,
+      "ordinary_windows": {
+        "resource_unresolved": 15,
+        "no_local_evidence": 22,
+        "bounded_complete": 9,
+        "operational_unfinished": 2
+      },
+      "all_attempted_windows": {
+        "no_local_evidence": 55,
+        "resource_unresolved": 64,
+        "bounded_complete": 123,
+        "operational_unfinished": 4
+      },
+      "nominations": {
+        "enriched": 176,
+        "observed_distant_templates": 10
+      },
+      "distant_template_families": 4,
+      "pair_rows": 267,
+      "unique_unordered_pairs": 267,
+      "scorable_pairs": 140,
+      "all_pair_outcomes": {
+        "reference_unresolved": 127,
+        "distant_unjoined": 11,
+        "correct": 121,
+        "near_unresolved": 7,
+        "wrong": 1
+      },
+      "both_local_windows_complete": {
+        "correct": 121,
+        "reference_unresolved": 20,
+        "distant_unjoined": 8,
+        "near_unresolved": 7,
+        "wrong": 1
+      },
+      "insert_pairs_checked": 140,
+      "insert_pairs_agree": 140,
+      "known_errors": [
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788590.1450683",
+            "ERR14788590.1373473"
+          ],
+          "status": "wrong",
+          "joint_owner_score": {},
+          "seed_insert_agreement": [
+            true,
+            true
+          ]
+        }
+      ],
+      "promoted_placement_checks": {
+        "correct": 3
+      },
+      "preexisting_shared_registration_checks": {
+        "correct": 4738,
+        "reference_unresolved": 459,
+        "disagrees": 5
+      },
+      "distinct_preexisting_shared_molecules": 358,
+      "checkable_natural_challenges": [
+        {
+          "block": 1,
+          "seeds": [
+            "ERR14788590.576064",
+            "ERR14788590.554432"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788590.2220274",
+            "ERR14788590.2055519"
+          ],
+          "kind": "candidate_only",
+          "strata": [
+            "candidate_only"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788590.1706854",
+            "ERR14788590.1669000"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38",
+            "prior_false_join"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788590.1832588",
+            "ERR14788590.1669000"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788590.1706854",
+            "ERR14788590.1675000"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38",
+            "additional_error_sentinel"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788590.2348178",
+            "ERR14788590.2527673"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788590.2810000",
+            "ERR14788590.2510546"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788590.2864206",
+            "ERR14788590.2637416"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        }
+      ],
+      "natural_challenge_origins": [
+        {
+          "block": 1,
+          "seeds": [
+            "ERR14788590.576064",
+            "ERR14788590.554432"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Phocaeicola_sartorii_CLA-AV-12|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788590.2220274",
+            "ERR14788590.2055519"
+          ],
+          "kind": "candidate_only",
+          "contigs": [
+            "Phocaeicola_sartorii_CLA-AV-12|86",
+            "Roseburia_amylophila_CLA-AA-H204|21"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788590.1706854",
+            "ERR14788590.1669000"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788590.1832588",
+            "ERR14788590.1669000"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterococcus_faecalis_CLA-SR-172|26",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788590.1706854",
+            "ERR14788590.1675000"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788590.2348178",
+            "ERR14788590.2527673"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|190",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788590.2810000",
+            "ERR14788590.2510546"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Escherichia_coli_CLA-AA-H239|130",
+            "Faecalibacterium_duncaniae_CLA-AA-H254|71"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788590.2864206",
+            "ERR14788590.2637416"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|166",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "ambiguous_context"
+        }
+      ],
+      "nomination_strata_outcomes": {
+        "candidate_only": {
+          "reference_unresolved": 27,
+          "distant_unjoined": 1
+        },
+        "cyclic_control": {
+          "reference_unresolved": 46,
+          "distant_unjoined": 2
+        },
+        "supported": {
+          "reference_unresolved": 14,
+          "near_unresolved": 1
+        },
+        "long_flanks": {
+          "correct": 63
+        },
+        "second_flanks": {
+          "correct": 55,
+          "near_unresolved": 5
+        },
+        "short_markers": {
+          "reference_unresolved": 16
+        },
+        "divergent_flanks": {
+          "reference_unresolved": 16
+        },
+        "observed_phase_second": {
+          "reference_unresolved": 6,
+          "correct": 5
+        },
+        "reference_developed_distant_38": {
+          "reference_unresolved": 2,
+          "distant_unjoined": 8,
+          "wrong": 1
+        },
+        "observed_phase_observed": {
+          "correct": 5,
+          "near_unresolved": 1,
+          "reference_unresolved": 2
+        },
+        "prior_false_join": {
+          "distant_unjoined": 1
+        },
+        "additional_error_sentinel": {
+          "distant_unjoined": 1
+        }
+      },
+      "phase_replay_files": 351,
+      "phase_replay_status_counts": {
+        "no_eligible_phase": 5,
+        "contraction_replayed": 262,
+        "geometry_or_linkage_changed": 84
+      },
+      "phase_replay_issue_counts": {
+        "no_replayed_contraction": 89,
+        "incomplete_or_unrelated_removal": 115,
+        "missing_scored_reference_allele_witness": 17,
+        "raw_audit_case_mismatch": 17,
+        "raw_audit_not_verified": 134,
+        "raw_reference_or_marginals_failed": 121,
+        "raw_witness_set_mismatch": 115,
+        "reference_calls_disagree_with_restoration": 17,
+        "reference_single_site_starts_invalid": 121,
+        "restoration_exclusions_not_explained_by_raw_witnesses": 115
+      },
+      "verified_replays": 128,
+      "distinct_verified_seed_and_site_cases": 127,
+      "different_verified_molecules": 8,
+      "verified_molecule_reuse": {
+        "ERR14788590.1440721": 27,
+        "ERR14788590.1327982": 62,
+        "ERR14788590.1468557": 38,
+        "ERR14788590.1610053": 38,
+        "ERR14788590.1793049": 19,
+        "ERR14788590.2852331": 20,
+        "ERR14788590.3194102": 20,
+        "ERR14788590.3555036": 20
+      },
+      "separately_solvable_any_window": 123,
+      "requires_two_windows": 5,
+      "representative_verified_replay": {
+        "block": 2,
+        "file": "replay-14.json",
+        "seeds": [
+          "ERR14788590.1347714",
+          "ERR14788590.2141625"
+        ],
+        "sites": [
+          -264,
+          12
+        ],
+        "frame": [
+          [
+            274,
+            true
+          ]
+        ],
+        "independent_witnesses": {
+          "ERR14788590.1440721": [
+            "A",
+            "G"
+          ]
+        },
+        "marginal_starts": [
+          {
+            "A": 8,
+            "G": 4
+          },
+          {
+            "G": 28,
+            "T": 2
+          }
+        ],
+        "separate_window_phase": {
+          "ERR14788590.1347714": [
+            null
+          ],
+          "ERR14788590.2141625": [
+            null
+          ]
+        },
+        "either_window_suffices": false,
+        "both_windows_suffice_separately": false,
+        "union_required": true,
+        "paths": [
+          [
+            [
+              "A",
+              "G"
+            ],
+            [
+              "G",
+              "T"
+            ]
+          ]
+        ]
+      },
+      "exhaustive_cases_by_slice": [
+        {
+          "experiments": 0,
+          "reduced_pools": 0,
+          "hidden_seed_solves": 0,
+          "restored_seed_solves": 0
+        },
+        {
+          "experiments": 7,
+          "reduced_pools": 6,
+          "hidden_seed_solves": 12,
+          "restored_seed_solves": 2
+        },
+        {
+          "experiments": 297,
+          "reduced_pools": 18,
+          "hidden_seed_solves": 128,
+          "restored_seed_solves": 23
+        },
+        {
+          "experiments": 39,
+          "reduced_pools": 2,
+          "hidden_seed_solves": 30,
+          "restored_seed_solves": 16
+        }
+      ],
+      "sha256": {
+        "blind/seed-inputs.sha256": "92ad6a112e31ee33105b271107a81486cbf9ffb63e011bf050065f11f047758b",
+        "blind/sealed-predictions.sha256": "bf7509b264b61660b7f317d8846df32f6a36d7c09691508f90d5c72c05a0079a",
+        "blind/grade.json": "23b26ae9c4ba87776014bd8cfd2c7c5bceee692b30498506578f8b3199dd409f",
+        "blind/evidence.json": "f84bcf2d42c710d2bae93a9767e956cc2fc5e7cb13d85022dbbf7350f80c8f3a",
+        "blind/registration-postgrade.json": "8a6c0630d8847df54f924abcf0e0e0fcd4cc0c28b88c50314ac1b2f63c0a95de",
+        "input/source-inputs.sha256": "cfba3f8c5c799992279b85355aafef735e165be429f8114dd6ee9eb118ccdd03",
+        "blind/registered-cases.sha256": "b09bf8eaa3dfd7a92db98fd709a058f8fae96b72ae561fea38a67fd092788286",
+        "input/preregistration.json": "5f9e95766383903077b38a062f20765fa65c0753e6a750060928f5822c686501"
+      }
+    },
+    "stage4_occurrence_594": {
+      "accession": "ERR14788594",
+      "archive": "/Volumes/Data/helixatlas_data/stage4_occurrence_594",
+      "raw_input_pairs": 5760000,
+      "passed": true,
+      "gates": {
+        "correct_join": true,
+        "no_known_wrong_join": true,
+        "natural_repeat_or_distant_challenge": true,
+        "independently_scored_phase_and_ablation": true
+      },
+      "ordinary_seeds": 72,
+      "ordinary_windows": {
+        "resource_unresolved": 20,
+        "no_local_evidence": 41,
+        "bounded_complete": 10,
+        "operational_unfinished": 1
+      },
+      "all_attempted_windows": {
+        "resource_unresolved": 110,
+        "no_local_evidence": 86,
+        "bounded_complete": 174,
+        "operational_unfinished": 8,
+        "orientation_unresolved": 1
+      },
+      "nominations": {
+        "enriched": 289,
+        "observed_distant_templates": 20
+      },
+      "distant_template_families": 6,
+      "pair_rows": 419,
+      "unique_unordered_pairs": 419,
+      "scorable_pairs": 246,
+      "all_pair_outcomes": {
+        "reference_unresolved": 173,
+        "near_unresolved": 99,
+        "correct": 115,
+        "distant_unjoined": 32
+      },
+      "both_local_windows_complete": {
+        "reference_unresolved": 22,
+        "near_unresolved": 34,
+        "correct": 115,
+        "distant_unjoined": 19
+      },
+      "insert_pairs_checked": 246,
+      "insert_pairs_agree": 246,
+      "known_errors": [],
+      "promoted_placement_checks": {
+        "correct": 23
+      },
+      "preexisting_shared_registration_checks": {
+        "correct": 5403,
+        "reference_unresolved": 704,
+        "disagrees": 23
+      },
+      "distinct_preexisting_shared_molecules": 688,
+      "checkable_natural_challenges": [
+        {
+          "block": 1,
+          "seeds": [
+            "ERR14788594.1058163",
+            "ERR14788594.1001422"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 1,
+          "seeds": [
+            "ERR14788594.630624",
+            "ERR14788594.1110099"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788594.1272989",
+            "ERR14788594.1303367"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788594.1291762",
+            "ERR14788594.1327003"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788594.1504918",
+            "ERR14788594.1307575"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788594.1669559",
+            "ERR14788594.1260278"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788594.2630390",
+            "ERR14788594.2518443"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38",
+            "prior_false_join"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788594.2678229",
+            "ERR14788594.2825149"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788594.2344367",
+            "ERR14788594.2360442"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788594.2630390",
+            "ERR14788594.2602032"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38",
+            "additional_error_sentinel"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788594.3617938",
+            "ERR14788594.3877740"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788594.3718121",
+            "ERR14788594.3931985"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788594.4116514",
+            "ERR14788594.4125504"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788594.3725396",
+            "ERR14788594.3893771"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788594.5820574",
+            "ERR14788594.5366782"
+          ],
+          "kind": "candidate_only",
+          "strata": [
+            "candidate_only"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788594.5716039",
+            "ERR14788594.4731769"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788594.4732640",
+            "ERR14788594.5062956"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788594.5459723",
+            "ERR14788594.5013010"
+          ],
+          "kind": "phase_screen",
+          "strata": [
+            "reference_developed_distant_38"
+          ],
+          "status": "distant_unjoined",
+          "reference": null
+        }
+      ],
+      "natural_challenge_origins": [
+        {
+          "block": 1,
+          "seeds": [
+            "ERR14788594.1058163",
+            "ERR14788594.1001422"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|190",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 1,
+          "seeds": [
+            "ERR14788594.630624",
+            "ERR14788594.1110099"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Roseburia_amylophila_CLA-AA-H204|21",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "ambiguous_context"
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788594.1272989",
+            "ERR14788594.1303367"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|190",
+            "Escherichia_coli_CLA-AA-H239|130"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788594.1291762",
+            "ERR14788594.1327003"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterococcus_faecalis_CLA-SR-172|26",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788594.1504918",
+            "ERR14788594.1307575"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Roseburia_amylophila_CLA-AA-H204|21",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 2,
+          "seeds": [
+            "ERR14788594.1669559",
+            "ERR14788594.1260278"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterococcus_faecalis_CLA-SR-172|27",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788594.2630390",
+            "ERR14788594.2518443"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788594.2678229",
+            "ERR14788594.2825149"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|166",
+            "Roseburia_amylophila_CLA-AA-H204|21"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788594.2344367",
+            "ERR14788594.2360442"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Escherichia_coli_CLA-AA-H239|130",
+            "Faecalibacterium_duncaniae_CLA-AA-H254|71"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 3,
+          "seeds": [
+            "ERR14788594.2630390",
+            "ERR14788594.2602032"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788594.3617938",
+            "ERR14788594.3877740"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacteroides_fragilis_CLA-AA-H207|86",
+            "Phocaeicola_vulgatus_CLA-KB-H118|108"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788594.3718121",
+            "ERR14788594.3931985"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|190",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788594.4116514",
+            "ERR14788594.4125504"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Escherichia_coli_CLA-AA-H239|130",
+            "Faecalibacterium_duncaniae_CLA-AA-H254|71"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 4,
+          "seeds": [
+            "ERR14788594.3725396",
+            "ERR14788594.3893771"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Phocaeicola_sartorii_CLA-AV-12|86",
+            "Thomasclavelia_ramosa_CLA-JM-H52|34"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788594.5820574",
+            "ERR14788594.5366782"
+          ],
+          "kind": "candidate_only",
+          "contigs": [
+            "Enterococcus_faecalis_CLA-SR-172|27",
+            "Enterocloster_clostridioformis_CLA-JM-H51|190"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788594.5716039",
+            "ERR14788594.4731769"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Bacillus_licheniformis_CLA-AP-5|29",
+            "Hominenteromicrobium_mulieris_CLA-AA-H250|6"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "ambiguous_context"
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788594.4732640",
+            "ERR14788594.5062956"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Enterocloster_clostridioformis_CLA-JM-H51|166",
+            "Roseburia_amylophila_CLA-AA-H204|21"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "ambiguous_context"
+        },
+        {
+          "block": 5,
+          "seeds": [
+            "ERR14788594.5459723",
+            "ERR14788594.5013010"
+          ],
+          "kind": "phase_screen",
+          "contigs": [
+            "Escherichia_coli_CLA-AA-H239|130",
+            "Faecalibacterium_duncaniae_CLA-AA-H254|71"
+          ],
+          "relation": "different_reference_members",
+          "reference": null,
+          "decision": "unresolved"
+        }
+      ],
+      "nomination_strata_outcomes": {
+        "candidate_only": {
+          "reference_unresolved": 42,
+          "near_unresolved": 1,
+          "distant_unjoined": 1
+        },
+        "cyclic_control": {
+          "reference_unresolved": 61,
+          "distant_unjoined": 11
+        },
+        "supported": {
+          "reference_unresolved": 12,
+          "correct": 2
+        },
+        "long_flanks": {
+          "near_unresolved": 50,
+          "correct": 56
+        },
+        "second_flanks": {
+          "near_unresolved": 47,
+          "correct": 57
+        },
+        "short_markers": {
+          "reference_unresolved": 24
+        },
+        "divergent_flanks": {
+          "reference_unresolved": 23,
+          "distant_unjoined": 1
+        },
+        "reference_developed_distant_38": {
+          "distant_unjoined": 19,
+          "reference_unresolved": 2
+        },
+        "observed_phase_observed": {
+          "correct": 3,
+          "reference_unresolved": 5,
+          "near_unresolved": 2
+        },
+        "observed_phase_second": {
+          "correct": 3,
+          "reference_unresolved": 8,
+          "near_unresolved": 2
+        },
+        "prior_false_join": {
+          "distant_unjoined": 1
+        },
+        "additional_error_sentinel": {
+          "distant_unjoined": 1
+        }
+      },
+      "phase_replay_files": 2070,
+      "phase_replay_status_counts": {
+        "no_eligible_phase": 7,
+        "contraction_replayed": 2015,
+        "geometry_or_linkage_changed": 48
+      },
+      "phase_replay_issue_counts": {
+        "no_replayed_contraction": 55,
+        "incomplete_or_unrelated_removal": 1910,
+        "missing_scored_reference_allele_witness": 1728,
+        "raw_audit_case_mismatch": 1700,
+        "raw_audit_not_verified": 1916,
+        "raw_reference_or_marginals_failed": 1801,
+        "raw_witness_set_mismatch": 1910,
+        "reference_calls_disagree_with_restoration": 1736,
+        "reference_single_site_starts_invalid": 1781,
+        "restoration_exclusions_not_explained_by_raw_witnesses": 1910
+      },
+      "verified_replays": 99,
+      "distinct_verified_seed_and_site_cases": 98,
+      "different_verified_molecules": 5,
+      "verified_molecule_reuse": {
+        "ERR14788594.3937152": 10,
+        "ERR14788594.5133818": 74,
+        "ERR14788594.5751857": 89,
+        "ERR14788594.5896161": 30,
+        "ERR14788594.5662734": 44
+      },
+      "separately_solvable_any_window": 87,
+      "requires_two_windows": 12,
+      "representative_verified_replay": {
+        "block": 5,
+        "file": "replay-12.json",
+        "seeds": [
+          "ERR14788594.4842686",
+          "ERR14788594.5387027"
+        ],
+        "sites": [
+          71,
+          363
+        ],
+        "frame": [
+          [
+            108,
+            false
+          ]
+        ],
+        "independent_witnesses": {
+          "ERR14788594.5751857": [
+            "G",
+            "G"
+          ]
+        },
+        "marginal_starts": [
+          {
+            "G": 41,
+            "A": 4
+          },
+          {
+            "A": 4,
+            "G": 31
+          }
+        ],
+        "separate_window_phase": {
+          "ERR14788594.4842686": [
+            null
+          ],
+          "ERR14788594.5387027": [
+            null
+          ]
+        },
+        "either_window_suffices": false,
+        "both_windows_suffice_separately": false,
+        "union_required": true,
+        "paths": [
+          [
+            [
+              "A",
+              "A"
+            ],
+            [
+              "G",
+              "G"
+            ]
+          ]
+        ]
+      },
+      "exhaustive_cases_by_slice": [
+        {
+          "experiments": 0,
+          "reduced_pools": 0,
+          "hidden_seed_solves": 0,
+          "restored_seed_solves": 0
+        },
+        {
+          "experiments": 4,
+          "reduced_pools": 4,
+          "hidden_seed_solves": 8,
+          "restored_seed_solves": 2
+        },
+        {
+          "experiments": 171,
+          "reduced_pools": 22,
+          "hidden_seed_solves": 155,
+          "restored_seed_solves": 21
+        },
+        {
+          "experiments": 1604,
+          "reduced_pools": 56,
+          "hidden_seed_solves": 124,
+          "restored_seed_solves": 6
+        },
+        {
+          "experiments": 103,
+          "reduced_pools": 16,
+          "hidden_seed_solves": 67,
+          "restored_seed_solves": 9
+        },
+        {
+          "experiments": 176,
+          "reduced_pools": 19,
+          "hidden_seed_solves": 106,
+          "restored_seed_solves": 20
+        }
+      ],
+      "sha256": {
+        "blind/seed-inputs.sha256": "d02ccf66ff6084f90a00beda347d6a989c1a6a782d535a58428015af14fcd58d",
+        "blind/sealed-predictions.sha256": "93ff6b131311c4bf93f962830a0464953735cbac25abca9d45a98c87f2273cc9",
+        "blind/grade.json": "8a59f83e76680ea8f7cda80b010c6990bf1321238fb681d076892a42d9c978d4",
+        "blind/evidence.json": "40ababc84fc7f5c619018429450eb26e4193cb65a3ae8225e96fbe2833a1d779",
+        "blind/registration-postgrade.json": "e60fa30ccc44f34d223f7e58fb9a0254724d43d1d4f2c223689aea2d9dd10334",
+        "input/source-inputs.sha256": "5832647713432248f707269fac3d3cfb808475013c7a97dbce2e32fb29726f97",
+        "blind/registered-cases.sha256": "4bb01eff4d0b3e529c8eaf802f09528cf9101599e2d571eef560fbb43b3dee78",
+        "input/historical-nomination-inputs.sha256": "6a24dd713e3eaf4356615608e9feb77c6d371de26d0bbd19070bd1a1c905b7f8",
+        "input/candidate-preregistration.json": "4c99ee109095163379ba516bba011da12a2e03f1bc2b9dcd6f02ed0b1ea2edb3",
+        "input/candidate-protocol.md": "2215c2b7ee10e298d0fdd099ea796eac84aac280a9ad0888fa5c4c280dc76517",
+        "input/material-complete.json": "adaa65ddba0c5cb8a29cd6cb8fbf41d57838d5797ddd7191753c763cdaf90357",
+        "postgrade-counts/counts.json": "17e5b4a8d6322f7b3084c5a7ba451c6289304963ca52415222c6828536964155",
+        "postgrade-shared-origins/summary.json": "c4db53b0b7c36116858fce2add033377b0d44c2fa7c46ea830482fff3baf1728",
+        "postgrade-counts/natural-nomination-provenance.json": "2b32f59adbcea63b21e646c92a9d22614bf913f8947d27b94bea8fc96c074073"
+      },
+      "source_deduplicated_phase_counts": {
+        "shared_deleted_id_components": 2,
+        "strict_case_records": 99,
+        "unique_reference_site_pairs": 6,
+        "unique_removed_id_sets": 4,
+        "unique_site_pair_and_removed_set": 6,
+        "distinct_removed_physical_ids": 5,
+        "distinct_seed_physical_ids": 25,
+        "case_level_both_single_windows_unidentifiable": 12,
+        "reference_site_pairs_with_at_least_one_joint_only_case": 3
+      },
+      "previously_registered_discrepancies_by_origin": {
+        "records": {
+          "same_member_different_contigs": 23
+        },
+        "distinct_owners": 18,
+        "distinct_seed_pairs": 3
+      }
+    }
+  },
+  "matched_591_transitions": {
+    "reference_unresolved -> reference_unresolved": 187,
+    "distant_unjoined -> distant_unjoined": 26,
+    "near_unresolved -> near_unresolved": 64,
+    "correct -> correct": 122,
+    "correct -> near_unresolved": 4,
+    "wrong -> distant_unjoined": 2
+  },
+  "matched_591_seed_branch_transitions": {
+    "reference_unresolved -> reference_unresolved": 187,
+    "distant_unjoined -> distant_unjoined": 28,
+    "near_unresolved -> near_unresolved": 68,
+    "correct -> correct": 117,
+    "correct -> near_unresolved": 5
+  },
+  "number_of_independent_libraries": 5,
+  "revealed_592_joint_only_replays": [
+    {
+      "block": "2",
+      "case": {
+        "seeds": [
+          "ERR14788592.1296158",
+          "ERR14788592.1554408"
+        ],
+        "sites": [
+          -59,
+          163
+        ],
+        "frame": [
+          56,
+          true
+        ],
+        "separate": [
+          [
+            2
+          ],
+          [
+            null
+          ]
+        ],
+        "physical_owners": [
+          "ERR14788592.1283807"
+        ],
+        "reference_alleles": {
+          "ERR14788592.1283807": [
+            "C",
+            "A"
+          ]
+        }
+      },
+      "raw_replay": "contraction_replayed",
+      "audit": "raw_witnesses_verified",
+      "separate_window_phase": {
+        "ERR14788592.1296158": [
+          {
+            "confirmed": [
+              [
+                "C",
+                "T"
+              ],
+              [
+                "A",
+                "G"
+              ]
+            ],
+            "bridge_ids": [],
+            "identifiable_phase": 2
+          }
+        ],
+        "ERR14788592.1554408": [
+          {
+            "confirmed": [
+              [
+                "C"
+              ],
+              [
+                "A",
+                "G"
+              ]
+            ],
+            "bridge_ids": [
+              "ERR14788592.1283807"
+            ],
+            "identifiable_phase": null
+          }
+        ]
+      },
+      "failures": [],
+      "replay_sha256": "fa8bb8b0c3a3a8a2a212543ea78b362236f0daa0f34d0d845ba09c146e07c0ba",
+      "audit_sha256": "584f88a66de7d52649a77c2bdf85967280e6b1ce0ffda7706371379c0c2aac86"
+    },
+    {
+      "block": "3",
+      "case": {
+        "seeds": [
+          "ERR14788592.2216054",
+          "ERR14788592.2528136"
+        ],
+        "sites": [
+          -209,
+          -17
+        ],
+        "frame": [
+          47,
+          false
+        ],
+        "separate": [
+          [
+            null
+          ],
+          [
+            null
+          ]
+        ],
+        "physical_owners": [
+          "ERR14788592.2745550"
+        ],
+        "reference_alleles": {
+          "ERR14788592.2745550": [
+            "G",
+            "T"
+          ]
+        }
+      },
+      "raw_replay": "contraction_replayed",
+      "audit": "partial_or_discordant",
+      "separate_window_phase": {
+        "ERR14788592.2216054": [
+          {
+            "confirmed": [
+              [
+                "A"
+              ],
+              [
+                "A",
+                "T"
+              ]
+            ],
+            "bridge_ids": [],
+            "identifiable_phase": null
+          }
+        ],
+        "ERR14788592.2528136": [
+          {
+            "confirmed": [
+              [
+                "A",
+                "G"
+              ],
+              [
+                "T"
+              ]
+            ],
+            "bridge_ids": [
+              "ERR14788592.2745550"
+            ],
+            "identifiable_phase": null
+          }
+        ]
+      },
+      "failures": [
+        "incomplete_or_unrelated_removal",
+        "raw_audit_not_verified",
+        "raw_reference_or_marginals_failed",
+        "raw_witness_set_mismatch",
+        "reference_calls_disagree_with_restoration",
+        "reference_single_site_starts_invalid",
+        "restoration_exclusions_not_explained_by_raw_witnesses"
+      ],
+      "replay_sha256": "47e96671aab2f46fb1ea421634b57bab2c471bcb82172ff77d1431b14298df01",
+      "audit_sha256": "a45e7fb19878e6cf440d556985aca02917b8f0e97d213902accff84368b3f011"
+    }
+  ],
+  "revealed_guard_controls": {
+    "original_positive": {
+      "seeds": [
+        "ERR14788592.1296158",
+        "ERR14788592.1554408"
+      ],
+      "status": "ambiguous_context",
+      "frame": [
+        [
+          56,
+          true
+        ]
+      ],
+      "details_sha256": "540c9becd743af9c730cbb7dbf2dbde1e416afe759ee8d74814a24ef9f8d57ac"
+    },
+    "first_after_guard": [
+      {
+        "block": "2",
+        "candidates_before_guard": 21,
+        "eligible": 16,
+        "seeds": [
+          "ERR14788592.1526405",
+          "ERR14788592.1877370"
+        ],
+        "sites": [
+          118,
+          340
+        ],
+        "status": "joined",
+        "issues": [],
+        "reference_status": "raw_witnesses_verified",
+        "individual_windows": {
+          "ERR14788592.1526405": [
+            {
+              "confirmed": [
+                [
+                  "C"
+                ],
+                [
+                  "A",
+                  "G"
+                ]
+              ],
+              "bridge_ids": [
+                "ERR14788592.1283807"
+              ],
+              "identifiable_phase": null
+            }
+          ],
+          "ERR14788592.1877370": [
+            {
+              "confirmed": [
+                [
+                  "C",
+                  "T"
+                ],
+                [
+                  "A"
+                ]
+              ],
+              "bridge_ids": [],
+              "identifiable_phase": null
+            }
+          ]
+        },
+        "audit_sha256": "68ce8484ac52512157e51ead818c125424cc37a436e65bc04d843251173f322e"
+      },
+      {
+        "block": "3",
+        "candidates_before_guard": 23,
+        "eligible": 23,
+        "seeds": [
+          "ERR14788592.2216054",
+          "ERR14788592.2528136"
+        ],
+        "sites": [
+          -209,
+          -17
+        ],
+        "status": "joined",
+        "issues": [
+          "incomplete_or_unrelated_removal",
+          "raw_audit_not_verified",
+          "raw_reference_or_marginals_failed",
+          "raw_witness_set_mismatch",
+          "reference_calls_disagree_with_restoration",
+          "reference_single_site_starts_invalid",
+          "restoration_exclusions_not_explained_by_raw_witnesses"
+        ],
+        "reference_status": "partial_or_discordant",
+        "individual_windows": {
+          "ERR14788592.2216054": [
+            {
+              "confirmed": [
+                [
+                  "A"
+                ],
+                [
+                  "A",
+                  "T"
+                ]
+              ],
+              "bridge_ids": [],
+              "identifiable_phase": null
+            }
+          ],
+          "ERR14788592.2528136": [
+            {
+              "confirmed": [
+                [
+                  "A",
+                  "G"
+                ],
+                [
+                  "T"
+                ]
+              ],
+              "bridge_ids": [
+                "ERR14788592.2745550"
+              ],
+              "identifiable_phase": null
+            }
+          ]
+        },
+        "audit_sha256": "107bda2a2bd42aa6aff17a695b4ed2ceae2c210b99a7ea12f374297f98a4ad63"
+      }
+    ],
+    "two_development_error_controls": [
+      "e60fb0c96995f4f2e0e7597f98359fbbc4462d93ca790fbb84830eda43b4324c",
+      "a02bdd06ff345dba04de6e765c8ca0c77f9098eba94af3276dced6819908e248"
+    ]
+  },
+  "supplementary_artifacts_sha256": {
+    "/Volumes/Data/helixatlas_data/stage4_reserve_592/postgrade-joint-only/summary.json": "63aaef35ba2b852cde4a97692f3d949c55b7037b26bf3313d0bc7f5567a0efc1",
+    "/Volumes/Data/helixatlas_data/stage4_crossing_link_dev/frozen-candidate-controls/summary.json": "3c655fae0d76b5673b47e97d7747843f622f20f718ffe684d8f0dae8437ad7fb",
+    "/Volumes/Data/helixatlas_data/stage4_distant_phase_591/blind/paired-comparison.json": "64b06500ef0efdf2c8a3cafd46d0dc82a81a80b4dca1590a80fea359fc3acdd0"
+  },
+  "deduplicated_stage4_590": {
+    "source": "/Volumes/Data/helixatlas_data/stage4_exhaustive_590/postgrade-counts/counts.json",
+    "sha256": "710964cddc08371a72a1db48d6622d4782b0ea1399166ec3563feed9a883eb0e"
+  },
+  "independent_594_material": {
+    "source": "/Volumes/Data/helixatlas_data/stage4_occurrence_594/input/material-complete.json",
+    "sha256": "adaa65ddba0c5cb8a29cd6cb8fbf41d57838d5797ddd7191753c763cdaf90357",
+    "content": {
+      "completed": "2026-11-29T18:13:18.348475+08:00",
+      "run": "ERR14788594",
+      "raw_pairs": 5760000,
+      "ordinary_seeds": 72,
+      "enriched_pairs": 289,
+      "distant_template_nominations": 21,
+      "archive_sha256": "5da5b443987d209c70f72a48a6fe3a124381c4f82cb30d503ed525af559ef5e8",
+      "material_sha256": "b566e0ff45aea9816a24399332642a7c4aa239e73abc00aa6601d7c1ae6d226e",
+      "raw_seed_ledger_sha256": "d02ccf66ff6084f90a00beda347d6a989c1a6a782d535a58428015af14fcd58d",
+      "data": [
+        {
+          "block": 0,
+          "first": 180001,
+          "last": 540000,
+          "raw_pairs": 360000,
+          "ordinary_seeds": [
+            "ERR14788594.420159",
+            "ERR14788594.420215",
+            "ERR14788594.420002",
+            "ERR14788594.420360",
+            "ERR14788594.420202",
+            "ERR14788594.420146",
+            "ERR14788594.420068",
+            "ERR14788594.420142",
+            "ERR14788594.420017",
+            "ERR14788594.420018",
+            "ERR14788594.420019",
+            "ERR14788594.420029"
+          ],
+          "enriched_pairs": 41,
+          "distant_templates": 0,
+          "freeze_sha256": "dcb42002bb21a6b738a7f1d1cca9fb7ffd75347e3e4d975432d3c38fa4bceb57",
+          "screen_sha256": "5356ff8002cb44ab443fbde56a373b0baf8bac879dbc9ca3adb00494b8264b58"
+        },
+        {
+          "block": 1,
+          "first": 540001,
+          "last": 1260000,
+          "raw_pairs": 720000,
+          "ordinary_seeds": [
+            "ERR14788594.1140465",
+            "ERR14788594.1140256",
+            "ERR14788594.1140012",
+            "ERR14788594.1140666",
+            "ERR14788594.1140175",
+            "ERR14788594.1140612",
+            "ERR14788594.1140154",
+            "ERR14788594.1140574",
+            "ERR14788594.1140005",
+            "ERR14788594.1140010",
+            "ERR14788594.1140015",
+            "ERR14788594.1140032"
+          ],
+          "enriched_pairs": 41,
+          "distant_templates": 2,
+          "freeze_sha256": "6a726ce3ce1745f93ce9ec62e89edd5c6357097fc13d94a5bf48f21afd259b5d",
+          "screen_sha256": "86c8d0e8fd4c35d1e8ae2ce86da36193ad3b3b2385bb7e5cb04334ac29828bac"
+        },
+        {
+          "block": 2,
+          "first": 1260001,
+          "last": 2340000,
+          "raw_pairs": 1080000,
+          "ordinary_seeds": [
+            "ERR14788594.2220173",
+            "ERR14788594.2220244",
+            "ERR14788594.2220006",
+            "ERR14788594.2220550",
+            "ERR14788594.2220697",
+            "ERR14788594.2220013",
+            "ERR14788594.2220705",
+            "ERR14788594.2220264",
+            "ERR14788594.2220018",
+            "ERR14788594.2220029",
+            "ERR14788594.2220048",
+            "ERR14788594.2220049"
+          ],
+          "enriched_pairs": 50,
+          "distant_templates": 4,
+          "freeze_sha256": "13219a08204f904d6228a6021e0cb7f82ab5dbd0c76c9649212573a9ed99fbf2",
+          "screen_sha256": "f8789d339a28129a9848cf529be88165a2f12a865676cb1d99ca810924373290"
+        },
+        {
+          "block": 3,
+          "first": 2340001,
+          "last": 3600000,
+          "raw_pairs": 1260000,
+          "ordinary_seeds": [
+            "ERR14788594.3480164",
+            "ERR14788594.3480334",
+            "ERR14788594.3480614",
+            "ERR14788594.3480245",
+            "ERR14788594.3480311",
+            "ERR14788594.3480153",
+            "ERR14788594.3480226",
+            "ERR14788594.3480179",
+            "ERR14788594.3480008",
+            "ERR14788594.3480038",
+            "ERR14788594.3480042",
+            "ERR14788594.3480052"
+          ],
+          "enriched_pairs": 52,
+          "distant_templates": 7,
+          "freeze_sha256": "87eb293c1f72e279d69232cbfa6f81f93575e899f3643a054b560faa2baaf104",
+          "screen_sha256": "996978afb5ea1a72c68a73a08b14eb20a4aa1d22de1c4c5dbd9a77bc63cdac05"
+        },
+        {
+          "block": 4,
+          "first": 3600001,
+          "last": 4680000,
+          "raw_pairs": 1080000,
+          "ordinary_seeds": [
+            "ERR14788594.4560061",
+            "ERR14788594.4560026",
+            "ERR14788594.4560388",
+            "ERR14788594.4560610",
+            "ERR14788594.4560582",
+            "ERR14788594.4560519",
+            "ERR14788594.4560068",
+            "ERR14788594.4560205",
+            "ERR14788594.4560004",
+            "ERR14788594.4560014",
+            "ERR14788594.4560015",
+            "ERR14788594.4560020"
+          ],
+          "enriched_pairs": 53,
+          "distant_templates": 4,
+          "freeze_sha256": "4a5e572185341237b5aca49a3e151ee74d8c181e4dd7c1a3f71bf1cf47a487e0",
+          "screen_sha256": "341c549ca6bd5976df2ba1c4b54a88c7e422bbe96d9450d43d3bc5bf9ecac000"
+        },
+        {
+          "block": 5,
+          "first": 4680001,
+          "last": 5940000,
+          "raw_pairs": 1260000,
+          "ordinary_seeds": [
+            "ERR14788594.5820104",
+            "ERR14788594.5820082",
+            "ERR14788594.5820409",
+            "ERR14788594.5820171",
+            "ERR14788594.5820090",
+            "ERR14788594.5820358",
+            "ERR14788594.5820574",
+            "ERR14788594.5820598",
+            "ERR14788594.5820012",
+            "ERR14788594.5820051",
+            "ERR14788594.5820052",
+            "ERR14788594.5820121"
+          ],
+          "enriched_pairs": 52,
+          "distant_templates": 4,
+          "freeze_sha256": "9eb9271d84d3aaf5388d3db29cae715b39152ed4bcd63948c393fb50faa22f06",
+          "screen_sha256": "442195eece478ca9b6c035d9e3f2de89a770be2fe137086551af6fcfc6dcd060"
+        }
+      ]
+    }
+  }
+}
