@@ -165,7 +165,9 @@ flowchart TD
 
 **资源守卫工程复核（2026-12-14）。** [#195 结单记录](https://github.com/bioinfo-truth/helixatlas/issues/195#issuecomment-7688048292)与 [#197 合入说明](https://github.com/bioinfo-truth/helixatlas/blob/ee46474f7169be077eef95af14a5a7ebeb4e72f3/docs/m1-4-genome-morphology/resource-guard-195.md)记录的 22 项专项测试均已复测通过。合成事件覆盖首次发现内存触限后停止整组、阻止后继启动、超时强停、验空和逐阶段计量。最后一次读取到放行之间仍有竞争窗口，真实 cgroup 委派、信号与延迟、隔离和端到端摘要链尚未验证。试跑前须核实这些条件及外部墙钟和暂存硬限，条件不足即停。
 
-优先提议对三库六对固定示例做一次独立核验。该提案与第四席单库试跑均须 PI 另行授权，不续用 #190 额度，不解封。工程复核不构成 E2 完成或 H2 验证。
+**E2 六对 Fragment 准入停机（2026-12-14）。** [#199 结单记录](https://github.com/bioinfo-truth/helixatlas/issues/199#issuecomment-7689994143)与 [#200 合入的停机报告](https://github.com/bioinfo-truth/helixatlas/blob/f4a46a39b949a0370d145184e117fcb48d6792b2/docs/m1-4-genome-morphology/e2-199.md)显示，执行环境未提供独占的 cgroup 委派，首次只读检查即停止。三库六对均未启动，完成 0/6，部分完成 0/6，资源未决 6/6。未评分，未枚举相容集合，局部配对是否充分、跨区约束是否有增益仍未决。维持 M1.4，E2 未完成，H2 未验证。
+
+本批唯一一次机会已用尽，不补跑。后续须先落实独占委派和外部硬限，核实隔离、终止与验空及摘要链。再次核验或第四席单库试跑均须 PI 另行授权，不续用 #190 额度，不解封。
 
 ## 5. 匿名对照与统一评分
 
