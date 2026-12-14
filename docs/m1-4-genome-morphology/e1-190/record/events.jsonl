@@ -1,0 +1,17 @@
+{"event": "preparation", "elapsed": 0.001, "peak": 68923392, "free": 4523380736}
+{"event": "request", "elapsed": 0.001, "peak": 68923392, "free": 4523380736, "name": "NC_004567.2"}
+{"event": "response", "elapsed": 2.225, "peak": 79400960, "free": 4520022016, "name": "NC_004567.2", "sha": "14ab0fb793fd2c6c914773bf320692ed0645e55fb21c74c8a46ba38939a6405f"}
+{"event": "request", "elapsed": 2.225, "peak": 79400960, "free": 4520022016, "name": "NC_012984.1"}
+{"event": "response", "elapsed": 4.316, "peak": 86482944, "free": 4516777984, "name": "NC_012984.1", "sha": "c5c40086ede29d4a264c4bc2e62d47264596c27a14173e74ffbba79490ef4e58"}
+{"event": "sources_verified", "elapsed": 4.359, "peak": 100450304, "free": 4516777984}
+{"event": "prepared", "elapsed": 23.666, "peak": 1055105024, "free": 4158808064}
+{"event": "analysis", "elapsed": 23.667, "peak": 1055105024, "free": 4158803968, "slot": "E1-S1"}
+{"event": "sealed", "elapsed": 58.255, "peak": 2545872896, "free": 3577139200, "slot": "E1-S1", "seal": "7ff1a1b98b984ad862900c9d774c53c5d2bddabc92c54f603ac0de04fb88b076"}
+{"event": "checked", "elapsed": 112.576, "peak": 2545872896, "free": 3577139200, "slot": "E1-S1"}
+{"event": "analysis", "elapsed": 112.576, "peak": 2545872896, "free": 3577135104, "slot": "E1-S2"}
+{"event": "sealed", "elapsed": 145.804, "peak": 3414945792, "free": 3014914048, "slot": "E1-S2", "seal": "e8ae7887be49301d10ef208d6a4d8029b9226bf2019297d5b4a5ae6cb3ca2749"}
+{"event": "checked", "elapsed": 197.539, "peak": 3414945792, "free": 3014914048, "slot": "E1-S2"}
+{"event": "analysis", "elapsed": 197.54, "peak": 3414945792, "free": 3014909952, "slot": "E1-M1"}
+{"event": "sealed", "elapsed": 233.516, "peak": 4294967296, "free": 2359304192, "slot": "E1-M1", "seal": "d2805708bbdecc29ae7c2f5409bf3d860d75618c27bd8b4513b6e1137e80f0f0"}
+{"event": "checked", "elapsed": 291.95, "peak": 4294967296, "free": 2359304192, "slot": "E1-M1"}
+{"event": "analysis", "elapsed": 291.951, "peak": 4294967296, "free": 2359300096, "slot": "E1-M2"}

@@ -1,0 +1,27 @@
+"""Archive sealed artifacts after a stop. Never read FASTQ, truth or genomes."""
+from isolate import disk,root
+import sys, json, shutil, time
+from hashlib import sha256
+dest=root/'docs/m1-4-genome-morphology/e1-190'
+sys.path.insert(0,str(dest))
+from graph import export,check
+start=time.monotonic()
+events=[json.loads(line) for line in (dest/'record/events.jsonl').read_text().splitlines()]
+seals={row['slot']:row['seal'] for row in events if row['event']=='sealed'}
+assert list(seals)==[row['slot'] for row in events if row['event']=='checked']
+(dest/'seals.json').write_text(json.dumps(seals,indent=2)+'\n')
+shutil.copyfile(disk/'panel/pool.json',dest/'pool.json')
+for slot in ('E1-S1','E1-S2','E1-M1','E1-M2'):
+    folder=dest/slot
+    folder.mkdir()
+    shutil.copyfile(disk/'panel'/(slot+'.json'),folder/'library.json')
+    graph=disk/slot/'graph'
+    if slot not in seals:
+        print('unsealed',slot,[(f.name,f.stat().st_size) for f in graph.glob('*')])
+        continue
+    report=(graph/'report.json').read_bytes()
+    assert sha256(report).hexdigest()==seals[slot]
+    (folder/'report.json').write_bytes(report)
+    export(graph,folder)
+    check(folder)
+    print('elapsed',time.monotonic()-start)

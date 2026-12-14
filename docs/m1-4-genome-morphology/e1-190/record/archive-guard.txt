@@ -1,0 +1,5 @@
+#!/bin/bash
+set -eu
+export OPENBLAS_NUM_THREADS=1 NUMBA_NUM_THREADS=1 OMP_NUM_THREADS=1
+export TMPDIR=/tmp NUMBA_CACHE_DIR=/tmp/cache
+exec systemd-run --user --pipe --wait --collect -p CPUQuota=200% -p MemoryMax=4G -p MemorySwapMax=0 -p RuntimeMaxSec=300 -p TimeoutStopSec=1 -p KillMode=control-group --working-directory="$PWD" --setenv=OPENBLAS_NUM_THREADS=1 --setenv=NUMBA_NUM_THREADS=1 --setenv=OMP_NUM_THREADS=1 --setenv=TMPDIR="$PWD/../prep/disk" --setenv=NUMBA_CACHE_DIR="$PWD/../prep/disk/cache" --setenv=PYTHONPATH="$PWD"  "$@"

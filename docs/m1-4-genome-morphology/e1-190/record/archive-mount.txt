@@ -1,0 +1,10 @@
+#!/bin/bash
+set -eu
+p=$(realpath ../prep)
+"$p/usr/bin/fuse2fs" -f -o ro "$p/fs" "$p/disk" &
+pid=$!
+trap 'fusermount3 -u "$p/disk"; wait "$pid"' EXIT
+for n in {1..40}; do mountpoint -q "$p/disk" && break; sleep .05; done
+mountpoint -q "$p/disk"
+df -B1 "$p/disk"
+.venv/bin/python -Bu "$@"
