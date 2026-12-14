@@ -161,7 +161,11 @@ flowchart TD
 
 **E2a 有限形态目录（2026-12-14）。** [#192 验收记录](https://github.com/bioinfo-truth/helixatlas/issues/192#issuecomment-7687075150)与 [#194 合入的目录](https://github.com/bioinfo-truth/helixatlas/blob/250a15fdf7724e693976e5973ef16f0f53cc0403/docs/m1-4-genome-morphology/e2a-192.md)覆盖三库原定 18 个窗口（14 个中心）。三个重汇的两臂均有同端连续通过的分子，S1、S2、M1 分别为 4/1、7/2、1/1。单株 S2 的一个分叉中，6 个分子有 5 个各用同一端走过两个出口，出口票数不能直接换算为来源丰度。优先问题是局部所走臂已知时，跨区联合约束能否比共享配对信息的强 C 多排除错误远侧连接，同时保留全部合法解释。完整相容集合与独立参考仍缺，尚未验证增益。
 
-维持 M1.4。M1 保留触限例外，E1 第四席未封存，四席均未评分。后续试跑前，先由 [#195](https://github.com/bioinfo-truth/helixatlas/issues/195) 用合成事件验证首次触限即停止整组、禁止启动后继和逐阶段资源记录。六对示例评分和第四席单库试跑均为提案，需另获 PI 授权。
+维持 M1.4。M1 保留触限例外，E1 第四席未封存，四席均未评分。
+
+**资源守卫工程复核（2026-12-14）。** [#195 结单记录](https://github.com/bioinfo-truth/helixatlas/issues/195#issuecomment-7688048292)与 [#197 合入说明](https://github.com/bioinfo-truth/helixatlas/blob/ee46474f7169be077eef95af14a5a7ebeb4e72f3/docs/m1-4-genome-morphology/resource-guard-195.md)记录的 22 项专项测试均已复测通过。合成事件覆盖首次发现内存触限后停止整组、阻止后继启动、超时强停、验空和逐阶段计量。最后一次读取到放行之间仍有竞争窗口，真实 cgroup 委派、信号与延迟、隔离和端到端摘要链尚未验证。试跑前须核实这些条件及外部墙钟和暂存硬限，条件不足即停。
+
+优先提议对三库六对固定示例做一次独立核验。该提案与第四席单库试跑均须 PI 另行授权，不续用 #190 额度，不解封。工程复核不构成 E2 完成或 H2 验证。
 
 ## 5. 匿名对照与统一评分
 
