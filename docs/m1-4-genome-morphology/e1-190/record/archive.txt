@@ -1,0 +1,13 @@
+E1-S1 110276 pairs OK
+elapsed 9.122485375963151
+E1-S2 106592 pairs OK
+elapsed 17.298365312628448
+E1-M1 108434 pairs OK
+elapsed 28.03220058698207
+unsealed E1-M2 []
+Mounting read-only.
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 28.375s
+             CPU time consumed: 28.451s
+                   Memory peak: 2.8G (swap: 0B)

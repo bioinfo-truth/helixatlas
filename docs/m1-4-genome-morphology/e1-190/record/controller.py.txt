@@ -1,0 +1,70 @@
+from isolate import disk, p, isolated, Path
+import time, json, os, signal, subprocess, sys, shutil
+from hashlib import sha256
+from scripts.m1_4_e1_panel import sources, plan, references, prepare
+from scripts.m1_4_pilot_screen import EFETCH, download
+from scripts.m1_4_e1_score import score
+from helixatlas_sphere.morphology import digest
+start=time.monotonic()
+cg=Path('/sys/fs/cgroup'+Path('/proc/self/cgroup').read_text().strip().split('::')[1])
+def mark(event,**kw):
+    print(json.dumps(dict(event=event,elapsed=round(time.monotonic()-start,3),
+        peak=int((cg/'memory.peak').read_text()),free=shutil.disk_usage(disk).free,**kw)),flush=True)
+def save(name,data):
+    (disk/name).write_text(json.dumps(data,indent=2)+'\n')
+def stop(*args):
+    raise TimeoutError('phase limit')
+signal.signal(signal.SIGALRM,stop)
+assert (cg/'memory.max').read_text().strip()=='4294967296'
+assert (cg/'cpu.max').read_text().strip()=='200000 100000'
+assert (cg/'memory.swap.max').read_text().strip()=='0'
+assert disk.is_mount() and shutil.disk_usage(disk).total<=4900*2**20
+assert digest(p/'wgsim')=='c18f841316e2afa1693c4cdc5cf131d611a5e0fc54bfac2df1bb38e5ca07b172'
+stage=disk/'panel'
+(disk/'claimed').touch(exist_ok=False)
+signal.alarm(880)
+mark('preparation')
+for row in sources():
+    name=row['accession']
+    mark('request',name=name)
+    checksum=download(EFETCH+name,disk/(name+'.fa'))
+    mark('response',name=name,sha=checksum)
+    if checksum!=row['fasta_sha256']:
+        raise ValueError('source digest mismatch')
+references(disk)
+mark('sources_verified')
+prepare(disk,p/'wgsim',os.urandom(32),stage)
+mark('prepared')
+seals={}
+for slot,quota in plan()['quotas'].items():
+    signal.alarm(895)
+    src=stage/slot
+    out=disk/slot
+    out.mkdir()
+    assert sorted(x.name for x in src.iterdir())==['1.fq','2.fq']
+    mark('analysis',slot=slot)
+    isolated(src,out,f"""from pathlib import Path
+from helixatlas_sphere.morphology import observe
+r=observe(Path('/in/1.fq'),Path('/in/2.fq'),Path('/out/graph'),{sum(quota)})
+if r['pairs']!={sum(quota)}: raise ValueError('short panel')""")
+    graph=out/'graph'
+    for path in graph.iterdir():
+        path.chmod(0o400)
+    graph.chmod(0o500)
+    seals[slot]=digest(graph/'report.json')
+    mark('sealed',slot=slot,seal=seals[slot])
+    isolated(src,out,"""from pathlib import Path
+from check import verify
+print(verify(Path('/in/1.fq'),Path('/in/2.fq'),Path('/out/graph')))""")
+    assert digest(graph/'report.json')==seals[slot]
+    mark('checked',slot=slot)
+signal.alarm(889)
+save('seals.json',seals)
+genomes=references(disk)
+for slot,seal in seals.items():
+    src=stage/slot
+    mark('scoring',slot=slot)
+    result=score(src/'1.fq',src/'2.fq',disk/slot/'graph',seal,stage/(slot+'.truth'),genomes)
+    save(slot+'.score.json',result)
+    mark('scored',slot=slot)
+mark('complete')

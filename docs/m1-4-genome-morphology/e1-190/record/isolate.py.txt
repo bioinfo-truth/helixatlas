@@ -1,0 +1,18 @@
+from pathlib import Path
+import os, subprocess, sys
+root=Path.cwd()
+p=root.parent/'prep'
+disk=p/'disk'
+def isolated(src,out,cmd):
+    args=['bwrap','--unshare-all','--die-with-parent','--new-session','--clearenv','--proc','/proc','--dev','/dev','--symlink','usr/lib','/lib','--symlink','usr/lib64','/lib64']
+    for path,dest in [('/usr','/usr'),(sys.base_prefix,'/python'),(root/'.venv/lib/python3.13/site-packages','/deps'),(root/'helixatlas_sphere','/app/helixatlas_sphere'),(root/'scripts/m1_4_e1_check.py','/app/check.py'),(src,'/in')]:
+        args.extend(['--ro-bind',str(path),dest])
+    for key,val in dict(PYTHONPATH='/app:/deps',NUMBA_CACHE_DIR='/out/cache',TMPDIR='/out',NUMBA_NUM_THREADS='1',OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1').items():
+        args.extend(['--setenv',key,val])
+    subprocess.run(args+['--bind',out,'/out','--chdir','/app','/python/bin/python3.13','-Bu','-c',cmd],check=True,stdin=subprocess.DEVNULL)
+if __name__=='__main__':
+    (disk/'src').mkdir(exist_ok=True)
+    (disk/'out').mkdir(exist_ok=True)
+    isolated(disk/'src',disk/'out',f"""import os, check
+assert not os.path.exists('{disk}') and not os.access('/in',os.W_OK)
+print(os.listdir('/in'),os.listdir('/app'),open('/proc/net/dev').read().splitlines()[2:])""")

@@ -1,0 +1,12 @@
+low 0
+high 0
+max 22
+oom 0
+oom_kill 0
+oom_group_kill 0
+sock_throttled 0
+anon 829562880
+file 3055300608
+kernel 51531776
+kernel_stack 131072
+4294967296
